@@ -1,0 +1,24 @@
+{
+    "captureFor": "Stacktraces erfassen für:",
+    "scope": {
+        "server": "nur aktuellen Server",
+        "cluster": "gesamten Cluster"
+    },
+    "capture": "Erfassen",
+    "exportTitle": "Aktuelle Stacktraces in eine Datei exportieren",
+    "export": "Exportieren",
+    "import": "Importieren",
+    "importTitle": "Stacktraces aus Datei importieren",
+    "showFor": "Stacktraces anzeigen für:",
+    "node": "Knoten {{nodeTag}} ({{nodeUrl}})",
+    "unknownUrl": "<Unbekannte URL>",
+    "loadFromPackageFailed": "Die Stacktraces konnten nicht aus dem Debug-Paket geladen werden: {{error}}",
+    "threads_one": "THREAD",
+    "threads_other": "THREADS",
+    "cpu": "CPU",
+    "copyStackTitle": "Stack in die Zwischenablage kopieren",
+    "stackTraceNotAvailable": "Der Stacktrace ist nicht verfügbar.",
+    "threadIdsAndMore_one": "[{{firstId}},{{secondId}} und {{count}} weitere] {{threadName}}",
+    "threadIdsAndMore_other": "[{{firstId}},{{secondId}} und {{count}} weitere] {{threadName}}",
+    "stackCopied": "Der Stacktrace wurde in die Zwischenablage kopiert."
+}

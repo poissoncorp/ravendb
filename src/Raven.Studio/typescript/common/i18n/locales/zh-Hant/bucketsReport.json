@@ -1,0 +1,35 @@
+{
+    "bucketName": "Bucket：{{bucket}}",
+    "tooltip": {
+        "range": "範圍：",
+        "documentsCount": "文件數：",
+        "bucketsCount": "Bucket 數：",
+        "shards": "分片：",
+        "shard": "# {{shardNumber}}",
+        "shard_pendingRemoval": "# {{shardNumber}}（待移除）",
+        "size": "大小："
+    },
+    "table": {
+        "range": "範圍",
+        "bucketsCount": "非空 Bucket 數",
+        "documentsCount": "文件數",
+        "shards": "分片",
+        "size": "大小（∑ {{total}}）",
+        "totalPercentage": "佔總量百分比",
+        "actions": "動作",
+        "pendingRemoval": "待移除",
+        "moveTo": "移動到",
+        "moveToShard": "分片 #{{shardNumber}}"
+    },
+    "resharding": {
+        "title": "確認重新分片",
+        "question_bucket": "確定要將 Bucket {{from}} 移動到分片 #{{shardNumber}} 嗎？",
+        "question_range": "確定要將範圍 [{{from}} - {{to}}] 移動到分片 #{{shardNumber}} 嗎？",
+        "start": "開始重新分片"
+    },
+    "bucketContents": {
+        "title": "此 Bucket 中儲存的項目：",
+        "itemColumn": "項目"
+    },
+    "empty": "Bucket 清單為空"
+}

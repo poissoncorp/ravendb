@@ -1,0 +1,21 @@
+{
+    "bucket": "Bucket",
+    "bucketInfo": {
+        "storageName": "Bucket"
+    },
+    "remoteFolderName": "Name des Remote-Ordners",
+    "credentialsJson": "Google-Zugangsdaten (JSON)",
+    "credentialsPlaceholder": "z. B.\n{{example}}",
+    "viewCredentialsTitle": "Zugangsdaten anzeigen",
+    "showCredentials": "Zugangsdaten anzeigen",
+    "hideCredentials": "Zugangsdaten ausblenden",
+    "validation": {
+        "bucketNameLength": "Der Bucket-Name muss 3 bis 63 Zeichen lang sein. Namen mit Punkten dürfen bis zu 222 Zeichen lang sein, aber jeder durch Punkte getrennte Teil darf höchstens 63 Zeichen haben.",
+        "allowedCharacters": "Der Bucket-Name darf nur Kleinbuchstaben, Ziffern, Bindestriche (-), Unterstriche (_) und Punkte (.) enthalten.",
+        "bucketNameStartEnd": "Der Bucket-Name muss mit einer Ziffer oder einem Buchstaben beginnen und enden.",
+        "adjacentSpecialCharacters": "Bindestriche, Punkte und Unterstriche dürfen nicht direkt nebeneinander stehen.",
+        "missingType": "In den Google-Zugangsdaten (JSON) fehlt das Feld „type“.",
+        "missingPrivateKey": "In den Google-Zugangsdaten (JSON) fehlt das Feld „private_key“.",
+        "missingClientEmail": "In den Google-Zugangsdaten (JSON) fehlt das Feld „client_email“."
+    }
+}

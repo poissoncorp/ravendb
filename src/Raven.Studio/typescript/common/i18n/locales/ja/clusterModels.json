@@ -1,0 +1,29 @@
+{
+  "addNode": {
+    "nodeTagPattern": "ノードタグには大文字の英字のみ使用できます。"
+  },
+  "graph": {
+    "state": {
+      "waiting": "待機中",
+      "passive": "パッシブ",
+      "voting": "投票中"
+    }
+  },
+  "node": {
+    "osName32Bit": "{{name}} 32 ビット",
+    "osTooltip": {
+      "name": "OS 名: <strong>{{name}}</strong>",
+      "version": "バージョン: <strong>{{version}}</strong>",
+      "buildVersion_kernel": "カーネルバージョン: <strong>{{version}}</strong>",
+      "buildVersion_build": "ビルドバージョン: <strong>{{version}}</strong>"
+    },
+    "memoryTooltip": "単一ノードに対するライセンス制限です。<br> OS が管理するメモリマップトファイルには適用されません。",
+    "state": {
+      "waiting": "待機中",
+      "passive": "パッシブ",
+      "voting": "投票中",
+      "active": "アクティブ",
+      "error": "エラー"
+    }
+  }
+}

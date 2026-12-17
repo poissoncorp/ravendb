@@ -1,0 +1,96 @@
+{
+    "table": {
+        "defaultItemsName": "项",
+        "loadError": "无法加载{{itemsName}}。",
+        "retry": "重试",
+        "fetchRowsError": "无法获取行",
+        "noResults": "无结果",
+        "scrollToTop": "回到顶部",
+        "domLimit": "已到达 DOM 末尾。请使用查询查找更多{{itemsName}}",
+        "domLimit_canPaginate": "已到达 DOM 末尾。<button>开启分页</button>以获取更多{{itemsName}}"
+    },
+    "head": {
+        "pinnedColumn": "固定列"
+    },
+    "columnSettings": {
+        "sortAscending": "升序排序",
+        "sortDescending": "降序排序",
+        "title": "列设置",
+        "filterLabel": "筛选列",
+        "filterPlaceholder": "搜索...",
+        "filterPlaceholder_number": "例如 > 100 或 10..20",
+        "clearFilter": "清除筛选"
+    },
+    "pagination": {
+        "noRows": "无行",
+        "noRows_withTotal": "无行（共 {{total}} 行）",
+        "rowsRange": "{{first}}-{{last}}",
+        "rowsRange_withTotal": "{{first}}-{{last}} / {{total}}",
+        "rowsPerPage": "每页行数",
+        "firstPage": "首页",
+        "previousPage": "上一页",
+        "pageOfTotal": "<prefix>第</prefix><input/><suffix>页，共 {{total}} 页</suffix>",
+        "pageInput": "页码",
+        "nextPage": "下一页",
+        "lastPage": "末页"
+    },
+    "columns": {
+        "preview": "预览",
+        "flags": "标志"
+    },
+    "flags": {
+        "attachments": "附件",
+        "revisions": "修订",
+        "counters": "计数器",
+        "timeSeries": "时间序列",
+        "archived": "已归档",
+        "shard": "分片 {{shardNumber}}"
+    },
+    "cells": {
+        "utcLabel": "UTC：",
+        "relativeLabel": "相对：",
+        "actions": "操作",
+        "copyToClipboard": "复制到剪贴板",
+        "dateCopied": "日期已复制到剪贴板",
+        "itemCopied": "项已复制到剪贴板",
+        "valueLoadError": "无法加载值：{{message}}",
+        "valueMissing": "该值已不存在",
+        "showPreview": "显示预览",
+        "documentTitle": "文档：<strong>{{id}}</strong>",
+        "documentTitle_sharded": "文档：<strong>{{id}}（分片 #{{shardNumber}}）</strong>",
+        "documentPreview": "文档预览",
+        "jsonPreview": "预览",
+        "close": "关闭"
+    },
+    "customColumns": {
+        "parseError": "无法解析表达式：{{message}}",
+        "evaluateError": "无法计算表达式：{{message}}"
+    },
+    "displaySettings": {
+        "title": "列布局设置",
+        "addCustomColumn": "添加自定义列",
+        "selectAll": "全选",
+        "pinned": "已固定",
+        "resetToDefault": "重置为默认",
+        "applyTitle": "应用更改",
+        "apply": "应用",
+        "customColumnForm": {
+            "expressionLabel": "绑定表达式",
+            "expressionPlaceholder": "例如 this.ShipTo.City",
+            "aliasLabel": "别名",
+            "aliasPlaceholder": "列名",
+            "save": "保存列",
+            "expressionRequired": "必须填写绑定表达式",
+            "aliasRequired": "必须填写别名"
+        },
+        "column": {
+            "dragToReorder": "拖动以重新排序",
+            "alwaysVisible": "此列始终可见，无法隐藏",
+            "edit": "编辑自定义列",
+            "remove": "移除自定义列",
+            "cannotPin": "此列无法固定",
+            "unpin": "取消固定列",
+            "pinToLeft": "将列固定到左侧"
+        }
+    }
+}

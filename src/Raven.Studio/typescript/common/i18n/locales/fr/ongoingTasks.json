@@ -1,0 +1,322 @@
+{
+  "notAvailable": "N/D",
+  "yes": "Oui",
+  "no": "Non",
+  "collapse": "Réduire",
+  "expand": "Développer",
+  "error": "Erreur",
+  "reset": "Réinitialiser",
+  "loading": "Chargement...",
+  "copyToClipboard": "Copier dans le presse-papiers",
+  "serverWideTasks": "Tâches à l'échelle du serveur",
+  "taskType": {
+    "internalReplication": "Réplication interne",
+    "externalReplication": "Réplication externe",
+    "replicationHub": "Replication Hub",
+    "replicationSink": "Replication Sink",
+    "periodicBackup": "Sauvegarde périodique",
+    "subscription": "Abonnement",
+    "cdcSink": "CDC Sink",
+    "amazonSqsEtl": "Amazon SQS ETL",
+    "azureQueueStorageEtl": "Azure Queue Storage ETL",
+    "azureServiceBusSink": "Azure Service Bus Sink",
+    "embeddingsGeneration": "Génération d'embeddings",
+    "genAi": "GenAI",
+    "kafkaSink": "Kafka Sink",
+    "rabbitMqSink": "RabbitMQ Sink"
+  },
+  "header": {
+    "addTask_ai": "Ajouter une tâche IA",
+    "addTask_database": "Ajouter une tâche de base de données",
+    "serverWideTasksTitle": "Accéder à la vue Tâches à l'échelle du serveur"
+  },
+  "about": {
+    "intro": "<strong>Les tâches en cours sont des tâches de travail attribuées à la base de données</strong>.<br/> En voici quelques exemples : exécuter une sauvegarde périodique de la base de données, répliquer vers une autre instance RavenDB ou transférer des données vers des frameworks externes tels que Kafka, RabbitMQ, Azure Queue Storage, etc.",
+    "thisView": "<strong>Cette vue liste toutes les tâches en cours définies pour la base de données.</strong><br/> Cliquez sur le bouton « Ajouter une tâche de base de données » pour voir toutes les tâches disponibles et en choisir une dans la liste.",
+    "background": "<strong>Exécution en arrière-plan</strong>,<br/> chaque tâche en cours est gérée par un nœud désigné parmi les nœuds du groupe de bases de données :",
+    "responsibleNode": "Pour chaque tâche, vous pouvez indiquer quel nœud en est responsable et si le cluster peut attribuer un autre nœud lorsque celui-ci est hors service.",
+    "clusterDecides": "Si rien n'est indiqué, le cluster décide quel nœud prend la tâche en charge.",
+    "docsLink": "Documentation - Tâches en cours"
+  },
+  "filter": {
+    "nameLabel": "Filtrer par nom",
+    "namePlaceholder": "p. ex. Génération d'embeddings",
+    "nameTitle": "Filtrer les tâches en cours",
+    "typeLabel": "Filtrer par type",
+    "all": "Tous"
+  },
+  "filterType": {
+    "ai": "IA",
+    "replication": "Réplication",
+    "etl": "ETL",
+    "sink": "Sink",
+    "backup": "Sauvegarde",
+    "subscription": "Abonnement"
+  },
+  "selectActions": {
+    "selectAllTitle": "Tout sélectionner ou ne rien sélectionner",
+    "selectAll": "Tout sélectionner",
+    "selected_one": "<strong>{{count}}</strong> sélectionnée",
+    "selected_many": "<strong>{{count}}</strong> sélectionnées",
+    "selected_other": "<strong>{{count}}</strong> sélectionnées",
+    "setStateTitle": "Définir l'état (activée/désactivée) des tâches en cours sélectionnées",
+    "setState": "Définir l'état",
+    "enable": "Activer",
+    "disable": "Désactiver"
+  },
+  "subscriptionsLimit": {
+    "cluster_limitReached": "Le cluster a atteint le <strong>nombre maximal d'abonnements</strong> autorisé par cluster par votre licence <strong>({{used}}/{{limit}})</strong><br/><strong><a>Passez à une licence supérieure</a> </strong>pour en ajouter",
+    "cluster_closeToLimit": "Le cluster approche du <strong>nombre maximal d'abonnements</strong> autorisé par cluster par votre licence <strong>({{used}}/{{limit}})</strong><br/><strong><a>Passez à une licence supérieure</a> </strong>pour en ajouter",
+    "database_limitReached": "La base de données a atteint le <strong>nombre maximal d'abonnements</strong> autorisé par base de données par votre licence <strong>({{used}}/{{limit}})</strong><br/><strong><a>Passez à une licence supérieure</a> </strong>pour en ajouter",
+    "database_closeToLimit": "La base de données approche du <strong>nombre maximal d'abonnements</strong> autorisé par base de données par votre licence <strong>({{used}}/{{limit}})</strong><br/><strong><a>Passez à une licence supérieure</a> </strong>pour en ajouter"
+  },
+  "empty": "Aucune tâche n'a été créée pour ce groupe de bases de données.",
+  "connectionDetailsLoadError": "Impossible d'obtenir les détails de connexion du client",
+  "sections": {
+    "ai": "IA",
+    "replication": "Réplication",
+    "backups": "Sauvegardes",
+    "subscriptions": "Abonnements",
+    "etl": "ETL (RavenDB ⇛ CIBLE)",
+    "sink": "SINK (SOURCE ⇛ RavenDB)"
+  },
+  "addTask": {
+    "title_ai": "Ajouter une tâche IA",
+    "title_database": "Ajouter une tâche de base de données",
+    "clusterWideHint": "Besoin d'une tâche à l'échelle du cluster ? Consultez :",
+    "searchLabel": "Rechercher par nom",
+    "searchPlaceholder": "p. ex. Réplication externe",
+    "searchTitle": "Filtrer les tâches",
+    "categoryFilterLabel": "Filtrer par catégorie",
+    "about": {
+      "intro": "Choisissez une tâche en cours à définir et à ajouter à la base de données.<br/>Les types de tâches peuvent être filtrés par catégorie ou recherchés par nom.",
+      "categoriesIntro": "Catégories disponibles :",
+      "categories": {
+        "ai": "IA",
+        "replication": "Réplication",
+        "backups": "Sauvegardes",
+        "subscriptions": "Abonnements",
+        "etl": "ETL (de RavenDB vers des cibles externes)",
+        "sink": "Sink (de sources externes vers RavenDB)"
+      }
+    }
+  },
+  "taskDetails": {
+    "toggleTitle": "Cliquez pour afficher les détails",
+    "type": "Type",
+    "identifier": "Identifiant",
+    "identifierCopied": "Identifiant copié dans le presse-papiers",
+    "nextBatchStartingPoint": "Point de départ du lot suivant",
+    "changeVectorCopied": "Change Vector copié dans le presse-papiers",
+    "replicationDelayTime": "Délai de réplication",
+    "nodeUrl": "URL du nœud",
+    "bootstrapServers": "Bootstrap Servers",
+    "destination": "Destination",
+    "destinationTitle": "Destination <database>@<server>",
+    "destinationDescription": "Description de la destination",
+    "destinationDatabase": "Base de données de destination",
+    "actualDestinationUrl": "URL de destination réelle",
+    "topologyDiscoveryUrls": "URL de découverte de la topologie",
+    "healthStatus": "État de santé",
+    "healthPopover": {
+      "healthy": "Cette tâche est en bonne santé, sans erreur ou avec un faible taux d'erreurs.",
+      "impaired": "Cette tâche demande votre attention : son taux d'erreurs a augmenté.",
+      "failed": "Cette tâche demande votre attention : son taux d'erreurs est élevé."
+    },
+    "errors": "Erreurs",
+    "errorsPerNode": "Erreurs par nœud"
+  },
+  "replicationSink": {
+    "hubName": "Nom du Hub",
+    "mode": "Mode",
+    "hubDatabase": "Base de données du Hub",
+    "actualHubUrl": "URL réelle du Hub",
+    "topologyDiscoveryUrl": "URL de découverte de la topologie",
+    "hubCursor": "Curseur du Hub",
+    "sinkCursor": "Curseur du Sink"
+  },
+  "replicationHub": {
+    "delayTime": "Délai de réplication",
+    "mode": "Mode de réplication",
+    "hasFiltering": "Avec filtrage",
+    "hasFilteringYes": "Oui",
+    "hasFilteringNo": "Non",
+    "noMatchingSinks": "Aucun Sink ne correspond aux filtres sélectionnés",
+    "noSinks": "Aucun Sink connecté"
+  },
+  "sinksHeader": {
+    "title": "Replication Sink",
+    "filterTitle": "Filtrer les Sink",
+    "toggleAllTitle_collapse": "Réduire tous les Sink",
+    "toggleAllTitle_expand": "Développer tous les Sink",
+    "resultsCount_one": "<strong>{{visible}}</strong> sur {{total}} Sink",
+    "resultsCount_many": "<strong>{{visible}}</strong> sur {{total}} Sink",
+    "resultsCount_other": "<strong>{{visible}}</strong> sur {{total}} Sink",
+    "resultsStatus_one": "{{visible}} sur {{total}} Sink affiché",
+    "resultsStatus_many": "{{visible}} sur {{total}} Sink affichés",
+    "resultsStatus_other": "{{visible}} sur {{total}} Sink affichés",
+    "sortedByTitle": "Tri par {{field}}, {{direction}}",
+    "sortByLabel": "Trier par :",
+    "sortMenuTitle": "Trier",
+    "sortFieldAriaLabel": "Trier par",
+    "sortDirectionAriaLabel": "Sens du tri",
+    "ascending": "Croissant",
+    "descending": "Décroissant",
+    "problemsFirst": "Problèmes en premier",
+    "healthyFirst": "Sains en premier"
+  },
+  "sinkFilters": {
+    "databaseName": "Nom de la base de données du Sink",
+    "databaseNamePlaceholder": "p. ex. Orders",
+    "url": "URL réelle du Sink",
+    "urlPlaceholder": "p. ex. sink.example.com",
+    "state": "État de la réplication",
+    "status": "Statut de la réplication",
+    "hasErrors": "Avec erreurs",
+    "node": "Nœud traitant le Sink",
+    "nodeOption": "Nœud {{nodeTag}}"
+  },
+  "sinkReplicationState": {
+    "upToDate": "À jour",
+    "running": "En cours",
+    "disabled": "Désactivée",
+    "unknown": "Inconnue"
+  },
+  "sinkConnectionStatus": {
+    "none": "Aucune",
+    "active": "Active",
+    "notActive": "Inactive",
+    "reconnect": "Reconnecter",
+    "notOnThisNode": "Pas sur ce nœud"
+  },
+  "connectedSink": {
+    "nameTitle": "Base de données du Sink : {{database}}",
+    "toggleDetailsTitle_collapse": "Réduire les détails de distribution pour {{database}}",
+    "toggleDetailsTitle_expand": "Développer les détails de distribution pour {{database}}",
+    "actualSinkUrl": "URL réelle du Sink",
+    "replicationStatus": "Statut de la réplication",
+    "errorDetailsTitle": "Afficher les détails de l'erreur"
+  },
+  "periodicBackup": {
+    "backupType": {
+      "incremental": "Incrémentielle",
+      "snapshot": "Snapshot",
+      "full": "Sauvegarde complète"
+    },
+    "noBackupDestinations": "Aucune destination de sauvegarde",
+    "backupInProgressOnNode": "Sauvegarde en cours sur le nœud {{nodeTag}}",
+    "noDestinationsDefined": "Aucune destination définie",
+    "neverBackedUp": "Aucune sauvegarde effectuée",
+    "nextBackup": "dans {{duration}} ({{backupType}}) ",
+    "nextBackup_delayed": "dans {{duration}} ({{backupType}}), sauvegarde différée, prévue initialement : {{date}}",
+    "noBackupsRemoved": "Aucune sauvegarde ne sera supprimée",
+    "destinations": "Destinations",
+    "lastExecutedOnNode": "Dernière exécution sur le nœud",
+    "lastBackup_full": "Dernière sauvegarde complète",
+    "lastBackup_snapshot": "Dernier snapshot",
+    "lastIncrementalBackup": "Dernière sauvegarde incrémentielle",
+    "nextEstimatedBackup": "Prochaine sauvegarde estimée",
+    "backupNowTitle": "Cliquez pour déclencher la tâche de sauvegarde maintenant",
+    "showBackupProgress": "Afficher la progression de la sauvegarde",
+    "backupNow": "Sauvegarder maintenant",
+    "backupStarted": "Début de la sauvegarde",
+    "backupStartedValue": "{{duration}} ({{backupType}})",
+    "retentionPolicy": "Politique de rétention",
+    "encrypted": "La sauvegarde est chiffrée",
+    "notEncrypted": "La sauvegarde n'est pas chiffrée",
+    "serverWideStatusInfo": "L'état se gère dans la page Tâches à l'échelle du serveur",
+    "backupNowDialog": {
+      "title": "Sauvegarder maintenant",
+      "selectType": "Sélectionnez le type de sauvegarde",
+      "incremental": "Sauvegarde incrémentielle"
+    }
+  },
+  "subscription": {
+    "shard": "Shard",
+    "changeVector": "Change Vector",
+    "changeVectorNotAvailable": "pas encore disponible",
+    "lastBatchAckTime": "Dernier accusé de réception de lot",
+    "lastClientConnectionTime": "Dernière connexion d'un client",
+    "changeVectorForNextBatch": "Change Vector du lot suivant",
+    "connectedClients": "Clients connectés",
+    "subscriptionMode": "Mode d'abonnement",
+    "noClientsConnected": "Aucun client connecté",
+    "connectionStrategy": "Stratégie de connexion",
+    "clientUri": "URI du client",
+    "disconnectTitle": "Déconnecter le client de cet abonnement (désabonner le client)",
+    "disconnect": "Déconnecter"
+  },
+  "cdcSink": {
+    "factoryName": "Nom de la factory",
+    "skipInitialLoad": "Ignorer le chargement initial",
+    "lastCheckpoint": "Dernier point de contrôle",
+    "tables": "Tables",
+    "tablesEnabled": "{{enabled}} / {{total}} activées",
+    "lastBatchTime": "Heure du dernier lot",
+    "timeSinceLastBatch": "Temps écoulé depuis le dernier lot",
+    "lastActivityTime": "Heure de la dernière activité",
+    "timeSinceLastActivity": "Temps écoulé depuis la dernière activité"
+  },
+  "distribution": {
+    "node": "Nœud",
+    "status": "Statut",
+    "lastDbEtag": "Dernier Etag de la base",
+    "lastSentEtag": "Dernier Etag envoyé",
+    "connectionStatus": "Statut de la connexion",
+    "errors": "Erreurs",
+    "healthStatus": "État de santé",
+    "transactionalIds": "ID transactionnels",
+    "state": "État",
+    "nextBatchRetryTime": "Prochaine nouvelle tentative du lot : <b>{{time}}</b>",
+    "retryNow": "Réessayer maintenant",
+    "viewError": "Afficher l'erreur",
+    "noStoredErrors": "Aucune erreur n'est actuellement enregistrée. L'état de santé reflète l'activité récente en erreur et se rétablira automatiquement dès que de nouveaux lots seront terminés sans erreur."
+  },
+  "progressCircle": {
+    "upToDate": "à jour",
+    "running": "En cours",
+    "disabled": "Désactivée",
+    "ok": "OK"
+  },
+  "progressSheet": {
+    "heading": "Détails de {{title}}",
+    "unableToLoadStatus": "Impossible de charger l'état de la tâche",
+    "noProgressData": "Aucune donnée de progression disponible.",
+    "replicationOverview": "Vue d'ensemble du processus de réplication",
+    "debugInfo": "Informations de débogage",
+    "scriptPreview": "Aperçu du script",
+    "taskType": "Type de tâche",
+    "taskName": "Nom de la tâche",
+    "transformationName": "Nom de la transformation",
+    "collections": "Collections",
+    "allCollections": "Toutes les collections",
+    "transformScript": "Script de transformation",
+    "noTransformScript": "Aucun script de transformation n'a été défini. Les documents sont envoyés sans aucune modification."
+  },
+  "changeVectorDetails": {
+    "itemCopied": "L'élément a été copié dans le presse-papiers",
+    "sourceDatabaseCv": "Change Vector de la base de données source",
+    "lastAcceptedCv": "Dernier Change Vector accepté (depuis la destination)"
+  },
+  "replicationCursor": {
+    "copied": "Copié dans le presse-papiers : {{label}}",
+    "copyAriaLabel": "Copier {{label}} dans le presse-papiers",
+    "moreEntries_one": "... (+{{count}} autre)",
+    "moreEntries_many": "... (+{{count}} autres)",
+    "moreEntries_other": "... (+{{count}} autres)"
+  },
+  "errorModal": {
+    "copied": "Message d'erreur copié dans le presse-papiers"
+  },
+  "transactionalId": "ID transactionnel",
+  "transactionalIdCopied": "ID transactionnel copié dans le presse-papiers.",
+  "progressItem": {
+    "documents": "documents",
+    "tombstones": "tombstones",
+    "revisions": "révisions",
+    "attachments": "pièces jointes",
+    "counters": "compteurs",
+    "timeSeries": "séries temporelles",
+    "timeSeriesDeletedRanges": "plages supprimées des séries temporelles"
+  }
+}

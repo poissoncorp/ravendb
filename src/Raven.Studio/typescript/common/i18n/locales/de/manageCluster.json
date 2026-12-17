@@ -1,0 +1,94 @@
+{
+    "addNode": "Knoten zum Cluster hinzufügen",
+    "bootstrapTitle": "Klicken, um den Cluster zu bootstrappen",
+    "bootstrap": "Cluster bootstrappen",
+    "cores": {
+        "available": "Verfügbare Kerne:",
+        "assigned": "Zugewiesen:",
+        "assignedTitle": "Insgesamt zugewiesene CPU-Kerne",
+        "licensed": "Lizenziert:",
+        "licensedTitle": "Insgesamt lizenzierte Kerne",
+        "cluster": "Cluster",
+        "clusterTitle": "Insgesamt vorhandene Kerne im Cluster"
+    },
+    "term": "Term:",
+    "passive": {
+        "state": "Der laufende Server befindet sich im Zustand <strong>Passive</strong> und ist noch nicht Teil eines Clusters.",
+        "bootstrapOptions": "Um einen <strong>Cluster zu bootstrappen</strong>, können Sie eine der folgenden Aktionen ausführen:",
+        "createDatabase": "Eine neue Datenbank erstellen",
+        "bootstrapCluster": "Den Cluster bootstrappen (siehe Schaltfläche oben)",
+        "addNode": "Einen weiteren Knoten hinzufügen (siehe Schaltfläche oben), sodass beide Knoten Teil des Clusters sind",
+        "registerLicense": "Eine Lizenz registrieren (falls noch nicht geschehen), und zwar in der <a target='_blank' href='{{aboutViewUrl}}'>Info-Ansicht</a>"
+    },
+    "node": {
+        "tag": "TAG",
+        "name": "Knoten {{nodeTag}}",
+        "type": "TYP",
+        "promoteTitle": "Watcher zu Member/Promotable heraufstufen",
+        "promote": "Heraufstufen",
+        "demoteTitle": "Cluster-Knoten zum Watcher herabstufen",
+        "demote": "Herabstufen",
+        "operations": "Aktionen",
+        "toggleDropdown": "Dropdown umschalten",
+        "reassignCores": "Kerne neu zuweisen",
+        "stepDown": "Ablösen",
+        "forceTimeout": "Timeout erzwingen",
+        "removeTitle": "Knoten aus dem Cluster entfernen",
+        "address": "ADRESSE",
+        "cores": "KERNE",
+        "assignedCoresLimitTitle": "Limit der zugewiesenen CPU-Kerne",
+        "totalCoresTitle": "Gesamtzahl der CPU-Kerne",
+        "memory": "ARBEITSSPEICHER",
+        "memoryInGb": "{{value}} GB",
+        "installedMemoryTitle": "Insgesamt auf dem Rechner installierter Arbeitsspeicher",
+        "version": "VERSION",
+        "versionTitle": "Auf diesem Knoten installierte Serverversion: {{version}}",
+        "os": "BETRIEBSSYSTEM",
+        "error": "Fehler: {{error}}",
+        "showDetails": "Details anzeigen",
+        "errorDetailsTitle": "Fehlerdetails. Knoten: {{nodeTag}}"
+    },
+    "confirm": {
+        "title": "Sind Sie sicher?",
+        "promote": "Möchten Sie den aktuellen Knoten zu Member/Promotable heraufstufen?",
+        "promoteButton": "Ja, heraufstufen",
+        "demote": "Möchten Sie den aktuellen Knoten zum Watcher herabstufen?",
+        "demoteButton": "Ja, herabstufen",
+        "stepDown": "Möchten Sie den aktuellen Leader ablösen?",
+        "stepDownButton": "Ablösen",
+        "remove": "Möchten Sie {{serverUrl}} aus dem Cluster entfernen?",
+        "removeButton": "Entfernen",
+        "forceTimeout": "Möchten Sie das Warten auf den Leader per Timeout erzwungen beenden?",
+        "forceTimeoutButton": "Ja, erzwingen"
+    },
+    "topology": {
+        "title": "Cluster-Topologie",
+        "clusterDebugTitle": "Zur Ansicht „Cluster-Debug“ wechseln",
+        "clusterDebug": "Cluster-Debug",
+        "guideTitle": "Zur Dokumentation der Cluster-Ansicht wechseln",
+        "guide": "Cluster-Leitfaden"
+    },
+    "legend": {
+        "title": "LEGENDE:",
+        "nodeType": "KNOTENTYP",
+        "connectionStatus": "VERBINDUNGSSTATUS",
+        "activeConnection": "Aktive Verbindung",
+        "brokenConnection": "Unterbrochene Verbindung"
+    },
+    "nodeTypes": {
+        "leader": "Leader",
+        "watcher": "Watcher",
+        "member": "Member",
+        "promotable": "Promotable"
+    },
+    "assignCores": {
+        "close": "Schließen",
+        "title": "Anzahl der Kerne eingeben, die Knoten {{nodeTag}} verwenden soll",
+        "maxCores": "Maximal zu verwendende Kerne:",
+        "maxCoresPlaceholder": "Maximal verwendete Kerne",
+        "utilizedCores": "Genutzte Kerne:",
+        "availableCores": "Verfügbare Kerne auf dem Knoten:",
+        "warning_one": "Bis zu {{count}} Kern wird aus dem Limit der Cluster-Lizenz geleast",
+        "warning_other": "Bis zu {{count}} Kerne werden aus dem Limit der Cluster-Lizenz geleast"
+    }
+}

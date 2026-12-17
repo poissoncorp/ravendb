@@ -1,0 +1,12 @@
+{
+  "title": "Adicionar um nó ao shard",
+  "nodeTag": "Tag do nó",
+  "node": "Nó {{nodeTag}}",
+  "selectClusterNode": "Selecione o nó do cluster",
+  "mentorTooltip": "O nó mentor é responsável por replicar os dados para o nó recém-adicionado",
+  "setPreferredMentor": "Definir o nó mentor preferencial",
+  "preferredMentor": "Mentor preferencial",
+  "selectPreferredMentor": "Selecione o mentor preferencial",
+  "encryptionConfiguration": "Configuração de criptografia",
+  "addNode": "Adicionar nó"
+}

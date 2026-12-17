@@ -1,0 +1,41 @@
+{
+  "title": "カスタムアナライザー",
+  "addButton": "カスタムアナライザーを追加",
+  "addButtonLimitPopover_database": "データベースあたりのカスタムアナライザーの最大数に達しています。<br/>不要なアナライザーを削除するか、<a>ライセンスをアップグレード</a>してください。",
+  "addButtonLimitPopover_cluster": "クラスターあたりのカスタムアナライザーの最大数に達しています。<br/>不要なアナライザーを削除するか、<a>ライセンスをアップグレード</a>してください。",
+  "databaseLimitAlert_limitReached": "ライセンスで許可されているデータベースあたりの<strong>カスタムアナライザーの最大数</strong>に達しています<strong>（{{used}}/{{limit}}）</strong>。<br/>不要なアナライザーを削除するか、<strong><a>ライセンスをアップグレード</a></strong>してください。",
+  "databaseLimitAlert_closeToLimit": "ライセンスで許可されているデータベースあたりの<strong>カスタムアナライザーの最大数</strong>に近づいています<strong>（{{used}}/{{limit}}）</strong>。<br/>不要なアナライザーを削除するか、<strong><a>ライセンスをアップグレード</a></strong>してください。",
+  "clusterLimitAlert_limitReached": "ライセンスで許可されているクラスターあたりの<strong>カスタムアナライザーの最大数</strong>に達しています<strong>（{{used}}/{{limit}}）</strong>。<br/>不要なアナライザーを削除するか、<strong><a>ライセンスをアップグレード</a></strong>してください。",
+  "clusterLimitAlert_closeToLimit": "ライセンスで許可されているクラスターあたりの<strong>カスタムアナライザーの最大数</strong>に近づいています<strong>（{{used}}/{{limit}}）</strong>。<br/>不要なアナライザーを削除するか、<strong><a>ライセンスをアップグレード</a></strong>してください。",
+  "databaseHeading": "データベースのカスタムアナライザー",
+  "serverWideHeading": "サーバー全体のカスタムアナライザー",
+  "serverWideLinkTitle": "編集するにはサーバー全体の画面を開く",
+  "loadError": "カスタムアナライザーを読み込めませんでした",
+  "empty": "カスタムアナライザーが定義されていません",
+  "serverWideEmpty": "サーバー全体のカスタムアナライザーが定義されていません",
+  "item": {
+    "newNameFallback": "新しいアナライザー名",
+    "overridesServerWide": "サーバー全体のアナライザーを上書き",
+    "nameLabel": "名前",
+    "namePlaceholder": "アナライザー名を入力",
+    "loadFromFile": "ファイルから読み込む",
+    "saveButton": "変更を保存",
+    "discardButton": "破棄"
+  },
+  "featureAvailability": {
+    "limitPerDatabase": "データベースあたりの上限",
+    "limitPerCluster": "クラスターあたりの上限",
+    "serverWide": "サーバー全体のカスタムアナライザー"
+  },
+  "about": {
+    "analyzers": "<strong>アナライザー</strong>は、インデックスがインデックスフィールドをトークン（ターム）に分割するために使用します。<br/>アナライザーによって、フィールドのトークン化の方法が決まります。<br/>インデックスをクエリするとき、これらのタームが検索条件の定義とクエリ結果の絞り込みに使われます。",
+    "inThisView": "<strong>この画面</strong>では、RavenDB に付属する既存のアナライザーに加えて、独自のアナライザーを追加できます。",
+    "databaseScopeItem": "ここで追加したカスタムアナライザーは、このデータベースのインデックスでのみ使用できます。",
+    "serverWideScopeItem": "一覧に表示されるサーバー全体のカスタムアナライザーは、このデータベースでも使用できます。",
+    "provideCode": "エディターに <code>C#</code> のコードを入力するか、ファイルからアップロードしてください。",
+    "nameItem": "アナライザー名は、コード内のアナライザーのクラス名と同じにする必要があります。",
+    "inheritItem": "<code>Lucene.Net.Analysis.Analyzer</code> を継承してください",
+    "compilableItem": "コードはコンパイルできる必要があり、必要な <code>using</code> ステートメントをすべて含めてください。",
+    "docsLink": "ヘルプ - カスタムアナライザー"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "settings": {
+    "toggle": "Configuración",
+    "dynamicDistribution": "Distribución dinámica de la base de datos",
+    "noLicenseWarning": "Tu licencia actual no incluye la función de distribución dinámica de nodos.",
+    "encryptedWarning": "La distribución dinámica de la base de datos no está disponible cuando la base de datos está cifrada.",
+    "singleNodeWarning": "Solo hay un nodo en el grupo."
+  },
+  "addShard": "Agregar shard",
+  "addNode": "Agregar nodo",
+  "nodeGroup": {
+    "title": "Grupo de bases de datos"
+  },
+  "orchestrators": {
+    "title": "Orquestadores",
+    "deleteConfirmTitle": "¿Eliminar el orquestador del nodo <strong>{{nodeTag}}</strong>?",
+    "remove": "Quitar"
+  },
+  "shardGroup": {
+    "title": "Shard n.º {{shardNumber}}"
+  },
+  "reorder": {
+    "reorderNodes": "Reordenar nodos",
+    "save": "Guardar orden",
+    "shuffleOrder": "Reordenar los nodos al azar<br/>tras recuperarse de un fallo",
+    "maintainOrder": "Intentar mantener el orden de los nodos"
+  },
+  "node": {
+    "promoteConfirmTitle": "¿Promover el nodo {{nodeTag}} a Member?",
+    "promoteTitle": "Promover a Member",
+    "promote": "Promover",
+    "advanced": "Avanzado",
+    "debugShard": "Depurar este shard",
+    "deleteFromGroup": "Eliminar del grupo",
+    "softDelete": "Eliminación suave",
+    "softDeleteDescription": "Detiene la replicación y conserva los archivos de la base de datos en el nodo",
+    "hardDelete": "Eliminación definitiva",
+    "hardDeleteDescription": "Detiene la replicación y elimina los archivos de la base de datos del nodo",
+    "deleteLocked": "No se puede eliminar la base de datos del nodo por el modo de bloqueo establecido"
+  },
+  "deletionInProgress": {
+    "title": "Eliminación en curso",
+    "label": "Eliminando"
+  },
+  "deleteModal": {
+    "lastNodeTitle": "¿Eliminar la base de datos <strong>{{databaseName}}</strong>?",
+    "shardTitle_hard": "¿Eliminar definitivamente el shard <strong>n.º {{shardNumber}}</strong> del nodo <strong>{{nodeTag}}</strong>?",
+    "shardTitle_soft": "¿Eliminar de forma suave el shard <strong>n.º {{shardNumber}}</strong> del nodo <strong>{{nodeTag}}</strong>?",
+    "databaseTitle_hard": "¿Eliminar definitivamente la base de datos <strong>{{databaseName}}</strong> del nodo <strong>{{nodeTag}}</strong>?",
+    "databaseTitle_soft": "¿Eliminar de forma suave la base de datos <strong>{{databaseName}}</strong> del nodo <strong>{{nodeTag}}</strong>?",
+    "lastNodeDeletesDatabase": "El nodo <strong>{{nodeTag}}</strong> es el único del grupo, así que <strong>se elimina la base de datos {{databaseName}} del clúster.</strong>",
+    "lastNodeFilesDeleted": "Se eliminan los archivos de la base de datos del nodo {{nodeTag}}. Esta acción no se puede deshacer.",
+    "lastNodeFilesKept": "Los archivos de la base de datos permanecen en el nodo {{nodeTag}}.",
+    "leavesGroup": "El nodo <strong>{{nodeTag}}</strong> sale del grupo y deja de replicar.",
+    "filesDeleted": "Se eliminan sus archivos de la base de datos del nodo {{nodeTag}}.",
+    "filesKept": "Sus archivos de la base de datos permanecen en el nodo {{nodeTag}}.",
+    "tombstonesWarning": "Los demás nodos dejan de conservar los tombstones del nodo {{nodeTag}}. <strong>Si se reincorpora con estos archivos, los documentos eliminados mientras tanto permanecerán en él.</strong>",
+    "useHardDeleteInstead": "Usar eliminación definitiva",
+    "copyDataHint": "¿Necesitas una copia de los datos? Primero haz una <backup>copia de seguridad</backup> o <export>exporta</export> los datos.",
+    "typedConfirmLabel": "Escribe DELETE para confirmar",
+    "requireTypedConfirm": "Exigir confirmación escrita",
+    "deleteButton_hard": "Eliminar definitivamente",
+    "deleteButton_soft": "Eliminar de forma suave",
+    "loadSettingsError": "No se pudo cargar la configuración global de Studio"
+  },
+  "nodeSelect": {
+    "nodeTag": "Etiqueta del nodo",
+    "node": "Nodo {{nodeTag}}",
+    "selectClusterNode": "Selecciona un nodo del clúster"
+  },
+  "addNodeDialog": {
+    "title": "Agregar un nodo nuevo al grupo de bases de datos",
+    "mentorTooltip": "El nodo mentor se encarga de replicar los datos al nodo recién agregado",
+    "setPreferredMentor": "Establecer el nodo mentor preferido",
+    "preferredMentor": "Mentor preferido",
+    "selectPreferredMentor": "Selecciona el mentor preferido",
+    "encryptionConfiguration": "Configuración del cifrado"
+  },
+  "addOrchestratorDialog": {
+    "title": "Agregar un orquestador nuevo al grupo de bases de datos",
+    "addButton": "Agregar orquestador"
+  },
+  "addShardDialog": {
+    "imageAlt": "Shard",
+    "title": "Agregar un shard nuevo",
+    "replicationConfiguration": "Configuración de la replicación",
+    "replicationFactorTooltip": "Establece el número de nodos que contendrán la base de datos",
+    "replicationFactor": "Factor de replicación",
+    "replicationFactorPlaceholder": "Escribe el número de nodos",
+    "manualMode": "Establecer manualmente la distribución de los nodos",
+    "manualModeDescription": "Selecciona los nodos de replicación de la lista siguiente.",
+    "availableNodes": "Nodos disponibles",
+    "allClusterNodes": "Todos los nodos del clúster",
+    "addButton": "Agregar shard"
+  }
+}

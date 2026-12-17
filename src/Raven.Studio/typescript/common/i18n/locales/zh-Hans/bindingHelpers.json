@@ -1,0 +1,7 @@
+{
+    "aceEditor": {
+        "fullScreenHint": "按 Shift+F11 进入全屏模式",
+        "enterFullScreen": "按 Shift + F11 进入全屏模式",
+        "leaveFullScreen": "按 Shift + F11 或 Esc 退出全屏模式"
+    }
+}

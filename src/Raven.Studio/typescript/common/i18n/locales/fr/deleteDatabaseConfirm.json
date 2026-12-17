@@ -1,0 +1,37 @@
+{
+  "title_one": "Vous allez supprimer {{count}} base de données",
+  "title_many": "Vous allez supprimer {{count}} bases de données",
+  "title_other": "Vous allez supprimer {{count}} bases de données",
+  "encrypted": "Cette base de données est chiffrée",
+  "notEncrypted": "Cette base de données n'est pas chiffrée",
+  "selectOption": "Sélectionnez une option de suppression ci-dessous",
+  "appliesToAll": "L'option sélectionnée s'appliquera à toutes les bases de données supprimées",
+  "deletedFromAllNodes": "La base de données sera supprimée de tous les nœuds du cluster.",
+  "keepFiles": {
+    "title": "Supprimer et conserver les fichiers",
+    "filesUntouched": "Les fichiers physiques resteront intacts sur le disque.",
+    "exportAdvice": "Si nécessaire, exportez ces données avant de supprimer.",
+    "dataNotRecovered": "Les données de <i>configuration de la base de données, d'identités et de Compare Exchange</i> ne seront pas récupérées si la base de données est ajoutée de nouveau par la suite. {{exportAdvice}}",
+    "secretKeyDeleted_one": "<i>La clé secrète</i> sera supprimée pour la base de données chiffrée.<br/>{{exportKey}}<br/><code>./rvn offline-operation get-key &lt;path-to-database-dir&gt;</code>",
+    "secretKeyDeleted_many": "<i>Les clés secrètes</i> seront supprimées pour les bases de données chiffrées.<br/>{{exportKey}}<br/><code>./rvn offline-operation get-key &lt;path-to-database-dir&gt;</code>",
+    "secretKeyDeleted_other": "<i>Les clés secrètes</i> seront supprimées pour les bases de données chiffrées.<br/>{{exportKey}}<br/><code>./rvn offline-operation get-key &lt;path-to-database-dir&gt;</code>",
+    "exportKeyWithRvn": "Pour l'exporter, utilisez l'outil rvn :",
+    "exportButton": "Exporter les données",
+    "exportButtonTitle": "Accéder à la vue d'exportation de la base de données",
+    "keepFilesButton": "Supprimer et conserver les fichiers",
+    "keepFilesButtonTitle": "Supprimer la base de données et conserver ses fichiers physiques sur le disque"
+  },
+  "deleteAll": {
+    "title": "Supprimer toutes les données",
+    "filesDeleted": "Tous les fichiers sur le disque seront supprimés.",
+    "cannotBeUndone": "Cette action est irréversible.",
+    "button": "Supprimer toutes les données",
+    "buttonTitle": "Supprimer tous les fichiers sur le disque"
+  },
+  "manageGroup": {
+    "singleNodeHint": "Pour supprimer la base de données d'un seul nœud (ou de plusieurs nœuds), accédez à",
+    "link": "Gérer le groupe de bases de données",
+    "linkTitle": "Accéder à la vue de gestion du groupe de bases de données"
+  },
+  "cancelTitle": "Annuler l'opération de suppression"
+}

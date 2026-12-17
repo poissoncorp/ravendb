@@ -1,0 +1,27 @@
+{
+ "documents": {
+  "title": "ドキュメント",
+  "showDocuments": "ドキュメントを表示",
+  "id": "ID",
+  "putDocument": "ドキュメントを格納"
+ },
+ "counters": {
+  "title": "カウンター",
+  "name": "名前",
+  "valueBefore": "変更前の値",
+  "noValueBefore": "<None>",
+  "valueAfter": "変更後の値",
+  "created": "<カウンターを作成しました>"
+ },
+ "timeSeries": {
+  "title": "時系列",
+  "showValues": "値を表示",
+  "name": "名前",
+  "entryTag": "エントリのタグ",
+  "noTag": "<None>",
+  "timestamp": "タイムスタンプ",
+  "valuesAppended": "追加された値",
+  "created": "<時系列を作成しました>"
+ },
+ "empty": "データがありません"
+}

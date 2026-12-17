@@ -1,0 +1,20 @@
+{
+    "title": "Admin-JS-Konsole",
+    "warning": {
+        "title": "Warnung",
+        "message": "Verwenden Sie die Konsole nur, wenn Sie genau wissen, was Sie tun. Ein Skript in der Admin-Konsole kann Ihren Server zum Absturz bringen, Datenverlust verursachen oder anderen nicht umkehrbaren Schaden anrichten."
+    },
+    "scriptTarget": "Skriptziel",
+    "targets": {
+        "server": "Server",
+        "orchestrator": "{{name}} (Orchestrator)"
+    },
+    "accessibleVariable": "Im Skript über die Variable <code>{{variable}}</code> verfügbar",
+    "script": "Skript",
+    "scriptResult": "Skriptergebnis",
+    "about": {
+        "intro": "Die <strong>Admin-JS-Konsole</strong> ist eine Spezialfunktion, die vor allem zur Behebung von Serverfehlern gedacht ist. Sie bietet eine direkte Schnittstelle zum zugrunde liegenden System und ermöglicht es, Skripte für komplexe Serveroperationen auszuführen.",
+        "usage": "Sie ist überwiegend für die erweiterte Fehlersuche und Fehlerbehebung durch Systemadministratoren oder den RavenDB-Support gedacht.",
+        "docsLink": "Dokumentation - Admin-JS-Konsole"
+    }
+}

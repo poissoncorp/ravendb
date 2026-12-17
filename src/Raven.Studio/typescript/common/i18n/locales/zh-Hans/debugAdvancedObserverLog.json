@@ -1,0 +1,25 @@
+{
+  "filterPlaceholder": "筛选",
+  "term": "任期：{{term}}",
+  "export": "导出",
+  "suspendTitle": "集群观察者将不再做出任何决策",
+  "suspend": "暂停集群观察者",
+  "resume": "恢复集群观察者",
+  "columns": {
+    "date": "日期",
+    "database": "数据库",
+    "message": "消息"
+  },
+  "termChanged": "任期已更改，结果处于陈旧状态。",
+  "termChangedRefresh": "刷新",
+  "leaderOnly": "集群观察者日志条目仅在 <strong>Leader</strong> 节点上可用。",
+  "noEntries": "未找到条目。",
+  "confirm": {
+    "title": "确定吗？",
+    "no": "否",
+    "suspend": "确定要暂停集群观察者吗？",
+    "suspendButton": "是，暂停",
+    "resume": "确定要恢复集群观察者吗？",
+    "resumeButton": "是，恢复"
+  }
+}

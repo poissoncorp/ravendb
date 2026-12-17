@@ -1,0 +1,148 @@
+{
+    "heading_new": "Replication Hub の新規作成",
+    "heading_edit": "Replication Hub の編集",
+    "cancelTitle": "継続タスクの一覧に戻る",
+    "exportConfigurationTitle": "この Hub の構成を、Sink タスクで使用できるようにエクスポートします",
+    "exportConfiguration": "構成をエクスポート",
+    "licenseRestricted": "現在のライセンスではこの機能を利用できません。<br /><a href='{{upgradeUrl}}' target='_blank'>プランをアップグレード</a>してください。",
+    "saveTitle": "Hub レプリケーションタスクの設定を保存します",
+    "task": {
+        "connectionInfo": "Hub への接続は常に Replication Sink から開始されます",
+        "nameLabel": "タスク名",
+        "namePlaceholder": "Replication Hub タスクのわかりやすい名前を入力してください",
+        "stateLabel": "タスクの状態",
+        "stateEnabled": "有効",
+        "stateDisabled": "無効",
+        "delayTimeTitle": "タスクの遅延時間を設定します",
+        "delayTimeToggle": "レプリケーションの遅延時間を設定する",
+        "delayTimeLabel": "遅延時間",
+        "responsibleNodeShardedTitle": "シャーディングされたデータベースではサポートされていません",
+        "responsibleNodeTitle": "オンにするとタスクの担当ノードを設定します",
+        "responsibleNodeToggle": "担当ノードを設定する",
+        "allowHubToSink": "Hub から Sink へのレプリケーションを許可する",
+        "allowSinkToHubTitle": "Sink から Hub へのモードを使用するには、サーバーが保護されている必要があります",
+        "allowSinkToHub": "Sink から Hub へのレプリケーションを許可する",
+        "preventDeletionsTitle": "Sink での削除操作を Hub にレプリケーションするかどうかを制御します",
+        "preventDeletions": "Hub での削除を防止する",
+        "allowFiltering": "レプリケーションのフィルターを許可する",
+        "filteringInfo": {
+            "toggle": "オンにすると、この Replication Hub タスクでフィルターを定義できます。",
+            "editLater": "レプリケーションのフィルターは、この構成を保存した後、タスクを編集するときに定義できます。",
+            "note": "注: このパラメーターは、この構成を保存した後は変更できません。"
+        }
+    },
+    "accessList": {
+        "heading": "レプリケーションアクセス",
+        "headingFiltered": "フィルター付きレプリケーションアクセス",
+        "filterTitle": "名前またはサムプリントでレプリケーションアクセスの項目を絞り込みます",
+        "filterPlaceholder": "項目を絞り込み（合計: {{total}}）",
+        "viewDetails": "詳細を表示",
+        "addAccess": "アクセスを追加",
+        "empty": "レプリケーションアクセスはまだ定義されていません。",
+        "saveTaskFirst": "レプリケーションアクセスを追加する前に、上の Hub の定義を保存してください。",
+        "nameLabel": "名前:",
+        "expirationLabel": "有効期限:",
+        "filteringLabel": "レプリケーションのフィルター",
+        "hubToSinkFilteringLabel": "Hub から Sink へのフィルター",
+        "sinkToHubFilteringLabel": "Sink から Hub へのフィルター",
+        "loadMore": "さらに項目を読み込む",
+        "editTitle": "このレプリケーションアクセスを編集します",
+        "edit": "編集",
+        "deleteTitle": "このレプリケーションアクセスを削除します"
+    },
+    "access": {
+        "headingNew": "レプリケーションアクセスの新規作成",
+        "headingEdit": "レプリケーションアクセスの編集",
+        "nameLabel": "アクセス名",
+        "namePlaceholder": "レプリケーションアクセスの名前を入力",
+        "cancelTitle": "このレプリケーションアクセスの編集をキャンセルします",
+        "cloneTitle": "このレプリケーションアクセスを複製します",
+        "clone": "複製",
+        "saveTitle": "このレプリケーションアクセスを保存します"
+    },
+    "certificate": {
+        "label": "証明書",
+        "thumbprintTitle": "証明書のサムプリント",
+        "validFrom": "有効開始日",
+        "expiration": "有効期限",
+        "removeTitle": "この証明書を削除します",
+        "upload": "既存の証明書をアップロード",
+        "uploadInfo": "独自の証明書（<strong>公開キー</strong>）をアップロードします",
+        "generate": "新しい証明書を生成",
+        "generateInfo": "RavenDB が証明書（<strong>公開キーと秘密キー</strong>）を生成します",
+        "uploadFailed": "証明書をアップロードできませんでした",
+        "multipleTitle": "複数の証明書",
+        "multipleMessage": "アップロードした .pfx ファイルに複数の証明書が含まれています。<br>証明書を 1 つずつ取り出し、レプリケーションアクセスの項目ごとに 1 つの証明書をアップロードしてください。<br><br>例: Sink タスクが、それぞれ異なる証明書を持つ複数の RavenDB ノードにまたがる場合は、Hub タスクに、証明書ごとに 1 つずつ、複数のレプリケーションアクセスの項目を定義する必要があります。",
+        "multipleOk": "OK"
+    },
+    "paths": {
+        "heading": "ID パスでレプリケーションするドキュメントを絞り込む",
+        "hubToSinkLabel": "Hub から Sink へ",
+        "hubToSinkInfo": {
+            "allowed": "これらの ID パスは、<strong>Hub から送信を許可するドキュメント</strong>を定義します。",
+            "restrict": "この Hub からデータを受信する Sink タスクを定義するときに、この一覧をさらに絞り込むことができます。"
+        },
+        "placeholder": "ドキュメント ID のパスを入力します。配下のすべてのパスには <path>/* を使用します。",
+        "addPath": "パスを追加",
+        "removeTitle": "プレフィックスのパスを削除",
+        "useForBothDirections": "上のパス（<i>Hub から Sink へ</i>）を両方向に使用する",
+        "sinkToHubLabel": "Sink から Hub へ",
+        "sinkToHubInfo": {
+            "allowed": "これらの ID パスは、<strong>この Hub への送信を許可するドキュメント</strong>を定義します。",
+            "restrict": "この Hub にデータを送信する Sink タスクを定義するときに、この一覧をさらに絞り込むことができます。"
+        },
+        "allChildPathsInfo": "あるパスの配下のすべてのドキュメントを送信するには、<code>&lt;path&gt;/*</code> または <code>&lt;path&gt;-*</code> を使用します",
+        "sameAsHubToSink": "<i>Hub から Sink へ</i>と同じ"
+    },
+    "sinkInfo": {
+        "heading": "Sink 向けの情報",
+        "exportDisabledReason": "エクスポートする前に、必要な構成データを入力してください。",
+        "exportTitle": "このアクセス構成を .json ファイルにエクスポートします",
+        "exportAccessConfiguration": "アクセス構成をエクスポート",
+        "downloadExistingCertificateReason": "ダウンロードできるのは、RavenDB が生成した証明書のみです。",
+        "downloadNoCertificateReason": "ダウンロードする前に、証明書を追加してください。",
+        "downloadTitle": "生成した証明書を .pfx ファイル（公開キーと秘密キー）としてダウンロードします",
+        "downloadCertificate": "生成した証明書をダウンロード"
+    },
+    "unsavedChanges": {
+        "title": "未保存の変更",
+        "message": "未保存の変更があります。どうしますか？",
+        "continue": "続行"
+    },
+    "deleteAccess": {
+        "title": "削除しますか？",
+        "message": "レプリケーションアクセス <strong>{{name}}</strong> を削除します。"
+    },
+    "generateCertificateDialog": {
+        "title": "新しいレプリケーション証明書の生成（公開キーと秘密キー）",
+        "description": "このオプションでは、Hub タスクと Sink タスクの通信用に新しい証明書を生成します。<br/>Hub タスクが保持するのは<strong>公開キー</strong>のみです。<br/><strong>秘密キー</strong>は Sink タスクにのみ保持されます。",
+        "saveKeyWarning": "証明書の生成後、次のいずれかの方法で、Sink タスクの定義用に秘密キーを保存してください。",
+        "exportDescription": "証明書を含むレプリケーションアクセスの構成すべてが、JSON ファイルとしてダウンロードされます。",
+        "downloadDescription": "証明書のみが PFX ファイルとしてダウンロードされます。",
+        "keepSafe": "これらのファイルは安全な場所に保管してください。秘密キーは Hub タスクには保存されません。",
+        "validityPrompt": "生成する証明書の有効期間を指定してください。",
+        "validityLabel": "有効期間",
+        "validityPlaceholder": "月数を入力",
+        "months": "か月"
+    },
+    "about": {
+        "definition": "<strong>Replication Hub</strong> を定義すると、他のクラスターの RavenDB データベースに定義された複数の Replication Sink タスクとの間で、ドキュメントをレプリケーションできます。",
+        "servesManySinks": "1 つの Replication Hub で多数の Sink に対応できます。",
+        "initiatedBySink": "Hub への接続は常に Sink から開始されます。",
+        "replicatedData": "レプリケーションされるのは、ドキュメントとその関連データ（添付ファイル、リビジョン、カウンター、時系列）のみです。",
+        "secureServer": "保護されたサーバーで実行している場合:",
+        "replicationAccess": "<strong>レプリケーションアクセス</strong>:<br/>Hub タスクには、証明書と関連付けた複数のレプリケーションアクセスの定義を設定できます。Sink タスクはこの証明書を使用して認証し、Replication Hub への接続を確立します。",
+        "filteredReplication": "<strong>フィルター付きレプリケーション</strong>:<br/>各アクセスの定義で、ID パスによってレプリケーションするドキュメントを絞り込めます。",
+        "sinkToHub": "<strong>Sink から Hub へのレプリケーション</strong>は、保護されたサーバーでのみ利用できます。",
+        "taskDefinition": "タスクの定義に含まれるもの:",
+        "direction": "レプリケーションの方向の設定。",
+        "accessDefinitions": "レプリケーションアクセスの定義。",
+        "deletions": "Sink での削除を Hub で実行するかどうかの制御。",
+        "delay": "データのレプリケーションの遅延時間（省略可）。",
+        "responsibleNode": "このタスクを処理する担当ノードを設定できます。",
+        "docsLink": "ヘルプ - Replication Hub"
+    },
+    "featureAvailability": {
+        "replicationHub": "Replication Hub"
+    }
+}

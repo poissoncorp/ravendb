@@ -1,0 +1,9 @@
+{
+  "title": "Warnungen für {{name}}",
+  "intro": "Die folgenden erkannten Warnungen können sich auf die Daten von {{name}} auswirken:",
+  "locationIn": "Position in {{source}}",
+  "description": "Beschreibung",
+  "goToWarningTitle": "Zur Warnung im Editor für {{source}} wechseln",
+  "location": "Zeile: {{line}}, Spalte: {{column}}",
+  "saveAnyway": "Trotzdem speichern"
+}

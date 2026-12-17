@@ -1,0 +1,369 @@
+{
+    "about": {
+        "intro": "Puedes configurar una <strong>tarea de IA generativa</strong> para analizar y enriquecer tus documentos con <strong>LLM</strong>.<br/>La tarea puede actualizar automáticamente documentos existentes o crear otros nuevos a partir del contenido generado por la IA.",
+        "configurationIncludes": "La configuración de la tarea incluye:",
+        "aiServiceAndModel": "<strong>Servicio de IA y modelo:</strong><br/>Elige una <a>cadena de conexión</a> que defina el proveedor de IA y el modelo al que conectarse.",
+        "defineModelInput": "Define la ENTRADA DEL MODELO:",
+        "contextObjects": "<strong>Objetos de contexto</strong><br/>Proporciona un script que cree objetos de contexto a partir de cada documento de la colección de origen. Serán los objetos de entrada del modelo.",
+        "prompt": "<strong>Prompt</strong><br/>Define la instrucción que se envía al modelo.<br/>Se aplicará a cada objeto de contexto.",
+        "jsonSchema": "<strong>Esquema JSON</strong><br/>Especifica el formato esperado de los objetos de salida que debe generar el modelo.<br/>Se devolverá un objeto de salida por cada objeto de contexto de entrada.",
+        "handleModelOutput": "<strong>Gestiona la SALIDA DEL MODELO:</strong><br/>Proporciona un “script de actualización” que procese cada objeto de salida devuelto por el modelo.<br/>Puedes modificar documentos existentes o crear otros nuevos a partir de los resultados generados, según lo necesites.",
+        "testing": "<strong>Pruebas:</strong><br/>Puedes probar la definición de la tarea en cualquier etapa con cualquier documento de origen.<br/>Usa Playground para proporcionar objetos de contexto o una salida del modelo personalizados<br/>y ver una vista previa del flujo completo antes de guardar la tarea.",
+        "ongoingProcessing": "<strong>Procesamiento continuo:</strong><br/>Una vez activa la tarea, cualquier modificación de un documento de la colección seleccionada<br/>hará que la tarea obtenga contenido del modelo y aplique el script de actualización.",
+        "overviewDocsLink": "Documentación - Resumen de la tarea de IA generativa",
+        "createTaskDocsLink": "Documentación - Crear una tarea de IA generativa"
+    },
+    "featureAvailability": {
+        "genAi": "IA generativa"
+    },
+    "steps": {
+        "progress_one": "{{count}}/{{total}} pasos completados",
+        "progress_many": "{{count}}/{{total}} pasos completados",
+        "progress_other": "{{count}}/{{total}} pasos completados",
+        "basic": "Configurar los ajustes básicos",
+        "context": "Generar objetos de contexto",
+        "modelInput": "Definir el prompt y el esquema JSON",
+        "updateScript": "Proporcionar el script de actualización",
+        "summary": "Revisar la configuración de la tarea"
+    },
+    "footer": {
+        "cancelTitle": "Cancelar la configuración y volver a la lista de tareas.",
+        "back": "Atrás",
+        "next": "Siguiente"
+    },
+    "basic": {
+        "title": "Configurar los ajustes básicos de la tarea de IA generativa",
+        "intro": "Configura una tarea de IA generativa para analizar y enriquecer tus documentos con un LLM.<br/>La cadena de conexión definida en este paso se usará para conectarse al modelo seleccionado.",
+        "taskName": "Nombre de la tarea",
+        "taskNamePlaceholder": "Mi tarea",
+        "identifier": "Identificador",
+        "identifierInfo": "Un identificador único de la tarea.<br/>Se usa en los metadatos del documento de origen para guardar un array de hashes únicos que representan cada solicitud al modelo.<br/><br/>Si no se especifica, se genera automáticamente a partir del nombre de la tarea.",
+        "regenerateIdentifierTitle": "Haz clic para generar el identificador a partir del nombre de la tarea",
+        "regenerateIdentifier": "Regenerar",
+        "taskState": "Estado de la tarea",
+        "stateEnabled": "Habilitada",
+        "stateDisabled": "Deshabilitada",
+        "encryptedDatabase": "La base de datos <strong>{{databaseName}}</strong> está cifrada",
+        "allowNonEncryptedChannel": "Permitir la tarea en un canal de comunicación sin cifrar",
+        "maxConcurrency": "Concurrencia máxima",
+        "maxConcurrencyInfo": "El número máximo de solicitudes simultáneas que se envían al modelo (predeterminado: {{defaultMaxConcurrency}}).<br/>Cada solicitud incluye: un objeto de contexto, el prompt y el esquema JSON.",
+        "useStartingPoint": "Usar un punto de partida definido",
+        "sendDocumentsFrom": "Enviar documentos desde",
+        "startingPointBeginningOfTime": "El principio",
+        "startingPointLatestDocument": "El último documento",
+        "changeVectorPlaceholder": "Escribe el Change Vector desde el que empezar a enviar documentos",
+        "nextBatchStartingPoint": "Punto de partida del siguiente lote <small>(solo lectura)</small>",
+        "testConnectionInfo": "Prueba la conexión con la cadena de conexión especificada.",
+        "selectConnectionToTest": "Selecciona una cadena de conexión para probar.",
+        "testConnection": "Probar conexión"
+    },
+    "context": {
+        "title": "Generar objetos de contexto",
+        "intro": "Los objetos de contexto generados en este paso se usarán como entrada del modelo.<br/>Cada objeto de contexto se enviará en una solicitud independiente, junto con el prompt y el esquema JSON definidos en el paso siguiente.<br/>Usa Playground para probar el script de generación de contexto con un documento de ejemplo.",
+        "sourceCollection": "Colección de origen",
+        "sourceCollectionInfo": "Selecciona la colección que se usará como origen de los documentos de la tarea.",
+        "script": "Script de generación de contexto",
+        "scriptInfo": "Usa <code>ai.genContext</code> en este script para generar un <strong>objeto de contexto</strong> a partir del documento de origen.<br/>Cada objeto de contexto se pasará como una entrada independiente al modelo.",
+        "testDisabledNoDocument": "Para probar el script de generación de contexto, selecciona o proporciona un documento de ejemplo en Playground.",
+        "testInfo": "Haz clic para probar el script de generación de contexto con el documento de ejemplo.<br/>Los objetos de contexto resultantes se mostrarán en el panel de resultados.",
+        "test": "Probar contexto",
+        "testFailed": "No se pudieron crear los objetos de contexto"
+    },
+    "model": {
+        "title": "Definir el prompt y el esquema JSON",
+        "intro": "El prompt y el esquema definidos en este paso se usarán como entrada del modelo para cada objeto de contexto generado en el paso anterior.<br/>Usa Playground para probar la salida del modelo con esta entrada.",
+        "prompt": "Prompt",
+        "promptInfo": "Define la instrucción que se enviará al modelo.<br/>Se aplicará a cada objeto de contexto generado en el paso anterior.",
+        "aiAssistSuccess": "La IA refinó tu prompt a partir de lo que escribiste y de la información de los pasos anteriores.",
+        "queryToolsTitle": "Definir herramientas de consulta",
+        "queryToolsInfo": "Define las consultas que el LLM puede usar para obtener datos de la base de datos.<br/><br/>Estas consultas las ejecuta en segundo plano un agente. El LLM no accede directamente a la base de datos.",
+        "queryTools": "Herramientas de consulta",
+        "addQueryTool": "Agregar herramienta de consulta",
+        "enableTracing": "Habilitar documentos de conversación",
+        "enableTracingInfo": "Actívalo para guardar la interacción interna entre la tarea de IA generativa, el LLM y el agente que se ejecuta en segundo plano (incluidas las consultas y sus respuestas) como un documento de conversación en la colección <code>@conversations</code>.<br/><br/>El ID del documento tendrá como prefijo el ID de la tarea de IA generativa.",
+        "setTracingExpiration": "Establecer la expiración de los documentos de conversación",
+        "setTracingExpirationInfo": "Actívalo para establecer cuánto tiempo se conservan los documentos de conversación.",
+        "testDisabledNoContexts": "Para probar la salida del modelo, genera objetos de contexto en el paso anterior o escribe objetos personalizados aquí con el modo de edición.",
+        "testInfo": "Haz clic para probar la salida del modelo con la entrada combinada: objetos de contexto, prompt y esquema.<br/>Los objetos de salida resultantes se mostrarán en el panel de resultados.",
+        "test": "Probar modelo"
+    },
+    "queryTool": {
+        "title": "Configurar herramienta de consulta",
+        "toolName": "Nombre de la herramienta",
+        "toolNamePlaceholder": "p. ej., GetOrdersByCountryAndCompany",
+        "description": "Descripción",
+        "descriptionPlaceholder": "En esta descripción, explica al LLM cuándo debe ejecutar esta consulta.\nEjemplo 1: Usa esta consulta para obtener de la base de datos los documentos Order filtrados por país de destino y empresa.\nEjemplo 2: Usa esta consulta para hacer una búsqueda semántica de productos similares a los del pedido del cliente.",
+        "query": "Consulta",
+        "queryInfo": "Define una consulta que el LLM pueda usar para obtener datos de la base de datos.<br/><br/>Puedes filtrar la consulta con parámetros expuestos como propiedades de los objetos de contexto definidos en el paso anterior. Si tu consulta usa un parámetro que no está definido en el objeto de contexto, debes declararlo manualmente en el “Objeto de parámetros de ejemplo” de abajo.",
+        "testQueryTitle": "Haz clic para probar esta consulta en la vista de consultas de Studio",
+        "testQuery": "Probar consulta",
+        "queryPlaceholder": "// Escribe la consulta que se ejecutará en la base de datos. \n// Puedes consultar un índice estático existente o hacer una consulta dinámica. Por ejemplo:\n// Ejemplo 1: from \"Orders\" where ShipTo.Country == $country\" and Company == $company\"\n// Ejemplo 2: from \"Products\" where vector.search(embedding.text(Name), $searchTerm, $similarityLevel)\n\n// Si usas un parámetro (p. ej., $country) que está definido como propiedad en el objeto de contexto (del paso anterior),\n// su valor se tomará del contexto generado.\n// Si no, debes definir el parámetro manualmente en la sección “Objeto de parámetros de ejemplo” de abajo.",
+        "sampleObjectLabel": "Objeto de parámetros de ejemplo",
+        "sampleObjectInfo": "Proporciona un objeto JSON que defina los parámetros que el LLM debe suministrar cuando pide al agente que ejecute esta herramienta de consulta.<br/><br/>Este objeto no se envía directamente al modelo: RavenDB lo usa para generar un esquema JSON, que sí se envía al modelo.",
+        "sampleObjectPlaceholder": "{\n    // \"ParamName\": \"Instrucción para el LLM\",\n    // ... \n    // \"ParamName\" es el nombre de un parámetro de la consulta para el que el LLM debe proporcionar un valor.\n    // El valor (\"Instrucción para el LLM\") es una instrucción en lenguaje natural que indica al LLM qué valor debe suministrar en este campo.\n}\nAbre el icono (?) para ver un ejemplo.",
+        "parametersSchemaLabel": "Esquema JSON de los parámetros",
+        "advancedSettings": "Configuración avanzada",
+        "allowModelQueries": "Permitir consultas del modelo",
+        "allowModelQueriesInfo": "Con Verdadero, el modelo puede ejecutar esta consulta a demanda, según su propio criterio.<br/><br/>Con Falso, el modelo no puede llamar a esta consulta (salvo que se ejecute como parte del contexto inicial).<br/><br/>Con Predeterminado, se aplica el valor predeterminado del servidor.",
+        "selectTrueOrFalse": "Selecciona Verdadero o Falso",
+        "defaultPlaceholder": "Predeterminado",
+        "trueOption": "Verdadero",
+        "falseOption": "Falso",
+        "override": "Reemplazar",
+        "addToInitialContext": "Agregar al contexto inicial",
+        "addToInitialContextInfo": "Con Verdadero, la consulta se ejecutará al construir el contexto inicial y sus resultados se proporcionarán al modelo.<br/><br/>Con Falso, la consulta no se ejecutará para el contexto inicial.<br/><br/>Con Predeterminado, se aplica el valor predeterminado del servidor."
+    },
+    "update": {
+        "title": "Proporcionar el script de actualización",
+        "intro": "El “script de actualización” proporcionado en este paso se usará para modificar tus documentos de origen según el contenido de los objetos de salida del modelo.<br/>Usa Playground para probar el efecto del script en un documento de origen de ejemplo.",
+        "updateScript": "Script de actualización",
+        "updateScriptInfo": "Proporciona un script que actualice tus documentos de origen con la respuesta del modelo.<br/>En el script puedes usar <code>$input</code> (el objeto de contexto) y <code>$output</code> (el objeto de respuesta del modelo).",
+        "testDisabledNoDocument": "Para probar el script de actualización, selecciona o proporciona un documento de ejemplo en Playground.",
+        "testDisabledNoContexts": "Para probar el script de actualización, genera objetos de contexto en el paso “Generar objetos de contexto” o escribe objetos personalizados con el modo de edición.",
+        "testDisabledNoModelOutputs": "Para probar el script de actualización, genera objetos de salida del modelo en el paso anterior o escribe objetos personalizados aquí con el modo de edición.",
+        "testDisabledCountMismatch": "Para probar el script de actualización, el número de objetos de contexto y de objetos de salida del modelo debe ser el mismo.",
+        "testInfo": "Haz clic para probar el script de actualización.<br/>El documento de origen de ejemplo actualizado se mostrará en el panel de resultados.",
+        "test": "Probar script de actualización"
+    },
+    "playground": {
+        "title": "Playground",
+        "titleInfo": "Usa Playground para seleccionar o escribir contenido de ejemplo con el que probar el resultado de este paso de la configuración.",
+        "expand": "Expandir",
+        "collapse": "Contraer",
+        "documentTab": "Documento",
+        "documentTabInactiveInfo": "El documento seleccionado no influye en las pruebas de este paso.<br/><br/>La prueba usa los objetos de contexto (generados en el paso anterior de Playground o personalizados aquí), junto con el prompt y el esquema JSON.",
+        "contextTab": "Entrada de contexto",
+        "modelOutputTab": "Salida del modelo",
+        "modelOutputTabInactiveInfo": "Esta configuración no aporta contexto adicional al paso activo.",
+        "editMode": "Modo de edición",
+        "editModeInfo": "En el “modo de edición” puedes modificar a tu gusto el contenido de Playground.<br/>Ten en cuenta que los cambios hechos en este modo NO se guardarán en el elemento original.",
+        "editModeConfirm": {
+            "title": "¿Entrar en el modo de edición de Playground?",
+            "message": "En el modo de edición de Playground puedes modificar a tu gusto el contenido seleccionado.<br/>Ten en cuenta que los cambios hechos en este modo NO se guardarán en el elemento original.",
+            "confirm": "Sí, entrar en el modo de edición"
+        },
+        "documentInfo": "En esta área de Playground puedes seleccionar un documento para probar el resultado del script de generación de contexto y ver los objetos de contexto resultantes.<br/>Elige un documento existente o escribe uno nuevo manualmente (modo de edición).",
+        "selectDocument": "Selecciona un documento de la colección de origen",
+        "selectDocumentPlaceholder": "p. ej., Posts/01",
+        "enterDocumentManually": "O escribe un documento manualmente",
+        "selectedDocument": "Documento seleccionado: <strong>{{documentId}}</strong>",
+        "resetSelection": "Restablecer selección",
+        "contextInfo": "Esta área de Playground muestra los objetos de contexto generados en el paso anterior.<br/>También puedes escribir objetos de contexto personalizados manualmente con el modo de edición.<br/>Después puedes probar la respuesta del modelo con la entrada combinada: los objetos de contexto, y el prompt y el esquema definidos en este paso.",
+        "forceReprocess": "Forzar el reprocesamiento",
+        "forceReprocessInfo": "Si está habilitado, al hacer clic en “Probar modelo” se enviará una solicitud de prueba al modelo aunque no hayan cambiado el documento de ejemplo y los objetos de contexto (de Playground), ni el prompt y el esquema JSON (de la definición de la tarea).",
+        "addContextObject": "Agregar objeto de contexto",
+        "modelOutputInfo": "Esta área de Playground muestra los objetos de salida del modelo generados en el paso anterior.<br/>También puedes escribir objetos de salida personalizados manualmente con el modo de edición.<br/>Después puedes probar cómo afectaría el “script de actualización” al documento seleccionado en el primer paso de Playground.",
+        "addOutputObject": "Agregar objeto de salida"
+    },
+    "testResults": {
+        "contextTitle": "Resultados de la prueba de contexto",
+        "rerun": "Repetir la prueba",
+        "close": "Cerrar",
+        "noResults": "Sin resultados",
+        "modelTitle": "Resultados de la prueba del modelo",
+        "tokensUsed": "Tokens usados: {{tokens}}",
+        "updateScriptTitle": "Resultados de la prueba del script de actualización",
+        "testResult": "Resultado de la prueba",
+        "splitView": "Vista dividida",
+        "originalDocument": "Documento original",
+        "modifiedDocument": "Documento modificado"
+    },
+    "objectList": {
+        "empty": "Lista vacía",
+        "contextObjectId": "ID del objeto de contexto",
+        "modelOutputObjectId": "ID del objeto de salida del modelo",
+        "modelOutputCached": "La salida del modelo está en caché. Puedes <button>habilitar “Forzar el reprocesamiento”</button> y volver a probar para ver los resultados."
+    },
+    "reasoning": {
+        "title": "Razonamiento",
+        "role_system": "Rol: system",
+        "role_user": "Rol: user",
+        "role_assistant": "Rol: assistant",
+        "toolCall": "Llamada a herramienta: {{name}}",
+        "parametersFilledByLlm": "Parámetros completados por el LLM",
+        "results_one": "Resultados: {{count}}",
+        "results_many": "Resultados: {{count}}",
+        "results_other": "Resultados: {{count}}"
+    },
+    "attachments": {
+        "title": "Archivos adjuntos",
+        "seeAttachments_one": "Ver archivos adjuntos ({{formattedCount}})",
+        "seeAttachments_many": "Ver archivos adjuntos ({{formattedCount}})",
+        "seeAttachments_other": "Ver archivos adjuntos ({{formattedCount}})",
+        "someNotFound": "No se encontraron algunos archivos adjuntos.",
+        "columns": {
+            "name": "Nombre",
+            "source": "Origen",
+            "type": "Tipo",
+            "data": "Datos"
+        }
+    },
+    "summary": {
+        "title": "Revisar la configuración de la tarea",
+        "intro": "Este paso resume la configuración de tu tarea.<br/>Revisa todos los ajustes antes de guardarla.",
+        "edit": "Editar",
+        "basicSettings": "Ajustes básicos",
+        "taskName": "Nombre de la tarea",
+        "taskState": "Estado de la tarea",
+        "responsibleNode": "Nodo responsable",
+        "connectionString": "Cadena de conexión",
+        "maxConcurrency": "Concurrencia máxima",
+        "contextInput": "Entrada de contexto",
+        "sourceCollection": "Colección de origen",
+        "contextGenerationScript": "Script de generación de contexto",
+        "promptAndSchema": "Prompt y esquema",
+        "prompt": "Prompt",
+        "sampleObject": "Objeto de ejemplo",
+        "jsonSchema": "Esquema JSON",
+        "queryTools": "Herramientas de consulta",
+        "conversationDocuments": "Documentos de conversación",
+        "enabled": "Habilitados",
+        "disabled": "Deshabilitados",
+        "conversationDocumentsExpiration": "Expiración de los documentos de conversación",
+        "documentUpdate": "Actualización de documentos",
+        "updateScript": "Script de actualización",
+        "reprocessAll": "Reprocesar todos los documentos",
+        "reprocessAllInfo": "Si está habilitado, la tarea intentará reprocesar todos los documentos de la colección de origen.<br/><br/>Nota: los documentos no se reprocesarán si el hash de sus metadatos coincide exactamente con el hash generado a partir de la configuración actual de la tarea.",
+        "back": "Atrás",
+        "show": "Mostrar",
+        "collapse": "Contraer"
+    },
+    "samples": {
+        "samplePromptTab": "Prompt de ejemplo",
+        "sampleObjectTab": "Objeto de ejemplo",
+        "sampleSchemaTab": "Esquema de ejemplo",
+        "contextScript": {
+            "generateTitle": "Generar objetos de contexto",
+            "generateDescription": "Recorre el documento de origen y emite un objeto de contexto por cada elemento.",
+            "attachmentsTitle": "Con archivos adjuntos",
+            "attachmentsDescription": "Adjunta los archivos adjuntos del documento (imágenes, archivos de texto) a los objetos de contexto generados."
+        },
+        "prompt": {
+            "spamDetectionTitle": "Prompt de detección de spam"
+        },
+        "sampleObject": {
+            "responseTitle": "Objeto de respuesta de ejemplo",
+            "responseDescription": "La forma del objeto que debe devolver el modelo."
+        },
+        "updateScript": {
+            "updateSourceTitle": "Actualizar el documento de origen",
+            "updateSourceDescription": "Reaccionar a la salida del modelo: quitar los comentarios de spam y archivarlos en otra colección."
+        },
+        "jsonSchema": {
+            "title": "Esquema JSON de ejemplo",
+            "description": "El esquema que se enviará al modelo y que describe el objeto de respuesta esperado."
+        },
+        "queryParameters": {
+            "queryTitle": "Parámetros de la consulta",
+            "queryDescription": "Indica al LLM qué valor debe suministrar para cada parámetro de la consulta.",
+            "vectorSearchTitle": "Parámetros de búsqueda vectorial",
+            "vectorSearchDescription": "Parámetros de una consulta de búsqueda semántica.",
+            "noParametersTitle": "Sin parámetros",
+            "noParametersDescription": "Usa un objeto vacío cuando la consulta no tiene parámetros."
+        },
+        "queryParametersSchema": {
+            "title": "Esquema JSON de los parámetros",
+            "description": "El esquema generado a partir del objeto de parámetros de ejemplo."
+        }
+    },
+    "methods": {
+        "contextObjects": {
+            "category": "Objetos de contexto",
+            "genContext": "Emite un objeto de contexto, construido a partir del objeto <code>ctx</code> que pases. Cada objeto de contexto se envía al modelo en una solicitud independiente, así que llama a este método una vez por cada elemento sobre el que quieras que razone el modelo. <code>ctx</code> debe ser un objeto simple; no pases <code>null</code> ni un array. Devuelve el elemento de contexto, de modo que se le puedan encadenar archivos adjuntos. <strong>Solo en el script de generación de contexto.</strong>",
+            "withText": "Adjunta <code>data</code> al objeto de contexto como <code>text/plain</code>. Devuelve el elemento de contexto, de modo que se pueden encadenar llamadas. <code>data</code> debe ser una cadena o <code>null</code>. <strong>Solo en el script de generación de contexto.</strong>",
+            "withPng": "Adjunta <code>data</code> como <code>image/png</code>. Usa una referencia a un archivo adjunto devuelta por <code>loadAttachment()</code>, una cadena codificada en Base64 o <code>null</code>. Sirve para enviar una imagen a un modelo con capacidad de visión. <strong>Solo en el script de generación de contexto.</strong>",
+            "withJpeg": "Adjunta <code>data</code> como <code>image/jpeg</code>. Una cadena proporcionada directamente debe estar codificada en Base64. <strong>Solo en el script de generación de contexto.</strong>",
+            "withWebp": "Adjunta <code>data</code> como <code>image/webp</code>. Una cadena proporcionada directamente debe estar codificada en Base64. <strong>Solo en el script de generación de contexto.</strong>",
+            "withGif": "Adjunta <code>data</code> como <code>image/gif</code>. Una cadena proporcionada directamente debe estar codificada en Base64. <strong>Solo en el script de generación de contexto.</strong>",
+            "withPdf": "Adjunta <code>data</code> como <code>application/pdf</code>. Una cadena proporcionada directamente debe estar codificada en Base64. Es útil para enviar un documento completo al modelo en lugar de extraer antes su texto. <strong>Solo en el script de generación de contexto.</strong>"
+        },
+        "scriptInput": {
+            "category": "Entrada del script",
+            "sourceDocument": "El documento de origen. En el script de generación de contexto es el documento a partir del cual se construyen los objetos de contexto; en el script de actualización es el documento que se modifica, y cualquier cambio que le hagas se guarda.",
+            "input": "El objeto de contexto que produjo esta respuesta del modelo, exactamente el que se pasó a <code>ai.genContext()</code>. Úsalo para relacionar la respuesta con la parte del documento de la que procede. <strong>Solo en el script de actualización.</strong>",
+            "output": "La respuesta del modelo, ya convertida en un objeto que coincide con el esquema JSON definido en el paso anterior. <strong>Solo en el script de actualización.</strong>"
+        },
+        "attachments": {
+            "category": "Archivos adjuntos del documento de origen",
+            "loadAttachment": "Carga un archivo adjunto del documento de origen para poder pasarlo a uno de los métodos de archivos adjuntos de <code>AIContextItem</code>. En una tarea de IA generativa, un archivo adjunto inexistente se resuelve como un archivo adjunto vacío en lugar de lanzar una excepción, así que protégete con <code>hasAttachment()</code> cuando el archivo adjunto sea opcional. <strong>Solo en el script de generación de contexto.</strong>",
+            "hasAttachment": "Devuelve si el documento de origen tiene un archivo adjunto con este nombre. La comparación no distingue mayúsculas de minúsculas. <strong>Solo en el script de generación de contexto.</strong>",
+            "getAttachments": "Devuelve los metadatos de los archivos adjuntos del documento de origen (<code>Name</code>, <code>ContentType</code>, <code>Hash</code>, <code>Size</code>), o un array vacío si no tiene ninguno. No recibe argumentos. <strong>Solo en el script de generación de contexto.</strong>",
+            "getRevisionsCount": "Devuelve cuántas revisiones tiene el documento de origen. No recibe argumentos. <strong>Solo en el script de generación de contexto.</strong>"
+        },
+        "documents": {
+            "category": "Operaciones con documentos",
+            "id": "Devuelve el ID de un objeto de documento. Usa <code>id(this)</code> para el documento de origen, o pasa cualquier variable de documento disponible en el script, como un documento devuelto por <code>load()</code>.",
+            "getMetadata": "Devuelve los metadatos del documento, p. ej., <code>@id</code>, <code>@collection</code>, <code>@last-modified</code>.",
+            "lastModified": "Devuelve la fecha de la última modificación del documento como milisegundos de JavaScript desde la época Unix (UTC).",
+            "load": "Carga un documento relacionado por su ID para poder incluir sus campos. Pasa un array de ID para cargar varios a la vez. Devuelve <code>undefined</code> si el documento no existe.",
+            "loadPath": "Carga el documento (o los documentos) al que hace referencia una ruta dentro de otro documento, p. ej., <code>\"Comments[].AuthorId\"</code>.",
+            "cmpxchg": "Devuelve el valor guardado bajo una clave de Compare Exchange, o <code>null</code>.",
+            "put": "Crea o sobrescribe un documento y devuelve su ID. Pasa un ID que termine en <code>/</code> para obtener un identificador generado por el servidor. <strong>Solo en el script de actualización.</strong> El script de generación de contexto se ejecuta en modo de solo lectura y esta llamada lanza <em>\"Cannot make modifications in readonly context\"</em>.",
+            "del": "Elimina un documento y devuelve si existía. <strong>Solo en el script de actualización.</strong> El script de generación de contexto se ejecuta en modo de solo lectura y esta llamada lanza <em>\"Cannot make modifications in readonly context\"</em>.",
+            "archiveAt": "Programa el archivado del documento en la hora UTC indicada. <strong>Solo en el script de actualización.</strong>"
+        },
+        "counters": {
+            "category": "Operaciones con contadores (solo lectura en los scripts de IA generativa)",
+            "getCounters": "Devuelve los nombres de los contadores del documento de origen, leídos de sus metadatos, o un array vacío si no tiene ninguno. No recibe argumentos. <strong>Solo en el script de generación de contexto.</strong>",
+            "hasCounter": "Devuelve si el documento de origen tiene un contador con este nombre. <strong>Solo en el script de generación de contexto.</strong>",
+            "counter": "Devuelve el valor de un contador, o <code>null</code> si no existe. Disponible en ambos scripts.",
+            "counterRaw": "Devuelve los valores del contador por nodo en lugar del total agregado. Disponible en ambos scripts."
+        },
+        "timeSeries": {
+            "category": "Series temporales (solo lectura en los scripts de IA generativa)",
+            "getTimeSeries": "Devuelve los nombres de las series temporales del documento de origen, leídos de sus metadatos. Devuelve <code>false</code> si el documento no tiene series temporales. No recibe argumentos. <strong>Solo en el script de generación de contexto.</strong>",
+            "hasTimeSeries": "Devuelve si el documento de origen tiene una serie temporal con este nombre. <strong>Solo en el script de generación de contexto.</strong>",
+            "getEntries": "Devuelve las entradas de una serie temporal, opcionalmente limitadas a un rango. Disponible en ambos scripts.",
+            "getStats": "Devuelve las estadísticas <code>Start</code>, <code>End</code> y <code>Count</code> de la serie. Disponible en ambos scripts."
+        },
+        "strings": {
+            "category": "Manipulación de cadenas",
+            "startsWith": "Devuelve si la cadena empieza por el prefijo dado, sin distinguir mayúsculas de minúsculas.",
+            "endsWith": "Devuelve si la cadena termina con el sufijo dado, sin distinguir mayúsculas de minúsculas.",
+            "regex": "Devuelve si la cadena coincide con la expresión regular. Se evalúa en el servidor con un tiempo de espera configurable.",
+            "format": "Reemplaza los marcadores <code>{0}</code>, <code>{1}</code>, ... de la cadena por los argumentos dados."
+        },
+        "arraysAndObjects": {
+            "category": "Matrices y objetos",
+            "map": "Proyecta cada valor de un objeto o array en un array. <code>mapFunction</code> se llama con <code>(value, key)</code>; el <code>context</code> opcional pasa a ser su <code>this</code>."
+        },
+        "math": {
+            "category": "Operaciones matemáticas",
+            "min": "Devuelve el menor de los dos valores, según las reglas de comparación de RavenDB.",
+            "max": "Devuelve el mayor de los dos valores, según las reglas de comparación de RavenDB."
+        },
+        "spatial": {
+            "category": "Espacial",
+            "distance": "Devuelve la distancia del círculo máximo entre dos puntos. <code>units</code> puede ser <code>\"kilometers\"</code>, <code>\"miles\"</code> o <code>\"cartesian\"</code>; este último devuelve en su lugar una distancia cartesiana simple."
+        },
+        "conversion": {
+            "category": "Conversión y fechas",
+            "scalarToRawString": "Lee un campo exactamente como está guardado, sin la conversión automática de tipos de RavenDB. Es útil para cadenas de fecha que quieres pasar tal cual al modelo.",
+            "convertJsTimeToTimeSpanString": "Convierte una duración en milisegundos en una cadena <code>TimeSpan</code> de .NET, p. ej., <code>\"00:05:00\"</code>.",
+            "convertToTimeSpanString": "Construye una cadena <code>TimeSpan</code> de .NET a partir de ticks o de los componentes de tiempo individuales.",
+            "compareDates": "Compara o resta dos fechas. <code>operationType</code> puede ser <code>\"Subtract\"</code>, <code>\"GreaterThan\"</code>, <code>\"GreaterThanOrEqual\"</code>, <code>\"LessThan\"</code>, <code>\"LessThanOrEqual\"</code>, <code>\"Equal\"</code> o <code>\"NotEqual\"</code>.",
+            "toStringWithFormat": "Da formato a una fecha, un número, un valor booleano o una cadena de fecha con una cadena de formato de .NET y una referencia cultural opcionales, p. ej., <code>\"yyyy-MM-dd\"</code>. El segundo argumento puede ser un formato o una referencia cultural."
+        },
+        "crypto": {
+            "category": "Métodos criptográficos",
+            "randomUuid": "Devuelve un UUID aleatorio de la versión 4 según RFC 4122.",
+            "getRandomValues": "Rellena el array tipado dado con valores aleatorios criptográficamente seguros y la devuelve.",
+            "getRandomValuesBase64": "Devuelve el número de bytes aleatorios solicitado, codificados en Base64.",
+            "digest": "Devuelve el hash en Base64 de <code>data</code>. <code>algorithm</code> puede ser <code>\"SHA-256\"</code>, <code>\"SHA-384\"</code> o <code>\"SHA-512\"</code>. El método asíncrono <code>crypto.subtle.digest</code> no está disponible.",
+            "sign": "Devuelve una firma HMAC en Base64 de <code>data</code> con <code>key</code>.",
+            "verify": "Verifica una firma HMAC en Base64 producida por <code>crypto.sign</code>.",
+            "encryptAesGcm": "Cifra <code>data</code> con AES-GCM y devuelve el texto cifrado en Base64. El método asíncrono <code>crypto.subtle.encrypt</code> no está disponible.",
+            "decryptAesGcm": "Descifra un texto cifrado con AES-GCM. <code>outputType</code> puede ser <code>\"string\"</code>, <code>\"raw\"</code> o <code>\"buffer\"</code>."
+        },
+        "debugging": {
+            "category": "Depuración",
+            "output": "Escribe un mensaje en la salida de la prueba. Úsalo junto con <strong>Probar contexto</strong> o Playground para inspeccionar lo que hace el script."
+        }
+    },
+    "validation": {
+        "sampleObjectOrSchemaRequired": "Debes proporcionar el “Objeto de respuesta de ejemplo” o el “Esquema JSON”",
+        "schemaRegenerationRequired": "El objeto de ejemplo se modificó. Regenera el esquema JSON para que coincida con la nueva estructura del objeto de ejemplo",
+        "toolNameFormat": "El nombre de la herramienta solo puede contener letras, números, guiones bajos y guiones",
+        "toolNameUnique": "El nombre de la herramienta debe ser único"
+    }
+}

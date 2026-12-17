@@ -1,0 +1,233 @@
+{
+  "title": "查詢",
+  "syntax": "語法",
+  "asteriskWarning": "查詢包含 <strong>*.*</strong>。是否想使用 <strong>*:*</strong>？",
+  "runFailed": "無法執行查詢",
+  "durationMs": "{{duration}} 毫秒",
+  "durationBelowOneMs": "<1 毫秒",
+  "save": {
+    "namePlaceholder": "查詢名稱",
+    "buttonTitle": "以指定名稱儲存查詢",
+    "saveEllipsis": "儲存...",
+    "alreadyExists": "查詢 {{name}} 已存在",
+    "overwriteQuestion": "要覆寫現有查詢嗎？",
+    "no": "否",
+    "overwrite": "覆寫",
+    "saved": "查詢已儲存"
+  },
+  "savedQueries": {
+    "loadTitle": "載入已儲存的查詢",
+    "button": "載入查詢",
+    "preview": "查詢預覽",
+    "name": "名稱：",
+    "load": "載入",
+    "select": "選取查詢",
+    "filterPlaceholder": "篩選",
+    "filterTitle": "依名稱篩選已儲存的查詢",
+    "deleteTitle": "查詢",
+    "deleteConfirm": "確定要刪除查詢「{{name}}」嗎？",
+    "recentQuery": "最近的查詢",
+    "recentQueryFor": "最近的查詢（{{name}}）"
+  },
+  "settings": {
+    "title": "設定",
+    "cacheEnabled": "啟用快取",
+    "disableAutoIndex": "不建立新的自動索引",
+    "storedFieldsOnly": "僅顯示已儲存的索引欄位",
+    "rawEntries_documents": "顯示原始索引項目，而非相符的文件",
+    "rawEntries_results": "顯示原始索引項目，而非索引結果",
+    "ignoreLimit": "忽略索引查詢大小限制",
+    "projectionBehavior": "投影行為"
+  },
+  "abort": {
+    "button": "中止查詢",
+    "confirmTitle": "中止查詢",
+    "confirmMessage": "確定要中止目前正在執行的查詢嗎？"
+  },
+  "results": {
+    "title": "結果",
+    "rawOutputTitle": "顯示原始輸出",
+    "noResults": "找不到結果。",
+    "noStoredFields": "索引 <strong>{{name}}</strong> 不包含任何已儲存的欄位。",
+    "indexEntryPreview": "索引項目預覽",
+    "staleIndex": "索引已過時，顯示的結果可能不完整。",
+    "dataChanged": "資料已變更，結果可能包含重複項目或非最新的項目。",
+    "refresh": "重新整理。",
+    "fanOutWarning": "在 RQL 中將 <code>LIMIT</code> 或 <code>OFFSET</code> 與 <code>DISTINCT</code> 或 Fanout 索引一起使用，可能導致分頁結果無法預期。<a href=\"{{url}}\" target=\"_blank\">檢視詳細資料。</a>"
+  },
+  "spatial": {
+    "showingFirst_other": "地圖上顯示前 {{formattedCount}} 筆結果。",
+    "loadMore": "載入更多。",
+    "loadFailed": "無法取得空間結果。",
+    "reload": "重新載入。",
+    "streetsMap": "街道地圖",
+    "topographyMap": "地形圖",
+    "popupDocument": "文件：{{id}}",
+    "pointFields": "點欄位：",
+    "polygons": "多邊形",
+    "circles": "圓形",
+    "attribution": "© {{link}} 貢獻者"
+  },
+  "index": {
+    "dropdown": "索引「{{name}}」",
+    "allDocuments": "所有文件",
+    "view": "檢視索引",
+    "edit": "編輯索引",
+    "explainTitle": "顯示使用該索引處理查詢的原因",
+    "explain": "說明使用該索引的原因",
+    "explainUnavailable": "僅適用於動態索引",
+    "termsTitle": "前往索引詞彙",
+    "terms": "檢視索引詞彙",
+    "performanceTitle": "前往索引效能",
+    "performance": "索引效能",
+    "visualizer": "Map-Reduce 視覺化工具",
+    "visualizerUnavailable": "僅適用於 Map-Reduce 索引",
+    "notFound": "找不到索引",
+    "notFoundOrRecentQuery": "找不到索引或最近的查詢：{{name}}"
+  },
+  "summary": {
+    "collection": "集合",
+    "usedToGetResults_cached": "已用於取得快取結果，耗時 <strong>{{duration}}</strong>",
+    "usedToGetResults_fresh": "已用於取得結果，耗時 <strong>{{duration}}</strong>",
+    "storedFieldsOnly": "。僅顯示<strong>已儲存的索引欄位</strong>。",
+    "rawIndexEntries": "。顯示<strong>原始索引項目</strong>。",
+    "timingsInfo": "如需檢視耗時詳細資料，請包含<a target=\"_blank\" href=\"{{url}}\">查詢耗時</a>"
+  },
+  "deleteDocuments": {
+    "buttonTitle": "刪除所有與查詢相符的文件",
+    "button": "刪除文件",
+    "unselectItems": "刪除文件前請取消選取所有項目",
+    "mapIndexesOnly": "僅適用於 Map 索引（不含以計數器或時間序列定義的索引）",
+    "dialogTitle": "確定要刪除與查詢相符的文件嗎？",
+    "noDocumentsTitle": "沒有可刪除的文件",
+    "deleting": "將刪除",
+    "documentsFrom_other": "個文件，來源：",
+    "matchingQuery": "這些文件與以下查詢相符：",
+    "noMatchingDocuments": "沒有與查詢相符的文件：",
+    "success": "文件已刪除",
+    "failed": "無法刪除文件：{{message}}"
+  },
+  "stats": {
+    "buttonTitle": "檢視查詢統計資料",
+    "button": "統計資料",
+    "title": "查詢統計資料",
+    "totalResults": "結果總數：",
+    "status": "狀態",
+    "stale": "過時",
+    "upToDate": "最新",
+    "duration": "時間長度：",
+    "index": "索引：",
+    "etag": "Etag：",
+    "close": "關閉"
+  },
+  "export": {
+    "buttonTitle": "將查詢結果匯出為 CSV/JSON",
+    "button": "匯出到檔案",
+    "format": "格式",
+    "columns": "欄",
+    "allColumns": "全部",
+    "visibleColumns": "可見",
+    "export": "匯出"
+  },
+  "display": {
+    "buttonTitle": "選取在結果中顯示的文件欄位",
+    "button": "顯示",
+    "collapseResults": "摺疊結果",
+    "expandResults": "展開結果"
+  },
+  "plot": {
+    "selectionLabel": "選取",
+    "buttonTitle": "繪製時間序列資料",
+    "button": "繪製時間序列"
+  },
+  "tabs": {
+    "results": "結果",
+    "spatialMap": "空間地圖",
+    "includesRevisions": "Includes（修訂）",
+    "includes": "Includes（{{name}}）",
+    "explanations": "說明",
+    "queryPlan": "查詢計畫",
+    "highlight": "Highlight（{{fieldName}}）",
+    "timings": "耗時"
+  },
+  "explanations": {
+    "columns": {
+      "show": "顯示",
+      "showTitle": "顯示詳細說明",
+      "id": "ID",
+      "explanation": "說明"
+    },
+    "detailsTitle": "{{id}} 的說明"
+  },
+  "revisions": {
+    "columns": {
+      "show": "顯示",
+      "showTitle": "顯示修訂預覽",
+      "revision": "修訂",
+      "sourceDocument": "來源文件",
+      "lastModified": "上次修改時間",
+      "changeVector": "Change Vector"
+    },
+    "detailsTitle": "修訂項目"
+  },
+  "plan": {
+    "range": "範圍：{{low}} ; {{high}}",
+    "boosting": "Boosting：",
+    "boostFactor": "（係數：{{factor}}）",
+    "boostingTitle_true": "Boosting：是",
+    "boostingTitle_false": "Boosting：否",
+    "boostingTitleWithFactor_true": "Boosting：是（係數：{{factor}}）",
+    "boostingTitleWithFactor_false": "Boosting：否（係數：{{factor}}）",
+    "count": "數量：{{value}}",
+    "countApproximate": "數量：約 {{value}}",
+    "countUnknown": "數量：<unknown>",
+    "field": "欄位：",
+    "comparer": "比較器 #{{index}}：",
+    "comparerOrder_ascending": "順序：遞增",
+    "comparerOrder_descending": "順序：遞減",
+    "fieldType": "欄位類型：{{fieldType}}",
+    "iteratorDirection_backward": "迭代器方向：向後",
+    "iteratorDirection_forward": "迭代器方向：向前",
+    "order_ascending": "順序：遞增",
+    "order_descending": "順序：遞減",
+    "operationType": "操作類型：{{operationName}}"
+  },
+  "timings": {
+    "useLogScale": "使用對數刻度",
+    "cached": "使用快取的耗時"
+  },
+  "timeSeries": {
+    "tab": "TS - {{documentId}}",
+    "tabDocuments_other": "TS - {{count}} 個文件",
+    "graphFor": "時間序列圖：",
+    "tableFor": "時間序列表：",
+    "connectPoints": "連接資料點",
+    "legend": "圖例",
+    "valueName": "值 #{{number}}",
+    "localTimeZone": "所有日期均為本機時區"
+  },
+  "explain": {
+    "title": "動態查詢說明",
+    "indexUsed": "使用的索引：",
+    "otherCandidates": "其他候選索引：",
+    "indexName": "索引名稱",
+    "rejectionReason": "未選用原因",
+    "noOtherCandidates": "沒有其他候選索引可處理此查詢。",
+    "ok": "確定"
+  },
+  "syntaxDialog": {
+    "close": "關閉",
+    "title": "查詢範例",
+    "documentationTitle": "前往 RQL 說明文件",
+    "tutorial": "RQL 教學課程",
+    "copyTitle": "複製程式碼範例",
+    "copied": "範例已複製到剪貼簿",
+    "samples": {
+      "simpleCollectionQuery": "簡單集合查詢",
+      "javaScriptSelect": "使用 JavaScript select",
+      "groupBy": "Group by",
+      "queryingIndex": "查詢索引",
+      "vectorSearch": "向量搜尋"
+    }
+  }
+}

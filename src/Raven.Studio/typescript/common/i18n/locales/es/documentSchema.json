@@ -1,0 +1,158 @@
+{
+  "title": "Esquema de documentos",
+  "selectActions": {
+    "selectAllTitle": "Seleccionar todo o nada",
+    "selectAll": "Seleccionar todo",
+    "selected_one": "<strong>{{count}}</strong> seleccionado",
+    "selected_many": "<strong>{{count}}</strong> seleccionados",
+    "selected_other": "<strong>{{count}}</strong> seleccionados",
+    "runTest": "Ejecutar prueba",
+    "setStateTitle": "Establecer el estado (habilitado o deshabilitado) de los esquemas de documentos seleccionados",
+    "setState": "Establecer estado",
+    "playgroundTitle": "Abrir Playground para probar esquemas de ejemplo con los documentos existentes",
+    "playground": "Playground de esquemas",
+    "globalToggle_enable": "Habilitar la validación de esquemas",
+    "globalToggle_disable": "Deshabilitar la validación de esquemas"
+  },
+  "globalConfirm": {
+    "title_enable": "¿Habilitar la validación de esquemas de forma global?",
+    "title_disable": "¿Deshabilitar la validación de esquemas de forma global?",
+    "message_enable": "Se <b>habilitará la validación de esquemas de forma global</b> para todas las colecciones de la base de datos. Los documentos se validarán con los esquemas definidos. Si un esquema tiene la validación <b>deshabilitada individualmente</b>, tendrás que <b>habilitarla manualmente</b>. La opción global no reemplaza la configuración de cada esquema.",
+    "message_disable": "Se deshabilitará la validación de esquemas para todas las colecciones de la base de datos. Los documentos dejarán de validarse con sus esquemas."
+  },
+  "filter": {
+    "collectionLabel": "Filtrar por colección",
+    "collectionPlaceholder": "Todas las colecciones",
+    "stateLabel": "Filtrar por estado",
+    "all": "Todos"
+  },
+  "status": {
+    "enabled": "Habilitado",
+    "disabled": "Deshabilitado"
+  },
+  "actions": {
+    "enable": "Habilitar",
+    "disable": "Deshabilitar"
+  },
+  "list": {
+    "addNewTitle": "Haz clic para agregar un esquema nuevo para una colección",
+    "addNew": "Agregar",
+    "heading": "Esquemas de documentos por colección",
+    "headingInfo": "Define y administra esquemas JSON para cada colección",
+    "loadError": "No se pudieron cargar los esquemas de documentos. Inténtalo de nuevo más tarde.",
+    "empty": "No hay esquemas de documentos específicos de colecciones."
+  },
+  "item": {
+    "testUnsavedPopover": "Hay que guardar el esquema para poder probarlo con los documentos existentes.",
+    "testTitle": "Haz clic para probar este esquema con los documentos existentes",
+    "saveTitle": "Guardar los cambios de este esquema",
+    "editTitle": "Editar este esquema",
+    "discardTitle": "Descartar los cambios de este esquema",
+    "discard": "Descartar",
+    "deleteTitle": "Eliminar este esquema",
+    "readOnlyLabel": "Esquema de documentos (solo lectura)",
+    "collectionLabel": "Colección",
+    "collectionPlaceholder": "Selecciona una colección (o escribe una nueva)",
+    "schemaLabel": "Esquema de documentos",
+    "schemaInfo": "Edita el esquema JSON de los documentos de la colección",
+    "newTitle": "Esquema de colección nuevo"
+  },
+  "validation": {
+    "collectionExists": "Ya existe un esquema para esta colección",
+    "invalidJson": "JSON no válido",
+    "notJsonSchema": "El JSON no cumple la especificación de JSON Schema",
+    "missingPropertiesOrType": "El esquema debe definir 'properties' o 'type'",
+    "invalidJsonSchema": "JSON Schema no válido: {{message}}"
+  },
+  "deleteModal": {
+    "titleBulk_one": "¿Eliminar los esquemas de <b>{{count}}</b> colección?",
+    "titleBulk_many": "¿Eliminar los esquemas de <b>{{count}}</b> colecciones?",
+    "titleBulk_other": "¿Eliminar los esquemas de <b>{{count}}</b> colecciones?",
+    "title": "¿Eliminar el esquema de <b>{{name}}</b>?",
+    "messageBulk": "Esta acción eliminará de forma permanente los esquemas JSON de las colecciones seleccionadas. No se puede deshacer.",
+    "message": "Esta acción eliminará de forma permanente el esquema JSON de la colección {{name}}. No se puede deshacer.",
+    "confirmQuestion": "¿Quieres continuar?",
+    "close": "Cerrar",
+    "deleteSchema": "Eliminar esquema",
+    "deleteSchemas": "Eliminar esquemas"
+  },
+  "operationConfirm": {
+    "enableTitle": "Vas a <strong>habilitar</strong> los siguientes esquemas de documentos",
+    "enableSkipping": "Se omiten los esquemas ya habilitados",
+    "disableTitle": "Vas a <strong>deshabilitar</strong> los siguientes esquemas de documentos",
+    "disableSkipping": "Se omiten los esquemas ya deshabilitados"
+  },
+  "about": {
+    "defineSchema": "En esta vista puedes definir un <strong>esquema JSON por colección</strong> con el <a>formato estándar de JSON Schema</a>.",
+    "enforced": "La validación de documentos según el esquema definido se <strong>aplica</strong> en los siguientes casos:",
+    "enforcedSession": "Inserción de documentos mediante <i>sesión</i> y mediante <i>inserción masiva</i>: se rechazan los documentos no válidos.",
+    "enforcedPatch": "Inserción de documentos mediante <i>patch por consulta</i>: la operación se detiene al encontrar un documento no válido.",
+    "enforcedImport": "Importación de una base de datos: se omiten los documentos no válidos.",
+    "enforcedEtl": "Tarea de ETL de RavenDB: si la tarea genera documentos no válidos para la base de datos de destino, se rechaza el lote completo y la tarea entra en un bucle de reintentos hasta que se resuelva el problema.",
+    "bypassed": "La validación se <strong>omite</strong> en los siguientes casos:",
+    "bypassedInternalReplication": "Replicación interna",
+    "bypassedExternalReplication": "Replicación externa",
+    "bypassedRestore": "Restauración de una base de datos desde una copia de seguridad",
+    "keywords": "RavenDB valida la mayoría de las palabras clave estándar de JSON Schema, <strong>excepto</strong>:",
+    "keywordsUnevaluated": "La palabra clave <code>unevaluatedProperties</code> no se valida.",
+    "keywordsRecursive": "No se admiten las referencias recursivas.",
+    "enableDisable": "Una vez definidos los esquemas, desde esta vista puedes habilitar o deshabilitar la validación por colección o de forma global para todas las colecciones.",
+    "revisionsNote": "Nota: no se pueden revertir los documentos a revisiones anteriores si su colección tiene un esquema de validación definido y habilitado.",
+    "playground": "Para probar un esquema JSON sin guardarlo, usa el <strong>Playground de esquemas</strong>."
+  },
+  "featureAvailability": {
+    "schemaValidation": "Validación de esquemas"
+  },
+  "syntaxHelp": "Esquema de ejemplo para un documento de la colección <code>Employees</code>:",
+  "playground": {
+    "title": "Playground del esquema de documentos",
+    "intro": "Crea y prueba esquemas con tus documentos de forma rápida, sin afectar a las definiciones de esquemas guardadas.<br/> El Playground de esquemas es un espacio de trabajo temporal donde puedes probar esquemas con total seguridad.",
+    "runTest": "Ejecutar prueba",
+    "addNew": "Agregar",
+    "heading": "Esquemas de documentos de ejemplo por colección",
+    "headingInfo": "Define esquemas de ejemplo para probarlos con los documentos existentes",
+    "sampleName": "Esquema de documentos de ejemplo {{number}}",
+    "collectionLabel": "Colección",
+    "collectionPlaceholder": "Selecciona una colección",
+    "schemaLabel": "Esquema de documentos",
+    "schemaInfo": "Escribe un esquema JSON para probarlo con la colección seleccionada. No se guardará ni modificará las definiciones de esquemas existentes.",
+    "about": {
+      "test": "En este Playground puedes comprobar cómo se validan tus documentos con esquemas JSON de ejemplo.",
+      "safe": "Es un espacio de trabajo temporal y seguro. No se modifica ningún documento existente ni tus definiciones de esquemas guardadas.",
+      "steps": "Define uno o varios esquemas de ejemplo por colección, ejecuta la prueba y revisa los errores de validación que se encuentren."
+    }
+  },
+  "validationTest": {
+    "title": "Prueba del esquema de validación",
+    "running": "Ejecutando la prueba del esquema de validación...",
+    "documentsTested_one": "{{validated}} / {{count}} documento probado",
+    "documentsTested_many": "{{validated}} / {{count}} documentos probados",
+    "documentsTested_other": "{{validated}} / {{count}} documentos probados",
+    "unexpectedError": "Se produjo un error inesperado durante la validación.",
+    "aboutToTest": "Vas a probar tus documentos con el esquema de ejemplo de las siguientes colecciones:",
+    "invalidFound_one": "Se encontró <b>{{count}} documento no válido</b> según los esquemas de ejemplo.",
+    "invalidFound_many": "Se encontraron <b>{{count}} documentos no válidos</b> según los esquemas de ejemplo.",
+    "invalidFound_other": "Se encontraron <b>{{count}} documentos no válidos</b> según los esquemas de ejemplo.",
+    "allValid": "<success><icon/><b>Todos los documentos se validaron correctamente</b></success> con los esquemas de ejemplo. No se encontraron errores.",
+    "collectionAllValid": "Todos válidos",
+    "collectionInvalid_one": "{{count}} no válido",
+    "collectionInvalid_many": "{{count}} no válidos",
+    "collectionInvalid_other": "{{count}} no válidos",
+    "outOfDocuments_one": "(de {{count}} documento)",
+    "outOfDocuments_many": "(de {{count}} documentos)",
+    "outOfDocuments_other": "(de {{count}} documentos)",
+    "documentCount_one": "({{count}}) documento",
+    "documentCount_many": "({{count}}) documentos",
+    "documentCount_other": "({{count}}) documentos",
+    "testSettings": "Configuración de la prueba",
+    "testSettingsInfo": "Indica el máximo de documentos y el tiempo de ejecución. Déjalos sin definir para no tener límite.",
+    "maxDocumentsLabel": "Máximo de documentos que analizar (por colección)",
+    "maxDocumentsAddon": "documentos",
+    "maxErrorsLabel": "Máximo de mensajes de error que devolver (por colección)",
+    "maxErrorsAddon": "errores",
+    "unlimitedPlaceholder": "p. ej., 1000 (predeterminado: sin límite)",
+    "abort": "Cancelar operación",
+    "runTest": "Ejecutar prueba",
+    "errorMessageColumn": "Mensaje de error"
+  }
+}

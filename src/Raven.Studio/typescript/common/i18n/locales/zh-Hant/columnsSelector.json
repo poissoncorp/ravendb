@@ -1,0 +1,16 @@
+{
+    "selectAll": "全選",
+    "atLeastOneColumn": "請至少選取一欄",
+    "customColumn": {
+        "parseError": "繫結剖析錯誤：",
+        "bindingTitle": "輸入繫結運算式，例如 this.ShipTo.City",
+        "bindingPlaceholder": "繫結",
+        "aliasPlaceholder": "別名",
+        "unableToParse": "無法剖析繫結運算式。"
+    },
+    "addCustomColumn": "新增自訂欄",
+    "resetTitle": "將可見欄及其順序重設為預設",
+    "reset": "重設為預設",
+    "close": "關閉",
+    "apply": "套用"
+}

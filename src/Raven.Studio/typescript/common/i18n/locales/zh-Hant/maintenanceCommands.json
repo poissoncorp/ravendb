@@ -1,0 +1,19 @@
+{
+  "adminJsScriptSucceeded": "指令碼已執行",
+  "adminJsScriptFailed": "指令碼執行失敗",
+  "fetchStackTracesFailed": "無法取得堆疊追蹤",
+  "nodeStackTracesNotFound": "未找到指定節點的堆疊追蹤。",
+  "getAdminLogsConfigurationFailed": "無法取得管理日誌組態",
+  "getEventListenerConfigurationFailed": "無法取得事件監聽器組態",
+  "getServerSettingsFailed": "無法載入伺服器設定",
+  "fetchThreadStackTraceFailed": "無法取得執行緒 {{threadId}} 的堆疊追蹤",
+  "getTrafficWatchConfigurationFailed": "無法取得 Traffic Watch 日誌組態",
+  "removeDebugPackageAnalysisFailed": "無法刪除偵錯套件分析",
+  "saveAdminLogsConfigurationSucceeded": "管理日誌組態已設定",
+  "saveAdminLogsConfigurationFailed": "無法設定管理日誌組態",
+  "saveEventListenerConfigurationSucceeded": "事件監聽器組態已設定",
+  "saveEventListenerConfigurationFailed": "無法設定事件監聽器組態",
+  "saveTrafficWatchConfigurationSucceeded": "Traffic Watch 日誌組態已設定",
+  "saveTrafficWatchConfigurationFailed": "無法設定 Traffic Watch 日誌組態",
+  "analyzeDebugPackageFailed": "無法分析偵錯套件"
+}

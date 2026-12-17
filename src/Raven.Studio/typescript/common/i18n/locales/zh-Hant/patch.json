@@ -1,0 +1,199 @@
+{
+  "title": "Patch",
+  "about": {
+    "heading": "關於此檢視",
+    "description": "深入了解此功能",
+    "intro": "<strong>Patch</strong> 可以直接在伺服器上執行指令碼來修改現有文件，無需將文件拉取到用戶端。<strong>在此檢視中</strong>，可以透過一次作業對多份文件套用此類更新。",
+    "scriptParts": "<strong>Patch 指令碼由兩部分組成</strong>：",
+    "queryPart": "<strong>查詢（QUERY）</strong>：<br/>用於定義要更新的文件集的 RQL 查詢，語法與查詢資料庫或索引以擷取資料時相同。",
+    "updatePart": "<strong>更新（UPDATE）</strong>：<br/><code>update</code> 子句中的 JavaScript 程式碼區塊，用於定義對查詢傳回的文件所做的修改。",
+    "basicStructure": "<strong>基本結構</strong>：",
+    "testingHeading": "<strong>測試 Patch 指令碼</strong>：",
+    "testingPreview": "套用任何變更之前，可以按一下<strong>測試</strong>，在所選文件上預覽 update 部分的效果。原始文件保持不變。",
+    "testingQueryIgnored": "測試期間會忽略查詢，只執行 <strong>update</strong> 部分。",
+    "runningHeading": "<strong>執行 Patch 指令碼</strong>：",
+    "runningExecutes": "Patch 執行時，伺服器會執行查詢，並對查詢傳回的每份文件套用 update 子句。",
+    "runningProgress": "Patch 執行期間，可以透過進度對話方塊追蹤作業或中止作業。中止前已修改的文件不會還原。<br/>作業將停止處理其餘文件。",
+    "docsPatchView": "說明文件 - Patch 檢視",
+    "docsSetBasedPatchOperations": "說明文件 - 以集合為基礎的 Patch 作業"
+  },
+  "save": {
+    "namePlaceholder": "Patch 名稱",
+    "buttonTitle": "以指定名稱儲存 Patch",
+    "buttonWithName": "儲存...",
+    "overwriteTitle": "Patch {{name}} 已存在",
+    "overwriteMessage": "要覆寫現有 Patch 嗎？",
+    "overwriteNo": "否",
+    "overwriteConfirm": "覆寫",
+    "success": "已儲存 Patch"
+  },
+  "savedPatches": {
+    "loadTitle": "載入已儲存的 Patch",
+    "loadButton": "載入 Patch",
+    "previewHeading": "Patch 預覽",
+    "nameLabel": "名稱：",
+    "load": "載入",
+    "selectHeading": "選取 Patch",
+    "filterPlaceholder": "篩選",
+    "filterTitle": "依名稱篩選已儲存的 Patch",
+    "deleteMessage": "確定要刪除 Patch「{{name}}」嗎？",
+    "recentName": "最近的 Patch",
+    "recentNameWithSource": "最近的 Patch（{{source}}）"
+  },
+  "settings": {
+    "button": "設定",
+    "staleIndexesHeading": "索引過時時的 Patch 行為：",
+    "patchImmediately": "立即 Patch",
+    "defineTimeout": "設定等待索引不再過時的逾時時間",
+    "timeoutWarning": "逾時後會擲回例外狀況",
+    "disableAutoIndex": "不建立新的自動索引",
+    "ignoreMaxSteps": "忽略指令碼的最大步驟數限制",
+    "limitOperations": "限制作業數量",
+    "maxOperationsPlaceholder": "最大作業數",
+    "perSecond": "每秒"
+  },
+  "samples": {
+    "filterArrayItem": "篩掉陣列項目",
+    "denormalizeCompanyName": "反正規化公司名稱",
+    "useJavaScript": "使用 JavaScript Patch",
+    "accessMetadata": "存取中繼資料",
+    "addTimeSeriesEntry": "新增時間序列項目",
+    "updateCollectionField": "更新整個集合的某個欄位",
+    "renameField": "重新命名欄位",
+    "updateArrayItems": "更新陣列中的每一項",
+    "incrementCounter": "遞增計數器",
+    "createRelatedDocument": "建立相關文件",
+    "patchById": "依 ID Patch 文件",
+    "deleteByQuery": "依查詢刪除文件",
+    "changeCollection": "變更集合"
+  },
+  "methods": {
+    "documents": {
+      "category": "文件作業",
+      "id": "傳回文件物件的 ID。對目前正在 Patch 的文件使用 <code>id(this)</code>；對指令碼中可用的任何文件變數（例如查詢別名或已載入的相關文件）使用 <code>id(documentVariable)</code>。",
+      "getMetadata": "傳回文件的中繼資料，例如 <code>@id</code>、<code>@collection</code>、<code>@last-modified</code>。也可以使用 <code>metadataFor(document)</code>。",
+      "lastModified": "以自 Unix 紀元（UTC）起的 JavaScript 毫秒數傳回文件的上次修改時間。",
+      "load": "傳回具有指定 ID 的文件，找不到時傳回 undefined。",
+      "loadPath": "傳回在給定文件的 <code>pathString</code> 路徑（例如 <code>Foo.Bar</code> 或 <code>Foo.Bars[].Buzz</code>）下找到的 ID 所參考的文件，找不到時傳回 null。",
+      "put": "建立或更新文件並傳回其 ID。使用 <code>null</code> 或 <code>undefined</code> 可自動產生 ID。",
+      "del": "刪除指定 ID 的文件，刪除成功時傳回 <code>true</code>，否則傳回 <code>false</code>。",
+      "archiveAt": "排定在指定的 UTC 時間封存文件。",
+      "unarchive": "取消封存指定的文件。"
+    },
+    "counters": {
+      "category": "計數器作業",
+      "counter": "取得計數器的值，計數器不存在時傳回 null。",
+      "counterRaw": "依文件或文件 ID 取得各節點的計數器值。總值為所有節點值之和。",
+      "incrementCounter": "依文件或文件 ID 遞增計數器並傳回 <code>true</code>。計數器不存在時會隱含建立，值可以為負數。",
+      "deleteCounter": "依文件或文件 ID 刪除計數器並傳回 <code>true</code>。"
+    },
+    "timeSeries": {
+      "category": "時間序列",
+      "getEntries": "取得所有項目，或某個範圍內的時間序列項目。",
+      "append": "向時間序列附加新項目。",
+      "increment": "遞增增量時間序列的項目。省略 <code>timestamp</code> 則使用目前時間。",
+      "deleteEntries": "刪除所有項目，或刪除指定時間範圍內的項目。",
+      "getStats": "傳回時間序列的統計資料：<code>Start</code>、<code>End</code> 和 <code>Count</code>。"
+    },
+    "attachments": {
+      "category": "附件作業",
+      "deleteAttachment": "從文件中刪除指定的附件。",
+      "copyFrom": "將附件從來源文件複製到目標文件。找不到來源附件時傳回 <code>false</code>。",
+      "remote": "排定在指定的 UTC 時間將附件上傳到遠端儲存空間。"
+    },
+    "compareExchange": {
+      "category": "Compare Exchange",
+      "cmpxchg": "傳回指定鍵對應的 Compare Exchange 項目中儲存的值，不存在時傳回 <code>null</code>。"
+    },
+    "strings": {
+      "category": "字串處理",
+      "startsWith": "如果 <code>inputString</code> 以指定前綴開頭，則傳回 <code>true</code>。比較時不區分大小寫。",
+      "endsWith": "如果 <code>inputString</code> 以指定後綴結尾，則傳回 <code>true</code>。比較時不區分大小寫。",
+      "regex": "如果 <code>inputString</code> 與指定的規則運算式相符，則傳回 <code>true</code>。",
+      "format": "格式化字串，將每個 <code>{index}</code> 取代為對應的引數（索引從零開始）。"
+    },
+    "arrays": {
+      "category": "陣列與物件",
+      "map": "傳回由 <code>mapFunction(value, key)</code> 套用於 <code>input</code> 的每個屬性（或項目）所得結果組成的陣列。"
+    },
+    "math": {
+      "category": "數學運算",
+      "min": "傳回較小的值。支援數字、字串、布林值以及 null/undefined。",
+      "max": "傳回較大的值。支援數字、字串、布林值以及 null/undefined。"
+    },
+    "spatial": {
+      "category": "空間",
+      "distance": "傳回兩點之間的距離。<code>units</code> 可以是 <code>'kilometers'</code>（預設）、<code>'miles'</code> 或 <code>'cartesian'</code>。"
+    },
+    "conversion": {
+      "category": "轉換與日期",
+      "scalarToRawString": "傳回欄位值，同時保留原始字串和數值。適用於超出 <code>double</code> 範圍的數字或超長字串。",
+      "convertJsTimeToTimeSpanString": "傳回給定 JavaScript 毫秒值對應的 .NET <code>TimeSpan</code> 字串。",
+      "convertToTimeSpanString": "傳回由所提供的時間元件建構的 <code>TimeSpan</code>。",
+      "compareDates": "對兩個日期做減法或比較。<code>operationType</code> 是 <code>ExpressionType</code>，例如 <code>GreaterThan</code> 或 <code>Equal</code>。",
+      "toStringWithFormat": "使用選擇性的 .NET 格式和文化特性，格式化日期、數字、布林值或日期字串。"
+    },
+    "crypto": {
+      "category": "加密方法",
+      "randomUUID": "產生隨機的 v4 UUID。",
+      "getRandomValues": "用密碼編譯安全的隨機值填入所提供的具類型陣列（<code>ArrayBufferView</code>）。",
+      "getRandomValuesBase64": "產生 <code>lenInBytes</code> 個密碼編譯安全的隨機位元組，並以 Base64 編碼傳回。",
+      "digest": "使用 <code>SHA-256</code>、<code>SHA-384</code> 或 <code>SHA-512</code> 計算 <code>data</code> 的雜湊值，並以 Base64 編碼傳回。",
+      "sign": "計算 <code>data</code> 的 HMAC 簽章，並以 Base64 編碼傳回。",
+      "verify": "驗證 <code>data</code> 的 HMAC 簽章。",
+      "encryptAesGcm": "使用 AES-GCM 加密 <code>data</code>，並以 Base64 編碼傳回。",
+      "decryptAesGcm": "解密 AES-GCM 的 <code>data</code>。<code>outputType</code>：<code>'string'</code>（預設）、<code>'raw'</code> 或 <code>'buffer'</code>。"
+    },
+    "debugging": {
+      "category": "偵錯",
+      "output": "測試時將訊息輸出到偵錯輸出。也可以使用 <code>console.log(message)</code>。"
+    }
+  },
+  "run": {
+    "calculatingTitle": "正在計算 Patch 前相符的文件",
+    "executeTitle": "執行 Patch",
+    "matchingDocuments": "與 Patch 查詢相符的文件數量：",
+    "filteredWarning": "如果文件被 update 指令碼篩掉，實際處理的文件數量可能更少",
+    "staleTimeout": "等待索引不再過時的逾時時間：",
+    "noAutoIndex": "不會建立自動索引",
+    "maxStepsIgnored": "將忽略指令碼的最大步驟數限制",
+    "operationsLimit": "作業數量上限：",
+    "question": "確定要對相符的文件套用此 Patch 嗎？",
+    "patchAll": "全部 Patch"
+  },
+  "test": {
+    "enterTitle": "Patch 試執行，不會修改任何資料。",
+    "button": "測試",
+    "runTitle": "在所選文件上測試 Patch 指令碼",
+    "doneTitle": "結束測試模式",
+    "done": "完成",
+    "documentIdLabel": "文件 ID",
+    "documentIdPlaceholder": "輸入用於 Patch 測試的文件 ID",
+    "previewTitle": "顯示文件預覽",
+    "loadDocumentTitle": "將文件載入到「之前」檢視",
+    "loadDocument": "載入文件",
+    "tabs": {
+      "previewTitle": "顯示 Patch 前後的文件",
+      "preview": "文件預覽",
+      "loadedTitle": "顯示測試執行期間載入的項目的資訊",
+      "loaded": "已載入",
+      "modifiedTitle": "顯示測試執行期間建立或修改的項目的資訊",
+      "modified": "已修改",
+      "deletedTitle": "顯示測試執行期間刪除的項目的資訊",
+      "deleted": "已刪除",
+      "outputTitle": "顯示測試執行期間產生的輸出",
+      "output": "輸出"
+    },
+    "before": "之前",
+    "after": "之後",
+    "loadedData": "已載入的資料",
+    "modifiedData": "已修改的資料",
+    "deletedData": "已刪除的資料",
+    "outputData": "輸出資料",
+    "noOutput": "沒有可用的資料。",
+    "mapReduceNotSupported": "Map-Reduce 索引不支援 Patch 作業",
+    "loadFailed": "無法載入文件。",
+    "completed": "測試已完成"
+  },
+  "documentNotFound": "文件不存在。"
+}

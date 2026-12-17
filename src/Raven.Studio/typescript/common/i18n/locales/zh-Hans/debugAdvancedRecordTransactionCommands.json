@@ -1,0 +1,17 @@
+{
+  "title": "录制事务命令",
+  "warning": "警告！除非清楚自己在做什么，否则录制事务命令<strong>可能影响服务器性能！</strong>",
+  "databaseName": "数据库名称",
+  "selectDatabase": "选择数据库",
+  "outputFilePath": "输出文件路径",
+  "outputFilePathPlaceholder": "输入用于保存录制输出的完整文件路径",
+  "startRecording": "开始录制",
+  "recordings": {
+    "title": "事务命令录制：",
+    "status": "状态",
+    "database": "数据库",
+    "completed": "已完成",
+    "running": "运行中",
+    "stop": "停止"
+  }
+}

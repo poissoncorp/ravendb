@@ -1,0 +1,77 @@
+{
+    "title": "Tâches à l'échelle du serveur",
+    "loadError": "Impossible de charger les tâches à l'échelle du serveur",
+    "addButton": "Ajouter une tâche à l'échelle du serveur",
+    "empty": "Aucune tâche à l'échelle du serveur n'a été créée",
+    "perDatabaseLink": {
+        "label": "Tâches en cours par base de données",
+        "title": "Accéder à la vue des tâches en cours de la base de données sélectionnée",
+        "noDatabase": "Sélectionnez une base de données pour accéder à sa vue des tâches en cours"
+    },
+    "filter": {
+        "nameLabel": "Filtrer par nom",
+        "namePlaceholder": "p. ex. BackupTask",
+        "nameTitle": "Filtrer les tâches à l'échelle du serveur",
+        "typeLabel": "Filtrer par type",
+        "noMatch": "Aucune tâche ne correspond à vos critères de filtrage"
+    },
+    "taskType": {
+        "replication": "Réplication externe",
+        "backup": "Sauvegarde"
+    },
+    "task": {
+        "nameTitle": "Nom de la tâche : {{name}}",
+        "responsibleNodeTitle": "Nœud du cluster responsable de cette tâche",
+        "stateTitle": "Définir l'état de la tâche",
+        "state_Enabled": "Activée",
+        "state_Disabled": "Désactivée",
+        "state_PartiallyEnabled": "Partiellement activée",
+        "state_None": "Aucun",
+        "enable": "Activer",
+        "disable": "Désactiver",
+        "detailsTitle": "Cliquez pour afficher les détails",
+        "editTitle": "Modifier la tâche",
+        "deleteTitle": "Supprimer la tâche",
+        "excludedDatabases": "Bases de données exclues"
+    },
+    "replication": {
+        "discoveryUrls": "URL de découverte de la topologie",
+        "noUrls": "Aucune URL définie",
+        "delay": "Délai de réplication"
+    },
+    "backup": {
+        "backupType": "Type de sauvegarde",
+        "destinations": "Destinations",
+        "noDestinations": "Aucune destination définie",
+        "encrypted": "Chiffrée",
+        "yes": "Oui",
+        "no": "Non",
+        "retention": "Rétention"
+    },
+    "operations": {
+        "toggleSuccess_enabled_one": "La tâche a été activée.",
+        "toggleSuccess_enabled_many": "Les tâches ont été activées.",
+        "toggleSuccess_enabled_other": "Les tâches ont été activées.",
+        "toggleSuccess_disabled_one": "La tâche a été désactivée.",
+        "toggleSuccess_disabled_many": "Les tâches ont été désactivées.",
+        "toggleSuccess_disabled_other": "Les tâches ont été désactivées.",
+        "deleteSuccess_one": "La tâche a été supprimée.",
+        "deleteSuccess_many": "Les tâches ont été supprimées.",
+        "deleteSuccess_other": "Les tâches ont été supprimées."
+    },
+    "add": {
+        "title": "Ajouter une tâche à l'échelle du serveur",
+        "replicationTitle": "Réplication externe à l'échelle du serveur",
+        "replicationDescription": "Crée des répliques en direct de toutes les bases de données de votre cluster, chacune étant répliquée vers une base de données RavenDB du même nom dans un autre cluster.",
+        "backupTitle": "Sauvegarde à l'échelle du serveur",
+        "backupDescription": "Crée des sauvegardes ou des snapshots périodiques de toutes les bases de données de votre cluster, avec la planification, la rétention et la destination gérées depuis une seule tâche."
+    },
+    "about": {
+        "heading": "À propos de cette vue",
+        "description": "Obtenir plus d'informations sur cette fonctionnalité",
+        "intro": "Les <strong>tâches à l'échelle du serveur</strong> sont des tâches en cours, définies une seule fois au niveau du cluster et appliquées à toutes les bases de données du cluster.",
+        "backupItem": "La <strong>sauvegarde à l'échelle du serveur</strong> crée des sauvegardes ou des snapshots périodiques de toutes les bases de données de votre cluster.",
+        "replicationItem": "La <strong>réplication externe à l'échelle du serveur</strong> crée des répliques en direct de toutes les bases de données dans un autre cluster.",
+        "exclusion": "Certaines bases de données peuvent être exclues de chaque tâche."
+    }
+}

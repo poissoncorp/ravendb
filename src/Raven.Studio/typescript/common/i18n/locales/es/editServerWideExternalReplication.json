@@ -1,0 +1,61 @@
+{
+  "licenseRestricted": "Tu licencia actual no admite esta función.<br /><a href='{{upgradeUrl}}' target='_blank'>Mejora tu plan</a> para acceder.",
+  "heading_new": "Nueva replicación externa a nivel de servidor",
+  "heading_edit": "Editar replicación externa a nivel de servidor",
+  "cancelTitle": "Volver a la vista de tareas a nivel de servidor",
+  "taskName": "Nombre de la tarea",
+  "taskNamePlaceholder": "Escribe un nombre para la tarea de replicación a nivel de servidor (opcional)",
+  "taskState": "Estado de la tarea",
+  "stateEnabled": "Habilitada",
+  "stateDisabled": "Deshabilitada",
+  "delayTimeTitle": "Establecer un tiempo de retraso para la tarea",
+  "setDelayTime": "Establecer tiempo de retraso de la replicación",
+  "delayTime": "Tiempo de retraso",
+  "responsibleNodeTitle": "Actívalo para establecer un nodo responsable de la tarea",
+  "setResponsibleNode": "Establecer nodo responsable",
+  "excludeDatabases": {
+    "title": "Selecciona las bases de datos que se excluirán de la replicación externa a nivel de servidor",
+    "label": "Excluir bases de datos",
+    "placeholder": "Selecciona (o escribe) una base de datos para excluirla",
+    "add": "Agregar base de datos",
+    "excludedHeading": "Bases de datos excluidas:",
+    "removeTitle": "Quitar base de datos"
+  },
+  "connectionString": {
+    "label": "Cadena de conexión",
+    "createdPerDatabase": "Se creará automáticamente una cadena de conexión para cada base de datos.",
+    "sourceNameAsDestination": "El nombre de la base de datos de origen se usará como base de datos de destino.",
+    "discoveryUrls": "URL de descubrimiento",
+    "discoveryUrlPlaceholder": "Escribe la URL de descubrimiento que quieres agregar",
+    "addUrl": "Agregar URL",
+    "removeUrlTitle": "Quitar URL",
+    "testUrlTitle": "Probar la conexión con la URL"
+  },
+  "testConnection": {
+    "success": "Se conectó correctamente con el nodo",
+    "failed": "¡Falló la prueba de conexión!",
+    "details_hide": "ocultar detalles",
+    "details_show": "mostrar detalles",
+    "aboutError": "Acerca de este error",
+    "endpoints": "Cada servidor de RavenDB tiene endpoints HTTP y TCP. El primero se usa para la administración del sistema y las solicitudes REST entre cliente y servidor; el segundo, para la comunicación entre servidores y la comunicación avanzada entre cliente y servidor.",
+    "tcpAfterHttp": "La prueba de conexión solo comprueba el endpoint TCP después de una conexión HTTP correcta.",
+    "httpSucceeded": "Parece que el servidor actual pudo conectarse al servidor deseado mediante HTTP, pero no pudo conectarse mediante TCP.",
+    "httpFailed": "Parece que el servidor actual no pudo conectarse al nodo deseado mediante HTTP.",
+    "pleaseVerify": "Comprueba que:",
+    "urlCorrect": "La URL es correcta",
+    "machinesRunning": "RavenDB y el equipo de destino están en funcionamiento",
+    "noFirewall": "Ningún firewall de ninguno de los equipos bloquea el uso de esa URL",
+    "noNetworkConfig": "Ninguna configuración de red impide la comunicación"
+  },
+  "about": {
+    "serverWideTask": "Al definir una <strong>tarea de replicación externa a nivel de servidor</strong> se creará una tarea de replicación externa en curso para cada base de datos del clúster.",
+    "excludeItem": "Puedes seleccionar bases de datos concretas para excluirlas de la tarea.",
+    "configurationsItem": "La configuración de la tarea a nivel de servidor se aplicará a la tarea en curso que se cree para cada base de datos.",
+    "connectionString": "La <strong>cadena de conexión</strong> que usará la tarea de cada base de datos se compondrá de:",
+    "discoveryUrlsItem": "Las URL de descubrimiento indicadas aquí.",
+    "databaseNameItem": "El nombre de la base de datos de destino será el de cada base de datos de origen."
+  },
+  "featureAvailability": {
+    "serverWideExternalReplication": "Replicación externa a nivel de servidor"
+  }
+}

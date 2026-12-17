@@ -1,0 +1,20 @@
+{
+    "title": "Destino",
+    "local": "Local",
+    "overrideViaScript": "Reemplazar la configuración mediante un script externo",
+    "backupDirectory": "Directorio de la copia de seguridad",
+    "folderPathPlaceholder_relative": "Ruta relativa de la copia de seguridad",
+    "folderPathPlaceholder_full": "Ruta completa del directorio de la copia de seguridad",
+    "location": {
+        "heading": "Los archivos de la copia de seguridad se crearán en:",
+        "nodeTag": "Etiqueta del nodo:",
+        "path": "Ruta:",
+        "error": "Error:",
+        "freeDiskSpace": "Espacio libre en disco:",
+        "total": "Total:",
+        "pathUnreachable": "(No se puede acceder a la ruta)"
+    },
+    "useCustomS3Host": "Usar un host de S3 personalizado",
+    "testCredentials": "Probar credenciales",
+    "createdInPath": "Los archivos de la copia de seguridad se crearán en la ruta:"
+}

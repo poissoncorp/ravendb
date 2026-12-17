@@ -1,0 +1,13 @@
+{
+  "checkDomainAvailabilityFailed": "Die Verfügbarkeit der Domain konnte nicht geprüft werden.",
+  "claimDomainFailed": "Die Domain-Informationen konnten nicht abgerufen werden.",
+  "configureClusterNodeFailed": "Der Cluster-Knoten konnte nicht konfiguriert werden.",
+  "extractNodesInfoFailed": "Die Konfigurationsparameter konnten nicht abgerufen werden.",
+  "finishSetupFailed": "Die Konfiguration konnte nicht gespeichert werden.",
+  "getIpsInfoFailed": "Die IP-Informationen konnten nicht abgerufen werden.",
+  "getSetupLocalNodeIpsFailed": "Die IP-Adressen der Setup-Knoten konnten nicht abgerufen werden.",
+  "getSetupParametersFailed": "Die Setup-Parameter konnten nicht abgerufen werden.",
+  "listHostsForCertificateFailed": "Die CNs konnten nicht aus dem Zertifikat gelesen werden.",
+  "loadAgreementFailed": "Die Let's-Encrypt-Vereinbarung konnte nicht geladen werden.",
+  "registrationInfoFailed": "Die Domain-Registrierung konnte nicht abgeschlossen werden."
+}

@@ -1,0 +1,12 @@
+{
+    "preferred": {
+        "selected": "Der ausgewählte Knoten ist der bevorzugte Knoten für diesen Task.",
+        "nodeDown": "Wenn dieser Knoten ausfällt, wählt der Cluster einen anderen Knoten der Datenbankgruppe für den Task aus."
+    },
+    "pinned": {
+        "selected": "Der ausgewählte Knoten ist jetzt für diesen Task angeheftet.",
+        "nodeDown": "Wenn dieser Knoten ausfällt, wird der Task nicht ausgeführt, da kein anderer Knoten dafür ausgewählt wird.",
+        "nodeRemoved": "Wird der Knoten aus der Datenbankgruppe entfernt, erfolgt ein Failover, da der Cluster einen anderen Knoten für den Task auswählt."
+    },
+    "shardedNotRespected": "Diese Option wird bei Datenbanken mit Sharding nicht berücksichtigt."
+}

@@ -1,0 +1,34 @@
+{
+  "addTitle": "Salva o novo nó do cluster",
+  "add": "Adicionar",
+  "form": {
+    "urlPlaceholder": "Informe a URL do servidor",
+    "tag": "Tag",
+    "tagPlaceholder": "Especifique a tag do nó manualmente (opcional)",
+    "addAsWatcher": "Adicionar o nó como Watcher",
+    "watcherInfo": "Um Watcher é um nó sem direito a voto no cluster, mas totalmente gerenciado por ele. <br />Um Watcher pode receber bancos de dados e trabalho a ser executado.",
+    "useAvailableCores": "Usar os núcleos disponíveis",
+    "maxCores": "Número máximo de núcleos a usar",
+    "maxCoresPlaceholder": "Informe o número máximo de núcleos que o novo nó poderá usar"
+  },
+  "test": {
+    "title": "Testar a conexão com o nó recém-criado",
+    "button": "Testar conexão",
+    "success": "Conexão com o nó estabelecida",
+    "failed": "O teste de conexão falhou!",
+    "hideDetails": "ocultar detalhes",
+    "showDetails": "mostrar detalhes"
+  },
+  "about": {
+    "title": "Sobre este erro",
+    "endpoints": "Cada servidor RavenDB tem endpoints HTTP e TCP. O primeiro é usado para o gerenciamento do sistema e para as requisições REST entre cliente e servidor; o segundo, para a comunicação entre servidores e a comunicação avançada entre cliente e servidor.",
+    "tcpAfterHttp": "O teste de conexão só verifica o endpoint TCP depois de uma conexão HTTP bem-sucedida.",
+    "tcpFailed": "Parece que o servidor atual conseguiu se conectar ao servidor de destino por HTTP, mas não por TCP.",
+    "httpFailed": "Parece que o servidor atual não conseguiu se conectar ao nó de destino por HTTP.",
+    "verify": "Verifique se:",
+    "urlCorrect": "A URL está correta",
+    "upAndRunning": "O RavenDB e a máquina de destino estão em execução",
+    "noFirewall": "Nenhuma configuração de firewall em nenhuma das máquinas bloqueia o uso dessa URL",
+    "noNetworkConfig": "Nenhuma configuração de rede impede a comunicação"
+  }
+}

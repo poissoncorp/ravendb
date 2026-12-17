@@ -1,0 +1,261 @@
+{
+    "options": {
+        "title": "导入数据",
+        "description": "选择最适合需求的导入方式。",
+        "file": {
+            "title": "从文件（.ravendbdump）",
+            "description": "从单个 .ravendbdump 备份文件还原完整的数据库，包括文档、索引和设置。"
+        },
+        "ravenDb": {
+            "title": "从 RavenDB 服务器",
+            "description": "直接从另一个运行中的 RavenDB 服务器实例迁移所选的集合、文档和索引。"
+        },
+        "csv": {
+            "title": "从 CSV 文件",
+            "description": "将 CSV 文件的列映射到文档属性，把文档导入到新集合或现有集合。"
+        },
+        "sql": {
+            "title": "从 SQL",
+            "description": "使用连接字符串和自定义脚本将表转换为文档，从 SQL 数据库迁移数据。"
+        },
+        "noSql": {
+            "title": "从 NoSQL",
+            "description": "从 Azure Cosmos DB 导入文档。"
+        }
+    },
+    "sections": {
+        "selectFile": "选择要导入的文件",
+        "dataToImport": "要导入的数据",
+        "collectionsToImport": "要导入的集合",
+        "documentsAndExtensions": "文档和扩展数据",
+        "configurationToImport": "要导入的配置",
+        "databaseEntities": "数据库实体",
+        "databaseSettings": "数据库设置",
+        "importProcessingAndSecurity": "导入处理和安全"
+    },
+    "includeRequired": "注意：至少要选中一个“包含”选项。",
+    "toggleAll_select": "全选",
+    "toggleAll_deselect": "取消全选",
+    "close": "关闭",
+    "migrate": {
+        "title": "从其他 RavenDB 服务器迁移数据",
+        "overwriteNote": "注意：迁移将覆盖所有现有文档和索引。",
+        "migrateButton": "迁移数据库",
+        "serverUrl": "服务器 URL",
+        "skipCertificateValidation": "跳过服务器证书验证",
+        "serverVersion": "服务器版本",
+        "resourceType": "资源类型",
+        "resourceTypeDatabase": "数据库",
+        "authenticationMethod": "身份验证方式",
+        "authentication": {
+            "none": "无",
+            "apiKey": "API 密钥",
+            "windows": "Windows 凭据"
+        },
+        "userName": "用户名",
+        "password": "密码",
+        "domain": "域",
+        "apiKey": "API 密钥",
+        "enableBasicAuthentication": "允许通过不安全的 HTTP 使用基本身份验证",
+        "resourceName_database": "数据库名称",
+        "resourceName_fileSystem": "文件系统名称",
+        "unauthorized": "无权访问服务器，请输入凭据",
+        "versionNotAvailable": "不适用"
+    },
+    "importFile": {
+        "title": "从 .ravendbdump 文件导入数据",
+        "overwriteNote": "注意：导入将覆盖所有现有文档和索引。",
+        "importButton": "导入数据库",
+        "commandButton": "使用导入命令",
+        "uploadInProgressTitle": "正在上传",
+        "uploadInProgressMessage": "请等待上传完成。",
+        "ok": "确定",
+        "invalidOptions": "导入选项无效",
+        "nextTaskIdError": "无法获取下一个任务 ID。",
+        "commandModal": {
+            "title": "导入命令",
+            "description": "选择所用的 shell，并复制导入数据库转储的命令。"
+        },
+        "backupFile": "所选文件是 <strong>RavenDB 备份文件</strong>。要从 RavenDB 备份文件还原数据，请使用<strong>还原</strong>选项（位于“创建新数据库”下）。",
+        "licenseRestrictions": {
+            "title": "部分数据可能无法导入",
+            "description": "当前许可证不包含以下功能。此文件中的相关数据将被自动跳过。"
+        },
+        "otherRestrictions": {
+            "title": "部分数据无法导入",
+            "description": "以下功能对此数据库或当前证书不可用。此文件中的相关数据将被自动跳过。"
+        },
+        "minPeriod": {
+            "title": "频率受许可证限制",
+            "description": "当前许可证限制了以下设置的频率。如果此文件中的频率更短，整个导入将失败，请关闭相应设置以将其排除在导入之外。"
+        },
+        "collections": {
+            "title": "选择要导入的集合",
+            "importAll": "导入所有集合",
+            "customize": "自定义要导入的集合",
+            "inputLabel": "要导入的集合",
+            "add": "添加",
+            "collectionName": "集合名称",
+            "remove": "移除集合",
+            "nameRequired": "请输入集合名称"
+        },
+        "itemsWithoutDocuments": "导入 {{items}} 数据时未包含文档。将导出的文件导入到其他数据库时需要这些文档。",
+        "optimizationAndSecurity": "导入优化和安全",
+        "setMaxReadOps": "设置每秒最大读取操作数",
+        "maxReadOpsPlaceholder": "每秒最大读取操作数",
+        "isEncrypted": "导入的文件已加密",
+        "encryptionKeyPlaceholder": "键",
+        "encryptionKeyHint": "加密密钥（Base64 编码）",
+        "validation": {
+            "fileRequired": "请选择要导入的文件",
+            "snapshotFile": "所选文件是 RavenDB 快照文件，无法导入。要从 RavenDB 快照文件还原数据，请使用“还原”选项（位于“创建新数据库”下）。"
+        }
+    },
+    "documents": {
+        "title": "选择文档和扩展数据",
+        "toggles": {
+            "isIncludeDocuments": "包含文档",
+            "isIncludeAttachments": "包含附件",
+            "isIncludeCounters": "包含计数器",
+            "isIncludeRevisions": "包含修订",
+            "isIncludeTimeSeries": "包含时间序列",
+            "isIncludeTimeSeriesDeletedRanges": "包含时间序列已删除范围",
+            "isIncludeLegacyAttachments": "包含旧版附件",
+            "isIncludeDocumentsTombstones": "包含文档墓碑",
+            "isIncludeArtificialDocuments": "包含人工文档",
+            "isIncludeArchivedDocuments": "包含已归档文档",
+            "isIncludeExpiredDocuments": "包含已过期文档",
+            "isIncludeConflicts": "包含冲突",
+            "isIncludeCompareExchange": "包含 Compare Exchange",
+            "isIncludeCompareExchangeTombstones": "包含 Compare Exchange 墓碑",
+            "isIncludeSubscriptions": "包含订阅"
+        },
+        "artificialDocumentsInfo": "导入人工文档可能会导致使用 OutputReduceToCollection 的 Map-Reduce 索引导入出错。",
+        "archivedDocuments": "已归档文档",
+        "itemsWithoutDocuments": {
+            "counters": "计数器",
+            "timeSeries": "时间序列",
+            "revisions": "修订"
+        }
+    },
+    "configuration": {
+        "databaseEntities": "选择数据库实体",
+        "includeIndexes": "包含索引",
+        "includeIndexHistory": "包含索引历史",
+        "removeAnalyzers": "移除分析器",
+        "includeIdentities": "包含标识",
+        "includeTasks": "包含连接字符串和持续任务",
+        "customizeTasks_customize": "自定义",
+        "customizeTasks_reset": "重置为默认",
+        "ongoingTasks": "持续任务",
+        "selectAllOngoingTasks": "选择所有持续任务",
+        "connectionStrings": "连接字符串",
+        "selectAllConnectionStrings": "选择所有连接字符串",
+        "tasksDisabledInfo": "导入的持续任务默认处于禁用状态。",
+        "missingConnectionString": "选择此任务时未选择其连接字符串。该任务会被导入，但在此数据库中存在匹配的连接字符串之前不会运行。",
+        "databaseSettings": "选择数据库设置",
+        "importAllSettings": "导入所有设置",
+        "customizeSettings": "自定义",
+        "settingName": "设置名称",
+        "selectAllDatabaseSettings": "选择所有数据库设置"
+    },
+    "databaseSettings": {
+        "settings": "设置",
+        "conflictSolverConfig": "冲突解决器配置",
+        "client": "客户端配置",
+        "revisions": "修订配置",
+        "refresh": "文档刷新",
+        "expiration": "文档过期",
+        "documentsCompression": "文档压缩",
+        "schemaValidation": "文档 Schema",
+        "dataArchival": "数据归档",
+        "timeSeries": "时间序列配置",
+        "sorters": "自定义排序器",
+        "analyzers": "自定义分析器",
+        "postgreSqlIntegration": "PostgreSQL 集成"
+    },
+    "ongoingTasks": {
+        "periodicBackups": "定期备份",
+        "externalReplications": "外部复制",
+        "ravenEtls": "RavenDB ETL",
+        "sqlEtls": "SQL ETL",
+        "snowflakeEtls": "Snowflake ETL",
+        "olapEtls": "OLAP ETL",
+        "elasticSearchEtls": "Elasticsearch ETL",
+        "queueEtls": "队列 ETL（Kafka、RabbitMQ、Azure Queue Storage、Amazon SQS）",
+        "hubReplications": "Replication Hub",
+        "sinkReplications": "Replication Sink",
+        "embeddingsGeneration": "嵌入生成",
+        "genAi": "GenAI",
+        "cdcSinks": "CDC Sink",
+        "aiAgents": "AI 智能体",
+        "remoteAttachments": "远程附件"
+    },
+    "connectionStrings": {
+        "ravenConnectionStrings": "RavenDB 连接字符串",
+        "sqlConnectionStrings": "SQL 连接字符串",
+        "snowflakeConnectionStrings": "Snowflake 连接字符串",
+        "olapConnectionStrings": "OLAP 连接字符串",
+        "elasticSearchConnectionStrings": "Elasticsearch 连接字符串",
+        "queueConnectionStrings": "队列连接字符串（Kafka、RabbitMQ、Azure Queue Storage、Amazon SQS）",
+        "aiConnectionStrings": "AI 连接字符串"
+    },
+    "restrictions": {
+        "tooltip_license": "使用{{label}}创建的数据不会被导入：当前许可证不包含此功能",
+        "tooltip_sharding": "分片数据库不支持{{label}}，不会导入",
+        "tooltip_access": "当前证书的权限不足，无法导入{{label}}"
+    },
+    "transformScript": {
+        "title": "数据转换和完整性",
+        "useScript": "使用转换脚本",
+        "info": "转换脚本使用 JavaScript 编写",
+        "required": "启用转换脚本时，必须提供脚本",
+        "invalidJavaScript": "JavaScript 无效：{{message}}"
+    },
+    "resultModal": {
+        "title_import": "数据库导入",
+        "date": "日期",
+        "duration": "持续时间",
+        "status": "状态",
+        "shardProgress": "报告仅包含分片 #{{shardNumber}} 的进度。所有分片的操作完成后，将提供完整报告。",
+        "columns": {
+            "status": "状态",
+            "read": "读取",
+            "skipped": "已跳过",
+            "errors": "错误"
+        },
+        "datesInUtc": "所有日期均为 UTC",
+        "details_show": "显示详细信息",
+        "details_hide": "隐藏详细信息",
+        "operationStatus": {
+            "completed": "已完成",
+            "failed": "失败",
+            "canceled": "已取消",
+            "inProgress": "进行中"
+        },
+        "rows": {
+            "databaseRecord": "数据库记录",
+            "documents": "文档",
+            "attachments": "附件",
+            "counters": "计数器",
+            "timeSeries": "时间序列",
+            "tombstones": "墓碑",
+            "revisions": "修订",
+            "conflicts": "冲突",
+            "indexes": "索引",
+            "identities": "标识",
+            "compareExchange": "Compare Exchange",
+            "compareExchangeTombstones": "Compare Exchange 墓碑",
+            "subscriptions": "订阅",
+            "timeSeriesDeletedRanges": "时间序列已删除范围"
+        },
+        "rowStatus": {
+            "skipped": "已跳过",
+            "processedWithErrors": "已处理（有错误）",
+            "processed": "已处理",
+            "processing": "处理中",
+            "pending": "等待中",
+            "notProcessed": "未处理"
+        }
+    }
+}

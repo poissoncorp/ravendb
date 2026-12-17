@@ -1,0 +1,32 @@
+{
+  "addNodeSucceeded": "已将节点添加到集群",
+  "addNodeFailed": "无法将节点添加到集群",
+  "bootstrapSucceeded": "集群引导已完成。",
+  "bootstrapFailed": "无法引导集群",
+  "demoteNodeFailed": "无法降级节点",
+  "forceTimeoutSucceeded": "已强制超时",
+  "forceTimeoutFailed": "无法强制超时",
+  "getLogEntryFailed": "无法获取集群日志条目",
+  "getObserverDecisionsFailed": "无法获取集群观察者日志条目",
+  "leaderStepDownFailed": "无法让当前 Leader 退位",
+  "promoteNodeFailed": "无法提升节点",
+  "removeLogEntrySucceeded": "集群日志条目已删除",
+  "removeLogEntryFailed": "无法从集群中删除日志条目",
+  "setLicenseLimitsFailed": "无法设置新的许可证限制",
+  "setLicenseLimitsSucceeded": "已设置新的许可证限制",
+  "testFailed": {
+    "ai": "无法测试 AI 连接",
+    "amazonSqs": "无法测试 Amazon SQS 服务器连接",
+    "azureQueueStorage": "无法测试 Azure Queue Storage 服务器连接",
+    "azureServiceBus": "无法测试 Azure Service Bus 服务器连接",
+    "clusterNode": "无法测试连接",
+    "elasticSearch": "无法测试 Elasticsearch 连接",
+    "kafka": "无法测试 Kafka 服务器连接",
+    "rabbitMq": "无法测试 RabbitMQ 服务器连接",
+    "snowflake": "无法测试 Snowflake 连接",
+    "sql": "无法测试 SQL 连接"
+  },
+  "observerToggled_suspended": "集群观察者已暂停",
+  "observerToggled_resumed": "集群观察者已恢复",
+  "toggleObserverFailed": "无法切换集群观察者状态"
+}

@@ -1,0 +1,33 @@
+{
+  "forcePathStyle": "強制路徑樣式",
+  "forcePathStyleTitle": "是否對 S3 物件強制使用路徑樣式的 URL（例如 https://{Server-URL}/{Bucket-Name}，而不是 https://{Bucket-Name}.{Server-URL}）",
+  "disableChecksumValidation": "停用 Checksum 驗證",
+  "disableChecksumValidationTitle": "上傳時停用 S3 Checksum 驗證",
+  "customServerUrl": "自訂伺服器 URL",
+  "bucketName": "Bucket 名稱",
+  "bucketInfo": {
+    "storageName": "Bucket",
+    "targetOperationBackup": "備份"
+  },
+  "remoteFolderName": "遠端資料夾名稱",
+  "storageClass": "儲存類別",
+  "storageClassTitle": "選取儲存類別",
+  "region": "區域",
+  "regionPlaceholder": "選取 AWS 區域",
+  "accessKey": "Access Key",
+  "applicationKeyId": "應用程式金鑰 ID",
+  "secretKey": "Secret Key",
+  "applicationKey": "應用程式金鑰",
+  "sessionToken": "Session Token",
+  "viewHiddenCharactersTitle": "顯示隱藏的字元",
+  "hideCharactersTitle": "隱藏字元",
+  "validation": {
+    "bucketNameLength": "Bucket 名稱長度應為 3 到 63 個字元",
+    "allowedCharacters": "允許的字元為小寫字母、數字、句點和連字號",
+    "bucketNameStart": "Bucket 名稱應以數字或字母開頭",
+    "bucketNameEnd": "Bucket 名稱應以數字或字母結尾",
+    "consecutivePeriods": "Bucket 名稱不能包含連續的句點",
+    "dashesNextToPeriods": "Bucket 名稱中的連字號不能緊鄰句點（例如 \" -.\" 和/或 \".-\"）",
+    "ipAddress": "Bucket 名稱不能採用 IP 位址的格式（例如 192.168.5.4）"
+  }
+}

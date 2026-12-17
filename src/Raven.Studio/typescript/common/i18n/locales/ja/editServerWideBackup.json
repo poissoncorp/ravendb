@@ -1,0 +1,81 @@
+{
+  "heading_new": "新しいサーバー全体のバックアップタスク",
+  "heading_edit": "サーバー全体のバックアップタスクを編集",
+  "licenseRestrictedTooltip": "現在のライセンスではこの機能を利用できません。<br /><a>プランをアップグレード</a>してください。",
+  "cancelTitle": "サーバー全体のタスクの画面に戻る",
+  "taskName": "タスク名",
+  "taskNamePlaceholder": "サーバー全体のバックアップタスクの名前を入力",
+  "taskState": "タスクの状態",
+  "stateEnabled": "有効",
+  "stateDisabled": "無効",
+  "backupUploadMode": "バックアップのアップロードモード",
+  "backupType": "バックアップの種類",
+  "backupTypePlaceholder": "バックアップの種類を選択...",
+  "snapshotNotSupportedInSharded": "スナップショットは<icon/> シャーディングされたデータベースではサポートされていません",
+  "compressionAlgorithm": "圧縮アルゴリズム",
+  "compressionLevel": "圧縮レベル",
+  "responsibleNodeTitle": "オンにすると、タスクの担当ノードを設定します",
+  "setResponsibleNode": "担当ノードを設定",
+  "excludeIndexesTitle": "インデックスの定義のみをバックアップします。インデックスは復元時にこの定義から再構築されます。",
+  "excludeIndexes": "インデックスのデータを除外",
+  "excludeDatabases": {
+    "title": "サーバー全体のバックアップから除外するデータベースを選択",
+    "label": "除外するデータベース",
+    "placeholder": "除外するデータベースを選択 (または入力)",
+    "add": "データベースを追加",
+    "excludedHeading": "除外されたデータベース:",
+    "removeTitle": "データベースを削除",
+    "shardedTitle": "スナップショットはシャーディングされたデータベースではサポートされていません。既存および新規のシャーディングされたデータベースはこのタスクから除外されます。",
+    "shardedExcluded": "スナップショットがサポートされていないため、以下のシャーディングされたデータベースはすべて<strong>自動的に除外</strong>されます"
+  },
+  "schedule": {
+    "heading": "スケジュール",
+    "full": "フル",
+    "enableFull": "フルバックアップを有効にする",
+    "incremental": "増分",
+    "enableIncremental": "増分バックアップを有効にする"
+  },
+  "retention": {
+    "heading": "保持ポリシー",
+    "limitByAge": "経過期間でバックアップ数を制限する",
+    "minimumRetentionTime": "最小保持期間"
+  },
+  "encryption": {
+    "heading": "暗号化",
+    "encryptBackup": "バックアップを暗号化する",
+    "allowUnencrypted": "暗号化されたデータベースの暗号化なしバックアップを許可する",
+    "currentKey": "現在の暗号化キー",
+    "currentKeyTitle": "このキーは現在使用中です",
+    "changeKey": "暗号化キーを変更",
+    "keyConfigurationHeading": "暗号化キーの設定",
+    "selectNewKeyHeading": "新しい暗号化キーを選択",
+    "keyUsageNote": "このセクションで定義した暗号化キーは、バックアップ対象のデータベースが<strong>暗号化されていない</strong>場合にのみ使用されます。<br/>バックアップ対象のデータベースが<strong>暗号化されている</strong>場合は、データベース自体のキーでバックアップされます。"
+  },
+  "destinationDisabled": "このバックアップ先は管理者によって無効にされています",
+  "popovers": {
+    "bucketRequired": "このサーバー全体のバックアップを動作させるには、バケットを手動で作成しておく必要があります。",
+    "storageContainerRequired": "このサーバー全体のバックアップを動作させるには、ストレージコンテナーを手動で作成しておく必要があります。",
+    "vaultRequired": "このサーバー全体のバックアップを動作させるには、Vault を手動で作成しておく必要があります。",
+    "testCredentials": "「認証情報をテスト」ボタンで存在を確認できます。",
+    "bucketNamingGuidelines": "バケットの命名ガイドライン"
+  },
+  "about": {
+    "serverWideTask": "<strong>サーバー全体のバックアップタスク</strong>を定義すると、クラスター内の各データベースに対して継続的な定期バックアップタスクが作成されます。",
+    "excludeItem": "タスクから除外するデータベースを個別に選択できます。",
+    "configurationsItem": "サーバー全体のタスクで設定した内容は、データベースごとに作成される対応する継続バックアップタスクに適用されます。",
+    "configurationOptions": "設定できる項目:",
+    "backupTypeItem": "バックアップの種類 (バックアップまたはスナップショット) のカスタマイズ",
+    "backupKindsItem": "フルバックアップと増分バックアップの選択",
+    "retentionItem": "バックアップの保持期間の設定",
+    "destinationsItem": "バックアップファイルの保存先の指定",
+    "encryptionItem": "バックアップデータの暗号化によるセキュリティの強化",
+    "inAddition": "その他:",
+    "responsibleNodeItem": "このタスクを処理する担当ノードを設定できます。",
+    "disablingItem": "このタスクを無効にすると、データベースごとの対応するタスクも無効になります。",
+    "docsLink": "ヘルプ - サーバー全体のバックアップタスク"
+  },
+  "featureAvailability": {
+    "serverWideBackups": "サーバー全体のバックアップ",
+    "snapshotBackups": "スナップショットバックアップ"
+  }
+}

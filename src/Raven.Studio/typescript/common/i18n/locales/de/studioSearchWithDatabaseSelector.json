@@ -1,0 +1,54 @@
+{
+  "databaseSwitcher": {
+    "noDatabaseSelected": "Keine Datenbank ausgewählt",
+    "disabled": "Deaktiviert",
+    "environment": {
+      "production": "Prod",
+      "testing": "Test",
+      "development": "Dev"
+    }
+  },
+  "search": {
+    "placeholder_cmd": "Suchen mit ⌘ + K",
+    "placeholder_ctrl": "Suchen mit Strg + K",
+    "askAiAbout": "KI zu {{query}} fragen",
+    "askAi": "KI fragen",
+    "activeDatabase": "Aktive Datenbank",
+    "noActiveDatabase": "Keine aktive Datenbank<br/>Wählen Sie eine Datenbank im Selektor aus oder geben Sie ihren Namen ein",
+    "searchDatabase": "<b>{{name}}</b> durchsuchen<br/>Tippen Sie, um Ergebnisse in dieser Datenbank zu finden",
+    "noMatches": "Keine Treffer für <b>{{query}}</b> in <b>{{name}}</b>",
+    "refineSearch": "Verfeinern Sie Ihre Suche oder fragen Sie die KI",
+    "groups": {
+      "collections": "Collections",
+      "documents": "Dokumente",
+      "revisions": "Revisionen",
+      "indexes": "Indizes",
+      "tasks": "Tasks",
+      "settings": "Einstellungen",
+      "stats": "Statistiken",
+      "aiHub": "KI-Hub"
+    },
+    "switchActiveDatabase": "Aktive Datenbank wechseln",
+    "databaseSearchTerms": {
+      "db": "db",
+      "database": "Datenbank",
+      "activeDatabase": "Aktive Datenbank",
+      "selectDatabase": "Datenbank auswählen"
+    },
+    "server": "Server",
+    "legend": {
+      "moveUp": "Nach oben",
+      "moveDown": "Nach unten",
+      "moveRight": "Nach rechts",
+      "moveLeft": "Nach links",
+      "select": "Auswählen",
+      "close": "Schließen",
+      "keys": {
+        "alt": "ALT",
+        "enter": "Eingabe",
+        "esc": "Esc",
+        "ctrl": "Strg"
+      }
+    }
+  }
+}

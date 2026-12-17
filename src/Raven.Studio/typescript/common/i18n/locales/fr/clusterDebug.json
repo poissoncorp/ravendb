@@ -1,0 +1,84 @@
+{
+    "title": "Débogage du cluster",
+    "about": {
+        "intro": "Cette vue affiche l'état du log des commandes Raft et ses entrées pour chaque nœud du cluster.",
+        "summary": "<strong>Résumé</strong> :<br/>Affiche les statistiques du log des commandes Raft de chaque nœud, ainsi que l'état de connexion du nœud aux autres nœuds du cluster.",
+        "logEntries": "<strong>Entrées de log</strong> :<br/>Liste toutes les entrées du log de chaque nœud. Chaque entrée représente une commande Raft ajoutée au log, avec son statut. Une taille de 0 indique que la commande a été validée sur le nœud."
+    },
+    "globalInfo": {
+        "term": "Mandat",
+        "clusterVersion": "Version du cluster"
+    },
+    "node": "Nœud {{nodeTag}}",
+    "currentNode": "Actuel",
+    "summary": {
+        "heading": "Résumé",
+        "rawJsonTitle": "Afficher les informations et les entrées brutes du log Raft (JSON)",
+        "rolePhase": "Rôle / Phase",
+        "rolePhaseInfo": {
+            "role": "Rôle du nœud :<br/>(<i>Leader, Follower, Candidate ou Passive</i>).",
+            "phase": "Les Followers indiquent aussi leur phase actuelle :<br/>(<i>Initial, Negotiation, Snapshot ou Steady</i>)."
+        },
+        "unableToConnect": "Connexion impossible",
+        "connectionIssue": "Problème de connexion avec <icon/> {{nodeTag}}",
+        "installingSnapshot": "{{role}} / Installation du snapshot",
+        "viewDetails": "Afficher les détails",
+        "snapshotDialogTitle": "Progression de l'installation du snapshot du cluster pour le nœud : {{nodeTag}}",
+        "progress": "Progression",
+        "progressInfo": "Pourcentage de commandes Raft validées sur le nœud par rapport au total du log.",
+        "firstEntryIndex": "Index de la première entrée : <strong>{{index}}</strong>",
+        "lastCommitIndexDetail": "Index du dernier commit : <strong>{{index}}</strong>",
+        "lastLogEntryIndex": "Index de la dernière entrée de log : <strong>{{index}}</strong>",
+        "queueSize": "Taille de la file",
+        "queueSizeInfo": "Nombre de commandes Raft restant à valider sur le nœud.",
+        "lastCommitIndex": "Index du dernier commit",
+        "lastCommitIndexInfo": "L'index de la dernière commande Raft validée sur le nœud.",
+        "warning": "Avertissement :",
+        "noCommits": "Aucun commit depuis plus de 2 minutes",
+        "lastCommittedDate": "Date du dernier commit",
+        "lastCommittedDateInfo": "Le moment où la dernière commande Raft a été validée sur le nœud.",
+        "notAvailable": "n/d",
+        "lastAppendDate": "Date du dernier ajout",
+        "lastAppendDateInfo": "Le moment où la dernière commande a été ajoutée au log Raft.",
+        "localVersion": "Version locale",
+        "localVersionInfo": {
+            "commandId": "Chaque commande Raft a un numéro d'identification (distinct de l'index du log). Les versions plus récentes de RavenDB peuvent introduire des commandes dont le numéro de version est plus élevé et inconnu des nœuds qui exécutent des versions plus anciennes.",
+            "highestVersion": "Cette valeur indique le numéro de version de commande Raft le plus élevé connu du nœud."
+        },
+        "connection": "Connexion",
+        "connectionInfo": "L'état de connexion du nœud aux autres nœuds du cluster.",
+        "connectionDetailsTitle": "Cliquez pour afficher les détails de la connexion",
+        "connectionDialogTitle": "Détails de la connexion",
+        "criticalError": "Erreur critique du cluster",
+        "viewError": "Afficher l'erreur",
+        "goToNode": "Pour voir les détails de l'erreur, accédez au nœud {{nodeTag}}",
+        "criticalErrorNotFound": "Alerte d'erreur critique introuvable"
+    },
+    "snapshotInstallation": {
+        "time": "Heure",
+        "message": "Message"
+    },
+    "entries": {
+        "heading": "Entrées de log",
+        "columns": {
+            "preview": "Aperçu",
+            "previewTitle": "Afficher l'aperçu de l'élément",
+            "index": "Index",
+            "commandType": "Type de commande",
+            "created": "Création",
+            "size": "Taille",
+            "term": "Mandat",
+            "status": "Statut",
+            "statusCommitted": "Validée",
+            "statusAppended": "Ajoutée",
+            "deleteTitle": "Supprimer l'entrée de log"
+        },
+        "previewDialogTitle": "Entrée du log du cluster",
+        "deleteConfirm": {
+            "title": "Supprimer l'entrée de log ?",
+            "confirmText": "Je comprends le risque, supprimer",
+            "message": "Vous êtes sur le point de supprimer l'entrée de log dont l'index est <code>{{index}}</code>.",
+            "warning": "La suppression d'une entrée du log des commandes Raft peut entraîner des incohérences de données et une instabilité du cluster. Si tous les nœuds sont connectés et qu'aucune erreur réseau ne survient, cette commande Raft sera supprimée de TOUS les nœuds du cluster. Procédez avec prudence."
+        }
+    }
+}

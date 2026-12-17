@@ -1,0 +1,56 @@
+{
+    "titleFallback": "AI Agent",
+    "loadError": "無法載入組態",
+    "tokensUsed": "已使用的 Token：{{tokens}}",
+    "disabledBadge": "已停用",
+    "about": {
+        "chatView": "在此聊天檢視中，可向 Agent 傳送使用者提示詞，這些提示詞會轉送給 LLM，並接收其回覆，藉此與 Agent 互動。",
+        "tools": "必要時，LLM 可以指示 Agent 呼叫預先定義的工具，用於執行查詢並從資料庫擷取資料，或執行特定動作。",
+        "interaction": "可以查看 Agent 與 LLM 之間的完整互動，包括對話期間觸發的工具呼叫。在聊天顯示和原始資料格式之間切換，即可查看每個使用者請求的處理方式。",
+        "storage": "聊天 Session 儲存在 <code>@conversations</code> 集合中的專用文件裡。"
+    },
+    "newChat": "新增聊天",
+    "newChatTitle": "按一下使用此 Agent 與 LLM 開始新的聊天",
+    "editDocument": "編輯文件",
+    "editConfiguration": "編輯組態",
+    "rawData": "原始資料",
+    "rawDataTitle": "開啟後，以原始資料格式查看聊天通訊",
+    "persistence": {
+        "heading": "定義對話 ID 或前綴以及到期時間",
+        "headingInfo": "聊天對話以文件形式儲存在 <code>@conversations</code> 集合中。<br/><br/>可設定文件 ID 前綴，以及這些文件是否在一段時間後到期。",
+        "idPrefixLabel": "對話 ID 或前綴",
+        "idPrefixInfo": "使用此 Agent 建立的每個已儲存聊天的文件 ID 所用的前綴。",
+        "idPrefixPlaceholder": "例如 Chats/",
+        "enableExpiration": "啟用文件到期",
+        "setExpiration": "設定到期時間",
+        "setExpirationInfo": "開啟後，對話文件會在指定時間後自動刪除。<br/>如果停用，這些文件將被永久保留。"
+    },
+    "documentUpdated": "此文件已更新。若要在聊天中查看最新版本，請<button>按一下此處重新整理</button>。",
+    "documentDeleted": "此文件已刪除，<a>按一下此處查看最近的對話</a>。",
+    "attachments": {
+        "dropzoneIconsAlt": "檔案圖示",
+        "dropzoneTitle": "拖放檔案以將其新增到對話",
+        "supportedTypes": "支援的類型：{{types}}",
+        "unsupportedFileType": "不支援的檔案類型：{{files}}",
+        "removeTitle": "移除附件",
+        "addTitle": "新增附件",
+        "chooseLocation": "選取位置",
+        "localFiles": "本機檔案",
+        "documentAttachments": "文件附件",
+        "documentId": "文件 ID",
+        "documentIdPlaceholder": "輸入文件 ID 前綴",
+        "noDocuments": "找不到文件",
+        "addToPrompt": "新增到提示詞",
+        "loadError": "無法載入附件",
+        "noAttachments": "找不到附件",
+        "selectAtLeastOne": "請至少選取一個附件"
+    },
+    "prompt": {
+        "placeholder": "向 Agent 提問",
+        "required_other": "提示詞為必填",
+        "position": "第 {{current}} 個，共 {{total}} 個",
+        "addTitle": "新增提示詞",
+        "addAnother": "再新增一個提示詞",
+        "remove": "移除提示詞"
+    }
+}

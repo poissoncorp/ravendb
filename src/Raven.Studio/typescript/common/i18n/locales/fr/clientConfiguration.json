@@ -1,0 +1,48 @@
+{
+    "title": "Configuration du client",
+    "loadError": "Impossible de charger la configuration du client",
+    "serverWideLinkTitle": "Ouvrir la vue de configuration du client à l'échelle du serveur",
+    "serverWideLink": "Aller à la configuration du client à l'échelle du serveur",
+    "useServerConfig": "Utiliser la configuration du serveur",
+    "useDatabaseConfig": "Utiliser la configuration de la base de données",
+    "serverConfigHeading": "Configuration du serveur",
+    "serverSettingsTitle": "Paramètres du serveur",
+    "databaseConfigHeading": "Configuration de la base de données",
+    "identityPartsSeparator": {
+        "label": "Séparateur des parties d'identité",
+        "info": "Définissez le séparateur par défaut des ID de document générés automatiquement (<i>Identity</i>, <i>HiLo</i> et <i>côté serveur</i>).<br/>Utilisez n'importe quel caractère sauf <code>'|'</code> (barre verticale).",
+        "placeholder": "'/' (par défaut)"
+    },
+    "maxRequests": {
+        "label": "Nombre maximal de requêtes par session",
+        "serverInfo": "Définissez ce nombre pour limiter les requêtes (<code>Reads</code> & <code>Writes</code>) par session dans l'API cliente.",
+        "databaseInfo": "Définissez ce nombre pour limiter les requêtes<br/>(<code>Reads</code> & <code>Writes</code>) par session dans l'API cliente.",
+        "placeholder": "30 (par défaut)"
+    },
+    "loadBalancing": {
+        "heading": "Répartition de charge des requêtes clientes",
+        "tutorialLinkTitle": "Ouvrir la documentation",
+        "tutorialLink": "Tutoriel sur la répartition de charge",
+        "behaviorLabel": "Comportement de répartition de charge",
+        "behaviorInfo": "Définissez la méthode de répartition de charge des requêtes de <strong>lecture</strong> et d'<strong>écriture</strong>.",
+        "behaviorInfoNone": "<code>None</code><br/>Requêtes de <strong>lecture</strong> : le nœud ciblé par le client dépend de la configuration du comportement de répartition des lectures.<br/>Requêtes d'<strong>écriture</strong> : envoyées au nœud préféré.",
+        "behaviorInfoSessionContext": "<code>Use session context</code><br/>Les sessions auxquelles le même contexte est attribué voient toutes leurs requêtes de <strong>lecture et d'écriture</strong> acheminées vers le même nœud.<br/>Le contexte de session est un hash d'une chaîne de contexte (fournie par le client) et d'un seed facultatif.",
+        "nonePlaceholder": "Aucun",
+        "seedLabel": "Seed",
+        "seedInfo": "Un nombre seed facultatif.<br/>Utilisé lors du hachage du contexte de session.",
+        "seedPlaceholder": "0 (par défaut)",
+        "readBehaviorLabel": "Comportement de répartition des lectures",
+        "readBehaviorInfo": "Définissez la méthode de répartition que le client utilise pour accéder à un nœud avec des requêtes <code>Read</code>.<br/>Les requêtes <code>Write</code> sont envoyées au nœud préféré."
+    },
+    "about": {
+        "viewItem": "Voici la vue de <strong>configuration du client de la base de données</strong>.<br/>Les valeurs définies ici s'appliquent à tout client qui communique avec cette base de données.",
+        "overrideServerWideItem": "Si la vue de <strong>configuration du client à l'échelle du serveur</strong> contient des valeurs,<br/> cette vue permet de les remplacer<br/> et de personnaliser certaines valeurs pour cette base de données.",
+        "overrideClientItem": "Définir la configuration du client sur le serveur depuis cette vue <strong>remplace</strong> les paramètres existants du client, initialement définis par votre code client.",
+        "updateItem": "Lorsque la configuration du client est modifiée sur le serveur, le client en cours d'exécution reçoit les paramètres mis à jour à sa prochaine requête au serveur.",
+        "dynamicControlItem": "Les administrateurs peuvent ainsi <strong>contrôler dynamiquement le comportement du client</strong>, même après son démarrage, par exemple ajuster à la volée la répartition de charge des requêtes clientes selon l'évolution de la demande.",
+        "docsLink": "Documentation - Configuration du client"
+    },
+    "featureAvailability": {
+        "clientConfiguration": "Configuration du client"
+    }
+}

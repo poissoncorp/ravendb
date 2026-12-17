@@ -1,0 +1,11 @@
+{
+    "navigation": {
+        "previous": "前へ",
+        "next": "次へ"
+    },
+    "unsavedChanges": {
+        "title": "未保存の変更",
+        "message": "未保存の変更があります。破棄しますか？",
+        "confirm": "破棄"
+    }
+}

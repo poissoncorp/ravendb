@@ -1,0 +1,33 @@
+{
+  "title": "Revertir documentos a sus revisiones",
+  "revertButton": "Revertir",
+  "revertTooltip_all": "Revertir los documentos de todas las colecciones al momento indicado",
+  "revertTooltip_selected": "Revertir los documentos de las colecciones seleccionadas al momento indicado",
+  "confirmTitle": "¿Revertir el estado de los documentos a la fecha {{pointInTime}}?",
+  "backLink": "Volver a la vista de revisiones",
+  "backLinkTitle": "Ir a la vista de revisiones de documentos",
+  "pointInTime": {
+    "label": "Momento",
+    "placeholder": "Selecciona el momento",
+    "localAddon": "local"
+  },
+  "timeWindow": {
+    "label": "Ventana de tiempo",
+    "placeholder": "predeterminado ({{value}})",
+    "units": {
+      "minutes": "minutos",
+      "hours": "horas",
+      "days": "días"
+    }
+  },
+  "about": {
+    "intro": "Usa esta vista para revertir documentos a las revisiones que tenían en el <strong>momento</strong> indicado.<br/>Puedes revertir los documentos de todas las colecciones o solo los de las colecciones seleccionadas.",
+    "timeWindow": "El parámetro <strong>Ventana de tiempo</strong> sirve para optimizar el rendimiento: como las revisiones no están ordenadas por fecha, el proceso de reversión se detiene al encontrar un documento con revisiones fuera de la ventana.",
+    "effects": "Según el <strong>momento</strong> indicado,<br/>al ejecutarse el proceso de reversión se aplicará lo siguiente:",
+    "modifiedItem": "Los documentos <strong><em>modificados</em></strong> después del momento <code>{{pointInTime}}</code> se revertirán (creando una revisión nueva) a la última versión anterior a <code>{{pointInTime}}</code>.",
+    "limitItem": "Si una colección tiene un límite máximo de revisiones y todas se <strong><em>crearon</em></strong> después del momento <code>{{pointInTime}}</code>, se usará la revisión más antigua.",
+    "createdItem": "Los documentos <strong><em>creados</em></strong> después del momento <code>{{pointInTime}}</code> se moverán a la <strong><em>papelera de revisiones</em></strong>.",
+    "remainingItem": "Los demás documentos no se modificarán.",
+    "docsLink": "Documentación - Revertir documentos a sus revisiones"
+  }
+}

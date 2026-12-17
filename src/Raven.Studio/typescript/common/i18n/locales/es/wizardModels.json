@@ -1,0 +1,30 @@
+{
+  "certificate": {
+    "cnRequired": "El certificado debe contener al menos un CN o un nombre alternativo del sujeto."
+  },
+  "continueSetup": {
+    "invalidNodesConfiguration": "La configuración de nodos del archivo zip no es válida"
+  },
+  "domain": {
+    "invalidCharacters": "El nombre de dominio solo puede contener A-Z, a-z, 0-9 y '-'",
+    "invalidHyphen": "El nombre de dominio no puede empezar ni terminar con '-'",
+    "taken": "Ese nombre de dominio ya está en uso."
+  },
+  "ip": {
+    "localhostOnDocker": "No se permite una dirección IP de localhost al ejecutar en Docker",
+    "urlNotAllowed": "Se esperaba una dirección IP o un nombre de host válido, no una URL"
+  },
+  "node": {
+    "reservedTag": "Es una etiqueta reservada.",
+    "upperCaseTag": "La etiqueta del nodo solo puede contener letras mayúsculas.",
+    "externalIpRequired": "Este campo es obligatorio cuando una dirección contiene un nombre de host o 0.0.0.0",
+    "hostnameRequired": "Este campo es obligatorio",
+    "ipRequired": "Define al menos una IP para este nodo"
+  },
+  "setup": {
+    "packageText_zipOnly": "El asistente de configuración solo creará un paquete de configuración para una instalación externa. El servidor actual NO se modificará.",
+    "packageText_unsecured": "El asistente de configuración configurará el servidor actual. Solo se creará un paquete de configuración si se configuran varios nodos.",
+    "packageText_secure": "El asistente de configuración creará un paquete de configuración Y configurará el servidor actual.",
+    "nodeRequired": "Se requiere al menos un nodo"
+  }
+}

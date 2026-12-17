@@ -1,0 +1,21 @@
+{
+  "title": "データのアーカイブ",
+  "loadError": "データのアーカイブの設定を読み込めませんでした",
+  "saveSuccess": "データのアーカイブの構成を保存しました",
+  "enableSwitch": "データのアーカイブを有効にする",
+  "customFrequencySwitch": "アーカイブの頻度を指定する",
+  "frequencyPlaceholder": "既定（{{seconds}}）",
+  "secondsAddon": "秒",
+  "maxItemsSwitch": "1 回の実行で処理するドキュメントの最大数を指定する",
+  "itemsAddon": "件",
+  "about": {
+    "intro": "<strong>データのアーカイブ</strong>を有効にすると、次のように動作します。",
+    "scanItem": "サーバーは指定された<strong>頻度</strong>でデータベースをスキャンし、アーカイブすべきドキュメントを探します。",
+    "metadataItem": "<code>@archive-at</code> メタデータプロパティを持ち、その時刻がスキャン時点で過ぎているドキュメントは、アーカイブされます。",
+    "compressedItem": "アーカイブされたドキュメントは圧縮されます",
+    "replacedItem": "<code>@archive-at</code> メタデータプロパティは <code>@archived: true</code> に置き換えられます",
+    "indexingItem": "インデックスやサブスクリプションごとに、アーカイブされたドキュメントをインデックス作成とサブスクリプションの処理に含めるかどうかを設定できます",
+    "exampleLabel": "アーカイブが予定されているドキュメントの例:",
+    "docsLink": "ヘルプ - データのアーカイブ - 概要"
+  }
+}

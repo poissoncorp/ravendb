@@ -1,0 +1,21 @@
+{
+  "title": "資料封存",
+  "loadError": "無法載入資料封存設定",
+  "saveSuccess": "已儲存資料封存組態",
+  "enableSwitch": "啟用資料封存",
+  "customFrequencySwitch": "設定自訂封存頻率",
+  "frequencyPlaceholder": "預設（{{seconds}}）",
+  "secondsAddon": "秒",
+  "maxItemsSwitch": "設定單次執行處理的文件數上限",
+  "itemsAddon": "份文件",
+  "about": {
+    "intro": "啟用<strong>資料封存</strong>後：",
+    "scanItem": "伺服器會依指定的<strong>頻率</strong>掃描資料庫，尋找應封存的文件。",
+    "metadataItem": "掃描時，任何 <code>@archive-at</code> 中繼資料屬性所指時間已過的文件都會被封存：",
+    "compressedItem": "封存的文件會被壓縮",
+    "replacedItem": "<code>@archive-at</code> 中繼資料屬性會被取代為：<code>@archived: true</code>",
+    "indexingItem": "可針對每個索引/訂閱，設定已封存的文件是否參與索引和訂閱處理",
+    "exampleLabel": "排定封存的文件範例：",
+    "docsLink": "說明文件 - 資料封存 - 概觀"
+  }
+}

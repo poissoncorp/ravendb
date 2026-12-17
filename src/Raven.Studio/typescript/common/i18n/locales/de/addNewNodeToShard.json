@@ -1,0 +1,12 @@
+{
+    "title": "Neuen Knoten zum Shard hinzufügen",
+    "nodeTag": "Knoten-Tag",
+    "node": "Knoten {{nodeTag}}",
+    "selectClusterNode": "Cluster-Knoten auswählen",
+    "mentorTooltip": "Der Mentor-Knoten ist dafür zuständig, Daten auf den neu hinzugefügten Knoten zu replizieren.",
+    "setPreferredMentor": "Bevorzugten Mentor-Knoten festlegen",
+    "preferredMentor": "Bevorzugter Mentor",
+    "selectPreferredMentor": "Bevorzugten Mentor auswählen",
+    "encryptionConfiguration": "Verschlüsselungskonfiguration",
+    "addNode": "Knoten hinzufügen"
+}

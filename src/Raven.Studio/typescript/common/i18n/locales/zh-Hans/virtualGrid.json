@@ -1,0 +1,48 @@
+{
+    "columns": {
+        "toggleSelection": "切换选择",
+        "preview": "预览",
+        "previewTitle": "显示项预览",
+        "node": "节点",
+        "nodes": "节点",
+        "timeSeries": "时间序列",
+        "documentFlags": "文档标志"
+    },
+    "row": {
+        "loadError": "无法加载数据"
+    },
+    "cell": {
+        "error": "错误！",
+        "goToNode": "转到节点 {{nodeTag}} 上的 {{description}}"
+    },
+    "flags": {
+        "attachments": "附件",
+        "revisions": "修订",
+        "counters": "计数器",
+        "timeSeries": "时间序列",
+        "archived": "已归档",
+        "shard": "分片 #"
+    },
+    "timeSeries": {
+        "iconTitle": "时间序列",
+        "points": "数据点",
+        "buckets": "分桶",
+        "dateRange": "日期范围",
+        "notAvailable": "不适用",
+        "showValues": "显示时间序列的值",
+        "plotTitle": "绘制时间序列图",
+        "plotTitle_noData": "没有可绘制的数据",
+        "plotTitle_groupedByTag": "仅当时间序列数据未按“tag”分组时才可使用图表"
+    },
+    "preview": {
+        "dateLabel_utc": "UTC：",
+        "dateLabel_local": "本地：",
+        "relative": "相对：",
+        "copyToClipboard": "复制到剪贴板",
+        "copied": "已复制！",
+        "copiedMessage": "项已复制到剪贴板",
+        "documentTitle": "文档预览",
+        "documentIdTitle": "文档：{{id}}",
+        "documentIdTitle_sharded": "文档：{{id}}（分片 #{{shardNumber}}）"
+    }
+}

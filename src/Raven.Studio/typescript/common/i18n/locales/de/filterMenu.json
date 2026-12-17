@@ -1,0 +1,10 @@
+{
+    "toggleLabel_one": "{{title}} ({{count}} aktiv)",
+    "toggleLabel_other": "{{title}} ({{count}} aktiv)",
+    "title": "Filter",
+    "clear": "Zurücksetzen",
+    "categoryActive": "(aktiv)",
+    "changeFilter": "Filter „{{category}}“ ändern",
+    "clearFilter": "Filter „{{category}}“ zurücksetzen",
+    "backToFilters": "Zurück zu den Filtern"
+}

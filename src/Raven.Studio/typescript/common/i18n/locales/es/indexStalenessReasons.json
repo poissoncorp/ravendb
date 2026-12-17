@@ -1,0 +1,7 @@
+{
+  "heading_stale": "El índice {{indexName}} está desactualizado.",
+  "heading_upToDate": "El índice {{indexName}} está al día.",
+  "location": "Ubicación:",
+  "reasonsIntro": "Estos motivos impiden que el índice esté al día:",
+  "close": "Cerrar"
+}

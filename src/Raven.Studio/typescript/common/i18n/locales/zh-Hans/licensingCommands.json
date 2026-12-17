@@ -1,0 +1,18 @@
+{
+  "saveLicenseSettingsFailed": "无法保存许可证设置",
+  "licenseUpdated": "许可证已更新",
+  "activationDisabled": "此服务器已禁用许可证激活",
+  "activateFailed": "无法激活许可证",
+  "licenseFetched_expired": "已获取许可证，但仍处于过期状态",
+  "licenseFetched_same": "已获取许可证，但与当前许可证相同",
+  "getChangeLogFailed": "无法获取更改日志",
+  "getLimitsUsageFailed": "无法获取许可证限制的使用情况",
+  "noLicenseServerConnection": "无法连接到 RavenDB 许可证服务器",
+  "getConfigurationSettingsFailed": "无法获取许可证配置设置",
+  "getStatusFailed": "无法获取许可证状态",
+  "tooManyRequests_other": "请求过多，请稍后重试。（{{count}} 分钟）",
+  "generateLicenseFailed": "无法生成许可证。",
+  "getSupportInfoFailed": "无法获取许可证支持信息",
+  "verificationFailed": "许可证验证失败",
+  "renewFailed": "无法续订许可证"
+}

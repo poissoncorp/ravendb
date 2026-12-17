@@ -1,0 +1,49 @@
+{
+  "attachmentUpload": {
+    "title": "Upload de anexo",
+    "uploading": "Enviando '{{fileName}}' para o documento '{{documentId}}'",
+    "uploaded": "O arquivo '{{fileName}}' (tamanho: {{size}}) foi enviado para o documento '{{documentId}}'"
+  },
+  "bulkInsert": {
+    "title": "Bulk inserts",
+    "completed_one": "{{formattedCount}} bulk insert no banco de dados {{databaseName}} foi concluído.",
+    "completed_many": "{{formattedCount}} bulk inserts no banco de dados {{databaseName}} foram concluídos.",
+    "completed_other": "{{formattedCount}} bulk inserts no banco de dados {{databaseName}} foram concluídos.",
+    "itemsInserted_one": "{{formattedCount}} item foi inserido.",
+    "itemsInserted_many": "{{formattedCount}} itens foram inseridos.",
+    "itemsInserted_other": "{{formattedCount}} itens foram inseridos.",
+    "failed_one": "{{formattedCount}} bulk insert no banco de dados {{databaseName}} foi concluído com erro.",
+    "failed_many": "{{formattedCount}} bulk inserts no banco de dados {{databaseName}} foram concluídos com erro.",
+    "failed_other": "{{formattedCount}} bulk inserts no banco de dados {{databaseName}} foram concluídos com erro."
+  },
+  "deleteByQuery": {
+    "title": "Exclusão por consulta",
+    "completed_one": "{{formattedCount}} operação foi concluída.",
+    "completed_many": "{{formattedCount}} operações foram concluídas.",
+    "completed_other": "{{formattedCount}} operações foram concluídas.",
+    "failed_one": "{{formattedCount}} operação foi concluída com erro.",
+    "failed_many": "{{formattedCount}} operações foram concluídas com erro.",
+    "failed_other": "{{formattedCount}} operações foram concluídas com erro."
+  },
+  "updateByQuery": {
+    "title": "Atualização por consulta",
+    "completed_one": "{{formattedCount}} operação foi concluída.",
+    "completed_many": "{{formattedCount}} operações foram concluídas.",
+    "completed_other": "{{formattedCount}} operações foram concluídas.",
+    "failed_one": "{{formattedCount}} operação foi concluída com erro.",
+    "failed_many": "{{formattedCount}} operações foram concluídas com erro.",
+    "failed_other": "{{formattedCount}} operações foram concluídas com erro."
+  },
+  "abortConfirm": {
+    "title": "Tem certeza?",
+    "attachmentUpload": "Cancelar o upload do anexo?",
+    "operation": "Cancelar a operação atual?"
+  },
+  "operationCanceled": "A operação foi cancelada",
+  "postpone": {
+    "oneHour": "1 hora",
+    "sixHours": "6 horas",
+    "oneDay": "1 dia",
+    "oneWeek": "1 semana"
+  }
+}

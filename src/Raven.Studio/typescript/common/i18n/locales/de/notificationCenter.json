@@ -1,0 +1,206 @@
+{
+  "footer": {
+    "postpone": "Verschieben",
+    "dontShowAgain": "Nicht mehr anzeigen",
+    "close": "Schließen",
+    "dismiss": "Verwerfen",
+    "dismissTitle": "Diese Benachrichtigung verwerfen"
+  },
+  "table": {
+    "count": {
+      "toolCall_one": "{{formattedCount}} Tool-Aufruf",
+      "toolCall_other": "{{formattedCount}} Tool-Aufrufe",
+      "toolCall_filtered_one": "{{visibleCount}} von {{formattedCount}} Tool-Aufruf",
+      "toolCall_filtered_other": "{{visibleCount}} von {{formattedCount}} Tool-Aufrufen",
+      "source_one": "{{formattedCount}} Quelle",
+      "source_other": "{{formattedCount}} Quellen",
+      "source_filtered_one": "{{visibleCount}} von {{formattedCount}} Quelle",
+      "source_filtered_other": "{{visibleCount}} von {{formattedCount}} Quellen",
+      "index_one": "{{formattedCount}} Index",
+      "index_other": "{{formattedCount}} Indizes",
+      "index_filtered_one": "{{visibleCount}} von {{formattedCount}} Index",
+      "index_filtered_other": "{{visibleCount}} von {{formattedCount}} Indizes",
+      "document_one": "{{formattedCount}} Dokument",
+      "document_other": "{{formattedCount}} Dokumente",
+      "document_filtered_one": "{{visibleCount}} von {{formattedCount}} Dokument",
+      "document_filtered_other": "{{visibleCount}} von {{formattedCount}} Dokumenten",
+      "reference_one": "{{formattedCount}} Referenz",
+      "reference_other": "{{formattedCount}} Referenzen",
+      "reference_filtered_one": "{{visibleCount}} von {{formattedCount}} Referenz",
+      "reference_filtered_other": "{{visibleCount}} von {{formattedCount}} Referenzen",
+      "error_one": "{{formattedCount}} Fehler",
+      "error_other": "{{formattedCount}} Fehler",
+      "error_filtered_one": "{{visibleCount}} von {{formattedCount}} Fehler",
+      "error_filtered_other": "{{visibleCount}} von {{formattedCount}} Fehlern",
+      "limit_one": "{{formattedCount}} Limit",
+      "limit_other": "{{formattedCount}} Limits",
+      "limit_filtered_one": "{{visibleCount}} von {{formattedCount}} Limit",
+      "limit_filtered_other": "{{visibleCount}} von {{formattedCount}} Limits",
+      "warning_one": "{{formattedCount}} Warnung",
+      "warning_other": "{{formattedCount}} Warnungen",
+      "warning_filtered_one": "{{visibleCount}} von {{formattedCount}} Warnung",
+      "warning_filtered_other": "{{visibleCount}} von {{formattedCount}} Warnungen",
+      "request_one": "{{formattedCount}} Anfrage",
+      "request_other": "{{formattedCount}} Anfragen",
+      "request_filtered_one": "{{visibleCount}} von {{formattedCount}} Anfrage",
+      "request_filtered_other": "{{visibleCount}} von {{formattedCount}} Anfragen",
+      "write_one": "{{formattedCount}} Schreibvorgang",
+      "write_other": "{{formattedCount}} Schreibvorgänge",
+      "write_filtered_one": "{{visibleCount}} von {{formattedCount}} Schreibvorgang",
+      "write_filtered_other": "{{visibleCount}} von {{formattedCount}} Schreibvorgängen",
+      "statement_one": "{{formattedCount}} Anweisung",
+      "statement_other": "{{formattedCount}} Anweisungen",
+      "statement_filtered_one": "{{visibleCount}} von {{formattedCount}} Anweisung",
+      "statement_filtered_other": "{{visibleCount}} von {{formattedCount}} Anweisungen",
+      "operation_one": "{{formattedCount}} Vorgang",
+      "operation_other": "{{formattedCount}} Vorgänge",
+      "operation_filtered_one": "{{visibleCount}} von {{formattedCount}} Vorgang",
+      "operation_filtered_other": "{{visibleCount}} von {{formattedCount}} Vorgängen"
+    },
+    "copyAsCsv": "Als CSV kopieren",
+    "copiedAsCsv": "Die Tabelle wurde als CSV in die Zwischenablage kopiert.",
+    "exportToCsv": "Als CSV exportieren",
+    "showDetails": "Details unterhalb der Tabelle anzeigen",
+    "previewTitle": "Details",
+    "notAvailable": "k. A.",
+    "dateFilterPlaceholder": "z. B. 20. Oktober",
+    "sizeFilterPlaceholder": "z. B. > 5 MB"
+  },
+  "fields": {
+    "date": "Datum",
+    "indexName": "Indexname",
+    "type": "Typ",
+    "action": "Aktion",
+    "query": "Abfrage",
+    "error": "Fehler",
+    "errorMessage": "Fehlermeldung",
+    "duration": "Dauer",
+    "durationMs": "Dauer (ms)",
+    "referenceId": "Referenz-ID"
+  },
+  "recentError": {
+    "bugTracker": "Bugtracker"
+  },
+  "operation": {
+    "timeElapsed": "Verstrichene Zeit:",
+    "failed": "Vorgang fehlgeschlagen!"
+  },
+  "virtualOperations": {
+    "bulkInsertTitle": "Bulk-Inserts - eingefügte Elemente",
+    "bulkInsertFailuresTitle": "Bulk-Inserts - Fehler",
+    "updateByQueryTitle": "Aktualisieren per Abfrage",
+    "updateByQueryFailuresTitle": "Aktualisieren per Abfrage - Fehler",
+    "deleteByQueryTitle": "Löschen per Abfrage",
+    "deleteByQueryFailuresTitle": "Löschen per Abfrage - Fehler",
+    "documents": "Dokumente",
+    "attachments": "Anhänge",
+    "counters": "Zähler",
+    "timeSeries": "Zeitreihen",
+    "processedDocuments": "Verarbeitete Dokumente",
+    "collectionOrIndex": "Collection/Index"
+  },
+  "newVersionAvailable": {
+    "buildType": "Build-Typ",
+    "releaseDate": "Veröffentlichungsdatum",
+    "download": "Herunterladen",
+    "whatsNew": "Neuerungen"
+  },
+  "mismatchedReferenceLoad": {
+    "sourceId": "Quell-ID",
+    "actualCollection": "Tatsächliche Collection",
+    "mismatchedCollections": "Nicht übereinstimmende Collections"
+  },
+  "blockingTombstones": {
+    "source": "Blockierungsquelle",
+    "sourceName": "{{type}} „{{source}}“",
+    "collection": "Collection",
+    "tombstonesCount": "Anzahl der Tombstones",
+    "size": "Größe",
+    "sizeExport": "Größe (Bytes)",
+    "blockerType": {
+      "externalReplication": "Externe Replikation",
+      "replicationHub": "Replication Hub",
+      "replicationSink": "Replication Sink",
+      "queueEtl": "Queue-ETL",
+      "index": "Index",
+      "backup": "Backup"
+    }
+  },
+  "cpuCreditsBalance": {
+    "pausedIndexes": "Pausierte Indizes"
+  },
+  "serverLimits": {
+    "name": "Name",
+    "limit": "Limit",
+    "value": "Wert",
+    "max": "Max"
+  },
+  "conflictExceeded": {
+    "id": "Id",
+    "exceededValue": "Überschrittener Wert",
+    "deletedRevisions": "Gelöschte Revisionen"
+  },
+  "complexFields": {
+    "fields": "Felder"
+  },
+  "aiAgentTokenThreshold": {
+    "agentName": "Agent-Name",
+    "conversationId": "Unterhaltungs-ID",
+    "tokenCount": "Token-Anzahl",
+    "tokenThreshold": "Token-Schwellenwert",
+    "recommendation": "Empfehlung:",
+    "toolName": "Tool-Name",
+    "arguments": "Argumente",
+    "id": "ID"
+  },
+  "remoteAttachmentError": {
+    "ids": "IDs",
+    "identifier": "Bezeichner",
+    "hash": "Hash",
+    "documentIds": "Dokument-IDs"
+  },
+  "etlTaskHealthChange": {
+    "previousHealthStatus": "Vorheriger Integritätsstatus",
+    "previousHealthStatusChangeAt": "Vorherige Änderung des Integritätsstatus am"
+  },
+  "indexing": {
+    "exceedingDocuments": "Anzahl überschreitender Dokumente",
+    "sampleDocumentId": "Beispiel-Dokument-ID",
+    "outputsPerDocument": "Anzahl der Ausgaben pro Dokument",
+    "suggestions_one": "Vorschlag:",
+    "suggestions_other": "Vorschläge:"
+  },
+  "slowSql": {
+    "statement": "Anweisung",
+    "durationValue": "{{duration}} ms"
+  },
+  "indexingReferences": {
+    "lastWarningDate": "Datum der letzten Warnung",
+    "previewTitle": "Am häufigsten geladene Referenzen",
+    "lastWarningTime": "Zeitpunkt der letzten Warnung",
+    "numberOfLoads": "Anzahl der Ladevorgänge"
+  },
+  "slowIo": {
+    "path": "Pfad",
+    "speed": "Geschwindigkeit",
+    "speedExport": "Geschwindigkeit (MB/s)",
+    "speedValue": "{{dataWritten}} MB in {{duration}} s ({{speed}} MB/s)"
+  },
+  "paging": {
+    "numberOfResults": "Anzahl der Ergebnisse",
+    "pageSize": "Seitengröße",
+    "pageSizeNotSet": "Nicht festgelegt",
+    "docsSize": "Größe der Dokumente",
+    "docsSizeExport": "Größe der Dokumente (Bytes)",
+    "details": "Details"
+  },
+  "requestLatency": {
+    "durationFilterPlaceholder": "In ms, z. B. > 1200"
+  },
+  "hugeDocuments": {
+    "documentId": "Dokument-ID",
+    "documentSize": "Dokumentgröße",
+    "documentSizeExport": "Dokumentgröße (Bytes)",
+    "lastAccess": "Letzter Zugriff"
+  }
+}

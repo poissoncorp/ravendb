@@ -1,0 +1,7 @@
+{
+    "aceEditor": {
+        "fullScreenHint": "Pulsa Shift+F11 para pasar a pantalla completa",
+        "enterFullScreen": "Pulsa Shift + F11 para pasar a pantalla completa",
+        "leaveFullScreen": "Pulsa Shift + F11 o Esc para salir de la pantalla completa"
+    }
+}

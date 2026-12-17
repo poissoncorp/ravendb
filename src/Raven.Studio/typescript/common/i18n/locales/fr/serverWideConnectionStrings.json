@@ -1,0 +1,20 @@
+{
+    "title": "Chaînes de connexion à l'échelle du serveur",
+    "loadError": "Impossible de charger les chaînes de connexion à l'échelle du serveur",
+    "addButton": "Ajouter une chaîne de connexion à l'échelle du serveur",
+    "empty": "Aucune chaîne de connexion à l'échelle du serveur n'a été définie",
+    "about": {
+        "heading": "À propos de cette vue",
+        "description": "Obtenir plus d'informations sur cette fonctionnalité",
+        "manageItem": "Utilisez cette vue pour gérer les chaînes de connexion à l'échelle du serveur, au niveau du cluster.",
+        "propagationItem": "Les <strong>chaînes de connexion à l'échelle du serveur</strong> sont automatiquement propagées à TOUTES les bases de données du cluster, sauf si certaines bases de données sont exclues.",
+        "ongoingTasksItem": "Les tâches en cours définies sur une base de données peuvent utiliser les chaînes de connexion à l'échelle du serveur disponibles pour cette base de données.",
+        "deleteItem": "Les chaînes de connexion utilisées par des tâches en cours ne peuvent pas être supprimées.",
+        "exportItem": "Les chaînes de connexion à l'échelle du serveur ne sont pas incluses lors de l'exportation d'une base de données ni de sa restauration depuis une sauvegarde.",
+        "overviewDocsLink": "Documentation - Vue d'ensemble des chaînes de connexion",
+        "serverWideDocsLink": "Documentation - Chaînes de connexion à l'échelle du serveur"
+    },
+    "featureAvailability": {
+        "serverWide": "Chaînes de connexion à l'échelle du serveur"
+    }
+}

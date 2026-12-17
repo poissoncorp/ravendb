@@ -1,0 +1,25 @@
+{
+  "documents": {
+    "title": "文件",
+    "id": "ID",
+    "notFound": "<找不到文件>"
+  },
+  "counters": {
+    "title": "計數器",
+    "name": "名稱",
+    "notFound": "<找不到計數器>",
+    "value": "值"
+  },
+  "timeSeries": {
+    "title": "時間序列",
+    "showValues": "顯示值",
+    "name": "名稱",
+    "noEntries": "<找不到項目>",
+    "entryTag": "項目標籤",
+    "noTag": "<None>",
+    "timeStamp": "時間戳記",
+    "values": "值",
+    "type": "類型"
+  },
+  "empty": "沒有可用的資料"
+}

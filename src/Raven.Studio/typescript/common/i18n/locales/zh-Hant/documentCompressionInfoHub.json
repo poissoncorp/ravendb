@@ -1,0 +1,14 @@
+{
+  "about": {
+    "intro": "在此檢視中啟用文件壓縮，可減少資料庫佔用的儲存空間。",
+    "canBeSetFor": "可為下列內容設定文件壓縮：",
+    "documentsItem": "所有集合或所選集合中的文件。",
+    "revisionsItem": "所有集合中的修訂。",
+    "notApplied": "壓縮不適用於附件、計數器和時間序列資料，僅適用於文件和修訂的內容。",
+    "triggeredWhen": "啟用後，對已設定的集合，在發生下列任一情況時，伺服器會觸發壓縮：",
+    "storingItem": "儲存新文件。",
+    "modifyingItem": "修改並儲存現有文件。",
+    "compactItem": "透過用戶端 API 發起壓實作業時，現有文件會被壓縮。",
+    "docsLink": "說明文件 - 文件壓縮"
+  }
+}

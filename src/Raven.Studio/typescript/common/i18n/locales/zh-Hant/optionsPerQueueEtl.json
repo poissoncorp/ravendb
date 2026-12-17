@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "title": "依 Topic 設定選項",
+    "addOptions": "新增 Topic 選項",
+    "namePlaceholder": "Topic 名稱",
+    "removeTitle": "移除此 Topic 選項"
+  },
+  "queue": {
+    "title": "依佇列設定選項",
+    "addOptions": "新增佇列選項",
+    "namePlaceholder": "佇列名稱",
+    "removeTitle": "移除此佇列選項"
+  },
+  "noOptions": "尚未定義佇列選項",
+  "deleteProcessedDocuments": "刪除已處理的文件"
+}

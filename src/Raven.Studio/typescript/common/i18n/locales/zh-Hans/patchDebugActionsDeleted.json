@@ -1,0 +1,17 @@
+{
+  "documents": {
+    "title": "文档",
+    "id": "ID"
+  },
+  "counters": {
+    "title": "计数器",
+    "name": "名称"
+  },
+  "timeSeries": {
+    "title": "时间序列",
+    "name": "名称",
+    "entriesFrom": "条目起始",
+    "to": "截至"
+  },
+  "empty": "无可用数据"
+}

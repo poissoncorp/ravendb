@@ -1,0 +1,56 @@
+{
+  "clone": "Clonar",
+  "atomicGuardWarning": "Este elemento de Compare Exchange se usa como <strong>Atomic Guard</strong>, identificado por el prefijo <code>rvn-atomic/</code>.<br />Editarlo manualmente puede romper las garantías de concurrencia de los documentos.<br />Más información en la <a href='{{url}}' target='_blank'>documentación de Atomic Guard</a>.",
+  "externalChange": "El valor se modificó fuera de Studio.",
+  "clickToRefresh": "Haz clic aquí para actualizar.",
+  "reloadConfirm": "¿Volver a cargar el elemento de Compare Exchange?",
+  "key": {
+    "label": "Clave",
+    "info": "Un identificador único en la base de datos",
+    "placeholder": "Introduce la clave de Compare Exchange",
+    "backslashNotAllowed": "La clave no puede contener una barra invertida",
+    "atomicGuardPrefixReserved": "RavenDB reserva el prefijo 'rvn-atomic/' para Atomic Guard"
+  },
+  "value": {
+    "label": "Valor",
+    "info": "Un valor asociado a la clave."
+  },
+  "anyJsonInfo": "Puede ser un número, una cadena, un array o cualquier objeto JSON válido.",
+  "metadata": {
+    "label": "Metadatos",
+    "info": "Los metadatos están asociados a la clave, de forma similar a los metadatos de un documento.",
+    "expirationInfo": "Se pueden usar para establecer la <strong>expiración del elemento de Compare Exchange.</strong>",
+    "expiresFieldInfo": "Establece el campo <i>@expires</i> para programar la expiración.",
+    "expiresExample": "p. ej. <code>{{example}}</code>",
+    "add": "Agregar metadatos",
+    "removeTitle": "Quitar los metadatos del elemento de Compare Exchange"
+  },
+  "raftIndex": {
+    "label": "Índice de Raft",
+    "versionInfo": "El índice de Raft indica la <strong>versión del elemento de Compare Exchange</strong>.",
+    "concurrencyInfo": "Se usa para el control de concurrencia."
+  },
+  "editor": {
+    "copyTitle": "Copiar los metadatos al portapapeles",
+    "copy": "Copiar",
+    "format": "Formatear",
+    "expand": "Expandir",
+    "collapse": "Contraer",
+    "toggleNewLines": "Alternar saltos de línea",
+    "copied_Value": "Se copió el valor al portapapeles",
+    "copied_Metadata": "Se copiaron los metadatos al portapapeles",
+    "formatFailed": "No se pudo formatear el JSON",
+    "invalidJson_Value": "El contenido del valor no es una expresión JSON válida",
+    "invalidJson_Metadata": "El contenido de los metadatos no es una expresión JSON válida"
+  },
+  "saveSucceeded": "Se guardó el elemento de Compare Exchange con la clave: {{key}}",
+  "saveFailed": "No se pudo guardar el elemento de Compare Exchange. Se intentó guardar con el índice {{index}}, pero la clave {{key}} tiene el índice {{currentIndex}}.",
+  "deleteConfirm": {
+    "title_single": "¿Eliminar el elemento de Compare Exchange?",
+    "title_multiple": "¿Eliminar los elementos de Compare Exchange?",
+    "subTitle": "Vas a eliminar un elemento de Compare Exchange con la clave:",
+    "subTitleMultiple_one": "Vas a eliminar <strong>{{count}}</strong> elemento de Compare Exchange con las claves:",
+    "subTitleMultiple_many": "Vas a eliminar <strong>{{count}}</strong> elementos de Compare Exchange con las claves:",
+    "subTitleMultiple_other": "Vas a eliminar <strong>{{count}}</strong> elementos de Compare Exchange con las claves:"
+  }
+}

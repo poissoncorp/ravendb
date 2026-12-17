@@ -1,0 +1,12 @@
+{
+  "title": "向分片添加节点",
+  "nodeTag": "节点标签",
+  "node": "节点 {{nodeTag}}",
+  "selectClusterNode": "选择集群节点",
+  "mentorTooltip": "导师节点负责将数据复制到新添加的节点",
+  "setPreferredMentor": "设置首选导师节点",
+  "preferredMentor": "首选导师节点",
+  "selectPreferredMentor": "选择首选导师节点",
+  "encryptionConfiguration": "加密配置",
+  "addNode": "添加节点"
+}

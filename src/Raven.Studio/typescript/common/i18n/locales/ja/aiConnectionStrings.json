@@ -1,0 +1,16 @@
+{
+  "title": "AI 接続文字列",
+  "addButton": "新規追加",
+  "addButtonTitle": "新しい接続文字列を追加します",
+  "empty": "接続文字列がありません",
+  "loadError": "接続文字列を読み込めませんでした",
+  "about": {
+    "intro": "この画面では、AI モデルサービスの接続文字列を定義して管理できます。",
+    "reuse": "各接続文字列には特定のプロバイダーへの接続に必要な情報が含まれ、データベース内の複数の <a>AI タスク</a>で再利用できます。",
+    "supportedProviders": "対応するプロバイダー:",
+    "docsLink": "ヘルプ - AI 接続文字列"
+  },
+  "featureAvailability": {
+    "ai": "AI"
+  }
+}

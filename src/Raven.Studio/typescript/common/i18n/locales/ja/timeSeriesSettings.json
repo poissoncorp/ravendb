@@ -1,0 +1,80 @@
+{
+  "title": "時系列",
+  "about": {
+    "intro": "この画面では、蓄積される大量の時系列データを管理するために、<strong>コレクションごとの時系列構成</strong>を追加できます。",
+    "configurablePerCollection": "コレクションごとに次の項目を構成できます。",
+    "rollupPolicies": "<strong>ロールアップポリシー</strong>:<br/>=> ロールアップポリシーを定義すると、時系列データが<strong>ロールアップ</strong>と呼ばれる、より小さな集計データセットにまとめられます。ロールアップ時系列の各エントリは、元の時系列の定義された区間のデータを要約したものです。<br/>=> ロールアップポリシーは複数定義でき、それぞれが直前のロールアップ時系列を集計します。これにより生データの粒度が下がり、分析が簡単になる場合があります。<br/>=> 5 個を超える値を持つエントリがある時系列では、ポリシーを定義してもロールアップエントリは作成されません。",
+    "retentionPeriods": "<strong>保持期間</strong>:<br/>生データのエントリと各ロールアップポリシーのそれぞれに保持期間を定義できます。この期間を超えた時系列エントリは削除されます。",
+    "namedValues": "<strong>名前付きの値</strong>:<br/>時系列の各エントリは、特定のタイムスタンプと最大 32 個のデータ値で構成されます。エントリ内の各値には、わかりやすい名前を付けられます。",
+    "applying": "構成の適用:",
+    "policyCheckFrequency": "サーバーは定義されたロールアップポリシーと保持ポリシーをそのスケジュールされた時刻にのみ実行するため、必ず<strong>ポリシーの確認頻度</strong>を設定してください。",
+    "enableOrDisable": "コレクションごとの各構成は、有効にも無効にもできます。",
+    "appliesToCollection": "構成は、指定したコレクション内のすべてのドキュメントのすべての時系列データに適用されます。ロールアップの内容はドキュメント画面で確認できます。",
+    "docsLink": "ヘルプ - 時系列"
+  },
+  "featureAvailability": {
+    "rollupsAndRetention": "ロールアップと保持"
+  },
+  "toolbar": {
+    "selectAllTitle": "すべて選択または選択解除",
+    "selectionLabel": "選択",
+    "setStatus": "状態を設定",
+    "toggleDropdown": "ドロップダウンを切り替え",
+    "enableTitle": "このコレクションの時系列構成を有効にします",
+    "disableTitle": "このコレクションの時系列構成を無効にします",
+    "saveTitle": "変更を保存"
+  },
+  "enable": "有効にする",
+  "disable": "無効にする",
+  "policyCheckFrequency": "ポリシーの確認頻度",
+  "empty": "コレクション固有の構成は作成されていません。",
+  "addConfiguration": "コレクション固有の構成を追加",
+  "pickItemToEdit": "新規追加するか<br/>既存の構成を編集してください",
+  "rawData": "生データ",
+  "edit": {
+    "collectionLabel": "コレクション",
+    "collectionPlaceholder": "コレクションを選択",
+    "enableRetention": "保持を有効にする",
+    "rollupPolicies": "ロールアップポリシー",
+    "policyNameLabel": "ポリシー名",
+    "policyNamePlaceholder": "ポリシー名を入力",
+    "deletePolicyTitle": "このポリシーを削除します",
+    "aggregationTimeLabel": "集計時間",
+    "groupEvery": "グループ化の間隔:",
+    "addPolicy": "ポリシーを追加",
+    "namedValues": "名前付きの値",
+    "timeSeriesNameLabel": "時系列名",
+    "valuesNamesLabel": "値の名前",
+    "timeSeriesNamePlaceholder": "時系列名を入力",
+    "deleteEntryTitle": "このエントリを削除します",
+    "valueNamePlaceholder": "名前を入力",
+    "addName": "名前を追加",
+    "addNamedValues": "名前付きの値を追加",
+    "applyButton_add": "追加",
+    "applyButton_update": "更新",
+    "retentionTimeLabel": "保持期間",
+    "keepDataFor": "データの保持期間:"
+  },
+  "rollupPoliciesInfo": {
+    "newTimeSeries": "定義したロールアップポリシーごとに<strong>新しい時系列</strong>が作成されます。<br/>名前は <code>&lt;Raw-data-time-series-name&gt;@&lt;Rollup-policy-name&gt;</code> になります",
+    "entryValues": "自動生成されるこの時系列の各エントリには、次の値があります。<br/><i>First、Last、Min、Max、Sum、Count</i> (元の生データの値ごと)<br/>これは<strong>ポリシーで定義された集計期間のみに基づく</strong>ロールアップデータです。",
+    "inputData": "最初のロールアップポリシーが生成するデータは、生の時系列データに基づきます。<br/>以降、各ロールアップポリシーの入力データは、直前のポリシーが生成したデータです。",
+    "important": "<strong>重要</strong>:<br/>5 個を超える値を持つエントリがある時系列では、ロールアップエントリは作成されません。<br/>(ポリシーを定義した場合も同様です)"
+  },
+  "namedValuesInfo": {
+    "associate": "<strong>時系列の値に名前を関連付けます</strong>。",
+    "defaultName": "値の既定の名前は、その値の位置です (例: <code>Value #0</code>)。<br/>この名前は任意のものに変更できます。",
+    "example": "<strong>例</strong>: 時系列で株式市場のデータを扱う場合、<br/>Open、Close、High、Low、Volume といった名前を付けられます。"
+  },
+  "item": {
+    "state_enabled": "有効",
+    "state_disabled": "無効",
+    "editTitle": "構成を編集",
+    "deleteTitle": "構成を削除",
+    "retention": "保持:",
+    "keepForever": "無期限に保持",
+    "aggregation": "集計:",
+    "namedValues": "名前付きの値:"
+  },
+  "saved": "時系列構成を保存しました"
+}

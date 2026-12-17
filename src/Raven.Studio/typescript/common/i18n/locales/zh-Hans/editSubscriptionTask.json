@@ -1,0 +1,104 @@
+{
+  "heading_new": "新建订阅",
+  "heading_edit": "编辑订阅",
+  "clone": "克隆",
+  "cloneTitle": "克隆此订阅",
+  "cloneTitle_databaseLimitReached": "数据库已达到许可证允许的每个数据库订阅数量上限。",
+  "cloneTitle_clusterLimitReached": "集群已达到许可证允许的每个集群订阅数量上限。",
+  "cancelTitle": "返回持续任务视图",
+  "testTitle": "测试此订阅定义",
+  "testSubscription": "测试订阅",
+  "closeTestAreaTitle": "关闭测试区域",
+  "closeTestArea": "关闭测试区域",
+  "close": "关闭",
+  "syntax": "语法",
+  "task": {
+    "liveConnectionTitle": "注意：保存时将断开客户端连接！",
+    "liveConnectionWarning": "警告：正在编辑处于活动连接状态的订阅...",
+    "nameLabel": "任务名称",
+    "namePlaceholder": "输入订阅任务的描述性名称（可选）",
+    "nameTitle": "注意：如果未提供名称，服务器会自动生成一个",
+    "stateLabel": "任务状态",
+    "stateEnabled": "已启用",
+    "stateDisabled": "已禁用",
+    "queryLabel": "订阅 RQL：",
+    "queryPlaceholder": "输入转换脚本",
+    "revisionsLicense": "<strong>当前许可证不支持此订阅任务处理文档修订</strong>。<br/><a href='{{upgradeUrl}}' target='_blank'>升级</a>方案，充分发挥 <subscriptionIcon/> 订阅的全部潜力。"
+  },
+  "archived": {
+    "label": "已归档数据的处理方式",
+    "default": "默认",
+    "excludeArchived": "排除已归档",
+    "includeArchived": "包含已归档",
+    "archivedOnly": "仅已归档",
+    "availableOptions": "可用选项：",
+    "archivedOnlyInfo": "<strong>仅已归档</strong><br />仅处理已归档的文档。",
+    "excludeArchivedInfo": "<strong>排除已归档</strong>（默认行为）<br />仅处理未归档的文档。",
+    "includeArchivedInfo": "<strong>包含已归档</strong><br />已归档和未归档的文档都会被处理。"
+  },
+  "startingPoint": {
+    "toggleTitle": "开启后可设置发送文档的起点",
+    "toggle": "使用指定的起点",
+    "label": "发送文档的起点：",
+    "title": "设置订阅任务的起点",
+    "beginningOfTimeTitle": "从集合中的第一个文档开始发送",
+    "beginningOfTime": "最初",
+    "latestDocumentTitle": "从集合中的最新文档开始发送",
+    "latestDocument": "最新文档",
+    "changeVectorTitle": "从指定 Change Vector 对应的文档开始发送",
+    "changeVector": "Change Vector",
+    "notAvailableSharded": "（分片数据库不可用）",
+    "changeVectorLabel": "Change Vector：",
+    "changeVectorPlaceholder": "输入开始发送文档所用的 Change Vector"
+  },
+  "responsibleNode": {
+    "shardedTitle": "分片数据库不支持",
+    "title": "开启后可为任务指定负责节点",
+    "toggle": "指定负责节点"
+  },
+  "nextBatch": {
+    "title": "此 Change Vector 是下一批的起点",
+    "label": "下一批的起点："
+  },
+  "test": {
+    "heading": "测试订阅",
+    "resultsLimit": "结果数量上限",
+    "resultsLimitHint": "设置要获取的文档数量",
+    "runTitle": "使用当前设置运行测试",
+    "run": "运行测试",
+    "timeLimit": "时间限制",
+    "timeLimitPlaceholder": "设置操作超时（默认：15）",
+    "timeLimitTitle": "设置操作超时",
+    "seconds": "秒",
+    "display": "显示",
+    "results": "结果",
+    "includes": "Includes（{{name}}）",
+    "noResults": "所定义的订阅没有结果。"
+  },
+  "rqlSyntax": {
+    "heading": "订阅 RQL 示例",
+    "allDocuments": "订阅集合中的所有文档：",
+    "projection": "订阅投影（部分）文档数据：",
+    "filter": "订阅并筛选文档：",
+    "revisions": "订阅文档修订：",
+    "copyTitle": "复制代码示例",
+    "copied": "示例已复制到剪贴板",
+    "note": "<strong>注意</strong>：<code>select</code> 子句只能使用对象字面量表示法。",
+    "moreExamples": "更多示例请参阅以下文档：",
+    "creationExamplesLink": "订阅创建示例",
+    "revisionsSupportLink": "订阅对修订的支持"
+  },
+  "about": {
+    "defineQuery": "在此视图中定义<strong>订阅查询</strong>，即可在 RavenDB 服务器上创建供客户端订阅的订阅任务。",
+    "matchingDocuments": "客户端打开到此任务的连接后，服务器会将<strong>所有符合所定义查询</strong>的文档发送给客户端处理。",
+    "ongoingProcess": "这是一个<strong>持续进行的过程</strong>：每当有新增或更新的文档符合订阅查询，也会发送给客户端。",
+    "batches": "文档以<strong>批次</strong>发送给客户端。<br/>客户端处理完一批并确认后，才会收到下一批。",
+    "startingPoint": "可以配置从何处开始发送匹配文档的<strong>起点</strong>。",
+    "testQuery": "可以在此视图中<strong>测试订阅查询</strong>，预览将发送给客户端的文档结果示例。",
+    "docsLink": "帮助文档 - 订阅任务"
+  },
+  "featureAvailability": {
+    "concurrentDataSubscriptions": "并发数据订阅",
+    "subscriptionsRevisions": "订阅修订"
+  }
+}

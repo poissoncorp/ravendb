@@ -1,0 +1,138 @@
+{
+  "title": "Task-Fehler",
+  "description": "Analysieren Sie Fehler Ihrer Tasks und rufen Sie weitere Details dazu ab.",
+  "empty": "Ihre laufenden Tasks arbeiten fehlerfrei. In dieser Ansicht können Sie künftige Task-Fehler überwachen und beheben.",
+  "tasksWithErrors_one": "<b>{{count}}</b> Task mit Fehlern",
+  "tasksWithErrors_other": "<b>{{count}}</b> Tasks mit Fehlern",
+  "pillGroup": {
+    "tasks_one": "<b>{{count}}</b> Task",
+    "tasks_other": "<b>{{count}}</b> Tasks",
+    "errors_one": "<b> {{count}}</b> Fehler",
+    "errors_other": "<b> {{count}}</b> Fehler"
+  },
+  "filters": {
+    "searchLabel": "Nach Task-/Skriptname filtern",
+    "searchPlaceholder": "z. B. MyPeriodicBackupTask",
+    "searchTitle": "Laufende Tasks filtern",
+    "nodeLabel": "Nach Knoten filtern",
+    "nodeOption": "Knoten {{tag}}",
+    "shardLabel": "Nach Shard filtern",
+    "shardOption": "Shard #{{number}}",
+    "taskTypeLabel": "Nach Task-Typ filtern",
+    "taskTypes": {
+      "azureQueueStorageEtl": "Azure Queue Storage ETL",
+      "elasticSearchEtl": "Elastic Search ETL",
+      "amazonSqsEtl": "Amazon SQS ETL",
+      "embeddingsGeneration": "Embeddings-Generierung",
+      "genAi": "GenAI",
+      "cdcSink": "CDC Sink"
+    },
+    "healthLabel": "Nach Task-Zustand filtern",
+    "groupByLabel": "Gruppieren nach",
+    "groupByTask": "Task",
+    "groupByNone": "Keine"
+  },
+  "columns": {
+    "show": "Anzeigen",
+    "taskType": "Task-Typ",
+    "task": "Task",
+    "errorType": "Fehlertyp",
+    "errorStep": "Fehlerschritt",
+    "date": "Datum",
+    "node": "Knoten",
+    "shard": "Shard",
+    "document": "Dokument",
+    "affectedDocuments": "Betroffene Dokumente",
+    "currentTaskHealth": "Aktueller Task-Zustand",
+    "content": "Inhalt",
+    "error": "Fehler"
+  },
+  "table": {
+    "noMatch": "Keine Tasks entsprechen den aktuellen Filtern.",
+    "deleteAllErrors": "Alle Fehler löschen"
+  },
+  "panel": {
+    "deleteErrors": "Fehler löschen",
+    "toggleDetailsTitle": "Für Details klicken",
+    "errors": "Fehler",
+    "scripts": "Skripte",
+    "nodePopover": "Der Knoten, auf dem dieser Task derzeit ausgeführt wird",
+    "shardPopover": "Der Shard, auf dem dieser Task derzeit ausgeführt wird"
+  },
+  "details": {
+    "title": "Details zum Task-Fehler",
+    "taskName": "Task-Name/Skriptname",
+    "taskType": "Task-Typ",
+    "errorType": "Fehlertyp",
+    "errorStep": "Fehlerschritt",
+    "documentId": "Dokument-ID",
+    "affectedDocuments": "Betroffene Dokumente",
+    "date": "Datum",
+    "currentTaskHealth": "Aktueller Task-Zustand",
+    "localization": "Ort"
+  },
+  "errorType": {
+    "item": "Elementfehler",
+    "process": "Prozessfehler"
+  },
+  "errorTypePopover": {
+    "item": "Ein Fehler bei der Verarbeitung eines einzelnen Dokuments. Das Dokument wurde übersprungen, und der Task verarbeitet die übrigen Dokumente weiter.",
+    "process": "Ein Fehler auf Batch-Ebene, der möglicherweise mehrere Dokumente des Batches betrifft."
+  },
+  "errorStep": {
+    "transformation": "Transformation",
+    "load": "Laden",
+    "configuration": "Konfiguration",
+    "extraction": "Extraktion",
+    "modelInference": "Modellinferenz",
+    "persistence": "Persistenz",
+    "unknown": "Unbekannt"
+  },
+  "health": {
+    "healthy": "Fehlerfrei",
+    "impaired": "Beeinträchtigt",
+    "failed": "Fehlgeschlagen",
+    "unknown": "Unbekannt"
+  },
+  "healthPopover": {
+    "healthy": "Dieser Task ist in gutem Zustand, ohne Fehler oder mit nur einer niedrigen Fehlerrate.",
+    "impaired": "Dieser Task erfordert Ihre Aufmerksamkeit, da er eine erhöhte Fehlerrate aufweist.",
+    "failed": "Dieser Task erfordert Ihre Aufmerksamkeit, da er eine hohe Fehlerrate aufweist."
+  },
+  "deleteModal": {
+    "taskTitle": "Alle Fehler des Tasks {{taskName}} löschen?",
+    "allTitle": "Alle Fehler löschen?",
+    "taskDescription_one": "Sie sind dabei, alle <b>{{count}} Fehler</b> des Tasks <b>{{taskName}}</b> zu löschen.",
+    "taskDescription_other": "Sie sind dabei, alle <b>{{count}} Fehler</b> des Tasks <b>{{taskName}}</b> zu löschen.",
+    "errorStateInfo": "Die aktuellen Task-Fehler werden gelöscht, ein Task im Zustand <b>Fehler</b> wird dadurch jedoch nicht in den Zustand <b>Normal</b> zurückversetzt.",
+    "allDescription_one": "Sie sind dabei, die Fehler von <b>{{count}}</b> Task zu löschen.",
+    "allDescription_other": "Sie sind dabei, die Fehler von <b>{{count}}</b> Tasks zu löschen.",
+    "typeToConfirm": "Geben Sie zur Bestätigung DELETE ein",
+    "requireTypedConfirmation": "Eingabe zur Bestätigung verlangen",
+    "deleted": "Die Task-Fehler wurden gelöscht.",
+    "deleteFailed": "Die Task-Fehler konnten nicht gelöscht werden.",
+    "loadSettingsFailed": "Die globalen Studio-Einstellungen konnten nicht geladen werden."
+  },
+  "about": {
+    "intro": "Diese Ansicht zeigt aktuelle Fehler Ihrer laufenden Tasks, darunter <strong>ETL-Tasks</strong> (RavenDB, SQL, OLAP, ElasticSearch, Kafka, RabbitMQ, Azure Queue Storage, Amazon SQS, Snowflake), <strong>KI-Tasks</strong> (Embeddings-Generierung, GenAI) und <strong>CDC Sinks</strong>.",
+    "errorTypesHeading": "Fehlertypen",
+    "itemError": "<strong>Elementfehler</strong> - Ein Fehler bei der Verarbeitung eines einzelnen Dokuments. Das Dokument wurde übersprungen, und der Task hat die übrigen Dokumente weiter verarbeitet.",
+    "processError": "<strong>Prozessfehler</strong> - Ein Fehler bei der Verarbeitung eines Batches, der mehrere Dokumente betreffen kann.",
+    "errorStepsHeading": "Fehlerschritte",
+    "transformationStep": "<strong>Transformation</strong> - Fehler bei der Ausführung des Transformationsskripts.",
+    "loadStep": "<strong>Laden</strong> - Fehler beim Laden der Daten in das Ziel.",
+    "modelInferenceStep": "<strong>Modellinferenz</strong> - Fehler bei der Kommunikation mit dem KI-Modell (nur KI-Tasks).",
+    "persistenceStep": "<strong>Persistenz</strong> - Fehler beim Speichern der Ergebnisse in der Datenbank (nur KI-Tasks).",
+    "configurationStep": "<strong>Konfiguration</strong> - Fehler in der Konfiguration des Tasks.",
+    "taskHealthHeading": "Task-Zustand",
+    "healthStatus": "Jeder Task hat einen Zustand, der auf seiner jüngsten Fehlerrate beruht<br/>(berechnet als exponentiell gewichteter gleitender Mittelwert):",
+    "healthy": "<strong>Fehlerfrei</strong> - Keine Fehler oder nur eine niedrige Fehlerrate.",
+    "impaired": "<strong>Beeinträchtigt</strong> - Eine erhöhte Fehlerrate, die Aufmerksamkeit erfordert.",
+    "failed": "<strong>Fehlgeschlagen</strong> - Eine hohe Fehlerrate, die sofortige Aufmerksamkeit erfordert.",
+    "healthRecovery": "Der Zustand erholt sich automatisch, sobald neue Batches erfolgreich abgeschlossen werden.",
+    "errorStorageHeading": "Fehlerspeicherung",
+    "storageLimit": "Fehler werden auf dem Datenträger gespeichert. Pro Task werden maximal 500 Elementfehler und 500 Prozessfehler aufbewahrt. Ältere Fehler werden automatisch entfernt, sobald dieses Limit erreicht ist.",
+    "manualDelete": "Sie können die aktuellen Task-Fehler manuell löschen.<br/>Das Löschen der Fehler setzt einen Task im Zustand Fehler jedoch nicht in den Zustand Normal zurück. Der Task-Zustand erholt sich schrittweise, sobald neue Batches erfolgreich abgeschlossen werden.",
+    "docsLink": "Dokumentation - Übersicht zu Task-Fehlern"
+  }
+}

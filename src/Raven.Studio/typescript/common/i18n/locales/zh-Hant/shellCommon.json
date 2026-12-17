@@ -1,0 +1,29 @@
+{
+    "accessLevel": {
+        "clusterAdminOrNode": "叢集管理員/節點",
+        "operator": "操作員",
+        "admin": "管理員",
+        "readWrite": "讀寫",
+        "readOnly": "唯讀"
+    },
+    "disableReason": {
+        "insufficientSecurityClearance": "安全層級不足",
+        "insufficientDatabaseAccess": "資料庫存取權限不足",
+        "required": "需要：<strong>{{accessLevel}}</strong>"
+    },
+    "activeDatabase": {
+        "disabled": "資料庫 {{databaseName}} 已被停用",
+        "notRelevant": "資料庫 {{databaseName}} 已不再屬於此節點"
+    },
+    "activation": {
+        "disabledTitle": "資料庫「{{databaseName}}」已停用！",
+        "disabledDetails": "資料庫停用期間，無法存取其任何部分。",
+        "notRelevantTitle": "資料庫「{{databaseName}}」不屬於此節點！",
+        "notRelevantDetails": "資料庫不屬於此節點時，無法存取其任何部分。",
+        "notFound": "資料庫 {{databaseName}} 不存在！"
+    },
+    "logout": {
+        "title": "登出",
+        "confirmation": "確定要登出嗎？"
+    }
+}

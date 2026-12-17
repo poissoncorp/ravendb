@@ -1,0 +1,7 @@
+{
+    "sampleDataFailed": "Não foi possível criar os dados de exemplo",
+    "sampleDataCreated": "A criação dos dados de exemplo foi concluída",
+    "uploadFailed": "Não foi possível enviar os dados",
+    "csvImported": "O arquivo CSV foi importado.",
+    "migrateFailed": "Não foi possível migrar o banco de dados"
+}

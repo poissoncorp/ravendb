@@ -1,0 +1,68 @@
+{
+    "type": {
+        "listLabel": "Type de sauvegarde",
+        "backup": {
+            "title": "Sauvegarde"
+        },
+        "snapshot": {
+            "title": "Snapshot"
+        }
+    },
+    "settings": {
+        "additionalHeading": "Paramètres supplémentaires",
+        "encryptionHeading": "Chiffrement",
+        "taskName": "Nom de la tâche",
+        "taskState": "État de la tâche",
+        "stateEnabled": "Activé",
+        "stateDisabled": "Désactivé",
+        "uploadModeDefault": "Par défaut",
+        "compressionAlgorithmDefault": "Par défaut",
+        "compressionLevelOptimal": "Optimale",
+        "compressionLevelFastest": "La plus rapide",
+        "maxReadOpsSwitch": "Définir le nombre maximal d'opérations de lecture par seconde",
+        "maxReadOps": "Nombre maximal d'opérations de lecture par seconde"
+    },
+    "encryption": {
+        "key": "Clé",
+        "keySavedCheckbox": "J'ai enregistré la clé de chiffrement",
+        "keyFileWarning": "Conservez-la dans un endroit privé et sûr."
+    },
+    "schedule": {
+        "fullEnableLabel": "Activer la sauvegarde complète",
+        "incrementalEnableLabel": "Activer la sauvegarde incrémentielle"
+    },
+    "summary": {
+        "backupType": "Type de sauvegarde",
+        "configurationSettings": "Paramètres de configuration",
+        "responsibleNode": "Nœud responsable",
+        "nodeValue": "Nœud {{nodeTag}}",
+        "destinations": "Destinations",
+        "destinationState": "État",
+        "destinationLocation": "Emplacement",
+        "testCredentials": "Tester les identifiants",
+        "enabledValue": "Activé",
+        "disabledValue": "Désactivé"
+    },
+    "validation": {
+        "confirmKeySaved": "Confirmez que vous avez enregistré la clé de chiffrement"
+    },
+    "requiredFields": {
+        "responsibleNode": "Nœud responsable"
+    },
+    "infoHub": {
+        "optionsIntro": "Options de configuration disponibles :",
+        "typeItem": "Personnaliser le type de sauvegarde (sauvegarde ou snapshot)",
+        "encryptionItem": "Chiffrer les données de la sauvegarde pour renforcer leur sécurité",
+        "docsLink": "Documentation - Sauvegardes",
+        "manualIntro": "Générer une sauvegarde unique de cette base de données.",
+        "manualAdHocItem": "Une sauvegarde ponctuelle peut être indispensable avant une mise à niveau ou chaque fois qu'une sauvegarde hors planning est nécessaire.",
+        "periodicScheduleItem": "Choisir des sauvegardes complètes et/ou incrémentielles",
+        "periodicInAddition": "En complément :",
+        "periodicNodeItem": "Vous pouvez définir un nœud responsable de cette tâche",
+        "features": {
+            "periodicBackups": "Sauvegardes périodiques",
+            "encryptedBackups": "Sauvegardes chiffrées",
+            "snapshotBackups": "Sauvegardes snapshot"
+        }
+    }
+}

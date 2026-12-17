@@ -1,0 +1,11 @@
+{
+  "timeElapsed": "Verstrichene Zeit:",
+  "index": "Index:",
+  "processed": "Verarbeitet:",
+  "processingSpeed": "Verarbeitungsgeschwindigkeit:",
+  "docsPerSecond": "{{speed}} Dokumente/s",
+  "estimatedTimeLeft": "Geschätzte Restzeit:",
+  "query": "Abfrage:",
+  "operationFailed": "Vorgang fehlgeschlagen!",
+  "copyErrorMessage": "Fehlermeldung kopieren"
+}

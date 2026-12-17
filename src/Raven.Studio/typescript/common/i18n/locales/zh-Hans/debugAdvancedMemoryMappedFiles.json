@@ -1,0 +1,15 @@
+{
+  "filterPlaceholder": "筛选",
+  "summary": {
+    "files": "内存映射文件：",
+    "sizeOnDisk": "磁盘大小：",
+    "mappedSize": "映射大小："
+  },
+  "columns": {
+    "directory": "目录",
+    "fileName": "文件名",
+    "fileSize": "文件大小",
+    "totalMapped": "映射总量"
+  },
+  "noEntries": "未找到条目。"
+}

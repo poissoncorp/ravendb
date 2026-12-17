@@ -1,0 +1,15 @@
+{
+    "instructions": "请执行以下操作，使目标服务器信任来自此源服务器（任务的定义位置）的数据：",
+    "download": {
+        "start": "从此",
+        "source": "源",
+        "beforeLink": "服务器下载服务器证书（在",
+        "certificatesView": "证书视图",
+        "end": "中）。"
+    },
+    "upload": {
+        "start": "在",
+        "destination": "目标",
+        "end": "服务器的证书视图中上传该证书。"
+    }
+}

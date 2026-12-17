@@ -1,0 +1,46 @@
+{
+  "title": "Tombstones",
+  "loadFailed": "Não foi possível carregar os tombstones",
+  "forceCleanup": "Forçar limpeza",
+  "forceCleanupConfirmTitle": "Forçar a limpeza dos tombstones?",
+  "alert": {
+    "schedule": "Por padrão, o servidor executa a limpeza dos tombstones a cada 5 minutos, a menos que esteja configurado de outra forma.",
+    "forceCleanup": "Ao clicar em <strong>Forçar limpeza</strong>, a ação é executada imediatamente: todo tombstone que puder ser removido será excluído."
+  },
+  "minimumEtags": {
+    "documents": "Menor Etag entre todos os documentos",
+    "timeSeries": "Menor Etag entre todas as séries temporais",
+    "counters": "Menor Etag entre todos os contadores"
+  },
+  "loadingPlaceholder": "Carregando...",
+  "perCollection": {
+    "title": "Por coleção - Maiores Etags que podem ser excluídos",
+    "collection": "Coleção",
+    "documentTask": "Tarefa de documentos",
+    "documentEtag": "Etag de documentos",
+    "timeSeriesTask": "Tarefa de séries temporais",
+    "timeSeriesEtag": "Etag de séries temporais",
+    "counterTask": "Tarefa de contadores",
+    "counterEtag": "Etag de contadores"
+  },
+  "perTask": {
+    "title": "Por tarefa - Maior Etag que pode ser excluído",
+    "process": "Processo",
+    "name": "Nome",
+    "numberOfTombstonesLeft": "Quantidade de tombstones restantes",
+    "tombstoneTypes": "Tipos de tombstone",
+    "tombstoneTypesDocuments": "Documentos: {{documents}}",
+    "tombstoneTypesAll": "Documentos: {{documents}}, séries temporais: {{timeSeries}}, contadores: {{counters}}",
+    "collection": "Coleção",
+    "etag": "Etag",
+    "cleanupStatus": "Status da limpeza",
+    "blocking": "Bloqueando",
+    "notBlocking": "Sem bloqueio"
+  },
+  "etag": {
+    "maxValue": "(valor máximo)",
+    "noneRemovableTitle": "Nenhum tombstone pode ser removido",
+    "removableUpToTitle": "É possível remover tombstones de Etags <= {{etag}}",
+    "anyRemovableTitle": "É possível remover qualquer tombstone"
+  }
+}

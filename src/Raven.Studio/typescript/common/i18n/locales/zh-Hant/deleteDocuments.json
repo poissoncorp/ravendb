@@ -1,0 +1,9 @@
+{
+    "title": "確定要刪除嗎？",
+    "deletingDocument": "即將刪除 <strong>{{documentId}}</strong>",
+    "deletingDocuments_other": "即將刪除 <strong>{{count}}</strong> 份文件：",
+    "deletedDocument": "已刪除 {{documentId}}",
+    "deletedDocuments_other": "已刪除 {{count}} 份文件",
+    "deleteDocumentFailed": "無法刪除 {{documentId}}",
+    "deleteDocumentsFailed_other": "無法刪除 {{count}} 份文件"
+}

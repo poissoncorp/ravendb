@@ -1,0 +1,145 @@
+{
+    "knowledgeCenter": "知识中心",
+    "aiAssistant": "AI 助手",
+    "resources": "资源",
+    "header": {
+        "preview": "预览",
+        "startNewConversation": "开始新对话",
+        "startNewConversationMessage": "此操作将清除当前对话。",
+        "startNewConversationConfirm": "开始新对话",
+        "conversationEmpty": "当前对话为空",
+        "chatSettings": "对话设置",
+        "alwaysAllowEndpointCalls": "始终允许调用端点",
+        "alwaysAllowEndpointCallsInfo": "启用此选项后，AI 助手<b>始终</b>可以调用端点。",
+        "allowDataSubmission": "允许提交数据",
+        "allowDataSubmissionInfo": "启用此选项后，AI 助手可以提交数据进行处理。",
+        "exportConversation": "导出对话",
+        "contactSupport": "联系支持团队",
+        "submitFeedback": "提交反馈",
+        "unpinWindow": "取消固定窗口",
+        "pinWindow": "固定窗口"
+    },
+    "consent": {
+        "description": "内置的 AI 助手可大幅提升工作效率。要启用此功能，请阅读并接受使用条款。<br/>接受之前，此功能不可用。",
+        "reviewTermsOfUse": "查看使用条款"
+    },
+    "welcome": {
+        "keywords": {
+            "learn": "学习",
+            "query": "查询",
+            "analyze": "分析",
+            "troubleshoot": "排查问题"
+        }
+    },
+    "messages": {
+        "copiedErrorId": "错误 ID 已复制到剪贴板",
+        "copyErrorId": "复制错误 ID",
+        "responseFailed": "无法获取 AI 助手的响应。",
+        "tryAgain": "请重试",
+        "thoughtFor": "已思考 {{seconds}} 秒",
+        "thinking": "思考中",
+        "sources": "来源",
+        "followUpQuestions": "后续问题"
+    },
+    "endpoints": {
+        "title": "检索端点",
+        "requestTooLarge": "请求过大，无法处理",
+        "deny": "拒绝",
+        "skip": "跳过",
+        "allow": "允许",
+        "alwaysAllow": "始终允许",
+        "alwaysAllowed": "已始终允许",
+        "denied": "已拒绝",
+        "skipped": "已跳过",
+        "retrieveFailed": "无法检索端点"
+    },
+    "attachedContext": {
+        "removeContext": "移除上下文",
+        "confidentialData": "此内容可能包含机密数据。",
+        "types": {
+            "view": "当前视图",
+            "databaseName": "数据库名称",
+            "documentId": "文档 ID",
+            "indexName": "索引名称",
+            "collectionName": "集合名称",
+            "queryResult": "查询结果",
+            "queryError": "查询错误"
+        }
+    },
+    "newContext": {
+        "addContext": "添加上下文",
+        "databaseName": "数据库名称",
+        "documentId": "文档 ID",
+        "collectionName": "集合名称",
+        "indexName": "索引名称",
+        "addDatabaseNameFirst": "请先将数据库名称添加到上下文",
+        "includeDatabaseNameFirst": "请先在已附加的上下文中点击数据库名称，将其纳入上下文",
+        "searchDatabaseName": "搜索数据库名称",
+        "noDatabases": "没有数据库",
+        "documentIdPrefix": "输入文档 ID 前缀",
+        "noDocuments": "未找到文档",
+        "searchCollectionName": "搜索集合名称",
+        "noCollections": "未找到集合",
+        "searchIndexName": "搜索索引名称",
+        "noIndexes": "未找到索引"
+    },
+    "prompt": {
+        "placeholder": "有问题尽管问",
+        "requestTooLarge": "请求正文过大，请移除部分已附加的上下文。",
+        "requestInProgress": "请求正在处理，请等待响应。",
+        "send": "发送",
+        "disclaimer": "回复由 AI 生成，可能需要核实。",
+        "requestSize": "请求正文大小",
+        "requestSizeOverhead": "包含服务器元数据的开销。",
+        "usagePercentage": "已使用 {{usage}}%",
+        "usageResets": "重置时间：{{date}}",
+        "usageLimit": "已用完使用额度的 {{usage}}%。"
+    },
+    "helpAndResources": {
+        "intro": "浏览我们的文档，参与社区交流，或通过专属支持渠道获取帮助。",
+        "joinTheCommunity": "加入社区",
+        "contactSupport": "联系支持团队",
+        "seeDocumentation": "查看帮助文档",
+        "githubProject": "查看我们的 GitHub 项目",
+        "starOnGithub": "在 GitHub 上为 ravendb 加星",
+        "star": "加星",
+        "goToGithubDiscussions": "前往 GitHub Discussions",
+        "githubDiscussions": "GitHub Discussions",
+        "joinOurCommunity": "加入我们的<a>社区</a>"
+    },
+    "joinCommunity": {
+        "intro": "在开发者社区 Discord 中获取建议并分享想法。如需针对具体业务的技术帮助，请访问 GitHub Discussions。",
+        "goToDiscord": "前往开发者社区 Discord",
+        "discordCommunity": "Discord 社区",
+        "submitFeedback": "也可以<span>通过表单</span>提交反馈"
+    },
+    "contactSupport": {
+        "licenseServerUnreachable": "无法访问 RavenDB 许可证服务器 <code>api.ravendb.net</code>",
+        "currentPlan": "当前使用 <strong>{{plan}}</strong> 方案",
+        "cloudSupport": "云支持",
+        "plans": {
+            "community": "Community",
+            "production": "Production",
+            "professional": "Professional",
+            "partial": "Partial"
+        },
+        "nextDaySla": "次日响应 SLA",
+        "twoHourSla": "2 小时响应 SLA",
+        "businessHours": "周日至周五，工作时间",
+        "fullAvailability": "全天候 24/7 支持",
+        "termsAndConditions": "条款和条件",
+        "requestSupport": "申请支持",
+        "communityHelp": "在我们的社区论坛中，向其他 RavenDB 用户和开发者获取快速、全面的帮助。",
+        "supportPlans": "了解<a>支持方案</a>的更多详情"
+    },
+    "feedback": {
+        "namePlaceholder": "姓名",
+        "emailPlaceholder": "电子邮件",
+        "messagePlaceholder": "消息",
+        "featureRelated": "反馈是否与 <strong>{{feature}}</strong> 功能有关？",
+        "positive": "正面",
+        "negative": "负面",
+        "send": "发送反馈",
+        "needHelp": "需要帮助？<a>联系支持团队</a>"
+    }
+}

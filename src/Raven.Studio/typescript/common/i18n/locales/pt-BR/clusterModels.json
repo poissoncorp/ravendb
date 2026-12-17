@@ -1,0 +1,29 @@
+{
+  "addNode": {
+    "nodeTagPattern": "A tag do nó deve conter somente letras maiúsculas."
+  },
+  "graph": {
+    "state": {
+      "waiting": "AGUARDANDO",
+      "passive": "PASSIVE",
+      "voting": "VOTANDO"
+    }
+  },
+  "node": {
+    "osName32Bit": "{{name}} 32 bits",
+    "osTooltip": {
+      "name": "Nome do SO: <strong>{{name}}</strong>",
+      "version": "Versão: <strong>{{version}}</strong>",
+      "buildVersion_kernel": "Versão do kernel: <strong>{{version}}</strong>",
+      "buildVersion_build": "Versão da build: <strong>{{version}}</strong>"
+    },
+    "memoryTooltip": "Limite da licença para um único nó.<br> Não se aplica a arquivos mapeados em memória gerenciados pelo SO.",
+    "state": {
+      "waiting": "Aguardando",
+      "passive": "Passive",
+      "voting": "Votando",
+      "active": "Ativo",
+      "error": "Com erro"
+    }
+  }
+}

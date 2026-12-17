@@ -1,0 +1,35 @@
+{
+  "noIndexSelected": "选择索引",
+  "noIndexes": "没有可用的索引",
+  "mapIndexesNotAvailable": "Map 索引不适用于 Map-Reduce 可视化工具。",
+  "documentIdPlaceholder": "文档 ID",
+  "back": "返回",
+  "reduceTreeForKey": "键的 Reduce 树：",
+  "instructions": {
+    "selectIndex": "选择索引。",
+    "enterDocumentIds": "输入文档 ID。",
+    "selectArea": "拖动鼠标选择关注区域，使用鼠标滚轮缩放。",
+    "clickTree": "点击树可查看 Map-Reduce 详细信息。"
+  },
+  "previousTree": "转到上一个 Map-Reduce 树",
+  "nextTree": "转到下一个 Map-Reduce 树",
+  "removeDocument": {
+    "title": "确定要移除吗？",
+    "message": "确定要将文档 {{name}} 从分析中移除吗？",
+    "cancel": "否",
+    "confirm": "是，删除"
+  },
+  "details": {
+    "nestedSection": "嵌套\n区段",
+    "leafsCollapsed_other": "已折叠 {{count}} 个叶节点",
+    "entries": "条目：",
+    "aggregation": "聚合："
+  },
+  "treeExplorer": {
+    "title": "Map-Reduce 页条目",
+    "aggregationResult": "聚合结果",
+    "entries": "条目（{{entriesCount}}）",
+    "sourceDocument": "源文档",
+    "close": "关闭"
+  }
+}

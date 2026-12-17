@@ -1,0 +1,26 @@
+{
+  "captureFor": "Capturer les stack traces pour :",
+  "scope": {
+    "server": "le serveur actuel uniquement",
+    "cluster": "tout le cluster"
+  },
+  "capture": "Capturer",
+  "exportTitle": "Exporter les stack traces actuelles vers un fichier",
+  "export": "Exporter",
+  "import": "Importer",
+  "importTitle": "Importer des stack traces depuis un fichier",
+  "showFor": "Afficher les stack traces pour :",
+  "node": "Nœud {{nodeTag}} ({{nodeUrl}})",
+  "unknownUrl": "<URL inconnue>",
+  "loadFromPackageFailed": "Impossible de charger les stack traces depuis le package de débogage : {{error}}",
+  "threads_one": "THREAD",
+  "threads_many": "THREADS",
+  "threads_other": "THREADS",
+  "cpu": "CPU",
+  "copyStackTitle": "Copier la pile dans le presse-papiers",
+  "stackTraceNotAvailable": "La stack trace n'est pas disponible",
+  "threadIdsAndMore_one": "[{{firstId}},{{secondId}} et {{count}} de plus] {{threadName}}",
+  "threadIdsAndMore_many": "[{{firstId}},{{secondId}} et {{count}} de plus] {{threadName}}",
+  "threadIdsAndMore_other": "[{{firstId}},{{secondId}} et {{count}} de plus] {{threadName}}",
+  "stackCopied": "La stack trace a été copiée dans le presse-papiers."
+}

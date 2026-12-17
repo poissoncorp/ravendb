@@ -1,0 +1,25 @@
+{
+  "loadError": "取得欄位時發生錯誤",
+  "title": "<a>{{indexName}}</a> 的索引詞彙",
+  "loaded_other": "已載入 {{count}} 個",
+  "noFields": "找不到欄位",
+  "field": {
+    "dynamic": "動態欄位",
+    "vector": "向量欄位",
+    "noEntries": "找不到項目。",
+    "loadMore": "載入更多"
+  },
+  "term": {
+    "queryName": "{{indexName}} 的索引詞彙（{{fieldName}}：{{term}}）",
+    "queryTitle": "使用該詞彙查詢索引",
+    "previewTitle": "預覽項目",
+    "copied": "索引詞彙已複製到剪貼簿",
+    "copyTitle": "複製到剪貼簿"
+  },
+  "preview": {
+    "title": "索引詞彙值",
+    "previous": "上一個",
+    "next": "下一個",
+    "close": "關閉"
+  }
+}

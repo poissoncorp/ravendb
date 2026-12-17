@@ -1,0 +1,11 @@
+{
+    "navigation": {
+        "previous": "上一个",
+        "next": "下一个"
+    },
+    "unsavedChanges": {
+        "title": "未保存的更改",
+        "message": "有未保存的更改，要放弃吗？",
+        "confirm": "放弃"
+    }
+}

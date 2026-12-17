@@ -1,0 +1,10 @@
+{
+  "tabs": {
+    "threadsRuntime": "线程运行时信息",
+    "memoryMappedFiles": "内存映射文件",
+    "observerLog": "集群观察者日志",
+    "clusterDebug": "集群调试",
+    "recordTransactionCommands": "录制事务命令",
+    "replayTransactionCommands": "重放事务命令"
+  }
+}

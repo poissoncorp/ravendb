@@ -1,0 +1,45 @@
+{
+  "title": "Konfliktlösung",
+  "loadError": "Die Konfliktlösung konnte nicht geladen werden.",
+  "finishEditingHint": "Schließen Sie die Bearbeitung aller Skripte ab, bevor Sie speichern",
+  "addScriptButton": "Neu hinzufügen",
+  "addScriptTitle": "Neues Skript zur Konfliktlösung hinzufügen",
+  "scriptsHeading": "Collection-spezifische Skripte",
+  "noScripts": "Es sind keine Skripte definiert",
+  "resolveToLatestSwitch": "Ist für eine Collection kein Skript definiert, den Konflikt mit der neuesten Version lösen",
+  "script": {
+    "collectionNameFallback": "Collection-Name",
+    "notSaved": "Das Skript wurde noch nicht gespeichert",
+    "lastModified": "Zuletzt geändert",
+    "newMark": "(neu)",
+    "collectionLabel": "Collection",
+    "collectionPlaceholder": "Collection auswählen (oder neue eingeben)",
+    "scriptLabel": "Skript",
+    "syntaxButton": "Syntax",
+    "submit_add": "Hinzufügen",
+    "submit_update": "Aktualisieren",
+    "submitTitle_add": "Skript hinzufügen",
+    "submitTitle_update": "Skript aktualisieren",
+    "discard": "Verwerfen",
+    "discardTitle": "Änderungen verwerfen",
+    "editTitle": "Dieses Skript bearbeiten",
+    "deleteTitle": "Dieses Skript löschen",
+    "hideTitle": "Dieses Skript ausblenden",
+    "showTitle": "Dieses Skript anzeigen",
+    "nameUsed": "Dieser Collection-Name wird bereits verwendet"
+  },
+  "syntax": {
+    "conflictedDocuments": "Konfliktbehaftete Dokumente",
+    "script": "Skript",
+    "result": "Ergebnis der Konfliktlösung"
+  },
+  "about": {
+    "intro": "Da RavenDB Schreibvorgänge auf jedem Knoten im Cluster akzeptiert,<br/> kann ein Konflikt entstehen, wenn dasselbe Dokument gleichzeitig auf zwei verschiedenen Knoten aktualisiert wird.",
+    "behavior": "In dieser Ansicht können Sie <strong>das Verhalten des Servers festlegen</strong>, wenn zwischen Dokumenten ein Konflikt auftritt.<br/>Wird ein Konflikt erkannt, versucht der Server, ihn wie folgt zu lösen:",
+    "scriptItem": "Ist für die Collection ein Skript zur Konfliktlösung (eine JavaScript-Funktion) definiert,<br/> wird dieses zum Lösen des Konflikts verwendet.<br/> Die verfügbaren Skriptvariablen und Beispiele finden Sie in der verlinkten Dokumentation.",
+    "noScriptItem": "Ist andernfalls kein Skript definiert:",
+    "latestOnItem": "Ist der Schalter „<strong>Mit neuester Version lösen</strong>“ aktiviert:<br/>Der Server löst den Konflikt mit der neuesten Version des Dokuments.",
+    "latestOffItem": "Ist der Schalter deaktiviert:<br/> Der Konflikt wird nicht automatisch gelöst.<br/> Sie können den Konflikt manuell in der <a>Konfliktansicht</a> im Studio lösen.",
+    "docsLink": "Dokumentation - Konfliktlösung"
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "title": "ユーザーアクセス管理",
+  "about": {
+    "intro": "この画面では、サーバー証明書とクライアント証明書を管理できます。",
+    "serverHeading": "<strong>サーバー証明書</strong>:",
+    "serverExportItem": "サーバー証明書をエクスポートして別の RavenDB サーバーに登録すると、サーバー間に一方向の信頼関係を確立できます。",
+    "serverReplaceItem": "サーバー証明書は必要に応じて置き換えることができます。置き換えはすべてのクラスターノードに適用されます。",
+    "clientHeading": "クライアント証明書:",
+    "clientGenerateItem": "管理者は、パスフレーズと有効期間を任意で指定し、セキュリティ権限 (Cluster Admin / Operator / User) を指定してクライアント証明書を生成できます。",
+    "clientPermissionsItem": "セキュリティ権限が User の場合は、データベースごとに異なるアクセス権限<br/>(Admin / Read-Write / Read-Only) を付与できます。",
+    "clientUploadItem": "別のサーバーからエクスポートしたクライアント証明書をアップロードして、既存の証明書を持つユーザーにアクセスを許可できます。",
+    "privateKeyItem": "RavenDB はクライアント証明書の秘密鍵を保持しません。",
+    "docsLink": "ヘルプ - 証明書の管理"
+  },
+  "featureAvailability": {
+    "readOnlyCertificates": "読み取り専用の証明書"
+  },
+  "authDisabled": {
+    "heading": "認証が無効になっています",
+    "lead": "RavenDB は証明書を使ってクライアントを認証しますが、サーバー証明書の情報が設定されていません。",
+    "stepsIntro": "サーバーの認証を設定するには、次の手順を実行してください:",
+    "locateStep": "サーバーのディレクトリにある <code>settings.json</code> ファイルを開きます。",
+    "pathStep": "<code>Security.Certificate.Path</code> に .pfx 証明書のパスを入力します。.pfx ファイルを返す実行ファイルまたはコマンドを使用する場合は、<code>Security.Certificate.Load.Exec</code> に指定します。",
+    "httpsStep": "すべての <code>ServerUrl</code> 設定で、HTTP ではなく HTTPS プロトコルを使用していることを確認してください。",
+    "restartStep": "変更を保存し、サーバーを再起動して適用します。",
+    "httpsInfo": "どちらかのオプションを指定すると、RavenDB はすべてのネットワーク通信に <i>HTTPS/SSL</i> を使用します。<br/>証明書パスの設定は、実行ファイルの構成オプションより優先されます。",
+    "moreInfo": "詳細については、<a>RavenDB ドキュメント <icon/></a>を参照してください。"
+  },
+  "loadError": "証明書を読み込めませんでした",
+  "noFilterMatch": "現在のフィルターに一致する証明書はありません",
+  "manage": {
+    "toggle": "ユーザーアクセスを管理",
+    "registerSsoServer": "SSO サーバー証明書を登録",
+    "addSsoUser": "SSO ユーザーを追加",
+    "exportNoServerCert": "エクスポートするには、サーバー証明書が必要です",
+    "exportInfo": "サーバー証明書を、秘密鍵を含めずに .pfx ファイルへエクスポートします。この証明書は、手動でクラスターをセットアップする際に、他のノードで信頼するサーバー証明書を登録するために使用できます。",
+    "exportServerCerts": "サーバー証明書をエクスポート",
+    "replaceNoServerCert": "置き換えるには、サーバー証明書が必要です",
+    "replaceServerCerts": "サーバー証明書を置き換え",
+    "generateClientCert": "クライアント証明書を生成",
+    "uploadClientCert": "クライアント証明書をアップロード"
+  },
+  "filters": {
+    "nameOrThumbprint": "名前またはサムプリントで絞り込み",
+    "nameOrThumbprintPlaceholder": "例: johndoe.certificate",
+    "database": "データベースで絞り込み",
+    "databasePlaceholder": "データベースを選択",
+    "clearance": "セキュリティ権限で絞り込み",
+    "state": "状態で絞り込み",
+    "managementType": "管理の種類で絞り込み",
+    "sort": "並べ替え"
+  },
+  "sort": {
+    "nameAsc": "名前順 - 昇順",
+    "nameDesc": "名前順 - 降順",
+    "expirationDateAsc": "有効期限順 - 昇順",
+    "expirationDateDesc": "有効期限順 - 降順",
+    "validFromDateAsc": "有効開始日順 - 昇順",
+    "validFromDateDesc": "有効開始日順 - 降順",
+    "lastUsedDateAsc": "最終使用日順 - 昇順",
+    "lastUsedDateDesc": "最終使用日順 - 降順"
+  },
+  "managementType": {
+    "sso": "SSO",
+    "client": "クライアント",
+    "server": "サーバー"
+  },
+  "state": {
+    "valid": "有効",
+    "aboutToExpire": "期限切れ間近",
+    "expired": "期限切れ",
+    "disabled": "無効"
+  },
+  "clearance": {
+    "admin": "管理者",
+    "clusterAdmin": "クラスター管理者",
+    "clusterNode": "ClusterNode",
+    "operator": "オペレーター",
+    "user": "ユーザー",
+    "unknown": "不明"
+  },
+  "access": {
+    "admin": "管理者",
+    "readWrite": "読み取り/書き込み",
+    "read": "読み取り",
+    "readOnlyRestricted": "現在のライセンスには<br/><strong><icon/> 読み取り専用の証明書</strong>が含まれていません"
+  },
+  "wellKnown": {
+    "adminTitle": "システム管理者が定義した既知の管理者証明書",
+    "issuerTitle": "システム管理者が定義した既知の発行者証明書",
+    "status": "既知"
+  },
+  "sso": {
+    "certificatesBadge_other": "証明書数: {{count}}",
+    "usersBadge_other": "ユーザー数: {{count}}"
+  },
+  "noCertificates": "証明書はありません",
+  "item": {
+    "emptyName": "<名前なし>",
+    "aboutToExpireTitle": "この証明書は期限切れ間近です",
+    "currentBrowserTitle": "ブラウザーが現在使用しているクライアント証明書です",
+    "currentBrowser": "現在のブラウザー",
+    "twoFactorTitle": "二要素認証が必要な証明書です",
+    "twoFactor": "2FA",
+    "ssoServerTitle": "この証明書は SSO サーバーとして機能します",
+    "ssoServer": "SSO サーバー",
+    "ssoUser": "SSO ユーザー",
+    "thumbprintsCopied": "サムプリントをクリップボードにコピーしました",
+    "clone": "証明書を複製",
+    "edit": "証明書を編集",
+    "toggle_enable": "証明書を有効にする",
+    "toggle_disable": "証明書を無効にする",
+    "delete": "証明書を削除",
+    "securityClearance": "セキュリティ権限",
+    "validFrom": "有効開始日",
+    "expiration": "有効期限",
+    "expiration_expired": "失効日",
+    "lastUsed": "最終使用日",
+    "notUsed": "(未使用)",
+    "entriesAuthorized": "許可されたエントリ",
+    "identifiers": "識別子",
+    "authorizingSso": "承認する SSO",
+    "allowAnySso": "任意の SSO による承認を許可する",
+    "none": "なし",
+    "autoRenewalDate": "自動更新日",
+    "renewTitle": "このサーバー証明書を更新します",
+    "renewNow": "今すぐ更新",
+    "databasePermissions": "データベースの権限",
+    "clusterAdminAccess": "クラスター管理者のアクセス",
+    "allDatabases": "すべて",
+    "accessTitle_admin": "管理者のアクセス",
+    "accessTitle_read": "読み取りアクセス",
+    "accessTitle_readWrite": "読み取り/書き込みアクセス",
+    "renewConfirmTitle": "サーバー証明書を更新しますか？",
+    "renewConfirm": "証明書を更新",
+    "toggleConfirmTitle_enable": "この証明書を有効にしますか？",
+    "toggleConfirmTitle_disable": "この証明書を無効にしますか？",
+    "toggleConfirmMessage": "証明書: <strong>{{name}}</strong><br/>サムプリント: <code>{{thumbprint}}</code>",
+    "deleteConfirmTitle": "証明書を削除しますか？",
+    "deleteConfirmMessage": "サムプリント: <code>{{thumbprint}}</code>"
+  },
+  "generate": {
+    "title": "クライアント証明書を生成",
+    "submit": "証明書を生成"
+  },
+  "upload": {
+    "title": "クライアント証明書をアップロード",
+    "fileInfo": "1つまたは複数の証明書を含む <strong>.pfx ファイル</strong>を選択してください。すべての証明書が、1つの証明書エントリとしてインポートされます。",
+    "submit": "証明書をアップロード"
+  },
+  "clone": {
+    "title": "クライアント証明書を複製",
+    "submit": "証明書を複製"
+  },
+  "edit": {
+    "title": "クライアント証明書を編集",
+    "submit": "変更を保存"
+  },
+  "form": {
+    "name": "名前",
+    "passphrase": "証明書のパスフレーズ"
+  },
+  "clearanceField": {
+    "label": "セキュリティ権限"
+  },
+  "expire": {
+    "label": "有効期間",
+    "placeholder": "有効期間 (既定: 60 か月)",
+    "days": "日",
+    "months": "か月"
+  },
+  "file": {
+    "label": "証明書ファイル",
+    "selectPlaceholder": "ファイルを選択...",
+    "browse": "参照"
+  },
+  "permissions": {
+    "label": "データベースの権限",
+    "databasePlaceholder": "データベースを選択 (または入力)",
+    "accessLevelFor": "{{database}} のアクセスレベル",
+    "remove": "{{database}} を削除",
+    "allDatabasesInfo_clusterAdmin": "セキュリティ権限が <strong>Cluster Admin</strong> の場合、この証明書のユーザーはすべてのデータベースにアクセスできます。",
+    "allDatabasesInfo_operator": "セキュリティ権限が <strong>Operator</strong> の場合、この証明書のユーザーはすべてのデータベースにアクセスできます。"
+  },
+  "twoFactor": {
+    "pending_disabled": "保存時に無効化",
+    "pending_newKey": "保存時に新しいキー",
+    "pending_enabled": "保存時に有効化",
+    "title": "二要素認証",
+    "description": "証明書に加えて、認証アプリのコードを必須にします。",
+    "switchLabel": "二要素認証を必須にする",
+    "keyLabel": "認証キー",
+    "currentKeyInUse": "現在のキーを引き続き使用します。",
+    "generateNewKey": "新しいキーを生成",
+    "scan": "認証アプリでスキャンしてください",
+    "enterManually": "または、このキーを手動で入力してください。",
+    "generatingKey": "キーを生成しています...",
+    "keyCopied": "認証キーをクリップボードにコピーしました",
+    "copyKeyTitle": "認証キーをクリップボードにコピーします",
+    "currentKeyStops": "保存すると、現在のキーは使用できなくなります。",
+    "keepCurrentKey": "現在のキーを維持"
+  },
+  "permissionsConfirm": {
+    "title": "データベースの権限を割り当て忘れていませんか？",
+    "message": "データベースの権限を空のままにすると、ユーザーはデータベースにアクセスできなくなります。",
+    "confirm": "このまま保存"
+  },
+  "replace": {
+    "title": "サーバー証明書の置き換え (クラスター全体)",
+    "info": "サーバーを停止せずに、クラスター内のすべてのサーバー証明書を置き換えます。更新は、クラスターのすべてのノードが置き換えを確認した時点、または有効期限まで3日以内になった時点で実行されます。",
+    "domainsInfo": "新しい証明書の Subject Alternative Names (SAN) フィールドに、次のドメイン名がすべて含まれていることを確認してください:",
+    "fileInfo": "証明書ファイルにパスワードを設定することはできません。",
+    "immediately": "すぐに置き換える",
+    "immediatelyWarning": "「すぐに置き換える」を指定すると、応答しないノードがあっても、RavenDB は証明書を強制的に置き換えます。その場合は、該当するノードの証明書を手動で置き換える必要があります。<strong>慎重に使用してください。</strong>",
+    "submit": "証明書を置き換え"
+  },
+  "ssoServer": {
+    "title": "SSO サーバー証明書を登録",
+    "namePlaceholder": "例: My SSO Server",
+    "urlLabel": "SSO サーバーの URL",
+    "urlInfo": "SSO サーバーの URL (例: <code>https://sso.example.com</code>) を入力してください。RavenDB はそのサーバーの <code>/api/certificate</code> から公開証明書を取得します。パスは無視されます。到達できない場合は、下のファイルアップロードを使用してください。",
+    "fetch": "取得",
+    "fetchError": "URL から証明書を取得できませんでした。下のファイルアップロードを使用してください。",
+    "loadedFrom": "{{url}} から読み込みました",
+    "uploadLabel": "または証明書ファイルをアップロード",
+    "uploadInfo": "SSO サーバーの公開証明書ファイル (<code>.pfx</code> または <code>.cer</code>) を選択してください。必要なのは公開鍵のみで、秘密鍵やパスフレーズは不要です。",
+    "certificateRequired": "証明書が必要です。URL からインポートするか、ファイルを選択してください",
+    "submit": "証明書を登録"
+  },
+  "ssoUser": {
+    "title_add": "SSO ユーザーを追加",
+    "title_clone": "SSO ユーザーを複製",
+    "title_edit": "SSO ユーザーを編集",
+    "displayName": "表示名",
+    "displayNamePlaceholder": "例: Alice Smith",
+    "displayNameRequired": "表示名は必須です",
+    "identifiers": "識別子",
+    "identifiersInfo": "このユーザーを1つ以上の ID プロバイダーに対応付けます。<br/>受信した SSO 証明書の拡張情報は、これらのエントリと照合されます。<br/>Windows の場合は、ドメインも指定してください。",
+    "addIdentifier": "追加",
+    "identifiersRequired": "識別子は1つ以上必要です",
+    "providerPlaceholder": "プロバイダー",
+    "providerRequired": "プロバイダーは必須です",
+    "domainPlaceholder": "ドメイン (例: CORP)",
+    "domainRequired": "Windows ではドメインが必須です",
+    "usernamePlaceholder": "ユーザー名",
+    "usernameOrEmailPlaceholder": "ユーザー名またはメールアドレス",
+    "identifierRequired": "識別子は必須です",
+    "securityClearance": "セキュリティ権限",
+    "mfaWarning_clusterAdmin": "SSO でのログインは RavenDB の二要素認証を経由しません。RavenDB は ID プロバイダー側で第2要素を強制できません。<strong>Cluster Admin</strong> 権限を付与する ID については、SSO プロバイダーで MFA が必須になっていることを確認してください。",
+    "mfaWarning_operator": "SSO でのログインは RavenDB の二要素認証を経由しません。RavenDB は ID プロバイダー側で第2要素を強制できません。<strong>Operator</strong> 権限を付与する ID については、SSO プロバイダーで MFA が必須になっていることを確認してください。",
+    "authorizingSso": "承認する SSO",
+    "allowAnySso": "任意の SSO による承認を許可する",
+    "ssoServersPlaceholder": "SSO サーバーを1つ以上選択...",
+    "ssoServersRequired": "承認する SSO サーバーを1つ以上選択するか、「任意の SSO による承認を許可する」を有効にしてください",
+    "databasePermissions": "データベースの権限",
+    "allDatabasesInfo_clusterAdmin": "セキュリティ権限が <strong>Cluster Admin</strong> の場合、このユーザーはすべてのデータベースにアクセスできます。",
+    "allDatabasesInfo_operator": "セキュリティ権限が <strong>Operator</strong> の場合、このユーザーはすべてのデータベースにアクセスできます。",
+    "databasePlaceholder": "データベースを選択 (または入力)",
+    "submit_add": "ユーザーを追加",
+    "submit_edit": "変更を保存"
+  },
+  "ready": {
+    "title": "新しい証明書を作成しました",
+    "intro": "新しい証明書を作成し、お使いのコンピューターにダウンロードしました。使用を開始するには、証明書をインストールするか、アプリケーション用の安全な場所に移動する必要があります。RavenDB への接続方法に合ったオプションを選択してください。",
+    "browserTab": "ブラウザーからのアクセス",
+    "apiTab": "アプリケーションからのアクセス (API)",
+    "docsLink": "ドキュメントを見る",
+    "close": "閉じる"
+  },
+  "browserAccess": {
+    "locateHeading": "証明書ファイルを探す",
+    "locateText": "ダウンロードした <code>.pfx</code> ファイルを、コンピューターの「ダウンロード」フォルダーで探してください。このファイルは、新しいデジタル ID を含む、パスワードで保護された安全なパッケージです。",
+    "installHeading": "ブラウザーに証明書をインストールする",
+    "otherTab": "その他",
+    "chromeInfo": "Chrome (または Chromium ベースのブラウザー) では、この証明書を自動的に選択できます。キャッシュが残らないよう、Chrome のすべてのインスタンスを再起動する必要がある場合があります。",
+    "firefoxInfo": "Firefox は独自の証明書ストアを使用します。Firefox の設定から証明書をインポートすると、自動的に使用できるようになります。新しい証明書が正しく認識されるよう、Firefox の再起動が必要な場合があります。",
+    "safariInfo": "Safari は macOS のキーチェーンで証明書を管理します。キーチェーンアクセスで証明書をインポートして信頼済みに設定すると、必要なときに Safari が自動的に選択します。すぐに表示されない場合は、Safari またはシステムを再起動してください。",
+    "otherInfo": "Chromium ベースではなく、システムの証明書ストアを使用しないブラウザーでは、通常、ブラウザー独自の設定から証明書を手動でインポートする必要があります。動作はブラウザーによって異なります。証明書を確実に適用するため、ブラウザーの再起動をおすすめします。",
+    "reconnectHeading": "Studio に再接続する",
+    "reconnectText": "新しい証明書を有効にするには、ブラウザーの再起動が必要な場合があります。",
+    "closeWindowsItem": "ブラウザーのウィンドウをすべて完全に閉じます。",
+    "reopenItem": "Studio の URL を開き直します。インストールした新しい証明書を選択するよう、ブラウザーから求められます。",
+    "incognitoHint": "証明書の選択を求められない場合は、シークレット/プライベートウィンドウを使用してみてください。"
+  },
+  "apiAccess": {
+    "locateHeading": "証明書ファイルを探して安全に保管する",
+    "locateText": "自動的にダウンロードされた <code>.pfx</code> ファイルを、コンピューターの「ダウンロード」フォルダーで探し、アプリケーションからアクセスできる安全な場所 (サーバー上の保護されたフォルダーやクラウドのシークレット保管庫など) に移動してください。",
+    "configureHeading": "RavenDB クライアントのコードを設定する",
+    "configureText": "アプリケーションのコードを更新し、<code>DocumentStore</code> の初期化で新しい証明書のファイルパスとパスワードを指定してください。",
+    "docsText": "コード例などの詳細については、公式の<a>ドキュメント <icon/></a>を参照してください。",
+    "restartHeading": "アプリケーションを再起動する",
+    "restartText": "新しい証明書ファイルをメモリに読み込むため、アプリケーションを再起動する必要があります。"
+  }
+}

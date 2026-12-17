@@ -1,0 +1,95 @@
+{
+  "addNode": "Adicionar nó ao cluster",
+  "bootstrapTitle": "Clique para inicializar o cluster",
+  "bootstrap": "Inicializar cluster",
+  "cores": {
+    "available": "Núcleos disponíveis:",
+    "assigned": "Atribuídos:",
+    "assignedTitle": "Total de núcleos de CPU atribuídos",
+    "licensed": "Licenciados:",
+    "licensedTitle": "Total de núcleos licenciados",
+    "cluster": "Cluster",
+    "clusterTitle": "Total de núcleos no cluster"
+  },
+  "term": "Termo:",
+  "passive": {
+    "state": "O servidor em execução está no <strong>estado Passive</strong> e ainda não faz parte de um cluster.",
+    "bootstrapOptions": "Para <strong>inicializar um cluster</strong>, faça uma das seguintes ações:",
+    "createDatabase": "Criar um novo banco de dados",
+    "bootstrapCluster": "Inicializar o cluster (veja o botão acima)",
+    "addNode": "Adicionar outro nó (veja o botão acima), de modo que os dois nós façam parte do cluster",
+    "registerLicense": "Registrar uma licença (se ainda não estiver registrada) na <a target='_blank' href='{{aboutViewUrl}}'>tela Sobre</a>"
+  },
+  "node": {
+    "tag": "TAG",
+    "name": "Nó {{nodeTag}}",
+    "type": "TIPO",
+    "promoteTitle": "Promover o Watcher a Member/Promotable",
+    "promote": "Promover",
+    "demoteTitle": "Rebaixar o nó do cluster a Watcher",
+    "demote": "Rebaixar",
+    "operations": "Operações",
+    "toggleDropdown": "Alternar menu suspenso",
+    "reassignCores": "Reatribuir núcleos",
+    "stepDown": "Retirar Leader",
+    "forceTimeout": "Forçar timeout",
+    "removeTitle": "Remover o nó do cluster",
+    "address": "ENDEREÇO",
+    "cores": "NÚCLEOS",
+    "assignedCoresLimitTitle": "Limite de núcleos de CPU atribuídos",
+    "totalCoresTitle": "Número total de núcleos de CPU",
+    "memory": "MEMÓRIA",
+    "memoryInGb": "{{value}} GB",
+    "installedMemoryTitle": "Total de memória instalada na máquina",
+    "version": "VERSÃO",
+    "versionTitle": "Versão do servidor instalada neste nó: {{version}}",
+    "os": "SO",
+    "error": "Erro: {{error}}",
+    "showDetails": "Mostrar detalhes",
+    "errorDetailsTitle": "Detalhes do erro. Nó: {{nodeTag}}"
+  },
+  "confirm": {
+    "title": "Tem certeza?",
+    "promote": "Promover o nó atual a Member/Promotable?",
+    "promoteButton": "Sim, promover",
+    "demote": "Rebaixar o nó atual a Watcher?",
+    "demoteButton": "Sim, rebaixar",
+    "stepDown": "Retirar o Leader atual?",
+    "stepDownButton": "Retirar",
+    "remove": "Remover {{serverUrl}} do cluster?",
+    "removeButton": "Remover",
+    "forceTimeout": "Forçar o timeout da espera pelo Leader?",
+    "forceTimeoutButton": "Sim, forçar"
+  },
+  "topology": {
+    "title": "Topologia do cluster",
+    "clusterDebugTitle": "Ir para a tela de depuração do cluster",
+    "clusterDebug": "Depuração do cluster",
+    "guideTitle": "Ir para a documentação da tela do cluster",
+    "guide": "Guia do cluster"
+  },
+  "legend": {
+    "title": "LEGENDA:",
+    "nodeType": "TIPO DE NÓ",
+    "connectionStatus": "STATUS DA CONEXÃO",
+    "activeConnection": "Conexão ativa",
+    "brokenConnection": "Conexão interrompida"
+  },
+  "nodeTypes": {
+    "leader": "Leader",
+    "watcher": "Watcher",
+    "member": "Member",
+    "promotable": "Promotable"
+  },
+  "assignCores": {
+    "close": "Fechar",
+    "title": "Informe o número de núcleos que o nó {{nodeTag}} vai usar",
+    "maxCores": "Máximo de núcleos a usar:",
+    "maxCoresPlaceholder": "Máximo de núcleos que serão usados",
+    "utilizedCores": "Núcleos em uso:",
+    "availableCores": "Núcleos disponíveis no nó:",
+    "warning_one": "Até {{count}} núcleo será emprestado do limite da licença do cluster",
+    "warning_many": "Até {{count}} núcleos serão emprestados do limite da licença do cluster",
+    "warning_other": "Até {{count}} núcleos serão emprestados do limite da licença do cluster"
+  }
+}

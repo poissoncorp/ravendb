@@ -1,0 +1,31 @@
+{
+    "title": "Database Record",
+    "loadError": "Impossible de charger le Database Record",
+    "fetchError": "Erreur lors de la récupération du Database Record !",
+    "editButton": "Modifier l'enregistrement",
+    "hideEmptyValuesSwitch": "Masquer les valeurs vides",
+    "expandButton": "Développer l'enregistrement",
+    "collapseButton": "Réduire l'enregistrement",
+    "editConfirm": {
+        "title": "Passer en mode édition ?",
+        "confirmButton": "Je comprends le risque et je veux continuer",
+        "riskWarning": "Toute altération du Database Record peut provoquer un comportement indésirable, pouvant aller jusqu'à la perte de la base de données et de toutes ses données."
+    },
+    "saveConfirm": {
+        "title": "Enregistrer les modifications ?",
+        "confirmButton": "Oui, enregistrer"
+    },
+    "discardConfirm": {
+        "title": "Abandonner les modifications ?",
+        "confirmButton": "Oui, abandonner"
+    },
+    "noAccess": {
+        "badge": "Accès insuffisant",
+        "message": "Vous n'êtes pas autorisé à afficher cette page"
+    },
+    "about": {
+        "storesItem": "Le Database Record contient tous les paramètres et configurations de la base de données et est mis à jour en continu. Chaque nœud du cluster conserve une copie à jour de ce document.",
+        "editingItem": "Il est fortement déconseillé de modifier le Database Record.<br/>Les modifications peuvent avoir des conséquences imprévues, jusqu'à la perte de toute la base de données et de ses données.",
+        "docsLink": "Documentation - Database Record"
+    }
+}

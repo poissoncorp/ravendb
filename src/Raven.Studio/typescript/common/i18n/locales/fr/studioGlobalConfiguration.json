@@ -1,0 +1,38 @@
+{
+    "title": "Configuration de Studio",
+    "loadError": "Impossible de charger la configuration de Studio",
+    "environment": {
+        "label": "Environnement du serveur",
+        "tagInfo": "Applique un <strong>tag</strong> à Studio indiquant l'environnement du serveur.",
+        "noEffectInfo": "Cela n'affecte aucun paramètre ni aucune fonctionnalité."
+    },
+    "replicationFactor": {
+        "label": "Facteur de réplication par défaut",
+        "defaultInfo": "Définit le <strong>facteur de réplication</strong> par défaut lors de la création d'une base de données.",
+        "clusterSizeInfo": "S'il n'est pas défini, le nombre de nœuds de votre cluster est utilisé.",
+        "addNodesInfo": "Des nœuds supplémentaires peuvent toujours être ajoutés à la base de données après sa création.",
+        "placeholder": "Taille du cluster (par défaut)"
+    },
+    "tableFont": {
+        "label": "Police des tableaux",
+        "info": "Choisissez la police utilisée pour afficher les données dans les <strong>tableaux</strong> de Studio, y compris les ID de document, les valeurs des colonnes et les autres contenus tabulaires."
+    },
+    "codeFont": {
+        "label": "Police du code",
+        "info": "Choisissez la police utilisée pour afficher le <strong>code</strong> dans Studio, y compris les éditeurs de code et les exemples."
+    },
+    "fontPreview": "Aperçu",
+    "fontPreviewColumns": {
+        "name": "Nom",
+        "active": "Actif",
+        "city": "Ville"
+    },
+    "collapseDocsSwitch": "Replier les documents à l'ouverture",
+    "usageStatsSwitch": "Aider à améliorer Studio en collectant des statistiques d'utilisation anonymes",
+    "about": {
+        "scope": "Voici la vue de la <strong>configuration de Studio à l'échelle du serveur</strong>.",
+        "scopeDetails": "Les options de configuration de Studio disponibles s'appliquent à toutes les bases de données, à l'échelle du serveur.",
+        "environmentPerDatabase": "Le tag d'environnement peut être personnalisé pour chaque base de données dans la vue Configuration de Studio de la base de données.",
+        "docsLink": "Documentation - Configuration du client"
+    }
+}

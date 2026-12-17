@@ -1,0 +1,59 @@
+{
+  "title": "カスタムソーター",
+  "shardedNotAvailable": "カスタムソーターは、シャーディングされた <icon/> データベースでは使用できません",
+  "addButton": "カスタムソーターを追加",
+  "addButtonLimitPopover_database": "データベースあたりのカスタムソーターの最大数に達しています。<br/>不要なソーターを削除するか、<a>ライセンスをアップグレード</a>してください。",
+  "addButtonLimitPopover_cluster": "クラスターあたりのカスタムソーターの最大数に達しています。<br/>不要なソーターを削除するか、<a>ライセンスをアップグレード</a>してください。",
+  "databaseLimitAlert_limitReached": "ライセンスで許可されているデータベースあたりの<strong>カスタムソーターの最大数</strong>に達しています<strong>（{{used}}/{{limit}}）</strong>。<br/>不要なソーターを削除するか、<strong><a>ライセンスをアップグレード</a></strong>してください。",
+  "databaseLimitAlert_closeToLimit": "ライセンスで許可されているデータベースあたりの<strong>カスタムソーターの最大数</strong>に近づいています<strong>（{{used}}/{{limit}}）</strong>。<br/>不要なソーターを削除するか、<strong><a>ライセンスをアップグレード</a></strong>してください。",
+  "clusterLimitAlert_limitReached": "ライセンスで許可されているクラスターあたりの<strong>カスタムソーターの最大数</strong>に達しています<strong>（{{used}}/{{limit}}）</strong>。<br/>不要なソーターを削除するか、<strong><a>ライセンスをアップグレード</a></strong>してください。",
+  "clusterLimitAlert_closeToLimit": "ライセンスで許可されているクラスターあたりの<strong>カスタムソーターの最大数</strong>に近づいています<strong>（{{used}}/{{limit}}）</strong>。<br/>不要なソーターを削除するか、<strong><a>ライセンスをアップグレード</a></strong>してください。",
+  "databaseHeading": "データベースのカスタムソーター",
+  "serverWideHeading": "サーバー全体のカスタムソーター",
+  "serverWideLinkTitle": "サーバー全体のカスタムソーター画面を開く",
+  "loadError": "カスタムソーターを読み込めませんでした",
+  "empty": "カスタムソーターが定義されていません",
+  "serverWideEmpty": "サーバー全体のカスタムソーターが定義されていません",
+  "item": {
+    "newNameFallback": "新しいソーター名",
+    "overridesServerWide": "このデータベースのソーターは、同じ名前のサーバー全体のソーターを上書きします。",
+    "testDisabledPopover": "テストするには、先に編集モードを終了してください",
+    "exitTestTitle": "テストモードを終了",
+    "testTitle": "カスタムソーターをテスト",
+    "saveButton": "変更を保存",
+    "discardButton": "破棄",
+    "editDisabledPopover": "編集するには、先にテストモードを終了してください",
+    "editTitle": "カスタムソーターを編集",
+    "deleteTitle": "カスタムソーターを削除",
+    "nameLabel": "名前",
+    "namePlaceholder": "ソーター名を入力",
+    "loadFromFile": "ファイルから読み込む"
+  },
+  "test": {
+    "runButton": "テストを実行",
+    "rqlLabel": "テスト用の RQL を入力:",
+    "resultsHeading": "テスト結果",
+    "resultsLimit": "最大 128 件の結果を表示しています",
+    "resultsTab": "結果",
+    "diagnosticsTab": "診断",
+    "messageColumn": "メッセージ"
+  },
+  "featureAvailability": {
+    "limitPerDatabase": "データベースあたりの上限",
+    "limitPerCluster": "クラスターあたりの上限",
+    "serverWide": "サーバー全体のカスタムソーター"
+  },
+  "about": {
+    "intro": "<strong>カスタムソーター</strong>を使うと、クエリ結果でのドキュメントの並び順を、<br/>要件に合わせて定義できます。",
+    "inThisView": "<strong>この画面</strong>では、独自のソーターを追加できます。",
+    "databaseScopeItem": "ここで追加したカスタムソーターは、このデータベースのクエリでのみ使用できます。",
+    "serverWideScopeItem": "一覧に表示されるサーバー全体のカスタムソーターは、このデータベースでも使用できます。",
+    "testItem": "この画面では、サンプルクエリでカスタムソーターをテストできます。",
+    "coraxItem": "注: Corax インデックスのクエリでは、カスタムソーターはサポートされていません。",
+    "provideCode": "エディターに <code>C#</code> のコードを入力するか、ファイルからアップロードしてください。",
+    "nameItem": "ソーター名は、コード内のソーターのクラス名と同じにする必要があります。",
+    "inheritItem": "<code>Lucene.Net.Search.FieldComparator</code> を継承してください",
+    "compilableItem": "コードはコンパイルできる必要があり、必要な <code>using</code> ステートメントをすべて含めてください。",
+    "docsLink": "ヘルプ - カスタムソーター"
+  }
+}

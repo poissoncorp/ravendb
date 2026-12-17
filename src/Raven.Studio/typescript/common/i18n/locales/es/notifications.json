@@ -1,0 +1,49 @@
+{
+  "attachmentUpload": {
+    "title": "Carga de archivo adjunto",
+    "uploading": "Cargando '{{fileName}}' para el documento '{{documentId}}'",
+    "uploaded": "Se cargó el archivo '{{fileName}}' (tamaño: {{size}}) en el documento '{{documentId}}'"
+  },
+  "bulkInsert": {
+    "title": "Inserciones masivas",
+    "completed_one": "Se completó correctamente {{formattedCount}} inserción masiva en la base de datos {{databaseName}}.",
+    "completed_many": "Se completaron correctamente {{formattedCount}} inserciones masivas en la base de datos {{databaseName}}.",
+    "completed_other": "Se completaron correctamente {{formattedCount}} inserciones masivas en la base de datos {{databaseName}}.",
+    "itemsInserted_one": "Se insertó {{formattedCount}} elemento.",
+    "itemsInserted_many": "Se insertaron {{formattedCount}} elementos.",
+    "itemsInserted_other": "Se insertaron {{formattedCount}} elementos.",
+    "failed_one": "Terminó con un error {{formattedCount}} inserción masiva en la base de datos {{databaseName}}.",
+    "failed_many": "Terminaron con un error {{formattedCount}} inserciones masivas en la base de datos {{databaseName}}.",
+    "failed_other": "Terminaron con un error {{formattedCount}} inserciones masivas en la base de datos {{databaseName}}."
+  },
+  "deleteByQuery": {
+    "title": "Eliminación por consulta",
+    "completed_one": "Se completó correctamente {{formattedCount}} operación.",
+    "completed_many": "Se completaron correctamente {{formattedCount}} operaciones.",
+    "completed_other": "Se completaron correctamente {{formattedCount}} operaciones.",
+    "failed_one": "Terminó con un error {{formattedCount}} operación.",
+    "failed_many": "Terminaron con un error {{formattedCount}} operaciones.",
+    "failed_other": "Terminaron con un error {{formattedCount}} operaciones."
+  },
+  "updateByQuery": {
+    "title": "Actualización por consulta",
+    "completed_one": "Se completó correctamente {{formattedCount}} operación.",
+    "completed_many": "Se completaron correctamente {{formattedCount}} operaciones.",
+    "completed_other": "Se completaron correctamente {{formattedCount}} operaciones.",
+    "failed_one": "Terminó con un error {{formattedCount}} operación.",
+    "failed_many": "Terminaron con un error {{formattedCount}} operaciones.",
+    "failed_other": "Terminaron con un error {{formattedCount}} operaciones."
+  },
+  "abortConfirm": {
+    "title": "¿Estás seguro?",
+    "attachmentUpload": "¿Anular la carga del archivo adjunto?",
+    "operation": "¿Anular la operación en curso?"
+  },
+  "operationCanceled": "Se canceló la operación",
+  "postpone": {
+    "oneHour": "1 hora",
+    "sixHours": "6 horas",
+    "oneDay": "1 día",
+    "oneWeek": "1 semana"
+  }
+}

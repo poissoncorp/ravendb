@@ -1,0 +1,84 @@
+{
+  "title": "集群调试",
+  "about": {
+    "intro": "此视图显示集群中每个节点的 Raft 命令日志状态和条目。",
+    "summary": "<strong>摘要</strong>：<br/>显示每个节点的 Raft 命令日志相关统计信息，以及该节点与集群中其他节点的连接状态。",
+    "logEntries": "<strong>日志条目</strong>：<br/>列出每个节点的所有日志条目。每个条目代表追加到日志中的一条 Raft 命令及其状态。大小为 0 表示该命令已在节点上提交。"
+  },
+  "globalInfo": {
+    "term": "任期",
+    "clusterVersion": "集群版本"
+  },
+  "node": "节点 {{nodeTag}}",
+  "currentNode": "当前",
+  "summary": {
+    "heading": "摘要",
+    "rawJsonTitle": "查看原始 Raft 日志信息和条目（JSON）",
+    "rolePhase": "角色 / 阶段",
+    "rolePhaseInfo": {
+      "role": "节点的角色：<br/>（<i>Leader、Follower、Candidate 或 Passive</i>）。",
+      "phase": "Follower 还会显示其当前阶段：<br/>（<i>Initial、Negotiation、Snapshot 或 Steady</i>）。"
+    },
+    "unableToConnect": "无法连接",
+    "connectionIssue": "与 <icon/> {{nodeTag}} 的连接出现问题",
+    "installingSnapshot": "{{role}} / 正在安装快照",
+    "viewDetails": "查看详细信息",
+    "snapshotDialogTitle": "节点 {{nodeTag}} 的集群快照安装进度",
+    "progress": "进度",
+    "progressInfo": "节点上已提交的 Raft 命令占日志中命令总数的百分比。",
+    "firstEntryIndex": "首个条目索引：<strong>{{index}}</strong>",
+    "lastCommitIndexDetail": "最后提交索引：<strong>{{index}}</strong>",
+    "lastLogEntryIndex": "最后日志条目索引：<strong>{{index}}</strong>",
+    "queueSize": "队列大小",
+    "queueSizeInfo": "节点上尚待提交的 Raft 命令数量。",
+    "lastCommitIndex": "最后提交索引",
+    "lastCommitIndexInfo": "节点上最后一条已提交的 Raft 命令的索引。",
+    "warning": "警告：",
+    "noCommits": "超过 2 分钟没有提交",
+    "lastCommittedDate": "最后提交时间",
+    "lastCommittedDateInfo": "节点上最后一条 Raft 命令的提交时间。",
+    "notAvailable": "不适用",
+    "lastAppendDate": "最后追加时间",
+    "lastAppendDateInfo": "最后一条命令追加到 Raft 日志的时间。",
+    "localVersion": "本地版本",
+    "localVersionInfo": {
+      "commandId": "每条 Raft 命令都有一个 ID 编号（不是日志索引）。较新的 RavenDB 版本可能引入版本号更高的命令，运行旧版本的节点无法识别这些命令。",
+      "highestVersion": "此值表示该节点已知的最高 Raft 命令版本号。"
+    },
+    "connection": "连接",
+    "connectionInfo": "节点与集群中其他节点的连接状态。",
+    "connectionDetailsTitle": "单击查看连接详细信息",
+    "connectionDialogTitle": "连接详细信息",
+    "criticalError": "集群严重错误",
+    "viewError": "查看错误",
+    "goToNode": "请前往节点 {{nodeTag}} 查看错误详细信息",
+    "criticalErrorNotFound": "未找到严重错误告警"
+  },
+  "snapshotInstallation": {
+    "time": "时间",
+    "message": "消息"
+  },
+  "entries": {
+    "heading": "日志条目",
+    "columns": {
+      "preview": "预览",
+      "previewTitle": "显示条目预览",
+      "index": "索引",
+      "commandType": "命令类型",
+      "created": "创建时间",
+      "size": "大小",
+      "term": "任期",
+      "status": "状态",
+      "statusCommitted": "已提交",
+      "statusAppended": "已追加",
+      "deleteTitle": "删除日志条目"
+    },
+    "previewDialogTitle": "集群日志条目",
+    "deleteConfirm": {
+      "title": "删除日志条目？",
+      "confirmText": "我了解风险，删除",
+      "message": "即将删除索引为 <code>{{index}}</code> 的日志条目。",
+      "warning": "从 Raft 命令日志中删除日志条目可能导致数据不一致和集群不稳定。如果所有节点都已连接且没有网络错误，这条 Raft 命令将从集群的所有节点中删除。请谨慎操作。"
+    }
+  }
+}

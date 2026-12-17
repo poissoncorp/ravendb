@@ -1,0 +1,34 @@
+{
+  "addTitle": "Guarda el nodo nuevo del clúster",
+  "add": "Agregar",
+  "form": {
+    "urlPlaceholder": "Escribe la URL del servidor",
+    "tag": "Etiqueta",
+    "tagPlaceholder": "Especifica manualmente la etiqueta del nodo (opcional)",
+    "addAsWatcher": "Agregar el nodo como Watcher",
+    "watcherInfo": "Un Watcher es un nodo del clúster sin derecho a voto que, aun así, el clúster administra por completo. <br />Se le pueden asignar bases de datos y trabajo por realizar.",
+    "useAvailableCores": "Usar los núcleos disponibles",
+    "maxCores": "Máximo de núcleos que se usarán",
+    "maxCoresPlaceholder": "Escribe el número máximo de núcleos que usará el nodo nuevo"
+  },
+  "test": {
+    "title": "Probar la conexión con el nodo recién creado",
+    "button": "Probar conexión",
+    "success": "Se conectó correctamente con el nodo",
+    "failed": "Falló la prueba de conexión.",
+    "hideDetails": "ocultar detalles",
+    "showDetails": "mostrar detalles"
+  },
+  "about": {
+    "title": "Acerca de este error",
+    "endpoints": "Cada servidor de RavenDB tiene un endpoint HTTP y otro TCP. El primero se usa para la administración del sistema y las solicitudes REST entre cliente y servidor; el segundo, para la comunicación entre servidores y la comunicación avanzada entre cliente y servidor.",
+    "tcpAfterHttp": "La prueba de conexión comprueba el endpoint TCP solo después de una conexión HTTP correcta.",
+    "tcpFailed": "Parece que el servidor actual pudo conectarse al servidor de destino por HTTP, pero no por TCP.",
+    "httpFailed": "Parece que el servidor actual no pudo conectarse al nodo de destino por HTTP.",
+    "verify": "Comprueba que:",
+    "urlCorrect": "La URL es correcta",
+    "upAndRunning": "RavenDB y el equipo de destino están en funcionamiento",
+    "noFirewall": "Ninguna configuración de firewall de ninguno de los dos equipos bloquea el uso de esa URL",
+    "noNetworkConfig": "Ninguna configuración de red impide la comunicación"
+  }
+}

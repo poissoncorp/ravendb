@@ -1,0 +1,9 @@
+{
+    "environments": {
+        "none": "なし",
+        "development": "開発",
+        "testing": "テスト",
+        "production": "本番"
+    },
+    "defaultFont": "既定"
+}

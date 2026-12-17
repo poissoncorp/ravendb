@@ -1,0 +1,25 @@
+{
+    "filterPlaceholder": "Nach Indexname oder Abfrage filtern",
+    "databasesSelector": {
+        "nSelected": " Datenbanken ausgewählt",
+        "allSelected": "Alle Datenbanken ausgewählt"
+    },
+    "monitoring": "Monitoring (tail -f)",
+    "columns": {
+        "abort": "Abbrechen",
+        "abortTitle": "Diese Abfrage abbrechen",
+        "databaseName": "Datenbankname",
+        "indexName": "Indexname",
+        "duration": "Dauer",
+        "streaming": "Streaming",
+        "query": "Abfrage",
+        "details": "Details"
+    },
+    "durationMs": "{{duration}} ms",
+    "empty": "Derzeit werden keine Abfragen ausgeführt.",
+    "abortConfirm": {
+        "title": "Abfrage abbrechen?",
+        "message": "Möchten Sie die Abfrage für den Index abbrechen: {{indexName}}?"
+    },
+    "aborting": "Abfrage wird abgebrochen"
+}

@@ -1,0 +1,30 @@
+{
+  "certificate": {
+    "cnRequired": "Das Zertifikat muss mindestens einen CN oder Subject Alternative Name enthalten."
+  },
+  "continueSetup": {
+    "invalidNodesConfiguration": "Ungültige Knotenkonfiguration in der ZIP-Datei"
+  },
+  "domain": {
+    "invalidCharacters": "Der Domainname darf nur A-Z, a-z, 0-9 und '-' enthalten.",
+    "invalidHyphen": "Der Domainname darf nicht mit '-' beginnen oder enden.",
+    "taken": "Dieser Domainname ist leider bereits vergeben."
+  },
+  "ip": {
+    "localhostOnDocker": "Eine localhost-IP-Adresse ist unter Docker nicht zulässig.",
+    "urlNotAllowed": "Erwartet wird eine gültige IP-Adresse oder ein Hostname, keine URL."
+  },
+  "node": {
+    "reservedTag": "Dieser Tag ist reserviert.",
+    "upperCaseTag": "Der Knoten-Tag darf nur Großbuchstaben enthalten.",
+    "externalIpRequired": "Dieses Feld ist erforderlich, wenn eine Adresse einen Hostnamen oder 0.0.0.0 enthält.",
+    "hostnameRequired": "Dieses Feld ist erforderlich.",
+    "ipRequired": "Definieren Sie mindestens eine IP-Adresse für diesen Knoten."
+  },
+  "setup": {
+    "packageText_zipOnly": "Der Einrichtungsassistent erstellt nur ein Setup-Paket für ein externes Setup. Der aktuelle Server wird NICHT geändert.",
+    "packageText_unsecured": "Der Einrichtungsassistent richtet den aktuellen Server ein. Ein Setup-Paket wird nur erstellt, wenn mehrere Knoten konfiguriert sind.",
+    "packageText_secure": "Der Einrichtungsassistent erstellt ein Setup-Paket UND richtet den aktuellen Server ein.",
+    "nodeRequired": "Mindestens ein Knoten ist erforderlich."
+  }
+}

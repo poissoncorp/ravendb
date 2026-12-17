@@ -1,0 +1,70 @@
+{
+  "title": "索引清理",
+  "loadError": "无法加载索引清理数据",
+  "about": {
+    "performance": "维护多个索引会降低性能。每次插入、更新或删除数据时，相应的索引也需要更新，这可能会增加写入延迟。",
+    "recommendations": "为解决这些性能问题，RavenDB 建议采取一系列措施来优化索引数量。请注意，合并或移除索引后，需要更新应用程序中的索引引用。",
+    "docsLink": "帮助文档 - 索引清理"
+  },
+  "featureAvailability": {
+    "indexCleanup": "索引清理"
+  },
+  "nav": {
+    "mergeIndexesAlt": "合并索引",
+    "mergeIndexes": "合并<br/>索引",
+    "removeSubindexesAlt": "移除子索引",
+    "removeSubindexes": "移除<br/>子索引",
+    "removeUnusedAlt": "移除未使用的索引",
+    "removeUnused": "移除<br/>未使用的索引",
+    "unmergeableAlt": "无法合并的索引",
+    "unmergeable": "无法合并的<br/>索引",
+    "mergeSuggestionsErrorsAlt": "合并建议错误",
+    "mergeSuggestionsErrors": "合并建议<br/>错误"
+  },
+  "columns": {
+    "indexName": "索引名称",
+    "lastQueryTime": "上次查询时间",
+    "lastIndexingTime": "上次索引时间"
+  },
+  "mergeIndexes": {
+    "title": "合并索引",
+    "description": "将用途相近的多个索引合并为一个索引，可以减少扫描数据的次数。<br/>创建<strong>新的</strong>合并索引定义后，即可移除原有的索引。",
+    "empty": "没有可合并的索引",
+    "reviewButton": "查看建议的合并"
+  },
+  "removeSubindexes": {
+    "title": "移除子索引",
+    "description": "如果一个索引被另一个索引完全覆盖（即它的所有字段都包含在更大的索引中），维护它没有任何价值，只会增加不必要的开销。移除这个子集索引不会损失任何查询优化效果。",
+    "empty": "没有子集索引",
+    "deleteButton": "删除所选子索引",
+    "subindex": "子索引",
+    "containingIndex": "包含它的索引",
+    "lastQueryTime": "上次查询时间（子索引）",
+    "lastIndexingTime": "上次索引时间（子索引）"
+  },
+  "removeUnused": {
+    "title": "移除未使用的索引",
+    "description": "未使用的索引仍会占用资源。下面列出了超过一周未被查询的索引。请查看列表，并考虑删除不必要的索引。",
+    "empty": "没有未使用的索引",
+    "deleteButton": "删除所选索引",
+    "unusedIndex": "未使用的索引"
+  },
+  "unmergeable": {
+    "title": "无法合并的索引",
+    "description": "以下索引无法合并。请查看每个索引对应的具体原因。",
+    "empty": "没有无法合并的索引",
+    "reason": "无法合并的原因"
+  },
+  "mergeSuggestionsErrors": {
+    "title": "合并建议错误",
+    "description": "尝试创建索引合并建议时遇到了以下错误。",
+    "error": "错误",
+    "hideDetails": "隐藏详细信息",
+    "showDetails": "显示详细信息",
+    "copied": "错误信息已复制到剪贴板"
+  },
+  "deleteConfirm": {
+    "title_other": "确定要删除索引吗？",
+    "success_other": "已删除 {{count}} 个索引"
+  }
+}

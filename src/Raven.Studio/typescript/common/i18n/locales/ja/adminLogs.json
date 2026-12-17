@@ -1,0 +1,156 @@
+{
+  "minLevel": "最小レベル:",
+  "settings": "設定",
+  "download": "ダウンロード",
+  "close": "閉じる",
+  "viewLogs": {
+    "title": "この画面のログ",
+    "paused": "一時停止中",
+    "bufferFullPopover": "ログバッファーがいっぱいです。「表示設定」でバッファーサイズを増やすか、すべてのエントリをクリアしてください。",
+    "resumeTitle": "クリックしてログの記録を再開します",
+    "pauseTitle": "クリックしてログの記録を一時停止します",
+    "resume": "再開",
+    "pause": "一時停止",
+    "clear": "クリア",
+    "monitorTitle": "モニターの切り替え (tail -f)",
+    "monitor": "モニター (tail -f)",
+    "export": "エクスポート"
+  },
+  "diskLogs": {
+    "title": "ディスク上のログ"
+  },
+  "filterState": {
+    "active": "有効なフィルターがあります",
+    "notActive": "有効なフィルターはありません"
+  },
+  "list": {
+    "searchPlaceholder": "検索...",
+    "collapseAll": "すべて折りたたむ",
+    "expandAll": "すべて展開",
+    "displaySettings": "表示設定",
+    "bufferFullAlert": "ログバッファーがいっぱいです。「表示設定」でバッファーサイズを増やすか、<button>すべてのエントリをクリア</button>してください。",
+    "fieldNames": {
+      "threadId": "スレッド ID",
+      "nodeTag": "ノードタグ"
+    }
+  },
+  "tableValue": {
+    "null": "null",
+    "false": "false",
+    "true": "true"
+  },
+  "persistInfo": "保存しない場合、最小レベルはサーバーの再起動後にリセットされます。",
+  "persistMinLevel": "最小レベルを <code>settings.json</code> に保存する",
+  "persistConfiguration": "この構成を <code>settings.json</code> に保存する",
+  "defaultFilterAction": {
+    "label": "既定のフィルターアクション",
+    "info": "フィルターが定義されていない場合、このアクションは<strong>適用されません</strong>。<br/>次の場合に、このアクションが<strong>適用されます</strong>:",
+    "noMatchItem": "ログエントリが、定義されたどのフィルターにも一致しない場合。",
+    "neutralItem": "ログエントリが <code>Neutral</code> アクションのフィルターに一致し、後続に適用されるフィルターがない場合。"
+  },
+  "filters": {
+    "label": "フィルター",
+    "addButton": "フィルターを追加"
+  },
+  "filterField": {
+    "minLevel": "最小レベル",
+    "maxLevel": "最大レベル",
+    "action": "アクション",
+    "actionInfo": {
+      "intro": "選択したアクションは、フィルターのログ記録ルール (条件、最小レベル、最大レベル) に一致するすべてのログエントリに適用されます:",
+      "ignore": "<code>Ignore</code> - ログエントリは記録されません。",
+      "ignoreFinal": "<code>IgnoreFinal</code> - ログエントリは記録されません。<br/>このフィルターと同じログ記録ルールを持つ後続のフィルターは無視されます。",
+      "log": "<code>Log</code> - ログエントリが記録されます。",
+      "logFinal": "<code>LogFinal</code> - ログエントリが記録されます。<br/>このフィルターと同じログ記録ルールを持つ後続のフィルターは無視されます。",
+      "neutral": "<code>Neutral</code> - 実行するアクションは、ログエントリに一致する次のフィルターに委ねられます。他に一致するフィルターがない場合は、「既定のフィルターアクション」が適用されます。"
+    },
+    "condition": "条件",
+    "conditionInfo": {
+      "intro": "この式はログエントリに対して評価されます。<br/>例:",
+      "database": "<strong>データベース「DB1」</strong>に関するログエントリ:",
+      "databaseWithException": "<strong>例外</strong>を伴う<strong>データベース「DB2」</strong>のログエントリ:",
+      "index": "<strong>インデックス「MyIndex」</strong>に関連するログエントリ:",
+      "logger": "特定の<strong>ロガー</strong>のログエントリ:",
+      "length": "一定の長さを超えるログエントリ:",
+      "learnMore": "条件の詳細:"
+    },
+    "minLevelDisabled": "最小レベルを最大レベルより高くすることはできません",
+    "maxLevelDisabled": "最大レベルを最小レベルより低くすることはできません"
+  },
+  "diskDownload": {
+    "title": "ダウンロード - ディスク上のログ",
+    "startDatePlaceholder": "開始日を選択",
+    "localAddon": "ローカル",
+    "minimumDateTitle": "最小の終了日が使用されます",
+    "useMinimumDate": "最小の開始日を使用する",
+    "endDatePlaceholder": "終了日を選択",
+    "maximumDateTitle": "最大の終了日が使用されます",
+    "useMaximumDate": "最大の終了日を使用する",
+    "downloadStarted": "まもなくダウンロードが始まります..."
+  },
+  "diskSettings": {
+    "title": "設定 - ディスク上のログ",
+    "enable": "有効にする",
+    "selectAll": "すべて選択",
+    "selectEventTypes": "イベントの種類を選択",
+    "msAddon": "ms",
+    "bytesAddon": "バイト",
+    "readOnly": "読み取り専用",
+    "readOnlyInfo": "これらの設定はここでは編集できません。サーバー構成で設定できます。",
+    "readOnlyInfoSingle": "この設定はここでは編集できません。サーバー構成で設定できます。",
+    "currentMinLevel": "現在の最小レベル",
+    "table": {
+      "path": "パス",
+      "level": "レベル",
+      "minLevel": "最小レベル",
+      "archiveAboveSize": "アーカイブするサイズ",
+      "maxArchivedDays": "アーカイブの最大日数",
+      "maxArchivedFiles": "アーカイブの最大ファイル数",
+      "archiveFileCompression": "アーカイブファイルの圧縮"
+    },
+    "logs": {
+      "title": "ログ",
+      "heading": "フィルターと最小レベルの設定",
+      "minLevelInfo": "フィルターがこれより低いレベルのエントリに一致した場合でも、このレベル以上のログエントリのみが記録されます。"
+    },
+    "auditLogs": {
+      "title": "監査ログ"
+    },
+    "microsoftLogs": {
+      "title": "Microsoft ログ",
+      "heading": "最小レベルの設定"
+    },
+    "trafficWatch": {
+      "title": "Traffic Watch",
+      "filterByChangeType": "変更の種類で絞り込み",
+      "filterByStatusCode": "HTTP ステータスコードで絞り込み",
+      "selectStatusCodes": "ステータスコードを選択",
+      "filterByDatabase": "データベースで絞り込み",
+      "selectDatabases": "データベースを選択",
+      "filterByHttpMethod": "HTTP メソッドで絞り込み",
+      "selectHttpMethods": "HTTP メソッドを選択",
+      "filterByCertificateThumbprint": "証明書のサムプリントで絞り込み",
+      "certificateThumbprintPlaceholder": "証明書のサムプリント",
+      "addThumbprint": "追加",
+      "minRequestSize": "リクエストの最小サイズ",
+      "minRequestDuration": "リクエストの最小所要時間",
+      "minDurationPlaceholder": "最小所要時間",
+      "minResponseSize": "レスポンスの最小サイズ"
+    },
+    "eventListener": {
+      "title": "イベントリスナー",
+      "eventTypes": "イベントの種類",
+      "minDuration": "最小所要時間",
+      "minDurationPlaceholder": "最小所要時間 (ms)",
+      "allocationsLoggingInterval": "割り当ての記録間隔",
+      "allocationsLoggingCount": "割り当ての記録数"
+    }
+  },
+  "displaySettings": {
+    "title": "設定 - 表示",
+    "maxLogsCount": "ログの最大件数"
+  },
+  "viewSettings": {
+    "title": "設定 - この画面のログ"
+  }
+}

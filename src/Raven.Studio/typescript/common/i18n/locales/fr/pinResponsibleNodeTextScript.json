@@ -1,0 +1,12 @@
+{
+    "preferred": {
+        "selected": "Le nœud sélectionné sera le nœud préféré pour traiter la tâche.",
+        "nodeDown": "Lorsque ce nœud est hors service, le cluster sélectionne un autre nœud du groupe de bases de données pour traiter la tâche."
+    },
+    "pinned": {
+        "selected": "Le nœud sélectionné est désormais épinglé pour traiter cette tâche.",
+        "nodeDown": "Lorsque ce nœud est hors service, la tâche ne s'exécutera pas, car aucun autre nœud ne sera sélectionné pour la traiter.",
+        "nodeRemoved": "Si le nœud est retiré du groupe de bases de données, un basculement aura lieu : le cluster sélectionnera un autre nœud pour traiter la tâche."
+    },
+    "shardedNotRespected": "Cette option ne sera pas prise en compte pour les bases de données avec sharding."
+}

@@ -1,0 +1,60 @@
+{
+    "sharded": {
+        "featureNotAvailable": "Funktion nicht verfügbar",
+        "notAvailable": "Die Migration von Daten aus einem anderen RavenDB-Server ist bei <icon/> Datenbanken mit Sharding nicht verfügbar."
+    },
+    "title": "Daten von einem anderen RavenDB-Server migrieren",
+    "overwriteWarning": "Hinweis: Die Migration überschreibt vorhandene Dokumente und Indizes.",
+    "serverUrl": {
+        "label": "Server-URL",
+        "placeholder": "URL des Quellservers"
+    },
+    "skipServerCertificateValidation": "Validierung des Serverzertifikats überspringen",
+    "serverVersion": "Serverversion",
+    "resourceType": {
+        "label": "Ressourcentyp",
+        "database": "Datenbank"
+    },
+    "resourceName": {
+        "label_database": "Datenbankname",
+        "label_fileSystem": "Name des Dateisystems",
+        "placeholder_database": "Name der Quelldatenbank",
+        "placeholder_fileSystem": "Name des Quelldateisystems"
+    },
+    "authentication": {
+        "label": "Authentifizierungsmethode",
+        "none": "Keine",
+        "apiKey": "API-Schlüssel",
+        "windowsCredentials": "Windows-Zugangsdaten",
+        "userName": "Benutzername",
+        "password": "Passwort",
+        "domain": "Domäne",
+        "basicOverUnsecuredHttp": "Standardauthentifizierung über ungesichertes HTTP aktivieren"
+    },
+    "include": {
+        "documents": "Dokumente einschließen",
+        "legacyAttachments": "Ältere Anhänge einschließen",
+        "attachments": "Anhänge einschließen",
+        "counters": "Zähler einschließen",
+        "timeSeries": "Zeitreihen einschließen",
+        "revisions": "Revisionen einschließen",
+        "conflicts": "Konflikte einschließen",
+        "indexes": "Indizes einschließen",
+        "indexHistory": "Indexverlauf einschließen",
+        "removeAnalyzers": "Analyzer entfernen",
+        "identities": "Identities einschließen",
+        "compareExchange": "Compare Exchange einschließen",
+        "subscriptions": "Subscriptions einschließen",
+        "configuration": "Konfiguration und laufende Tasks einschließen",
+        "customize": "Anpassen",
+        "ongoingTasksDisabled": "Importierte laufende Tasks sind standardmäßig deaktiviert."
+    },
+    "advanced": {
+        "title": "Erweitert",
+        "useTransformScript": "Transformationsskript verwenden",
+        "transformScriptInfo": "Transformationsskripte werden in JavaScript geschrieben",
+        "disabledReason": "Der Bereich „Erweitert“ ist verfügbar, sobald Sie eine gültige RavenDB-Server-URL eingegeben haben",
+        "button": "Erweitert"
+    },
+    "migrate": "Datenbank migrieren"
+}

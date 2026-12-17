@@ -1,0 +1,59 @@
+{
+  "timeElapsed": "Tempo decorrido:",
+  "shardProgressOnly": "O relatório contém o progresso apenas do shard #{{shard}}. O relatório completo estará disponível quando a operação terminar em todos os shards.",
+  "operationFailed": "Operação com falha!",
+  "legend": {
+    "status": "status",
+    "read": "lidos",
+    "skipped": "ignorados",
+    "errors": "erros"
+  },
+  "items": {
+    "backedUpFiles": "Arquivos de backup",
+    "preparingRestore": "Preparando a restauração",
+    "databaseRecord": "Registro do banco de dados",
+    "documents": "Documentos",
+    "attachments": "Anexos",
+    "counters": "Contadores",
+    "timeSeries": "Séries temporais",
+    "revisions": "Revisões",
+    "conflicts": "Conflitos",
+    "indexes": "Índices",
+    "identities": "Identidades",
+    "compareExchange": "Compare Exchange",
+    "subscriptions": "Assinaturas",
+    "timeSeriesDeletedRanges": "Intervalos excluídos de séries temporais"
+  },
+  "stage": {
+    "processed": "Processados",
+    "processedWithErrors": "Processados com erros",
+    "error": "Com erro",
+    "skipped": "Ignorados",
+    "processing": "Em processamento",
+    "pending": "Pendentes"
+  },
+  "itemsPerSecond": "{{speed}} itens/s",
+  "currentFile": "Arquivo atual",
+  "uploadTo": "Enviar para {{destination}}",
+  "hideDetails": "Ocultar detalhes",
+  "showDetails": "Mostrar detalhes",
+  "monitoring": "Monitoramento (tail -f)",
+  "copyDetails": "Copiar detalhes para a área de transferência",
+  "detailsCopied": "Os detalhes foram copiados para a área de transferência.",
+  "delayBackup": {
+    "button": "Adiar backup",
+    "hours_one": "{{count}} hora",
+    "hours_many": "{{count}} horas",
+    "hours_other": "{{count}} horas",
+    "days_one": "{{count}} dia",
+    "days_many": "{{count}} dias",
+    "days_other": "{{count}} dias",
+    "confirmTitle": "Adiar o backup?",
+    "confirmMessage": "Adiar o backup por {{duration}}?",
+    "confirm": "Sim, adiar"
+  },
+  "closeTitle": "Fechar esta caixa de diálogo",
+  "close": "Fechar",
+  "abortTitle": "Cancelar esta operação",
+  "abort": "Cancelar"
+}

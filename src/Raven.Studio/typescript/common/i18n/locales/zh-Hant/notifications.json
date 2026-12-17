@@ -1,0 +1,35 @@
+{
+    "attachmentUpload": {
+        "title": "附件上傳",
+        "uploading": "正在為文件「{{documentId}}」上傳「{{fileName}}」",
+        "uploaded": "檔案「{{fileName}}」（大小：{{size}}）已上傳到文件「{{documentId}}」"
+    },
+    "bulkInsert": {
+        "title": "Bulk Insert",
+        "completed_other": "已向資料庫 {{databaseName}} 完成 {{formattedCount}} 次 Bulk Insert。",
+        "itemsInserted_other": "已插入 {{formattedCount}} 項。",
+        "failed_other": "向資料庫 {{databaseName}} 的 {{formattedCount}} 次 Bulk Insert 已結束，但出現錯誤。"
+    },
+    "deleteByQuery": {
+        "title": "依查詢刪除",
+        "completed_other": "已完成 {{formattedCount}} 個作業。",
+        "failed_other": "{{formattedCount}} 個作業已結束，但出現錯誤。"
+    },
+    "updateByQuery": {
+        "title": "依查詢更新",
+        "completed_other": "已完成 {{formattedCount}} 個作業。",
+        "failed_other": "{{formattedCount}} 個作業已結束，但出現錯誤。"
+    },
+    "abortConfirm": {
+        "title": "確定嗎？",
+        "attachmentUpload": "確定要中止附件上傳嗎？",
+        "operation": "確定要中止目前作業嗎？"
+    },
+    "operationCanceled": "作業已取消",
+    "postpone": {
+        "oneHour": "1 小時",
+        "sixHours": "6 小時",
+        "oneDay": "1 天",
+        "oneWeek": "1 週"
+    }
+}

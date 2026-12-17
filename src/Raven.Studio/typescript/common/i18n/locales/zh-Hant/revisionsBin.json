@@ -1,0 +1,15 @@
+{
+  "selectionLabel": "選取",
+  "dataChanged": "資料已變更。結果可能包含重複項目或過時的項目。",
+  "emptyBin": "修訂資源回收筒是空的。",
+  "columns": {
+    "id": "Id",
+    "changeVector": "Change Vector",
+    "deletionDate": "刪除日期"
+  },
+  "deleteConfirm": {
+    "title": "確定要刪除修訂嗎？",
+    "message": "所選的「刪除修訂」項目將被移除，<br/>其所有關聯的修訂也將被永久刪除。<br/><br/>此操作無法復原。",
+    "confirmButton": "刪除"
+  }
+}

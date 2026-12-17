@@ -1,0 +1,56 @@
+{
+  "licenseRestricted": "当前许可证不支持此功能。<br /><a href='{{upgradeUrl}}' target='_blank'>升级方案</a>后即可使用。",
+  "heading_new": "新建外部复制",
+  "heading_edit": "编辑外部复制",
+  "cancelTitle": "返回持续任务视图",
+  "taskName": "任务名称",
+  "taskNamePlaceholder": "输入复制任务的描述性名称（可选）",
+  "taskState": "任务状态",
+  "stateEnabled": "已启用",
+  "stateDisabled": "已禁用",
+  "delayTimeTitle": "开启后可为任务设置延迟时间",
+  "setDelayTime": "设置复制延迟时间",
+  "delayTime": "延迟时间",
+  "responsibleNodeTitle": "开启后可为任务指定负责节点",
+  "responsibleNodeNotSupportedSharded": "分片数据库不支持",
+  "setResponsibleNode": "指定负责节点",
+  "createNewConnectionString": "新建 RavenDB 连接字符串",
+  "connectionString": {
+    "label": "连接字符串",
+    "noneDefinedTitle": "未定义连接字符串",
+    "select": "选择连接字符串",
+    "destinationDb": "目标数据库：",
+    "noneDefinedYet": "尚未定义连接字符串"
+  },
+  "testConnection": {
+    "success": "已成功连接到节点",
+    "failed": "连接测试失败！",
+    "details_hide": "隐藏详细信息",
+    "details_show": "显示详细信息",
+    "aboutError": "关于此错误",
+    "endpoints": "每个 RavenDB 服务器都有 HTTP 和 TCP 两个端点。HTTP 端点用于系统管理和客户端与服务器之间的 REST 请求，TCP 端点用于服务器之间的通信以及客户端与服务器之间的高级通信。",
+    "tcpAfterHttp": "只有 HTTP 连接成功后，才会测试 TCP 端点的连接。",
+    "httpSucceeded": "当前服务器可通过 HTTP 连接到目标服务器，但无法通过 TCP 连接。",
+    "httpFailed": "当前服务器无法通过 HTTP 连接到目标节点。",
+    "pleaseVerify": "请确认：",
+    "urlCorrect": "URL 正确",
+    "machinesRunning": "RavenDB 和目标机器均正在运行",
+    "noFirewall": "两台机器上都没有防火墙设置阻止访问该 URL",
+    "noNetworkConfig": "没有网络配置阻止通信"
+  },
+  "about": {
+    "task": "创建<strong>外部复制</strong>持续任务，可在另一个集群的 RavenDB 数据库中保留数据的实时副本。",
+    "failoverItem": "源集群宕机时，副本可用作故障转移方案。",
+    "whatIsReplicated": "复制的内容：",
+    "documentsItem": "文档及其相关数据（附件、修订、计数器、时间序列）会被复制。",
+    "clusterItemsItem": "服务器级和集群级的项（如索引、标识、Compare Exchange 项、持续任务定义等）不会被复制。",
+    "taskDefinition": "任务定义包括：",
+    "connectionStringItem": "指向目标数据库的连接字符串，其中包含目标集群各服务器的 URL。",
+    "delayItem": "可选的数据复制延迟时间。",
+    "responsibleNodeItem": "可指定负责处理此任务的节点。",
+    "docsLink": "帮助文档 - 外部复制"
+  },
+  "featureAvailability": {
+    "externalReplication": "外部复制"
+  }
+}

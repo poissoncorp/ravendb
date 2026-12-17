@@ -1,0 +1,16 @@
+{
+    "selectAll": "すべて選択",
+    "atLeastOneColumn": "列を 1 つ以上選択してください",
+    "customColumn": {
+        "parseError": "バインディングの解析エラー:",
+        "bindingTitle": "バインディング式を入力します。例: this.ShipTo.City",
+        "bindingPlaceholder": "バインディング",
+        "aliasPlaceholder": "エイリアス",
+        "unableToParse": "バインディング式を解析できませんでした。"
+    },
+    "addCustomColumn": "カスタム列を追加",
+    "resetTitle": "表示する列とその順序を既定に戻す",
+    "reset": "既定に戻す",
+    "close": "閉じる",
+    "apply": "適用"
+}

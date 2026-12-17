@@ -1,0 +1,18 @@
+{
+  "serverWideLinkTitle": "转到服务器级客户端配置视图",
+  "serverWideLink": "转到服务器级客户端配置视图",
+  "overrideServer": "覆盖服务器配置",
+  "columns": {
+    "database": "数据库配置",
+    "serverLinkTitle": "转到服务器级客户端配置",
+    "server": "服务器配置",
+    "effective": "生效配置"
+  },
+  "identityPartsSeparator": "标识部分分隔符",
+  "maxRequestsPerSession": "每个会话的最大请求数",
+  "maxRequestsPerSessionPlaceholder": "输入请求数",
+  "useSessionContext": "使用会话上下文进行负载均衡",
+  "seed": "种子",
+  "seedPlaceholder": "输入数字",
+  "readBalanceBehavior": "读取均衡行为"
+}

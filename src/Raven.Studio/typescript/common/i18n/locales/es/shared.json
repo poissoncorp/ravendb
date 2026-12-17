@@ -1,0 +1,151 @@
+{
+    "responsibleNode": {
+        "preferredNodeTitle": "Nodo preferido por el usuario para esta tarea",
+        "temporaryNodeTitle": "Nodo del clúster responsable temporal de esta tarea",
+        "hubNodeTitle": "Nodo del Hub que atiende esta tarea Sink",
+        "clusterNodeTitle": "Nodo del clúster responsable de esta tarea",
+        "noNodeTitle": "Ningún nodo está atendiendo esta tarea en este momento",
+        "notAvailable": "N/D"
+    },
+    "taskNameTitle": "Nombre de la tarea: {{name}}",
+    "status": {
+        "taskState_Enabled": "Habilitada",
+        "taskState_Disabled": "Deshabilitada",
+        "taskState_PartiallyEnabled": "Habilitada parcialmente",
+        "taskState_None": "Ninguno",
+        "enable": "Habilitar",
+        "disable": "Deshabilitar"
+    },
+    "actions": {
+        "detailsTitle": "Haz clic para ver los detalles",
+        "editTitle": "Editar tarea",
+        "deleteTitle": "Eliminar tarea"
+    },
+    "connectionString": {
+        "label": "Cadena de conexión",
+        "nameTitle": "Nombre de la cadena de conexión",
+        "notDefined": "Esta cadena de conexión no está definida."
+    },
+    "destinationUrl": "URL de destino",
+    "replicationMode": {
+        "both": "Del Hub al Sink y del Sink al Hub",
+        "hubToSink": "Del Hub al Sink",
+        "sinkToHub": "Del Sink al Hub"
+    },
+    "emptyScriptsWarning": "Los siguientes scripts no coinciden con ningún documento: {{scripts}}",
+    "operationConfirm": {
+        "title_enable": "Vas a <strong>habilitar</strong> las siguientes tareas",
+        "title_disable": "Vas a <strong>deshabilitar</strong> las siguientes tareas",
+        "title_delete": "Vas a <strong>eliminar</strong> las siguientes tareas",
+        "skipping_enable": "Se omitirán las tareas que ya están habilitadas",
+        "skipping_disable": "Se omitirán las tareas que ya están deshabilitadas",
+        "disablingWarning_one": "Ten en cuenta que <strong>deshabilitar</strong> esta tarea hará que se acumulen tombstones de forma continua hasta que se vuelva a habilitar o se elimine, lo que aumenta el uso del espacio en disco.",
+        "disablingWarning_many": "Ten en cuenta que <strong>deshabilitar</strong> estas tareas hará que se acumulen tombstones de forma continua hasta que se vuelvan a habilitar o se eliminen, lo que aumenta el uso del espacio en disco.",
+        "disablingWarning_other": "Ten en cuenta que <strong>deshabilitar</strong> estas tareas hará que se acumulen tombstones de forma continua hasta que se vuelvan a habilitar o se eliminen, lo que aumenta el uso del espacio en disco.",
+        "disablingWarningWithSubscriptions": "Ten en cuenta que <strong>deshabilitar</strong> las tareas seleccionadas (excepto las tareas de <strong>suscripción</strong>) hará que se acumulen tombstones de forma continua hasta que se vuelvan a habilitar o se eliminen, lo que aumenta el uso del espacio en disco. Esta advertencia no se aplica a las tareas de suscripción.",
+        "submit_enable": "Habilitar",
+        "submit_disable": "Deshabilitar",
+        "submit_delete": "Eliminar"
+    },
+    "operations": {
+        "toggleSuccess_enabled_one": "Se habilitó la tarea.",
+        "toggleSuccess_enabled_many": "Se habilitaron las tareas.",
+        "toggleSuccess_enabled_other": "Se habilitaron las tareas.",
+        "toggleSuccess_disabled_one": "Se deshabilitó la tarea.",
+        "toggleSuccess_disabled_many": "Se deshabilitaron las tareas.",
+        "toggleSuccess_disabled_other": "Se deshabilitaron las tareas.",
+        "deleteSuccess_one": "Se eliminó la tarea.",
+        "deleteSuccess_many": "Se eliminaron las tareas.",
+        "deleteSuccess_other": "Se eliminaron las tareas."
+    },
+    "addTask": {
+        "noMatch": "Ninguna tarea coincide con los criterios del filtro",
+        "subscriptionLimit_cluster": "El clúster alcanzó el número máximo de suscripciones por clúster.",
+        "subscriptionLimit_database": "La base de datos alcanzó el número máximo de suscripciones por base de datos.",
+        "shardingNotSupported": "Esta tarea no admite el sharding",
+        "categories": {
+            "ai": "IA",
+            "replication": "Replicación",
+            "backups": "Copias de seguridad",
+            "subscriptions": "Suscripciones",
+            "etlHeader": "ETL (RavenDB ⇛ DESTINO)",
+            "sink": "Sink",
+            "sinkHeader": "Sink (ORIGEN ⇛ RavenDB)"
+        },
+        "tasks": {
+            "genAi": {
+                "title": "IA generativa",
+                "description": "Analiza y enriquece tus documentos con un LLM."
+            },
+            "embeddingsGeneration": {
+                "title": "Generación de embeddings",
+                "description": "Genera embeddings automáticamente a partir del contenido de tus documentos."
+            },
+            "externalReplication": {
+                "title": "Replicación externa",
+                "description": "Crea una réplica en vivo de tu base de datos en otra base de datos de RavenDB de otro clúster."
+            },
+            "replicationHub": {
+                "title": "Replication Hub",
+                "description": "Replica documentos hacia y desde varias tareas Replication Sink de otras bases de datos de RavenDB en distintos clústeres."
+            },
+            "replicationSink": {
+                "title": "Replication Sink",
+                "description": "Conéctate a un Replication Hub central de otro clúster de RavenDB para recibir documentos y, opcionalmente, replicar en sentido inverso."
+            },
+            "periodicBackup": {
+                "title": "Copia de seguridad periódica",
+                "description": "Crea copias de seguridad o instantáneas periódicas de la base de datos según una programación definida."
+            },
+            "subscription": {
+                "title": "Suscripción",
+                "description": "Envía a un cliente, para su procesamiento, lotes de documentos que coinciden con una consulta predefinida."
+            },
+            "ravenEtl": {
+                "description": "Extrae y transforma documentos seleccionados de la base de datos y los escribe en otra base de datos de RavenDB."
+            },
+            "elasticSearchEtl": {
+                "description": "Extrae y transforma datos de documentos seleccionados y los transfiere a un destino de Elasticsearch."
+            },
+            "kafkaEtl": {
+                "description": "Extrae y transforma datos de documentos seleccionados y los envía a topics de Kafka."
+            },
+            "sqlEtl": {
+                "description": "Extrae y transforma datos de documentos seleccionados y los escribe en una base de datos relacional."
+            },
+            "snowflakeEtl": {
+                "description": "Extrae y transforma datos de documentos seleccionados y los escribe en una base de datos de Snowflake."
+            },
+            "olapEtl": {
+                "description": "Extrae y transforma datos de documentos seleccionados y los exporta como archivos Parquet al destino especificado."
+            },
+            "rabbitMqEtl": {
+                "description": "Extrae y transforma datos de documentos seleccionados y los envía a un exchange de RabbitMQ."
+            },
+            "azureQueueStorageEtl": {
+                "title": "ETL de Azure Queue Storage",
+                "description": "Extrae y transforma datos de documentos seleccionados y los envía a Azure Queue Storage."
+            },
+            "amazonSqsEtl": {
+                "title": "ETL de Amazon SQS",
+                "description": "Extrae y transforma datos de documentos seleccionados y los envía a colas de Amazon SQS."
+            },
+            "kafkaSink": {
+                "title": "Kafka Sink",
+                "description": "Consume y procesa mensajes JSON entrantes de topics de Kafka para crear o eliminar documentos."
+            },
+            "rabbitMqSink": {
+                "title": "RabbitMQ Sink",
+                "description": "Consume y procesa mensajes JSON entrantes de colas de RabbitMQ para crear o eliminar documentos."
+            },
+            "azureServiceBusSink": {
+                "title": "Azure Service Bus Sink",
+                "description": "Consume y procesa mensajes JSON entrantes de colas de Azure Service Bus para crear o eliminar documentos."
+            },
+            "cdcSink": {
+                "title": "CDC Sink",
+                "description": "Consume flujos de Change Data Capture de bases de datos relacionales y aplica inserciones, actualizaciones y eliminaciones a documentos de RavenDB."
+            }
+        }
+    }
+}

@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "title": "按 Topic 设置选项",
+    "addOptions": "添加 Topic 选项",
+    "namePlaceholder": "Topic 名称",
+    "removeTitle": "删除此 Topic 选项"
+  },
+  "queue": {
+    "title": "按队列设置选项",
+    "addOptions": "添加队列选项",
+    "namePlaceholder": "队列名称",
+    "removeTitle": "删除此队列选项"
+  },
+  "noOptions": "尚未定义队列选项",
+  "deleteProcessedDocuments": "删除已处理的文档"
+}

@@ -1,0 +1,6 @@
+{
+  "deleteFailed": "無法刪除 Compare Exchange 項目",
+  "getItemFailed": "無法取得鍵為 {{key}} 的 Compare Exchange 項目",
+  "getItemsFailed": "無法取得 Compare Exchange 項目",
+  "saveFailed": "無法儲存 Compare Exchange 項目"
+}

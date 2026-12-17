@@ -1,0 +1,19 @@
+{
+  "about": {
+    "intro": "在此视图中，可管理 AI 任务：<br/>创建新任务、编辑现有任务，或按需删除。",
+    "genAi": {
+      "heading": "<strong>GenAI 任务</strong>：",
+      "enrichDocuments": "使用大语言模型（LLM）分析并丰富文档。",
+      "updateDocuments": "根据 AI 生成的内容自动更新文档或创建新文档。"
+    },
+    "embeddings": {
+      "heading": "<strong>嵌入生成任务</strong>：",
+      "extractText": "从文档中提取文本，",
+      "generateEmbeddings": "连接到 AI 服务，根据该文本生成嵌入，",
+      "saveEmbeddings": "将生成的嵌入保存到数据库中的专用集合。",
+      "vectorSearch": "使用嵌入执行向量搜索查询。"
+    },
+    "genAiDocsLink": "帮助文档 - GenAI 任务概述",
+    "embeddingsDocsLink": "帮助文档 - 生成嵌入概述"
+  }
+}

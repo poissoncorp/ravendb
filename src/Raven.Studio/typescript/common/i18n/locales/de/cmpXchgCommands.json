@@ -1,0 +1,6 @@
+{
+  "deleteFailed": "Das Compare-Exchange-Element konnte nicht gelöscht werden.",
+  "getItemFailed": "Das Compare-Exchange-Element mit dem Schlüssel {{key}} konnte nicht abgerufen werden.",
+  "getItemsFailed": "Die Compare-Exchange-Elemente konnten nicht abgerufen werden.",
+  "saveFailed": "Das Compare-Exchange-Element konnte nicht gespeichert werden."
+}

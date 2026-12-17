@@ -1,0 +1,49 @@
+{
+    "attachmentUpload": {
+        "title": "Téléversement de pièce jointe",
+        "uploading": "Téléversement du fichier '{{fileName}}' pour le document '{{documentId}}'",
+        "uploaded": "Le fichier '{{fileName}}' (taille  : {{size}}) a été téléversé dans le document '{{documentId}}'"
+    },
+    "bulkInsert": {
+        "title": "Insertions en masse",
+        "completed_one": "{{formattedCount}} insertion en masse dans la base de données {{databaseName}} terminée.",
+        "completed_many": "{{formattedCount}} insertions en masse dans la base de données {{databaseName}} terminées.",
+        "completed_other": "{{formattedCount}} insertions en masse dans la base de données {{databaseName}} terminées.",
+        "itemsInserted_one": "{{formattedCount}} élément inséré.",
+        "itemsInserted_many": "{{formattedCount}} éléments insérés.",
+        "itemsInserted_other": "{{formattedCount}} éléments insérés.",
+        "failed_one": "{{formattedCount}} insertion en masse dans la base de données {{databaseName}} terminée avec une erreur.",
+        "failed_many": "{{formattedCount}} insertions en masse dans la base de données {{databaseName}} terminées avec une erreur.",
+        "failed_other": "{{formattedCount}} insertions en masse dans la base de données {{databaseName}} terminées avec une erreur."
+    },
+    "deleteByQuery": {
+        "title": "Suppression par requête",
+        "completed_one": "{{formattedCount}} opération terminée.",
+        "completed_many": "{{formattedCount}} opérations terminées.",
+        "completed_other": "{{formattedCount}} opérations terminées.",
+        "failed_one": "{{formattedCount}} opération terminée avec une erreur.",
+        "failed_many": "{{formattedCount}} opérations terminées avec une erreur.",
+        "failed_other": "{{formattedCount}} opérations terminées avec une erreur."
+    },
+    "updateByQuery": {
+        "title": "Mise à jour par requête",
+        "completed_one": "{{formattedCount}} opération terminée.",
+        "completed_many": "{{formattedCount}} opérations terminées.",
+        "completed_other": "{{formattedCount}} opérations terminées.",
+        "failed_one": "{{formattedCount}} opération terminée avec une erreur.",
+        "failed_many": "{{formattedCount}} opérations terminées avec une erreur.",
+        "failed_other": "{{formattedCount}} opérations terminées avec une erreur."
+    },
+    "abortConfirm": {
+        "title": "Abandonner  ?",
+        "attachmentUpload": "Abandonner le téléversement de la pièce jointe  ?",
+        "operation": "Abandonner l'opération en cours  ?"
+    },
+    "operationCanceled": "L'opération a été annulée",
+    "postpone": {
+        "oneHour": "1 heure",
+        "sixHours": "6 heures",
+        "oneDay": "1 jour",
+        "oneWeek": "1 semaine"
+    }
+}

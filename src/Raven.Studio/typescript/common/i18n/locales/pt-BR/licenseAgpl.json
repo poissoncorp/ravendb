@@ -1,0 +1,10 @@
+{
+  "restrictionsApplied": "As seguintes restrições são aplicadas:",
+  "licensedUnder": "O servidor é licenciado sob a <a>AGPLv3</a>",
+  "cpuLimit": "Limite de 3 núcleos de CPU",
+  "ramLimit": "Limite de 6 GB de RAM",
+  "availableUntil": "O Studio estará disponível para uso até <strong>{{date}} UTC <icon/></strong>",
+  "availableUntilTooltip": "O Studio estará disponível para uso até {{utcDate}} UTC, que corresponde a {{localDate}} no seu horário local.",
+  "getLicense": "Obter uma licença",
+  "register": "Registrar"
+}

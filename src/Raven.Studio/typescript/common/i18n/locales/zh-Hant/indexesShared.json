@@ -1,0 +1,11 @@
+{
+  "deleteConfirm": {
+    "intro_other": "將刪除 <strong>{{count}}</strong> 個索引：",
+    "reduceResultsCollections": "（Reduce 結果集合：{{reduceOutputCollection}}）",
+    "reduceResultsCollections_withReference": "（Reduce 結果集合：{{reduceOutputCollection}}、{{referenceCollection}}）",
+    "skippingLocked": "跳過已鎖定的索引：",
+    "reduceResultsWarning": "這些索引建立了「Reduce 結果集合」。",
+    "reduceResultsNote": "<strong>注意</strong>：<br/>按一下「刪除」會移除索引，但不會移除 Reduce 結果集合。需要手動刪除這些集合中的文件。",
+    "reduceResultsImportant": "<strong>重要</strong>：<br/>在叢集中執行時，必須在<strong>每個節點上分別</strong>刪除這些文件，因為文件的刪除不會在節點之間複寫。"
+  }
+}

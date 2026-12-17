@@ -1,0 +1,296 @@
+{
+    "title": "Benutzerzugriffsverwaltung",
+    "about": {
+        "intro": "In dieser Ansicht verwalten Sie Ihre Server- und Clientzertifikate.",
+        "serverHeading": "<strong>Serverzertifikate</strong>:",
+        "serverExportItem": "Das Serverzertifikat kann exportiert werden, um es auf einem anderen RavenDB-Server zu registrieren und so eine einseitige Vertrauensstellung zwischen den Servern herzustellen.",
+        "serverReplaceItem": "Das Serverzertifikat kann bei Bedarf ersetzt werden. Das gilt dann für alle Cluster-Knoten.",
+        "clientHeading": "Clientzertifikate:",
+        "clientGenerateItem": "Ein Administrator kann Clientzertifikate mit optionaler Passphrase und Gültigkeitsdauer erzeugen und dabei die Sicherheitsstufe festlegen (Cluster Admin / Operator / Benutzer).",
+        "clientPermissionsItem": "Bei der Sicherheitsstufe „Benutzer“ können pro Datenbank unterschiedliche Zugriffsrechte<br/>(Admin / Lesen und Schreiben / Nur Lesen) vergeben werden.",
+        "clientUploadItem": "Sie können ein Clientzertifikat hochladen, das von einem anderen Server exportiert wurde, und so Benutzern mit vorhandenen Zertifikaten Zugriff gewähren.",
+        "privateKeyItem": "RavenDB verwaltet den privaten Schlüssel des Clientzertifikats nicht.",
+        "docsLink": "Dokumentation - Zertifikate verwalten"
+    },
+    "featureAvailability": {
+        "readOnlyCertificates": "Zertifikate mit Lesezugriff"
+    },
+    "authDisabled": {
+        "heading": "Die Authentifizierung ist deaktiviert",
+        "lead": "RavenDB verwendet Zertifikate zur Authentifizierung von Clients, aber die Informationen zum Serverzertifikat wurden nicht eingerichtet.",
+        "stepsIntro": "Um die Authentifizierung für Ihren Server einzurichten, gehen Sie wie folgt vor:",
+        "locateStep": "Suchen Sie die Datei <code>settings.json</code> in Ihrem Serververzeichnis.",
+        "pathStep": "Tragen Sie den Pfad Ihres .pfx-Zertifikats unter <code>Security.Certificate.Path</code> ein. Wenn Sie eine ausführbare Datei oder einen Befehl verwenden, der eine .pfx-Datei zurückgibt, tragen Sie ihn unter <code>Security.Certificate.Load.Exec</code> ein.",
+        "httpsStep": "Stellen Sie sicher, dass alle <code>ServerUrl</code>-Konfigurationen das Protokoll HTTPS statt HTTP verwenden.",
+        "restartStep": "Speichern Sie die Datei und starten Sie den Server neu, um die Änderungen zu übernehmen.",
+        "httpsInfo": "Wenn eine der beiden Optionen angegeben ist, verwendet RavenDB <i>HTTPS/SSL</i> für alle Netzwerkaktivitäten.<br/>Die Einstellung für den Zertifikatspfad hat Vorrang vor den Konfigurationsoptionen für ausführbare Dateien.",
+        "moreInfo": "Weitere Informationen finden Sie in der <a>RavenDB-Dokumentation <icon/></a>"
+    },
+    "loadError": "Die Zertifikate konnten nicht geladen werden.",
+    "noFilterMatch": "Keine Zertifikate entsprechen den aktuellen Filtern",
+    "manage": {
+        "toggle": "Benutzerzugriff verwalten",
+        "registerSsoServer": "SSO-Serverzertifikat registrieren",
+        "addSsoUser": "SSO-Benutzer hinzufügen",
+        "exportNoServerCert": "Zum Exportieren ist ein Serverzertifikat erforderlich.",
+        "exportInfo": "Exportiert die Serverzertifikate ohne ihren privaten Schlüssel in eine .pfx-Datei. Diese Zertifikate können bei einer manuellen Cluster-Einrichtung verwendet werden, wenn Serverzertifikate auf anderen Knoten als vertrauenswürdig registriert werden müssen.",
+        "exportServerCerts": "Serverzertifikate exportieren",
+        "replaceNoServerCert": "Zum Ersetzen ist ein Serverzertifikat erforderlich.",
+        "replaceServerCerts": "Serverzertifikate ersetzen",
+        "generateClientCert": "Clientzertifikat erzeugen",
+        "uploadClientCert": "Clientzertifikat hochladen"
+    },
+    "filters": {
+        "nameOrThumbprint": "Nach Name/Fingerabdruck filtern",
+        "nameOrThumbprintPlaceholder": "z. B. johndoe.certificate",
+        "database": "Nach Datenbank filtern",
+        "databasePlaceholder": "Datenbank auswählen",
+        "clearance": "Nach Sicherheitsstufe filtern",
+        "state": "Nach Status filtern",
+        "managementType": "Nach Verwaltungstyp filtern",
+        "sort": "Sortieren"
+    },
+    "sort": {
+        "nameAsc": "Nach Name - aufsteigend",
+        "nameDesc": "Nach Name - absteigend",
+        "expirationDateAsc": "Nach Ablaufdatum - aufsteigend",
+        "expirationDateDesc": "Nach Ablaufdatum - absteigend",
+        "validFromDateAsc": "Nach Gültig-ab-Datum - aufsteigend",
+        "validFromDateDesc": "Nach Gültig-ab-Datum - absteigend",
+        "lastUsedDateAsc": "Nach letzter Verwendung - aufsteigend",
+        "lastUsedDateDesc": "Nach letzter Verwendung - absteigend"
+    },
+    "managementType": {
+        "sso": "SSO",
+        "client": "Client",
+        "server": "Server"
+    },
+    "state": {
+        "valid": "Gültig",
+        "aboutToExpire": "Läuft bald ab",
+        "expired": "Abgelaufen",
+        "disabled": "Deaktiviert"
+    },
+    "clearance": {
+        "admin": "Admin",
+        "clusterAdmin": "Cluster Admin",
+        "clusterNode": "ClusterNode",
+        "operator": "Operator",
+        "user": "Benutzer",
+        "unknown": "Unbekannt"
+    },
+    "access": {
+        "admin": "Admin",
+        "readWrite": "Lesen/Schreiben",
+        "read": "Lesen",
+        "readOnlyRestricted": "Die aktuelle Lizenz enthält keine<br/><strong><icon/> Zertifikate mit Lesezugriff</strong>"
+    },
+    "wellKnown": {
+        "adminTitle": "Bekannte Admin-Zertifikate, die vom Systemadministrator definiert wurden",
+        "issuerTitle": "Bekannte Aussteller-Zertifikate, die vom Systemadministrator definiert wurden",
+        "status": "Bekannt"
+    },
+    "sso": {
+        "certificatesBadge_one": "Zertifikate: {{count}}",
+        "certificatesBadge_other": "Zertifikate: {{count}}",
+        "usersBadge_one": "Benutzer: {{count}}",
+        "usersBadge_other": "Benutzer: {{count}}"
+    },
+    "noCertificates": "Keine Zertifikate",
+    "item": {
+        "emptyName": "<leerer Name>",
+        "aboutToExpireTitle": "Dieses Zertifikat läuft bald ab.",
+        "currentBrowserTitle": "Dies ist das Clientzertifikat, das derzeit vom Browser verwendet wird.",
+        "currentBrowser": "Aktueller Browser",
+        "twoFactorTitle": "Für dieses Zertifikat ist eine Zwei-Faktor-Authentifizierung erforderlich.",
+        "twoFactor": "2FA",
+        "ssoServerTitle": "Dieses Zertifikat fungiert als SSO-Server.",
+        "ssoServer": "SSO-Server",
+        "ssoUser": "SSO-Benutzer",
+        "thumbprintsCopied": "Die Fingerabdrücke wurden in die Zwischenablage kopiert.",
+        "clone": "Zertifikat klonen",
+        "edit": "Zertifikat bearbeiten",
+        "toggle_enable": "Zertifikat aktivieren",
+        "toggle_disable": "Zertifikat deaktivieren",
+        "delete": "Zertifikat löschen",
+        "securityClearance": "Sicherheitsstufe",
+        "validFrom": "Gültig ab",
+        "expiration": "Läuft ab am",
+        "expiration_expired": "Abgelaufen am",
+        "lastUsed": "Zuletzt verwendet",
+        "notUsed": "(nicht verwendet)",
+        "entriesAuthorized": "Autorisierte Einträge",
+        "identifiers": "Bezeichner",
+        "authorizingSso": "Autorisierende SSO-Server",
+        "allowAnySso": "Autorisierung durch beliebigen SSO-Server erlauben",
+        "none": "Keine",
+        "autoRenewalDate": "Datum der automatischen Erneuerung",
+        "renewTitle": "Dieses Serverzertifikat erneuern",
+        "renewNow": "Jetzt erneuern",
+        "databasePermissions": "Datenbankberechtigungen",
+        "clusterAdminAccess": "Cluster-Admin-Zugriff",
+        "allDatabases": "Alle",
+        "accessTitle_admin": "Admin-Zugriff",
+        "accessTitle_read": "Lesezugriff",
+        "accessTitle_readWrite": "Lese-/Schreibzugriff",
+        "renewConfirmTitle": "Serverzertifikat erneuern?",
+        "renewConfirm": "Zertifikat erneuern",
+        "toggleConfirmTitle_enable": "Dieses Zertifikat aktivieren?",
+        "toggleConfirmTitle_disable": "Dieses Zertifikat deaktivieren?",
+        "toggleConfirmMessage": "Zertifikat: <strong>{{name}}</strong><br/>Fingerabdruck: <code>{{thumbprint}}</code>",
+        "deleteConfirmTitle": "Zertifikat löschen?",
+        "deleteConfirmMessage": "Fingerabdruck: <code>{{thumbprint}}</code>"
+    },
+    "generate": {
+        "title": "Clientzertifikat erzeugen",
+        "submit": "Zertifikat erzeugen"
+    },
+    "upload": {
+        "title": "Clientzertifikat hochladen",
+        "fileInfo": "Wählen Sie eine <strong>.pfx-Datei</strong> mit einem oder mehreren Zertifikaten aus. Alle Zertifikate werden unter einem einzigen Zertifikateintrag importiert.",
+        "submit": "Zertifikat hochladen"
+    },
+    "clone": {
+        "title": "Clientzertifikat klonen",
+        "submit": "Zertifikat klonen"
+    },
+    "edit": {
+        "title": "Clientzertifikat bearbeiten",
+        "submit": "Änderungen speichern"
+    },
+    "form": {
+        "name": "Name",
+        "passphrase": "Passphrase des Zertifikats"
+    },
+    "clearanceField": {
+        "label": "Sicherheitsstufe"
+    },
+    "expire": {
+        "label": "Läuft ab in",
+        "placeholder": "Gültigkeitsdauer (Standard: 60 Monate)",
+        "days": "Tage",
+        "months": "Monate"
+    },
+    "file": {
+        "label": "Zertifikatsdatei",
+        "selectPlaceholder": "Datei auswählen...",
+        "browse": "Durchsuchen"
+    },
+    "permissions": {
+        "label": "Datenbankberechtigungen",
+        "databasePlaceholder": "Datenbank auswählen (oder eingeben)",
+        "accessLevelFor": "Zugriffsebene für {{database}}",
+        "remove": "{{database}} entfernen",
+        "allDatabasesInfo_clusterAdmin": "Mit der Sicherheitsstufe <strong>Cluster Admin</strong> hat der Benutzer dieses Zertifikats Zugriff auf alle Datenbanken.",
+        "allDatabasesInfo_operator": "Mit der Sicherheitsstufe <strong>Operator</strong> hat der Benutzer dieses Zertifikats Zugriff auf alle Datenbanken."
+    },
+    "twoFactor": {
+        "pending_disabled": "Wird beim Speichern deaktiviert",
+        "pending_newKey": "Neuer Schlüssel beim Speichern",
+        "pending_enabled": "Wird beim Speichern aktiviert",
+        "title": "Zwei-Faktor-Authentifizierung",
+        "description": "Zusätzlich zum Zertifikat einen Code aus einer Authenticator-App verlangen.",
+        "switchLabel": "Zwei-Faktor-Authentifizierung verlangen",
+        "keyLabel": "Authentifizierungsschlüssel",
+        "currentKeyInUse": "Der aktuelle Schlüssel bleibt in Verwendung.",
+        "generateNewKey": "Neuen Schlüssel erzeugen",
+        "scan": "Mit einer Authenticator-App scannen",
+        "enterManually": "Oder geben Sie diesen Schlüssel manuell ein.",
+        "generatingKey": "Schlüssel wird erzeugt...",
+        "keyCopied": "Der Authentifizierungsschlüssel wurde in die Zwischenablage kopiert.",
+        "copyKeyTitle": "Authentifizierungsschlüssel in die Zwischenablage kopieren",
+        "currentKeyStops": "Der aktuelle Schlüssel funktioniert nach dem Speichern nicht mehr.",
+        "keepCurrentKey": "Aktuellen Schlüssel behalten"
+    },
+    "permissionsConfirm": {
+        "title": "Datenbankberechtigungen vergessen?",
+        "message": "Wenn der Bereich für Datenbankberechtigungen leer bleibt, können Benutzer nicht auf die Datenbank zugreifen.",
+        "confirm": "Trotzdem speichern"
+    },
+    "replace": {
+        "title": "Serverzertifikate ersetzen (clusterweit)",
+        "info": "Ersetzt alle Serverzertifikate im Cluster, ohne die Server herunterzufahren. Die Aktualisierung erfolgt, sobald alle Knoten des Clusters den Austausch bestätigen, oder wenn bis zum Ablauf noch 3 Tage oder weniger verbleiben.",
+        "domainsInfo": "Bitte prüfen Sie, ob das neue Zertifikat alle folgenden Domänennamen im Feld „Alternativer Antragstellername“ (SAN) des Zertifikats enthält:",
+        "fileInfo": "Die Zertifikatsdatei darf nicht passwortgeschützt sein.",
+        "immediately": "Sofort ersetzen",
+        "immediatelyWarning": "Bei „Sofort ersetzen“ ersetzt RavenDB das Zertifikat zwangsweise, auch wenn einige Knoten nicht antworten. In diesem Fall müssen Sie das Zertifikat auf diesen Knoten manuell ersetzen. <strong>Mit Vorsicht verwenden.</strong>",
+        "submit": "Zertifikat ersetzen"
+    },
+    "ssoServer": {
+        "title": "SSO-Serverzertifikat registrieren",
+        "namePlaceholder": "z. B. My SSO Server",
+        "urlLabel": "URL des SSO-Servers",
+        "urlInfo": "Geben Sie die URL des SSO-Servers ein (z. B. <code>https://sso.example.com</code>). RavenDB ruft das öffentliche Zertifikat von <code>/api/certificate</code> auf diesem Server ab. Ein angegebener Pfad wird ignoriert. Wenn der Server nicht erreichbar ist, verwenden Sie den Datei-Upload unten.",
+        "fetch": "Abrufen",
+        "fetchError": "Das Zertifikat konnte nicht von der URL abgerufen werden. Verwenden Sie den Datei-Upload unten.",
+        "loadedFrom": "Geladen von {{url}}",
+        "uploadLabel": "Oder Zertifikatsdatei hochladen",
+        "uploadInfo": "Wählen Sie die Datei mit dem öffentlichen Zertifikat des SSO-Servers aus (<code>.pfx</code> oder <code>.cer</code>). Es wird nur der öffentliche Schlüssel benötigt, ein privater Schlüssel oder eine Passphrase sind nicht erforderlich.",
+        "certificateRequired": "Ein Zertifikat ist erforderlich. Importieren Sie es über die URL oder wählen Sie eine Datei aus.",
+        "submit": "Zertifikat registrieren"
+    },
+    "ssoUser": {
+        "title_add": "SSO-Benutzer hinzufügen",
+        "title_clone": "SSO-Benutzer klonen",
+        "title_edit": "SSO-Benutzer bearbeiten",
+        "displayName": "Anzeigename",
+        "displayNamePlaceholder": "z. B. Alice Smith",
+        "displayNameRequired": "Der Anzeigename ist erforderlich.",
+        "identifiers": "Bezeichner",
+        "identifiersInfo": "Ordnen Sie diesen Benutzer einem oder mehreren Identitätsanbietern zu.<br/>Die eingehende SSO-Zertifikaterweiterung wird mit diesen Einträgen abgeglichen.<br/>Geben Sie unter Windows auch die Domäne an.",
+        "addIdentifier": "Hinzufügen",
+        "identifiersRequired": "Mindestens ein Bezeichner ist erforderlich.",
+        "providerPlaceholder": "Anbieter",
+        "providerRequired": "Der Anbieter ist erforderlich.",
+        "domainPlaceholder": "Domäne (z. B. CORP)",
+        "domainRequired": "Für Windows ist die Domäne erforderlich.",
+        "usernamePlaceholder": "Benutzername",
+        "usernameOrEmailPlaceholder": "Benutzername oder E-Mail-Adresse",
+        "identifierRequired": "Der Bezeichner ist erforderlich.",
+        "securityClearance": "Sicherheitsstufe",
+        "mfaWarning_clusterAdmin": "SSO-Anmeldungen umgehen die Zwei-Faktor-Authentifizierung von RavenDB, da RavenDB auf der Seite des Identitätsanbieters keinen zweiten Faktor erzwingen kann. Stellen Sie sicher, dass Ihr SSO-Anbieter MFA für Identitäten mit der Sicherheitsstufe <strong>Cluster Admin</strong> verlangt.",
+        "mfaWarning_operator": "SSO-Anmeldungen umgehen die Zwei-Faktor-Authentifizierung von RavenDB, da RavenDB auf der Seite des Identitätsanbieters keinen zweiten Faktor erzwingen kann. Stellen Sie sicher, dass Ihr SSO-Anbieter MFA für Identitäten mit der Sicherheitsstufe <strong>Operator</strong> verlangt.",
+        "authorizingSso": "Autorisierende SSO-Server",
+        "allowAnySso": "Autorisierung durch beliebigen SSO-Server erlauben",
+        "ssoServersPlaceholder": "Einen oder mehrere SSO-Server auswählen...",
+        "ssoServersRequired": "Wählen Sie mindestens einen autorisierenden SSO-Server aus oder aktivieren Sie „Autorisierung durch beliebigen SSO-Server erlauben“.",
+        "databasePermissions": "Datenbankberechtigungen",
+        "allDatabasesInfo_clusterAdmin": "Mit der Sicherheitsstufe <strong>Cluster Admin</strong> hat der Benutzer Zugriff auf alle Datenbanken.",
+        "allDatabasesInfo_operator": "Mit der Sicherheitsstufe <strong>Operator</strong> hat der Benutzer Zugriff auf alle Datenbanken.",
+        "databasePlaceholder": "Datenbank auswählen (oder eingeben)",
+        "submit_add": "Benutzer hinzufügen",
+        "submit_edit": "Änderungen speichern"
+    },
+    "ready": {
+        "title": "Ihr neues Zertifikat ist fertig",
+        "intro": "Ihr neues Zertifikat wurde erstellt und auf Ihren Computer heruntergeladen. Um es zu verwenden, müssen Sie es installieren oder an einen sicheren Speicherort für Ihre Anwendung verschieben. Wählen Sie unten die Option, die zu Ihrer Verbindung mit RavenDB passt.",
+        "browserTab": "Browserzugriff",
+        "apiTab": "Anwendungszugriff (API)",
+        "docsLink": "Dokumentation ansehen",
+        "close": "Schließen"
+    },
+    "browserAccess": {
+        "locateHeading": "Zertifikatsdatei suchen",
+        "locateText": "Suchen Sie die heruntergeladene <code>.pfx</code>-Datei im Ordner „Downloads“ Ihres Computers. Diese Datei ist ein sicheres, passwortgeschütztes Paket mit Ihrer neuen digitalen Identität.",
+        "installHeading": "Zertifikat im Browser installieren",
+        "otherTab": "Andere",
+        "chromeInfo": "Chrome (oder ein anderer Chromium-basierter Browser) lässt Sie dieses Zertifikat automatisch auswählen. Möglicherweise müssen Sie alle Chrome-Instanzen neu starten, damit nichts im Cache bleibt.",
+        "firefoxInfo": "Firefox verwendet einen eigenen internen Zertifikatspeicher. Nachdem Sie das Zertifikat über die Firefox-Einstellungen importiert haben, steht es automatisch zur Verfügung. Möglicherweise müssen Sie Firefox neu starten, damit das neue Zertifikat richtig erkannt wird.",
+        "safariInfo": "Safari verwendet die macOS-Schlüsselbundverwaltung für Zertifikate. Sobald das Zertifikat importiert und in der Schlüsselbundverwaltung als vertrauenswürdig markiert ist, wählt Safari es bei Bedarf automatisch aus. Wenn es nicht sofort erscheint, kann ein Neustart von Safari oder des Systems helfen.",
+        "otherInfo": "Browser, die nicht auf Chromium basieren und den Zertifikatspeicher des Systems nicht verwenden, erfordern in der Regel einen manuellen Import des Zertifikats über ihre eigenen Einstellungen. Das Verhalten kann variieren, und ein Neustart des Browsers wird oft empfohlen, damit das Zertifikat übernommen wird.",
+        "reconnectHeading": "Erneut mit dem Studio verbinden",
+        "reconnectText": "Um das neue Zertifikat zu aktivieren, müssen Sie möglicherweise Ihren Browser neu starten.",
+        "closeWindowsItem": "Schließen Sie alle Browserfenster vollständig.",
+        "reopenItem": "Öffnen Sie die URL des Studios erneut. Ihr Browser sollte Sie jetzt auffordern, das soeben installierte Zertifikat auszuwählen.",
+        "incognitoHint": "Wenn Sie nicht aufgefordert werden, ein Zertifikat auszuwählen, versuchen Sie es in einem Inkognito-/privaten Fenster."
+    },
+    "apiAccess": {
+        "locateHeading": "Zertifikatsdatei suchen und sichern",
+        "locateText": "Suchen Sie die automatisch heruntergeladene <code>.pfx</code>-Datei im Ordner „Downloads“ Ihres Computers und verschieben Sie sie an einen sicheren Ort, auf den Ihre Anwendung zugreifen kann (z. B. ein geschützter Ordner auf Ihrem Server oder ein Cloud-Tresor für Geheimnisse).",
+        "configureHeading": "RavenDB-Clientcode konfigurieren",
+        "configureText": "Passen Sie den Code Ihrer Anwendung so an, dass die Initialisierung von <code>DocumentStore</code> auf Dateipfad und Passwort des neuen Zertifikats verweist.",
+        "docsText": "Ausführliche Codebeispiele und weitere Informationen finden Sie in der offiziellen <a>Dokumentation <icon/></a>.",
+        "restartHeading": "Anwendung neu starten",
+        "restartText": "Ihre Anwendung muss neu gestartet werden, damit die neue Zertifikatsdatei in den Arbeitsspeicher geladen wird."
+    }
+}

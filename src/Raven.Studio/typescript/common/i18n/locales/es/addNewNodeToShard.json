@@ -1,0 +1,12 @@
+{
+  "title": "Agregar un nodo nuevo al shard",
+  "nodeTag": "Etiqueta del nodo",
+  "node": "Nodo {{nodeTag}}",
+  "selectClusterNode": "Selecciona un nodo del clúster",
+  "mentorTooltip": "El nodo mentor se encarga de replicar los datos al nodo recién agregado",
+  "setPreferredMentor": "Establecer nodo mentor preferido",
+  "preferredMentor": "Mentor preferido",
+  "selectPreferredMentor": "Selecciona el mentor preferido",
+  "encryptionConfiguration": "Configuración del cifrado",
+  "addNode": "Agregar nodo"
+}

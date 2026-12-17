@@ -1,0 +1,24 @@
+{
+  "pickDocument": "選取要解決的衝突文件",
+  "resolvingConflictFor": "正在解決衝突：{{documentId}}",
+  "showDetails": "顯示詳細資料",
+  "hideDetails": "隱藏詳細資料",
+  "useThis": "使用此項",
+  "useThisTitle": "按一下以使用此文件解決衝突",
+  "copyDocumentTitle": "複製文件",
+  "documentSize": "文件大小",
+  "documentSizeUnknown": "無法計算",
+  "changeVector": "Change Vector：",
+  "documentRemoved": "文件已被移除。",
+  "resolveAndSave": "解決並儲存",
+  "noConflicts": "找不到衝突。",
+  "documentCopied": "文件已複製到剪貼簿",
+  "conflictMarkersPresent": "文件包含衝突標記",
+  "documentNotFound": "找不到衝突文件：{{documentId}}。衝突可能已解決。",
+  "loadFailed": "無法載入衝突",
+  "columns": {
+    "document": "文件",
+    "conflictsPerDocument": "每份文件的衝突數",
+    "lastModified": "上次修改時間"
+  }
+}

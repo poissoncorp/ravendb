@@ -1,0 +1,261 @@
+{
+    "options": {
+        "title": "データのインポート",
+        "description": "目的に合ったインポート方法を選択してください。",
+        "file": {
+            "title": "ファイルから（.ravendbdump）",
+            "description": "1 つの .ravendbdump バックアップファイルから、ドキュメント、インデックス、設定を含むデータベース全体を復元します。"
+        },
+        "ravenDb": {
+            "title": "RavenDB サーバーから",
+            "description": "稼働中の別の RavenDB サーバーインスタンスから、選択したコレクション、ドキュメント、インデックスを直接移行します。"
+        },
+        "csv": {
+            "title": "CSV ファイルから",
+            "description": "CSV ファイルのカラムをドキュメントのプロパティに対応付けて、新規または既存のコレクションにドキュメントをインポートします。"
+        },
+        "sql": {
+            "title": "SQL から",
+            "description": "接続文字列とカスタムスクリプトを使って、SQL データベースのテーブルをドキュメントに変換しながらデータを移行します。"
+        },
+        "noSql": {
+            "title": "NoSQL から",
+            "description": "Azure Cosmos DB からドキュメントをインポートします。"
+        }
+    },
+    "sections": {
+        "selectFile": "インポートするファイルを選択",
+        "dataToImport": "インポートするデータ",
+        "collectionsToImport": "インポートするコレクション",
+        "documentsAndExtensions": "ドキュメントと拡張データ",
+        "configurationToImport": "インポートする構成",
+        "databaseEntities": "データベースのエンティティ",
+        "databaseSettings": "データベースの設定",
+        "importProcessingAndSecurity": "インポートの処理とセキュリティ"
+    },
+    "includeRequired": "注意: 「含める」オプションを少なくとも 1 つオンにしてください。",
+    "toggleAll_select": "すべて選択",
+    "toggleAll_deselect": "すべて選択解除",
+    "close": "閉じる",
+    "migrate": {
+        "title": "別の RavenDB サーバーからデータを移行",
+        "overwriteNote": "注意: 移行すると、既存のドキュメントとインデックスが上書きされます。",
+        "migrateButton": "データベースの移行",
+        "serverUrl": "サーバーの URL",
+        "skipCertificateValidation": "サーバー証明書の検証をスキップする",
+        "serverVersion": "サーバーのバージョン",
+        "resourceType": "リソースの種類",
+        "resourceTypeDatabase": "データベース",
+        "authenticationMethod": "認証方法",
+        "authentication": {
+            "none": "なし",
+            "apiKey": "API キー",
+            "windows": "Windows 資格情報"
+        },
+        "userName": "ユーザー名",
+        "password": "パスワード",
+        "domain": "ドメイン",
+        "apiKey": "API キー",
+        "enableBasicAuthentication": "保護されていない HTTP での基本認証を有効にする",
+        "resourceName_database": "データベース名",
+        "resourceName_fileSystem": "ファイルシステム名",
+        "unauthorized": "サーバーへのアクセスが許可されていません。認証情報を入力してください。",
+        "versionNotAvailable": "該当なし"
+    },
+    "importFile": {
+        "title": ".ravendbdump ファイルからデータをインポート",
+        "overwriteNote": "注意: インポートすると、既存のドキュメントとインデックスが上書きされます。",
+        "importButton": "データベースをインポート",
+        "commandButton": "インポートコマンドを使用",
+        "uploadInProgressTitle": "アップロード中です",
+        "uploadInProgressMessage": "アップロードが完了するまでお待ちください。",
+        "ok": "OK",
+        "invalidOptions": "インポートのオプションが正しくありません",
+        "nextTaskIdError": "次のタスク ID を取得できませんでした。",
+        "commandModal": {
+            "title": "インポートコマンド",
+            "description": "使用するシェルを選択し、データベースのダンプをインポートするコマンドをコピーします。"
+        },
+        "backupFile": "選択したファイルは <strong>RavenDB のバックアップファイル</strong>です。バックアップファイルからデータを復元するには、（新しいデータベースの作成にある）<strong>復元</strong>オプションを使用してください。",
+        "licenseRestrictions": {
+            "title": "一部のデータはインポートされません",
+            "description": "現在のライセンスには次の機能が含まれていません。このファイル内の関連するデータは自動的にスキップされます。"
+        },
+        "otherRestrictions": {
+            "title": "一部のデータはインポートできません",
+            "description": "次の機能は、このデータベースまたは現在の証明書では利用できません。このファイル内の関連するデータは自動的にスキップされます。"
+        },
+        "minPeriod": {
+            "title": "ライセンスにより頻度が制限されています",
+            "description": "現在のライセンスでは、次の設定の頻度が制限されています。このファイルの頻度がそれより短い場合は、インポート全体が失敗します。インポートから除外するには、該当の設定をオフにしてください。"
+        },
+        "collections": {
+            "title": "インポートするコレクションを選択",
+            "importAll": "すべてのコレクションをインポートする",
+            "customize": "インポートするコレクションをカスタマイズ",
+            "inputLabel": "インポートするコレクション",
+            "add": "追加",
+            "collectionName": "コレクション名",
+            "remove": "コレクションを削除",
+            "nameRequired": "コレクション名を入力してください"
+        },
+        "itemsWithoutDocuments": "ドキュメントを含めずに {{items}} のデータをインポートします。エクスポートしたこのファイルを別のデータベースにインポートするときは、ドキュメントが必要です。",
+        "optimizationAndSecurity": "インポートの最適化とセキュリティ",
+        "setMaxReadOps": "1秒あたりの最大読み取り操作数を設定する",
+        "maxReadOpsPlaceholder": "1 秒あたりの最大読み取り操作数",
+        "isEncrypted": "インポートするファイルは暗号化されている",
+        "encryptionKeyPlaceholder": "キー",
+        "encryptionKeyHint": "暗号化キー（Base64 エンコード）",
+        "validation": {
+            "fileRequired": "インポートするファイルを選択してください",
+            "snapshotFile": "選択したファイルは RavenDB のスナップショットファイルのため、インポートできません。スナップショットファイルからデータを復元するには、（新しいデータベースの作成にある）「復元」オプションを使用してください。"
+        }
+    },
+    "documents": {
+        "title": "ドキュメントと拡張データを選択",
+        "toggles": {
+            "isIncludeDocuments": "ドキュメントを含める",
+            "isIncludeAttachments": "添付ファイルを含める",
+            "isIncludeCounters": "カウンターを含める",
+            "isIncludeRevisions": "リビジョンを含める",
+            "isIncludeTimeSeries": "時系列を含める",
+            "isIncludeTimeSeriesDeletedRanges": "時系列の削除済み範囲を含める",
+            "isIncludeLegacyAttachments": "レガシーの添付ファイルを含める",
+            "isIncludeDocumentsTombstones": "ドキュメントのトゥームストーンを含める",
+            "isIncludeArtificialDocuments": "人工ドキュメントを含める",
+            "isIncludeArchivedDocuments": "アーカイブされたドキュメントを含める",
+            "isIncludeExpiredDocuments": "有効期限切れのドキュメントを含める",
+            "isIncludeConflicts": "競合を含める",
+            "isIncludeCompareExchange": "Compare Exchange を含める",
+            "isIncludeCompareExchangeTombstones": "Compare Exchange のトゥームストーンを含める",
+            "isIncludeSubscriptions": "サブスクリプションを含める"
+        },
+        "artificialDocumentsInfo": "人工ドキュメントをインポートすると、OutputReduceToCollection を使用する Map-Reduce インデックスのインポートでエラーが発生することがあります。",
+        "archivedDocuments": "アーカイブされたドキュメント",
+        "itemsWithoutDocuments": {
+            "counters": "カウンター",
+            "timeSeries": "時系列",
+            "revisions": "リビジョン"
+        }
+    },
+    "configuration": {
+        "databaseEntities": "データベースのエンティティを選択",
+        "includeIndexes": "インデックスを含める",
+        "includeIndexHistory": "インデックスの履歴を含める",
+        "removeAnalyzers": "アナライザーを除外する",
+        "includeIdentities": "アイデンティティを含める",
+        "includeTasks": "接続文字列と継続タスクを含める",
+        "customizeTasks_customize": "カスタマイズ",
+        "customizeTasks_reset": "既定に戻す",
+        "ongoingTasks": "継続タスク",
+        "selectAllOngoingTasks": "すべての継続タスクを選択",
+        "connectionStrings": "接続文字列",
+        "selectAllConnectionStrings": "すべての接続文字列を選択",
+        "tasksDisabledInfo": "インポートされた継続タスクは、既定で無効になります。",
+        "missingConnectionString": "このタスクは接続文字列なしで選択されています。インポートはされますが、一致する接続文字列がこのデータベースに作成されるまで実行されません。",
+        "databaseSettings": "データベースの設定を選択",
+        "importAllSettings": "すべての設定をインポートする",
+        "customizeSettings": "カスタマイズ",
+        "settingName": "設定名",
+        "selectAllDatabaseSettings": "すべてのデータベースの設定を選択"
+    },
+    "databaseSettings": {
+        "settings": "設定",
+        "conflictSolverConfig": "競合解決の構成",
+        "client": "クライアント構成",
+        "revisions": "リビジョンの構成",
+        "refresh": "ドキュメントの更新",
+        "expiration": "ドキュメントの有効期限",
+        "documentsCompression": "ドキュメント圧縮",
+        "schemaValidation": "ドキュメントスキーマ",
+        "dataArchival": "データのアーカイブ",
+        "timeSeries": "時系列の構成",
+        "sorters": "カスタムソーター",
+        "analyzers": "カスタムアナライザー",
+        "postgreSqlIntegration": "PostgreSQL 連携"
+    },
+    "ongoingTasks": {
+        "periodicBackups": "定期バックアップ",
+        "externalReplications": "外部レプリケーション",
+        "ravenEtls": "RavenDB ETL",
+        "sqlEtls": "SQL ETL",
+        "snowflakeEtls": "Snowflake ETL",
+        "olapEtls": "OLAP ETL",
+        "elasticSearchEtls": "Elasticsearch ETL",
+        "queueEtls": "Queue ETL（Kafka、RabbitMQ、Azure Queue Storage、Amazon SQS）",
+        "hubReplications": "Replication Hub",
+        "sinkReplications": "Replication Sink",
+        "embeddingsGeneration": "埋め込み生成",
+        "genAi": "GenAI",
+        "cdcSinks": "CDC Sink",
+        "aiAgents": "AI エージェント",
+        "remoteAttachments": "リモート添付ファイル"
+    },
+    "connectionStrings": {
+        "ravenConnectionStrings": "RavenDB 接続文字列",
+        "sqlConnectionStrings": "SQL 接続文字列",
+        "snowflakeConnectionStrings": "Snowflake 接続文字列",
+        "olapConnectionStrings": "OLAP 接続文字列",
+        "elasticSearchConnectionStrings": "Elasticsearch 接続文字列",
+        "queueConnectionStrings": "キュー接続文字列（Kafka、RabbitMQ、Azure Queue Storage、Amazon SQS）",
+        "aiConnectionStrings": "AI 接続文字列"
+    },
+    "restrictions": {
+        "tooltip_license": "{{label}}で作成されたデータはインポートされません。この機能は現在のライセンスに含まれていません",
+        "tooltip_sharding": "{{label}}はシャーディングされたデータベースではサポートされておらず、インポートされません",
+        "tooltip_access": "現在の証明書には、{{label}}をインポートするために十分な権限がありません"
+    },
+    "transformScript": {
+        "title": "データの変換と整合性",
+        "useScript": "変換スクリプトを使用する",
+        "info": "変換スクリプトは JavaScript で記述します",
+        "required": "変換スクリプトを有効にした場合は、スクリプトが必要です",
+        "invalidJavaScript": "JavaScript が正しくありません: {{message}}"
+    },
+    "resultModal": {
+        "title_import": "データベースのインポート",
+        "date": "日時",
+        "duration": "所要時間",
+        "status": "状態",
+        "shardProgress": "レポートにはシャード #{{shardNumber}} の進行状況のみが含まれています。すべてのシャードの処理が完了すると、完全なレポートを確認できます。",
+        "columns": {
+            "status": "状態",
+            "read": "読み取り",
+            "skipped": "スキップ済み",
+            "errors": "エラー"
+        },
+        "datesInUtc": "日時はすべて UTC です",
+        "details_show": "詳細を表示",
+        "details_hide": "詳細を非表示",
+        "operationStatus": {
+            "completed": "完了",
+            "failed": "失敗",
+            "canceled": "キャンセル済み",
+            "inProgress": "実行中"
+        },
+        "rows": {
+            "databaseRecord": "データベースレコード",
+            "documents": "ドキュメント",
+            "attachments": "添付ファイル",
+            "counters": "カウンター",
+            "timeSeries": "時系列",
+            "tombstones": "トゥームストーン",
+            "revisions": "リビジョン",
+            "conflicts": "競合",
+            "indexes": "インデックス",
+            "identities": "アイデンティティ",
+            "compareExchange": "Compare Exchange",
+            "compareExchangeTombstones": "Compare Exchange のトゥームストーン",
+            "subscriptions": "サブスクリプション",
+            "timeSeriesDeletedRanges": "時系列の削除済み範囲"
+        },
+        "rowStatus": {
+            "skipped": "スキップ済み",
+            "processedWithErrors": "エラーありで処理済み",
+            "processed": "処理済み",
+            "processing": "処理中",
+            "pending": "待機中",
+            "notProcessed": "未処理"
+        }
+    }
+}

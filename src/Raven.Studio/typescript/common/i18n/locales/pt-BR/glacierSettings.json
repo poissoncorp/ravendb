@@ -1,0 +1,19 @@
+{
+    "vaultName": "Nome do vault",
+    "vaultInfo": {
+        "storageName": "Vault",
+        "targetOperationBackup": "Backup"
+    },
+    "remoteFolderName": "Nome da pasta remota",
+    "region": "Região",
+    "regionPlaceholder": "Selecione uma região da AWS",
+    "accessKey": "Chave de acesso",
+    "secretKey": "Chave secreta",
+    "sessionToken": "Token de sessão",
+    "viewHiddenCharactersTitle": "Mostrar caracteres ocultos",
+    "hideCharactersTitle": "Ocultar caracteres",
+    "validation": {
+        "vaultNameLength": "O nome do vault deve ter de 1 a 255 caracteres",
+        "allowedCharacters": "Os caracteres permitidos são a-z, A-Z, 0-9, '_' (sublinhado), '-' (hífen) e '.' (ponto)"
+    }
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Indexbereinigung",
+  "loadError": "Die Daten zur Indexbereinigung konnten nicht geladen werden.",
+  "about": {
+    "performance": "Viele Indizes können die Leistung beeinträchtigen. Bei jedem Einfügen, Aktualisieren oder Löschen von Daten müssen auch die zugehörigen Indizes aktualisiert werden, was die Schreiblatenz erhöhen kann.",
+    "recommendations": "Um diese Leistungsprobleme zu vermeiden, empfiehlt RavenDB eine Reihe von Maßnahmen zur Optimierung der Indexanzahl. Beachten Sie, dass Sie beim Zusammenführen oder Entfernen von Indizes den Indexverweis in Ihrer Anwendung anpassen müssen.",
+    "docsLink": "Dokumentation - Indexbereinigung"
+  },
+  "featureAvailability": {
+    "indexCleanup": "Indexbereinigung"
+  },
+  "nav": {
+    "mergeIndexesAlt": "Indizes zusammenführen",
+    "mergeIndexes": "Indizes<br/>zusammenführen",
+    "removeSubindexesAlt": "Teilindizes entfernen",
+    "removeSubindexes": "Teilindizes<br/>entfernen",
+    "removeUnusedAlt": "Nicht verwendete Indizes entfernen",
+    "removeUnused": "Nicht verwendete <br/>Indizes entfernen",
+    "unmergeableAlt": "Nicht zusammenführbare Indizes",
+    "unmergeable": "Nicht zusammenführbare<br/>Indizes",
+    "mergeSuggestionsErrorsAlt": "Fehler bei Zusammenführungsvorschlägen",
+    "mergeSuggestionsErrors": "Fehler bei Zusammen-<br/>führungsvorschlägen"
+  },
+  "columns": {
+    "indexName": "Indexname",
+    "lastQueryTime": "Zeitpunkt der letzten Abfrage",
+    "lastIndexingTime": "Zeitpunkt der letzten Indizierung"
+  },
+  "mergeIndexes": {
+    "title": "Indizes zusammenführen",
+    "description": "Wenn Sie mehrere Indizes mit ähnlichem Zweck zu einem einzigen Index zusammenfassen, müssen die Daten seltener durchsucht werden.<br/>Sobald eine <strong>NEUE</strong> zusammengeführte Indexdefinition erstellt ist, können die ursprünglichen Indizes entfernt werden.",
+    "empty": "Keine Indizes zum Zusammenführen",
+    "reviewButton": "Vorgeschlagene Zusammenführung prüfen"
+  },
+  "removeSubindexes": {
+    "title": "Teilindizes entfernen",
+    "description": "Wenn ein Index vollständig von einem anderen Index abgedeckt wird (d. h. alle seine Felder sind im größeren Index enthalten), bringt seine Pflege keinen Nutzen und verursacht nur unnötigen Aufwand. Sie können den Teilindex entfernen, ohne Vorteile bei der Abfrageoptimierung zu verlieren.",
+    "empty": "Keine Teilindizes",
+    "deleteButton": "Ausgewählte Teilindizes löschen",
+    "subindex": "Teilindex",
+    "containingIndex": "Übergeordneter Index",
+    "lastQueryTime": "Zeitpunkt der letzten Abfrage (Teilindex)",
+    "lastIndexingTime": "Zeitpunkt der letzten Indizierung (Teilindex)"
+  },
+  "removeUnused": {
+    "title": "Nicht verwendete Indizes entfernen",
+    "description": "Nicht verwendete Indizes verbrauchen weiterhin Ressourcen. Indizes, die seit über einer Woche nicht abgefragt wurden, sind unten aufgeführt. Prüfen Sie die Liste und löschen Sie nicht benötigte Indizes.",
+    "empty": "Keine nicht verwendeten Indizes",
+    "deleteButton": "Ausgewählte Indizes löschen",
+    "unusedIndex": "Nicht verwendeter Index"
+  },
+  "unmergeable": {
+    "title": "Nicht zusammenführbare Indizes",
+    "description": "Die folgenden Indizes lassen sich nicht zusammenführen. Der jeweilige Grund ist bei jedem Index angegeben.",
+    "empty": "Keine nicht zusammenführbaren Indizes",
+    "reason": "Grund"
+  },
+  "mergeSuggestionsErrors": {
+    "title": "Fehler bei Zusammenführungsvorschlägen",
+    "description": "Beim Erstellen von Vorschlägen zum Zusammenführen von Indizes sind die folgenden Fehler aufgetreten.",
+    "error": "Fehler",
+    "hideDetails": "Details ausblenden",
+    "showDetails": "Details anzeigen",
+    "copied": "Der Fehler wurde in die Zwischenablage kopiert."
+  },
+  "deleteConfirm": {
+    "title_one": "Index löschen?",
+    "title_other": "Indizes löschen?",
+    "success_one": "{{count}} Index wurde gelöscht.",
+    "success_other": "{{count}} Indizes wurden gelöscht."
+  }
+}

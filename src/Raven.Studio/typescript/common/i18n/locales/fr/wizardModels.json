@@ -1,0 +1,30 @@
+{
+    "certificate": {
+        "cnRequired": "Le certificat doit contenir au moins un CN ou un autre nom de l'objet (Subject Alternative Name)."
+    },
+    "continueSetup": {
+        "invalidNodesConfiguration": "Configuration des nœuds non valide dans le fichier zip"
+    },
+    "domain": {
+        "invalidCharacters": "Le nom de domaine ne peut contenir que A-Z, a-z, 0-9 et '-'",
+        "invalidHyphen": "Le nom de domaine ne peut ni commencer ni se terminer par '-'",
+        "taken": "Ce nom de domaine est déjà pris."
+    },
+    "ip": {
+        "localhostOnDocker": "Une adresse IP localhost n'est pas autorisée dans Docker",
+        "urlNotAllowed": "Adresse IP ou nom d'hôte valide attendu, pas une URL"
+    },
+    "node": {
+        "reservedTag": "Ce tag est réservé.",
+        "upperCaseTag": "Le tag du nœud ne doit contenir que des lettres majuscules.",
+        "externalIpRequired": "Ce champ est obligatoire lorsqu'une adresse contient un nom d'hôte ou 0.0.0.0",
+        "hostnameRequired": "Ce champ est obligatoire",
+        "ipRequired": "Définissez au moins une adresse IP pour ce nœud"
+    },
+    "setup": {
+        "packageText_zipOnly": "L'assistant d'installation créera uniquement un package d'installation pour une installation externe. Le serveur actuel ne sera PAS modifié.",
+        "packageText_unsecured": "L'assistant d'installation configurera le serveur actuel. Un package d'installation ne sera créé que si plusieurs nœuds sont configurés.",
+        "packageText_secure": "L'assistant d'installation créera un package d'installation ET configurera le serveur actuel.",
+        "nodeRequired": "Au moins un nœud est requis"
+    }
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Configuración de Studio",
+  "loadError": "No se pudo cargar la configuración de Studio",
+  "environment": {
+    "label": "Entorno del servidor",
+    "tagInfo": "Aplica una <strong>etiqueta</strong> a Studio que indique el entorno del servidor.",
+    "noEffectInfo": "Esto no afecta a ninguna configuración ni función."
+  },
+  "replicationFactor": {
+    "label": "Factor de replicación predeterminado",
+    "defaultInfo": "Establece el <strong>factor de replicación</strong> predeterminado al crear una base de datos.",
+    "clusterSizeInfo": "Si no se establece, se usará el número de nodos del clúster.",
+    "addNodesInfo": "Siempre se pueden agregar más nodos a la base de datos después de crearla.",
+    "placeholder": "Tamaño del clúster (predeterminado)"
+  },
+  "tableFont": {
+    "label": "Fuente de las tablas",
+    "info": "Elige la fuente con la que se muestran los datos de las <strong>tablas</strong> en todo Studio, incluidos los ID de documento, los valores de las columnas y otros contenidos tabulares."
+  },
+  "codeFont": {
+    "label": "Fuente del código",
+    "info": "Elige la fuente con la que se muestra el <strong>código</strong> en todo Studio, incluidos los editores de código y los ejemplos."
+  },
+  "fontPreview": "Vista previa",
+  "fontPreviewColumns": {
+    "name": "Nombre",
+    "active": "Activo",
+    "city": "Ciudad"
+  },
+  "collapseDocsSwitch": "Contraer los documentos al abrirlos",
+  "usageStatsSwitch": "Ayuda a mejorar Studio recopilando estadísticas de uso anónimas",
+  "about": {
+    "scope": "Esta es la vista de <strong>configuración de Studio a nivel de servidor</strong>.",
+    "scopeDetails": "Las opciones de configuración de Studio disponibles se aplicarán a todas las bases de datos del servidor.",
+    "environmentPerDatabase": "La etiqueta del entorno se puede personalizar para cada base de datos en la vista de configuración de Studio de la base de datos.",
+    "docsLink": "Documentación - Configuración del cliente"
+  }
+}

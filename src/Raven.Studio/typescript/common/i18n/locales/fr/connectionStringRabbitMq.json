@@ -1,0 +1,7 @@
+{
+    "nameLabel": "Nom",
+    "nameTitle": "Saisissez le nom de votre choix pour cette chaîne de connexion",
+    "namePlaceholder": "Saisissez un nom pour la chaîne de connexion",
+    "connectionStringLabel": "Chaîne de connexion",
+    "connectionStringPlaceholder": "Saisissez la chaîne de connexion RabbitMQ"
+}

@@ -1,0 +1,96 @@
+{
+    "settings": {
+        "toggle": "Einstellungen",
+        "dynamicDistribution": "Dynamische Datenbankverteilung",
+        "noLicenseWarning": "Ihre aktuelle Lizenz enthält die Funktion der dynamischen Knotenverteilung nicht.",
+        "encryptedWarning": "Die dynamische Datenbankverteilung ist bei einer verschlüsselten Datenbank nicht verfügbar.",
+        "singleNodeWarning": "Die Gruppe enthält nur einen Knoten."
+    },
+    "addShard": "Shard hinzufügen",
+    "addNode": "Knoten hinzufügen",
+    "nodeGroup": {
+        "title": "Datenbankgruppe"
+    },
+    "orchestrators": {
+        "title": "Orchestratoren",
+        "deleteConfirmTitle": "Orchestrator von Knoten <strong>{{nodeTag}}</strong> löschen?",
+        "remove": "Entfernen"
+    },
+    "shardGroup": {
+        "title": "Shard #{{shardNumber}}"
+    },
+    "reorder": {
+        "reorderNodes": "Knoten neu anordnen",
+        "save": "Reihenfolge speichern",
+        "shuffleOrder": "Reihenfolge der Knoten nach<br/>Fehlerbehebung mischen",
+        "maintainOrder": "Reihenfolge der Knoten möglichst beibehalten"
+    },
+    "node": {
+        "promoteConfirmTitle": "Knoten {{nodeTag}} zum Member heraufstufen?",
+        "promoteTitle": "Zum Member heraufstufen",
+        "promote": "Heraufstufen",
+        "advanced": "Erweitert",
+        "debugShard": "Diesen Shard debuggen",
+        "deleteFromGroup": "Aus Gruppe löschen",
+        "softDelete": "Weich löschen",
+        "softDeleteDescription": "Replikation beenden und Datenbankdateien auf dem Knoten behalten",
+        "hardDelete": "Hart löschen",
+        "hardDeleteDescription": "Replikation beenden und Datenbankdateien auf dem Knoten entfernen",
+        "deleteLocked": "Die Datenbank kann wegen des festgelegten Sperrmodus nicht vom Knoten gelöscht werden"
+    },
+    "deletionInProgress": {
+        "title": "Löschvorgang läuft",
+        "label": "Wird gelöscht"
+    },
+    "deleteModal": {
+        "lastNodeTitle": "Datenbank <strong>{{databaseName}}</strong> löschen?",
+        "shardTitle_hard": "Shard <strong>#{{shardNumber}}</strong> von Knoten <strong>{{nodeTag}}</strong> hart löschen?",
+        "shardTitle_soft": "Shard <strong>#{{shardNumber}}</strong> von Knoten <strong>{{nodeTag}}</strong> weich löschen?",
+        "databaseTitle_hard": "Datenbank <strong>{{databaseName}}</strong> von Knoten <strong>{{nodeTag}}</strong> hart löschen?",
+        "databaseTitle_soft": "Datenbank <strong>{{databaseName}}</strong> von Knoten <strong>{{nodeTag}}</strong> weich löschen?",
+        "lastNodeDeletesDatabase": "Knoten <strong>{{nodeTag}}</strong> ist der einzige Knoten der Gruppe, daher wird <strong>die Datenbank {{databaseName}} aus dem Cluster gelöscht.</strong>",
+        "lastNodeFilesDeleted": "Die Datenbankdateien werden von Knoten {{nodeTag}} gelöscht. Dieser Vorgang kann nicht rückgängig gemacht werden.",
+        "lastNodeFilesKept": "Die Datenbankdateien bleiben auf Knoten {{nodeTag}} erhalten.",
+        "leavesGroup": "Knoten <strong>{{nodeTag}}</strong> verlässt die Gruppe und repliziert nicht mehr.",
+        "filesDeleted": "Seine Datenbankdateien werden von Knoten {{nodeTag}} gelöscht.",
+        "filesKept": "Seine Datenbankdateien bleiben auf Knoten {{nodeTag}} erhalten.",
+        "tombstonesWarning": "Andere Knoten behalten keine Tombstones mehr für Knoten {{nodeTag}}. <strong>Wenn er mit diesen Dateien wieder beitritt, bleiben zwischenzeitlich gelöschte Dokumente auf ihm erhalten.</strong>",
+        "useHardDeleteInstead": "Stattdessen hart löschen",
+        "copyDataHint": "Sie benötigen eine Kopie der Daten? Zuerst <backup>sichern</backup> oder <export>exportieren</export>.",
+        "typedConfirmLabel": "Zur Bestätigung DELETE eingeben",
+        "requireTypedConfirm": "Eingabe zur Bestätigung verlangen",
+        "deleteButton_hard": "Hart löschen",
+        "deleteButton_soft": "Weich löschen",
+        "loadSettingsError": "Die globalen Studio-Einstellungen konnten nicht geladen werden"
+    },
+    "nodeSelect": {
+        "nodeTag": "Knoten-Tag",
+        "node": "Knoten {{nodeTag}}",
+        "selectClusterNode": "Cluster-Knoten auswählen"
+    },
+    "addNodeDialog": {
+        "title": "Neuen Knoten zur Datenbankgruppe hinzufügen",
+        "mentorTooltip": "Der Mentor-Knoten ist dafür zuständig, Daten auf den neu hinzugefügten Knoten zu replizieren",
+        "setPreferredMentor": "Bevorzugten Mentor-Knoten festlegen",
+        "preferredMentor": "Bevorzugter Mentor",
+        "selectPreferredMentor": "Bevorzugten Mentor auswählen",
+        "encryptionConfiguration": "Verschlüsselungskonfiguration"
+    },
+    "addOrchestratorDialog": {
+        "title": "Neuen Orchestrator zur Datenbankgruppe hinzufügen",
+        "addButton": "Orchestrator hinzufügen"
+    },
+    "addShardDialog": {
+        "imageAlt": "Shard",
+        "title": "Neuen Shard hinzufügen",
+        "replicationConfiguration": "Replikationskonfiguration",
+        "replicationFactorTooltip": "Legt die Anzahl der Knoten fest, die die Datenbank enthalten werden",
+        "replicationFactor": "Replikationsfaktor",
+        "replicationFactorPlaceholder": "Anzahl der Knoten eingeben",
+        "manualMode": "Knotenanordnung manuell festlegen",
+        "manualModeDescription": "Wählen Sie die Replikationsknoten aus der Liste unten aus.",
+        "availableNodes": "Verfügbare Knoten",
+        "allClusterNodes": "Alle Cluster-Knoten",
+        "addButton": "Shard hinzufügen"
+    }
+}

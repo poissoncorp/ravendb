@@ -1,0 +1,6 @@
+{
+    "killFailed": "Impossible d'arrêter la requête",
+    "errorQueryingIndex": "Erreur lors de l'interrogation de l'index",
+    "indexNotFound": "Index introuvable",
+    "incorrectSyntax": "Syntaxe de la commande de requête incorrecte"
+}

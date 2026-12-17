@@ -1,0 +1,33 @@
+{
+  "title_other": "{{count}} 件のデータベースを削除しようとしています",
+  "encrypted": "このデータベースは暗号化されています",
+  "notEncrypted": "このデータベースは暗号化されていません",
+  "selectOption": "以下から削除オプションを選択してください",
+  "appliesToAll": "選択したオプションは、削除するすべてのデータベースに適用されます",
+  "deletedFromAllNodes": "データベースはクラスター内のすべてのノードから削除されます。",
+  "keepFiles": {
+    "title": "ファイルを残して削除",
+    "filesUntouched": "物理ファイルはディスク上にそのまま残ります。",
+    "exportAdvice": "必要な場合は、削除する前にこのデータをエクスポートしてください。",
+    "dataNotRecovered": "今後このデータベースを再度追加しても、<i>データベース構成、アイデンティティ、Compare Exchange</i> のデータは復元されません。{{exportAdvice}}",
+    "secretKeyDeleted_other": "暗号化されたデータベースの<i>シークレットキー</i>が削除されます。<br/>{{exportKey}}<br/><code>./rvn offline-operation get-key &lt;path-to-database-dir&gt;</code>",
+    "exportKeyWithRvn": "エクスポートするには、rvn ツールを使用してください:",
+    "exportButton": "データをエクスポート",
+    "exportButtonTitle": "データベースのエクスポート画面へ移動します",
+    "keepFilesButton": "ファイルを残して削除",
+    "keepFilesButtonTitle": "データベースの物理ファイルをディスク上に残して削除します"
+  },
+  "deleteAll": {
+    "title": "すべてのデータを削除",
+    "filesDeleted": "ディスク上のすべてのファイルが削除されます。",
+    "cannotBeUndone": "この操作は元に戻せません。",
+    "button": "すべてのデータを削除",
+    "buttonTitle": "ディスク上のすべてのファイルを削除します"
+  },
+  "manageGroup": {
+    "singleNodeHint": "データベースを特定の1つのノード (または複数のノード) からのみ削除するには、次の画面を開いてください:",
+    "link": "データベースグループの管理",
+    "linkTitle": "データベースグループの管理画面へ移動します"
+  },
+  "cancelTitle": "削除をキャンセルします"
+}

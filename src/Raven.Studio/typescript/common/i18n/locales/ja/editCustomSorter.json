@@ -1,0 +1,10 @@
+{
+  "heading_new": "新しいカスタムソーター",
+  "heading_edit": "カスタムソーターを編集",
+  "cancelTitle": "カスタムソーターの画面に戻ります",
+  "loadFromFileTitle": "ファイルからカスタムソーターを読み込みます",
+  "nameLabel": "ソーター名",
+  "namePlaceholder": "ソーター名を入力",
+  "codeLabel": "コード:",
+  "notFound": "次の名前のカスタムソーターが見つかりませんでした: {{name}}"
+}

@@ -1,0 +1,91 @@
+{
+    "destinations": "Destinations",
+    "types": {
+        "local": "Local"
+    },
+    "testCredentials": "Tester les identifiants",
+    "overrideViaScript": "Remplacer la configuration par un script externe",
+    "remoteFolderName": "Nom du dossier distant",
+    "editor": {
+        "destination": "Destination",
+        "apply": "Appliquer la configuration"
+    },
+    "panel": {
+        "stateEnabled": "Activé",
+        "stateDisabled": "Désactivé",
+        "enable": "Activer",
+        "disable": "Désactiver"
+    },
+    "script": {
+        "arguments": "Arguments",
+        "timeoutPlaceholder": "10000 (par défaut)"
+    },
+    "local": {
+        "folderPath": "Chemin du dossier",
+        "backupDirectory": "Répertoire de sauvegarde",
+        "nodeTag": "Tag du nœud : <strong>{{nodeTag}}</strong>",
+        "path": "Chemin : <strong>{{path}}</strong>",
+        "freeSpace": "Espace libre : <strong>{{freeSpace}}</strong>",
+        "unreachable": "(Chemin inaccessible)"
+    },
+    "aws": {
+        "region": "Région",
+        "regionSelectPlaceholder": "Sélectionner une région AWS",
+        "accessKey": "Clé d'accès",
+        "secretKey": "Clé secrète",
+        "secretKeyPlaceholder": "Saisissez une clé secrète",
+        "sessionToken": "Token de session"
+    },
+    "s3": {
+        "provider": "Fournisseur",
+        "customServerUrl": "URL du serveur personnalisé",
+        "forcePathStyle": "Forcer le style de chemin",
+        "forcePathStyleInfo": "Indique s'il faut forcer les URL de style chemin pour les objets S3 (p. ex. <code>https://{Server-URL}/{Bucket-Name}</code> au lieu de <code>https://{Bucket-Name}.{Server-URL}</code>)",
+        "disableChecksumInfo": "Désactive la validation de la somme de contrôle S3 lors des téléversements",
+        "bucketName": "Nom du bucket",
+        "storageClass": "Classe de stockage"
+    },
+    "glacier": {
+        "vaultName": "Nom du vault"
+    },
+    "azure": {
+        "accountName": "Nom du compte",
+        "authentication": "Authentification",
+        "accountKey": "Clé du compte",
+        "accountKeyPlaceholder": "Saisissez une clé de compte",
+        "sasToken": "Token SAS",
+        "sasTokenPlaceholder": "Saisissez un token SAS",
+        "storageContainer": "Conteneur de stockage"
+    },
+    "googleCloud": {
+        "showCredentials": "Afficher les identifiants",
+        "hideCredentials": "Masquer les identifiants",
+        "bucket": "Bucket",
+        "namingGuidelines": "Recommandations de nommage des buckets"
+    },
+    "ftp": {
+        "host": "URL du serveur",
+        "username": "Nom d'utilisateur",
+        "password": "Mot de passe",
+        "passwordPlaceholder": "Saisissez un mot de passe",
+        "certificate": "Certificat client",
+        "selectFile": "Sélectionnez un fichier...",
+        "browse": "Parcourir"
+    },
+    "validation": {
+        "atLeastOneDestination": "Sélectionnez au moins une destination",
+        "awsRegionDash": "La région AWS doit contenir un « - » et ne peut ni commencer ni se terminer par ce caractère",
+        "s3BucketStart": "Le nom du bucket doit commencer par une lettre ou un chiffre",
+        "s3BucketEnd": "Le nom du bucket doit se terminer par une lettre ou un chiffre",
+        "s3BucketConsecutivePeriods": "Le nom du bucket ne peut pas contenir de points consécutifs",
+        "s3BucketIpAddress": "Le nom du bucket ne doit pas avoir le format d'une adresse IP (p. ex. 192.168.5.4)",
+        "azureContainerStart": "Le nom du conteneur doit commencer par une lettre ou un chiffre",
+        "azureContainerEnd": "Le nom du conteneur doit se terminer par une lettre ou un chiffre",
+        "azureContainerConsecutiveDashes": "Les tirets consécutifs ne sont pas autorisés dans les noms de conteneur",
+        "googleBucketLength": "Le nom du bucket doit contenir entre 3 et 63 caractères. Les noms contenant des points peuvent comporter jusqu'à 222 caractères, mais chaque composant séparé par des points ne peut pas dépasser 63 caractères",
+        "googleBucketAllowedCharacters": "Le nom du bucket ne peut contenir que des minuscules, des chiffres, des tirets (-), des traits de soulignement (_) et des points (.)",
+        "googleBucketStart": "Le nom du bucket doit commencer par une lettre ou un chiffre",
+        "googleBucketEnd": "Le nom du bucket doit se terminer par une lettre ou un chiffre",
+        "glacierVaultAllowedCharacters": "Les caractères autorisés sont a-z, A-Z, 0-9, '_' (trait de soulignement), '-' (tiret) et '.' (point)"
+    }
+}

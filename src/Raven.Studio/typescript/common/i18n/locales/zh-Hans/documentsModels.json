@@ -1,0 +1,40 @@
+{
+  "preview": {
+    "title": "文档：{{id}}"
+  },
+  "timeSeriesConfiguration": {
+    "nothingDefined": "未定义降采样策略、保留时间或命名值。",
+    "namesNotUnique": "时间序列名称必须唯一"
+  },
+  "namedValues": {
+    "valueRequired": "至少需要一个值",
+    "namesNotUnique": "值名称必须唯一"
+  },
+  "policy": {
+    "timeUnits": {
+      "seconds": "秒",
+      "minutes": "分钟",
+      "hours": "小时",
+      "days": "天",
+      "months": "个月",
+      "years": "年",
+      "custom": "自定义"
+    },
+    "nameNotUnique": "策略名称必须唯一。",
+    "minimumValue": "时间单位为“秒”或“个月”时，最小值为 1",
+    "aggregationNotPositive": "聚合时间必须大于零",
+    "wholeNumber": "时间单位为“秒”或“个月”时，请使用整数",
+    "aggregationNotGreaterThanPrevious": "时间范围必须大于上一个聚合时间（{{time}}）",
+    "aggregationNotLessThanPreviousRetention": "时间范围必须小于上一个保留时间（{{time}}）",
+    "aggregationNotMultiple": "时间值必须能被上一个策略的聚合时间整除",
+    "retentionNotPositive": "保留时间必须大于零"
+  },
+  "timeValue": {
+    "seconds_other": "{{formattedCount}} 秒",
+    "minutes_other": "{{formattedCount}} 分钟",
+    "hours_other": "{{formattedCount}} 小时",
+    "days_other": "{{formattedCount}} 天",
+    "months_other": "{{formattedCount}} 个月",
+    "years_other": "{{formattedCount}} 年"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "cancelTitle": "Voltar para a tela de analisadores personalizados em todo o servidor",
+  "loadFromFileTitle": "Carregar analisador personalizado de um arquivo",
+  "heading_new": "Novo analisador personalizado em todo o servidor",
+  "heading_edit": "Editar analisador personalizado em todo o servidor",
+  "nameLabel": "Nome do analisador",
+  "namePlaceholder": "Informe um nome para o analisador em todo o servidor",
+  "codeLabel": "Código:"
+}

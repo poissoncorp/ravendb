@@ -1,0 +1,13 @@
+{
+    "deleteConfirm": {
+        "intro_one": "Vous supprimez l'index :",
+        "intro_many": "Vous supprimez <strong>{{count}}</strong> index :",
+        "intro_other": "Vous supprimez <strong>{{count}}</strong> index :",
+        "reduceResultsCollections": "(Collections des résultats du reduce : {{reduceOutputCollection}})",
+        "reduceResultsCollections_withReference": "(Collections des résultats du reduce : {{reduceOutputCollection}}, {{referenceCollection}})",
+        "skippingLocked": "Les index verrouillés seront ignorés :",
+        "reduceResultsWarning": "Des « collections des résultats du reduce » ont été créées par le ou les index.",
+        "reduceResultsNote": "<strong>Remarque</strong> :<br/>Cliquer sur « Supprimer » supprime le ou les index, mais pas les collections des résultats du reduce. Vous devez supprimer manuellement les documents de ces collections.",
+        "reduceResultsImportant": "<strong>Important</strong> :<br/>Dans un cluster, ces documents doivent être supprimés sur <strong>chaque nœud individuellement</strong>, car leur suppression n'est pas répliquée entre les nœuds."
+    }
+}

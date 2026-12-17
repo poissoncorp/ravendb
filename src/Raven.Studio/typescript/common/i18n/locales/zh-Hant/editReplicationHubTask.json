@@ -1,0 +1,148 @@
+{
+  "heading_new": "新增 Replication Hub",
+  "heading_edit": "編輯 Replication Hub",
+  "cancelTitle": "返回持續性工作檢視",
+  "exportConfigurationTitle": "匯出此 Hub 組態，供 Sink 工作使用",
+  "exportConfiguration": "匯出組態",
+  "licenseRestricted": "目前的授權不支援此功能。<br /><a href='{{upgradeUrl}}' target='_blank'>升級方案</a>後即可使用。",
+  "saveTitle": "儲存 Replication Hub 工作設定",
+  "task": {
+    "connectionInfo": "與 Hub 的連線一律由 Replication Sink 發起",
+    "nameLabel": "工作名稱",
+    "namePlaceholder": "輸入 Replication Hub 工作的描述性名稱",
+    "stateLabel": "工作狀態",
+    "stateEnabled": "已啟用",
+    "stateDisabled": "已停用",
+    "delayTimeTitle": "為工作設定延遲時間",
+    "delayTimeToggle": "設定複寫延遲時間",
+    "delayTimeLabel": "延遲時間",
+    "responsibleNodeShardedTitle": "分片資料庫不支援",
+    "responsibleNodeTitle": "開啟後可為工作指定負責節點",
+    "responsibleNodeToggle": "指定負責節點",
+    "allowHubToSink": "允許從 Hub 複寫到 Sink",
+    "allowSinkToHubTitle": "伺服器必須受到保護，才能使用 Sink 到 Hub 模式",
+    "allowSinkToHub": "允許從 Sink 複寫到 Hub",
+    "preventDeletionsTitle": "控制刪除作業是否從 Sink 複寫到 Hub",
+    "preventDeletions": "禁止在 Hub 上刪除",
+    "allowFiltering": "允許篩選複寫",
+    "filteringInfo": {
+      "toggle": "勾選此選項後，即可為此 Replication Hub 工作定義篩選。",
+      "editLater": "儲存此組態後，編輯工作時即可定義複寫篩選。",
+      "note": "注意：儲存此組態後，無法再修改此參數。"
+    }
+  },
+  "accessList": {
+    "heading": "複寫存取",
+    "headingFiltered": "已篩選的複寫存取",
+    "filterTitle": "依名稱或指紋篩選複寫存取項目",
+    "filterPlaceholder": "篩選項目（共 {{total}} 個）",
+    "viewDetails": "檢視詳細資料",
+    "addAccess": "新增存取",
+    "empty": "尚未定義複寫存取。",
+    "saveTaskFirst": "新增複寫存取前，請先儲存上方的 Hub 定義。",
+    "nameLabel": "名稱：",
+    "expirationLabel": "到期時間：",
+    "filteringLabel": "篩選複寫",
+    "hubToSinkFilteringLabel": "Hub 到 Sink 的篩選",
+    "sinkToHubFilteringLabel": "Sink 到 Hub 的篩選",
+    "loadMore": "載入更多項目",
+    "editTitle": "編輯此複寫存取",
+    "edit": "編輯",
+    "deleteTitle": "刪除此複寫存取"
+  },
+  "access": {
+    "headingNew": "新增複寫存取",
+    "headingEdit": "編輯複寫存取",
+    "nameLabel": "存取名稱",
+    "namePlaceholder": "輸入複寫存取的名稱",
+    "cancelTitle": "取消編輯此複寫存取",
+    "cloneTitle": "複製此複寫存取",
+    "clone": "複製",
+    "saveTitle": "儲存此複寫存取"
+  },
+  "certificate": {
+    "label": "憑證",
+    "thumbprintTitle": "憑證指紋",
+    "validFrom": "生效日期",
+    "expiration": "到期日期",
+    "removeTitle": "移除此憑證",
+    "upload": "上傳現有憑證",
+    "uploadInfo": "上傳您自己的憑證（<strong>公開金鑰</strong>）",
+    "generate": "產生新憑證",
+    "generateInfo": "RavenDB 會為您產生憑證（<strong>公開金鑰和私密金鑰</strong>）",
+    "uploadFailed": "無法上傳憑證",
+    "multipleTitle": "多個憑證",
+    "multipleMessage": "上傳的 .pfx 檔案包含多個憑證。<br>請擷取每個憑證，並為每個複寫存取項目各上傳一個憑證。<br><br>例如，若 Sink 工作橫跨多個 RavenDB 節點且各節點使用不同憑證，則必須在 Hub 工作中定義多個複寫存取項目，每個憑證各一個。",
+    "multipleOk": "確定"
+  },
+  "paths": {
+    "heading": "依 ID 路徑篩選要複寫的文件",
+    "hubToSinkLabel": "從 Hub 到 Sink",
+    "hubToSinkInfo": {
+      "allowed": "這些 ID 路徑定義<strong>允許從 Hub 傳送哪些文件。</strong>",
+      "restrict": "定義接收此 Hub 資料的 Sink 工作時，可進一步限縮此清單。"
+    },
+    "placeholder": "輸入文件 ID 路徑。使用 <path>/* 表示所有子路徑。",
+    "addPath": "新增路徑",
+    "removeTitle": "移除前綴路徑",
+    "useForBothDirections": "雙向都使用上方路徑（<i>Hub 到 Sink</i>）",
+    "sinkToHubLabel": "從 Sink 到 Hub",
+    "sinkToHubInfo": {
+      "allowed": "這些 ID 路徑定義<strong>允許將哪些文件傳送到此 Hub。</strong>",
+      "restrict": "定義將資料傳送到此 Hub 的 Sink 工作時，可進一步限縮此清單。"
+    },
+    "allChildPathsInfo": "若要傳送某路徑下的所有文件，請使用 <code>&lt;path&gt;/*</code> 或 <code>&lt;path&gt;-*</code>",
+    "sameAsHubToSink": "與 <i>Hub 到 Sink</i> 相同"
+  },
+  "sinkInfo": {
+    "heading": "Sink 資訊",
+    "exportDisabledReason": "匯出前，請先提供必要的組態資料。",
+    "exportTitle": "將此存取組態匯出為 .json 檔案",
+    "exportAccessConfiguration": "匯出存取組態",
+    "downloadExistingCertificateReason": "只有 RavenDB 產生的憑證才能下載。",
+    "downloadNoCertificateReason": "下載前，請先新增憑證。",
+    "downloadTitle": "將產生的憑證下載為 .pfx 檔案（公開金鑰和私密金鑰）",
+    "downloadCertificate": "下載產生的憑證"
+  },
+  "unsavedChanges": {
+    "title": "未儲存的變更",
+    "message": "有尚未儲存的變更。要如何繼續？",
+    "continue": "繼續"
+  },
+  "deleteAccess": {
+    "title": "確定要刪除嗎？",
+    "message": "要刪除複寫存取 <strong>{{name}}</strong> 嗎？"
+  },
+  "generateCertificateDialog": {
+    "title": "產生新的複寫憑證（公開金鑰和私密金鑰）",
+    "description": "此選項會為 Hub 與 Sink 工作之間的通訊產生新憑證。<br/>Hub 工作只保留<strong>公開金鑰</strong>。<br/><strong>私密金鑰</strong>只保留在 Sink 工作上。",
+    "saveKeyWarning": "憑證產生後，請以下列其中一種方式儲存私密金鑰，供 Sink 工作定義使用：",
+    "exportDescription": "所有複寫存取組態（包括憑證）都會下載為 JSON 檔案。",
+    "downloadDescription": "只會將憑證下載為 PFX 檔案。",
+    "keepSafe": "請將這些檔案存放在安全的地方。私密金鑰不會儲存在 Hub 工作上。",
+    "validityPrompt": "請提供所產生憑證的有效期限：",
+    "validityLabel": "有效期限",
+    "validityPlaceholder": "輸入月數",
+    "months": "個月"
+  },
+  "about": {
+    "definition": "定義 <strong>Replication Hub</strong>，即可與其他叢集中其他 RavenDB 資料庫所定義的多個 Replication Sink 工作之間複寫文件（單向或雙向）：",
+    "servesManySinks": "一個 Replication Hub 可服務多個 Sink。",
+    "initiatedBySink": "與 Hub 的連線一律由 Sink 發起。",
+    "replicatedData": "只會複寫文件及其相關資料（附件、修訂、計數器和時間序列）。",
+    "secureServer": "在安全的伺服器上執行時：",
+    "replicationAccess": "<strong>複寫存取</strong>：<br/>可在 Hub 工作上設定多個複寫存取定義，並各自搭配憑證，供 Sink 工作用來驗證身分並與 Replication Hub 建立連線。",
+    "filteredReplication": "<strong>篩選複寫</strong>：<br/>在每個存取定義中，可依 ID 路徑篩選要複寫的文件。",
+    "sinkToHub": "<strong>Sink 到 Hub 的複寫</strong>僅適用於安全的伺服器。",
+    "taskDefinition": "工作定義包括：",
+    "direction": "設定複寫方向。",
+    "accessDefinitions": "複寫存取定義。",
+    "deletions": "控制 Sink 的刪除是否在 Hub 上執行。",
+    "delay": "可選用的資料複寫延遲時間。",
+    "responsibleNode": "可指定負責處理此工作的節點。",
+    "docsLink": "說明文件 - Replication Hub"
+  },
+  "featureAvailability": {
+    "replicationHub": "Replication Hub"
+  }
+}

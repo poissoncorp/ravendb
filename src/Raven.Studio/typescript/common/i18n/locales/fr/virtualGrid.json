@@ -1,0 +1,48 @@
+{
+    "columns": {
+        "toggleSelection": "Basculer la sélection",
+        "preview": "Aperçu",
+        "previewTitle": "Afficher l'aperçu de l'élément",
+        "node": "Nœud",
+        "nodes": "Nœuds",
+        "timeSeries": "Séries temporelles",
+        "documentFlags": "Flags du document"
+    },
+    "row": {
+        "loadError": "Impossible de charger les données"
+    },
+    "cell": {
+        "error": "Erreur",
+        "goToNode": "Aller à {{description}} sur le nœud {{nodeTag}}"
+    },
+    "flags": {
+        "attachments": "Pièces jointes",
+        "revisions": "Révisions",
+        "counters": "Compteurs",
+        "timeSeries": "Séries temporelles",
+        "archived": "Archivé",
+        "shard": "Shard #"
+    },
+    "timeSeries": {
+        "iconTitle": "Séries temporelles",
+        "points": "Points",
+        "buckets": "Buckets",
+        "dateRange": "Plage de dates",
+        "notAvailable": "N/D",
+        "showValues": "Afficher les valeurs de la série temporelle",
+        "plotTitle": "Tracer le graphique de la série temporelle",
+        "plotTitle_noData": "Aucune donnée à tracer",
+        "plotTitle_groupedByTag": "Le graphique n'est disponible que si les données de la série temporelle ne sont pas regroupées par « tag »"
+    },
+    "preview": {
+        "dateLabel_utc": "UTC :",
+        "dateLabel_local": "Local :",
+        "relative": "Relatif :",
+        "copyToClipboard": "Copier dans le presse-papiers",
+        "copied": "Copié !",
+        "copiedMessage": "L'élément a été copié dans le presse-papiers",
+        "documentTitle": "Aperçu du document",
+        "documentIdTitle": "Document : {{id}}",
+        "documentIdTitle_sharded": "Document : {{id}} (shard #{{shardNumber}})"
+    }
+}

@@ -1,0 +1,16 @@
+{
+  "selectAll": "Selecionar tudo",
+  "atLeastOneColumn": "Selecione pelo menos uma coluna",
+  "customColumn": {
+    "parseError": "Erro ao analisar o binding:",
+    "bindingTitle": "Digite a expressão de binding. Ex.: this.ShipTo.City",
+    "bindingPlaceholder": "Binding",
+    "aliasPlaceholder": "Alias",
+    "unableToParse": "Não foi possível analisar a expressão de binding."
+  },
+  "addCustomColumn": "Adicionar uma coluna personalizada",
+  "resetTitle": "Redefinir as colunas visíveis e a ordem delas para o padrão",
+  "reset": "Redefinir para o padrão",
+  "close": "Fechar",
+  "apply": "Aplicar"
+}

@@ -1,0 +1,7 @@
+{
+    "deleteConfirm": "Vas a <span>eliminar</span> el siguiente analizador personalizado:",
+    "deleteConfirm_serverWide": "Vas a <span>eliminar</span> el siguiente analizador personalizado a nivel de servidor:",
+    "validation": {
+        "classNameMismatch": "El nombre de la clase debe coincidir con el nombre del analizador indicado arriba"
+    }
+}

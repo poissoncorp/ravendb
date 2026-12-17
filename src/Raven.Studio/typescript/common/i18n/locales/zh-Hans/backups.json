@@ -1,0 +1,39 @@
+{
+  "restoreDatabase": {
+    "title": "转到从备份创建新数据库",
+    "button": "从备份还原数据库"
+  },
+  "about": {
+    "backups": "<strong>备份</strong>会保存特定时间点的数据，可将数据库还原到该时间点。",
+    "viewEnablesCreating": "此视图可用于创建：",
+    "manualBackup": "<strong>手动备份</strong><br/>为此数据库创建一次性备份。",
+    "periodicBackups": "<strong>定期备份</strong><br/>定义一个持续任务，按设定的计划为此数据库自动创建定期备份。",
+    "docsLink": "帮助文档 - 备份"
+  },
+  "manualBackup": {
+    "heading": "手动备份",
+    "createTitle": "立即备份数据库",
+    "create": "创建备份",
+    "loadError": "无法加载数据：{{message}}",
+    "empty": "尚未创建手动备份",
+    "neverBackedUp": "从未备份",
+    "recentBackup": "最近的备份",
+    "type": "类型",
+    "backupType_Backup": "备份",
+    "backupType_Snapshot": "快照",
+    "destinations": "目标",
+    "destinationLocal": "本地",
+    "noDestinations": "未定义目标",
+    "encrypted": "备份已加密",
+    "notEncrypted": "备份未加密",
+    "nodeTitle": "创建此备份的集群节点"
+  },
+  "periodicBackup": {
+    "serverWideTasksTitle": "转到服务器级任务视图",
+    "serverWideTasksLink": "转到服务器级任务视图",
+    "heading_other": "定期备份（{{count}}）",
+    "createTitle": "创建持续的定期备份任务",
+    "create": "创建定期备份",
+    "empty": "尚未创建定期备份任务"
+  }
+}

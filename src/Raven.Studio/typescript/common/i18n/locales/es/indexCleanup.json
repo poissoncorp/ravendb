@@ -1,0 +1,74 @@
+{
+  "title": "Limpieza de índices",
+  "loadError": "No se pudieron cargar los datos de la limpieza de índices",
+  "about": {
+    "performance": "Mantener muchos índices puede reducir el rendimiento. Cada vez que se insertan, actualizan o eliminan datos, también hay que actualizar los índices correspondientes, lo que puede aumentar la latencia de escritura.",
+    "recommendations": "Para evitar estos problemas de rendimiento, RavenDB recomienda una serie de acciones para optimizar el número de índices. Ten en cuenta que, al fusionar o eliminar índices, debes actualizar la referencia al índice en tu aplicación.",
+    "docsLink": "Documentación - Limpieza de índices"
+  },
+  "featureAvailability": {
+    "indexCleanup": "Limpieza de índices"
+  },
+  "nav": {
+    "mergeIndexesAlt": "Fusionar índices",
+    "mergeIndexes": "Fusionar<br/>índices",
+    "removeSubindexesAlt": "Eliminar subíndices",
+    "removeSubindexes": "Eliminar<br/>subíndices",
+    "removeUnusedAlt": "Eliminar índices sin uso",
+    "removeUnused": "Eliminar<br/>índices sin uso",
+    "unmergeableAlt": "Índices no fusionables",
+    "unmergeable": "Índices no<br/>fusionables",
+    "mergeSuggestionsErrorsAlt": "Errores de las sugerencias de fusión",
+    "mergeSuggestionsErrors": "Errores de sugerencias<br/>de fusión"
+  },
+  "columns": {
+    "indexName": "Nombre del índice",
+    "lastQueryTime": "Hora de la última consulta",
+    "lastIndexingTime": "Hora de la última indexación"
+  },
+  "mergeIndexes": {
+    "title": "Fusionar índices",
+    "description": "Combinar varios índices con fines similares en un solo índice puede reducir el número de veces que hay que recorrer los datos.<br/>Una vez creada la definición del índice fusionado <strong>NUEVO</strong>, se pueden eliminar los índices originales.",
+    "empty": "No hay índices para fusionar",
+    "reviewButton": "Revisar la fusión sugerida"
+  },
+  "removeSubindexes": {
+    "title": "Eliminar subíndices",
+    "description": "Si otro índice cubre por completo un índice (es decir, todos sus campos están presentes en el índice mayor), mantenerlo no aporta ningún valor y solo añade una sobrecarga innecesaria. Puedes eliminar el índice subconjunto sin perder ninguna ventaja de optimización de consultas.",
+    "empty": "No hay índices subconjunto",
+    "deleteButton": "Eliminar subíndices seleccionados",
+    "subindex": "Subíndice",
+    "containingIndex": "Índice contenedor",
+    "lastQueryTime": "Hora de la última consulta (subíndice)",
+    "lastIndexingTime": "Hora de la última indexación (subíndice)"
+  },
+  "removeUnused": {
+    "title": "Eliminar índices sin uso",
+    "description": "Los índices sin uso siguen consumiendo recursos. A continuación se enumeran los índices que no se han consultado en más de una semana. Revisa la lista y plantéate eliminar los índices innecesarios.",
+    "empty": "No hay índices sin uso",
+    "deleteButton": "Eliminar índices seleccionados",
+    "unusedIndex": "Índice sin uso"
+  },
+  "unmergeable": {
+    "title": "Índices no fusionables",
+    "description": "Los siguientes índices no se pueden fusionar. Consulta el motivo concreto que se indica para cada índice.",
+    "empty": "No hay índices no fusionables",
+    "reason": "Motivo por el que no se puede fusionar"
+  },
+  "mergeSuggestionsErrors": {
+    "title": "Errores de las sugerencias de fusión",
+    "description": "Se encontraron los siguientes errores al intentar crear sugerencias de fusión de índices.",
+    "error": "Error",
+    "hideDetails": "Ocultar detalles",
+    "showDetails": "Mostrar detalles",
+    "copied": "Se copió el error al portapapeles"
+  },
+  "deleteConfirm": {
+    "title_one": "¿Eliminar el índice?",
+    "title_many": "¿Eliminar los índices?",
+    "title_other": "¿Eliminar los índices?",
+    "success_one": "Se eliminó {{count}} índice.",
+    "success_many": "Se eliminaron {{count}} índices.",
+    "success_other": "Se eliminaron {{count}} índices."
+  }
+}

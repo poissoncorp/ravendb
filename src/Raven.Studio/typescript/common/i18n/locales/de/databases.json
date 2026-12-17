@@ -1,0 +1,403 @@
+{
+    "page": {
+        "newDatabase": "Neue Datenbank",
+        "hideFilteringOptions": "Filteroptionen ausblenden",
+        "showFilteringOptions": "Filteroptionen anzeigen"
+    },
+    "filter": {
+        "byName": "Nach Name filtern",
+        "namePlaceholder": "z. B. database1",
+        "nameTitle": "Datenbanken filtern (Alt+/)",
+        "byState": "Nach Status filtern",
+        "all": "Alle",
+        "states": {
+            "online": "Online",
+            "offline": "Offline",
+            "errored": "Fehlerhaft",
+            "disabled": "Deaktiviert",
+            "local": "Lokal (Knoten {{nodeTag}})",
+            "remote": "Remote"
+        }
+    },
+    "noDatabases": {
+        "title": "Es wurden noch keine Datenbanken erstellt",
+        "actions": "<createButton>Neue Datenbank erstellen</createButton> <separator>oder</separator> <restoreButton>aus einem Backup wiederherstellen</restoreButton>"
+    },
+    "state": {
+        "loading": "Wird geladen...",
+        "partiallyOnline": "Online ({{online}}/{{total}})",
+        "error": "Fehler",
+        "offline": "Offline",
+        "disabled": "Deaktiviert",
+        "online": "Online"
+    },
+    "encryptedTitle": "Diese Datenbank ist verschlüsselt.",
+    "notEncryptedTitle": "Diese Datenbank ist nicht verschlüsselt.",
+    "changeLockModeConfirm": "Sperrmodus ändern?",
+    "actions": {
+        "enable": "Aktivieren",
+        "disable": "Deaktivieren",
+        "resumeIndexing": "Indizierung fortsetzen",
+        "pauseIndexing": "Indizierung bis zum Neustart pausieren",
+        "disableIndexing": "Indizierung deaktivieren",
+        "enableIndexing": "Indizierung aktivieren",
+        "restartDatabase": "Datenbank neu starten",
+        "compactDatabase": "Datenbank kompaktieren"
+    },
+    "accessLevel": {
+        "admin": "Administratorzugriff",
+        "readWrite": "Lese-/Schreibzugriff",
+        "read": "Lesezugriff"
+    },
+    "panel": {
+        "disabledTitle": "Die Datenbank ist deaktiviert.",
+        "manageGroupTitle": "Datenbankgruppe verwalten",
+        "manageGroup": "Gruppe verwalten",
+        "deleteTitle": "Datenbank entfernen",
+        "deleteLockedTitle": "Die Datenbank kann wegen des festgelegten Sperrmodus nicht gelöscht werden.",
+        "allowDeleteTitle": "Löschen der Datenbank erlauben",
+        "allowDelete": "Löschen der Datenbank erlauben",
+        "preventDeleteTitle": "Löschen der Datenbank verhindern. Es wird kein Fehler ausgelöst, wenn eine Anwendung versucht, die Datenbank zu löschen.",
+        "preventDelete": "Löschen der Datenbank verhindern",
+        "preventDeleteWithErrorTitle": "Löschen der Datenbank verhindern. Es wird ein Fehler ausgelöst, wenn eine Anwendung versucht, die Datenbank zu löschen.",
+        "preventDeleteWithError": "Löschen der Datenbank verhindern (Fehler)"
+    },
+    "topology": {
+        "orchestrators": "Orchestratoren",
+        "nodes": "Knoten",
+        "deletionInProgress": "Löschung läuft"
+    },
+    "selection": {
+        "selectAllTitle": "Alle oder keine auswählen",
+        "selectAll": "Alle auswählen",
+        "selectedCount_one": "<strong>{{count}}</strong> ausgewählt",
+        "selectedCount_other": "<strong>{{count}}</strong> ausgewählt",
+        "setStateTitle": "Status (aktiviert/deaktiviert) der ausgewählten Datenbanken festlegen",
+        "setState": "Status festlegen",
+        "setLockModeTitle": "Sperrmodus für das Löschen der ausgewählten Datenbanken festlegen",
+        "setLockMode": "Sperrmodus festlegen",
+        "allowDeleteTitle": "Löschen der ausgewählten Datenbanken erlauben",
+        "allowDelete": "Löschen der Datenbanken erlauben",
+        "preventDeleteTitle": "Löschen der ausgewählten Datenbanken verhindern. Es wird kein Fehler ausgelöst, wenn eine Anwendung versucht, sie zu löschen.",
+        "preventDelete": "Löschen der Datenbanken verhindern",
+        "preventDeleteWithErrorTitle": "Löschen der ausgewählten Datenbanken verhindern. Es wird ein Fehler ausgelöst, wenn eine Anwendung versucht, sie zu löschen.",
+        "preventDeleteWithError": "Löschen der Datenbanken verhindern (Fehler)"
+    },
+    "properties": {
+        "expandDetailsTitle": "Verteilungsdetails erweitern",
+        "collapseDetailsTitle": "Verteilungsdetails reduzieren",
+        "backupsTitle": "Klicken, um zur Ansicht „Backups“ zu wechseln",
+        "tasksErrorsTitle": "Task-Fehler. Klicken, um die Task-Fehler anzuzeigen.",
+        "tasksErrors_one": "{{count}} Task-Fehler",
+        "tasksErrors_other": "{{count}} Task-Fehler",
+        "indexingErrorsTitle": "Indizierungsfehler. Klicken, um die Indizierungsfehler anzuzeigen.",
+        "indexingErrors_one": "{{count}} Indizierungsfehler",
+        "indexingErrors_other": "{{count}} Indizierungsfehler",
+        "indexingPausedTitle": "Die Indizierung ist pausiert. Klicken, um die Indexliste anzuzeigen.",
+        "indexingPaused": "Indizierung pausiert",
+        "indexingDisabledTitle": "Die Indizierung ist deaktiviert.",
+        "indexingDisabled": "Indizierung deaktiviert",
+        "alertsTitle": "Klicken, um die Alerts in den Benachrichtigungen anzuzeigen",
+        "alerts": "Alerts",
+        "alertsCount_one": "{{count}} Alert",
+        "alertsCount_other": "{{count}} Alerts",
+        "performanceHintsTitle": "Klicken, um die Leistungshinweise in den Benachrichtigungen anzuzeigen",
+        "performanceHints": "Leistungshinweise",
+        "performanceHintsCount_one": "{{count}} Leistungshinweis",
+        "performanceHintsCount_other": "{{count}} Leistungshinweise",
+        "loadErrors": "Beim Laden der Datenbank sind Fehler aufgetreten."
+    },
+    "distribution": {
+        "node": "Knoten",
+        "documents": "Dokumente",
+        "taskErrors": "Task-Fehler",
+        "indexingErrors": "Indizierungsfehler",
+        "indexingStatus": "Indizierungsstatus",
+        "alerts": "Alerts",
+        "performanceHints": "Leistungshinweise",
+        "sizeOnDisk": "Größe auf dem Datenträger",
+        "uptime": "Uptime",
+        "indexingStatusValue_Disabled": "Deaktiviert",
+        "indexingStatusValue_Paused": "Pausiert",
+        "indexingStatusValue_Pending": "Ausstehend",
+        "indexingStatusValue_Running": "Läuft"
+    },
+    "loadError": {
+        "message": "Die Datenbank konnte nicht geladen werden: {{error}}",
+        "label": "Ladefehler"
+    },
+    "sizeOnDisk": {
+        "tooltip": "Daten: <strong>{{data}}</strong><br/>Temp: <strong>{{temp}}</strong><br/>Gesamt: <strong>{{total}}</strong>"
+    },
+    "notificationsPopover": {
+        "local": "Lokal",
+        "remote": "Remote",
+        "alertsCount_one": "<strong>{{count}}</strong> Alert",
+        "alertsCount_other": "<strong>{{count}}</strong> Alerts",
+        "seeAlerts_one": "Alert anzeigen",
+        "seeAlerts_other": "Alerts anzeigen",
+        "hintsCount_one": "<strong>{{count}}</strong> Hinweis",
+        "hintsCount_other": "<strong>{{count}}</strong> Hinweise",
+        "seeHints_one": "Hinweis anzeigen",
+        "seeHints_other": "Hinweise anzeigen",
+        "openNode": "Knoten öffnen"
+    },
+    "createDatabase": {
+        "steps": {
+            "databaseName": "Datenbankname",
+            "encryption": "Verschlüsselung",
+            "replicationAndSharding": "Replikation und Sharding",
+            "manualNodeSelection": "Manuelle Knotenauswahl",
+            "shardingPrefixes": "Sharding-Präfixe",
+            "dataDirectory": "Datenverzeichnis"
+        },
+        "title": "Neue Datenbank erstellen",
+        "databaseNamePlaceholder": "Datenbankname",
+        "encryptAtRest": "Ruhende Daten verschlüsseln",
+        "encryptionInfo": "Die Daten werden auf der Ebene der Speicher-Engine mit dem authentifizierten Verschlüsselungsalgorithmus <code>XChaCha20-Poly1305</code> verschlüsselt.",
+        "encryptionUnavailable": "Die aktuelle Lizenz enthält keine <strong><icon/> Speicherverschlüsselung</strong>.",
+        "authenticationOff": {
+            "title": "Die Authentifizierung ist ausgeschaltet",
+            "encryptionRequirement": "Die <strong>Verschlüsselung ruhender Daten</strong> ist nur möglich, wenn die Authentifizierung aktiviert und ein Serverzertifikat definiert ist.",
+            "moreInfo": "Weitere Informationen finden Sie auf der <a>Zertifikatsseite.</a>"
+        },
+        "encryptionKeyNotSaved": "Bestätigen Sie, dass Sie den Verschlüsselungsschlüssel gespeichert haben",
+        "encryptionKeyText": "Verschlüsselungsschlüssel für die Datenbank „{{databaseName}}“: {{encryptionKey}}\r\n\r\nDieser Schlüssel dient zum Verschlüsseln der RavenDB-Datenbank und wird für die Wiederherstellung der Datenbank benötigt.\r\nBewahren Sie ihn an einem privaten, sicheren Ort auf, da er später nicht mehr verfügbar ist!",
+        "restoreFromBackup": "Aus Backup wiederherstellen",
+        "back": "Zurück",
+        "next": "Weiter",
+        "finish": "Fertigstellen",
+        "quickCreateDisabledReason": "In Schritt <strong>{{step}}</strong> müssen Sie <strong>„Ich habe den Verschlüsselungsschlüssel gespeichert“</strong> aktivieren",
+        "quickCreate": {
+            "title": "Schnell erstellen (Strg + Eingabe)",
+            "button": "Schnell erstellen",
+            "encryption": "Verschlüsselung",
+            "replication": "Replikation",
+            "sharding": "Sharding",
+            "manualNodeSelection": "Manuelle Knotenauswahl",
+            "on": "EIN",
+            "off": "AUS",
+            "path_default": "<strong>Standardpfad</strong>",
+            "path_custom": "<strong>Benutzerdefinierter</strong> Pfad"
+        },
+        "replicationAndSharding": {
+            "imageAlt": "Sharding",
+            "intro": "Die Replikation einer Datenbank bietet Vorteile wie bessere Datenverfügbarkeit, höhere Skalierbarkeit und verbesserte Möglichkeiten zur Notfallwiederherstellung.",
+            "shardingInfo": "<strong><shardingIcon/> Sharding</strong> ist eine Technik zur Partitionierung von Datenbanken, bei der große Datenbanken in kleinere, besser handhabbare Teile aufgeteilt werden, sogenannte <strong> <shardIcon/>Shards</strong>.",
+            "shardingBenefits": "Jeder Shard enthält einen Teil der Daten und kann auf einem eigenen Server gespeichert werden. Das ermöglicht <strong>horizontale Skalierbarkeit und bessere Leistung</strong>.",
+            "learnMore": "Weitere Informationen",
+            "whatIsSharding": "Was ist Sharding?",
+            "addMoreNodes": "Fügen Sie in der Ansicht <a>Cluster verwalten</a> weitere <strong><icon/> Instanzknoten</strong> hinzu",
+            "availableNodes": "Verfügbare Knoten:",
+            "replicationFactorLicenseLimit": "Mit Ihrer Lizenz ist für eine Datenbank mit Sharding kein Replikationsfaktor über <strong>{{limit}}</strong> möglich.",
+            "enableSharding": "<strong><icon/> Sharding</strong> aktivieren",
+            "singleNodeOnly": "Es ist nur 1 Knoten verfügbar. Fügen Sie in der Ansicht <a>Cluster verwalten</a> weitere Knoten hinzu, um die Replikation zu aktivieren.",
+            "replicationFactor": "Replikationsfaktor",
+            "numberOfShards": "Anzahl der Shards",
+            "prefixesForShards": "<strong>Präfixe</strong> für Shards hinzufügen<br/><small>Steuern Sie die Verteilung der Dokumente, indem Sie<br/>ein Präfix für Dokument-IDs definieren</small>",
+            "shardsSummary_one": "Die Daten werden auf <strong>{{count}}<icon/> Shard</strong> aufgeteilt.",
+            "shardsSummary_other": "Die Daten werden auf <strong>{{count}}<icon/> Shards</strong> aufgeteilt.",
+            "eachShardReplicationSummary_one": "Jeder Shard wird auf <strong>{{count}} <icon/> Knoten</strong> repliziert.",
+            "eachShardReplicationSummary_other": "Jeder Shard wird auf <strong>{{count}} <icon/> Knoten</strong> repliziert.",
+            "dataReplicationSummary_one": "Die Daten werden auf <strong>{{count}} <icon/> Knoten</strong> repliziert.",
+            "dataReplicationSummary_other": "Die Daten werden auf <strong>{{count}} <icon/> Knoten</strong> repliziert.",
+            "noReplicationSummary": "Die Daten werden nicht repliziert.",
+            "dynamicDistributionLicense": "Die aktuelle Lizenz enthält nicht die <strong>Funktion für dynamische Datenbankverteilung</strong>.",
+            "dynamicDistribution": "Dynamische Datenbankverteilung erlauben<br/><small>Replikationsfaktor bei Knotenausfall beibehalten</small>",
+            "bootstrapCluster": "Bitte <a>bootstrappen Sie zuerst einen Cluster</a>.",
+            "manualReplicationRequiredForEncryption": "Sie müssen die Knoten manuell auswählen, da die Verschlüsselung aktiviert ist und der Cluster mehr als 1 Knoten hat.",
+            "manualReplication": "Replikationsknoten manuell festlegen<br/><small>Knoten im nächsten Schritt aus der Liste auswählen</small>"
+        },
+        "manualNodeSelection": {
+            "title": "Manuelle Knotenauswahl",
+            "replica": "Replikat <strong>{{number}}</strong>",
+            "nodesTitle_orchestrator": "Orchestrator-Knoten",
+            "nodesTitle_available": "Verfügbare Knoten",
+            "minimum": "mindestens 1",
+            "selectAllTitle": "Alle oder keine auswählen",
+            "nodeTitle": "Knoten {{nodeTag}}",
+            "none": "Keine"
+        },
+        "shardingPrefixes": {
+            "title": "Sharding-Präfixe",
+            "prefixPlaceholder": "Präfix",
+            "addPrefix": "Präfix hinzufügen"
+        },
+        "dataDirectory": {
+            "useServerDirectory": "Serververzeichnis verwenden",
+            "selectorTitle": "Datenbankverzeichnis auswählen",
+            "placeholder": "Datenbankverzeichnis eingeben",
+            "nodeTag": "Knoten-Tag",
+            "path": "Pfad",
+            "freeSpace": "Freier Speicherplatz",
+            "totalSpace": "Gesamter Speicherplatz",
+            "pathUnreachable": "Der Pfad ist nicht erreichbar."
+        },
+        "validation": {
+            "atLeastOneReplica": "Jeder Shard benötigt mindestens ein Replikat.",
+            "invalidShardTopology": "Ungültige Shard-Topologie: Die Replikate müssen auf verschiedenen Knoten liegen.",
+            "prefixInvalidEnding": "Das Präfix muss mit „/“ oder „-“ enden.",
+            "prefixNotUnique": "Das Präfix muss eindeutig sein (ohne Beachtung der Groß- und Kleinschreibung).",
+            "selectAtLeastOneShard": "Wählen Sie mindestens einen Shard aus.",
+            "pathForbiddenCharacters": "Der Pfad darf keines der folgenden Zeichen enthalten: * ? \" < > |",
+            "nameForbidden": "Dieser Name darf nicht verwendet werden.",
+            "pathIllegalPrefix": "Der Pfad ist ungültig. Pfade in RavenDB dürfen nicht mit „appdrive:“, „~“ oder „$home“ beginnen.",
+            "encryptionKeyNotSaved": "Der Verschlüsselungsschlüssel muss gespeichert werden.",
+            "databaseExists": "Die Datenbank existiert bereits."
+        }
+    },
+    "createFromBackup": {
+        "steps": {
+            "databaseType": "Datenbanktyp",
+            "backupSource": "Backup-Quelle"
+        },
+        "createNewDatabase": "Neue Datenbank erstellen",
+        "basicInfo": {
+            "title": "Aus Backup wiederherstellen",
+            "regularDatabase": "Reguläre Datenbank",
+            "shardedDatabase": "Datenbank mit Sharding"
+        },
+        "source": {
+            "imageAlt": "Backup-Quelle",
+            "title": "Backup-Quelle",
+            "localServerDirectory": "Lokales Serververzeichnis",
+            "remoteFolderName": "Name des Remote-Ordners <small>(optional)</small>",
+            "remoteFolderNamePlaceholder": "Namen des Remote-Ordners eingeben",
+            "local": {
+                "directoryPath": "Verzeichnispfad",
+                "directorySelectorTitle": "Pfad des Backup-Verzeichnisses auswählen",
+                "directoryPlaceholder": "Pfad des Backup-Verzeichnisses eingeben"
+            },
+            "ravenCloud": {
+                "linkLabel": "Backup-Link",
+                "linkHelpLogin": "Melden Sie sich bei Ihrem <code>RavenDB-Cloud-Konto</code> an",
+                "linkHelpBackups": "Öffnen Sie die Ansicht <code>Backups</code>",
+                "linkHelpSelect": "Wählen Sie die gewünschte Instanz und eine Backup-Datei aus",
+                "linkHelpGenerate": "Klicken Sie auf <code>Generate Backup Link</code>",
+                "linkPlaceholder": "In RavenDB Cloud erzeugten Backup-Link eingeben",
+                "linkExpiresIn": "Der Link läuft ab in",
+                "linkExpired": "Der Link ist abgelaufen"
+            },
+            "amazonS3": {
+                "useCustomHost": "Benutzerdefinierten S3-Host verwenden",
+                "forcePathStyle": "Pfadstil erzwingen",
+                "forcePathStyleInfo": "Gibt an, ob für S3-Objekte URLs im Pfadstil erzwungen werden (z. B. <code>https://{Server-URL}/{Bucket-Name}</code> statt <code>https://{Bucket-Name}.{Server-URL}</code>)",
+                "customServerUrl": "Benutzerdefinierte Server-URL",
+                "customServerUrlPlaceholder": "Benutzerdefinierte Server-URL eingeben",
+                "accessKey": "Zugriffsschlüssel",
+                "accessKeyPlaceholder": "Zugriffsschlüssel eingeben",
+                "secretKey": "Geheimer Schlüssel",
+                "secretKeyPlaceholder": "Geheimen Schlüssel eingeben",
+                "sessionToken": "Sitzungstoken<br/><small>(optional)</small>",
+                "sessionTokenPlaceholder": "Sitzungstoken eingeben",
+                "awsRegion": "AWS-Region",
+                "awsRegion_optional": "AWS-Region<br/><small>(optional)</small>",
+                "awsRegionPlaceholder": "AWS-Region eingeben",
+                "awsRegionSelectPlaceholder": "AWS-Region auswählen (oder neue eingeben)",
+                "bucketName": "Bucket-Name",
+                "bucketNamePlaceholder": "Bucket-Namen eingeben",
+                "remoteFolderName": "Name des Remote-Ordners<br/><small>(optional)</small>"
+            },
+            "azure": {
+                "accountName": "Kontoname",
+                "accountNamePlaceholder": "Namen des Azure-Speicherkontos eingeben",
+                "sasToken": "SAS-Token",
+                "sasTokenPlaceholder": "SAS-Token des Azure-Speichers eingeben",
+                "accountKey": "Kontoschlüssel",
+                "accountKeyPlaceholder": "Kontoschlüssel des Azure-Speicherkontos eingeben",
+                "container": "Container",
+                "containerPlaceholder": "Namen des Azure-Speichercontainers eingeben"
+            },
+            "googleCloud": {
+                "bucketName": "Bucket-Name",
+                "bucketNamePlaceholder": "Namen des Google-Cloud-Storage-Buckets eingeben",
+                "credentials": "Google-Zugangsdaten",
+                "credentialsPlaceholder": "z. B.\n{{example}}",
+                "remoteFolderNamePlaceholder": "Namen des Remote-Ordners eingeben"
+            },
+            "restorePoint": {
+                "label": "Wiederherstellungspunkt",
+                "addShardRestorePoint": "Wiederherstellungspunkt für Shard hinzufügen",
+                "placeholderLoading": "Wiederherstellungspunkt auswählen ",
+                "placeholder_one": "Wiederherstellungspunkt auswählen ({{count}} Option)",
+                "placeholder_other": "Wiederherstellungspunkt auswählen ({{count}} Optionen)",
+                "backupTypeHeader": "BACKUP-TYP",
+                "encryptedHeader": "VERSCHLÜSSELT",
+                "nodeTagHeader": "KNOTEN-TAG",
+                "filesToRestoreHeader": "ZU WIEDERHERSTELLENDE DATEIEN",
+                "unknownDatabase": "Unbekannte Datenbank",
+                "backupType_full": "Vollständig",
+                "backupType_incremental": "Inkrementell",
+                "backupType_snapshot": "Snapshot",
+                "backupType_incrementalSnapshot": "Inkrementeller Snapshot",
+                "optionLabel_full": "{{dateTime}}, vollständiges Backup",
+                "optionLabel_incremental": "{{dateTime}}, inkrementelles Backup",
+                "optionLabel_snapshot": "{{dateTime}}, Snapshot-Backup",
+                "optionLabel_incrementalSnapshot": "{{dateTime}}, inkrementelles Snapshot-Backup",
+                "oneNodeMustBeLocal": "Mindestens ein ausgewählter Knoten muss lokal sein."
+            },
+            "encryptionKey": "Backup-Verschlüsselungsschlüssel <small>(Base64-Kodierung)</small>",
+            "encryptionKeyPlaceholder": "Backup-Verschlüsselungsschlüssel eingeben",
+            "disableOngoingTasks": "Laufende Tasks nach der Wiederherstellung deaktivieren",
+            "skipIndexes": "Indizes überspringen",
+            "setMaxReadOpsPerSecond": "Maximale Leseoperationen pro Sekunde festlegen",
+            "maxReadOpsPerSecondInfo": "Mit dieser Einstellung wird die Auswirkung von Wiederherstellungsvorgängen auf die Leistung der Datenbank begrenzt.",
+            "maxReadOpsPerSecondPlaceholder": "Maximale Leseoperationen pro Sekunde eingeben",
+            "encryptedSnapshotInfo": "Um einen verschlüsselten Snapshot wiederherzustellen, müssen Sie nur den Schlüssel im Feld „Backup-Verschlüsselungsschlüssel“ oben eingeben.",
+            "snapshotNotEncrypted": "Der Snapshot ist nicht verschlüsselt."
+        }
+    },
+    "compactDialog": {
+        "title": "Datenbank <strong>{{name}}</strong> kompaktieren",
+        "close": "Schließen",
+        "shard": "Shard",
+        "selectShard": "- Shard auswählen -",
+        "compactDocuments": "Dokumente kompaktieren",
+        "compactAllIndexesTitle": "Deaktivieren, um bestimmte Indizes auszuwählen",
+        "compactAllIndexes": "Alle Indizes kompaktieren",
+        "skipOptimizeIndexesTitle": "Aktivieren, um die Optimierung von Lucene-Indizes zu überspringen",
+        "skipOptimizeIndexes": "Optimierung der Indizes überspringen",
+        "noIndexes": "Keine Indizes verfügbar",
+        "selectIndexes": "Indizes auswählen:",
+        "selectedIndexes_one": "({{formattedCount}} ausgewählt)",
+        "selectedIndexes_other": "({{formattedCount}} ausgewählt)",
+        "filterPlaceholder": "Indizes filtern",
+        "selectAll": "Alle auswählen",
+        "offlineWarning": "Während der <strong class=\"text-warning\">Kompaktierung</strong> ist die Datenbank offline.",
+        "offlineOnNodeWarning": "Während der Kompaktierung ist die Datenbank auf diesem Knoten offline: {{nodeTag}}",
+        "compressionWarning": "Vorhandene Dokumente werden nur <strong class=\"text-warning\">komprimiert</strong>, wenn für die zugehörige Collection die „Dokumentkomprimierung“ festgelegt ist.",
+        "compact": "Kompaktieren"
+    },
+    "toggleDatabaseConfirm": {
+        "title": "Statusänderung der Datenbank bestätigen",
+        "disablingSingle": "Folgende Datenbank wird deaktiviert:",
+        "enablingSingle": "Folgende Datenbank wird aktiviert:",
+        "disablingMany_one": "<strong>{{count}}</strong> Datenbank wird deaktiviert",
+        "disablingMany_other": "<strong>{{count}}</strong> Datenbanken werden deaktiviert",
+        "enablingMany_one": "<strong>{{count}}</strong> Datenbank wird aktiviert",
+        "enablingMany_other": "<strong>{{count}}</strong> Datenbanken werden aktiviert"
+    },
+    "toggleIndexingConfirm": {
+        "title": "Statusänderung der Indizierung bestätigen",
+        "intro_disable": "Alle Indizes dieser Datenbank werden deaktiviert.",
+        "intro_enable": "Alle Indizes dieser Datenbank werden aktiviert.",
+        "reloadWarning": "Nach einem Klick auf <strong class=\"text-warning\">Deaktivieren</strong> muss die Datenbank neu geladen werden, damit diese Indizierungskonfiguration wirksam wird.<br/>Ohne Neuladen wird die Änderung NICHT angewendet (auch wenn sie in den Database Record geschrieben wurde).",
+        "reloadWaysHeading": "Es gibt zwei Möglichkeiten, die Datenbank neu zu laden:",
+        "reloadByToggling": "Deaktivieren und anschließend aktivieren Sie die Datenbank in der Datenbankansicht des Studios.<br/>Dadurch wird die Datenbank sofort auf allen Cluster-Knoten neu geladen.",
+        "reloadByRestarting": "Starten Sie RavenDB auf allen Knoten neu.<br/>Die Konfiguration der Datenbankeinstellungen wird für jeden neu gestarteten Knoten wirksam."
+    },
+    "restartConfirm": {
+        "title": "<db><icon/>{{dbName}}</db> neu starten?",
+        "title_onNode": "<db><icon/>{{dbName}}</db> auf Knoten <node><nodeIcon/> <strong>{{nodeTag}}</strong></node> neu starten?",
+        "selectContext": "Kontext für den Neustart auswählen:",
+        "restart": "Neu starten"
+    },
+    "globalIndexingConfirm": {
+        "pauseTitle": "Indizierung bis zum Neustart pausieren?",
+        "pauseDescription": "Soll die Indizierung bis zum Neustart des Servers pausiert werden? Das betrifft sowohl vorhandene Indizes als auch alle neuen Indizes, die in dieser Datenbank in dieser Zeit erstellt werden.",
+        "resumeTitle": "Indizierung fortsetzen?",
+        "selectContext": "Kontext auswählen",
+        "pause": "Pausieren",
+        "resume": "Fortsetzen"
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "heading_new": "新增自訂分析器",
+    "heading_edit": "編輯自訂分析器",
+    "cancelTitle": "返回自訂分析器檢視",
+    "loadFromFileTitle": "從檔案上傳自訂分析器",
+    "nameLabel": "分析器名稱",
+    "namePlaceholder": "輸入分析器名稱",
+    "codeLabel": "程式碼："
+}

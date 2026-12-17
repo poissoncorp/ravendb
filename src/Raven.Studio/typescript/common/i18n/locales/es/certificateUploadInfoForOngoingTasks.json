@@ -1,0 +1,15 @@
+{
+    "instructions": "Haz lo siguiente para que el servidor de destino confíe en los datos que reciba de este servidor de origen, donde está definida la tarea:",
+    "download": {
+        "start": "Descarga el certificado del servidor de",
+        "source": "origen",
+        "beforeLink": "(en la vista",
+        "certificatesView": "Certificados",
+        "end": ")."
+    },
+    "upload": {
+        "start": "Ve a la vista Certificados del servidor de",
+        "destination": "destino",
+        "end": "y carga ese certificado."
+    }
+}

@@ -1,0 +1,314 @@
+{
+  "notAvailable": "不适用",
+  "yes": "是",
+  "no": "否",
+  "collapse": "折叠",
+  "expand": "展开",
+  "error": "错误",
+  "reset": "重置",
+  "loading": "正在加载...",
+  "copyToClipboard": "复制到剪贴板",
+  "serverWideTasks": "服务器级任务",
+  "taskType": {
+    "internalReplication": "内部复制",
+    "externalReplication": "外部复制",
+    "replicationHub": "Replication Hub",
+    "replicationSink": "Replication Sink",
+    "periodicBackup": "定期备份",
+    "subscription": "订阅",
+    "cdcSink": "CDC Sink",
+    "amazonSqsEtl": "Amazon SQS ETL",
+    "azureQueueStorageEtl": "Azure Queue Storage ETL",
+    "azureServiceBusSink": "Azure Service Bus Sink",
+    "embeddingsGeneration": "嵌入生成",
+    "genAi": "GenAI",
+    "kafkaSink": "Kafka Sink",
+    "rabbitMqSink": "RabbitMQ Sink"
+  },
+  "header": {
+    "addTask_ai": "添加 AI 任务",
+    "addTask_database": "添加数据库任务",
+    "serverWideTasksTitle": "转到服务器级任务视图"
+  },
+  "about": {
+    "intro": "<strong>持续任务是分配给数据库的工作任务</strong>。<br/> 例如：定期备份数据库、复制到另一个 RavenDB 实例，或将数据传输到 Kafka、RabbitMQ、Azure Queue Storage 等外部框架。",
+    "thisView": "<strong>此视图列出为数据库定义的所有持续任务。</strong><br/> 点击“添加数据库任务”按钮可查看所有可用任务，并从列表中选择。",
+    "background": "每个持续任务都在<strong>后台运行</strong>，<br/> 由数据库组节点中指定的节点处理：",
+    "responsibleNode": "可以为每个任务指定负责的节点，以及在该节点停机时集群是否可以分配其他节点。",
+    "clusterDecides": "如果未指定，将由集群决定由哪个节点处理任务。",
+    "docsLink": "帮助文档 - 持续任务"
+  },
+  "filter": {
+    "nameLabel": "按名称筛选",
+    "namePlaceholder": "例如 嵌入生成",
+    "nameTitle": "筛选持续任务",
+    "typeLabel": "按类型筛选",
+    "all": "全部"
+  },
+  "filterType": {
+    "ai": "AI",
+    "replication": "复制",
+    "etl": "ETL",
+    "sink": "Sink",
+    "backup": "备份",
+    "subscription": "订阅"
+  },
+  "selectActions": {
+    "selectAllTitle": "全选或全不选",
+    "selectAll": "全选",
+    "selected_other": "已选择 <strong>{{count}}</strong> 项",
+    "setStateTitle": "设置所选持续任务的状态（启用/禁用）",
+    "setState": "设置状态",
+    "enable": "启用",
+    "disable": "禁用"
+  },
+  "subscriptionsLimit": {
+    "cluster_limitReached": "集群已达到许可证允许的每个集群<strong>订阅数量上限</strong><strong>（{{used}}/{{limit}}）</strong><br/>要添加更多，请<strong><a>升级许可证</a></strong>",
+    "cluster_closeToLimit": "集群即将达到许可证允许的每个集群<strong>订阅数量上限</strong><strong>（{{used}}/{{limit}}）</strong><br/>要添加更多，请<strong><a>升级许可证</a></strong>",
+    "database_limitReached": "数据库已达到许可证允许的每个数据库<strong>订阅数量上限</strong><strong>（{{used}}/{{limit}}）</strong><br/>要添加更多，请<strong><a>升级许可证</a></strong>",
+    "database_closeToLimit": "数据库即将达到许可证允许的每个数据库<strong>订阅数量上限</strong><strong>（{{used}}/{{limit}}）</strong><br/>要添加更多，请<strong><a>升级许可证</a></strong>"
+  },
+  "empty": "此数据库组尚未创建任务。",
+  "connectionDetailsLoadError": "无法获取客户端连接详细信息",
+  "sections": {
+    "ai": "AI",
+    "replication": "复制",
+    "backups": "备份",
+    "subscriptions": "订阅",
+    "etl": "ETL（RavenDB ⇛ 目标）",
+    "sink": "SINK（源 ⇛ RavenDB）"
+  },
+  "addTask": {
+    "title_ai": "添加 AI 任务",
+    "title_database": "添加数据库任务",
+    "clusterWideHint": "需要集群范围的任务？请查看：",
+    "searchLabel": "按名称搜索",
+    "searchPlaceholder": "例如 外部复制",
+    "searchTitle": "筛选任务",
+    "categoryFilterLabel": "按类别筛选",
+    "about": {
+      "intro": "选择要定义并添加到数据库的持续任务。<br/>可以按类别筛选任务类型，也可以按名称搜索。",
+      "categoriesIntro": "可用类别包括：",
+      "categories": {
+        "ai": "AI",
+        "replication": "复制",
+        "backups": "备份",
+        "subscriptions": "订阅",
+        "etl": "ETL（RavenDB 到外部目标）",
+        "sink": "Sink（外部源到 RavenDB）"
+      }
+    }
+  },
+  "taskDetails": {
+    "toggleTitle": "点击查看详细信息",
+    "type": "类型",
+    "identifier": "标识符",
+    "identifierCopied": "标识符已复制到剪贴板",
+    "nextBatchStartingPoint": "下一批的起点",
+    "changeVectorCopied": "Change Vector 已复制到剪贴板",
+    "replicationDelayTime": "复制延迟时间",
+    "nodeUrl": "节点 URL",
+    "bootstrapServers": "Bootstrap Servers",
+    "destination": "目标",
+    "destinationTitle": "目标 <database>@<server>",
+    "destinationDescription": "目标说明",
+    "destinationDatabase": "目标数据库",
+    "actualDestinationUrl": "实际目标 URL",
+    "topologyDiscoveryUrls": "拓扑发现 URL",
+    "healthStatus": "健康状态",
+    "healthPopover": {
+      "healthy": "此任务运行状况良好，没有错误或错误率较低。",
+      "impaired": "此任务的错误率有所上升，需要关注。",
+      "failed": "此任务的错误率很高，需要关注。"
+    },
+    "errors": "错误",
+    "errorsPerNode": "各节点的错误"
+  },
+  "replicationSink": {
+    "hubName": "Hub 名称",
+    "mode": "模式",
+    "hubDatabase": "Hub 数据库",
+    "actualHubUrl": "实际 Hub URL",
+    "topologyDiscoveryUrl": "拓扑发现 URL",
+    "hubCursor": "Hub 游标",
+    "sinkCursor": "Sink 游标"
+  },
+  "replicationHub": {
+    "delayTime": "复制延迟时间",
+    "mode": "复制模式",
+    "hasFiltering": "有筛选",
+    "hasFilteringYes": "是",
+    "hasFilteringNo": "否",
+    "noMatchingSinks": "没有符合所选筛选条件的 Sink",
+    "noSinks": "没有已连接的 Sink"
+  },
+  "sinksHeader": {
+    "title": "Replication Sink",
+    "filterTitle": "筛选 Sink",
+    "toggleAllTitle_collapse": "折叠所有 Sink",
+    "toggleAllTitle_expand": "展开所有 Sink",
+    "resultsCount_other": "<strong>{{visible}}</strong> / {{total}} 个 Sink",
+    "resultsStatus_other": "显示 {{visible}} / {{total}} 个 Sink",
+    "sortedByTitle": "按 {{field}} 排序，{{direction}}",
+    "sortByLabel": "排序方式：",
+    "sortMenuTitle": "排序",
+    "sortFieldAriaLabel": "排序依据",
+    "sortDirectionAriaLabel": "排序方向",
+    "ascending": "升序",
+    "descending": "降序",
+    "problemsFirst": "有问题的优先",
+    "healthyFirst": "正常的优先"
+  },
+  "sinkFilters": {
+    "databaseName": "Sink 数据库名称",
+    "databaseNamePlaceholder": "例如 Orders",
+    "url": "实际 Sink URL",
+    "urlPlaceholder": "例如 sink.example.com",
+    "state": "复制状态",
+    "status": "复制状态信息",
+    "hasErrors": "有错误",
+    "node": "处理 Sink 的节点",
+    "nodeOption": "节点 {{nodeTag}}"
+  },
+  "sinkReplicationState": {
+    "upToDate": "已是最新",
+    "running": "运行中",
+    "disabled": "已禁用",
+    "unknown": "未知"
+  },
+  "sinkConnectionStatus": {
+    "none": "无",
+    "active": "活动",
+    "notActive": "未活动",
+    "reconnect": "重新连接",
+    "notOnThisNode": "不在此节点上"
+  },
+  "connectedSink": {
+    "nameTitle": "Sink 数据库：{{database}}",
+    "toggleDetailsTitle_collapse": "折叠 {{database}} 的分布详情",
+    "toggleDetailsTitle_expand": "展开 {{database}} 的分布详情",
+    "actualSinkUrl": "实际 Sink URL",
+    "replicationStatus": "复制状态信息",
+    "errorDetailsTitle": "显示错误详细信息"
+  },
+  "periodicBackup": {
+    "backupType": {
+      "incremental": "增量",
+      "snapshot": "快照",
+      "full": "完整备份"
+    },
+    "noBackupDestinations": "没有备份目标",
+    "backupInProgressOnNode": "节点 {{nodeTag}} 上正在备份",
+    "noDestinationsDefined": "尚未定义目标",
+    "neverBackedUp": "从未备份",
+    "nextBackup": "{{duration}}后（{{backupType}}）",
+    "nextBackup_delayed": "{{duration}}后（{{backupType}}），备份延迟自：{{date}}",
+    "noBackupsRemoved": "不会删除任何备份",
+    "destinations": "目标",
+    "lastExecutedOnNode": "上次执行的节点",
+    "lastBackup_full": "上次完整备份",
+    "lastBackup_snapshot": "上次快照",
+    "lastIncrementalBackup": "上次增量备份",
+    "nextEstimatedBackup": "预计下次备份",
+    "backupNowTitle": "点击立即触发备份任务",
+    "showBackupProgress": "显示备份进度",
+    "backupNow": "立即备份",
+    "backupStarted": "备份开始时间",
+    "backupStartedValue": "{{duration}}（{{backupType}}）",
+    "retentionPolicy": "保留策略",
+    "encrypted": "备份已加密",
+    "notEncrypted": "备份未加密",
+    "serverWideStatusInfo": "可在“服务器级任务”页面管理状态",
+    "backupNowDialog": {
+      "title": "立即备份",
+      "selectType": "请选择备份类型",
+      "incremental": "增量备份"
+    }
+  },
+  "subscription": {
+    "shard": "分片",
+    "changeVector": "Change Vector",
+    "changeVectorNotAvailable": "暂不可用",
+    "lastBatchAckTime": "上次批次确认时间",
+    "lastClientConnectionTime": "上次客户端连接时间",
+    "changeVectorForNextBatch": "下一批的 Change Vector",
+    "connectedClients": "已连接的客户端",
+    "subscriptionMode": "订阅模式",
+    "noClientsConnected": "没有已连接的客户端",
+    "connectionStrategy": "连接策略",
+    "clientUri": "客户端 URI",
+    "disconnectTitle": "断开客户端与此订阅的连接（取消客户端订阅）",
+    "disconnect": "断开连接"
+  },
+  "cdcSink": {
+    "factoryName": "工厂名称",
+    "skipInitialLoad": "跳过初始加载",
+    "lastCheckpoint": "上次检查点",
+    "tables": "表",
+    "tablesEnabled": "已启用 {{enabled}} / {{total}}",
+    "lastBatchTime": "上次批次时间",
+    "timeSinceLastBatch": "距上次批次的时间",
+    "lastActivityTime": "上次活动时间",
+    "timeSinceLastActivity": "距上次活动的时间"
+  },
+  "distribution": {
+    "node": "节点",
+    "status": "状态",
+    "lastDbEtag": "数据库最新 Etag",
+    "lastSentEtag": "最新已发送 Etag",
+    "connectionStatus": "连接状态",
+    "errors": "错误",
+    "healthStatus": "健康状态",
+    "transactionalIds": "事务 ID",
+    "state": "状态",
+    "nextBatchRetryTime": "下次批次重试时间：<b>{{time}}</b>",
+    "retryNow": "立即重试",
+    "viewError": "查看错误",
+    "noStoredErrors": "当前没有存储的错误。健康状态反映最近的错误活动，随着新批次成功完成会自动恢复。"
+  },
+  "progressCircle": {
+    "upToDate": "已是最新",
+    "running": "运行中",
+    "disabled": "已禁用",
+    "ok": "正常"
+  },
+  "progressSheet": {
+    "heading": "{{title}}详情",
+    "unableToLoadStatus": "无法加载任务状态",
+    "noProgressData": "没有可用的进度数据。",
+    "replicationOverview": "复制过程概览",
+    "debugInfo": "调试信息",
+    "scriptPreview": "脚本预览",
+    "taskType": "任务类型",
+    "taskName": "任务名称",
+    "transformationName": "转换名称",
+    "collections": "集合",
+    "allCollections": "所有集合",
+    "transformScript": "转换脚本",
+    "noTransformScript": "尚未定义转换脚本。将原样发送文档，不做任何修改。"
+  },
+  "changeVectorDetails": {
+    "itemCopied": "项已复制到剪贴板",
+    "sourceDatabaseCv": "源数据库 CV",
+    "lastAcceptedCv": "上次接受的 CV（来自目标）"
+  },
+  "replicationCursor": {
+    "copied": "{{label}}已复制到剪贴板",
+    "copyAriaLabel": "将{{label}}复制到剪贴板",
+    "moreEntries_other": "...（另有 {{count}} 项）"
+  },
+  "errorModal": {
+    "copied": "错误信息已复制到剪贴板"
+  },
+  "transactionalId": "事务 ID",
+  "transactionalIdCopied": "事务 ID 已复制到剪贴板。",
+  "progressItem": {
+    "documents": "文档",
+    "tombstones": "墓碑",
+    "revisions": "修订",
+    "attachments": "附件",
+    "counters": "计数器",
+    "timeSeries": "时间序列",
+    "timeSeriesDeletedRanges": "时间序列已删除范围"
+  }
+}

@@ -267,7 +267,7 @@ import widgetsModels from "./locales/en/widgetsModels";
 import wizardCommands from "./locales/en/wizardCommands";
 import wizardModels from "./locales/en/wizardModels";
 
-export const supportedLanguages = ["en", "pl"] as const;
+export const supportedLanguages = ["en", "pl", "es", "pt-BR", "zh-Hans", "zh-Hant", "ja", "de", "fr"] as const;
 
 export type StudioLanguage = (typeof supportedLanguages)[number];
 
@@ -278,6 +278,13 @@ export function isStudioLanguage(value: unknown): value is StudioLanguage {
 export const languageNames: Record<StudioLanguage, string> = {
     en: "English",
     pl: "Polski",
+    es: "Español",
+    "pt-BR": "Português (Brasil)",
+    "zh-Hans": "简体中文",
+    "zh-Hant": "繁體中文",
+    ja: "日本語",
+    de: "Deutsch",
+    fr: "Français",
 };
 
 export const en = {
@@ -561,6 +568,13 @@ export type LanguageResources = PartialResources<TranslationResources>;
 
 export const languageLoaders: Record<Exclude<StudioLanguage, "en">, () => Promise<LanguageResources>> = {
     pl: async () => (await import("./locales/pl")).default,
+    es: async () => (await import("./locales/es")).default,
+    "pt-BR": async () => (await import("./locales/pt-BR")).default,
+    "zh-Hans": async () => (await import("./locales/zh-Hans")).default,
+    "zh-Hant": async () => (await import("./locales/zh-Hant")).default,
+    ja: async () => (await import("./locales/ja")).default,
+    de: async () => (await import("./locales/de")).default,
+    fr: async () => (await import("./locales/fr")).default,
 };
 
 export const namespaces = Object.keys(en);

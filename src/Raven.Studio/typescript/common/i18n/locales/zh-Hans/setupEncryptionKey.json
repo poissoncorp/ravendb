@@ -1,0 +1,30 @@
+{
+  "keyLabel": "密钥 <small class=\"text-muted\">（Base64 编码）</small>",
+  "keyPlaceholder": "密钥",
+  "generateKeyTitle": "生成其他密钥",
+  "qrCode": "二维码：",
+  "validateFirst": "请先验证数据库名称和密钥！",
+  "download": "下载加密密钥",
+  "copyToClipboard": "复制到剪贴板",
+  "copied": "加密密钥已复制到剪贴板",
+  "print": "打印加密密钥",
+  "savedConfirmation": "我已保存加密密钥。",
+  "savedConfirmationRequired": "请确认已保存加密密钥",
+  "warning": {
+    "saveSafely_availableAgain": "请将此密钥保存在安全的地方。",
+    "saveSafely_notAvailableAgain": "请将此密钥保存在安全的地方，它将不会再次显示。",
+    "loseAccess": "丢失此密钥可能导致无法访问数据！"
+  },
+  "keyFile": {
+    "databaseKey": "数据库“{{databaseName}}”的加密密钥：{{encryptionKey}}",
+    "databaseUsage": "此密钥用于加密 RavenDB 数据库，还原数据库时必须提供。",
+    "databaseKeepSafe": "请将它保存在私密、安全的地方，它将不会再次显示！",
+    "backupKey": "数据库“{{databaseName}}”的备份加密密钥：{{encryptionKey}}",
+    "backupUsage": "此密钥用于加密备份，还原数据库时必须提供。",
+    "serverWideBackupKey": "服务器级备份的加密密钥：{{encryptionKey}}",
+    "serverWideBackupUsage": "此密钥用于加密服务器级备份，还原数据时必须提供。",
+    "exportKey": "已导出数据库“{{databaseName}}”的加密密钥：{{encryptionKey}}",
+    "exportUsage": "此密钥用于加密导出文件，导入数据库时必须提供。",
+    "keepSafe": "请将它保存在私密、安全的地方。"
+  }
+}

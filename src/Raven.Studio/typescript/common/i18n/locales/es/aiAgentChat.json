@@ -1,0 +1,58 @@
+{
+  "titleFallback": "Agente de IA",
+  "loadError": "No se pudo cargar la configuración",
+  "tokensUsed": "Tokens usados: {{tokens}}",
+  "disabledBadge": "Deshabilitado",
+  "about": {
+    "chatView": "Esta vista de chat permite interactuar con el agente: envías prompts de usuario que se reenvían al LLM y recibes sus respuestas.",
+    "tools": "Cuando procede, el LLM puede indicar al agente que invoque herramientas predefinidas, ya sea para ejecutar consultas y obtener datos de la base de datos o para realizar acciones concretas.",
+    "interaction": "Puedes ver toda la interacción entre el agente y el LLM, incluidas las llamadas a herramientas que se producen durante la conversación. Alterna entre la vista de chat y el formato de datos sin procesar para inspeccionar cómo se gestiona cada solicitud del usuario.",
+    "storage": "La sesión de chat se guarda en un documento propio de la colección <code>@conversations</code>."
+  },
+  "newChat": "Chat nuevo",
+  "newChatTitle": "Haz clic para iniciar un chat nuevo con el LLM usando este agente",
+  "editDocument": "Editar documento",
+  "editConfiguration": "Editar configuración",
+  "rawData": "Datos sin procesar",
+  "rawDataTitle": "Actívalo para ver la comunicación del chat en formato de datos sin procesar",
+  "persistence": {
+    "heading": "Definir el ID o prefijo de la conversación y su expiración",
+    "headingInfo": "Las conversaciones de chat se almacenan como documentos en la colección <code>@conversations</code>.<br/><br/>Configura el prefijo del ID de los documentos y si estos deben expirar pasado un tiempo determinado.",
+    "idPrefixLabel": "ID o prefijo de la conversación",
+    "idPrefixInfo": "Prefijo que se usa en el ID del documento de cada chat guardado que se crea con este agente.",
+    "idPrefixPlaceholder": "p. ej., Chats/",
+    "enableExpiration": "Habilitar la expiración de documentos",
+    "setExpiration": "Establecer expiración",
+    "setExpirationInfo": "Actívalo para eliminar automáticamente los documentos de conversación pasado un período determinado.<br/>Si está desactivado, estos documentos se conservarán indefinidamente."
+  },
+  "documentUpdated": "Este documento se actualizó. Para ver la última versión en el chat, <button>haz clic aquí para actualizar</button>.",
+  "documentDeleted": "Este documento se eliminó. <a>Haz clic aquí para ver las conversaciones recientes</a>.",
+  "attachments": {
+    "dropzoneIconsAlt": "Iconos de archivos",
+    "dropzoneTitle": "Suelta archivos para agregarlos a la conversación",
+    "supportedTypes": "Tipos admitidos: {{types}}",
+    "unsupportedFileType": "Tipo de archivo no admitido: {{files}}",
+    "removeTitle": "Quitar archivo adjunto",
+    "addTitle": "Agregar archivos adjuntos",
+    "chooseLocation": "Elegir ubicación",
+    "localFiles": "Archivos locales",
+    "documentAttachments": "Archivos adjuntos de documentos",
+    "documentId": "ID de documento",
+    "documentIdPlaceholder": "Escribe el prefijo del ID de documento",
+    "noDocuments": "No se encontraron documentos",
+    "addToPrompt": "Agregar al prompt",
+    "loadError": "No se pudieron cargar los archivos adjuntos",
+    "noAttachments": "No se encontraron archivos adjuntos",
+    "selectAtLeastOne": "Selecciona al menos un archivo adjunto"
+  },
+  "prompt": {
+    "placeholder": "Pregunta lo que quieras al agente",
+    "required_one": "El prompt es obligatorio",
+    "required_many": "Los prompts son obligatorios",
+    "required_other": "Los prompts son obligatorios",
+    "position": "{{current}} de {{total}}",
+    "addTitle": "Agregar prompt",
+    "addAnother": "Agregar otro prompt",
+    "remove": "Quitar prompt"
+  }
+}

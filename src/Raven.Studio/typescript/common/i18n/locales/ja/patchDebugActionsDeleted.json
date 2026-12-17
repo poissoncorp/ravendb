@@ -1,0 +1,17 @@
+{
+ "documents": {
+  "title": "ドキュメント",
+  "id": "ID"
+ },
+ "counters": {
+  "title": "カウンター",
+  "name": "名前"
+ },
+ "timeSeries": {
+  "title": "時系列",
+  "name": "名前",
+  "entriesFrom": "エントリの開始",
+  "to": "終了"
+ },
+ "empty": "データがありません"
+}

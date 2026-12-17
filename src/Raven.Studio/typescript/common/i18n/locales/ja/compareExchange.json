@@ -1,0 +1,35 @@
+{
+ "addNewItem": "新しい項目を追加",
+ "deleteButton": "削除",
+ "deleteButton_all": "削除 (すべて)",
+ "deleteButton_selected": "削除 ({{selectedCount}})",
+ "deleteAllConfirm": {
+  "title": "Compare Exchange 項目をすべて削除しますか？",
+  "message": "<strong>すべて</strong>の Compare Exchange 項目を削除しようとしています。",
+  "message_filtered": "現在のフィルターに一致する<strong>すべて</strong>の Compare Exchange 項目を削除しようとしています。",
+  "confirmButton": "すべて削除"
+ },
+ "deleteConfirm": {
+  "title_other": "{{formattedCount}} 件の Compare Exchange 項目を削除しますか？"
+ },
+ "columns": {
+  "key": "Compare Exchange キー",
+  "keyFilterPlaceholder": "キーの先頭が...",
+  "value": "値",
+  "metadata": "メタデータ",
+  "raftIndex": "Raft インデックス"
+ },
+ "about": {
+  "heading": "この画面について",
+  "description": "この機能の詳細情報",
+  "intro": "<strong>Compare Exchange</strong> 項目は、データベースグループ全体でアトミックなインターロック式の Compare Exchange 操作を行うための、クラスター全体のキーと値のペアです。",
+  "consistency": "値は Raft コンセンサスアルゴリズムにより、データベース全体で一貫性が保たれます。",
+  "inThisView": "この画面には、すべての Compare Exchange 項目が表示されます。",
+  "keyColumn": "<strong>「Compare Exchange キー」</strong>列:<br/>項目の一意のキーです。キーをクリックすると項目を編集できます。",
+  "valueColumn": "<strong>「値」</strong>列:<br/>キーに保存されている値です。",
+  "metadataColumn": "<strong>「メタデータ」</strong>列:<br/>項目に関連付けられた任意のメタデータです。",
+  "raftIndexColumn": "<strong>「Raft インデックス」</strong>列:<br/>クラスターのコンセンサスで設定された項目のバージョンです。同時実行制御に使われます。",
+  "actions": "新しい項目の追加、キーの先頭での絞り込み、読み込み済みの行の並べ替えができます。<br/>項目を選択して削除できます。すべてを選択すると、現在のフィルターに一致するすべての項目が削除されます。",
+  "docsLink": "ヘルプ - Compare Exchange"
+ }
+}

@@ -1,0 +1,27 @@
+{
+    "loadError": "Erreur lors de la récupération des champs",
+    "title": "Termes d'index de <a>{{indexName}}</a>",
+    "loaded_one": "{{count}} chargé",
+    "loaded_many": "{{count}} chargés",
+    "loaded_other": "{{count}} chargés",
+    "noFields": "Aucun champ trouvé",
+    "field": {
+        "dynamic": "Champ dynamique",
+        "vector": "Champ vectoriel",
+        "noEntries": "Aucune entrée trouvée.",
+        "loadMore": "Charger plus"
+    },
+    "term": {
+        "queryName": "Termes d'index de {{indexName}} ({{fieldName}} : {{term}})",
+        "queryTitle": "Interroger l'index avec ce terme",
+        "previewTitle": "Aperçu de l'élément",
+        "copied": "Le terme d'index a été copié dans le presse-papiers",
+        "copyTitle": "Copier dans le presse-papiers"
+    },
+    "preview": {
+        "title": "Valeur du terme d'indexation",
+        "previous": "Précédent",
+        "next": "Suivant",
+        "close": "Fermer"
+    }
+}

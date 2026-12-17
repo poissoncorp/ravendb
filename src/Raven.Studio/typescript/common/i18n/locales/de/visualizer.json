@@ -1,0 +1,36 @@
+{
+  "noIndexSelected": "Index auswählen",
+  "noIndexes": "Keine Indizes verfügbar",
+  "mapIndexesNotAvailable": "Map-Indizes sind in einem Map-Reduce-Visualizer nicht verfügbar.",
+  "documentIdPlaceholder": "Dokument-ID",
+  "back": "Zurück",
+  "reduceTreeForKey": "Reduce-Baum für Schlüssel:",
+  "instructions": {
+    "selectIndex": "Wählen Sie einen Index aus.",
+    "enterDocumentIds": "Geben Sie Dokument-IDs ein.",
+    "selectArea": "Wählen Sie den gewünschten Bereich durch Ziehen aus. Zoomen Sie mit dem Mausrad.",
+    "clickTree": "Klicken Sie auf den Baum, um Map-Reduce-Details zu sehen."
+  },
+  "previousTree": "Zum vorherigen Map-Reduce-Baum",
+  "nextTree": "Zum nächsten Map-Reduce-Baum",
+  "removeDocument": {
+    "title": "Sind Sie sicher?",
+    "message": "Dokument {{name}} aus der Analyse entfernen?",
+    "cancel": "Nein",
+    "confirm": "Ja, entfernen"
+  },
+  "details": {
+    "nestedSection": "VERSCHACHTELTER\nABSCHNITT",
+    "leafsCollapsed_one": "{{count}} Blatt eingeklappt",
+    "leafsCollapsed_other": "{{count}} Blätter eingeklappt",
+    "entries": "Einträge:",
+    "aggregation": "Aggregation:"
+  },
+  "treeExplorer": {
+    "title": "Map-Reduce-Seiteneinträge",
+    "aggregationResult": "Aggregationsergebnis",
+    "entries": "Einträge ({{entriesCount}})",
+    "sourceDocument": "Quelldokument",
+    "close": "Schließen"
+  }
+}

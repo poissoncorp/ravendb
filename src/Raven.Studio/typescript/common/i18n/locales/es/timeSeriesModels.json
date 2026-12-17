@@ -1,0 +1,22 @@
+{
+  "entry": {
+    "title_new": "Nueva entrada de serie temporal",
+    "title_edit": "Editar entrada de serie temporal",
+    "title_newIncremental": "Nueva entrada de serie temporal - Incremental",
+    "title_editIncremental": "Editar entrada de serie temporal - Incremental",
+    "title_newRollup": "Nueva entrada de serie temporal - Rollup",
+    "title_editRollup": "Editar entrada de serie temporal - Rollup",
+    "title_newIncrementalRollup": "Nueva entrada de serie temporal - Incremental - Rollup",
+    "title_editIncrementalRollup": "Editar entrada de serie temporal - Incremental - Rollup",
+    "maxRollupValuesReached": "Se alcanzó el número máximo de valores de rollup posibles ({{limit}}).",
+    "maxValuesReached": "Se alcanzó el número máximo de valores posibles ({{limit}})."
+  },
+  "validation": {
+    "nameContainsAt": "El nombre de una serie temporal no puede contener '@'. Este carácter está reservado para los rollups de series temporales.",
+    "incrementalPrefixRequired": "El nombre de una serie temporal incremental debe empezar por el prefijo: '{{prefix}}'",
+    "regularPrefixNotAllowed": "El nombre de una serie temporal normal no puede empezar por el prefijo: '{{prefix}}'",
+    "invalidDate": "Introduce una fecha válida",
+    "valueRequired": "Se requiere al menos un valor",
+    "rollupValueRequired": "Se requiere al menos un valor de rollup"
+  }
+}

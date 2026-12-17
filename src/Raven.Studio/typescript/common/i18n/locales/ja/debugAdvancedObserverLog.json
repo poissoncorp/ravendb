@@ -1,0 +1,25 @@
+{
+  "filterPlaceholder": "フィルター",
+  "term": "任期: {{term}}",
+  "export": "エクスポート",
+  "suspendTitle": "クラスターオブザーバーは判断を行わなくなります",
+  "suspend": "クラスターオブザーバーを一時停止",
+  "resume": "クラスターオブザーバーを再開",
+  "columns": {
+    "date": "日時",
+    "database": "データベース",
+    "message": "メッセージ"
+  },
+  "termChanged": "任期が変わりました。この結果は古くなっています。",
+  "termChangedRefresh": "更新",
+  "leaderOnly": "クラスターオブザーバーのログエントリは <strong>Leader</strong> ノードでのみ利用できます。",
+  "noEntries": "エントリが見つかりませんでした。",
+  "confirm": {
+    "title": "クラスターオブザーバーを変更しますか？",
+    "no": "いいえ",
+    "suspend": "クラスターオブザーバーを一時停止しますか？",
+    "suspendButton": "一時停止",
+    "resume": "クラスターオブザーバーを再開しますか？",
+    "resumeButton": "再開"
+  }
+}

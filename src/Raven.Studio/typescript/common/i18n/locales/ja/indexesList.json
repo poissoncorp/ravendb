@@ -1,0 +1,342 @@
+{
+  "licenseLimits": {
+    "staticCluster_limitReached": "クラスターのライセンスで許可されている<strong>静的インデックスの最大数</strong>に達しました <strong>({{used}}/{{limit}})</strong>。不要なインデックスを削除するか、<strong><a>ライセンスをアップグレード</a></strong>してください",
+    "staticCluster_closeToLimit": "クラスターのライセンスで許可されている<strong>静的インデックスの最大数</strong>に近づいています <strong>({{used}}/{{limit}})</strong>。不要なインデックスを削除するか、<strong><a>ライセンスをアップグレード</a></strong>してください",
+    "autoCluster_limitReached": "クラスターのライセンスで許可されている<strong>自動インデックスの最大数</strong>に達しました <strong>({{used}}/{{limit}})</strong>。不要なインデックスを削除するか、<strong><a>ライセンスをアップグレード</a></strong>してください",
+    "autoCluster_closeToLimit": "クラスターのライセンスで許可されている<strong>自動インデックスの最大数</strong>に近づいています <strong>({{used}}/{{limit}})</strong>。不要なインデックスを削除するか、<strong><a>ライセンスをアップグレード</a></strong>してください",
+    "staticDatabase_limitReached": "データベースのライセンスで許可されている<strong>静的インデックスの最大数</strong>に達しました <strong>({{used}}/{{limit}})</strong>。不要なインデックスを削除するか、<strong><a>ライセンスをアップグレード</a></strong>してください",
+    "staticDatabase_closeToLimit": "データベースのライセンスで許可されている<strong>静的インデックスの最大数</strong>に近づいています <strong>({{used}}/{{limit}})</strong>。不要なインデックスを削除するか、<strong><a>ライセンスをアップグレード</a></strong>してください",
+    "autoDatabase_limitReached": "データベースのライセンスで許可されている<strong>自動インデックスの最大数</strong>に達しました <strong>({{used}}/{{limit}})</strong>。不要なインデックスを削除するか、<strong><a>ライセンスをアップグレード</a></strong>してください",
+    "autoDatabase_closeToLimit": "データベースのライセンスで許可されている<strong>自動インデックスの最大数</strong>に近づいています <strong>({{used}}/{{limit}})</strong>。不要なインデックスを削除するか、<strong><a>ライセンスをアップグレード</a></strong>してください"
+  },
+  "page": {
+    "newIndexLimit_cluster": "クラスターのライセンスで許可されている静的インデックスの最大数に達しました。<br/>不要なインデックスを削除するか、<strong><a>ライセンスをアップグレード</a></strong>してください",
+    "newIndexLimit_database": "データベースのライセンスで許可されている静的インデックスの最大数に達しました。<br/>不要なインデックスを削除するか、<strong><a>ライセンスをアップグレード</a></strong>してください",
+    "newIndex": "新しいインデックス",
+    "importIndexesTitle": "ファイルからインデックスをインポート",
+    "importIndexes": "インデックスをインポート",
+    "resumeIndexing": "インデックス作成を再開",
+    "pauseIndexing": "インデックス作成を一時停止",
+    "collectionTitle": "コレクション: {{name}}"
+  },
+  "about": {
+    "intro": "この画面では、データベース内のすべてのインデックスを管理できます。<br/>インデックスは、関連付けられたコレクションごとにグループ化されます。",
+    "detailedInfo": "インデックスごとに<strong>詳細情報</strong>が表示されます。<br/>インデックスの種類とデータソース、現在の状態、ステイルかどうか、インデックスエントリ数などです。",
+    "variousActions": "次のような<strong>さまざまな操作</strong>を実行できます。<br/>新しいインデックスの作成、既存のインデックスの変更、削除、再起動、インデックス作成の無効化や一時停止、インデックスの優先度の設定など。",
+    "overviewDocsLink": "ヘルプ - インデックスの概要",
+    "listDocsLink": "ヘルプ - インデックス一覧画面"
+  },
+  "featureAvailability": {
+    "autoPerCluster": "クラスターあたりの自動インデックスの上限",
+    "staticPerCluster": "クラスターあたりの静的インデックスの上限",
+    "autoPerDatabase": "データベースあたりの自動インデックスの上限",
+    "staticPerDatabase": "データベースあたりの静的インデックスの上限"
+  },
+  "empty": {
+    "title": "このデータベースにはインデックスが作成されていません。",
+    "createNewIndex": "新しいインデックスを作成",
+    "importIndexes": "インデックスをインポート"
+  },
+  "filter": {
+    "nameLabel": "名前で絞り込み",
+    "namePlaceholder": "例: Orders/ByCompany/*",
+    "nameTitle": "インデックスをフィルター",
+    "stateLabel": "状態で絞り込み",
+    "stateAll": "すべて",
+    "state": {
+      "normal": "通常",
+      "errorOrFaulty": "エラーまたは障害",
+      "stale": "ステイル",
+      "paused": "一時停止",
+      "disabled": "無効",
+      "idle": "アイドル"
+    },
+    "typeLabel": "種類で絞り込み",
+    "type": {
+      "static": "静的",
+      "auto": "自動"
+    },
+    "staticLicenseLimit_other": "ライセンスで使用できる静的インデックス: {{count}} 個",
+    "autoLicenseLimit_other": "ライセンスで使用できる自動インデックス: {{count}} 個",
+    "engineLabel": "エンジンで絞り込み",
+    "sortAndGroupLabel": "並べ替えとグループ化",
+    "sortByLabel": "並べ替えの基準",
+    "sortBy": {
+      "name": "名前",
+      "creationTime": "作成日時",
+      "lastIndexingTime": "最終インデックス作成日時",
+      "lastQueryingTime": "最終クエリ日時"
+    },
+    "sortDirectionLabel": "並べ替えの順序",
+    "sortDirection": {
+      "ascending": "昇順",
+      "descending": "降順"
+    },
+    "groupByLabel": "グループ化の基準",
+    "groupBy": {
+      "collection": "コレクション",
+      "none": "なし"
+    },
+    "autoRefreshInfo": "インデックスの一覧を自動的に更新します。<br/>一覧がちらつくことがあります。",
+    "autoRefresh_on": "自動更新: オン",
+    "autoRefresh_off": "自動更新: オフ"
+  },
+  "selection": {
+    "selectAllTitle": "すべて選択または選択解除",
+    "selectAll": "すべて選択",
+    "selected_other": "<strong>{{count}}</strong> 件を選択中",
+    "export_other": "インデックスをエクスポート",
+    "setStateTitle": "選択したインデックスのインデックス作成の状態を設定",
+    "setState": "インデックス作成の状態を設定",
+    "setLockModeTitle": "選択したインデックスのロックモードを設定",
+    "setLockMode": "ロックモードを設定",
+    "unlockTitle": "選択したインデックスのロックを解除",
+    "lockTitle": "選択したインデックスをロック",
+    "lockErrorTitle": "選択したインデックスをロック (エラー)"
+  },
+  "actions": {
+    "startIndexing": "インデックス作成を開始",
+    "disableIndexing": "インデックス作成を無効にする",
+    "pauseIndexing": "再起動までインデックス作成を一時停止",
+    "unlock": "ロック解除",
+    "lock": "ロック",
+    "lockError": "ロック (エラー)",
+    "openFaulty": "障害のあるインデックスを開く"
+  },
+  "resetButton": {
+    "inPlaceTitle": "インデックスをその場でリセット",
+    "inPlace": "その場でリセット",
+    "sideBySideTitle": "インデックスをサイドバイサイドでリセット",
+    "sideBySide": "サイドバイサイドでリセット"
+  },
+  "panel": {
+    "priority": {
+      "normal": "優先度: 通常",
+      "low": "優先度: 低",
+      "high": "優先度: 高",
+      "lowTitle": "低",
+      "normalTitle": "通常",
+      "highTitle": "高"
+    },
+    "lockMode": {
+      "unlocked": "ロック解除",
+      "locked": "ロック",
+      "lockedError": "ロック (エラー)",
+      "unlockTitle": "ロック解除: インデックスの変更はロックされていません。アプリケーションは IndexCreation.CreateIndexes() などでインデックスを変更できます。",
+      "lockTitle": "ロック: インデックスの変更はロックされています。アプリケーションはインデックスを変更できません。プログラムからの変更は無視されます。",
+      "lockErrorTitle": "ロック + エラー: インデックスの変更はロックされています。アプリケーションはインデックスを変更できません。変更しようとするとエラーが発生します。"
+    },
+    "setState": "状態を設定",
+    "pauseIndexingTitle": "再起動まで一時停止",
+    "query": "クエリ",
+    "terms": "ターム",
+    "editTitle": "インデックスを編集",
+    "viewTitle": "インデックスを表示",
+    "exportTitle": "インデックスをエクスポート",
+    "deleteTitle": "インデックスを削除",
+    "resetDisabledReason": {
+      "replacement": "置換用のインデックスはサイドバイサイドでリセットできません",
+      "autoIndex": "自動インデックスはサイドバイサイドでリセットできません",
+      "mapReduceOutput": "コレクションへの Reduce 出力を持つ Map-Reduce インデックスは、サイドバイサイドでのリセットに対応していません"
+    },
+    "expandDetailsTitle": "分散の詳細を展開",
+    "collapseDetailsTitle": "分散の詳細を折りたたむ",
+    "reduceResultsCollection": "Reduce 結果の保存先コレクション:<br/><strong>{{collection}}</strong>",
+    "referencingDocumentsCollection": "参照ドキュメントの保存先コレクション:<br/><strong>{{collection}}</strong>",
+    "oldBadge": "旧",
+    "newBadge": "新",
+    "source": {
+      "countersTitle": "インデックスのソース: カウンター",
+      "counters": "カウンター",
+      "timeSeriesTitle": "インデックスのソース: 時系列",
+      "timeSeries": "時系列",
+      "documentsTitle": "インデックスのソース: ドキュメント",
+      "documents": "ドキュメント"
+    },
+    "entries": "エントリ",
+    "errorsTitle": "インデックス作成エラーを表示",
+    "errors": "エラー",
+    "referencedCollectionsTitle": "参照されているコレクション"
+  },
+  "sideBySide": {
+    "title": "サイドバイサイド",
+    "swapNowTitle": "クリックすると、現在のインデックス定義を置換用のインデックスに置き換えます",
+    "swapNow": "今すぐ入れ替え"
+  },
+  "distribution": {
+    "legend": {
+      "node": "ノード",
+      "entries": "エントリ",
+      "errors": "エラー",
+      "indexed": "インデックス作成済み",
+      "queried": "クエリ済み",
+      "state": "状態"
+    },
+    "total": "合計",
+    "notAvailable": "該当なし",
+    "timeAgo": "{{duration}}前",
+    "created": "作成日時:",
+    "state": {
+      "loadErrors": "読み込みエラー",
+      "someLoadErrors": "一部で読み込みエラー",
+      "faulty": "障害",
+      "someFaulty": "一部で障害",
+      "errors": "エラー",
+      "someErrored": "一部でエラー",
+      "disabled": "無効",
+      "someDisabled": "一部が無効",
+      "paused": "一時停止",
+      "somePaused": "一部が一時停止",
+      "pending": "保留中",
+      "somePending": "一部が保留中",
+      "running": "実行中",
+      "idle": "アイドル",
+      "upToDate": "最新"
+    },
+    "progress": {
+      "loadError": "読み込みエラー",
+      "faulty": "障害",
+      "error": "エラー",
+      "idle": "アイドル",
+      "upToDate": "最新"
+    },
+    "idleInfo": "自動インデックスは、最後にクエリされた時刻と、データベースが (他のインデックスで) 最後にクエリされた時刻との差が、設定可能なしきい値 (既定は 30 分) を超えると、アイドル状態になります。<br/><br/>アイドル状態でも無効とは見なされず、対象のデータのインデックス作成は続きます。アイドル状態が続くと、設定可能な期間 (既定は 72 時間) の経過後に削除されます。",
+    "idleDocsLink": "ヘルプ - インデックスの状態"
+  },
+  "indexStatus": {
+    "disabled": "無効",
+    "paused": "一時停止",
+    "running": "実行中",
+    "pending": "保留中"
+  },
+  "tooltip": {
+    "loadError": "インデックスの状態を読み込めませんでした",
+    "copyToClipboard": "クリップボードにコピー",
+    "errorCopied": "エラーメッセージをクリップボードにコピーしました",
+    "pill": {
+      "faulty": "障害",
+      "error": "エラー",
+      "paused": "一時停止",
+      "disabled": "無効",
+      "idle": "アイドル",
+      "normal": "通常"
+    },
+    "entries_other": "エントリ: {{entries}} 件",
+    "errors_other": "エラー: {{errors}} 件",
+    "timeLeft": {
+      "updating": "更新中...",
+      "overallProgress": "全体の進捗",
+      "completed": "インデックス作成が完了しました",
+      "estimated": "残り時間の目安: {{duration}}",
+      "estimatedWithRate": "残り時間の目安: {{duration}} ({{rate}} / 秒)",
+      "finalizing": "すべてのドキュメントとトゥームストーンを処理しました。最終処理中です",
+      "indexIs_disabled": "インデックスは無効です",
+      "indexIs_paused": "インデックスは一時停止中です"
+    },
+    "showStalenessReason": "ステイルの理由を表示",
+    "upToDate": "最新",
+    "progress": {
+      "documents": "ドキュメント",
+      "tombstones": "トゥームストーン",
+      "deletedTimeSeries": "削除された時系列"
+    }
+  },
+  "bulkConfirm": {
+    "title_pause": "一時停止しますか？",
+    "title_disable": "無効にしますか？",
+    "title_start": "開始しますか？",
+    "toDisable": "<strong>無効にする</strong>インデックス",
+    "skippingDisabled": "すでに無効なインデックスはスキップします",
+    "toPause": "<strong>一時停止する</strong>インデックス",
+    "skippingPausedOrDisabled": "すでに一時停止中または無効なインデックスはスキップします",
+    "toEnable": "<strong>有効にする</strong>インデックス",
+    "toResume": "<strong>再開する</strong>インデックス",
+    "selectContext": "対象を選択",
+    "confirm_pause": "一時停止",
+    "confirm_disable": "無効にする",
+    "confirm_start": "開始"
+  },
+  "lockModeConfirm": {
+    "title_unlock": "選択したインデックスの<strong>ロックを解除</strong>しますか？",
+    "title_lockedIgnore": "選択したインデックスを<strong>ロック (無視)</strong> しますか？",
+    "title_lockedError": "選択したインデックスを<strong>ロック (エラー)</strong> しますか？",
+    "indexesTo_unlock": "<strong>ロックを解除する</strong>インデックス",
+    "indexesTo_lockedIgnore": "<strong>ロック (無視) する</strong>インデックス",
+    "indexesTo_lockedError": "<strong>ロック (エラー) する</strong>インデックス",
+    "staticOnly": "設定されるのは静的インデックスだけです。自動インデックスには「ロックモード」は関係ありません。"
+  },
+  "deleteConfirm": {
+    "title_other": "インデックスを削除しますか？"
+  },
+  "openFaultyConfirm": {
+    "title": "障害のあるインデックス <strong>{{name}}</strong> を開きますか？",
+    "confirm": "開く"
+  },
+  "resetConfirm": {
+    "title": "リセットしますか？",
+    "indexesToReset": "<strong>リセットする</strong>インデックス",
+    "sideBySideWarning_autoIndexes": "自動インデックスはサイドバイサイドでリセットできないため、スキップされます。",
+    "sideBySideWarning_replacements": "置換用のインデックスはサイドバイサイドでリセットできないため、スキップされます。",
+    "sideBySideWarning_autoIndexesAndReplacements": "自動インデックスと置換用のインデックスはサイドバイサイドでリセットできないため、スキップされます。",
+    "removeData_selectedContext": "<strong>リセット</strong>すると、選択した対象のインデックス済みデータがすべて削除されます。",
+    "removeData_node": "<strong>リセット</strong>すると、ノード {{nodeTag}} のインデックス済みデータがすべて削除されます。",
+    "reindexInfo": "インデックス定義に一致するすべての項目が再びインデックス化されます。",
+    "mode_inPlace": "<strong>リセットの方法: </strong>その場でリセット",
+    "mode_sideBySide": "<strong>リセットの方法: </strong>サイドバイサイド",
+    "selectContext": "対象を選択",
+    "confirm": "リセット"
+  },
+  "swapConfirm": {
+    "title": "次のインデックスを<span>入れ替え</span>ますか？",
+    "info": "<strong>今すぐ入れ替え</strong>をクリックすると、現在のインデックス定義がすぐに置換用のインデックスに置き換わります。",
+    "selectContext": "対象を選択",
+    "confirm": "今すぐ入れ替え"
+  },
+  "migration": {
+    "csharpRequiresAdmin": "C# インデックスを作成するには、データベース管理者のアクセス権が必要です",
+    "indexLanguage_csharp": "C# インデックス",
+    "indexLanguage_javaScript": "JavaScript インデックス"
+  },
+  "export": {
+    "title_other": "選択した <span>({{count}})</span> 個のインデックスを<span>エクスポート</span>します",
+    "toDatabase": "データベースへ",
+    "toFile": "ファイルへ",
+    "destinationPlaceholder": "エクスポート先のデータベースを選択",
+    "autoIndexesSkipped": "選択した自動インデックスはすべてスキップされます",
+    "overwriteInfo": "エクスポートの完了後、エクスポート先のデータベースで競合するインデックスはすべて上書きされます",
+    "submitTitle": "インデックスをエクスポート",
+    "submit_database": "インデックスをデータベースにエクスポート",
+    "submit_file": "インデックスをファイルにエクスポート"
+  },
+  "import": {
+    "title": "インデックスを<span>インポート</span>します",
+    "fromDatabase": "データベースから",
+    "fromFile": "ファイルから",
+    "originPlaceholder": "インポート元のデータベースを選択",
+    "loadFileError": "ファイルを読み込めませんでした",
+    "empty": "インデックスが見つかりませんでした。<br/>インデックスを含むデータベースまたはファイルを選択してください。",
+    "autoIndexesSkipped": "自動インデックスはすべてスキップされます",
+    "overwriteInfo": "インポートの完了後、競合するインデックスはすべて上書きされます",
+    "submitTitle": "インデックスをインポート",
+    "submit_database": "データベースからインデックスをインポート",
+    "submit_file": "ファイルからインデックスをインポート"
+  },
+  "globalIndexing": {
+    "pauseTitle": "すべてのインデックスのインデックス作成を再起動まで一時停止 - ローカルノード",
+    "pause": "再起動までインデックス作成を一時停止 - ローカルノード",
+    "resumeTitle": "インデックス作成を再開",
+    "resume": "インデックス作成を再開"
+  },
+  "messages": {
+    "globalStatusLoadError": "ノード {{nodeTag}} のインデックス作成の全体状態を読み込めませんでした",
+    "disabled_other": "インデックスを無効にしました。",
+    "paused_other": "インデックスを一時停止しました。",
+    "started_other": "インデックスを開始しました。",
+    "lockModeSet_unlock": "ロックモードを「ロック解除」に設定しました",
+    "lockModeSet_lockedIgnore": "ロックモードを「ロック (無視)」に設定しました",
+    "lockModeSet_lockedError": "ロックモードを「ロック (エラー)」に設定しました",
+    "deleted_other": "インデックスを {{count}} 個削除しました。",
+    "restarted": "インデックス {{name}} を再起動しました。",
+    "replaced": "インデックス {{name}} を置き換えました。"
+  }
+}

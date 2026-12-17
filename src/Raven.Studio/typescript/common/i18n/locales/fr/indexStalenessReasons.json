@@ -1,0 +1,7 @@
+{
+    "heading_stale": "L'index {{indexName}} est obsolète.",
+    "heading_upToDate": "L'index {{indexName}} est à jour.",
+    "location": "Emplacement :",
+    "reasonsIntro": "Les raisons suivantes empêchent l'index d'être à jour :",
+    "close": "Fermer"
+}

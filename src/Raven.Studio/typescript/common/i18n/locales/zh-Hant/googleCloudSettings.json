@@ -1,0 +1,21 @@
+{
+  "bucket": "Bucket",
+  "bucketInfo": {
+    "storageName": "Bucket"
+  },
+  "remoteFolderName": "遠端資料夾名稱",
+  "credentialsJson": "Google 認證資訊 JSON",
+  "credentialsPlaceholder": "例如：\n{{example}}",
+  "viewCredentialsTitle": "檢視認證資訊",
+  "showCredentials": "顯示認證資訊",
+  "hideCredentials": "隱藏認證資訊",
+  "validation": {
+    "bucketNameLength": "Bucket 名稱必須包含 3 到 63 個字元。包含句點的名稱最多可包含 222 個字元，但以句點分隔的每個部分不得超過 63 個字元",
+    "allowedCharacters": "Bucket 名稱只能包含小寫字母、數字、連字號（-）、底線（_）和句點（.）",
+    "bucketNameStartEnd": "Bucket 名稱必須以數字或字母開頭和結尾",
+    "adjacentSpecialCharacters": "連字號、句點和底線不能與另一個相鄰",
+    "missingType": "Google 認證資訊 JSON 缺少「type」欄位",
+    "missingPrivateKey": "Google 認證資訊 JSON 缺少「private_key」欄位",
+    "missingClientEmail": "Google 認證資訊 JSON 缺少「client_email」欄位"
+  }
+}

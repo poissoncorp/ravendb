@@ -1,0 +1,49 @@
+{
+  "basePathTitle": "ベースパス",
+  "documentCompression": {
+    "title": "圧縮するコレクションを設定します - ドキュメント圧縮画面に移動",
+    "link": "ドキュメント圧縮"
+  },
+  "compactDatabase": {
+    "title": "クリックしてこのデータベースをコンパクションします",
+    "button": "データベースをコンパクション"
+  },
+  "table": {
+    "type": "種類",
+    "name": "名前",
+    "pages": "ページ数",
+    "entries": "エントリ数",
+    "dataAndJournals": "データ + ジャーナル",
+    "temporaryBuffers": "一時バッファー",
+    "size": "サイズ (合計 {{size}})",
+    "size_total": "合計サイズ (合計 {{size}})",
+    "percentOfTotal": "合計に対する割合",
+    "storedInJournalsDirectory": "ジャーナルディレクトリに保存"
+  },
+  "items": {
+    "datafile": "データファイル",
+    "journals": "ジャーナル",
+    "journal": "ジャーナル #{{number}}",
+    "temporaryFiles": "一時ファイル",
+    "tables": "テーブル",
+    "trees": "ツリー",
+    "free": "空き",
+    "preAllocatedBuffers": "事前割り当てバッファー",
+    "preAllocatedBuffersSpace": "事前割り当てバッファーの領域",
+    "structure": "構造",
+    "tableData": "テーブルデータ",
+    "indexes": "インデックス",
+    "groupedData": "グループ化されたデータ"
+  },
+  "size": {
+    "preAllocatedTitle": "予約済みの {{originalSize}} のうち {{allocatedSize}} が利用可能",
+    "preAllocated": "{{allocatedSize}} ({{originalSize}} 中)",
+    "streamTitle": "ストリーム長: {{length}} / 割り当て合計: {{allocatedSize}}"
+  },
+  "tooltip": {
+    "name": "名前:",
+    "type": "種類:",
+    "entries": "エントリ数:",
+    "size": "サイズ:"
+  }
+}

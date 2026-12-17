@@ -1,0 +1,81 @@
+{
+  "heading_new": "Nueva tarea de copia de seguridad a nivel de servidor",
+  "heading_edit": "Editar tarea de copia de seguridad a nivel de servidor",
+  "licenseRestrictedTooltip": "Tu licencia actual no admite esta función.<br /><a>Mejora tu plan</a> para acceder.",
+  "cancelTitle": "Volver a la vista de tareas a nivel de servidor",
+  "taskName": "Nombre de la tarea",
+  "taskNamePlaceholder": "Escribe un nombre para la tarea de copia de seguridad a nivel de servidor",
+  "taskState": "Estado de la tarea",
+  "stateEnabled": "Habilitada",
+  "stateDisabled": "Deshabilitada",
+  "backupUploadMode": "Modo de carga de la copia de seguridad",
+  "backupType": "Tipo de copia de seguridad",
+  "backupTypePlaceholder": "Selecciona el tipo de copia de seguridad...",
+  "snapshotNotSupportedInSharded": "Las instantáneas no se admiten en <icon/> bases de datos con sharding",
+  "compressionAlgorithm": "Algoritmo de compresión",
+  "compressionLevel": "Nivel de compresión",
+  "responsibleNodeTitle": "Actívalo para establecer un nodo responsable de la tarea",
+  "setResponsibleNode": "Establecer nodo responsable",
+  "excludeIndexesTitle": "Copia solo las definiciones de los índices. Los índices se reconstruirán a partir de ellas al restaurar.",
+  "excludeIndexes": "Excluir los datos de los índices",
+  "excludeDatabases": {
+    "title": "Selecciona las bases de datos que se excluirán de la copia de seguridad a nivel de servidor",
+    "label": "Excluir bases de datos",
+    "placeholder": "Selecciona (o escribe) una base de datos para excluirla",
+    "add": "Agregar base de datos",
+    "excludedHeading": "Bases de datos excluidas:",
+    "removeTitle": "Quitar base de datos",
+    "shardedTitle": "Las instantáneas no se admiten en bases de datos con sharding. Las bases de datos con sharding, existentes y nuevas, se excluirán de esta tarea.",
+    "shardedExcluded": "Todas las bases de datos con sharding de la lista se <strong>excluyen automáticamente</strong> porque las instantáneas no se admiten"
+  },
+  "schedule": {
+    "heading": "Programación",
+    "full": "Completa",
+    "enableFull": "Habilitar copia de seguridad completa",
+    "incremental": "Incremental",
+    "enableIncremental": "Habilitar copia de seguridad incremental"
+  },
+  "retention": {
+    "heading": "Política de retención",
+    "limitByAge": "Limitar el número de copias de seguridad por antigüedad",
+    "minimumRetentionTime": "Tiempo mínimo de retención"
+  },
+  "encryption": {
+    "heading": "Cifrado",
+    "encryptBackup": "Cifrar la copia de seguridad",
+    "allowUnencrypted": "Permitir copia de seguridad sin cifrar de una base de datos cifrada",
+    "currentKey": "Clave de cifrado actual",
+    "currentKeyTitle": "Esta clave está en uso actualmente",
+    "changeKey": "Cambiar la clave de cifrado",
+    "keyConfigurationHeading": "Configuración de la clave de cifrado",
+    "selectNewKeyHeading": "Seleccionar nueva clave de cifrado",
+    "keyUsageNote": "La clave de cifrado definida en esta sección solo se usará si la base de datos de la que se hace la copia <strong>no está cifrada</strong>.<br/>Si la base de datos está <strong>cifrada</strong>, la copia de seguridad usará la propia clave de la base de datos."
+  },
+  "destinationDisabled": "El administrador deshabilitó el destino",
+  "popovers": {
+    "bucketRequired": "El bucket debe crearse manualmente para que esta copia de seguridad a nivel de servidor funcione.",
+    "storageContainerRequired": "El contenedor de almacenamiento debe crearse manualmente para que esta copia de seguridad a nivel de servidor funcione.",
+    "vaultRequired": "El vault debe crearse manualmente para que esta copia de seguridad a nivel de servidor funcione.",
+    "testCredentials": "Puedes usar el botón “Probar credenciales” para comprobar que existe.",
+    "bucketNamingGuidelines": "Directrices para nombrar buckets"
+  },
+  "about": {
+    "serverWideTask": "Al definir una <strong>tarea de copia de seguridad a nivel de servidor</strong> se creará una tarea de copia de seguridad periódica en curso para cada base de datos del clúster.",
+    "excludeItem": "Puedes seleccionar bases de datos concretas para excluirlas de la tarea.",
+    "configurationsItem": "La configuración de la tarea a nivel de servidor se aplicará a la tarea de copia de seguridad en curso que se cree para cada base de datos.",
+    "configurationOptions": "Opciones de configuración disponibles:",
+    "backupTypeItem": "Personalizar el tipo de copia de seguridad (copia de seguridad o instantánea)",
+    "backupKindsItem": "Seleccionar copias de seguridad completas, incrementales o ambas",
+    "retentionItem": "Establecer el período de retención de las copias de seguridad",
+    "destinationsItem": "Especificar los destinos donde se almacenarán los archivos de la copia de seguridad",
+    "encryptionItem": "Cifrar los datos de la copia de seguridad para mejorar su seguridad",
+    "inAddition": "Además:",
+    "responsibleNodeItem": "Puedes establecer un nodo responsable de esta tarea.",
+    "disablingItem": "Al deshabilitar esta tarea se deshabilitarán las tareas correspondientes de cada base de datos.",
+    "docsLink": "Documentación - Tarea de copia de seguridad a nivel de servidor"
+  },
+  "featureAvailability": {
+    "serverWideBackups": "Copias de seguridad a nivel de servidor",
+    "snapshotBackups": "Copias de seguridad de instantáneas"
+  }
+}

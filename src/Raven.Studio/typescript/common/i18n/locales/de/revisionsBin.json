@@ -1,0 +1,15 @@
+{
+  "selectionLabel": "Auswahl",
+  "dataChanged": "Die Daten haben sich geändert. Ihre Ergebnisse können Duplikate oder veraltete Einträge enthalten.",
+  "emptyBin": "Der Revisionspapierkorb ist leer.",
+  "columns": {
+    "id": "ID",
+    "changeVector": "Change Vector",
+    "deletionDate": "Löschdatum"
+  },
+  "deleteConfirm": {
+    "title": "Revisionen löschen?",
+    "message": "Die ausgewählten „Löschrevisionen“ werden entfernt,<br/>und alle zugehörigen Revisionen werden dauerhaft gelöscht.<br/><br/>Dieser Vorgang kann nicht rückgängig gemacht werden.",
+    "confirmButton": "Ja, löschen"
+  }
+}

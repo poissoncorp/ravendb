@@ -1,0 +1,35 @@
+{
+  "noIndexSelected": "選取索引",
+  "noIndexes": "沒有可用的索引",
+  "mapIndexesNotAvailable": "Map 索引不適用於 Map-Reduce 視覺化工具。",
+  "documentIdPlaceholder": "文件 ID",
+  "back": "返回",
+  "reduceTreeForKey": "鍵的 Reduce 樹：",
+  "instructions": {
+    "selectIndex": "選取索引。",
+    "enterDocumentIds": "輸入文件 ID。",
+    "selectArea": "拖曳滑鼠選取關注區域，使用滑鼠滾輪縮放。",
+    "clickTree": "按一下樹狀結構可檢視 Map-Reduce 詳細資料。"
+  },
+  "previousTree": "前往上一個 Map-Reduce 樹",
+  "nextTree": "前往下一個 Map-Reduce 樹",
+  "removeDocument": {
+    "title": "確定要移除嗎？",
+    "message": "確定要將文件 {{name}} 從分析中移除嗎？",
+    "cancel": "否",
+    "confirm": "是，刪除"
+  },
+  "details": {
+    "nestedSection": "巢狀\n區段",
+    "leafsCollapsed_other": "已摺疊 {{count}} 個葉節點",
+    "entries": "項目：",
+    "aggregation": "彙總："
+  },
+  "treeExplorer": {
+    "title": "Map-Reduce 頁面項目",
+    "aggregationResult": "彙總結果",
+    "entries": "項目（{{entriesCount}}）",
+    "sourceDocument": "來源文件",
+    "close": "關閉"
+  }
+}

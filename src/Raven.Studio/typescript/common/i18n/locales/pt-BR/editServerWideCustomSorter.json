@@ -1,0 +1,11 @@
+{
+  "cancelTitle": "Voltar para a tela de sorters personalizados em todo o servidor",
+  "loadFromFileTitle": "Carregar sorter personalizado de um arquivo",
+  "heading_new": "Novo sorter personalizado em todo o servidor",
+  "heading_edit": "Editar sorter personalizado em todo o servidor",
+  "testInfo": "Para testar este sorter em todo o servidor, acesse a tela de sorters personalizados em um banco de dados",
+  "nameLabel": "Nome do sorter",
+  "namePlaceholder": "Informe um nome para o sorter em todo o servidor",
+  "codeLabel": "Código:",
+  "notFound": "Não foi possível encontrar o sorter personalizado em todo o servidor com o nome: {{name}}"
+}

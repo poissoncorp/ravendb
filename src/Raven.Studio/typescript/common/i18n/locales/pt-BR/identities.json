@@ -1,0 +1,33 @@
+{
+  "title": "Identidades",
+  "addButton": "Adicionar identidade",
+  "loadError": "Não foi possível carregar as identidades",
+  "columns": {
+    "prefix": "Prefixo do ID do documento",
+    "latestValue": "Último valor",
+    "edit": "Editar",
+    "editTitle": "Editar as configurações da identidade"
+  },
+  "modal": {
+    "title_new": "Adicionar identidade",
+    "title_edit": "Editar identidade",
+    "prefixLabel": "Prefixo",
+    "prefixPlaceholder": "Digite o prefixo do ID do documento",
+    "valueLabel": "Valor",
+    "valuePlaceholder": "Digite o valor da identidade",
+    "separatorInfo": "O separador de identidade efetivo na configuração é:",
+    "nextDocumentInfo": "O próximo documento criado com o prefixo “<strong>{{prefix}}|</strong>” terá o ID: “<code>{{prefix}}{{separator}}{{nextValue}}</code>”",
+    "prefixExample": "<Prefix>",
+    "nextValueExample": "<Valor + 1>",
+    "close": "Fechar",
+    "saveButton": "Salvar identidade"
+  },
+  "about": {
+    "identity": "Uma <strong>identidade</strong> é um ID de documento exclusivo no banco de dados. Ela é gerada pelo servidor quando um sufixo de pipe é adicionado ao ID de documento solicitado na criação do documento.",
+    "composition": "O ID da identidade é composto pelo nome da coleção e por um número incrementado continuamente a cada documento criado.",
+    "inThisView": "Esta tela mostra os <strong>valores mais recentes das identidades</strong> de todas as coleções do banco de dados.<br/> Você pode definir um novo valor ou atualizar um existente para uma coleção.",
+    "prefixColumn": "Coluna <strong>“Prefixo do ID do documento”</strong>:<br/>Esta coluna mostra o nome da coleção para a qual um valor de identidade foi definido no servidor.",
+    "latestValueColumn": "Coluna <strong>“Último valor”</strong>:<br/>Esta coluna mostra o último número de identidade definido no servidor para cada coleção.<br/>O próximo ID de identidade criado para uma coleção usará o último número incrementado em 1 como valor no ID do documento gerado.",
+    "docsLink": "Documentação - Identidades"
+  }
+}

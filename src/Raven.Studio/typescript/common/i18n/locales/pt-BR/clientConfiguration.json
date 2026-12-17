@@ -1,0 +1,48 @@
+{
+  "title": "Configuração do cliente",
+  "loadError": "Não foi possível carregar a configuração do cliente",
+  "serverWideLinkTitle": "Ir para a tela de configuração do cliente em todo o servidor",
+  "serverWideLink": "Ir para a configuração do cliente em todo o servidor",
+  "useServerConfig": "Usar a configuração do servidor",
+  "useDatabaseConfig": "Usar a configuração do banco de dados",
+  "serverConfigHeading": "Configuração do servidor",
+  "serverSettingsTitle": "Configurações do servidor",
+  "databaseConfigHeading": "Configuração do banco de dados",
+  "identityPartsSeparator": {
+    "label": "Separador das partes da identidade",
+    "info": "Define o separador padrão dos IDs de documento gerados automaticamente (<i>Identity</i>, <i>HiLo</i> e <i>Server-side</i>).<br/>Use qualquer caractere, exceto <code>'|'</code> (barra vertical).",
+    "placeholder": "'/' (padrão)"
+  },
+  "maxRequests": {
+    "label": "Número máximo de requisições por sessão",
+    "serverInfo": "Define o limite de requisições (<code>Reads</code> e <code>Writes</code>) por sessão na API do cliente.",
+    "databaseInfo": "Define o limite de requisições<br/>(<code>Reads</code> e <code>Writes</code>) por sessão na API do cliente.",
+    "placeholder": "30 (padrão)"
+  },
+  "loadBalancing": {
+    "heading": "Balanceamento de carga das requisições do cliente",
+    "tutorialLinkTitle": "Ir para a documentação",
+    "tutorialLink": "Tutorial de balanceamento de carga",
+    "behaviorLabel": "Comportamento do balanceamento de carga",
+    "behaviorInfo": "Define o método de balanceamento de carga das requisições de <strong>leitura</strong> e <strong>gravação</strong>.",
+    "behaviorInfoNone": "<code>None</code><br/>Requisições de <strong>leitura</strong>: o nó de destino do cliente depende da configuração do comportamento de balanceamento de leitura.<br/>Requisições de <strong>gravação</strong>: são enviadas ao nó preferencial.",
+    "behaviorInfoSessionContext": "<code>Use session context</code><br/>Sessões com o mesmo contexto têm todas as requisições de <strong>leitura e gravação</strong> direcionadas ao mesmo nó.<br/>O contexto da sessão é calculado por hash a partir de uma string de contexto (fornecida pelo cliente) e de um valor de seed opcional.",
+    "nonePlaceholder": "Nenhum",
+    "seedLabel": "Seed",
+    "seedInfo": "Um número de seed opcional.<br/>Usado no hash do contexto da sessão.",
+    "seedPlaceholder": "0 (padrão)",
+    "readBehaviorLabel": "Comportamento do balanceamento de leitura",
+    "readBehaviorInfo": "Define o método de balanceamento de leitura que o cliente usa ao acessar um nó com requisições de <code>leitura</code>.<br/>As requisições de <code>gravação</code> são enviadas ao nó preferencial."
+  },
+  "about": {
+    "viewItem": "Esta é a tela de <strong>configuração do cliente do banco de dados</strong>.<br/>Os valores definidos aqui valem para qualquer cliente que se comunique com este banco de dados.",
+    "overrideServerWideItem": "Se a tela de <strong>configuração do cliente em todo o servidor</strong> tiver valores definidos,<br/> esta tela permite sobrescrevê-la<br/> e personalizar valores específicos para este banco de dados.",
+    "overrideClientItem": "Definir a configuração do cliente no servidor por esta tela <strong>sobrescreve</strong> as configurações existentes do cliente, definidas inicialmente pelo código do seu cliente.",
+    "updateItem": "Quando a configuração do cliente no servidor é modificada, o cliente em execução recebe as novas configurações na próxima vez que fizer uma requisição ao servidor.",
+    "dynamicControlItem": "Isso permite que os administradores <strong>controlem dinamicamente o comportamento do cliente</strong> mesmo depois de ele já estar em execução. Por ex., ajustar o balanceamento de carga das requisições do cliente em tempo real, conforme a demanda do sistema muda.",
+    "docsLink": "Documentação - Configuração do cliente"
+  },
+  "featureAvailability": {
+    "clientConfiguration": "Configuração do cliente"
+  }
+}

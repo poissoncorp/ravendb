@@ -1,0 +1,28 @@
+{
+    "taskType": {
+        "title": "タスクの種類",
+        "externalReplication": "外部レプリケーション",
+        "replicationHub": "Replication Hub",
+        "replicationSink": "Replication Sink",
+        "azureQueueStorageEtl": "Azure Queue Storage ETL",
+        "amazonSqsEtl": "Amazon SQS ETL",
+        "ai": "AI",
+        "periodicBackup": "定期バックアップ",
+        "subscription": "サブスクリプション",
+        "viewAllTitle": "継続タスクの画面を開いて、データベースのすべてのタスクを表示します",
+        "viewAll": "すべての継続タスクを表示"
+    },
+    "nodeType": {
+        "title": "ノードの種類",
+        "member": "Member",
+        "promotable": "Promotable",
+        "rehab": "Rehab"
+    },
+    "connectionStatus": {
+        "title": "接続状態",
+        "connection": "接続",
+        "partial": "部分的な接続 (ETL)",
+        "disabled": "無効な接続",
+        "broken": "切断された接続"
+    }
+}

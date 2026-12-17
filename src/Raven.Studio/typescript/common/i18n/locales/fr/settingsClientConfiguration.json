@@ -1,0 +1,18 @@
+{
+  "serverWideLinkTitle": "Aller à la vue Configuration du client à l'échelle du serveur",
+  "serverWideLink": "Aller à la vue Configuration du client à l'échelle du serveur",
+  "overrideServer": "Remplacer la configuration du serveur",
+  "columns": {
+    "database": "Configuration de la base de données",
+    "serverLinkTitle": "Aller à la configuration du client à l'échelle du serveur",
+    "server": "Configuration du serveur",
+    "effective": "Configuration effective"
+  },
+  "identityPartsSeparator": "Séparateur des parties d'identité",
+  "maxRequestsPerSession": "Nombre maximal de requêtes par session",
+  "maxRequestsPerSessionPlaceholder": "Saisissez le nombre de requêtes",
+  "useSessionContext": "Utiliser le contexte de session pour la répartition de charge",
+  "seed": "Seed",
+  "seedPlaceholder": "Saisissez un nombre",
+  "readBalanceBehavior": "Comportement de répartition des lectures"
+}

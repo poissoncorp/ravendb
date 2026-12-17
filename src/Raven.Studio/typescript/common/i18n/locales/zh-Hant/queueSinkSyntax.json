@@ -1,0 +1,33 @@
+{
+  "close": "關閉",
+  "samples": {
+    "title": "範例指令碼",
+    "assignCollection": "指定集合並寫入文件",
+    "mapAndPut": "對應並寫入文件",
+    "copyTitle": "複製程式碼範例",
+    "copied": "範例已複製到剪貼簿"
+  },
+  "methods": {
+    "title": "方法簽章",
+    "intro": "指令碼中可以使用以下函式：",
+    "fullList": "完整清單請參閱 RavenDB 線上說明文件。"
+  },
+  "functions": {
+    "documents": "文件：",
+    "load": "依 ID 載入文件",
+    "put": "依給定的名稱和資料寫入文件",
+    "del": "依 ID 刪除文件",
+    "counters": "計數器：",
+    "counter": "依文件或文件 ID 取得計數器的值",
+    "incrementCounter": "依文件或文件 ID 遞增計數器",
+    "deleteCounter": "依文件或文件 ID 刪除計數器",
+    "timeSeries": "時間序列：",
+    "timeSeriesGet": "取得時間序列項目",
+    "timeSeriesAppend": "向時間序列新增項目",
+    "timeSeriesDelete": "從時間序列中刪除項目",
+    "general": "一般：",
+    "output": "測試時輸出偵錯資訊",
+    "docsTitle": "前往指令碼函式說明文件",
+    "syntaxTutorial": "語法教學課程"
+  }
+}

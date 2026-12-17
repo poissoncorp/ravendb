@@ -1,0 +1,10 @@
+{
+    "title": "Rejouer les commandes de transaction",
+    "databaseName": "Nom de la base de données",
+    "selectDatabase": "Sélectionner une base de données",
+    "inputFile": "Fichier d'entrée",
+    "selectFile": "Sélectionner un fichier...",
+    "browse": "Parcourir",
+    "startReplay": "Démarrer le rejeu",
+    "nextTaskIdFailed": "Impossible d'obtenir l'ID de la tâche suivante."
+}

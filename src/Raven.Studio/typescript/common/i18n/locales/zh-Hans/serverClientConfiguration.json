@@ -1,0 +1,45 @@
+{
+  "title": "服务器级客户端配置",
+  "loadError": "无法加载客户端全局配置",
+  "identityPartsSeparator": {
+    "label": "标识部分分隔符",
+    "info": "设置自动生成的文档 ID（<i>Identity</i>、<i>HiLo</i> 和 <i>Server-side</i>）的默认分隔符。<br/>可使用除 <code>'|'</code>（竖线）以外的任意字符。",
+    "placeholder": "'/'（默认）"
+  },
+  "maximumNumberOfRequests": {
+    "label": "每个会话的最大请求数",
+    "info": "设置此数值可限制客户端 API 中每个会话的请求数（<code>Reads</code> 和 <code>Writes</code>）。",
+    "placeholder": "30（默认）"
+  },
+  "loadBalancing": {
+    "heading": "客户端请求负载均衡",
+    "tutorialTitle": "转到文档",
+    "tutorialLink": "负载均衡教程"
+  },
+  "loadBalanceBehavior": {
+    "label": "负载均衡行为",
+    "info": "设置 <strong>Read</strong> 和 <strong>Write</strong> 请求的负载均衡方式。",
+    "noneItem": "<code>None</code><br/><strong>Read</strong> 请求：客户端访问的节点取决于读取均衡行为配置。<br/><strong>Write</strong> 请求：将发送到首选节点。",
+    "sessionContextItem": "<code>Use session context</code><br/>分配了相同上下文的会话，其所有 <strong>Read 和 Write</strong> 请求都会路由到同一个节点。<br/>会话上下文由上下文字符串（由客户端提供）和可选的种子经哈希计算得出。"
+  },
+  "seed": {
+    "label": "种子",
+    "info": "可选的种子数值。<br/>用于对会话上下文进行哈希计算。",
+    "placeholder": "0（默认）"
+  },
+  "readBalanceBehavior": {
+    "label": "读取均衡行为",
+    "info": "设置客户端通过 <code>Read</code> 请求访问节点时使用的读取均衡方式。<br/><code>Write</code> 请求会发送到首选节点。"
+  },
+  "about": {
+    "thisView": "这是<strong>服务器级客户端配置</strong>视图。<br/>此处可用的客户端配置选项适用于与集群中任何数据库通信的所有客户端。",
+    "perDatabase": "这些值可以在<strong>数据库客户端配置</strong>视图中按数据库自定义。",
+    "override": "在此视图中设置服务器上的客户端配置，将<strong>覆盖</strong>客户端的现有设置，这些设置最初由客户端代码设置。",
+    "nextRequest": "修改服务器的客户端配置后，正在运行的客户端会在下次向服务器发出请求时收到更新后的设置。",
+    "dynamicControl": "这样管理员即使在客户端启动运行之后，也能<strong>动态控制客户端行为</strong>。例如，可以根据系统需求的变化，即时调整客户端请求的负载均衡。",
+    "docsLink": "帮助文档 - 客户端配置"
+  },
+  "featureAvailability": {
+    "clientConfiguration": "客户端配置"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "keyLabel": "Chave <small class=\"text-muted\">(codificação Base64)</small>",
+  "keyPlaceholder": "Chave",
+  "generateKeyTitle": "Gerar outra chave",
+  "qrCode": "Código QR:",
+  "validateFirst": "Valide o nome do banco de dados e a chave!",
+  "download": "Baixar a chave de criptografia",
+  "copyToClipboard": "Copiar para a área de transferência",
+  "copied": "Os dados da chave de criptografia foram copiados para a área de transferência",
+  "print": "Imprimir a chave de criptografia",
+  "savedConfirmation": "Salvei a chave de criptografia.",
+  "savedConfirmationRequired": "Confirme que você salvou a chave de criptografia",
+  "warning": {
+    "saveSafely_availableAgain": "Guarde esta chave em um local seguro.",
+    "saveSafely_notAvailableAgain": "Guarde esta chave em um local seguro. Ela não será exibida novamente.",
+    "loseAccess": "Se você perder esta chave, poderá perder o acesso aos seus dados!"
+  },
+  "keyFile": {
+    "databaseKey": "Chave de criptografia do banco de dados '{{databaseName}}': {{encryptionKey}}",
+    "databaseUsage": "Esta chave é usada para criptografar o banco de dados do RavenDB e é necessária para restaurá-lo.",
+    "databaseKeepSafe": "Guarde-a em um local privado e seguro, pois ela não será exibida novamente!",
+    "backupKey": "Chave de criptografia do backup do banco de dados '{{databaseName}}': {{encryptionKey}}",
+    "backupUsage": "Esta chave é usada para criptografar o backup e é necessária para restaurar o banco de dados.",
+    "serverWideBackupKey": "Chave de criptografia do backup em todo o servidor: {{encryptionKey}}",
+    "serverWideBackupUsage": "Esta chave é usada para criptografar o backup em todo o servidor e é necessária para restaurar os dados.",
+    "exportKey": "Chave de criptografia do banco de dados exportado '{{databaseName}}': {{encryptionKey}}",
+    "exportUsage": "Esta chave é usada para criptografar a exportação e é necessária para importar o banco de dados.",
+    "keepSafe": "Guarde-a em um local privado e seguro."
+  }
+}

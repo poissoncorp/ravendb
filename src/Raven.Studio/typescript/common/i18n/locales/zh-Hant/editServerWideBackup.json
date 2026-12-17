@@ -1,0 +1,81 @@
+{
+  "heading_new": "新增伺服器層級備份工作",
+  "heading_edit": "編輯伺服器層級備份工作",
+  "licenseRestrictedTooltip": "目前授權不支援此功能。<br /><a>升級方案</a>即可使用。",
+  "cancelTitle": "返回伺服器層級工作檢視",
+  "taskName": "工作名稱",
+  "taskNamePlaceholder": "輸入伺服器層級備份工作的名稱",
+  "taskState": "工作狀態",
+  "stateEnabled": "已啟用",
+  "stateDisabled": "已停用",
+  "backupUploadMode": "備份上傳模式",
+  "backupType": "備份類型",
+  "backupTypePlaceholder": "選取備份類型...",
+  "snapshotNotSupportedInSharded": "<icon/> 分片資料庫不支援快照",
+  "compressionAlgorithm": "壓縮演算法",
+  "compressionLevel": "壓縮等級",
+  "responsibleNodeTitle": "啟用後可為工作指定負責節點",
+  "setResponsibleNode": "指定負責節點",
+  "excludeIndexesTitle": "僅備份索引定義。還原時將根據這些定義重建索引。",
+  "excludeIndexes": "排除索引資料",
+  "excludeDatabases": {
+    "title": "選取要從伺服器層級備份中排除的資料庫",
+    "label": "排除資料庫",
+    "placeholder": "選取（或輸入）要排除的資料庫",
+    "add": "新增資料庫",
+    "excludedHeading": "已排除的資料庫：",
+    "removeTitle": "移除資料庫",
+    "shardedTitle": "分片資料庫不支援快照。現有和新增的分片資料庫都將從此工作中排除。",
+    "shardedExcluded": "由於不支援快照，下列所有分片資料庫都會<strong>自動排除</strong>"
+  },
+  "schedule": {
+    "heading": "排程",
+    "full": "完整",
+    "enableFull": "啟用完整備份",
+    "incremental": "增量",
+    "enableIncremental": "啟用增量備份"
+  },
+  "retention": {
+    "heading": "保留原則",
+    "limitByAge": "依保留時長限制備份數量",
+    "minimumRetentionTime": "最短保留時間"
+  },
+  "encryption": {
+    "heading": "加密",
+    "encryptBackup": "加密備份",
+    "allowUnencrypted": "允許對加密資料庫進行未加密備份",
+    "currentKey": "目前加密金鑰",
+    "currentKeyTitle": "此金鑰正在使用中",
+    "changeKey": "變更加密金鑰",
+    "keyConfigurationHeading": "加密金鑰組態",
+    "selectNewKeyHeading": "選取新的加密金鑰",
+    "keyUsageNote": "此處定義的加密金鑰僅在被備份的資料庫<strong>未加密</strong>時使用。<br/>如果被備份的資料庫<strong>已加密</strong>，備份將使用資料庫自身的金鑰。"
+  },
+  "destinationDisabled": "系統管理員已停用此目的地",
+  "popovers": {
+    "bucketRequired": "需要手動建立 Bucket，此伺服器層級備份才能正常工作。",
+    "storageContainerRequired": "需要手動建立儲存容器，此伺服器層級備份才能正常工作。",
+    "vaultRequired": "需要手動建立 Vault，此伺服器層級備份才能正常工作。",
+    "testCredentials": "可以使用「測試認證資訊」按鈕驗證其是否存在。",
+    "bucketNamingGuidelines": "Bucket 命名指南"
+  },
+  "about": {
+    "serverWideTask": "定義<strong>伺服器層級備份工作</strong>後，會為叢集中的每個資料庫建立一個持續的定期備份工作。",
+    "excludeItem": "可以選取要從工作中排除的資料庫。",
+    "configurationsItem": "伺服器層級工作中的組態將套用於為每個資料庫建立的對應持續備份工作。",
+    "configurationOptions": "可用的組態選項：",
+    "backupTypeItem": "自訂備份類型（備份或快照）",
+    "backupKindsItem": "選取完整備份和/或增量備份",
+    "retentionItem": "設定備份保留期限",
+    "destinationsItem": "指定備份檔案的儲存目的地",
+    "encryptionItem": "選取加密備份資料，以提高資料安全性",
+    "inAddition": "此外：",
+    "responsibleNodeItem": "可以指定負責處理此工作的節點。",
+    "disablingItem": "停用此工作會同時停用每個資料庫對應的工作。",
+    "docsLink": "說明文件 - 伺服器層級備份工作"
+  },
+  "featureAvailability": {
+    "serverWideBackups": "伺服器層級備份",
+    "snapshotBackups": "快照備份"
+  }
+}

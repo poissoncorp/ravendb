@@ -1,0 +1,68 @@
+{
+    "type": {
+        "listLabel": "Tipo de copia de seguridad",
+        "backup": {
+            "title": "Copia de seguridad"
+        },
+        "snapshot": {
+            "title": "Instantánea"
+        }
+    },
+    "settings": {
+        "additionalHeading": "Configuración adicional",
+        "encryptionHeading": "Cifrado",
+        "taskName": "Nombre de la tarea",
+        "taskState": "Estado de la tarea",
+        "stateEnabled": "Habilitado",
+        "stateDisabled": "Deshabilitado",
+        "uploadModeDefault": "Predeterminado",
+        "compressionAlgorithmDefault": "Predeterminado",
+        "compressionLevelOptimal": "Óptima",
+        "compressionLevelFastest": "Más rápida",
+        "maxReadOpsSwitch": "Establecer el máximo de operaciones de lectura por segundo",
+        "maxReadOps": "Máximo de operaciones de lectura por segundo"
+    },
+    "encryption": {
+        "key": "Clave",
+        "keySavedCheckbox": "He guardado la clave de cifrado",
+        "keyFileWarning": "Guárdala en un lugar privado y seguro."
+    },
+    "schedule": {
+        "fullEnableLabel": "Habilitar copia de seguridad completa",
+        "incrementalEnableLabel": "Habilitar copia de seguridad incremental"
+    },
+    "summary": {
+        "backupType": "Tipo de copia de seguridad",
+        "configurationSettings": "Ajustes de configuración",
+        "responsibleNode": "Nodo responsable",
+        "nodeValue": "Nodo {{nodeTag}}",
+        "destinations": "Destinos",
+        "destinationState": "Estado",
+        "destinationLocation": "Ubicación",
+        "testCredentials": "Probar credenciales",
+        "enabledValue": "Habilitado",
+        "disabledValue": "Deshabilitado"
+    },
+    "validation": {
+        "confirmKeySaved": "Confirma que has guardado la clave de cifrado"
+    },
+    "requiredFields": {
+        "responsibleNode": "Nodo responsable"
+    },
+    "infoHub": {
+        "optionsIntro": "Opciones de configuración disponibles:",
+        "typeItem": "Personaliza el tipo de copia (copia de seguridad o instantánea)",
+        "encryptionItem": "Cifra los datos de la copia de seguridad para mejorar su seguridad",
+        "docsLink": "Documentación - Copias de seguridad",
+        "manualIntro": "Genera una copia de seguridad puntual de esta base de datos.",
+        "manualAdHocItem": "Crear una copia de seguridad ad hoc puede ser esencial antes de una actualización o siempre que se necesite una copia fuera de programación.",
+        "periodicScheduleItem": "Elige copias de seguridad completas, incrementales o ambas",
+        "periodicInAddition": "Además:",
+        "periodicNodeItem": "Puedes establecer un nodo responsable de esta tarea",
+        "features": {
+            "periodicBackups": "Copias de seguridad periódicas",
+            "encryptedBackups": "Copias de seguridad cifradas",
+            "snapshotBackups": "Copias de seguridad de instantáneas"
+        }
+    }
+}

@@ -1,0 +1,9 @@
+{
+  "backTitle": "返回导入选项",
+  "routes": {
+    "migrateRavenDb": "从另一个 RavenDB 导入数据库",
+    "importCsv": "从 CSV 文件导入集合",
+    "importSql": "从 SQL 数据库导入",
+    "migrate": "迁移数据库"
+  }
+}

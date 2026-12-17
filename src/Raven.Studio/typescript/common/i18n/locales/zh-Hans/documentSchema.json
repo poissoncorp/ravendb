@@ -1,0 +1,144 @@
+{
+  "title": "文档 Schema",
+  "selectActions": {
+    "selectAllTitle": "全选或取消全选",
+    "selectAll": "全选",
+    "selected_other": "已选择 <strong>{{count}}</strong> 项",
+    "runTest": "运行测试",
+    "setStateTitle": "设置所选文档 Schema 的状态（启用/禁用）",
+    "setState": "设置状态",
+    "playgroundTitle": "打开 Playground，针对现有文档测试示例 Schema",
+    "playground": "Schema Playground",
+    "globalToggle_enable": "启用 Schema 验证",
+    "globalToggle_disable": "禁用 Schema 验证"
+  },
+  "globalConfirm": {
+    "title_enable": "确定要全局启用 Schema 验证吗？",
+    "title_disable": "确定要全局禁用 Schema 验证吗？",
+    "message_enable": "此操作将为数据库中的所有集合<b>全局启用 Schema 验证</b>，文档将按其定义的 Schema 进行验证。如果某个 Schema 已<b>单独禁用</b>验证，则需要<b>手动启用</b>。全局设置不会覆盖各 Schema 的单独配置。",
+    "message_disable": "此操作将为数据库中的所有集合禁用 Schema 验证，文档将不再按其 Schema 进行验证。"
+  },
+  "filter": {
+    "collectionLabel": "按集合筛选",
+    "collectionPlaceholder": "所有集合",
+    "stateLabel": "按状态筛选",
+    "all": "全部"
+  },
+  "status": {
+    "enabled": "已启用",
+    "disabled": "已禁用"
+  },
+  "actions": {
+    "enable": "启用",
+    "disable": "禁用"
+  },
+  "list": {
+    "addNewTitle": "点击为集合添加新 Schema",
+    "addNew": "添加",
+    "heading": "集合专用文档 Schema",
+    "headingInfo": "为每个集合定义和管理 JSON Schema",
+    "loadError": "无法加载文档 Schema，请稍后重试。",
+    "empty": "没有集合专用文档 Schema。"
+  },
+  "item": {
+    "testUnsavedPopover": "必须先保存 Schema，才能针对现有文档进行测试。",
+    "testTitle": "点击针对现有文档测试此 Schema",
+    "saveTitle": "保存对此 Schema 的更改",
+    "editTitle": "编辑此 Schema",
+    "discardTitle": "放弃对此 Schema 的更改",
+    "discard": "放弃",
+    "deleteTitle": "删除此 Schema",
+    "readOnlyLabel": "文档 Schema（只读）",
+    "collectionLabel": "集合",
+    "collectionPlaceholder": "选择集合（或输入新集合）",
+    "schemaLabel": "文档 Schema",
+    "schemaInfo": "编辑该集合中文档的 JSON Schema",
+    "newTitle": "新建集合 Schema"
+  },
+  "validation": {
+    "collectionExists": "该集合的 Schema 已存在",
+    "invalidJson": "JSON 无效",
+    "notJsonSchema": "JSON 不符合 JSON Schema 规范",
+    "missingPropertiesOrType": "Schema 必须定义 'properties' 或 'type'",
+    "invalidJsonSchema": "JSON Schema 无效：{{message}}"
+  },
+  "deleteModal": {
+    "titleBulk_other": "确定要删除 <b>{{count}}</b> 个集合的 Schema 吗？",
+    "title": "确定要删除 <b>{{name}}</b> 的 Schema 吗？",
+    "messageBulk": "此操作将永久删除所选集合的 JSON Schema，且无法撤销。",
+    "message": "此操作将永久删除集合 {{name}} 的 JSON Schema，且无法撤销。",
+    "confirmQuestion": "确定要继续吗？",
+    "close": "关闭",
+    "deleteSchema": "删除 Schema",
+    "deleteSchemas": "删除 Schema"
+  },
+  "operationConfirm": {
+    "enableTitle": "即将<strong>启用</strong>以下文档 Schema",
+    "enableSkipping": "已跳过已启用的 Schema",
+    "disableTitle": "即将<strong>禁用</strong>以下文档 Schema",
+    "disableSkipping": "已跳过已禁用的 Schema"
+  },
+  "about": {
+    "defineSchema": "在此视图中，可使用标准的 <a>JSON Schema 格式</a>为<strong>每个集合定义 JSON Schema</strong>。",
+    "enforced": "在以下场景中，会<strong>强制</strong>按已定义的 Schema 验证文档：",
+    "enforcedSession": "通过<i>会话</i>和<i>批量插入</i>插入文档：无效文档会被拒绝。",
+    "enforcedPatch": "通过<i>按查询 Patch</i> 插入文档：遇到无效文档时操作停止。",
+    "enforcedImport": "导入数据库：无效文档会被跳过。",
+    "enforcedEtl": "RavenDB ETL 任务：如果任务生成的文档对目标数据库无效，则整个批次会被拒绝，任务进入重试循环，直到问题解决。",
+    "bypassed": "在以下场景中，验证会被<strong>绕过</strong>（跳过）：",
+    "bypassedInternalReplication": "内部复制",
+    "bypassedExternalReplication": "外部复制",
+    "bypassedRestore": "从备份还原数据库",
+    "keywords": "RavenDB 会验证大多数标准 JSON Schema 关键字，<strong>以下除外</strong>：",
+    "keywordsUnevaluated": "不验证 <code>unevaluatedProperties</code> 关键字。",
+    "keywordsRecursive": "不支持递归引用。",
+    "enableDisable": "定义 Schema 后，可在此视图中按集合或为所有集合全局启用或禁用 Schema 验证。",
+    "revisionsNote": "注意：如果集合已定义并启用验证 Schema，则无法将其文档回退到以前的修订。",
+    "playground": "如需在不保存的情况下测试 JSON Schema，请使用 <strong>Schema Playground</strong>。"
+  },
+  "featureAvailability": {
+    "schemaValidation": "Schema 验证"
+  },
+  "syntaxHelp": "集合 <code>Employees</code> 中文档的示例 Schema：",
+  "playground": {
+    "title": "文档 Schema Playground",
+    "intro": "无需影响已保存的 Schema 定义，即可快速创建 Schema 并针对文档进行测试。<br/> Schema Playground 是临时工作区，可在其中放心尝试各种 Schema。",
+    "runTest": "运行测试",
+    "addNew": "添加",
+    "heading": "各集合的示例文档 Schema",
+    "headingInfo": "定义示例 Schema，针对现有文档进行测试",
+    "sampleName": "示例文档 Schema {{number}}",
+    "collectionLabel": "集合",
+    "collectionPlaceholder": "选择集合",
+    "schemaLabel": "文档 Schema",
+    "schemaInfo": "输入 JSON Schema，针对所选集合进行测试。它不会被保存，也不会修改现有 Schema 定义。",
+    "about": {
+      "test": "在此 Playground 中，可测试文档对示例 JSON Schema 的验证情况。",
+      "safe": "这是安全的临时工作区，不会更改现有文档或已保存的 Schema 定义。",
+      "steps": "为每个集合定义一个或多个示例 Schema，运行测试，然后查看发现的验证错误。"
+    }
+  },
+  "validationTest": {
+    "title": "验证 Schema 测试",
+    "running": "正在运行验证 Schema 测试...",
+    "documentsTested_other": "已测试 {{validated}} / {{count}} 个文档",
+    "unexpectedError": "验证期间出现意外错误。",
+    "aboutToTest": "即将针对以下集合的示例 Schema 测试文档：",
+    "invalidFound_other": "根据示例 Schema，发现 <b>{{count}} 个无效文档</b>。",
+    "allValid": "<success><icon/><b>所有文档均已通过验证</b></success>，符合示例 Schema，未发现错误。",
+    "collectionAllValid": "全部有效",
+    "collectionInvalid_other": "{{count}} 个无效",
+    "outOfDocuments_other": "（共 {{count}} 个文档）",
+    "documentCount_other": "（{{count}} 个文档）",
+    "testSettings": "测试设置",
+    "testSettingsInfo": "指定最大文档数和运行时间，留空表示不限制。",
+    "maxDocumentsLabel": "最多扫描文档数（每个集合）",
+    "maxDocumentsAddon": "个文档",
+    "maxErrorsLabel": "最多返回错误消息数（每个集合）",
+    "maxErrorsAddon": "个错误",
+    "unlimitedPlaceholder": "例如 1000（默认：不限制）",
+    "abort": "中止操作",
+    "runTest": "运行测试",
+    "errorMessageColumn": "错误消息"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "文件壓縮",
+  "loadError": "無法載入文件壓縮組態",
+  "storageReportLink": "儲存空間報告",
+  "compressedDocuments": "將被壓縮的文件：",
+  "newDocumentsItem_all": "在所有集合中新建的文件",
+  "newDocumentsItem_selected": "在所選集合中新建的文件",
+  "modifiedDocumentsItem_all": "在所有集合中經修改並儲存的現有文件",
+  "modifiedDocumentsItem_selected": "在所選集合中經修改並儲存的現有文件",
+  "compressRevisionsSwitch": "壓縮所有集合的修訂",
+  "about": {
+    "storageItem": "啟用文件壓縮可達成高效的資料儲存。<br/>使用 zstd 壓縮演算法可減少儲存空間佔用。",
+    "scopeItem": "可為所有集合、所選集合以及所有修訂設定文件壓縮。",
+    "docsLink": "說明文件 - 文件壓縮"
+  }
+}

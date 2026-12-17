@@ -1,0 +1,82 @@
+{
+  "loadError": "無法載入集合",
+  "collectionRemoved": "已移除 {{collectionName}}",
+  "toolbar": {
+    "newDocument": "新增文件",
+    "moreOptions": "更多選項",
+    "newDocumentInCollection": "在目前集合中新增文件",
+    "dataChanged": "資料已變更。結果可能包含重複項目或過時的項目。",
+    "queryTitle": "查詢目前集合",
+    "query": "查詢",
+    "recentQueryName": "最近的查詢（{{collectionName}}）",
+    "displayTitle": "顯示設定",
+    "displayTitle_custom": "正在使用自訂欄及其順序",
+    "display": "顯示",
+    "columnLayoutSettings": "欄位版面配置設定",
+    "paginationNotAvailable": "分片資料庫不支援分頁",
+    "paginationTitle": "分頁顯示文件，而不是捲動瀏覽",
+    "pagination": "分頁"
+  },
+  "export": {
+    "title": "將文件匯出為 CSV/JSON",
+    "button": "匯出到檔案",
+    "formatLabel": "格式",
+    "columnsLabel": "欄",
+    "columns": {
+      "all": "全部",
+      "visible": "可見"
+    },
+    "exportButton": "匯出"
+  },
+  "columns": {
+    "selectAll": "選取所有文件",
+    "selectDocument": "選取文件",
+    "id": "Id",
+    "lastModified": "上次修改時間",
+    "collection": "集合",
+    "documentNoLongerExists": "文件已不存在"
+  },
+  "itemsName": "文件",
+  "emptyMessage_allDocuments": "資料庫中沒有文件",
+  "emptyMessage_collection": "集合是空的",
+  "selection": {
+    "selectedCount_other": "已選取 <strong>{{formattedCount}}</strong> 項",
+    "selectAll_other": "選取全部 {{formattedCount}} 項",
+    "copyLimit_other": "最多只能複製 {{count}} 份文件",
+    "copy": "複製",
+    "moreCopyOptions": "更多複製選項",
+    "copyIds": "複製 ID",
+    "clearSelection": "清除選取",
+    "deleteConfirmTitle_other": "確定要刪除 {{formattedCount}} 份文件嗎？",
+    "deleteSuccess": {
+      "single": "已刪除 {{id}}",
+      "many_other": "已刪除 {{count}} 份文件"
+    },
+    "deleteFailed": {
+      "single": "無法刪除 {{id}}",
+      "many_other": "無法刪除 {{count}} 份文件"
+    },
+    "copyFailed": "無法複製文件",
+    "documentsNoLongerExist": "以下文件已不存在：{{ids}}",
+    "copyDocumentsTitle": "文件",
+    "copyIdsTitle": "文件 ID"
+  },
+  "copyModal": {
+    "close": "關閉",
+    "copied": "已複製到剪貼簿",
+    "copyToClipboard": "複製到剪貼簿"
+  },
+  "deleteModal": {
+    "title_all": "確定要刪除所有文件嗎？",
+    "title_selected": "確定要刪除所選文件嗎？",
+    "info_allFromAllCollections_other": "將刪除<b>所有</b>集合中的所有文件（{{formattedCount}} 份文件）。",
+    "info_selectedFromAllCollections_other": "將刪除<b>所有</b>集合中的所選文件（{{formattedCount}} 份文件）。",
+    "info_allFromCollection_other": "將刪除集合 <b>{{collectionName}}</b> 中的所有文件（{{formattedCount}} 份文件）。",
+    "info_selectedFromCollection_other": "將刪除集合 <b>{{collectionName}}</b> 中的所選文件（{{formattedCount}} 份文件）。",
+    "typeToConfirm": "輸入 DELETE 以確認",
+    "requireTypedConfirmation": "需要輸入確認",
+    "loadSettingsFailed": "無法載入 Studio 全域設定",
+    "collectionDeleted": "已刪除集合 {{collectionName}}",
+    "documentsDeleted_other": "已從 {{collectionName}} 刪除 {{formattedCount}} 份文件"
+  }
+}

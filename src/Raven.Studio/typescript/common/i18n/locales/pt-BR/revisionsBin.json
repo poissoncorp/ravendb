@@ -1,0 +1,15 @@
+{
+  "selectionLabel": "Seleção",
+  "dataChanged": "Os dados mudaram. Os resultados podem conter duplicatas ou entradas desatualizadas.",
+  "emptyBin": "A lixeira de revisões está vazia.",
+  "columns": {
+    "id": "ID",
+    "changeVector": "Change Vector",
+    "deletionDate": "Data de exclusão"
+  },
+  "deleteConfirm": {
+    "title": "Excluir revisões?",
+    "message": "Os itens “Revisão de exclusão” selecionados serão removidos,<br/>e todas as revisões associadas a eles serão excluídas permanentemente.<br/><br/>Esta ação não pode ser desfeita.",
+    "confirmButton": "Sim, excluir"
+  }
+}

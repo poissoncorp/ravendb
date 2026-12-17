@@ -1,0 +1,16 @@
+{
+    "nameLabel": "Nom",
+    "nameTitle": "Saisissez le nom de votre choix pour cette chaîne de connexion",
+    "namePlaceholder": "Saisissez un nom pour la chaîne de connexion",
+    "databaseLabel": "Base de données",
+    "databasePlaceholder": "Saisissez la base de données de la chaîne de connexion",
+    "databaseTitle": "Base de données de destination",
+    "discoveryUrls": {
+        "label": "URL de découverte",
+        "placeholder": "Saisissez l'URL de découverte à ajouter",
+        "addButton": "Ajouter l'URL",
+        "testFailedTitle": "Échec du test de connexion !",
+        "removeTitle": "Supprimer l'URL",
+        "testTitle": "Tester la connexion à l'URL"
+    }
+}

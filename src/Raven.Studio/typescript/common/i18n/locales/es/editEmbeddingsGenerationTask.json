@@ -1,0 +1,97 @@
+{
+  "heading_new": "Nueva generación de embeddings",
+  "heading_edit": "Editar generación de embeddings",
+  "about": {
+    "intro": "En esta vista puedes configurar una tarea en curso que genere embeddings a partir del contenido de tus documentos con un servicio de IA.<br/>Los embeddings generados se guardan en una colección propia y se pueden usar para la búsqueda vectorial.",
+    "configurationIncludes": "La configuración incluye:",
+    "destination": "<strong>Servicio de IA de destino:</strong><br/>Selecciona una <a>cadena de conexión</a> para indicar qué servicio de IA y qué modelo se usarán.",
+    "sourceData": "<strong>Datos de origen:</strong><br/>Selecciona la colección de origen. Extrae el texto directamente de las propiedades del documento o transfórmalo con un script. Define el método de chunking para dividir el contenido.",
+    "quantization": "<strong>Método de cuantización:</strong><br/>Elige el formato en el que se guardan los embeddings generados.",
+    "expiration": "<strong>Expiración de los embeddings:</strong><br/>Establece cuánto tiempo se conservan en la base de datos los embeddings generados.",
+    "queryTime": "<strong>Configuración en el momento de la consulta:</strong><br/>También se generan embeddings para los términos de búsqueda de las consultas de búsqueda vectorial. Configura el chunking y la expiración de la caché de estos embeddings.",
+    "ongoingProcessing": "<strong>Procesamiento continuo:</strong><br/>Cada vez que se modifica un documento de la colección seleccionada, la tarea se activa para extraer el texto actualizado y regenerar sus embeddings.",
+    "overviewDocsLink": "Documentación - Resumen de la generación de embeddings",
+    "taskDocsLink": "Documentación - La tarea de generación de embeddings",
+    "chunkingDocsLink": "Documentación - Métodos de chunking y tokens",
+    "quantizationDocsLink": "Documentación - Opciones de cuantización"
+  },
+  "featureAvailability": {
+    "embeddedModel": "Modelo integrado",
+    "externalModels": "Modelos externos"
+  },
+  "task": {
+    "nameLabel": "Nombre de la tarea",
+    "namePlaceholder": "Escribe un nombre descriptivo para la tarea de IA",
+    "identifierLabel": "Identificador",
+    "identifierInfo": "Un identificador único que se usa en las rutas de los documentos.<br/>Si no se indica, se genera automáticamente a partir del nombre de la tarea.",
+    "identifierPlaceholder": "Escribe un identificador (opcional)",
+    "regenerateIdentifierTitle": "Haz clic para generar el identificador a partir del nombre de la tarea",
+    "regenerateIdentifier": "Regenerar",
+    "stateLabel": "Estado de la tarea",
+    "stateEnabled": "Habilitada",
+    "stateDisabled": "Deshabilitada",
+    "encryptedDatabase": "Nota: la base de datos <strong>{{databaseName}}</strong> está cifrada",
+    "allowNonEncryptedChannel": "Permitir la tarea en un canal de comunicación sin cifrar",
+    "responsibleNodeShardedTitle": "No se admite en bases de datos con sharding",
+    "responsibleNodeTitle": "Actívalo para establecer un nodo responsable de la tarea",
+    "responsibleNodeToggle": "Establecer nodo responsable",
+    "connectionStringLabel": "Cadena de conexión",
+    "selectConnectionString": "Selecciona una cadena de conexión",
+    "createConnectionString": "Crear una cadena de conexión de IA"
+  },
+  "testConnection": {
+    "title": "Probar la conexión con el servicio de IA",
+    "button": "Probar conexión",
+    "connectionStringNotFound": "No se encontró la cadena de conexión",
+    "connectionStringNotFoundTitle": "Advertencia",
+    "success": "Se conectó correctamente al servidor",
+    "failed": "La prueba de conexión falló: {{error}}",
+    "hideDetails": "ocultar detalles",
+    "showDetails": "mostrar detalles"
+  },
+  "documentExpiration": {
+    "enable": "Habilitar la expiración de documentos",
+    "info": "Los embeddings creados por esta tarea se guardarán en caché.<br/>Para que caduquen y se eliminen pasado el tiempo indicado, habilita la “expiración de documentos”."
+  },
+  "source": {
+    "collectionLabel": "Colección",
+    "collectionPlaceholder": "Selecciona (o escribe) una colección",
+    "embeddingsSourceLabel": "Origen de los embeddings",
+    "selectEmbeddingsSource": "Selecciona un origen de embeddings",
+    "script": "Script",
+    "paths": "Rutas",
+    "pathConfigurations": "Configuración de rutas",
+    "sourceTextPath": "Ruta del texto de origen",
+    "sourceTextPathPlaceholder": "Escribe la ruta del texto de origen",
+    "addPathConfiguration": "Agregar configuración de ruta",
+    "pathColumn": "Ruta",
+    "removePathTitle": "Quitar ruta",
+    "scriptLabel": "Script",
+    "syntax": "Sintaxis"
+  },
+  "chunking": {
+    "chunkingMethod": "Método de chunking",
+    "chunkingMethodInfo": "El método de chunking seleccionado se usará de forma predeterminada cuando el script no indique ningún método concreto.",
+    "maxTokensPerChunk": "Máximo de tokens por chunk",
+    "overlapTokens": "Tokens de superposición",
+    "defaultPlaceholder": "Predeterminado: {{value}}",
+    "defaultValueInfo": "Este valor se usará de forma predeterminada cuando el script no establezca ningún valor concreto.",
+    "overlapTokensApplicability": "Solo se aplica cuando el método de chunking es<br/><em>“Texto sin formato: dividir párrafos”</em> o <em>“Markdown: dividir párrafos”</em>."
+  },
+  "quantization": {
+    "label": "Cuantización",
+    "info": "Elige el formato en el que se guardan los vectores de embeddings que generará el modelo de IA:",
+    "single": "<code>Single</code>: sin cuantización.<br/>Un valor de coma flotante de 32 bits por dimensión.<br/>Ofrece la representación vectorial más precisa.",
+    "int8": "<code>Int8</code>: un valor entero de 8 bits por dimensión.<br/>Reduce el tamaño de almacenamiento unas 4 veces.<br/>Ofrece buen rendimiento con una pérdida de precisión moderada.",
+    "binary": "<code>Binary</code>: 1 bit por dimensión.<br/>Minimiza el uso de almacenamiento y permite una búsqueda muy rápida, pero con una pérdida de precisión muy alta. Es adecuado cuando basta una similitud aproximada."
+  },
+  "cacheExpiration": {
+    "label": "Expiración de la caché de embeddings",
+    "info": "Establece cuánto tiempo se conservan en la base de datos los embeddings generados."
+  },
+  "regenerateEmbeddings": "Regenerar los embeddings de todos los documentos",
+  "querying": {
+    "title": "Consultas",
+    "info": "Al hacer una consulta de búsqueda vectorial, también se generan embeddings a partir del <strong>término de búsqueda</strong> indicado para compararlos con los vectores almacenados.<br/>Las opciones siguientes se aplican al término de búsqueda de la consulta."
+  }
+}

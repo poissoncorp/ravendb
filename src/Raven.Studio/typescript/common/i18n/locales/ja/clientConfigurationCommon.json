@@ -1,0 +1,14 @@
+{
+    "readBalanceBehavior": {
+        "none": "なし",
+        "roundRobin": "ラウンドロビン",
+        "fastestNode": "最速のノード"
+    },
+    "loadBalanceBehavior": {
+        "none": "なし",
+        "useSessionContext": "セッションコンテキストを使用"
+    },
+    "validation": {
+        "identityPartsSeparatorPipe": "アイデンティティの区切り文字に '|' は設定できません"
+    }
+}

@@ -1,0 +1,27 @@
+{
+  "title": "サーバー全体のアナライザー",
+  "addButton": "サーバー全体のカスタムアナライザーを追加",
+  "heading": "サーバー全体のカスタムアナライザー",
+  "loadError": "カスタムアナライザーを読み込めませんでした",
+  "empty": "サーバー全体のカスタムアナライザーは定義されていません",
+  "item": {
+    "newNameFallback": "新しいアナライザー名",
+    "saveButton": "変更を保存",
+    "discardButton": "破棄",
+    "nameLabel": "名前",
+    "namePlaceholder": "アナライザー名を入力",
+    "loadFromFile": "ファイルから読み込む"
+  },
+  "about": {
+    "analyzers": "<strong>アナライザー</strong>は、インデックスがインデックスフィールドをトークン (ターム) に分割するために使用します。<br/>アナライザーは、フィールドをどのようにトークン化するかを定義します。<br/>インデックスをクエリするとき、これらのタームは検索条件の定義とクエリ結果の絞り込みに使用されます。",
+    "inThisView": "<strong>この画面</strong>では、RavenDB に付属する既存のアナライザーに加えて、独自のアナライザーを追加できます。ここで追加したカスタムアナライザーは、クラスター内のすべてのデータベースのインデックスで使用できます。",
+    "provideCode": "エディターに <code>C#</code> のコードを入力するか、ファイルから読み込んでください。",
+    "nameItem": "アナライザー名は、コード内のアナライザーのクラス名と同じにする必要があります。",
+    "inheritItem": "<code>Lucene.Net.Analysis.Analyzer</code> を継承します",
+    "compilableItem": "コードはコンパイル可能で、必要な <code>using</code> ステートメントをすべて含める必要があります。",
+    "docsLink": "ヘルプ - カスタムアナライザー"
+  },
+  "featureAvailability": {
+    "serverWide": "サーバー全体のカスタムアナライザー"
+  }
+}

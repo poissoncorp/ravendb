@@ -1,0 +1,26 @@
+{
+  "title": "Configurações do servidor",
+  "noAccess": {
+    "badge": "Acesso insuficiente",
+    "message": "Você não tem autorização para ver esta página"
+  },
+  "loadError": "Erro ao carregar as configurações do servidor",
+  "columns": {
+    "configurationKey": "Chave de configuração",
+    "effectiveValue": "Valor efetivo",
+    "origin": "Origem"
+  },
+  "origin": {
+    "serverDescription": "O valor foi personalizado e substitui as configurações padrão",
+    "defaultDescription": "Nenhum valor personalizado foi definido"
+  },
+  "about": {
+    "intro": "A tela de <strong>configurações do servidor</strong> exibe todas as chaves de configuração do servidor.",
+    "configurationKeyItem": "<strong>Chave de configuração</strong>:<br/> A chave aparece em laranja se um valor foi personalizado.<br/> A chave aparece em verde se o valor padrão está em uso.",
+    "effectiveValueItem": "<strong>Valor efetivo</strong>:<br/> O valor ativo aplicado no momento à chave de configuração.",
+    "originItem": "<strong>Origem</strong>:<br/> \"Server\" indica que a chave de configuração foi personalizada.<br/> \"Default\" indica que nenhum valor personalizado foi definido.",
+    "readOnly": "Esta tela é somente leitura.<br/> Os valores de escopo de todo o servidor podem ser personalizados por variáveis de ambiente, pelo arquivo <i>settings.json</i> ou por argumentos de linha de comando, como explicado na <a>visão geral da configuração</a>.",
+    "databaseOverride": "Algumas chaves de configuração podem ser substituídas por um valor específico do banco de dados,<br/> que tem precedência sobre a chave de configuração de todo o servidor para esse banco de dados.<br/> Para modificar as chaves de configuração de um banco de dados específico, acesse a tela de <strong>configurações do banco de dados</strong>.",
+    "docsLink": "Documentação - Visão geral da configuração"
+  }
+}

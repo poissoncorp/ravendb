@@ -1,0 +1,20 @@
+{
+    "errorMessage": "{{row}},{{column}}: エラー: {{text}}",
+    "loadSampleConfirm": {
+        "title": "サンプルをエディターに読み込みますか？",
+        "message": "エディターの現在の内容は置き換えられます。",
+        "confirm": "読み込む"
+    },
+    "fullScreenHint": "Shift+F11 キーで全画面表示にします",
+    "samplesPlaceholder": "// 入力を開始するか、<button>サンプルを参照</button>してください",
+    "actions": {
+        "browseSamples": "サンプルを参照",
+        "resizeToContent": "内容に合わせてサイズ変更",
+        "format": "整形",
+        "fullScreen": "全画面表示",
+        "syntaxHelp": "構文ヘルプ",
+        "loadFromFile": "ファイルから読み込む",
+        "toggleNewLines": "改行の表示を切り替え",
+        "invalidJson": "ドキュメントのデータが有効な JSON 式ではありません。"
+    }
+}

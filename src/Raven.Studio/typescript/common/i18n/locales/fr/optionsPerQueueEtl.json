@@ -1,0 +1,16 @@
+{
+  "topic": {
+    "title": "Options par topic",
+    "addOptions": "Ajouter des options de topic",
+    "namePlaceholder": "Nom du topic",
+    "removeTitle": "Supprimer cette option de topic"
+  },
+  "queue": {
+    "title": "Options par file d'attente",
+    "addOptions": "Ajouter des options de file d'attente",
+    "namePlaceholder": "Nom de la file d'attente",
+    "removeTitle": "Supprimer cette option de file d'attente"
+  },
+  "noOptions": "Aucune option de file d'attente n'a été définie",
+  "deleteProcessedDocuments": "Supprimer les documents traités"
+}

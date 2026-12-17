@@ -1,0 +1,11 @@
+{
+  "deleteConfirm": {
+    "intro_other": "将删除 <strong>{{count}}</strong> 个索引：",
+    "reduceResultsCollections": "（Reduce 结果集合：{{reduceOutputCollection}}）",
+    "reduceResultsCollections_withReference": "（Reduce 结果集合：{{reduceOutputCollection}}、{{referenceCollection}}）",
+    "skippingLocked": "跳过已锁定的索引：",
+    "reduceResultsWarning": "这些索引创建了“Reduce 结果集合”。",
+    "reduceResultsNote": "<strong>注意</strong>：<br/>点击“删除”会移除索引，但不会移除 Reduce 结果集合。需要手动删除这些集合中的文档。",
+    "reduceResultsImportant": "<strong>重要</strong>：<br/>在集群中运行时，必须在<strong>每个节点上分别</strong>删除这些文档，因为文档的删除不会在节点之间复制。"
+  }
+}

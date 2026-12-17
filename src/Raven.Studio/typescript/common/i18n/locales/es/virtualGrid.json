@@ -1,0 +1,48 @@
+{
+    "columns": {
+        "toggleSelection": "Alternar selección",
+        "preview": "Vista previa",
+        "previewTitle": "Mostrar la vista previa del elemento",
+        "node": "Nodo",
+        "nodes": "Nodos",
+        "timeSeries": "Series temporales",
+        "documentFlags": "Flags del documento"
+    },
+    "row": {
+        "loadError": "No se pudieron cargar los datos"
+    },
+    "cell": {
+        "error": "Error",
+        "goToNode": "Ir a {{description}} en el nodo {{nodeTag}}"
+    },
+    "flags": {
+        "attachments": "Archivos adjuntos",
+        "revisions": "Revisiones",
+        "counters": "Contadores",
+        "timeSeries": "Series temporales",
+        "archived": "Archivado",
+        "shard": "Shard n.º"
+    },
+    "timeSeries": {
+        "iconTitle": "Series temporales",
+        "points": "Puntos",
+        "buckets": "Buckets",
+        "dateRange": "Intervalo de fechas",
+        "notAvailable": "N/D",
+        "showValues": "Mostrar los valores de la serie temporal",
+        "plotTitle": "Representar la serie temporal en un gráfico",
+        "plotTitle_noData": "No hay datos para representar",
+        "plotTitle_groupedByTag": "El gráfico solo está disponible cuando los datos de la serie temporal no están agrupados por “tag”"
+    },
+    "preview": {
+        "dateLabel_utc": "UTC:",
+        "dateLabel_local": "Local:",
+        "relative": "Relativa:",
+        "copyToClipboard": "Copiar al portapapeles",
+        "copied": "Copiado",
+        "copiedMessage": "Se copió el elemento al portapapeles",
+        "documentTitle": "Vista previa del documento",
+        "documentIdTitle": "Documento: {{id}}",
+        "documentIdTitle_sharded": "Documento: {{id}} (shard n.º {{shardNumber}})"
+    }
+}

@@ -1,0 +1,54 @@
+{
+  "analyzers": {
+    "deleteSucceeded": "已刪除伺服器層級自訂分析器：{{name}}",
+    "deleteFailed": "無法刪除伺服器層級自訂分析器：{{name}}",
+    "getFailed": "無法取得伺服器層級自訂分析器",
+    "saveSucceeded": "已儲存伺服器層級自訂分析器 {{name}}",
+    "saveFailed": "無法儲存伺服器層級自訂分析器"
+  },
+  "connectionStrings": {
+    "deleteSucceeded": "已刪除伺服器層級連接字串：{{name}}",
+    "deleteFailed": "無法刪除伺服器層級連接字串：{{name}}",
+    "getFailed": "無法取得伺服器層級連接字串",
+    "saveFailed": "無法儲存伺服器層級連接字串",
+    "saveSucceeded": "伺服器層級連接字串已儲存",
+    "testFailed": {
+      "ai": "無法測試 AI 連線",
+      "amazonSqs": "無法測試 Amazon SQS 伺服器連線",
+      "azureQueueStorage": "無法測試 Azure Queue Storage 伺服器連線",
+      "azureServiceBus": "無法測試 Azure Service Bus 伺服器連線",
+      "elasticSearch": "無法測試 Elasticsearch 連線",
+      "kafka": "無法測試 Kafka 伺服器連線",
+      "rabbitMq": "無法測試 RabbitMQ 伺服器連線",
+      "snowflake": "無法測試 Snowflake 連線",
+      "sql": "無法測試 SQL 連線"
+    }
+  },
+  "sorters": {
+    "deleteSucceeded": "已刪除伺服器層級自訂排序器：{{name}}",
+    "deleteFailed": "無法刪除伺服器層級自訂排序器：{{name}}",
+    "getFailed": "無法取得伺服器層級自訂排序器",
+    "saveSucceeded": "已儲存伺服器層級自訂排序器 {{name}}",
+    "saveFailed": "無法儲存伺服器層級自訂排序器"
+  },
+  "tasks": {
+    "deleteFailed": "無法刪除伺服器層級 {{type}} 工作：{{name}}",
+    "getFailed": "無法取得伺服器層級工作：{{name}}",
+    "getAllFailed": "無法取得所有伺服器層級工作",
+    "getBackupConfigFailed": "無法取得伺服器層級組態",
+    "getBackupLocationFailed": "無法計算完整備份路徑",
+    "getInfoFailed": "無法取得伺服器層級 {{type}} 工作 {{name}} 的資訊。",
+    "backupSaved_created": "伺服器層級備份工作已建立",
+    "backupSaved_updated": "伺服器層級備份工作已更新",
+    "saveBackupFailed": "無法儲存伺服器層級備份工作：{{name}}",
+    "externalReplicationSaved_created": "伺服器層級外部複寫工作已建立",
+    "externalReplicationSaved_updated": "伺服器層級外部複寫工作已更新",
+    "saveExternalReplicationFailed": "無法儲存伺服器層級外部複寫工作：{{name}}",
+    "toggleFailed_disable": "無法停用伺服器層級工作 {{name}}。",
+    "toggleFailed_enable": "無法啟用伺服器層級工作 {{name}}。"
+  },
+  "backupCredentials": {
+    "testFailed": "無法測試連線",
+    "connectionFailed": "無法連線到 {{type}}"
+  }
+}

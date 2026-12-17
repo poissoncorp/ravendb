@@ -1,0 +1,145 @@
+{
+    "knowledgeCenter": "知識中心",
+    "aiAssistant": "AI 助理",
+    "resources": "資源",
+    "header": {
+        "preview": "預覽",
+        "startNewConversation": "開始新對話",
+        "startNewConversationMessage": "此操作將清除目前對話。",
+        "startNewConversationConfirm": "開始新對話",
+        "conversationEmpty": "目前對話為空",
+        "chatSettings": "對話設定",
+        "alwaysAllowEndpointCalls": "一律允許呼叫端點",
+        "alwaysAllowEndpointCallsInfo": "啟用此選項後，AI 助理<b>一律</b>可以呼叫端點。",
+        "allowDataSubmission": "允許提交資料",
+        "allowDataSubmissionInfo": "啟用此選項後，AI 助理可以提交資料進行處理。",
+        "exportConversation": "匯出對話",
+        "contactSupport": "聯絡支援團隊",
+        "submitFeedback": "提交意見回饋",
+        "unpinWindow": "取消固定視窗",
+        "pinWindow": "固定視窗"
+    },
+    "consent": {
+        "description": "內建的 AI 助理可大幅提升工作效率。要啟用此功能，請閱讀並接受使用條款。<br/>接受之前，此功能不可用。",
+        "reviewTermsOfUse": "檢視使用條款"
+    },
+    "welcome": {
+        "keywords": {
+            "learn": "學習",
+            "query": "查詢",
+            "analyze": "分析",
+            "troubleshoot": "疑難排解"
+        }
+    },
+    "messages": {
+        "copiedErrorId": "錯誤 ID 已複製到剪貼簿",
+        "copyErrorId": "複製錯誤 ID",
+        "responseFailed": "無法取得 AI 助理的回應。",
+        "tryAgain": "請重試",
+        "thoughtFor": "已思考 {{seconds}} 秒",
+        "thinking": "思考中",
+        "sources": "來源",
+        "followUpQuestions": "後續問題"
+    },
+    "endpoints": {
+        "title": "擷取端點",
+        "requestTooLarge": "請求過大，無法處理",
+        "deny": "拒絕",
+        "skip": "略過",
+        "allow": "允許",
+        "alwaysAllow": "一律允許",
+        "alwaysAllowed": "已一律允許",
+        "denied": "已拒絕",
+        "skipped": "已略過",
+        "retrieveFailed": "無法擷取端點"
+    },
+    "attachedContext": {
+        "removeContext": "移除上下文",
+        "confidentialData": "此內容可能包含機密資料。",
+        "types": {
+            "view": "目前檢視",
+            "databaseName": "資料庫名稱",
+            "documentId": "文件 ID",
+            "indexName": "索引名稱",
+            "collectionName": "集合名稱",
+            "queryResult": "查詢結果",
+            "queryError": "查詢錯誤"
+        }
+    },
+    "newContext": {
+        "addContext": "新增上下文",
+        "databaseName": "資料庫名稱",
+        "documentId": "文件 ID",
+        "collectionName": "集合名稱",
+        "indexName": "索引名稱",
+        "addDatabaseNameFirst": "請先將資料庫名稱新增到上下文",
+        "includeDatabaseNameFirst": "請先在已附加的上下文中按一下資料庫名稱，將其納入上下文",
+        "searchDatabaseName": "搜尋資料庫名稱",
+        "noDatabases": "沒有資料庫",
+        "documentIdPrefix": "輸入文件 ID 前綴",
+        "noDocuments": "找不到文件",
+        "searchCollectionName": "搜尋集合名稱",
+        "noCollections": "找不到集合",
+        "searchIndexName": "搜尋索引名稱",
+        "noIndexes": "找不到索引"
+    },
+    "prompt": {
+        "placeholder": "有問題盡管問",
+        "requestTooLarge": "請求本文過大，請移除部分已附加的上下文。",
+        "requestInProgress": "請求正在處理，請等待回應。",
+        "send": "傳送",
+        "disclaimer": "回覆由 AI 產生，可能需要確認。",
+        "requestSize": "請求本文大小",
+        "requestSizeOverhead": "包含伺服器中繼資料的額外負荷。",
+        "usagePercentage": "已使用 {{usage}}%",
+        "usageResets": "重設時間：{{date}}",
+        "usageLimit": "已用完使用額度的 {{usage}}%。"
+    },
+    "helpAndResources": {
+        "intro": "瀏覽我們的文件，參與社群交流，或透過專屬支援管道取得說明。",
+        "joinTheCommunity": "加入社群",
+        "contactSupport": "聯絡支援團隊",
+        "seeDocumentation": "檢視說明文件",
+        "githubProject": "檢視我們的 GitHub 專案",
+        "starOnGithub": "在 GitHub 上為 ravendb 加星",
+        "star": "加星",
+        "goToGithubDiscussions": "前往 GitHub Discussions",
+        "githubDiscussions": "GitHub Discussions",
+        "joinOurCommunity": "加入我們的<a>社群</a>"
+    },
+    "joinCommunity": {
+        "intro": "在開發者社群 Discord 中取得建議並分享想法。如需針對具體業務的技術說明，請存取 GitHub Discussions。",
+        "goToDiscord": "前往開發者社群 Discord",
+        "discordCommunity": "Discord 社群",
+        "submitFeedback": "也可以<span>透過表單</span>提交意見回饋"
+    },
+    "contactSupport": {
+        "licenseServerUnreachable": "無法存取 RavenDB 授權伺服器 <code>api.ravendb.net</code>",
+        "currentPlan": "目前使用 <strong>{{plan}}</strong> 方案",
+        "cloudSupport": "雲端支援",
+        "plans": {
+            "community": "Community",
+            "production": "Production",
+            "professional": "Professional",
+            "partial": "Partial"
+        },
+        "nextDaySla": "次日回應 SLA",
+        "twoHourSla": "2 小時回應 SLA",
+        "businessHours": "週日至週五，工作時間",
+        "fullAvailability": "全天候 24/7 支援",
+        "termsAndConditions": "條款與條件",
+        "requestSupport": "申請支援",
+        "communityHelp": "在我們的社群論壇中，向其他 RavenDB 使用者和開發者取得快速、全面的說明。",
+        "supportPlans": "了解<a>支援方案</a>的更多詳情"
+    },
+    "feedback": {
+        "namePlaceholder": "姓名",
+        "emailPlaceholder": "電子郵件",
+        "messagePlaceholder": "訊息",
+        "featureRelated": "意見回饋是否與 <strong>{{feature}}</strong> 功能有關？",
+        "positive": "正面",
+        "negative": "負面",
+        "send": "傳送意見回饋",
+        "needHelp": "需要說明？<a>聯絡支援團隊</a>"
+    }
+}

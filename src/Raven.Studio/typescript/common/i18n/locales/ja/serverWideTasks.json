@@ -1,0 +1,71 @@
+{
+  "title": "サーバー全体のタスク",
+  "loadError": "サーバー全体のタスクを読み込めませんでした",
+  "addButton": "サーバー全体のタスクを追加",
+  "empty": "サーバー全体のタスクは作成されていません",
+  "perDatabaseLink": {
+    "label": "データベースごとの継続タスク",
+    "title": "選択したデータベースの継続タスクの画面に移動",
+    "noDatabase": "データベースを選択すると、そのデータベースごとの継続タスクの画面に移動できます"
+  },
+  "filter": {
+    "nameLabel": "名前でフィルター",
+    "namePlaceholder": "例: BackupTask",
+    "nameTitle": "サーバー全体のタスクをフィルター",
+    "typeLabel": "種類でフィルター",
+    "noMatch": "フィルター条件に一致するタスクはありません"
+  },
+  "taskType": {
+    "replication": "外部レプリケーション",
+    "backup": "バックアップ"
+  },
+  "task": {
+    "nameTitle": "タスク名: {{name}}",
+    "responsibleNodeTitle": "このタスクを担当するクラスターノード",
+    "stateTitle": "タスクの状態を設定",
+    "state_Enabled": "有効",
+    "state_Disabled": "無効",
+    "state_PartiallyEnabled": "一部有効",
+    "state_None": "なし",
+    "enable": "有効にする",
+    "disable": "無効にする",
+    "detailsTitle": "クリックして詳細を表示",
+    "editTitle": "タスクを編集",
+    "deleteTitle": "タスクを削除",
+    "excludedDatabases": "除外されたデータベース"
+  },
+  "replication": {
+    "discoveryUrls": "トポロジ検出 URL",
+    "noUrls": "URL が定義されていません",
+    "delay": "レプリケーションの遅延"
+  },
+  "backup": {
+    "backupType": "バックアップの種類",
+    "destinations": "バックアップ先",
+    "noDestinations": "バックアップ先が定義されていません",
+    "encrypted": "暗号化",
+    "yes": "はい",
+    "no": "いいえ",
+    "retention": "保持"
+  },
+  "operations": {
+    "toggleSuccess_enabled_other": "タスクを有効にしました。",
+    "toggleSuccess_disabled_other": "タスクを無効にしました。",
+    "deleteSuccess_other": "タスクを削除しました。"
+  },
+  "add": {
+    "title": "サーバー全体のタスクを追加",
+    "replicationTitle": "サーバー全体の外部レプリケーション",
+    "replicationDescription": "クラスター内のすべてのデータベースのライブレプリカを作成し、それぞれを別のクラスターにある同名の RavenDB データベースにレプリケーションします。",
+    "backupTitle": "サーバー全体のバックアップ",
+    "backupDescription": "クラスター内のすべてのデータベースの定期バックアップまたはスナップショットを作成し、スケジュール、保持、バックアップ先を 1 つのタスクで管理します。"
+  },
+  "about": {
+    "heading": "この画面について",
+    "description": "この機能の詳細情報を確認します",
+    "intro": "<strong>サーバー全体のタスク</strong>は、クラスターレベルで一度定義すると、クラスター内のすべてのデータベースに適用される継続タスクです。",
+    "backupItem": "<strong>サーバー全体のバックアップ</strong>は、クラスター内のすべてのデータベースの定期バックアップまたはスナップショットを作成します。",
+    "replicationItem": "<strong>サーバー全体の外部レプリケーション</strong>は、すべてのデータベースのライブレプリカを別のクラスターに作成します。",
+    "exclusion": "タスクごとに、特定のデータベースを除外できます。"
+  }
+}

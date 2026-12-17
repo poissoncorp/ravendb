@@ -1,0 +1,19 @@
+{
+    "adminJsScriptSucceeded": "Das Skript wurde ausgeführt.",
+    "adminJsScriptFailed": "Das Skript ist fehlgeschlagen.",
+    "fetchStackTracesFailed": "Die Stacktraces konnten nicht abgerufen werden.",
+    "nodeStackTracesNotFound": "Für diesen Knoten wurden keine Stacktraces gefunden.",
+    "getAdminLogsConfigurationFailed": "Die Konfiguration der Admin-Logs konnte nicht abgerufen werden.",
+    "getEventListenerConfigurationFailed": "Die Konfiguration des Event-Listeners konnte nicht abgerufen werden.",
+    "getServerSettingsFailed": "Die Servereinstellungen konnten nicht geladen werden.",
+    "fetchThreadStackTraceFailed": "Der Stacktrace des Threads konnte nicht abgerufen werden: {{threadId}}",
+    "getTrafficWatchConfigurationFailed": "Die Konfiguration der Traffic-Watch-Logs konnte nicht abgerufen werden.",
+    "removeDebugPackageAnalysisFailed": "Die Analyse des Debug-Pakets konnte nicht entfernt werden.",
+    "saveAdminLogsConfigurationSucceeded": "Die Konfiguration der Admin-Logs wurde festgelegt.",
+    "saveAdminLogsConfigurationFailed": "Die Konfiguration der Admin-Logs konnte nicht festgelegt werden.",
+    "saveEventListenerConfigurationSucceeded": "Die Konfiguration des Event-Listeners wurde festgelegt.",
+    "saveEventListenerConfigurationFailed": "Die Konfiguration des Event-Listeners konnte nicht festgelegt werden.",
+    "saveTrafficWatchConfigurationSucceeded": "Die Konfiguration der Traffic-Watch-Logs wurde festgelegt.",
+    "saveTrafficWatchConfigurationFailed": "Die Konfiguration der Traffic-Watch-Logs konnte nicht festgelegt werden.",
+    "analyzeDebugPackageFailed": "Das Debug-Paket konnte nicht analysiert werden."
+}

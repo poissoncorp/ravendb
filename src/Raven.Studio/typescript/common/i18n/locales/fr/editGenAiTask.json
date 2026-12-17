@@ -1,0 +1,369 @@
+{
+    "about": {
+        "intro": "Vous pouvez configurer une <strong>tâche GenAI</strong> pour analyser et enrichir vos documents à l'aide de <strong>LLM</strong>.<br/>La tâche peut mettre à jour automatiquement des documents existants ou en créer de nouveaux à partir du contenu généré par l'IA.",
+        "configurationIncludes": "La configuration de la tâche comprend :",
+        "aiServiceAndModel": "<strong>Service d'IA et modèle :</strong><br/>sélectionnez une <a>chaîne de connexion</a> qui définit le fournisseur d'IA et le modèle auxquels se connecter.",
+        "defineModelInput": "Définir l'ENTRÉE DU MODÈLE :",
+        "contextObjects": "<strong>Objets de contexte</strong><br/>Fournissez un script qui crée des objets de contexte à partir de chaque document de la collection source. Ils constitueront les objets d'entrée du modèle.",
+        "prompt": "<strong>Prompt</strong><br/>Définissez l'instruction envoyée au modèle.<br/>Elle sera appliquée à chaque objet de contexte.",
+        "jsonSchema": "<strong>Schéma JSON</strong><br/>Indiquez le format attendu des objets de sortie que le modèle doit générer.<br/>Un objet de sortie sera renvoyé pour chaque objet de contexte en entrée.",
+        "handleModelOutput": "<strong>Traiter la SORTIE DU MODÈLE :</strong><br/>Fournissez un « script de mise à jour » qui traitera chaque objet de sortie renvoyé par le modèle.<br/>Vous pouvez modifier des documents existants ou en créer de nouveaux à partir des résultats générés, selon vos besoins.",
+        "testing": "<strong>Test :</strong><br/>Vous pouvez tester la définition de la tâche à tout moment avec n'importe quel document source.<br/>Utilisez le playground pour fournir des objets de contexte et/ou une sortie du modèle personnalisés,<br/>et prévisualisez le flux complet avant d'enregistrer la tâche.",
+        "ongoingProcessing": "<strong>Traitement continu :</strong><br/>Une fois la tâche active, toute modification d'un document de la collection sélectionnée<br/>déclenchera la récupération du contenu auprès du modèle et l'application du script de mise à jour.",
+        "overviewDocsLink": "Documentation - Vue d'ensemble de la tâche GenAI",
+        "createTaskDocsLink": "Documentation - Créer une tâche GenAI"
+    },
+    "featureAvailability": {
+        "genAi": "GenAI"
+    },
+    "steps": {
+        "progress_one": "{{count}}/{{total}} étape terminée",
+        "progress_many": "{{count}}/{{total}} étapes terminées",
+        "progress_other": "{{count}}/{{total}} étapes terminées",
+        "basic": "Configurer les paramètres de base",
+        "context": "Générer les objets de contexte",
+        "modelInput": "Définir le prompt et le schéma JSON",
+        "updateScript": "Fournir le script de mise à jour",
+        "summary": "Vérifier la configuration de la tâche"
+    },
+    "footer": {
+        "cancelTitle": "Annuler la configuration et revenir à la liste des tâches.",
+        "back": "Retour",
+        "next": "Suivant"
+    },
+    "basic": {
+        "title": "Configurer les paramètres de base de la tâche GenAI",
+        "intro": "Configurez une tâche GenAI pour analyser et enrichir vos documents à l'aide d'un LLM.<br/>La chaîne de connexion définie à cette étape servira à se connecter au modèle sélectionné.",
+        "taskName": "Nom de la tâche",
+        "taskNamePlaceholder": "Ma tâche",
+        "identifier": "Identifiant",
+        "identifierInfo": "Un identifiant unique de la tâche.<br/>Il est utilisé dans les métadonnées du document source pour stocker un tableau de hashs uniques représentant chaque requête envoyée au modèle.<br/><br/>S'il n'est pas indiqué, il est généré automatiquement à partir du nom de la tâche.",
+        "regenerateIdentifierTitle": "Cliquez pour générer l'identifiant à partir du nom de la tâche",
+        "regenerateIdentifier": "Régénérer",
+        "taskState": "État de la tâche",
+        "stateEnabled": "Activée",
+        "stateDisabled": "Désactivée",
+        "encryptedDatabase": "La base de données <strong>{{databaseName}}</strong> est chiffrée",
+        "allowNonEncryptedChannel": "Autoriser la tâche sur un canal de communication non chiffré",
+        "maxConcurrency": "Concurrence maximale",
+        "maxConcurrencyInfo": "Le nombre maximal de requêtes simultanées envoyées au modèle (par défaut : {{defaultMaxConcurrency}}).<br/>Chaque requête comprend : un objet de contexte, le prompt et le schéma JSON.",
+        "useStartingPoint": "Utiliser un point de départ défini",
+        "sendDocumentsFrom": "Envoyer les documents à partir de",
+        "startingPointBeginningOfTime": "L'origine",
+        "startingPointLatestDocument": "Dernier document",
+        "changeVectorPlaceholder": "Saisissez le Change Vector à partir duquel envoyer les documents",
+        "nextBatchStartingPoint": "Point de départ du prochain lot <small>(lecture seule)</small>",
+        "testConnectionInfo": "Teste la connexion avec la chaîne de connexion indiquée.",
+        "selectConnectionToTest": "Sélectionnez une chaîne de connexion à tester.",
+        "testConnection": "Tester la connexion"
+    },
+    "context": {
+        "title": "Générer les objets de contexte",
+        "intro": "Les objets de contexte générés à cette étape serviront d'entrée au modèle.<br/>Chaque objet de contexte sera envoyé dans une requête distincte, avec le prompt et le schéma JSON définis à l'étape suivante.<br/>Utilisez le playground pour tester le script de génération du contexte sur un document d'exemple.",
+        "sourceCollection": "Collection source",
+        "sourceCollectionInfo": "Sélectionnez la collection dont les documents servent de source à la tâche.",
+        "script": "Script de génération du contexte",
+        "scriptInfo": "Utilisez <code>ai.genContext</code> dans ce script pour générer un <strong>objet de contexte</strong> à partir du document source.<br/>Chaque objet de contexte sera transmis au modèle comme une entrée distincte.",
+        "testDisabledNoDocument": "Pour tester le script de génération du contexte, sélectionnez ou fournissez un document d'exemple dans le playground.",
+        "testInfo": "Cliquez pour tester le script de génération du contexte sur le document d'exemple.<br/>Le ou les objets de contexte obtenus s'afficheront dans le volet des résultats.",
+        "test": "Tester le contexte",
+        "testFailed": "Impossible de créer les objets de contexte"
+    },
+    "model": {
+        "title": "Définir le prompt et le schéma JSON",
+        "intro": "Le prompt et le schéma définis à cette étape serviront d'entrée au modèle pour chaque objet de contexte généré à l'étape précédente.<br/>Utilisez le playground pour tester la sortie du modèle avec cette entrée.",
+        "prompt": "Prompt",
+        "promptInfo": "Définissez l'instruction qui sera envoyée au modèle.<br/>Elle sera appliquée à chaque objet de contexte généré à l'étape précédente.",
+        "aiAssistSuccess": "L'IA a affiné votre prompt à partir de votre saisie et des informations des étapes précédentes.",
+        "queryToolsTitle": "Définir les outils de requête",
+        "queryToolsInfo": "Définissez des requêtes que le LLM peut utiliser pour récupérer des données de la base de données.<br/><br/>Ces requêtes sont exécutées en arrière-plan par un agent. Le LLM n'accède pas directement à la base de données.",
+        "queryTools": "Outils de requête",
+        "addQueryTool": "Ajouter un outil de requête",
+        "enableTracing": "Activer les documents de conversation",
+        "enableTracingInfo": "Activez pour stocker l'interaction interne entre la tâche GenAI, le LLM et l'agent qui s'exécute en arrière-plan (appels de requêtes et réponses compris) sous forme de document de conversation dans la collection <code>@conversations</code>.<br/><br/>L'ID du document sera préfixé par l'ID de la tâche GenAI.",
+        "setTracingExpiration": "Définir l'expiration des documents de conversation",
+        "setTracingExpirationInfo": "Activez pour définir la durée de conservation des documents de conversation.",
+        "testDisabledNoContexts": "Pour tester la sortie du modèle, générez des objets de contexte à l'étape précédente ou saisissez-en ici en mode édition.",
+        "testInfo": "Cliquez pour tester la sortie du modèle avec l'entrée combinée : objets de contexte, prompt et schéma.<br/>Le ou les objets de sortie obtenus s'afficheront dans le volet des résultats.",
+        "test": "Tester le modèle"
+    },
+    "queryTool": {
+        "title": "Configurer l'outil de requête",
+        "toolName": "Nom de l'outil",
+        "toolNamePlaceholder": "p. ex. GetOrdersByCountryAndCompany",
+        "description": "Description",
+        "descriptionPlaceholder": "Dans cette description, expliquez au LLM quand il doit déclencher cette requête.\nExemple 1 : utilisez cette requête pour récupérer dans la base de données les documents Order filtrés par pays de destination et par société.\nExemple 2 : utilisez cette requête pour effectuer une recherche sémantique de produits similaires à ceux de la commande du client.",
+        "query": "Requête",
+        "queryInfo": "Définissez une requête que le LLM peut utiliser pour récupérer des données de la base de données.<br/><br/>Vous pouvez filtrer la requête à l'aide de paramètres exposés comme propriétés des objets de contexte définis à l'étape précédente. Si votre requête utilise un paramètre absent de l'objet de contexte, vous devez le déclarer manuellement dans « Objet de paramètres d'exemple » ci-dessous.",
+        "testQueryTitle": "Cliquez pour tester cette requête dans la vue Requête de Studio",
+        "testQuery": "Tester la requête",
+        "queryPlaceholder": "// Saisissez la requête qui s'exécutera sur la base de données. \n// Vous pouvez interroger un index statique existant ou écrire une requête dynamique. Par exemple :\n// Exemple 1 : from \"Orders\" where ShipTo.Country == $country\" and Company == $company\"\n// Exemple 2 : from \"Products\" where vector.search(embedding.text(Name), $searchTerm, $similarityLevel)\n\n// Lorsqu'un paramètre (p. ex. $country) est défini comme propriété de l'objet de contexte (de l'étape précédente),\n// sa valeur est tirée du contexte généré.\n// Sinon, vous devez définir le paramètre manuellement dans la section « Objet de paramètres d'exemple » ci-dessous.",
+        "sampleObjectLabel": "Objet de paramètres d'exemple",
+        "sampleObjectInfo": "Fournissez un objet JSON qui définit les paramètres que le LLM doit fournir lorsqu'il demande à l'agent d'exécuter cet outil de requête.<br/><br/>Cet objet n'est pas envoyé directement au modèle : RavenDB s'en sert pour générer un schéma JSON, qui est envoyé au modèle.",
+        "sampleObjectPlaceholder": "{\n    // \"ParamName\": \"Instruction pour le LLM\",\n    // ... \n    // \"ParamName\" est le nom d'un paramètre de la requête pour lequel le LLM doit fournir une valeur.\n    // La valeur (\"Instruction pour le LLM\") est une instruction en langage naturel qui indique au LLM quelle valeur fournir dans ce champ.\n}\nOuvrez l'icône (?) pour voir un exemple.",
+        "parametersSchemaLabel": "Schéma JSON des paramètres",
+        "advancedSettings": "Paramètres avancés",
+        "allowModelQueries": "Autoriser les requêtes du modèle",
+        "allowModelQueriesInfo": "Si Vrai, le modèle peut exécuter cette requête à la demande, selon son propre jugement.<br/><br/>Si Faux, le modèle ne peut pas appeler cette requête (sauf si elle est exécutée dans le cadre du contexte initial).<br/><br/>Si Par défaut, la valeur par défaut du serveur s'applique.",
+        "selectTrueOrFalse": "Sélectionnez Vrai ou Faux",
+        "defaultPlaceholder": "Par défaut",
+        "trueOption": "Vrai",
+        "falseOption": "Faux",
+        "override": "Remplacer",
+        "addToInitialContext": "Ajouter au contexte initial",
+        "addToInitialContextInfo": "Si Vrai, la requête sera exécutée lors de la construction du contexte initial et ses résultats seront fournis au modèle.<br/><br/>Si Faux, la requête ne sera pas exécutée pour le contexte initial.<br/><br/>Si Par défaut, la valeur par défaut du serveur s'applique."
+    },
+    "update": {
+        "title": "Fournir le script de mise à jour",
+        "intro": "Le « script de mise à jour » fourni à cette étape servira à modifier vos documents sources à partir du contenu des objets de sortie du modèle.<br/>Utilisez le playground pour tester l'effet du script sur un document source d'exemple.",
+        "updateScript": "Script de mise à jour",
+        "updateScriptInfo": "Fournissez un script qui met à jour vos documents sources à partir de la réponse du modèle.<br/>Vous pouvez faire référence à <code>$input</code> (l'objet de contexte) et à <code>$output</code> (l'objet de réponse du modèle) dans le script.",
+        "testDisabledNoDocument": "Pour tester le script de mise à jour, sélectionnez ou fournissez un document d'exemple dans le playground.",
+        "testDisabledNoContexts": "Pour tester le script de mise à jour, générez des objets de contexte à l'étape « Générer les objets de contexte » ou saisissez-en en mode édition.",
+        "testDisabledNoModelOutputs": "Pour tester le script de mise à jour, générez des objets de sortie du modèle à l'étape précédente ou saisissez-en ici en mode édition.",
+        "testDisabledCountMismatch": "Pour tester le script de mise à jour, le nombre d'objets de contexte et d'objets de sortie du modèle doit être identique.",
+        "testInfo": "Cliquez pour tester le script de mise à jour.<br/>Le document source d'exemple mis à jour s'affichera dans le volet des résultats.",
+        "test": "Tester le script de mise à jour"
+    },
+    "playground": {
+        "title": "Playground",
+        "titleInfo": "Utilisez le playground pour sélectionner ou saisir un contenu d'exemple afin de tester le résultat de cette étape de configuration.",
+        "expand": "Développer",
+        "collapse": "Réduire",
+        "documentTab": "Document",
+        "documentTabInactiveInfo": "Le document sélectionné n'a aucun effet sur le test à cette étape.<br/><br/>Le test utilise les objets de contexte (générés à l'étape précédente du playground ou personnalisés ici), ainsi que le prompt et le schéma JSON.",
+        "contextTab": "Entrée de contexte",
+        "modelOutputTab": "Sortie du modèle",
+        "modelOutputTabInactiveInfo": "Cette configuration n'apporte aucun contexte supplémentaire à l'étape active.",
+        "editMode": "Mode édition",
+        "editModeInfo": "En « mode édition », vous pouvez modifier librement le contenu du playground.<br/>Attention : les modifications effectuées dans ce mode ne seront PAS enregistrées dans l'élément d'origine.",
+        "editModeConfirm": {
+            "title": "Passer en mode édition du playground ?",
+            "message": "En mode édition du playground, vous pouvez modifier librement le contenu sélectionné.<br/>Attention : les modifications effectuées dans ce mode ne seront PAS enregistrées dans l'élément d'origine.",
+            "confirm": "Oui, passer en mode édition"
+        },
+        "documentInfo": "Dans cette zone du playground, vous pouvez sélectionner un document pour tester le résultat du script de génération du contexte et afficher le ou les objets de contexte obtenus.<br/>Choisissez un document existant ou saisissez-en un nouveau manuellement (mode édition).",
+        "selectDocument": "Sélectionner un document de la collection source",
+        "selectDocumentPlaceholder": "p. ex. Posts/01",
+        "enterDocumentManually": "Ou saisir un document manuellement",
+        "selectedDocument": "Document sélectionné : <strong>{{documentId}}</strong>",
+        "resetSelection": "Réinitialiser la sélection",
+        "contextInfo": "Cette zone du playground affiche les objets de contexte générés à l'étape précédente.<br/>Vous pouvez aussi saisir des objets de contexte personnalisés manuellement en mode édition.<br/>Vous pouvez ensuite tester la réponse du modèle à partir de l'entrée combinée : les objets de contexte, ainsi que le prompt et le schéma définis à cette étape.",
+        "forceReprocess": "Forcer le retraitement",
+        "forceReprocessInfo": "Si cette option est activée, un clic sur « Tester le modèle » enverra une requête de test au modèle même si le document d'exemple et les objets de contexte (du playground), ainsi que le prompt et le schéma JSON (de la définition de la tâche), n'ont pas changé.",
+        "addContextObject": "Ajouter un objet de contexte",
+        "modelOutputInfo": "Cette zone du playground affiche les objets de sortie du modèle générés à l'étape précédente.<br/>Vous pouvez aussi saisir des objets de sortie personnalisés manuellement en mode édition.<br/>Vous pouvez ensuite tester l'effet du « script de mise à jour » sur le document sélectionné à la première étape du playground.",
+        "addOutputObject": "Ajouter un objet de sortie"
+    },
+    "testResults": {
+        "contextTitle": "Résultats du test du contexte",
+        "rerun": "Relancer le test",
+        "close": "Fermer",
+        "noResults": "Aucun résultat",
+        "modelTitle": "Résultats du test du modèle",
+        "tokensUsed": "Tokens utilisés : {{tokens}}",
+        "updateScriptTitle": "Résultats du test du script de mise à jour",
+        "testResult": "Résultat du test",
+        "splitView": "Vue partagée",
+        "originalDocument": "Document d'origine",
+        "modifiedDocument": "Document modifié"
+    },
+    "objectList": {
+        "empty": "Liste vide",
+        "contextObjectId": "ID de l'objet de contexte",
+        "modelOutputObjectId": "ID de l'objet de sortie du modèle",
+        "modelOutputCached": "La sortie du modèle est mise en cache. Vous pouvez <button>activer « Forcer le retraitement »</button> et relancer le test pour voir les résultats."
+    },
+    "reasoning": {
+        "title": "Raisonnement",
+        "role_system": "Rôle : system",
+        "role_user": "Rôle : user",
+        "role_assistant": "Rôle : assistant",
+        "toolCall": "Appel d'outil : {{name}}",
+        "parametersFilledByLlm": "Paramètres renseignés par le LLM",
+        "results_one": "Résultats : {{count}}",
+        "results_many": "Résultats : {{count}}",
+        "results_other": "Résultats : {{count}}"
+    },
+    "attachments": {
+        "title": "Pièces jointes",
+        "seeAttachments_one": "Voir les pièces jointes ({{formattedCount}})",
+        "seeAttachments_many": "Voir les pièces jointes ({{formattedCount}})",
+        "seeAttachments_other": "Voir les pièces jointes ({{formattedCount}})",
+        "someNotFound": "Certaines pièces jointes sont introuvables.",
+        "columns": {
+            "name": "Nom",
+            "source": "Source",
+            "type": "Type",
+            "data": "Données"
+        }
+    },
+    "summary": {
+        "title": "Vérifier la configuration de la tâche",
+        "intro": "Cette étape récapitule la configuration de votre tâche.<br/>Vérifiez tous les paramètres avant d'enregistrer la tâche.",
+        "edit": "Modifier",
+        "basicSettings": "Paramètres de base",
+        "taskName": "Nom de la tâche",
+        "taskState": "État de la tâche",
+        "responsibleNode": "Nœud responsable",
+        "connectionString": "Chaîne de connexion",
+        "maxConcurrency": "Concurrence maximale",
+        "contextInput": "Entrée de contexte",
+        "sourceCollection": "Collection source",
+        "contextGenerationScript": "Script de génération du contexte",
+        "promptAndSchema": "Prompt et schéma",
+        "prompt": "Prompt",
+        "sampleObject": "Objet d'exemple",
+        "jsonSchema": "Schéma JSON",
+        "queryTools": "Outils de requête",
+        "conversationDocuments": "Documents de conversation",
+        "enabled": "Activés",
+        "disabled": "Désactivés",
+        "conversationDocumentsExpiration": "Expiration des documents de conversation",
+        "documentUpdate": "Mise à jour des documents",
+        "updateScript": "Script de mise à jour",
+        "reprocessAll": "Retraiter tous les documents",
+        "reprocessAllInfo": "Si cette option est activée, la tâche tentera de retraiter tous les documents de la collection source.<br/><br/>Remarque : les documents ne sont pas retraités si le hash de leurs métadonnées correspond exactement au hash généré à partir de la configuration actuelle de la tâche.",
+        "back": "Retour",
+        "show": "Afficher",
+        "collapse": "Réduire"
+    },
+    "samples": {
+        "samplePromptTab": "Prompt d'exemple",
+        "sampleObjectTab": "Objet d'exemple",
+        "sampleSchemaTab": "Schéma d'exemple",
+        "contextScript": {
+            "generateTitle": "Générer les objets de contexte",
+            "generateDescription": "Parcourt le document source et émet un objet de contexte par élément.",
+            "attachmentsTitle": "Avec pièces jointes",
+            "attachmentsDescription": "Joint les pièces jointes du document (images, fichiers texte) aux objets de contexte générés."
+        },
+        "prompt": {
+            "spamDetectionTitle": "Prompt de détection du spam"
+        },
+        "sampleObject": {
+            "responseTitle": "Objet de réponse d'exemple",
+            "responseDescription": "La forme de l'objet que le modèle doit renvoyer."
+        },
+        "updateScript": {
+            "updateSourceTitle": "Mettre à jour le document source",
+            "updateSourceDescription": "Réagit à la sortie du modèle : supprime les commentaires indésirables et les archive dans une collection distincte."
+        },
+        "jsonSchema": {
+            "title": "Schéma JSON d'exemple",
+            "description": "Le schéma qui sera envoyé au modèle et décrit l'objet de réponse attendu."
+        },
+        "queryParameters": {
+            "queryTitle": "Paramètres de requête",
+            "queryDescription": "Indique au LLM quelle valeur fournir pour chaque paramètre de la requête.",
+            "vectorSearchTitle": "Paramètres de recherche vectorielle",
+            "vectorSearchDescription": "Paramètres d'une requête de recherche sémantique.",
+            "noParametersTitle": "Aucun paramètre",
+            "noParametersDescription": "Utilisez un objet vide lorsque la requête n'a aucun paramètre."
+        },
+        "queryParametersSchema": {
+            "title": "Schéma JSON des paramètres",
+            "description": "Le schéma généré à partir de l'objet de paramètres d'exemple."
+        }
+    },
+    "methods": {
+        "contextObjects": {
+            "category": "Objets de contexte",
+            "genContext": "Émet un objet de contexte construit à partir de l'objet <code>ctx</code> que vous transmettez. Chaque objet de contexte est envoyé au modèle dans une requête distincte : appelez donc cette méthode une fois par élément sur lequel le modèle doit raisonner. <code>ctx</code> doit être un objet simple ; ne transmettez ni <code>null</code> ni un tableau. Renvoie l'élément de contexte, ce qui permet d'y enchaîner des pièces jointes. <strong>Script de génération du contexte uniquement.</strong>",
+            "withText": "Joint <code>data</code> à l'objet de contexte en tant que <code>text/plain</code>. Renvoie l'élément de contexte, ce qui permet d'enchaîner les appels. <code>data</code> doit être une chaîne ou <code>null</code>. <strong>Script de génération du contexte uniquement.</strong>",
+            "withPng": "Joint <code>data</code> en tant que <code>image/png</code>. Utilisez une référence de pièce jointe renvoyée par <code>loadAttachment()</code>, une chaîne encodée en Base64 ou <code>null</code>. Permet d'envoyer une image à un modèle capable de traiter la vision. <strong>Script de génération du contexte uniquement.</strong>",
+            "withJpeg": "Joint <code>data</code> en tant que <code>image/jpeg</code>. Une chaîne fournie directement doit être encodée en Base64. <strong>Script de génération du contexte uniquement.</strong>",
+            "withWebp": "Joint <code>data</code> en tant que <code>image/webp</code>. Une chaîne fournie directement doit être encodée en Base64. <strong>Script de génération du contexte uniquement.</strong>",
+            "withGif": "Joint <code>data</code> en tant que <code>image/gif</code>. Une chaîne fournie directement doit être encodée en Base64. <strong>Script de génération du contexte uniquement.</strong>",
+            "withPdf": "Joint <code>data</code> en tant que <code>application/pdf</code>. Une chaîne fournie directement doit être encodée en Base64. Utile pour envoyer un document entier au modèle au lieu d'en extraire d'abord le texte. <strong>Script de génération du contexte uniquement.</strong>"
+        },
+        "scriptInput": {
+            "category": "Entrée du script",
+            "sourceDocument": "Le document source. Dans le script de génération du contexte, c'est le document à partir duquel les objets de contexte sont construits ; dans le script de mise à jour, c'est le document en cours de modification, et toute modification que vous y apportez est enregistrée.",
+            "input": "L'objet de contexte qui a produit cette réponse du modèle, exactement tel qu'il a été transmis à <code>ai.genContext()</code>. Permet de rattacher la réponse à la partie du document dont elle provient. <strong>Script de mise à jour uniquement.</strong>",
+            "output": "La réponse du modèle, déjà convertie en objet conforme au schéma JSON défini à l'étape précédente. <strong>Script de mise à jour uniquement.</strong>"
+        },
+        "attachments": {
+            "category": "Pièces jointes du document source",
+            "loadAttachment": "Charge une pièce jointe du document source afin de la transmettre à l'une des méthodes de pièce jointe de <code>AIContextItem</code>. Dans une tâche GenAI, une pièce jointe absente donne une pièce jointe vide au lieu de lever une exception : protégez donc l'appel avec <code>hasAttachment()</code> lorsque la pièce jointe est facultative. <strong>Script de génération du contexte uniquement.</strong>",
+            "hasAttachment": "Indique si le document source possède une pièce jointe de ce nom. La comparaison ne tient pas compte de la casse. <strong>Script de génération du contexte uniquement.</strong>",
+            "getAttachments": "Renvoie les métadonnées des pièces jointes du document source (<code>Name</code>, <code>ContentType</code>, <code>Hash</code>, <code>Size</code>), ou un tableau vide s'il n'y en a aucune. Ne prend aucun argument. <strong>Script de génération du contexte uniquement.</strong>",
+            "getRevisionsCount": "Renvoie le nombre de révisions du document source. Ne prend aucun argument. <strong>Script de génération du contexte uniquement.</strong>"
+        },
+        "documents": {
+            "category": "Opérations sur les documents",
+            "id": "Renvoie l'ID d'un objet document. Utilisez <code>id(this)</code> pour le document source, ou transmettez toute variable de document disponible dans le script, par exemple un document renvoyé par <code>load()</code>.",
+            "getMetadata": "Renvoie les métadonnées du document, p. ex. <code>@id</code>, <code>@collection</code>, <code>@last-modified</code>.",
+            "lastModified": "Renvoie la date de dernière modification du document en millisecondes JavaScript depuis l'époque Unix (UTC).",
+            "load": "Charge un document lié à partir de son ID afin d'en inclure les champs. Transmettez un tableau d'ID pour en charger plusieurs à la fois. Renvoie <code>undefined</code> si le document n'existe pas.",
+            "loadPath": "Charge le ou les documents référencés par un chemin à l'intérieur d'un autre document, p. ex. <code>\"Comments[].AuthorId\"</code>.",
+            "cmpxchg": "Renvoie la valeur stockée sous une clé Compare Exchange, ou <code>null</code>.",
+            "put": "Crée ou remplace un document et renvoie son ID. Transmettez un ID se terminant par <code>/</code> pour obtenir un identifiant généré par le serveur. <strong>Script de mise à jour uniquement</strong> : le script de génération du contexte s'exécute en lecture seule et lève l'erreur <em>« Cannot make modifications in readonly context »</em>.",
+            "del": "Supprime un document et indique s'il existait. <strong>Script de mise à jour uniquement</strong> : le script de génération du contexte s'exécute en lecture seule et lève l'erreur <em>« Cannot make modifications in readonly context »</em>.",
+            "archiveAt": "Planifie l'archivage du document à l'heure UTC indiquée. <strong>Script de mise à jour uniquement.</strong>"
+        },
+        "counters": {
+            "category": "Opérations sur les compteurs (lecture seule dans les scripts GenAI)",
+            "getCounters": "Renvoie les noms des compteurs du document source, lus dans ses métadonnées, ou un tableau vide s'il n'y en a aucun. Ne prend aucun argument. <strong>Script de génération du contexte uniquement.</strong>",
+            "hasCounter": "Indique si le document source possède un compteur de ce nom. <strong>Script de génération du contexte uniquement.</strong>",
+            "counter": "Renvoie la valeur d'un compteur, ou <code>null</code> s'il n'existe pas. Disponible dans les deux scripts.",
+            "counterRaw": "Renvoie les valeurs du compteur par nœud plutôt que le total agrégé. Disponible dans les deux scripts."
+        },
+        "timeSeries": {
+            "category": "Séries temporelles (lecture seule dans les scripts GenAI)",
+            "getTimeSeries": "Renvoie les noms des séries temporelles du document source, lus dans ses métadonnées. Renvoie <code>false</code> si le document n'a aucune série temporelle. Ne prend aucun argument. <strong>Script de génération du contexte uniquement.</strong>",
+            "hasTimeSeries": "Indique si le document source possède une série temporelle de ce nom. <strong>Script de génération du contexte uniquement.</strong>",
+            "getEntries": "Renvoie les entrées d'une série temporelle, éventuellement limitées à une plage. Disponible dans les deux scripts.",
+            "getStats": "Renvoie les statistiques <code>Start</code>, <code>End</code> et <code>Count</code> de la série. Disponible dans les deux scripts."
+        },
+        "strings": {
+            "category": "Manipulation de chaînes",
+            "startsWith": "Indique si la chaîne commence par le préfixe donné, sans tenir compte de la casse.",
+            "endsWith": "Indique si la chaîne se termine par le suffixe donné, sans tenir compte de la casse.",
+            "regex": "Indique si la chaîne correspond à l'expression régulière. Évaluée côté serveur avec un timeout configurable.",
+            "format": "Remplace les marqueurs <code>{0}</code>, <code>{1}</code>, ... de la chaîne par les arguments donnés."
+        },
+        "arraysAndObjects": {
+            "category": "Tableaux et objets",
+            "map": "Projette chaque valeur d'un objet ou d'un tableau dans un tableau. <code>mapFunction</code> est appelée avec <code>(value, key)</code> ; le paramètre facultatif <code>context</code> devient son <code>this</code>."
+        },
+        "math": {
+            "category": "Opérations mathématiques",
+            "min": "Renvoie la plus petite des deux valeurs, selon les règles de comparaison de RavenDB.",
+            "max": "Renvoie la plus grande des deux valeurs, selon les règles de comparaison de RavenDB."
+        },
+        "spatial": {
+            "category": "Spatial",
+            "distance": "Renvoie la distance orthodromique entre deux points. <code>units</code> peut valoir <code>\"kilometers\"</code>, <code>\"miles\"</code> ou <code>\"cartesian\"</code> : cette dernière valeur renvoie une simple distance cartésienne."
+        },
+        "conversion": {
+            "category": "Conversion et dates",
+            "scalarToRawString": "Lit un champ exactement tel qu'il est stocké, sans la conversion de type automatique de RavenDB, ce qui est utile pour les chaînes de date que vous souhaitez transmettre telles quelles au modèle.",
+            "convertJsTimeToTimeSpanString": "Convertit une durée en millisecondes en chaîne .NET <code>TimeSpan</code>, p. ex. <code>\"00:05:00\"</code>.",
+            "convertToTimeSpanString": "Construit une chaîne .NET <code>TimeSpan</code> à partir de ticks ou des composantes individuelles de la durée.",
+            "compareDates": "Compare ou soustrait deux dates. <code>operationType</code> peut valoir <code>\"Subtract\"</code>, <code>\"GreaterThan\"</code>, <code>\"GreaterThanOrEqual\"</code>, <code>\"LessThan\"</code>, <code>\"LessThanOrEqual\"</code>, <code>\"Equal\"</code> ou <code>\"NotEqual\"</code>.",
+            "toStringWithFormat": "Met en forme une date, un nombre, un booléen ou une chaîne de date à l'aide d'une chaîne de format .NET et d'une culture facultatives, p. ex. <code>\"yyyy-MM-dd\"</code>. Le deuxième argument peut être soit un format, soit une culture."
+        },
+        "crypto": {
+            "category": "Méthodes cryptographiques",
+            "randomUuid": "Renvoie un UUID aléatoire RFC 4122 de version 4.",
+            "getRandomValues": "Remplit le tableau typé donné de valeurs aléatoires cryptographiquement sûres et le renvoie.",
+            "getRandomValuesBase64": "Renvoie le nombre demandé d'octets aléatoires, encodés en Base64.",
+            "digest": "Renvoie le hash en Base64 de <code>data</code>. <code>algorithm</code> peut valoir <code>\"SHA-256\"</code>, <code>\"SHA-384\"</code> ou <code>\"SHA-512\"</code>. La méthode asynchrone <code>crypto.subtle.digest</code> n'est pas disponible.",
+            "sign": "Renvoie une signature HMAC en Base64 de <code>data</code> à l'aide de <code>key</code>.",
+            "verify": "Vérifie une signature HMAC en Base64 produite par <code>crypto.sign</code>.",
+            "encryptAesGcm": "Chiffre <code>data</code> avec AES-GCM et renvoie le texte chiffré en Base64. La méthode asynchrone <code>crypto.subtle.encrypt</code> n'est pas disponible.",
+            "decryptAesGcm": "Déchiffre un texte chiffré AES-GCM. <code>outputType</code> peut valoir <code>\"string\"</code>, <code>\"raw\"</code> ou <code>\"buffer\"</code>."
+        },
+        "debugging": {
+            "category": "Débogage",
+            "output": "Écrit un message dans la sortie du test. Utilisez-la avec <strong>Tester le contexte</strong> ou le playground pour inspecter ce que fait le script."
+        }
+    },
+    "validation": {
+        "sampleObjectOrSchemaRequired": "« Objet de réponse d'exemple » ou « Schéma JSON » doit être renseigné",
+        "schemaRegenerationRequired": "L'objet d'exemple a été modifié. Régénérez le schéma JSON pour qu'il corresponde à la nouvelle structure de l'objet d'exemple",
+        "toolNameFormat": "Le nom de l'outil ne peut contenir que des lettres, des chiffres, des tirets bas et des tirets",
+        "toolNameUnique": "Le nom de l'outil doit être unique"
+    }
+}

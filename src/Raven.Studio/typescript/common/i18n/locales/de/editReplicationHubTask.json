@@ -1,0 +1,148 @@
+{
+  "heading_new": "Neuer Replication Hub",
+  "heading_edit": "Replication Hub bearbeiten",
+  "cancelTitle": "Zur Ansicht „Laufende Tasks“ zurückkehren",
+  "exportConfigurationTitle": "Diese Hub-Konfiguration exportieren, um sie in einem Sink-Task zu verwenden",
+  "exportConfiguration": "Konfiguration exportieren",
+  "licenseRestricted": "Mit Ihrer aktuellen Lizenz ist diese Funktion nicht verfügbar.<br /><a href='{{upgradeUrl}}' target='_blank'>Wechseln Sie auf einen höheren Plan</a>, um sie zu nutzen.",
+  "saveTitle": "Einstellungen des Hub-Replikations-Tasks speichern",
+  "task": {
+    "connectionInfo": "Die Verbindung zum Hub wird immer von der Replication Sink aufgebaut",
+    "nameLabel": "Task-Name",
+    "namePlaceholder": "Aussagekräftigen Namen für den Replication-Hub-Task eingeben",
+    "stateLabel": "Task-Status",
+    "stateEnabled": "Aktiviert",
+    "stateDisabled": "Deaktiviert",
+    "delayTimeTitle": "Verzögerungszeit für den Task festlegen",
+    "delayTimeToggle": "Replikationsverzögerung festlegen",
+    "delayTimeLabel": "Verzögerungszeit",
+    "responsibleNodeShardedTitle": "In Datenbanken mit Sharding nicht unterstützt",
+    "responsibleNodeTitle": "Aktivieren, um einen verantwortlichen Knoten für den Task festzulegen",
+    "responsibleNodeToggle": "Verantwortlichen Knoten festlegen",
+    "allowHubToSink": "Replikation vom Hub zur Sink zulassen",
+    "allowSinkToHubTitle": "Der Server muss gesichert sein, um den Modus Sink zu Hub zu verwenden",
+    "allowSinkToHub": "Replikation von der Sink zum Hub zulassen",
+    "preventDeletionsTitle": "Legt fest, ob Löschvorgänge von der Sink an den Hub repliziert werden",
+    "preventDeletions": "Löschvorgänge auf dem Hub verhindern",
+    "allowFiltering": "Replikationsfilterung zulassen",
+    "filteringInfo": {
+      "toggle": "Aktivieren Sie diese Option, um für diesen Replication-Hub-Task eine Filterung definieren zu können.",
+      "editLater": "Die Replikationsfilterung können Sie beim Bearbeiten des Tasks definieren, nachdem Sie diese Konfiguration gespeichert haben.",
+      "note": "Hinweis: Dieser Parameter kann nach dem Speichern der Konfiguration nicht mehr geändert werden."
+    }
+  },
+  "accessList": {
+    "heading": "Replikationszugriff",
+    "headingFiltered": "Gefilterter Replikationszugriff",
+    "filterTitle": "Replikationszugriffe nach Name oder Fingerabdruck filtern",
+    "filterPlaceholder": "Einträge filtern (insgesamt: {{total}})",
+    "viewDetails": "Details anzeigen",
+    "addAccess": "Zugriff hinzufügen",
+    "empty": "Es wurde noch kein Replikationszugriff definiert.",
+    "saveTaskFirst": "Bitte speichern Sie die obige Hub-Definition, bevor Sie einen Replikationszugriff hinzufügen.",
+    "nameLabel": "Name:",
+    "expirationLabel": "Ablauf:",
+    "filteringLabel": "Replikationsfilterung",
+    "hubToSinkFilteringLabel": "Filterung Hub zu Sink",
+    "sinkToHubFilteringLabel": "Filterung Sink zu Hub",
+    "loadMore": "Weitere Einträge laden",
+    "editTitle": "Diesen Replikationszugriff bearbeiten",
+    "edit": "Bearbeiten",
+    "deleteTitle": "Diesen Replikationszugriff löschen"
+  },
+  "access": {
+    "headingNew": "Neuer Replikationszugriff",
+    "headingEdit": "Replikationszugriff bearbeiten",
+    "nameLabel": "Zugriffsname",
+    "namePlaceholder": "Namen für den Replikationszugriff eingeben",
+    "cancelTitle": "Bearbeitung dieses Replikationszugriffs abbrechen",
+    "cloneTitle": "Diesen Replikationszugriff klonen",
+    "clone": "Klonen",
+    "saveTitle": "Diesen Replikationszugriff speichern"
+  },
+  "certificate": {
+    "label": "Zertifikat",
+    "thumbprintTitle": "Fingerabdruck des Zertifikats",
+    "validFrom": "Gültig ab",
+    "expiration": "Ablauf",
+    "removeTitle": "Dieses Zertifikat entfernen",
+    "upload": "Vorhandenes Zertifikat hochladen",
+    "uploadInfo": "Laden Sie Ihr eigenes Zertifikat hoch (<strong>öffentlicher Schlüssel</strong>)",
+    "generate": "Neues Zertifikat generieren",
+    "generateInfo": "RavenDB generiert ein Zertifikat für Sie (<strong>öffentlicher und privater Schlüssel</strong>)",
+    "uploadFailed": "Das Zertifikat konnte nicht hochgeladen werden",
+    "multipleTitle": "Mehrere Zertifikate",
+    "multipleMessage": "Die hochgeladene PFX-Datei enthält mehrere Zertifikate. <br>Extrahieren Sie jedes Zertifikat und laden Sie pro Replikationszugriff nur ein Zertifikat hoch.<br><br>Beispiel: Erstreckt sich Ihr Sink-Task über mehrere RavenDB-Knoten mit jeweils eigenem Zertifikat, muss den Hub-Task mit mehreren Replikationszugriffen definiert werden, einem pro Zertifikat.",
+    "multipleOk": "OK"
+  },
+  "paths": {
+    "heading": "Replizierte Dokumente nach ID-Pfaden filtern",
+    "hubToSinkLabel": "Vom Hub zur Sink",
+    "hubToSinkInfo": {
+      "allowed": "Diese ID-Pfade legen fest, <strong>welche Dokumente vom Hub gesendet werden dürfen.</strong>",
+      "restrict": "Sie können diese Liste weiter einschränken, wenn Sie einen Sink-Task definieren, der Daten von diesem Hub empfängt."
+    },
+    "placeholder": "Dokument-ID-Pfad eingeben. Mit <path>/* werden alle untergeordneten Pfade erfasst.",
+    "addPath": "Pfad hinzufügen",
+    "removeTitle": "Präfixpfad entfernen",
+    "useForBothDirections": "Obige Pfade (<i>Hub zu Sink</i>) für beide Richtungen verwenden",
+    "sinkToHubLabel": "Von der Sink zum Hub",
+    "sinkToHubInfo": {
+      "allowed": "Diese ID-Pfade legen fest, <strong>welche Dokumente an diesen Hub gesendet werden dürfen.</strong>",
+      "restrict": "Sie können diese Liste weiter einschränken, wenn Sie einen Sink-Task definieren, der Daten an diesen Hub sendet."
+    },
+    "allChildPathsInfo": "Um alle Dokumente unterhalb eines Pfads zu senden, verwenden Sie <code>&lt;path&gt;/*</code> oder <code>&lt;path&gt;-*</code>",
+    "sameAsHubToSink": "Wie <i>Hub zu Sink</i>"
+  },
+  "sinkInfo": {
+    "heading": "Informationen für die Sink",
+    "exportDisabledReason": "Geben Sie die erforderlichen Konfigurationsdaten an, bevor Sie exportieren.",
+    "exportTitle": "Diese Zugriffskonfiguration in eine JSON-Datei exportieren",
+    "exportAccessConfiguration": "Zugriffskonfiguration exportieren",
+    "downloadExistingCertificateReason": "Der Download ist nur für ein von RavenDB generiertes Zertifikat verfügbar.",
+    "downloadNoCertificateReason": "Fügen Sie ein Zertifikat hinzu, bevor Sie es herunterladen.",
+    "downloadTitle": "Das generierte Zertifikat als PFX-Datei herunterladen (öffentlicher und privater Schlüssel)",
+    "downloadCertificate": "Generiertes Zertifikat herunterladen"
+  },
+  "unsavedChanges": {
+    "title": "Nicht gespeicherte Änderungen",
+    "message": "Es gibt nicht gespeicherte Änderungen. Wie möchten Sie fortfahren?",
+    "continue": "Fortfahren"
+  },
+  "deleteAccess": {
+    "title": "Replikationszugriff löschen?",
+    "message": "Der Replikationszugriff <strong>{{name}}</strong> wird gelöscht."
+  },
+  "generateCertificateDialog": {
+    "title": "Neues Replikationszertifikat generieren (öffentlicher und privater Schlüssel)",
+    "description": "Diese Option generiert ein neues Zertifikat für die Kommunikation zwischen den Tasks Hub und Sink.<br/>Der Hub-Task behält nur den <strong>öffentlichen Schlüssel</strong>.<br/>Der <strong>private Schlüssel</strong> wird nur im Sink-Task gespeichert.",
+    "saveKeyWarning": "Speichern Sie nach dem Generieren des Zertifikats den privaten Schlüssel für die Sink-Task-Definition auf eine der folgenden Arten:",
+    "exportDescription": "Ihre gesamte Konfiguration des Replikationszugriffs (einschließlich des Zertifikats) wird in eine JSON-Datei heruntergeladen.",
+    "downloadDescription": "Nur das Zertifikat wird als PFX-Datei heruntergeladen.",
+    "keepSafe": "Bewahren Sie diese Dateien sicher auf. Der private Schlüssel wird nicht im Hub-Task gespeichert.",
+    "validityPrompt": "Geben Sie die Gültigkeitsdauer für das generierte Zertifikat an:",
+    "validityLabel": "Gültigkeitsdauer",
+    "validityPlaceholder": "Anzahl der Monate eingeben",
+    "months": "Monate"
+  },
+  "about": {
+    "definition": "Definieren Sie einen <strong>Replication Hub</strong>, um Dokumente an mehrere Replication-Sink-Tasks zu replizieren und/oder von ihnen zu empfangen, die in anderen RavenDB-Datenbanken in anderen Clustern definiert sind:",
+    "servesManySinks": "Ein Replication Hub kann viele Sinks bedienen.",
+    "initiatedBySink": "Die Verbindung zum Hub wird immer von der Sink aufgebaut.",
+    "replicatedData": "Es werden nur Dokumente und ihre zugehörigen Daten (Anhänge, Revisionen, Zähler und Zeitreihen) repliziert.",
+    "secureServer": "Bei einem GESICHERTEN Server:",
+    "replicationAccess": "<strong>Replikationszugriff</strong>:<br/>Sie können im Hub-Task mehrere Definitionen für den Replikationszugriff mit jeweils einem zugehörigen Zertifikat einrichten. Die Sink-Tasks nutzen es, um sich zu authentifizieren und eine Verbindung zum Replication Hub herzustellen.",
+    "filteredReplication": "<strong>Gefilterte Replikation</strong>:<br/>In jeder Zugriffsdefinition können Sie die zu replizierenden Dokumente nach ihren ID-Pfaden filtern.",
+    "sinkToHub": "Die <strong>Replikation von der Sink zum Hub</strong> ist nur mit einem gesicherten Server verfügbar.",
+    "taskDefinition": "Die Task-Definition umfasst:",
+    "direction": "Die Festlegung der Replikationsrichtung.",
+    "accessDefinitions": "Die Definitionen des Replikationszugriffs.",
+    "deletions": "Die Festlegung, ob Löschvorgänge von der Sink auf dem Hub ausgeführt werden.",
+    "delay": "Eine optionale Verzögerung der Datenreplikation.",
+    "responsibleNode": "Es kann ein verantwortlicher Knoten für diesen Task festgelegt werden.",
+    "docsLink": "Dokumentation - Replication Hub"
+  },
+  "featureAvailability": {
+    "replicationHub": "Replication Hub"
+  }
+}

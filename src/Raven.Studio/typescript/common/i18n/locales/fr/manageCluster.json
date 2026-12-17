@@ -1,0 +1,95 @@
+{
+    "addNode": "Ajouter un nœud au cluster",
+    "bootstrapTitle": "Cliquez pour initialiser le cluster",
+    "bootstrap": "Amorcer le cluster",
+    "cores": {
+        "available": "Cœurs disponibles :",
+        "assigned": "Attribués :",
+        "assignedTitle": "Nombre total de cœurs CPU attribués",
+        "licensed": "Sous licence :",
+        "licensedTitle": "Nombre total de cœurs sous licence",
+        "cluster": "Cluster",
+        "clusterTitle": "Nombre total de cœurs dans le cluster"
+    },
+    "term": "Mandat :",
+    "passive": {
+        "state": "Le serveur en cours d'exécution est dans un <strong>état Passive</strong> : il ne fait pas encore partie d'un cluster.",
+        "bootstrapOptions": "Pour <strong>amorcer un cluster</strong>, vous pouvez effectuer l'une des actions suivantes :",
+        "createDatabase": "Créer une base de données",
+        "bootstrapCluster": "Amorcer le cluster (voir le bouton ci-dessus)",
+        "addNode": "Ajouter un autre nœud (voir le bouton ci-dessus), de sorte que les deux nœuds fassent partie du cluster",
+        "registerLicense": "Enregistrer une licence (si ce n'est pas déjà fait) dans la <a target='_blank' href='{{aboutViewUrl}}'>vue À propos</a>"
+    },
+    "node": {
+        "tag": "TAG",
+        "name": "Nœud {{nodeTag}}",
+        "type": "TYPE",
+        "promoteTitle": "Promouvoir le Watcher en Member/Promotable",
+        "promote": "Promouvoir",
+        "demoteTitle": "Rétrograder le nœud du cluster en Watcher",
+        "demote": "Rétrograder",
+        "operations": "Opérations",
+        "toggleDropdown": "Afficher/masquer le menu",
+        "reassignCores": "Réattribuer les cœurs",
+        "stepDown": "Démettre le Leader",
+        "forceTimeout": "Forcer le timeout",
+        "removeTitle": "Retirer le nœud du cluster",
+        "address": "ADRESSE",
+        "cores": "CŒURS",
+        "assignedCoresLimitTitle": "Limite de cœurs CPU attribués",
+        "totalCoresTitle": "Nombre total de cœurs CPU",
+        "memory": "MÉMOIRE",
+        "memoryInGb": "{{value}} Go",
+        "installedMemoryTitle": "Mémoire totale installée sur la machine",
+        "version": "VERSION",
+        "versionTitle": "Version du serveur installée sur ce nœud : {{version}}",
+        "os": "OS",
+        "error": "Erreur : {{error}}",
+        "showDetails": "Afficher les détails",
+        "errorDetailsTitle": "Détails de l'erreur. Nœud : {{nodeTag}}"
+    },
+    "confirm": {
+        "title": "Confirmer ?",
+        "promote": "Promouvoir le nœud actuel en Member/Promotable ?",
+        "promoteButton": "Oui, promouvoir",
+        "demote": "Rétrograder le nœud actuel en Watcher ?",
+        "demoteButton": "Oui, rétrograder",
+        "stepDown": "Démettre le Leader actuel ?",
+        "stepDownButton": "Démettre",
+        "remove": "Retirer {{serverUrl}} du cluster ?",
+        "removeButton": "Retirer",
+        "forceTimeout": "Forcer le timeout de l'attente du Leader ?",
+        "forceTimeoutButton": "Oui, forcer"
+    },
+    "topology": {
+        "title": "Topologie du cluster",
+        "clusterDebugTitle": "Accéder à la vue de débogage du cluster",
+        "clusterDebug": "Débogage du cluster",
+        "guideTitle": "Accéder à la documentation de la vue du cluster",
+        "guide": "Guide du cluster"
+    },
+    "legend": {
+        "title": "LÉGENDE :",
+        "nodeType": "TYPE DE NŒUD",
+        "connectionStatus": "ÉTAT DE LA CONNEXION",
+        "activeConnection": "Connexion active",
+        "brokenConnection": "Connexion interrompue"
+    },
+    "nodeTypes": {
+        "leader": "Leader",
+        "watcher": "Watcher",
+        "member": "Member",
+        "promotable": "Promotable"
+    },
+    "assignCores": {
+        "close": "Fermer",
+        "title": "Saisissez le nombre de cœurs que le nœud {{nodeTag}} peut utiliser",
+        "maxCores": "Nombre maximal de cœurs à utiliser :",
+        "maxCoresPlaceholder": "Nombre maximal de cœurs qui seront utilisés",
+        "utilizedCores": "Cœurs utilisés :",
+        "availableCores": "Cœurs disponibles sur le nœud :",
+        "warning_one": "{{count}} cœur au maximum sera prélevé sur la limite de la licence du cluster",
+        "warning_many": "{{count}} cœurs au maximum seront prélevés sur la limite de la licence du cluster",
+        "warning_other": "{{count}} cœurs au maximum seront prélevés sur la limite de la licence du cluster"
+    }
+}

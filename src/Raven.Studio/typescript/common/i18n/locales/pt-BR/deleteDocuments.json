@@ -1,0 +1,15 @@
+{
+  "title": "Tem certeza?",
+  "deletingDocument": "Você está excluindo <strong>{{documentId}}</strong>",
+  "deletingDocuments_one": "Você está excluindo <strong>{{count}}</strong> documento:",
+  "deletingDocuments_many": "Você está excluindo <strong>{{count}}</strong> documentos:",
+  "deletingDocuments_other": "Você está excluindo <strong>{{count}}</strong> documentos:",
+  "deletedDocument": "{{documentId}} excluído",
+  "deletedDocuments_one": "{{count}} documento excluído",
+  "deletedDocuments_many": "{{count}} documentos excluídos",
+  "deletedDocuments_other": "{{count}} documentos excluídos",
+  "deleteDocumentFailed": "Não foi possível excluir {{documentId}}",
+  "deleteDocumentsFailed_one": "Não foi possível excluir {{count}} documento",
+  "deleteDocumentsFailed_many": "Não foi possível excluir {{count}} documentos",
+  "deleteDocumentsFailed_other": "Não foi possível excluir {{count}} documentos"
+}

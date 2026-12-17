@@ -1,0 +1,46 @@
+{
+  "customize": "Personnaliser la configuration et les tâches en cours",
+  "ongoingTasks": {
+    "title": "Tâches en cours",
+    "periodicBackups": "Sauvegardes périodiques",
+    "externalReplications": "Réplications externes",
+    "ravenEtls": "ETL RavenDB",
+    "sqlEtls": "ETL SQL",
+    "snowflakeEtls": "ETL Snowflake",
+    "olapEtls": "ETL OLAP",
+    "elasticsearchEtls": "ETL Elasticsearch",
+    "queueEtls": "ETL de file d'attente (Kafka, RabbitMQ, Azure Queue Storage)",
+    "replicationHubs": "Replication Hub",
+    "replicationSinks": "Replication Sink",
+    "embeddingsGeneration": "Génération d'embeddings",
+    "genAi": "GenAI",
+    "cdcSinks": "CDC Sink",
+    "disabledByDefault": "Les tâches en cours importées seront désactivées par défaut."
+  },
+  "other": {
+    "title": "Autres",
+    "settings": "Paramètres",
+    "conflictSolver": "Configuration du résolveur de conflits",
+    "clientConfiguration": "Configuration du client",
+    "revisions": "Configuration des révisions",
+    "documentRefresh": "Actualisation des documents",
+    "documentExpiration": "Expiration des documents",
+    "documentsCompression": "Compression des documents",
+    "timeSeries": "Configuration des séries temporelles",
+    "customSorters": "Sorters personnalisés",
+    "customAnalyzers": "Analyseurs personnalisés",
+    "postgreSqlIntegration": "Intégration PostgreSQL",
+    "aiAgents": "Agents IA",
+    "remoteAttachments": "Pièces jointes distantes"
+  },
+  "connectionStrings": {
+    "title": "Chaînes de connexion",
+    "ravenDb": "Chaînes de connexion RavenDB",
+    "sql": "Chaînes de connexion SQL",
+    "snowflake": "Chaînes de connexion Snowflake",
+    "olap": "Chaînes de connexion OLAP",
+    "elasticsearch": "Chaînes de connexion Elasticsearch",
+    "queue": "Chaînes de connexion de file d'attente (Kafka, RabbitMQ, Azure Queue Storage)",
+    "ai": "Chaînes de connexion IA"
+  }
+}

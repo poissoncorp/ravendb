@@ -1,0 +1,29 @@
+{
+  "addNode": {
+    "nodeTagPattern": "节点标签只能包含大写字母。"
+  },
+  "graph": {
+    "state": {
+      "waiting": "等待中",
+      "passive": "PASSIVE",
+      "voting": "投票中"
+    }
+  },
+  "node": {
+    "osName32Bit": "{{name}} 32 位",
+    "osTooltip": {
+      "name": "操作系统名称：<strong>{{name}}</strong>",
+      "version": "版本：<strong>{{version}}</strong>",
+      "buildVersion_kernel": "内核版本：<strong>{{version}}</strong>",
+      "buildVersion_build": "构建版本：<strong>{{version}}</strong>"
+    },
+    "memoryTooltip": "单个节点的许可证限制。<br>不适用于由操作系统管理的内存映射文件。",
+    "state": {
+      "waiting": "等待中",
+      "passive": "Passive",
+      "voting": "投票中",
+      "active": "活动",
+      "error": "错误"
+    }
+  }
+}

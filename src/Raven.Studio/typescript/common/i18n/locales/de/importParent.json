@@ -1,0 +1,9 @@
+{
+    "backTitle": "Zurück zu den Importoptionen",
+    "routes": {
+        "migrateRavenDb": "Datenbank aus einer anderen RavenDB importieren",
+        "importCsv": "Collection aus CSV-Datei importieren",
+        "importSql": "Aus SQL-Datenbank importieren",
+        "migrate": "Datenbank migrieren"
+    }
+}

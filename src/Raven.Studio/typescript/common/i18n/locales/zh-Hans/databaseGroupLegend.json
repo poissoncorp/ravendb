@@ -1,0 +1,28 @@
+{
+    "taskType": {
+        "title": "任务类型",
+        "externalReplication": "外部复制",
+        "replicationHub": "Replication Hub",
+        "replicationSink": "Replication Sink",
+        "azureQueueStorageEtl": "Azure Queue Storage ETL",
+        "amazonSqsEtl": "Amazon SQS ETL",
+        "ai": "AI",
+        "periodicBackup": "定期备份",
+        "subscription": "订阅",
+        "viewAllTitle": "转到持续任务视图，查看数据库的所有任务",
+        "viewAll": "查看所有持续任务"
+    },
+    "nodeType": {
+        "title": "节点类型",
+        "member": "Member",
+        "promotable": "Promotable",
+        "rehab": "Rehab"
+    },
+    "connectionStatus": {
+        "title": "连接状态",
+        "connection": "连接",
+        "partial": "部分连接（ETL）",
+        "disabled": "已禁用的连接",
+        "broken": "中断的连接"
+    }
+}

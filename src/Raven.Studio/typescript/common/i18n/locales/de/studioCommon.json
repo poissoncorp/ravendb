@@ -1,0 +1,53 @@
+{
+    "unknownRoute": {
+        "title": "Unbekannte Route",
+        "message": "Die Route {{route}} existiert nicht, Sie werden weitergeleitet ..."
+    },
+    "copyToClipboardFailed": "Das Kopieren in die Zwischenablage ist nicht möglich.",
+    "downloadFailed": "Die Datei konnte nicht heruntergeladen werden.",
+    "imageDownloadFailed": "Das Bild konnte nicht heruntergeladen werden.",
+    "showDetails": "Details anzeigen",
+    "certificate": {
+        "noPrivateKey": "Die angegebene Zertifikatsdatei enthält keinen privaten Schlüssel. Bitte geben Sie eine PFX-Datei mit privatem Schlüssel an.",
+        "multipleCertificates": "Die Datei enthält mehrere Zertifikate. Bitte extrahieren Sie ein einzelnes Zertifikat und laden Sie es hoch."
+    },
+    "validation": {
+        "invalidUrl": "Erwartetes URL-Format: 'http(s)://hostName'",
+        "invalidAddress": "Bitte geben Sie eine gültige Adresse ein.",
+        "invalidAddress_ipv4": "Bitte geben Sie eine gültige IPv4-Adresse ein.",
+        "invalidAddress_ipv6": "Bitte geben Sie eine gültige IPv6-Adresse ein.",
+        "invalidAddress_ip": "Bitte geben Sie eine gültige IP-Adresse ein.",
+        "addressWithPort": "Bitte geben Sie eine Adresse ohne Portnummer ein.",
+        "addressWithPort_ipv4": "Bitte geben Sie eine IPv4-Adresse ohne Portnummer ein.",
+        "addressWithPort_ipv6": "Bitte geben Sie eine IPv6-Adresse ohne Portnummer ein.",
+        "addressWithPort_ip": "Bitte geben Sie eine IP-Adresse ohne Portnummer ein.",
+        "numberOrNaN": "Bitte geben Sie eine Zahl oder NaN ein.",
+        "base64": "Ungültiger Base64-String.",
+        "license": "Ungültiges Lizenzformat"
+    },
+    "duration": {
+        "years_one": "{{formattedCount}} Jahr",
+        "years_other": "{{formattedCount}} Jahre",
+        "months_one": "{{formattedCount}} Monat",
+        "months_other": "{{formattedCount}} Monate",
+        "days_one": "{{formattedCount}} Tag",
+        "days_other": "{{formattedCount}} Tage",
+        "hours_one": "{{formattedCount}} Stunde",
+        "hours_other": "{{formattedCount}} Stunden",
+        "minutes_one": "{{formattedCount}} Minute",
+        "minutes_other": "{{formattedCount}} Minuten",
+        "seconds_one": "{{formattedCount}} Sekunde",
+        "seconds_other": "{{formattedCount}} Sekunden",
+        "lessThanMinute": "weniger als eine Minute",
+        "relative_future": "in {{duration}}",
+        "relative_past": "vor {{duration}}"
+    },
+    "location": {
+        "shardOnNode": "Shard #{{shardNumber}} auf Knoten {{nodeTag}}",
+        "node": "Knoten {{nodeTag}}"
+    },
+    "timings": {
+        "total": "Gesamt",
+        "duration": "{{duration}} ms"
+    }
+}

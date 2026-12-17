@@ -1,0 +1,85 @@
+{
+  "about": {
+    "periodic": {
+      "intro": "定義持續性工作，依所定義的<strong>排程</strong>自動為此資料庫建立定期備份。",
+      "backupKindsItem": "選取完整備份和/或增量備份",
+      "retentionItem": "設定備份的保留期限",
+      "destinationsItem": "指定儲存備份檔案的目的地",
+      "inAddition": "此外：",
+      "taskStateItem": "可視需要停用工作",
+      "responsibleNodeItem": "可指定負責處理此工作的節點"
+    },
+    "manual": {
+      "intro": "為此資料庫產生一次性備份。",
+      "adHocItem": "在升級前或需要排程以外的備份時，建立臨機備份可能至關重要。",
+      "noRetentionItem": "此備份未定義保留期限，因此不會自動刪除。",
+      "destinationsItem": "指定儲存備份檔案的目的地"
+    },
+    "configurationOptions": "可用的組態選項：",
+    "backupTypeItem": "自訂備份類型（備份或快照）",
+    "encryptionItem": "選擇加密備份資料，以提升資料安全性",
+    "docsLink": "說明文件 - 備份"
+  },
+  "featureAvailability": {
+    "periodic": {
+      "periodicBackups": "定期備份",
+      "snapshotBackups": "快照備份"
+    },
+    "manual": {
+      "encryption": "加密",
+      "remoteDestinations": "遠端目的地",
+      "snapshotBackups": "快照備份"
+    }
+  },
+  "licenseRestricted": "目前的授權不支援此功能。<br /><a href='{{upgradeUrl}}' target='_blank'>升級方案</a>後即可使用。",
+  "backupNow": "立即備份",
+  "task": {
+    "nameLabel": "工作名稱",
+    "namePlaceholder": "輸入備份工作的描述性名稱（選填）",
+    "stateLabel": "工作狀態",
+    "stateEnabled": "已啟用",
+    "stateDisabled": "已停用",
+    "backupUploadMode": "備份上傳模式",
+    "backupType": "備份類型",
+    "backupTypePlaceholder": "選取備份類型..",
+    "backupTypeOption_backup": "備份",
+    "backupTypeOption_snapshot": "快照",
+    "snapshotNotSupportedInSharded": "<icon/> 分片資料庫不支援快照",
+    "compressionAlgorithm": "壓縮演算法",
+    "compressionLevel": "壓縮層級",
+    "responsibleNodeShardedTitle": "分片資料庫不支援",
+    "responsibleNodeTitle": "開啟後可為工作指定負責節點",
+    "responsibleNodeToggle": "指定負責節點",
+    "maxReadOpsTitle": "此設定用於限制備份作業對資料庫效能的影響。",
+    "maxReadOpsToggle": "設定每秒最大讀取作業數",
+    "maxReadOpsLabel": "每秒最大讀取作業數",
+    "maxReadOpsPlaceholder": "輸入每秒最大讀取作業數",
+    "excludeIndexesTitle": "只備份索引定義。還原時會依這些定義重建索引。",
+    "excludeIndexes": "排除索引資料"
+  },
+  "schedule": {
+    "heading": "排程",
+    "full": "完整",
+    "enableFull": "啟用完整備份",
+    "incremental": "增量",
+    "enableIncremental": "啟用增量備份"
+  },
+  "retention": {
+    "heading": "保留原則",
+    "limitByAge": "依存留時間限制備份數量",
+    "minimumRetentionTime": "最短保留時間"
+  },
+  "encryption": {
+    "heading": "加密",
+    "encryptBackup": "加密備份",
+    "allowUnencrypted": "允許為已加密的資料庫建立未加密的備份",
+    "modeLabel": "加密模式",
+    "modePlaceholder": "選取加密金鑰類型..",
+    "currentKey": "目前的加密金鑰",
+    "currentKeyTitle": "此金鑰目前正在使用",
+    "changeKey": "變更加密金鑰",
+    "keyConfigurationHeading": "加密金鑰組態",
+    "selectNewKeyHeading": "選取新的加密金鑰"
+  },
+  "destinationDisabled": "目的地已被管理員停用"
+}

@@ -1,0 +1,14 @@
+{
+  "title_all": "¿Borrar los errores de TODOS los índices?",
+  "title_single": "¿Borrar los errores del índice?",
+  "title_multiple": "¿Borrar los errores de los índices?",
+  "subTitle_all": "Se borrarán los errores de TODOS los índices",
+  "subTitle_single": "Vas a borrar los errores de este índice:",
+  "subTitleMultiple_one": "Vas a borrar los errores de <strong>{{count}}</strong> índice:",
+  "subTitleMultiple_many": "Vas a borrar los errores de <strong>{{count}}</strong> índices:",
+  "subTitleMultiple_other": "Vas a borrar los errores de <strong>{{count}}</strong> índices:",
+  "errorStateInfo": "Aunque se borrarán los errores de indexación actuales,<br />un índice en estado “Error” NO volverá al estado “Normal”.",
+  "clearButton": "Borrar errores de índices",
+  "clearSucceeded": "Se terminaron de borrar los errores de indexación.",
+  "clearFailed": "No se pudieron borrar los errores de los índices (fallaron {{failed}} de {{total}})"
+}

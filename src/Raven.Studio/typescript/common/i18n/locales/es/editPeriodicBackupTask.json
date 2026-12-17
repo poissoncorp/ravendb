@@ -1,0 +1,85 @@
+{
+    "about": {
+        "periodic": {
+            "intro": "Define una tarea en curso que cree automáticamente copias de seguridad periódicas de esta base de datos según la <strong>programación</strong> definida.",
+            "backupKindsItem": "Elige copias de seguridad completas, incrementales o ambas",
+            "retentionItem": "Establece el período de retención de las copias de seguridad",
+            "destinationsItem": "Especifica los destinos donde se almacenarán los archivos de copia de seguridad",
+            "inAddition": "Además:",
+            "taskStateItem": "Puedes deshabilitar la tarea cuando lo necesites",
+            "responsibleNodeItem": "Puedes establecer un nodo responsable de esta tarea"
+        },
+        "manual": {
+            "intro": "Genera una copia de seguridad puntual de esta base de datos.",
+            "adHocItem": "Crear una copia de seguridad ad hoc puede ser esencial antes de una actualización o siempre que se necesite una copia fuera de programación.",
+            "noRetentionItem": "No se define un período de retención para esta copia de seguridad, por lo que no se eliminará automáticamente.",
+            "destinationsItem": "Especifica los destinos donde se almacenará el archivo de copia de seguridad"
+        },
+        "configurationOptions": "Opciones de configuración disponibles:",
+        "backupTypeItem": "Personaliza el tipo de copia (copia de seguridad o instantánea)",
+        "encryptionItem": "Cifra los datos de la copia de seguridad para mejorar su seguridad",
+        "docsLink": "Documentación - Copias de seguridad"
+    },
+    "featureAvailability": {
+        "periodic": {
+            "periodicBackups": "Copias de seguridad periódicas",
+            "snapshotBackups": "Copias de seguridad de instantáneas"
+        },
+        "manual": {
+            "encryption": "Cifrado",
+            "remoteDestinations": "Destinos remotos",
+            "snapshotBackups": "Copias de seguridad de instantáneas"
+        }
+    },
+    "licenseRestricted": "Tu licencia actual no admite esta función.<br /><a href='{{upgradeUrl}}' target='_blank'>Mejora tu plan</a> para acceder.",
+    "backupNow": "Crear copia de seguridad ahora",
+    "task": {
+        "nameLabel": "Nombre de la tarea",
+        "namePlaceholder": "Escribe un nombre descriptivo para la tarea de copia de seguridad (opcional)",
+        "stateLabel": "Estado de la tarea",
+        "stateEnabled": "Habilitada",
+        "stateDisabled": "Deshabilitada",
+        "backupUploadMode": "Modo de carga de la copia de seguridad",
+        "backupType": "Tipo de copia",
+        "backupTypePlaceholder": "Selecciona el tipo de copia...",
+        "backupTypeOption_backup": "Copia de seguridad",
+        "backupTypeOption_snapshot": "Instantánea",
+        "snapshotNotSupportedInSharded": "Las instantáneas no se admiten en bases de datos <icon/> con sharding",
+        "compressionAlgorithm": "Algoritmo de compresión",
+        "compressionLevel": "Nivel de compresión",
+        "responsibleNodeShardedTitle": "No se admite en bases de datos con sharding",
+        "responsibleNodeTitle": "Activa para establecer un nodo responsable de la tarea",
+        "responsibleNodeToggle": "Establecer nodo responsable",
+        "maxReadOpsTitle": "Esta opción sirve para limitar el impacto de las operaciones de copia de seguridad en el rendimiento de la base de datos.",
+        "maxReadOpsToggle": "Establecer un máximo de operaciones de lectura por segundo",
+        "maxReadOpsLabel": "Máximo de operaciones de lectura por segundo",
+        "maxReadOpsPlaceholder": "Escribe el máximo de operaciones de lectura por segundo",
+        "excludeIndexesTitle": "Solo se copian las definiciones de los índices. Los índices se reconstruirán a partir de ellas al restaurar.",
+        "excludeIndexes": "Excluir los datos de los índices"
+    },
+    "schedule": {
+        "heading": "Programación",
+        "full": "Completa",
+        "enableFull": "Habilitar copia de seguridad completa",
+        "incremental": "Incremental",
+        "enableIncremental": "Habilitar copia de seguridad incremental"
+    },
+    "retention": {
+        "heading": "Política de retención",
+        "limitByAge": "Limitar el número de copias de seguridad por antigüedad",
+        "minimumRetentionTime": "Tiempo mínimo de retención"
+    },
+    "encryption": {
+        "heading": "Cifrado",
+        "encryptBackup": "Cifrar la copia de seguridad",
+        "allowUnencrypted": "Permitir una copia de seguridad sin cifrar de una base de datos cifrada",
+        "modeLabel": "Modo de cifrado",
+        "modePlaceholder": "Selecciona el tipo de clave de cifrado...",
+        "currentKey": "Clave de cifrado actual",
+        "currentKeyTitle": "Esta clave está en uso actualmente",
+        "changeKey": "Cambiar la clave de cifrado",
+        "keyConfigurationHeading": "Configuración de la clave de cifrado",
+        "selectNewKeyHeading": "Selecciona una nueva clave de cifrado"
+    },
+    "destinationDisabled": "Un administrador deshabilitó el destino"
+}

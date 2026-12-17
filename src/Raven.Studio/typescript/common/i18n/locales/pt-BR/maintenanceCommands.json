@@ -1,0 +1,19 @@
+{
+  "adminJsScriptSucceeded": "O script foi executado.",
+  "adminJsScriptFailed": "O script falhou.",
+  "fetchStackTracesFailed": "Não foi possível obter os stack traces.",
+  "nodeStackTracesNotFound": "Não foi possível encontrar os stack traces do nó informado.",
+  "getAdminLogsConfigurationFailed": "Não foi possível obter a configuração dos logs de administração.",
+  "getEventListenerConfigurationFailed": "Não foi possível obter a configuração do Event Listener.",
+  "getServerSettingsFailed": "Não foi possível carregar as configurações do servidor.",
+  "fetchThreadStackTraceFailed": "Não foi possível obter o stack trace da thread: {{threadId}}",
+  "getTrafficWatchConfigurationFailed": "Não foi possível obter a configuração dos logs do Traffic Watch.",
+  "removeDebugPackageAnalysisFailed": "Não foi possível remover a análise do pacote de depuração.",
+  "saveAdminLogsConfigurationSucceeded": "A configuração dos logs de administração foi definida.",
+  "saveAdminLogsConfigurationFailed": "Não foi possível definir a configuração dos logs de administração.",
+  "saveEventListenerConfigurationSucceeded": "A configuração do Event Listener foi definida.",
+  "saveEventListenerConfigurationFailed": "Não foi possível definir a configuração do Event Listener.",
+  "saveTrafficWatchConfigurationSucceeded": "A configuração dos logs do Traffic Watch foi definida.",
+  "saveTrafficWatchConfigurationFailed": "Não foi possível definir a configuração dos logs do Traffic Watch.",
+  "analyzeDebugPackageFailed": "Não foi possível analisar o pacote de depuração."
+}

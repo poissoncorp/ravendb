@@ -1,0 +1,20 @@
+{
+    "errorMessage": "{{row}},{{column}}：錯誤：{{text}}",
+    "loadSampleConfirm": {
+        "title": "要將範例載入編輯器嗎？",
+        "message": "編輯器的目前內容將被取代。",
+        "confirm": "載入"
+    },
+    "fullScreenHint": "按 Shift+F11 進入全螢幕模式",
+    "samplesPlaceholder": "// 開始撰寫，或<button>瀏覽範例</button>",
+    "actions": {
+        "browseSamples": "瀏覽範例",
+        "resizeToContent": "調整為內容大小",
+        "format": "格式化",
+        "fullScreen": "全螢幕",
+        "syntaxHelp": "語法說明",
+        "loadFromFile": "從檔案載入",
+        "toggleNewLines": "切換換行字元顯示",
+        "invalidJson": "文件資料不是合法的 JSON 運算式！"
+    }
+}

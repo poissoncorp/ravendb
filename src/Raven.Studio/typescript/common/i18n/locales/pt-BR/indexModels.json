@@ -1,0 +1,50 @@
+{
+  "autoComplete": {
+    "suggestion": "sugestão",
+    "methodicalSyntaxNotSupported": "Sintaxe de métodos não compatível"
+  },
+  "definition": {
+    "reduceEmpty": "A função reduce está vazia",
+    "referenceCollectionSameAsOutput": "O nome da coleção de referência não pode ser igual ao da coleção de saída do reduce."
+  },
+  "fieldOptions": {
+    "yes": "Sim",
+    "no": "Não",
+    "inherit": "Herdar ({{value}})",
+    "termVector": {
+      "no": "Não",
+      "withOffsets": "Com deslocamentos",
+      "withPositions": "Com posições",
+      "withPositionsAndOffsets": "Com posições e deslocamentos",
+      "yes": "Sim"
+    },
+    "indexing": {
+      "default": "Padrão",
+      "no": "Não",
+      "exact": "Exato",
+      "search": "Pesquisa",
+      "searchImplied": "Pesquisa (implícita)"
+    },
+    "analyzer": {
+      "usedWithExact": "{{analyzer}} é usado ao selecionar Indexing.Exact. Para definir outro analisador, selecione primeiro a opção “Indexing.Search”.",
+      "usedWithDefault": "{{analyzer}} é usado ao selecionar Indexing.Default. Para definir outro analisador, selecione primeiro a opção “Indexing.Search”.",
+      "searchImplied": "Não é possível editar o analisador quando a pesquisa é implícita"
+    },
+    "indexOrStore": "“Indexing” e “Store” não podem ser definidos como “Não” ao mesmo tempo. Um campo precisa ser indexado ou armazenado."
+  },
+  "spatial": {
+    "precisionAtEquator_kilometers": "Precisão no equador; X: {{x}}, Y: {{y}} quilômetros",
+    "precisionAtEquator_miles": "Precisão no equador; X: {{x}}, Y: {{y}} milhas",
+    "precision": "Precisão; X: {{x}}, Y: {{y}}"
+  },
+  "vector": {
+    "invalidDestinationType": "O tipo de embedding de destino não é válido para o tipo de embedding de origem selecionado.",
+    "dimensionsSetByEmbedder": "As dimensões são definidas internamente pelo embedder.",
+    "dimensionsPositive": "O número de dimensões do vetor precisa ser positivo.",
+    "edgesPositive": "O número de arestas precisa ser positivo.",
+    "candidatesPositive": "O número de nós candidatos precisa ser positivo."
+  },
+  "testIndex": {
+    "entryPreview": "Visualização da entrada"
+  }
+}

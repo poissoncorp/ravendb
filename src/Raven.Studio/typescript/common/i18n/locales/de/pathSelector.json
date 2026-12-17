@@ -1,0 +1,9 @@
+{
+    "title": "Pfad auswählen",
+    "computer": "Computer",
+    "goBack": "Zurück",
+    "loadError": "Die Pfade konnten nicht geladen werden",
+    "noResults": "Keine Ergebnisse gefunden",
+    "pathLabel": "Pfad",
+    "select": "Auswählen"
+}

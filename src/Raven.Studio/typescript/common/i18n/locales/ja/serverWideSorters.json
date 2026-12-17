@@ -1,0 +1,30 @@
+{
+  "title": "サーバー全体のソーター",
+  "testInfo": "サーバー全体のソーターをテストするには、データベースのカスタムソーターの画面に移動してください",
+  "addButton": "サーバー全体のカスタムソーターを追加",
+  "heading": "サーバー全体のカスタムソーター",
+  "loadError": "カスタムソーターを読み込めませんでした",
+  "empty": "サーバー全体のカスタムソーターは定義されていません",
+  "item": {
+    "newNameFallback": "新しいソーター名",
+    "saveButton": "変更を保存",
+    "discardButton": "破棄",
+    "nameLabel": "名前",
+    "namePlaceholder": "ソーター名を入力",
+    "loadFromFile": "ファイルから読み込む"
+  },
+  "about": {
+    "sorters": "<strong>カスタムソーター</strong>を使うと、クエリ結果でドキュメントを並べる順序を<br/>要件に合わせて定義できます。",
+    "inThisView": "<strong>この画面</strong>では、独自のソーターを追加できます:",
+    "allDatabasesItem": "ここで追加したカスタムソーターは、クラスター内のすべてのデータベースのクエリで使用できます。",
+    "coraxItem": "注: Corax インデックスのクエリでは、カスタムソーターはサポートされていません。",
+    "provideCode": "エディターに <code>C#</code> のコードを入力するか、ファイルから読み込んでください:",
+    "nameItem": "ソーター名は、コード内のソーターのクラス名と同じにする必要があります。",
+    "inheritItem": "<code>Lucene.Net.Search.FieldComparator</code> を継承します",
+    "compilableItem": "コードはコンパイル可能で、必要な <code>using</code> ステートメントをすべて含める必要があります。",
+    "docsLink": "ヘルプ - カスタムソーター"
+  },
+  "featureAvailability": {
+    "serverWide": "サーバー全体のカスタムソーター"
+  }
+}

@@ -1,0 +1,80 @@
+{
+    "title": "Zeitreihen",
+    "about": {
+        "intro": "In dieser Ansicht können Sie eine <strong>Zeitreihenkonfiguration pro Collection</strong> hinzufügen, um die große Menge anfallender Zeitreihendaten zu verwalten.",
+        "configurablePerCollection": "Pro Collection lässt sich Folgendes konfigurieren:",
+        "rollupPolicies": "<strong>Rollup-Richtlinien</strong>:<br/>=> Definieren Sie eine Rollup-Richtlinie, um Zeitreihendaten zu kleineren, zusammengefassten Datensätzen, den sogenannten <strong>Rollups</strong>, zu aggregieren. Jeder Eintrag der Rollup-Zeitreihe fasst die Daten eines festgelegten Intervalls der ursprünglichen Zeitreihe zusammen.<br/>=> Es können mehrere Rollup-Richtlinien definiert werden, die jeweils die vorherige Rollup-Zeitreihe aggregieren. Das verringert die Granularität der Rohdaten und kann die Analyse vereinfachen.<br/>=> Für Zeitreihen mit Einträgen, die mehr als 5 Werte haben, werden keine Rollup-Einträge erstellt (auch wenn eine Richtlinie definiert ist).",
+        "retentionPeriods": "<strong>Aufbewahrungszeiträume</strong>:<br/>Für die Rohdateneinträge und für jede Rollup-Richtlinie lässt sich ein Aufbewahrungszeitraum definieren. Zeitreiheneinträge, die diesen Zeitraum überschreiten, werden entfernt.",
+        "namedValues": "<strong>Benannte Werte</strong>:<br/>Jeder Zeitreiheneintrag hat einen bestimmten Zeitstempel und bis zu 32 Datenwerte. Jedem Wert im Zeitreiheneintrag kann ein aussagekräftiger Name gegeben werden.",
+        "applying": "Konfigurationen anwenden:",
+        "policyCheckFrequency": "Legen Sie unbedingt die <strong>Häufigkeit der Richtlinienprüfung</strong> fest, denn der Server führt die definierten Rollup- und Aufbewahrungsrichtlinien nur zu diesem geplanten Zeitpunkt aus.",
+        "enableOrDisable": "Jede Konfiguration pro Collection kann aktiviert oder deaktiviert werden.",
+        "appliesToCollection": "Eine Konfiguration gilt für alle Zeitreihendaten aller Dokumente der jeweiligen Collection. Die Rollup-Inhalte sind in der Dokumentansicht sichtbar.",
+        "docsLink": "Dokumentation - Zeitreihen"
+    },
+    "featureAvailability": {
+        "rollupsAndRetention": "Rollups und Aufbewahrung"
+    },
+    "toolbar": {
+        "selectAllTitle": "Alle oder keine auswählen",
+        "selectionLabel": "Auswahl",
+        "setStatus": "Status festlegen",
+        "toggleDropdown": "Dropdown umschalten",
+        "enableTitle": "Zeitreihenkonfiguration für diese Collection aktivieren",
+        "disableTitle": "Zeitreihenkonfiguration für diese Collection deaktivieren",
+        "saveTitle": "Änderungen speichern"
+    },
+    "enable": "Aktivieren",
+    "disable": "Deaktivieren",
+    "policyCheckFrequency": "Häufigkeit der Richtlinienprüfung",
+    "empty": "Es wurde keine Collection-spezifische Konfiguration erstellt.",
+    "addConfiguration": "Collection-spezifische Konfiguration hinzufügen",
+    "pickItemToEdit": "Neue hinzufügen <br/>oder vorhandene bearbeiten",
+    "rawData": "Rohdaten",
+    "edit": {
+        "collectionLabel": "Collection",
+        "collectionPlaceholder": "Collection auswählen",
+        "enableRetention": "Aufbewahrung aktivieren",
+        "rollupPolicies": "Rollup-Richtlinien",
+        "policyNameLabel": "Name der Richtlinie",
+        "policyNamePlaceholder": "Namen der Richtlinie eingeben",
+        "deletePolicyTitle": "Diese Richtlinie löschen",
+        "aggregationTimeLabel": "Aggregationszeitraum",
+        "groupEvery": "Gruppieren alle:",
+        "addPolicy": "Richtlinie hinzufügen",
+        "namedValues": "Benannte Werte",
+        "timeSeriesNameLabel": "Name der Zeitreihe",
+        "valuesNamesLabel": "Namen der Werte",
+        "timeSeriesNamePlaceholder": "Namen der Zeitreihe eingeben",
+        "deleteEntryTitle": "Diesen Eintrag löschen",
+        "valueNamePlaceholder": "Namen eingeben",
+        "addName": "Namen hinzufügen",
+        "addNamedValues": "Benannte Werte hinzufügen",
+        "applyButton_add": "Hinzufügen",
+        "applyButton_update": "Aktualisieren",
+        "retentionTimeLabel": "Aufbewahrungsdauer",
+        "keepDataFor": "Daten aufbewahren für:"
+    },
+    "rollupPoliciesInfo": {
+        "newTimeSeries": "Jede definierte Rollup-Richtlinie erstellt <strong>eine neue Zeitreihe</strong>.<br/>Ihr Name lautet <code>&lt;Raw-data-time-series-name&gt;@&lt;Rollup-policy-name&gt;</code>",
+        "entryValues": "Jeder Eintrag einer solchen automatisch erzeugten Zeitreihe enthält die folgenden Werte:<br/><i>First, Last, Min, Max, Sum, Count</i> (für jeden ursprünglichen Rohwert)<br/>Dies sind aggregierte Daten, die <strong>nur auf dem in der Richtlinie definierten Aggregationszeitraum beruhen!</strong>",
+        "inputData": "Die von der ersten Rollup-Richtlinie erzeugten Daten beruhen auf den Rohdaten der Zeitreihe.<br/>Danach sind die Eingabedaten jeder Rollup-Richtlinie die Daten der vorherigen Richtlinie.",
+        "important": "<strong>Wichtig</strong>:<br/>Für Zeitreihen, deren Einträge mehr als 5 Werte haben, werden keine Rollup-Einträge erstellt!<br/>(auch wenn eine Richtlinie definiert ist)"
+    },
+    "namedValuesInfo": {
+        "associate": "<strong>Namen mit Ihren Zeitreihenwerten verknüpfen</strong>.",
+        "defaultName": "Standardmäßig ist der Name eines Werts seine Position (z. B. <code>Value #0</code>).<br/>Die Namen der Werte lassen sich stattdessen anpassen.",
+        "example": "<strong>Beispiel</strong>: Erfasst eine Zeitreihe Börsendaten,<br/>können folgende Namen vergeben werden: Open, Close, High, Low, Volume."
+    },
+    "item": {
+        "state_enabled": "aktiviert",
+        "state_disabled": "deaktiviert",
+        "editTitle": "Konfiguration bearbeiten",
+        "deleteTitle": "Konfiguration löschen",
+        "retention": "Aufbewahrung:",
+        "keepForever": "Unbegrenzt aufbewahren",
+        "aggregation": "Aggregation:",
+        "namedValues": "Benannte Werte:"
+    },
+    "saved": "Die Zeitreihenkonfiguration wurde gespeichert"
+}

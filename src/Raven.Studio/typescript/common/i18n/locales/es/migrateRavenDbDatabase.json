@@ -1,0 +1,60 @@
+{
+    "sharded": {
+        "featureNotAvailable": "Función no disponible",
+        "notAvailable": "La migración de datos desde otro servidor de RavenDB no está disponible en las bases de datos con sharding <icon/>"
+    },
+    "title": "Migrar datos desde otro servidor de RavenDB",
+    "overwriteWarning": "Nota: la migración sobrescribirá los documentos e índices existentes.",
+    "serverUrl": {
+        "label": "URL del servidor",
+        "placeholder": "URL del servidor de origen"
+    },
+    "skipServerCertificateValidation": "Omitir la validación del certificado del servidor",
+    "serverVersion": "Versión del servidor",
+    "resourceType": {
+        "label": "Tipo de recurso",
+        "database": "Base de datos"
+    },
+    "resourceName": {
+        "label_database": "Nombre de la base de datos",
+        "label_fileSystem": "Nombre del sistema de archivos",
+        "placeholder_database": "Nombre de la base de datos de origen",
+        "placeholder_fileSystem": "Nombre del sistema de archivos de origen"
+    },
+    "authentication": {
+        "label": "Método de autenticación",
+        "none": "Ninguno",
+        "apiKey": "Clave de API",
+        "windowsCredentials": "Credenciales de Windows",
+        "userName": "Nombre de usuario",
+        "password": "Contraseña",
+        "domain": "Dominio",
+        "basicOverUnsecuredHttp": "Habilitar la autenticación básica por HTTP no seguro"
+    },
+    "include": {
+        "documents": "Incluir documentos",
+        "legacyAttachments": "Incluir archivos adjuntos heredados",
+        "attachments": "Incluir archivos adjuntos",
+        "counters": "Incluir contadores",
+        "timeSeries": "Incluir series temporales",
+        "revisions": "Incluir revisiones",
+        "conflicts": "Incluir conflictos",
+        "indexes": "Incluir índices",
+        "indexHistory": "Incluir historial de índices",
+        "removeAnalyzers": "Quitar analizadores",
+        "identities": "Incluir identidades",
+        "compareExchange": "Incluir Compare Exchange",
+        "subscriptions": "Incluir suscripciones",
+        "configuration": "Incluir configuración y tareas en curso",
+        "customize": "Personalizar",
+        "ongoingTasksDisabled": "Las tareas en curso importadas estarán deshabilitadas de forma predeterminada."
+    },
+    "advanced": {
+        "title": "Avanzado",
+        "useTransformScript": "Usar script de transformación",
+        "transformScriptInfo": "Los scripts de transformación se escriben en JavaScript",
+        "disabledReason": "La sección avanzada estará disponible cuando escribas una URL válida del servidor de RavenDB",
+        "button": "Avanzado"
+    },
+    "migrate": "Migrar base de datos"
+}

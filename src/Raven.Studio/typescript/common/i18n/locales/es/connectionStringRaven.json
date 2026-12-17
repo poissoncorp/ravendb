@@ -1,0 +1,16 @@
+{
+  "nameLabel": "Nombre",
+  "nameTitle": "Introduce el nombre que quieras para esta cadena de conexión",
+  "namePlaceholder": "Introduce un nombre para la cadena de conexión",
+  "databaseLabel": "Base de datos",
+  "databasePlaceholder": "Introduce la base de datos de la cadena de conexión",
+  "databaseTitle": "Base de datos de destino",
+  "discoveryUrls": {
+    "label": "URL de descubrimiento",
+    "placeholder": "Introduce la URL de descubrimiento que quieres agregar",
+    "addButton": "Agregar URL",
+    "testFailedTitle": "Falló la prueba de conexión.",
+    "removeTitle": "Quitar URL",
+    "testTitle": "Probar la conexión de la URL"
+  }
+}

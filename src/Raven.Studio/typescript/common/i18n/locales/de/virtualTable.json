@@ -1,0 +1,96 @@
+{
+    "table": {
+        "defaultItemsName": "Elemente",
+        "loadError": "{{itemsName}} konnten nicht geladen werden.",
+        "retry": "Erneut versuchen",
+        "fetchRowsError": "Die Zeilen konnten nicht abgerufen werden",
+        "noResults": "Keine Ergebnisse",
+        "scrollToTop": "Nach oben scrollen",
+        "domLimit": "Das Ende des DOM wurde erreicht. Verwenden Sie eine Abfrage, um weitere {{itemsName}} zu finden",
+        "domLimit_canPaginate": "Das Ende des DOM wurde erreicht. <button>Aktivieren Sie die Seitennummerierung</button>, um weitere {{itemsName}} abzurufen"
+    },
+    "head": {
+        "pinnedColumn": "Angeheftete Spalte"
+    },
+    "columnSettings": {
+        "sortAscending": "A bis Z sortieren",
+        "sortDescending": "Z bis A sortieren",
+        "title": "Spalteneinstellungen",
+        "filterLabel": "Spalte filtern",
+        "filterPlaceholder": "Suchen...",
+        "filterPlaceholder_number": "z. B. > 100 oder 10..20",
+        "clearFilter": "Filter zurücksetzen"
+    },
+    "pagination": {
+        "noRows": "Keine Zeilen",
+        "noRows_withTotal": "Keine Zeilen von {{total}}",
+        "rowsRange": "{{first}}-{{last}}",
+        "rowsRange_withTotal": "{{first}}-{{last}} von {{total}}",
+        "rowsPerPage": "Zeilen pro Seite",
+        "firstPage": "Erste Seite",
+        "previousPage": "Vorherige Seite",
+        "pageOfTotal": "<prefix>Seite</prefix><input/><suffix>von {{total}}</suffix>",
+        "pageInput": "Seite",
+        "nextPage": "Nächste Seite",
+        "lastPage": "Letzte Seite"
+    },
+    "columns": {
+        "preview": "Vorschau",
+        "flags": "Flags"
+    },
+    "flags": {
+        "attachments": "Anhänge",
+        "revisions": "Revisionen",
+        "counters": "Zähler",
+        "timeSeries": "Zeitreihen",
+        "archived": "Archiviert",
+        "shard": "Shard {{shardNumber}}"
+    },
+    "cells": {
+        "utcLabel": "UTC:",
+        "relativeLabel": "Relativ:",
+        "actions": "Aktionen",
+        "copyToClipboard": "In die Zwischenablage kopieren",
+        "dateCopied": "Das Datum wurde in die Zwischenablage kopiert",
+        "itemCopied": "Das Element wurde in die Zwischenablage kopiert",
+        "valueLoadError": "Der Wert konnte nicht geladen werden: {{message}}",
+        "valueMissing": "Der Wert existiert nicht mehr",
+        "showPreview": "Vorschau anzeigen",
+        "documentTitle": "Dokument: <strong>{{id}}</strong>",
+        "documentTitle_sharded": "Dokument: <strong>{{id}} (Shard #{{shardNumber}})</strong>",
+        "documentPreview": "Dokumentvorschau",
+        "jsonPreview": "Vorschau",
+        "close": "Schließen"
+    },
+    "customColumns": {
+        "parseError": "Der Ausdruck konnte nicht geparst werden: {{message}}",
+        "evaluateError": "Der Ausdruck konnte nicht ausgewertet werden: {{message}}"
+    },
+    "displaySettings": {
+        "title": "Einstellungen für das Spaltenlayout",
+        "addCustomColumn": "Benutzerdefinierte Spalte hinzufügen",
+        "selectAll": "Alle auswählen",
+        "pinned": "Angeheftet",
+        "resetToDefault": "Auf Standard zurücksetzen",
+        "applyTitle": "Änderungen übernehmen",
+        "apply": "Übernehmen",
+        "customColumnForm": {
+            "expressionLabel": "Bindungsausdruck",
+            "expressionPlaceholder": "z. B. this.ShipTo.City",
+            "aliasLabel": "Alias",
+            "aliasPlaceholder": "Spaltenname",
+            "save": "Spalte speichern",
+            "expressionRequired": "Der Bindungsausdruck ist erforderlich",
+            "aliasRequired": "Der Alias ist erforderlich"
+        },
+        "column": {
+            "dragToReorder": "Zum Umsortieren ziehen",
+            "alwaysVisible": "Diese Spalte ist immer sichtbar und kann nicht ausgeblendet werden",
+            "edit": "Benutzerdefinierte Spalte bearbeiten",
+            "remove": "Benutzerdefinierte Spalte entfernen",
+            "cannotPin": "Diese Spalte kann nicht angeheftet werden",
+            "unpin": "Spalte lösen",
+            "pinToLeft": "Spalte links anheften"
+        }
+    }
+}

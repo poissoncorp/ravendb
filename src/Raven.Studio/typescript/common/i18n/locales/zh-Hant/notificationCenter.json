@@ -1,0 +1,181 @@
+{
+    "footer": {
+        "postpone": "延後",
+        "dontShowAgain": "不再顯示",
+        "close": "關閉",
+        "dismiss": "忽略",
+        "dismissTitle": "忽略此通知"
+    },
+    "table": {
+        "count": {
+            "toolCall_other": "{{formattedCount}} 次工具呼叫",
+            "toolCall_filtered_other": "{{visibleCount}} / {{formattedCount}} 次工具呼叫",
+            "source_other": "{{formattedCount}} 個來源",
+            "source_filtered_other": "{{visibleCount}} / {{formattedCount}} 個來源",
+            "index_other": "{{formattedCount}} 個索引",
+            "index_filtered_other": "{{visibleCount}} / {{formattedCount}} 個索引",
+            "document_other": "{{formattedCount}} 個文件",
+            "document_filtered_other": "{{visibleCount}} / {{formattedCount}} 個文件",
+            "reference_other": "{{formattedCount}} 個參照",
+            "reference_filtered_other": "{{visibleCount}} / {{formattedCount}} 個參照",
+            "error_other": "{{formattedCount}} 個錯誤",
+            "error_filtered_other": "{{visibleCount}} / {{formattedCount}} 個錯誤",
+            "limit_other": "{{formattedCount}} 項限制",
+            "limit_filtered_other": "{{visibleCount}} / {{formattedCount}} 項限制",
+            "warning_other": "{{formattedCount}} 條警告",
+            "warning_filtered_other": "{{visibleCount}} / {{formattedCount}} 條警告",
+            "request_other": "{{formattedCount}} 個請求",
+            "request_filtered_other": "{{visibleCount}} / {{formattedCount}} 個請求",
+            "write_other": "{{formattedCount}} 次寫入",
+            "write_filtered_other": "{{visibleCount}} / {{formattedCount}} 次寫入",
+            "statement_other": "{{formattedCount}} 條陳述式",
+            "statement_filtered_other": "{{visibleCount}} / {{formattedCount}} 條陳述式",
+            "operation_other": "{{formattedCount}} 個作業",
+            "operation_filtered_other": "{{visibleCount}} / {{formattedCount}} 個作業"
+        },
+        "copyAsCsv": "複製為 CSV",
+        "copiedAsCsv": "表格已以 CSV 格式複製到剪貼簿",
+        "exportToCsv": "匯出為 CSV",
+        "showDetails": "在表格下方顯示詳細資料",
+        "previewTitle": "詳細資料",
+        "notAvailable": "不適用",
+        "dateFilterPlaceholder": "例如：10月20日",
+        "sizeFilterPlaceholder": "例如：> 5 MB"
+    },
+    "fields": {
+        "date": "日期",
+        "indexName": "索引名稱",
+        "type": "類型",
+        "action": "操作",
+        "query": "查詢",
+        "error": "錯誤",
+        "errorMessage": "錯誤訊息",
+        "duration": "持續時間",
+        "durationMs": "持續時間（毫秒）",
+        "referenceId": "參照 ID"
+    },
+    "recentError": {
+        "bugTracker": "Bug 追蹤器"
+    },
+    "operation": {
+        "timeElapsed": "已用時間：",
+        "failed": "作業失敗！"
+    },
+    "virtualOperations": {
+        "bulkInsertTitle": "Bulk Insert：已插入的項目",
+        "bulkInsertFailuresTitle": "Bulk Insert：失敗的項目",
+        "updateByQueryTitle": "依查詢更新",
+        "updateByQueryFailuresTitle": "依查詢更新：失敗的項目",
+        "deleteByQueryTitle": "依查詢刪除",
+        "deleteByQueryFailuresTitle": "依查詢刪除：失敗的項目",
+        "documents": "文件",
+        "attachments": "附件",
+        "counters": "計數器",
+        "timeSeries": "時間序列",
+        "processedDocuments": "已處理文件",
+        "collectionOrIndex": "集合/索引"
+    },
+    "newVersionAvailable": {
+        "buildType": "建置類型",
+        "releaseDate": "發行日期",
+        "download": "下載",
+        "whatsNew": "新增內容"
+    },
+    "mismatchedReferenceLoad": {
+        "sourceId": "來源 ID",
+        "actualCollection": "實際集合",
+        "mismatchedCollections": "不符合的集合"
+    },
+    "blockingTombstones": {
+        "source": "封鎖來源",
+        "sourceName": "{{type}} \"{{source}}\"",
+        "collection": "集合",
+        "tombstonesCount": "墓碑數量",
+        "size": "大小",
+        "sizeExport": "大小（位元組）",
+        "blockerType": {
+            "externalReplication": "外部複寫",
+            "replicationHub": "Replication Hub",
+            "replicationSink": "Replication Sink",
+            "queueEtl": "佇列 ETL",
+            "index": "索引",
+            "backup": "備份"
+        }
+    },
+    "cpuCreditsBalance": {
+        "pausedIndexes": "已暫停的索引"
+    },
+    "serverLimits": {
+        "name": "名稱",
+        "limit": "限制",
+        "value": "值",
+        "max": "最大值"
+    },
+    "conflictExceeded": {
+        "id": "ID",
+        "exceededValue": "超出的值",
+        "deletedRevisions": "已刪除的修訂"
+    },
+    "complexFields": {
+        "fields": "欄位"
+    },
+    "aiAgentTokenThreshold": {
+        "agentName": "Agent 名稱",
+        "conversationId": "對話 ID",
+        "tokenCount": "Token 數",
+        "tokenThreshold": "Token 閾值",
+        "recommendation": "建議：",
+        "toolName": "工具名稱",
+        "arguments": "參數",
+        "id": "ID"
+    },
+    "remoteAttachmentError": {
+        "ids": "ID",
+        "identifier": "ID",
+        "hash": "雜湊",
+        "documentIds": "文件 ID"
+    },
+    "etlTaskHealthChange": {
+        "previousHealthStatus": "先前的健康狀態",
+        "previousHealthStatusChangeAt": "先前的健康狀態變更時間"
+    },
+    "indexing": {
+        "exceedingDocuments": "超出限制的文件數",
+        "sampleDocumentId": "範例文件 ID",
+        "outputsPerDocument": "每個文件的輸出數",
+        "suggestions_other": "建議："
+    },
+    "slowSql": {
+        "statement": "陳述式",
+        "durationValue": "{{duration}} 毫秒"
+    },
+    "indexingReferences": {
+        "lastWarningDate": "上次警告日期",
+        "previewTitle": "載入次數最多的參照",
+        "lastWarningTime": "上次警告時間",
+        "numberOfLoads": "載入次數"
+    },
+    "slowIo": {
+        "path": "路徑",
+        "speed": "速度",
+        "speedExport": "速度（MB/秒）",
+        "speedValue": "{{dataWritten}} MB，用時 {{duration}} 秒（{{speed}} MB/秒）"
+    },
+    "paging": {
+        "numberOfResults": "結果數",
+        "pageSize": "頁面大小",
+        "pageSizeNotSet": "未設定",
+        "docsSize": "文件大小",
+        "docsSizeExport": "文件大小（位元組）",
+        "details": "詳細資料"
+    },
+    "requestLatency": {
+        "durationFilterPlaceholder": "單位毫秒，例如 > 1200"
+    },
+    "hugeDocuments": {
+        "documentId": "文件 ID",
+        "documentSize": "文件大小",
+        "documentSizeExport": "文件大小（位元組）",
+        "lastAccess": "上次存取"
+    }
+}

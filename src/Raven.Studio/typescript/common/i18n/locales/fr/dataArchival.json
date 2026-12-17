@@ -1,0 +1,21 @@
+{
+    "title": "Archivage des données",
+    "loadError": "Impossible de charger l'archivage des données",
+    "saveSuccess": "La configuration de l'archivage des données a été enregistrée.",
+    "enableSwitch": "Activer l'archivage des données",
+    "customFrequencySwitch": "Définir une fréquence d'archivage personnalisée",
+    "frequencyPlaceholder": "Par défaut ({{seconds}})",
+    "secondsAddon": "secondes",
+    "maxItemsSwitch": "Définir le nombre maximal de documents à traiter en une seule exécution",
+    "itemsAddon": "éléments",
+    "about": {
+        "intro": "Lorsque l'<strong>archivage des données</strong> est activé :",
+        "scanItem": "Le serveur analyse la base de données selon la <strong>fréquence</strong> indiquée, à la recherche des documents à archiver.",
+        "metadataItem": "Tout document dont la propriété de métadonnées <code>@archive-at</code> est échue au moment de l'analyse est archivé :",
+        "compressedItem": "Le document archivé est compressé",
+        "replacedItem": "La propriété de métadonnées <code>@archive-at</code> est remplacée par : <code>@archived: true</code>",
+        "indexingItem": "Pour chaque index ou abonnement, vous pouvez configurer si les documents archivés sont inclus dans l'indexation et dans le traitement des abonnements",
+        "exampleLabel": "Exemple de document planifié pour l'archivage :",
+        "docsLink": "Documentation - Archivage des données - Vue d'ensemble"
+    }
+}

@@ -1,0 +1,62 @@
+{
+    "title": "Exportar la base de datos a un archivo .ravendbdump",
+    "fileNameLabel": "Nombre del archivo de destino:",
+    "documents": {
+        "title": "Documentos y extensiones:",
+        "includeDocuments": "Incluir documentos",
+        "includeAttachments": "Incluir archivos adjuntos",
+        "includeCounters": "Incluir contadores",
+        "includeTimeSeries": "Incluir series temporales",
+        "includeRevisions": "Incluir revisiones",
+        "includeArtificialDocuments": "Incluir documentos artificiales",
+        "includeArchivedDocuments": "Incluir documentos archivados",
+        "includeConflicts": "Incluir conflictos",
+        "includeTimeSeriesDeletedRanges": "Incluir rangos eliminados de series temporales"
+    },
+    "clusterEntities": {
+        "title": "Entidades del clúster:",
+        "includeIndexes": "Incluir índices",
+        "includeIndexHistory": "Incluir historial de índices",
+        "removeAnalyzers": "Quitar analizadores",
+        "includeIdentities": "Incluir identidades",
+        "includeCompareExchange": "Incluir Compare Exchange",
+        "includeSubscriptions": "Incluir suscripciones",
+        "includeConfiguration": "Incluir configuración y tareas en curso",
+        "customize": "Personalizar",
+        "ongoingTasksDisabledInfo": "Las tareas en curso importadas estarán deshabilitadas de forma predeterminada."
+    },
+    "encryptExportedFile": "Cifrar el archivo exportado",
+    "advanced": {
+        "title": "Avanzado",
+        "exportAllCollections": "Exportar todas las colecciones",
+        "noCollections": "No hay colecciones disponibles",
+        "selectCollections": "Selecciona colecciones:",
+        "filterPlaceholder": "Filtrar",
+        "useTransformScript": "Usar script de transformación",
+        "transformScriptInfo": "Los scripts de transformación se escriben en JavaScript",
+        "skipCorruptedData": "Omitir datos dañados",
+        "skipCorruptedDataInfo": {
+            "checked": "<strong>Marcada</strong>: continúa la exportación a pesar de los datos dañados y registra los errores en el informe.",
+            "unchecked": "<strong>Desmarcada</strong>: detiene la exportación al encontrar datos dañados."
+        },
+        "setMaxReadOpsPerSecond": "Limitar las operaciones de lectura por segundo",
+        "maxReadOpsPerSecondPlaceholder": "Máximo de operaciones de lectura por segundo",
+        "compressionAlgorithm": "Algoritmo de compresión:",
+        "compressionAlgorithmDefault": "Predeterminado",
+        "commandType": "Comando de exportación - {{commandType}}",
+        "copyCommandTitle": "Copiar el comando de exportación en el portapapeles",
+        "commandCopied": "Se copió el comando de exportación en el portapapeles."
+    },
+    "warning": {
+        "exportingWithoutDocuments": "Nota: estás exportando datos de {{items}} sin incluir los documentos.",
+        "documentsNeeded": "Los documentos harán falta al importar este archivo exportado en otra base de datos."
+    },
+    "toggleAdvanced_open": "Avanzado",
+    "toggleAdvanced_close": "Cerrar opciones avanzadas",
+    "exportDatabase": "Exportar base de datos",
+    "errors": {
+        "invalidOptions": "Opciones de exportación no válidas",
+        "nextOperationIdFailed": "No se pudo obtener el ID de la siguiente tarea.",
+        "exportFailed": "No se pudo exportar la base de datos: {{message}}"
+    }
+}

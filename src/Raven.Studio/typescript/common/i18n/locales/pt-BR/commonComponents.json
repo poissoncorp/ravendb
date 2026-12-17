@@ -1,0 +1,193 @@
+{
+  "copyToClipboard": "Copiar para a área de transferência",
+  "showLess": "Mostrar menos",
+  "optional": "(opcional)",
+  "activeDatabaseGuard": {
+    "noLongerAvailable": "O banco de dados <strong>{{databaseName}}</strong> não está mais disponível"
+  },
+  "aiTokensUsage": {
+    "prompt": "Tokens do prompt",
+    "completion": "Tokens da conclusão",
+    "reasoning": "Tokens de raciocínio",
+    "cached": "Tokens em cache",
+    "total": "Total de tokens usados"
+  },
+  "selection": {
+    "title": "Selecionar tudo ou nada",
+    "selectAll": "Selecionar tudo",
+    "deselectAll": "Desmarcar tudo",
+    "resetSelection": "Redefinir a seleção"
+  },
+  "code": {
+    "language": {
+      "plaintext": "Texto simples",
+      "markup": "Marcação",
+      "clike": "Estilo C"
+    },
+    "disableWrapping": "Desativar a quebra de linha",
+    "enableWrapping": "Ativar a quebra de linha",
+    "wrap": "Quebrar linha",
+    "copied": "Copiado para a área de transferência",
+    "copy": "Copiar",
+    "runQuery": "Executar consulta",
+    "changeDatabase": {
+      "title": "Trocar o banco de dados ativo?",
+      "message": "Esta consulta é destinada ao banco de dados <strong>{{databaseName}}</strong>.<br/><br/>Ao clicar em “Trocar e executar”, o banco de dados ativo passará a ser <strong>{{databaseName}}</strong> e a consulta será executada.",
+      "confirm": "Trocar e executar"
+    }
+  },
+  "confirmDialog": {
+    "yes": "Sim"
+  },
+  "counterBadge": {
+    "licenseLimit": "Limite da licença: <strong>{{limit}}</strong>"
+  },
+  "databaseGroup": {
+    "status": {
+      "active": "Ativo",
+      "error": "Com erro",
+      "catchingUp": "Recuperando atraso"
+    },
+    "responsibleNodeTitle": "Nó do grupo de bancos de dados responsável por atualizar este nó",
+    "error": "Com erro",
+    "errorDetailsTitle": "Clique para ver os detalhes do erro",
+    "errorDetails": "Detalhes do erro",
+    "errorDialogTitle": "Detalhes do erro do nó {{nodeTag}}"
+  },
+  "dialog": {
+    "close": "Fechar"
+  },
+  "durationPicker": {
+    "days": "Dias",
+    "hours": "Horas",
+    "minutes": "Minutos",
+    "seconds": "Segundos"
+  },
+  "expandableList": {
+    "showMore_one": "Mostrar mais {{count}}",
+    "showMore_many": "Mostrar mais {{count}}",
+    "showMore_other": "Mostrar mais {{count}}"
+  },
+  "featureNotAvailable": {
+    "badge": "Recurso indisponível",
+    "inYourLicense": "Sua licença atual não permite este recurso.<br/><a>Faça upgrade do plano</a> para acessá-lo."
+  },
+  "fileDropzone": {
+    "dropHere_single": "Solte um arquivo aqui",
+    "dropHere_multiple": "Solte os arquivos aqui",
+    "tooManyFiles_one": "No máximo {{count}} arquivo pode ser enviado",
+    "tooManyFiles_many": "No máximo {{count}} arquivos podem ser enviados",
+    "tooManyFiles_other": "No máximo {{count}} arquivos podem ser enviados",
+    "unsupportedFiles": "Somente arquivos {{extensions}} são aceitos",
+    "tryAgain": "Tentar novamente",
+    "dropOrBrowse_single": "Solte um arquivo aqui ou <link>clique para procurar</link>",
+    "dropOrBrowse_multiple": "Solte os arquivos aqui ou <link>clique para procurar</link>",
+    "andMore_one": "e mais {{count}}",
+    "andMore_many": "e mais {{count}}",
+    "andMore_other": "e mais {{count}}",
+    "changeFile": "Trocar o arquivo"
+  },
+  "fileUpload": {
+    "heading": "Anexos",
+    "uploading": "Enviando {{position}} de {{total}}",
+    "bytesProgress": "{{loaded}} de {{total}}",
+    "uploadedCount_one": "{{count}} enviado",
+    "uploadedCount_many": "{{count}} enviados",
+    "uploadedCount_other": "{{count}} enviados",
+    "failedCount_one": "{{count}} com falha",
+    "failedCount_many": "{{count}} com falha",
+    "failedCount_other": "{{count}} com falha",
+    "skippedCount_one": "{{count}} ignorado",
+    "skippedCount_many": "{{count}} ignorados",
+    "skippedCount_other": "{{count}} ignorados",
+    "cancelledCount_one": "{{count}} cancelado",
+    "cancelledCount_many": "{{count}} cancelados",
+    "cancelledCount_other": "{{count}} cancelados",
+    "filesSummary_one": "{{formattedCount}} arquivo • {{size}}",
+    "filesSummary_many": "{{formattedCount}} arquivos • {{size}}",
+    "filesSummary_other": "{{formattedCount}} arquivos • {{size}}",
+    "clearAll": "Limpar tudo",
+    "remove": "Remover {{name}}",
+    "cancelUpload": "Cancelar o envio de {{name}}",
+    "uploadProgress": "Progresso do envio de {{name}}",
+    "status": {
+      "uploaded": "Enviado",
+      "failed": "Com falha",
+      "cancelled": "Cancelado",
+      "skipped": "Ignorado, o anexo já existe"
+    },
+    "showAll_one": "Mostrar {{count}} arquivo",
+    "showAll_many": "Mostrar todos os {{count}} arquivos",
+    "showAll_other": "Mostrar todos os {{count}} arquivos"
+  },
+  "form": {
+    "hidePassword": "Ocultar a senha",
+    "showPassword": "Mostrar a senha",
+    "enterPath": "Digite o caminho"
+  },
+  "formCollectionsSelect": {
+    "selectedCollections": "Coleções selecionadas",
+    "allCollections": "Todas as coleções",
+    "placeholder_creatable": "Selecione uma coleção (ou digite uma nova)",
+    "placeholder_existing": "Selecione uma coleção",
+    "addAll": "Adicionar todas",
+    "removeAll": "Remover todas",
+    "empty": "Nenhuma coleção selecionada"
+  },
+  "formEncryption": {
+    "imageAlt": "Criptografia",
+    "title": "Criptografia em repouso",
+    "keyLabel": "Chave (codificação Base64)",
+    "regenerateKey": "Gerar a chave novamente",
+    "copied": "Os dados da chave de criptografia foram copiados para a área de transferência",
+    "download": "Baixar a chave de criptografia",
+    "print": "Imprimir a chave de criptografia",
+    "saveWarning": "Guarde a chave em um local seguro. Ela não será exibida novamente. Se você perder essa chave, poderá perder o acesso aos seus dados",
+    "qrCodeInfo": "Esta é a chave de criptografia em formato de QR Code, para copiar facilmente para um dispositivo móvel.",
+    "whatsThis": "o que é isto?",
+    "savedConfirmation": "Salvei a chave de criptografia",
+    "invalidKey": "A chave de criptografia não é válida"
+  },
+  "licenseRestrictedBadge": {
+    "productionPlan": "Disponível no plano Production",
+    "professionalOrAbove": "Disponível a partir da licença Professional",
+    "enterprise": "Disponível na licença Enterprise",
+    "enterpriseAi": "Disponível na licença RavenDB AI"
+  },
+  "licenseRestrictedMessage": {
+    "licensingOptions": "Opções de licenciamento"
+  },
+  "loadError": {
+    "title": "Erro ao carregar os dados"
+  },
+  "loadingView": {
+    "loading": "Carregando"
+  },
+  "locationDistribution": {
+    "seeDetails": "Ver detalhes"
+  },
+  "locationSpecificDetails": {
+    "shard": "SHARD",
+    "shardAlt": "Número do shard",
+    "node": "NÓ",
+    "nodeAlt": "Tag do nó"
+  },
+  "location": {
+    "node": "Nó {{nodeTag}}",
+    "orchestrator": "Orquestrador",
+    "shard": "Shard {{shardNumber}}"
+  },
+  "namedProgress": {
+    "title_completed": "Todos os itens foram processados ({{processed}})",
+    "title_inProgress": "{{processed}} de {{total}} processados (restam {{remaining}})"
+  },
+  "runScriptButton": {
+    "keys": {
+      "ctrl": "ctrl",
+      "enter": "enter"
+    }
+  },
+  "splashScreen": {
+    "loading": "Carregando..."
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "about": {
+    "periodic": {
+      "intro": "Defina uma tarefa em andamento que cria backups periódicos deste banco de dados automaticamente, conforme o <strong>agendamento</strong> definido.",
+      "backupKindsItem": "Escolha backups completos e/ou incrementais",
+      "retentionItem": "Defina o período de retenção dos backups",
+      "destinationsItem": "Especifique os destinos em que os arquivos de backup serão armazenados",
+      "inAddition": "Além disso:",
+      "taskStateItem": "A tarefa pode ser desativada quando necessário",
+      "responsibleNodeItem": "Você pode definir um nó responsável por esta tarefa"
+    },
+    "manual": {
+      "intro": "Gere um backup único deste banco de dados.",
+      "adHocItem": "Um backup avulso pode ser essencial antes de uma atualização de versão ou sempre que for necessário um backup fora do agendamento.",
+      "noRetentionItem": "Nenhum período de retenção é definido para este backup, então ele não será excluído automaticamente.",
+      "destinationsItem": "Especifique os destinos em que o arquivo de backup será armazenado"
+    },
+    "configurationOptions": "Opções de configuração disponíveis:",
+    "backupTypeItem": "Personalize o tipo de backup (backup ou snapshot)",
+    "encryptionItem": "Opte pela criptografia dos dados do backup para aumentar a segurança",
+    "docsLink": "Documentação - Backups"
+  },
+  "featureAvailability": {
+    "periodic": {
+      "periodicBackups": "Backups periódicos",
+      "snapshotBackups": "Backups de snapshot"
+    },
+    "manual": {
+      "encryption": "Criptografia",
+      "remoteDestinations": "Destinos remotos",
+      "snapshotBackups": "Backups de snapshot"
+    }
+  },
+  "licenseRestricted": "Sua licença atual não oferece suporte a este recurso.<br /><a href='{{upgradeUrl}}' target='_blank'>Faça upgrade do plano</a> para ter acesso.",
+  "backupNow": "Fazer backup agora",
+  "task": {
+    "nameLabel": "Nome da tarefa",
+    "namePlaceholder": "Informe um nome descritivo para a tarefa de backup (opcional)",
+    "stateLabel": "Estado da tarefa",
+    "stateEnabled": "Ativada",
+    "stateDisabled": "Desativada",
+    "backupUploadMode": "Modo de envio do backup",
+    "backupType": "Tipo de backup",
+    "backupTypePlaceholder": "Selecione o tipo de backup...",
+    "backupTypeOption_backup": "Backup",
+    "backupTypeOption_snapshot": "Snapshot",
+    "snapshotNotSupportedInSharded": "O snapshot não tem suporte em <icon/> bancos de dados com sharding",
+    "compressionAlgorithm": "Algoritmo de compressão",
+    "compressionLevel": "Nível de compressão",
+    "responsibleNodeShardedTitle": "Sem suporte em bancos de dados com sharding",
+    "responsibleNodeTitle": "Ative para definir um nó responsável pela tarefa",
+    "responsibleNodeToggle": "Definir nó responsável",
+    "maxReadOpsTitle": "Esta configuração limita o impacto das operações de backup no desempenho do banco de dados.",
+    "maxReadOpsToggle": "Definir o máximo de operações de leitura por segundo",
+    "maxReadOpsLabel": "Máximo de operações de leitura por segundo",
+    "maxReadOpsPlaceholder": "Informe o máximo de operações de leitura por segundo",
+    "excludeIndexesTitle": "Faz backup apenas das definições dos índices. Os índices serão reconstruídos a partir dessas definições na restauração.",
+    "excludeIndexes": "Excluir os dados dos índices"
+  },
+  "schedule": {
+    "heading": "Agendamento",
+    "full": "Completo",
+    "enableFull": "Ativar backup completo",
+    "incremental": "Incremental",
+    "enableIncremental": "Ativar backup incremental"
+  },
+  "retention": {
+    "heading": "Política de retenção",
+    "limitByAge": "Limitar o número de backups por idade",
+    "minimumRetentionTime": "Tempo mínimo de retenção"
+  },
+  "encryption": {
+    "heading": "Criptografia",
+    "encryptBackup": "Criptografar backup",
+    "allowUnencrypted": "Permitir backup sem criptografia para um banco de dados criptografado",
+    "modeLabel": "Modo de criptografia",
+    "modePlaceholder": "Selecione o tipo de chave de criptografia...",
+    "currentKey": "Chave de criptografia atual",
+    "currentKeyTitle": "Esta chave está em uso no momento",
+    "changeKey": "Alterar a chave de criptografia",
+    "keyConfigurationHeading": "Configuração da chave de criptografia",
+    "selectNewKeyHeading": "Selecionar nova chave de criptografia"
+  },
+  "destinationDisabled": "O destino foi desativado pelo administrador"
+}

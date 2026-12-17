@@ -1,0 +1,77 @@
+{
+  "title": "Tarefas em todo o servidor",
+  "loadError": "Não foi possível carregar as tarefas em todo o servidor.",
+  "addButton": "Adicionar tarefa em todo o servidor",
+  "empty": "Nenhuma tarefa em todo o servidor foi criada",
+  "perDatabaseLink": {
+    "label": "Tarefas em andamento por banco de dados",
+    "title": "Ir para a tela de tarefas em andamento do banco de dados selecionado",
+    "noDatabase": "Selecione um banco de dados para ir à tela de tarefas em andamento dele"
+  },
+  "filter": {
+    "nameLabel": "Filtrar por nome",
+    "namePlaceholder": "p. ex. BackupTask",
+    "nameTitle": "Filtrar tarefas em todo o servidor",
+    "typeLabel": "Filtrar por tipo",
+    "noMatch": "Nenhuma tarefa corresponde aos critérios do filtro"
+  },
+  "taskType": {
+    "replication": "Replicação externa",
+    "backup": "Backup"
+  },
+  "task": {
+    "nameTitle": "Nome da tarefa: {{name}}",
+    "responsibleNodeTitle": "Nó do cluster responsável por esta tarefa",
+    "stateTitle": "Definir o estado da tarefa",
+    "state_Enabled": "Ativada",
+    "state_Disabled": "Desativada",
+    "state_PartiallyEnabled": "Parcialmente ativada",
+    "state_None": "Nenhum",
+    "enable": "Ativar",
+    "disable": "Desativar",
+    "detailsTitle": "Clique para ver os detalhes",
+    "editTitle": "Editar tarefa",
+    "deleteTitle": "Excluir tarefa",
+    "excludedDatabases": "Bancos de dados excluídos"
+  },
+  "replication": {
+    "discoveryUrls": "URLs de descoberta da topologia",
+    "noUrls": "Nenhuma URL definida",
+    "delay": "Atraso da replicação"
+  },
+  "backup": {
+    "backupType": "Tipo de backup",
+    "destinations": "Destinos",
+    "noDestinations": "Nenhum destino definido",
+    "encrypted": "Criptografado",
+    "yes": "Sim",
+    "no": "Não",
+    "retention": "Retenção"
+  },
+  "operations": {
+    "toggleSuccess_enabled_one": "A tarefa foi ativada.",
+    "toggleSuccess_enabled_many": "As tarefas foram ativadas.",
+    "toggleSuccess_enabled_other": "As tarefas foram ativadas.",
+    "toggleSuccess_disabled_one": "A tarefa foi desativada.",
+    "toggleSuccess_disabled_many": "As tarefas foram desativadas.",
+    "toggleSuccess_disabled_other": "As tarefas foram desativadas.",
+    "deleteSuccess_one": "A tarefa foi excluída.",
+    "deleteSuccess_many": "As tarefas foram excluídas.",
+    "deleteSuccess_other": "As tarefas foram excluídas."
+  },
+  "add": {
+    "title": "Adicionar tarefa em todo o servidor",
+    "replicationTitle": "Replicação externa em todo o servidor",
+    "replicationDescription": "Crie réplicas em tempo real de todos os bancos de dados do cluster, replicando cada um para um banco de dados RavenDB de mesmo nome em outro cluster.",
+    "backupTitle": "Backup em todo o servidor",
+    "backupDescription": "Crie backups periódicos ou snapshots de todos os bancos de dados do cluster, gerenciando agendamento, retenção e destino em uma única tarefa."
+  },
+  "about": {
+    "heading": "Sobre esta tela",
+    "description": "Veja mais informações sobre este recurso",
+    "intro": "As <strong>tarefas em todo o servidor</strong> são tarefas em andamento definidas uma única vez no nível do cluster e aplicadas a todos os bancos de dados do cluster.",
+    "backupItem": "O <strong>backup em todo o servidor</strong> cria backups periódicos ou snapshots de todos os bancos de dados do cluster.",
+    "replicationItem": "A <strong>replicação externa em todo o servidor</strong> cria réplicas em tempo real de todos os bancos de dados em outro cluster.",
+    "exclusion": "Bancos de dados específicos podem ser excluídos de cada tarefa."
+  }
+}

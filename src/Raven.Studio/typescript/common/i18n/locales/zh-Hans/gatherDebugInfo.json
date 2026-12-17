@@ -1,0 +1,43 @@
+{
+  "title": "收集调试信息",
+  "description": "生成完整的诊断包，用于排查和解决问题。",
+  "downloadCluster": "下载整个集群的诊断包",
+  "downloadServer": "仅下载当前服务器的诊断包",
+  "abort": "中止",
+  "packageAnalyzer": "调试包分析器",
+  "selectAll": "全选",
+  "dataSource": {
+    "heading": "选择数据源",
+    "includeServer": "包含服务器",
+    "includeDatabases": "包含数据库",
+    "includeLogs": "包含日志"
+  },
+  "databases": {
+    "heading": "选择数据库",
+    "exportAll": "导出所有数据库",
+    "customize": "自定义导出",
+    "searchPlaceholder": "搜索数据库",
+    "nameColumn": "数据库名称",
+    "empty": "未找到数据库",
+    "required": "必需"
+  },
+  "icons": {
+    "replication": "复制",
+    "performance": "性能",
+    "io": "I/O",
+    "storage": "存储",
+    "memory": "内存",
+    "other": "其他"
+  },
+  "abortConfirm": {
+    "title": "确定吗？",
+    "message": "确定要中止诊断包的创建吗？"
+  },
+  "leaveConfirm": {
+    "title": "中止创建调试包",
+    "message": "离开此页面将中止诊断包的创建。<br>要如何继续？",
+    "stay": "留在此页面",
+    "leave": "离开并中止"
+  },
+  "nextOperationIdError": "无法获取下一个任务 ID。"
+}

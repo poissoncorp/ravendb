@@ -1,0 +1,46 @@
+{
+  "sharded": {
+    "featureNotAvailable": "功能不可用",
+    "notAvailable": "<icon/> 分片数据库不支持将 CSV 文件中的文档导入到集合"
+  },
+  "title": "将 CSV 文件中的文档导入到集合",
+  "source": {
+    "title": "定义源和目标",
+    "importFromFile": "从文件导入",
+    "selectFile": "选择文件...",
+    "browse": "浏览",
+    "headersRequired": "CSV 文件必须包含标题行。",
+    "columnsAsProperties": "每一列都将作为一个属性。",
+    "importToCollection": "导入到集合",
+    "collectionPlaceholder": "输入集合名称（仅在文件中不存在时）",
+    "collectionFromColumn": "如果 CSV 文件中存在 <strong>@metadata.@collection</strong> 列，将使用该列的值作为集合名称。",
+    "collectionFromInput": "否则，可以在此处输入集合名称。",
+    "collectionFromFileName": "如果未指定，将使用 CSV 文件名作为集合名称。"
+  },
+  "csvOptions": {
+    "title": "CSV 选项",
+    "fieldsDelimiter": "字段分隔符",
+    "delimiters": {
+      "comma": "逗号",
+      "semicolon": "分号",
+      "tab": "制表符",
+      "space": "空格"
+    },
+    "textQualifier": "文本限定符",
+    "quoteChars": {
+      "doubleQuote": "双引号",
+      "singleQuote": "单引号"
+    },
+    "whitespace": "空白字符",
+    "trimOptions": {
+      "noTrimming": "不去除",
+      "trimAroundFields": "去除字段两侧的空白字符",
+      "trimInsideStrings": "去除字符串内部的空白字符"
+    },
+    "allowComments": "允许注释",
+    "commentCharacterPlaceholder": "输入注释字符",
+    "commentCharacterInvalid": "注释字符只能输入一个字符"
+  },
+  "importCollection": "导入集合",
+  "nextOperationIdFailed": "无法获取下一个任务 ID。"
+}

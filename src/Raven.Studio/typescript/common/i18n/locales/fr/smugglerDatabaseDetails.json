@@ -1,0 +1,59 @@
+{
+    "timeElapsed": "Temps écoulé  :",
+    "shardProgressOnly": "Le rapport ne contient que la progression du shard n° {{shard}}. Le rapport complet sera disponible lorsque l'opération sera terminée pour tous les shards.",
+    "operationFailed": "Échec de l'opération  !",
+    "legend": {
+        "status": "statut",
+        "read": "lus",
+        "skipped": "ignorés",
+        "errors": "erreurs"
+    },
+    "items": {
+        "backedUpFiles": "Fichiers sauvegardés",
+        "preparingRestore": "Préparation de la restauration",
+        "databaseRecord": "Database Record",
+        "documents": "Documents",
+        "attachments": "Pièces jointes",
+        "counters": "Compteurs",
+        "timeSeries": "Séries temporelles",
+        "revisions": "Révisions",
+        "conflicts": "Conflits",
+        "indexes": "Index",
+        "identities": "Identités",
+        "compareExchange": "Compare Exchange",
+        "subscriptions": "Abonnements",
+        "timeSeriesDeletedRanges": "Plages supprimées des séries temporelles"
+    },
+    "stage": {
+        "processed": "Traité",
+        "processedWithErrors": "Traité avec erreurs",
+        "error": "Erreur",
+        "skipped": "Ignoré",
+        "processing": "En cours de traitement",
+        "pending": "En attente"
+    },
+    "itemsPerSecond": "{{speed}} éléments/s",
+    "currentFile": "Fichier actuel",
+    "uploadTo": "Téléverser vers {{destination}}",
+    "hideDetails": "Masquer les détails",
+    "showDetails": "Afficher les détails",
+    "monitoring": "Suivi (tail -f)",
+    "copyDetails": "Copier les détails dans le presse-papiers",
+    "detailsCopied": "Les détails ont été copiés dans le presse-papiers.",
+    "delayBackup": {
+        "button": "Reporter la sauvegarde",
+        "hours_one": "{{count}} heure",
+        "hours_many": "{{count}} heures",
+        "hours_other": "{{count}} heures",
+        "days_one": "{{count}} jour",
+        "days_many": "{{count}} jours",
+        "days_other": "{{count}} jours",
+        "confirmTitle": "Reporter la sauvegarde  ?",
+        "confirmMessage": "Reporter la sauvegarde de {{duration}}  ?",
+        "confirm": "Reporter"
+    },
+    "closeTitle": "Fermer cette boîte de dialogue",
+    "close": "Fermer",
+    "abortTitle": "Abandonner cette opération",
+    "abort": "Abandonner"
+}

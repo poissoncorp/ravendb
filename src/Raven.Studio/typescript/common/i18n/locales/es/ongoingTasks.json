@@ -1,0 +1,322 @@
+{
+    "notAvailable": "N/D",
+    "yes": "Sí",
+    "no": "No",
+    "collapse": "Contraer",
+    "expand": "Expandir",
+    "error": "Error",
+    "reset": "Restablecer",
+    "loading": "Cargando...",
+    "copyToClipboard": "Copiar en el portapapeles",
+    "serverWideTasks": "Tareas a nivel de servidor",
+    "taskType": {
+        "internalReplication": "Replicación interna",
+        "externalReplication": "Replicación externa",
+        "replicationHub": "Replication Hub",
+        "replicationSink": "Replication Sink",
+        "periodicBackup": "Copia de seguridad periódica",
+        "subscription": "Suscripción",
+        "cdcSink": "CDC Sink",
+        "amazonSqsEtl": "ETL de Amazon SQS",
+        "azureQueueStorageEtl": "ETL de Azure Queue Storage",
+        "azureServiceBusSink": "Azure Service Bus Sink",
+        "embeddingsGeneration": "Generación de embeddings",
+        "genAi": "IA generativa",
+        "kafkaSink": "Kafka Sink",
+        "rabbitMqSink": "RabbitMQ Sink"
+    },
+    "header": {
+        "addTask_ai": "Agregar tarea de IA",
+        "addTask_database": "Agregar tarea de base de datos",
+        "serverWideTasksTitle": "Ir a la vista de tareas a nivel de servidor"
+    },
+    "about": {
+        "intro": "<strong>Las tareas en curso son trabajos asignados a la base de datos</strong>.<br/> Algunos ejemplos: hacer una copia de seguridad periódica de la base de datos, replicar en otra instancia de RavenDB o transferir datos a plataformas externas como Kafka, RabbitMQ, Azure Queue Storage, etc.",
+        "thisView": "<strong>Esta vista muestra todas las tareas en curso definidas para la base de datos.</strong><br/> Haz clic en el botón \"Agregar tarea de base de datos\" para ver todas las tareas disponibles y elegir una de la lista.",
+        "background": "<strong>Se ejecutan en segundo plano</strong>,<br/> y cada tarea en curso la gestiona un nodo designado entre los nodos del grupo de bases de datos:",
+        "responsibleNode": "Para cada tarea puedes especificar qué nodo será el responsable y si el clúster puede asignar otro nodo cuando ese nodo no esté disponible.",
+        "clusterDecides": "Si no se especifica, el clúster decidirá qué nodo se encarga de la tarea.",
+        "docsLink": "Documentación - Tareas en curso"
+    },
+    "filter": {
+        "nameLabel": "Filtrar por nombre",
+        "namePlaceholder": "p. ej., Generación de embeddings",
+        "nameTitle": "Filtrar tareas en curso",
+        "typeLabel": "Filtrar por tipo",
+        "all": "Todas"
+    },
+    "filterType": {
+        "ai": "IA",
+        "replication": "Replicación",
+        "etl": "ETL",
+        "sink": "Sink",
+        "backup": "Copia de seguridad",
+        "subscription": "Suscripción"
+    },
+    "selectActions": {
+        "selectAllTitle": "Seleccionar todo o nada",
+        "selectAll": "Seleccionar todo",
+        "selected_one": "<strong>{{count}}</strong> seleccionada",
+        "selected_many": "<strong>{{count}}</strong> seleccionadas",
+        "selected_other": "<strong>{{count}}</strong> seleccionadas",
+        "setStateTitle": "Definir el estado (habilitada o deshabilitada) de las tareas en curso seleccionadas",
+        "setState": "Definir estado",
+        "enable": "Habilitar",
+        "disable": "Deshabilitar"
+    },
+    "subscriptionsLimit": {
+        "cluster_limitReached": "El clúster alcanzó el <strong>número máximo de suscripciones</strong> que permite tu licencia por clúster <strong>({{used}}/{{limit}})</strong><br/><strong><a>Mejora tu licencia</a> </strong>para agregar más",
+        "cluster_closeToLimit": "El clúster está cerca del <strong>número máximo de suscripciones</strong> que permite tu licencia por clúster <strong>({{used}}/{{limit}})</strong><br/><strong><a>Mejora tu licencia</a> </strong>para agregar más",
+        "database_limitReached": "La base de datos alcanzó el <strong>número máximo de suscripciones</strong> que permite tu licencia por base de datos <strong>({{used}}/{{limit}})</strong><br/><strong><a>Mejora tu licencia</a> </strong>para agregar más",
+        "database_closeToLimit": "La base de datos está cerca del <strong>número máximo de suscripciones</strong> que permite tu licencia por base de datos <strong>({{used}}/{{limit}})</strong><br/><strong><a>Mejora tu licencia</a> </strong>para agregar más"
+    },
+    "empty": "No se creó ninguna tarea para este grupo de bases de datos.",
+    "connectionDetailsLoadError": "No se pudieron obtener los detalles de la conexión del cliente",
+    "sections": {
+        "ai": "IA",
+        "replication": "Replicación",
+        "backups": "Copias de seguridad",
+        "subscriptions": "Suscripciones",
+        "etl": "ETL (RavenDB ⇛ DESTINO)",
+        "sink": "SINK (ORIGEN ⇛ RavenDB)"
+    },
+    "addTask": {
+        "title_ai": "Agregar tarea de IA",
+        "title_database": "Agregar tarea de base de datos",
+        "clusterWideHint": "¿Necesitas una tarea para todo el clúster? Mira:",
+        "searchLabel": "Buscar por nombre",
+        "searchPlaceholder": "p. ej., Replicación externa",
+        "searchTitle": "Filtrar tareas",
+        "categoryFilterLabel": "Filtrar por categoría",
+        "about": {
+            "intro": "Elige una tarea en curso para definirla y agregarla a la base de datos.<br/>Los tipos de tarea se pueden filtrar por categoría o buscar por nombre.",
+            "categoriesIntro": "Estas son las categorías disponibles:",
+            "categories": {
+                "ai": "IA",
+                "replication": "Replicación",
+                "backups": "Copias de seguridad",
+                "subscriptions": "Suscripciones",
+                "etl": "ETL (de RavenDB a destinos externos)",
+                "sink": "Sink (de orígenes externos a RavenDB)"
+            }
+        }
+    },
+    "taskDetails": {
+        "toggleTitle": "Haz clic para ver los detalles",
+        "type": "Tipo",
+        "identifier": "Identificador",
+        "identifierCopied": "Se copió el identificador en el portapapeles",
+        "nextBatchStartingPoint": "Punto de partida del siguiente lote",
+        "changeVectorCopied": "Se copió el Change Vector en el portapapeles",
+        "replicationDelayTime": "Tiempo de retraso de la replicación",
+        "nodeUrl": "URL del nodo",
+        "bootstrapServers": "Bootstrap Servers",
+        "destination": "Destino",
+        "destinationTitle": "Destino <database>@<server>",
+        "destinationDescription": "Descripción del destino",
+        "destinationDatabase": "Base de datos de destino",
+        "actualDestinationUrl": "URL real del destino",
+        "topologyDiscoveryUrls": "URL de descubrimiento de topología",
+        "healthStatus": "Estado de salud",
+        "healthPopover": {
+            "healthy": "Esta tarea está en buen estado, sin errores o con una tasa de errores baja.",
+            "impaired": "Esta tarea necesita tu atención porque tiene una tasa de errores elevada.",
+            "failed": "Esta tarea necesita tu atención porque tiene una tasa de errores alta."
+        },
+        "errors": "Errores",
+        "errorsPerNode": "Errores por nodo"
+    },
+    "replicationSink": {
+        "hubName": "Nombre del Hub",
+        "mode": "Modo",
+        "hubDatabase": "Base de datos del Hub",
+        "actualHubUrl": "URL real del Hub",
+        "topologyDiscoveryUrl": "URL de descubrimiento de topología",
+        "hubCursor": "Cursor del Hub",
+        "sinkCursor": "Cursor del Sink"
+    },
+    "replicationHub": {
+        "delayTime": "Tiempo de retraso de la replicación",
+        "mode": "Modo de replicación",
+        "hasFiltering": "Tiene filtrado",
+        "hasFilteringYes": "Verdadero",
+        "hasFilteringNo": "Falso",
+        "noMatchingSinks": "Ningún Sink coincide con los filtros seleccionados",
+        "noSinks": "No hay ningún Sink conectado"
+    },
+    "sinksHeader": {
+        "title": "Replication Sinks",
+        "filterTitle": "Filtrar Sinks",
+        "toggleAllTitle_collapse": "Contraer todos los Sinks",
+        "toggleAllTitle_expand": "Expandir todos los Sinks",
+        "resultsCount_one": "<strong>{{visible}}</strong> de {{total}} Sink",
+        "resultsCount_many": "<strong>{{visible}}</strong> de {{total}} Sinks",
+        "resultsCount_other": "<strong>{{visible}}</strong> de {{total}} Sinks",
+        "resultsStatus_one": "Se muestra {{visible}} de {{total}} Sink",
+        "resultsStatus_many": "Se muestran {{visible}} de {{total}} Sinks",
+        "resultsStatus_other": "Se muestran {{visible}} de {{total}} Sinks",
+        "sortedByTitle": "Ordenado por {{field}}, {{direction}}",
+        "sortByLabel": "Ordenar por:",
+        "sortMenuTitle": "Ordenar",
+        "sortFieldAriaLabel": "Ordenar por",
+        "sortDirectionAriaLabel": "Dirección de ordenación",
+        "ascending": "Ascendente",
+        "descending": "Descendente",
+        "problemsFirst": "Primero los que tienen problemas",
+        "healthyFirst": "Primero los correctos"
+    },
+    "sinkFilters": {
+        "databaseName": "Nombre de la base de datos del Sink",
+        "databaseNamePlaceholder": "p. ej., Orders",
+        "url": "URL real del Sink",
+        "urlPlaceholder": "p. ej., sink.example.com",
+        "state": "Estado de la replicación",
+        "status": "Estado de la conexión de replicación",
+        "hasErrors": "Con errores",
+        "node": "Nodo que procesa el Sink",
+        "nodeOption": "Nodo {{nodeTag}}"
+    },
+    "sinkReplicationState": {
+        "upToDate": "Actualizada",
+        "running": "En ejecución",
+        "disabled": "Deshabilitada",
+        "unknown": "Desconocida"
+    },
+    "sinkConnectionStatus": {
+        "none": "Ninguna",
+        "active": "Activa",
+        "notActive": "Inactiva",
+        "reconnect": "Reconectar",
+        "notOnThisNode": "No está en este nodo"
+    },
+    "connectedSink": {
+        "nameTitle": "Base de datos del Sink: {{database}}",
+        "toggleDetailsTitle_collapse": "Contraer los detalles de distribución de {{database}}",
+        "toggleDetailsTitle_expand": "Expandir los detalles de distribución de {{database}}",
+        "actualSinkUrl": "URL real del Sink",
+        "replicationStatus": "Estado de la replicación",
+        "errorDetailsTitle": "Mostrar detalles del error"
+    },
+    "periodicBackup": {
+        "backupType": {
+            "incremental": "Incremental",
+            "snapshot": "Instantánea",
+            "full": "Copia de seguridad completa"
+        },
+        "noBackupDestinations": "No hay destinos de copia de seguridad",
+        "backupInProgressOnNode": "Copia de seguridad en curso en el nodo {{nodeTag}}",
+        "noDestinationsDefined": "No se definió ningún destino",
+        "neverBackedUp": "Nunca se hizo una copia de seguridad",
+        "nextBackup": "en {{duration}} ({{backupType}}) ",
+        "nextBackup_delayed": "en {{duration}} ({{backupType}}) , copia de seguridad retrasada desde: {{date}}",
+        "noBackupsRemoved": "No se eliminará ninguna copia de seguridad",
+        "destinations": "Destinos",
+        "lastExecutedOnNode": "Última ejecución en el nodo",
+        "lastBackup_full": "Última copia de seguridad completa",
+        "lastBackup_snapshot": "Última instantánea",
+        "lastIncrementalBackup": "Última copia de seguridad incremental",
+        "nextEstimatedBackup": "Próxima copia de seguridad estimada",
+        "backupNowTitle": "Haz clic para ejecutar ahora la tarea de copia de seguridad",
+        "showBackupProgress": "Mostrar el progreso de la copia de seguridad",
+        "backupNow": "Hacer copia de seguridad ahora",
+        "backupStarted": "Inicio de la copia de seguridad",
+        "backupStartedValue": "{{duration}} ({{backupType}})",
+        "retentionPolicy": "Política de retención",
+        "encrypted": "La copia de seguridad está cifrada",
+        "notEncrypted": "La copia de seguridad no está cifrada",
+        "serverWideStatusInfo": "El estado se puede administrar en la página de tareas a nivel de servidor",
+        "backupNowDialog": {
+            "title": "Hacer copia de seguridad ahora",
+            "selectType": "Selecciona el tipo de copia de seguridad",
+            "incremental": "Copia de seguridad incremental"
+        }
+    },
+    "subscription": {
+        "shard": "Shard",
+        "changeVector": "Change Vector",
+        "changeVectorNotAvailable": "aún no está disponible",
+        "lastBatchAckTime": "Hora de la última confirmación de lote",
+        "lastClientConnectionTime": "Hora de la última conexión de cliente",
+        "changeVectorForNextBatch": "Change Vector del siguiente lote",
+        "connectedClients": "Clientes conectados",
+        "subscriptionMode": "Modo de suscripción",
+        "noClientsConnected": "No hay clientes conectados",
+        "connectionStrategy": "Estrategia de conexión",
+        "clientUri": "URI del cliente",
+        "disconnectTitle": "Desconectar al cliente de esta suscripción (cancelar la suscripción del cliente)",
+        "disconnect": "Desconectar"
+    },
+    "cdcSink": {
+        "factoryName": "Nombre del factory",
+        "skipInitialLoad": "Omitir la carga inicial",
+        "lastCheckpoint": "Último punto de control",
+        "tables": "Tablas",
+        "tablesEnabled": "{{enabled}} / {{total}} habilitadas",
+        "lastBatchTime": "Hora del último lote",
+        "timeSinceLastBatch": "Tiempo desde el último lote",
+        "lastActivityTime": "Hora de la última actividad",
+        "timeSinceLastActivity": "Tiempo desde la última actividad"
+    },
+    "distribution": {
+        "node": "Nodo",
+        "status": "Estado",
+        "lastDbEtag": "Último Etag de la base de datos",
+        "lastSentEtag": "Último Etag enviado",
+        "connectionStatus": "Estado de la conexión",
+        "errors": "Errores",
+        "healthStatus": "Estado de salud",
+        "transactionalIds": "ID transaccionales",
+        "state": "Estado",
+        "nextBatchRetryTime": "Hora del siguiente reintento del lote: <b>{{time}}</b>",
+        "retryNow": "Reintentar ahora",
+        "viewError": "Ver error",
+        "noStoredErrors": "Actualmente no hay errores almacenados. El estado de salud refleja la actividad reciente de errores y se recuperará automáticamente cuando se completen correctamente nuevos lotes."
+    },
+    "progressCircle": {
+        "upToDate": "actualizada",
+        "running": "En ejecución",
+        "disabled": "Deshabilitada",
+        "ok": "OK"
+    },
+    "progressSheet": {
+        "heading": "Detalles de {{title}}",
+        "unableToLoadStatus": "No se pudo cargar el estado de la tarea",
+        "noProgressData": "No hay datos de progreso disponibles.",
+        "replicationOverview": "Resumen del proceso de replicación",
+        "debugInfo": "Información de depuración",
+        "scriptPreview": "Vista previa del script",
+        "taskType": "Tipo de tarea",
+        "taskName": "Nombre de la tarea",
+        "transformationName": "Nombre de la transformación",
+        "collections": "Colecciones",
+        "allCollections": "Todas las colecciones",
+        "transformScript": "Script de transformación",
+        "noTransformScript": "No se definió ningún script de transformación. Los documentos se envían sin modificaciones."
+    },
+    "changeVectorDetails": {
+        "itemCopied": "Se copió el elemento en el portapapeles",
+        "sourceDatabaseCv": "CV de la base de datos de origen",
+        "lastAcceptedCv": "Último CV aceptado (del destino)"
+    },
+    "replicationCursor": {
+        "copied": "Se copió {{label}} en el portapapeles",
+        "copyAriaLabel": "Copiar {{label}} en el portapapeles",
+        "moreEntries_one": "... (+{{count}} más)",
+        "moreEntries_many": "... (+{{count}} más)",
+        "moreEntries_other": "... (+{{count}} más)"
+    },
+    "errorModal": {
+        "copied": "Se copió el mensaje de error en el portapapeles"
+    },
+    "transactionalId": "ID transaccional",
+    "transactionalIdCopied": "Se copió el ID transaccional en el portapapeles.",
+    "progressItem": {
+        "documents": "documentos",
+        "tombstones": "tombstones",
+        "revisions": "revisiones",
+        "attachments": "archivos adjuntos",
+        "counters": "contadores",
+        "timeSeries": "series temporales",
+        "timeSeriesDeletedRanges": "rangos eliminados de series temporales"
+    }
+}

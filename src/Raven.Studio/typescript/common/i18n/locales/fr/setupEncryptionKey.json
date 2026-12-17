@@ -1,0 +1,30 @@
+{
+  "keyLabel": "Clé <small class=\"text-muted\">(encodage Base64)</small>",
+  "keyPlaceholder": "Clé",
+  "generateKeyTitle": "Générer une autre clé",
+  "qrCode": "Code QR :",
+  "validateFirst": "Validez d'abord le nom de la base de données et la clé !",
+  "download": "Télécharger la clé de chiffrement",
+  "copyToClipboard": "Copier dans le presse-papiers",
+  "copied": "Les données de la clé de chiffrement ont été copiées dans le presse-papiers.",
+  "print": "Imprimer la clé de chiffrement",
+  "savedConfirmation": "J'ai enregistré la clé de chiffrement.",
+  "savedConfirmationRequired": "Confirmez que vous avez enregistré la clé de chiffrement",
+  "warning": {
+    "saveSafely_availableAgain": "Conservez cette clé en lieu sûr.",
+    "saveSafely_notAvailableAgain": "Conservez cette clé en lieu sûr. Elle ne sera plus disponible par la suite.",
+    "loseAccess": "Si vous perdez cette clé, vous risquez de perdre l'accès à vos données !"
+  },
+  "keyFile": {
+    "databaseKey": "Clé de chiffrement de la base de données « {{databaseName}} » : {{encryptionKey}}",
+    "databaseUsage": "Cette clé sert à chiffrer la base de données RavenDB ; elle est nécessaire pour restaurer la base de données.",
+    "databaseKeepSafe": "Conservez-la dans un endroit privé et sûr : elle ne sera plus disponible par la suite !",
+    "backupKey": "Clé de chiffrement de la sauvegarde de la base de données « {{databaseName}} » : {{encryptionKey}}",
+    "backupUsage": "Cette clé sert à chiffrer la sauvegarde ; elle est nécessaire pour restaurer la base de données.",
+    "serverWideBackupKey": "Clé de chiffrement de la sauvegarde à l'échelle du serveur : {{encryptionKey}}",
+    "serverWideBackupUsage": "Cette clé sert à chiffrer la sauvegarde à l'échelle du serveur ; elle est nécessaire pour restaurer les données.",
+    "exportKey": "Clé de chiffrement de la base de données exportée « {{databaseName}} » : {{encryptionKey}}",
+    "exportUsage": "Cette clé sert à chiffrer l'exportation ; elle est nécessaire pour importer la base de données.",
+    "keepSafe": "Conservez-la dans un endroit privé et sûr."
+  }
+}

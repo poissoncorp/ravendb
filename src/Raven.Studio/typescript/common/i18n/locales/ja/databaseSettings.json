@@ -1,0 +1,73 @@
+{
+  "notAuthorized": "このページを表示する権限がありません",
+  "filterPlaceholder": "キーで絞り込み",
+  "refreshTitle": "設定を再読み込み",
+  "edit": "編集",
+  "pendingValuesNote": "注: 保留中の値は、データベースを再読み込みした後に有効になります",
+  "reload": {
+    "title": "データベースを再読み込みする方法はいくつかあります。",
+    "restartDatabase": "Studio のデータベース画面からデータベースを再起動します。",
+    "disableAndEnable": "Studio のデータベース画面からデータベースを無効にしてから有効にします。<br/>クラスターのすべてのノードで、データベースがただちに再読み込みされます。",
+    "restartNodes": "すべてのノードで RavenDB を再起動します。<br/>データベース設定の構成は、再起動したノードごとに有効になります。"
+  },
+  "columns": {
+    "category": "カテゴリ",
+    "configurationKey": "構成キー",
+    "value": "値",
+    "effectiveValueInUse": "使用中の有効な値",
+    "pendingValue": "保留中の値",
+    "effectiveValue": "有効な値",
+    "origin": "設定元"
+  },
+  "origin": {
+    "database": "データベース",
+    "server": "サーバー",
+    "default": "既定"
+  },
+  "originTitle": {
+    "database": "この値はデータベース用にカスタマイズされており、サーバーと既定の設定を上書きしています",
+    "server": "この値はサーバー用にカスタマイズされており、既定の設定を上書きしています",
+    "default": "カスタマイズされた値は設定されていません"
+  },
+  "customizedEntriesCountTitle": "カテゴリ内のカスタマイズされた項目の数",
+  "noMatchingCategory": "一致するカテゴリがありません",
+  "noMatchingEntries": "一致する項目がありません。",
+  "entry": {
+    "unauthorized": "この値にアクセスする権限がありません",
+    "sourceTitle_server": "これはサーバー全体の構成です",
+    "sourceTitle_default": "これは既定の構成です",
+    "serverWideOnlyTitle": "これはサーバー全体の項目です。<br/>RavenDB の実行ファイルのフォルダーにある <strong>settings.json</strong> ファイルで編集できます。",
+    "overrideTitle": "データベースの値をカスタマイズ",
+    "override": "上書き",
+    "pendingTitle": "この構成は、データベースを再読み込みした後に有効になります",
+    "pending": "この構成は保留中です",
+    "valuePlaceholder": "新しい値を入力（null にするには空欄のまま）",
+    "numberPlaceholder_nullable": "新しい数値を入力（null にするには空欄のまま）",
+    "numberPlaceholder_notNullable": "新しい数値を入力",
+    "pathPlaceholder": "新しいパスを入力",
+    "timePlaceholder_nullable": "新しい時間を入力（null にするには空欄のまま）",
+    "timePlaceholder_notNullable": "新しい時間を入力",
+    "sizePlaceholder_nullable": "新しいサイズを入力（null にするには空欄のまま）",
+    "sizePlaceholder_notNullable": "新しいサイズを入力",
+    "setDefaultTitle": "既定値を使用",
+    "setDefault": "既定値にする"
+  },
+  "refreshed": "データベース設定を再読み込みしました",
+  "unsavedChanges": {
+    "title": "未保存の変更",
+    "message": "未保存の変更があります。どうしますか？",
+    "stayButton": "編集モードに残る",
+    "discardButton": "変更を破棄"
+  },
+  "editModeConfirm": {
+    "title": "詳しい方ですか？",
+    "message": "データベース設定は、内容を理解している場合にのみ変更してください。",
+    "okButton": "OK"
+  },
+  "saveConfirm": {
+    "note": "注:",
+    "reloadRequired": "保存後、これらの構成の変更を有効にするには、データベースを再読み込みする必要があります。",
+    "notAppliedWithoutReload": "データベースを再読み込みしないと、変更はデータベースレコードに書き込まれていても適用されません。",
+    "settingsToSave": "次のデータベース設定が保存されます。"
+  }
+}

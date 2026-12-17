@@ -1,0 +1,54 @@
+{
+  "analyzers": {
+    "deleteSucceeded": "サーバー全体のカスタムアナライザー {{name}} を削除しました",
+    "deleteFailed": "サーバー全体のカスタムアナライザー {{name}} を削除できませんでした",
+    "getFailed": "サーバー全体のカスタムアナライザーを取得できませんでした",
+    "saveSucceeded": "サーバー全体のカスタムアナライザー {{name}} を保存しました",
+    "saveFailed": "サーバー全体のカスタムアナライザーを保存できませんでした"
+  },
+  "connectionStrings": {
+    "deleteSucceeded": "サーバー全体の接続文字列 {{name}} を削除しました",
+    "deleteFailed": "サーバー全体の接続文字列 {{name}} を削除できませんでした",
+    "getFailed": "サーバー全体の接続文字列を取得できませんでした",
+    "saveFailed": "サーバー全体の接続文字列を保存できませんでした",
+    "saveSucceeded": "サーバー全体の接続文字列を保存しました",
+    "testFailed": {
+      "ai": "AI 接続をテストできませんでした",
+      "amazonSqs": "Amazon SQS サーバーへの接続をテストできませんでした",
+      "azureQueueStorage": "Azure Queue Storage サーバーへの接続をテストできませんでした",
+      "azureServiceBus": "Azure Service Bus サーバーへの接続をテストできませんでした",
+      "elasticSearch": "Elasticsearch への接続をテストできませんでした",
+      "kafka": "Kafka サーバーへの接続をテストできませんでした",
+      "rabbitMq": "RabbitMQ サーバーへの接続をテストできませんでした",
+      "snowflake": "Snowflake への接続をテストできませんでした",
+      "sql": "SQL 接続をテストできませんでした"
+    }
+  },
+  "sorters": {
+    "deleteSucceeded": "サーバー全体のカスタムソーター {{name}} を削除しました",
+    "deleteFailed": "サーバー全体のカスタムソーター {{name}} を削除できませんでした",
+    "getFailed": "サーバー全体のカスタムソーターを取得できませんでした",
+    "saveSucceeded": "サーバー全体のカスタムソーター {{name}} を保存しました",
+    "saveFailed": "サーバー全体のカスタムソーターを保存できませんでした"
+  },
+  "tasks": {
+    "deleteFailed": "サーバー全体の {{type}} タスク {{name}} を削除できませんでした",
+    "getFailed": "サーバー全体のタスク {{name}} を取得できませんでした",
+    "getAllFailed": "サーバー全体のタスクをすべて取得できませんでした",
+    "getBackupConfigFailed": "サーバー全体の構成を取得できませんでした",
+    "getBackupLocationFailed": "フルバックアップのパスを計算できませんでした",
+    "getInfoFailed": "サーバー全体の {{type}} タスク {{name}} の情報を取得できませんでした。",
+    "backupSaved_created": "サーバー全体のバックアップタスクを作成しました",
+    "backupSaved_updated": "サーバー全体のバックアップタスクを更新しました",
+    "saveBackupFailed": "サーバー全体のバックアップタスク {{name}} を保存できませんでした",
+    "externalReplicationSaved_created": "サーバー全体の外部レプリケーションタスクを作成しました",
+    "externalReplicationSaved_updated": "サーバー全体の外部レプリケーションタスクを更新しました",
+    "saveExternalReplicationFailed": "サーバー全体の外部レプリケーションタスク {{name}} を保存できませんでした",
+    "toggleFailed_disable": "サーバー全体のタスク {{name}} を無効にできませんでした。 ",
+    "toggleFailed_enable": "サーバー全体のタスク {{name}} を有効にできませんでした。 "
+  },
+  "backupCredentials": {
+    "testFailed": "接続をテストできませんでした",
+    "connectionFailed": "{{type}} への接続に失敗しました"
+  }
+}

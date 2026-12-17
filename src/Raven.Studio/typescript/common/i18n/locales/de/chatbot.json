@@ -1,0 +1,145 @@
+{
+  "knowledgeCenter": "Wissenscenter",
+  "aiAssistant": "KI-Assistent",
+  "resources": "Ressourcen",
+  "header": {
+    "preview": "Vorschau",
+    "startNewConversation": "Neue Unterhaltung starten",
+    "startNewConversationMessage": "Die aktuelle Unterhaltung wird dabei gelöscht.",
+    "startNewConversationConfirm": "Neu starten",
+    "conversationEmpty": "Die aktuelle Unterhaltung ist leer.",
+    "chatSettings": "Chat-Einstellungen",
+    "alwaysAllowEndpointCalls": "Endpunktaufrufe immer zulassen",
+    "alwaysAllowEndpointCallsInfo": "Aktivieren Sie diese Option, damit der KI-Assistent Endpunkte <b>immer</b> aufrufen darf.",
+    "allowDataSubmission": "Datenübermittlung zulassen",
+    "allowDataSubmissionInfo": "Aktivieren Sie diese Option, damit der KI-Assistent Daten zur Verarbeitung übermitteln darf.",
+    "exportConversation": "Unterhaltung exportieren",
+    "contactSupport": "Support kontaktieren",
+    "submitFeedback": "Feedback senden",
+    "unpinWindow": "Fenster lösen",
+    "pinWindow": "Fenster anheften"
+  },
+  "consent": {
+    "description": "Der integrierte KI-Assistent beschleunigt Ihren Arbeitsablauf. Um diese Funktion zu aktivieren, lesen und akzeptieren Sie bitte die Nutzungsbedingungen.<br/>Bis dahin bleibt die Funktion nicht verfügbar.",
+    "reviewTermsOfUse": "Nutzungsbedingungen lesen"
+  },
+  "welcome": {
+    "keywords": {
+      "learn": "Lernen",
+      "query": "Abfragen",
+      "analyze": "Analysieren",
+      "troubleshoot": "Fehler beheben"
+    }
+  },
+  "messages": {
+    "copiedErrorId": "Die Fehler-ID wurde in die Zwischenablage kopiert.",
+    "copyErrorId": "Fehler-ID kopieren",
+    "responseFailed": "Die Antwort des KI-Assistenten konnte nicht abgerufen werden.",
+    "tryAgain": "Bitte versuchen Sie es erneut.",
+    "thoughtFor": "{{seconds}} s nachgedacht",
+    "thinking": "Denkt nach",
+    "sources": "Quellen",
+    "followUpQuestions": "Weiterführende Fragen"
+  },
+  "endpoints": {
+    "title": "Endpunkte abrufen",
+    "requestTooLarge": "Die Anfrage ist zu groß für die Verarbeitung.",
+    "deny": "Ablehnen",
+    "skip": "Überspringen",
+    "allow": "Zulassen",
+    "alwaysAllow": "Immer zulassen",
+    "alwaysAllowed": "Immer zugelassen",
+    "denied": "Abgelehnt",
+    "skipped": "Übersprungen",
+    "retrieveFailed": "Die Endpunkte konnten nicht abgerufen werden."
+  },
+  "attachedContext": {
+    "removeContext": "Kontext entfernen",
+    "confidentialData": "Dieser Inhalt kann vertrauliche Daten enthalten.",
+    "types": {
+      "view": "Aktuelle Ansicht",
+      "databaseName": "Datenbankname",
+      "documentId": "Dokument-ID",
+      "indexName": "Indexname",
+      "collectionName": "Collection-Name",
+      "queryResult": "Abfrageergebnis",
+      "queryError": "Abfragefehler"
+    }
+  },
+  "newContext": {
+    "addContext": "Kontext hinzufügen",
+    "databaseName": "Datenbankname",
+    "documentId": "Dokument-ID",
+    "collectionName": "Collection-Name",
+    "indexName": "Indexname",
+    "addDatabaseNameFirst": "Fügen Sie zuerst den Datenbanknamen zum Kontext hinzu.",
+    "includeDatabaseNameFirst": "Nehmen Sie zuerst den Datenbanknamen auf, indem Sie ihn im angehängten Kontext anklicken.",
+    "searchDatabaseName": "Datenbankname suchen",
+    "noDatabases": "Keine Datenbanken",
+    "documentIdPrefix": "Präfix der Dokument-ID eingeben",
+    "noDocuments": "Keine Dokumente gefunden",
+    "searchCollectionName": "Collection-Name suchen",
+    "noCollections": "Keine Collections gefunden",
+    "searchIndexName": "Indexname suchen",
+    "noIndexes": "Keine Indizes gefunden"
+  },
+  "prompt": {
+    "placeholder": "Fragen Sie, was Sie wollen",
+    "requestTooLarge": "Der Anfragetext ist zu groß. Entfernen Sie einen Teil des angehängten Kontexts.",
+    "requestInProgress": "Ihre Anfrage wird verarbeitet. Bitte warten Sie auf die Antwort.",
+    "send": "Senden",
+    "disclaimer": "Antworten werden von einer KI erzeugt und müssen gegebenenfalls überprüft werden.",
+    "requestSize": "Größe des Anfragetexts",
+    "requestSizeOverhead": "Enthält den Overhead der Server-Metadaten.",
+    "usagePercentage": "{{usage}} % genutzt",
+    "usageResets": "Zurückgesetzt am {{date}}",
+    "usageLimit": "Sie haben {{usage}} % Ihres Nutzungskontingents verbraucht."
+  },
+  "helpAndResources": {
+    "intro": "Entdecken Sie unsere Dokumentation, tauschen Sie sich mit der Community aus und wenden Sie sich bei Bedarf an unseren Support.",
+    "joinTheCommunity": "Der Community beitreten",
+    "contactSupport": "Support kontaktieren",
+    "seeDocumentation": "Dokumentation ansehen",
+    "githubProject": "Unser Projekt auf GitHub ansehen",
+    "starOnGithub": "ravendb auf GitHub mit einem Stern markieren",
+    "star": "Stern vergeben",
+    "goToGithubDiscussions": "Zu den GitHub Discussions",
+    "githubDiscussions": "GitHub Discussions",
+    "joinOurCommunity": "Treten Sie unserer <a>Community</a> bei"
+  },
+  "joinCommunity": {
+    "intro": "Holen Sie sich Rat und tauschen Sie Ideen auf unserem Discord für die Entwickler-Community aus. Bei geschäftsspezifischen technischen Fragen wenden Sie sich an GitHub Discussions.",
+    "goToDiscord": "Zum Discord der Entwickler-Community",
+    "discordCommunity": "Discord-Community",
+    "submitFeedback": "Sie können Feedback auch <span>über das Formular</span> senden"
+  },
+  "contactSupport": {
+    "licenseServerUnreachable": "Der RavenDB-Lizenzserver unter <code>api.ravendb.net</code> ist nicht erreichbar.",
+    "currentPlan": "Sie nutzen den Plan <strong>{{plan}}</strong>",
+    "cloudSupport": "Cloud-Support",
+    "plans": {
+      "community": "Community",
+      "production": "Production",
+      "professional": "Professional",
+      "partial": "Partial"
+    },
+    "nextDaySla": "SLA: nächster Tag",
+    "twoHourSla": "SLA: 2 Stunden",
+    "businessHours": "So-Fr, Geschäftszeiten",
+    "fullAvailability": "Rund um die Uhr erreichbar",
+    "termsAndConditions": "Geschäftsbedingungen",
+    "requestSupport": "Support anfordern",
+    "communityHelp": "Erhalten Sie schnelle und umfassende Hilfe von anderen RavenDB-Nutzern und Entwicklern in unserem Community-Forum.",
+    "supportPlans": "Weitere Informationen zu unseren <a>Support-Plänen</a>"
+  },
+  "feedback": {
+    "namePlaceholder": "Ihr Name",
+    "emailPlaceholder": "Ihre E-Mail-Adresse",
+    "messagePlaceholder": "Nachricht",
+    "featureRelated": "Betrifft Ihr Feedback die Funktion <strong>{{feature}}</strong>?",
+    "positive": "Positiv",
+    "negative": "Negativ",
+    "send": "Feedback senden",
+    "needHelp": "Brauchen Sie Hilfe? <a>Support kontaktieren</a>"
+  }
+}

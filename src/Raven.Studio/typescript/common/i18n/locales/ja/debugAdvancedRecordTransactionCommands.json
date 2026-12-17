@@ -1,0 +1,17 @@
+{
+  "title": "トランザクションコマンドの記録",
+  "warning": "警告: 内容を理解していない場合、トランザクションコマンドの記録は<strong>サーバーのパフォーマンスに影響する可能性があります。</strong>",
+  "databaseName": "データベース名",
+  "selectDatabase": "データベースを選択",
+  "outputFilePath": "出力ファイルのパス",
+  "outputFilePathPlaceholder": "記録した出力を保存するファイルのフルパスを入力",
+  "startRecording": "記録を開始",
+  "recordings": {
+    "title": "トランザクションコマンドの記録:",
+    "status": "状態",
+    "database": "データベース",
+    "completed": "完了",
+    "running": "実行中",
+    "stop": "停止"
+  }
+}

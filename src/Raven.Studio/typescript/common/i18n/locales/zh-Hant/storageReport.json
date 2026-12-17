@@ -1,0 +1,49 @@
+{
+    "basePathTitle": "基底路徑",
+    "documentCompression": {
+        "title": "設定要壓縮的集合 - 前往文件壓縮檢視",
+        "link": "文件壓縮"
+    },
+    "compactDatabase": {
+        "title": "按一下壓實此資料庫",
+        "button": "壓實資料庫"
+    },
+    "table": {
+        "type": "類型",
+        "name": "名稱",
+        "pages": "頁數",
+        "entries": "項目",
+        "dataAndJournals": "資料 + Journal",
+        "temporaryBuffers": "暫存緩衝區",
+        "size": "大小（∑ {{size}}）",
+        "size_total": "總大小（∑ {{size}}）",
+        "percentOfTotal": "佔總量百分比",
+        "storedInJournalsDirectory": "儲存在 Journal 目錄中"
+    },
+    "items": {
+        "datafile": "資料檔案",
+        "journals": "Journal",
+        "journal": "Journal #{{number}}",
+        "temporaryFiles": "暫存檔案",
+        "tables": "資料表",
+        "trees": "樹狀結構",
+        "free": "可用",
+        "preAllocatedBuffers": "預先配置的緩衝區",
+        "preAllocatedBuffersSpace": "預先配置的緩衝區空間",
+        "structure": "結構",
+        "tableData": "資料表資料",
+        "indexes": "索引",
+        "groupedData": "分組資料"
+    },
+    "size": {
+        "preAllocatedTitle": "已預留 {{originalSize}}，其中 {{allocatedSize}} 可用",
+        "preAllocated": "{{allocatedSize}}（共 {{originalSize}}）",
+        "streamTitle": "串流長度：{{length}} / 總配置：{{allocatedSize}}"
+    },
+    "tooltip": {
+        "name": "名稱：",
+        "type": "類型：",
+        "entries": "項目：",
+        "size": "大小："
+    }
+}

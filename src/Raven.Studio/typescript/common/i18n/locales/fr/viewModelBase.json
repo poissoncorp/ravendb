@@ -1,0 +1,10 @@
+{
+    "accessForbidden": "Accès interdit. Redirection vers la vue des bases de données.",
+    "unsavedChanges": {
+        "title": "Modifications non enregistrées",
+        "message": "Vous avez des modifications non enregistrées. Que souhaitez-vous faire ?",
+        "discard": "Abandonner les modifications",
+        "stay": "Rester sur cette page"
+    },
+    "unsavedData": "Vous avez des données non enregistrées."
+}

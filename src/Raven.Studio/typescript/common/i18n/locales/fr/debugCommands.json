@@ -1,0 +1,24 @@
+{
+  "tombstonesCleanup": {
+    "nothingToCleanup": "Aucun tombstone à nettoyer",
+    "success_one": "{{formattedCount}} tombstone a été nettoyé.",
+    "success_many": "{{formattedCount}} tombstones ont été nettoyés.",
+    "success_other": "{{formattedCount}} tombstones ont été nettoyés.",
+    "failed": "Impossible de nettoyer les tombstones"
+  },
+  "loadBucketFailed": "Impossible de charger le bucket",
+  "loadBucketsReportFailed": "Impossible de charger le rapport des buckets",
+  "loadMemoryStatsFailed": "Impossible de charger les statistiques de mémoire",
+  "loadThreadsRuntimeInfoFailed": "Impossible de charger les informations d'exécution des threads",
+  "loadDetailedStorageReportFailed": "Impossible de charger le rapport détaillé du stockage",
+  "loadStorageReportFailed": "Impossible de charger le rapport du stockage",
+  "loadTombstonesStateFailed": "Impossible de récupérer l'état des tombstones",
+  "promoteNodeFailed": "Impossible de promouvoir le nœud {{nodeTag}}",
+  "transactionsRecording": {
+    "started": "L'enregistrement des commandes de transaction a démarré pour la base de données : {{databaseName}}",
+    "startFailed": "Impossible de démarrer l'enregistrement des commandes de transaction",
+    "stopped": "L'enregistrement des commandes de transaction a été arrêté.",
+    "stopFailed": "Impossible d'arrêter l'enregistrement des commandes de transaction"
+  },
+  "replayTransactionsFailed": "Impossible de rejouer les commandes de transaction"
+}

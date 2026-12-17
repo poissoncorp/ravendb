@@ -1,0 +1,20 @@
+{
+    "saveLicenseSettingsFailed": "Impossible d'enregistrer les paramètres de la licence",
+    "licenseUpdated": "Votre licence a été mise à jour",
+    "activationDisabled": "L'activation de la licence a été désactivée sur ce serveur",
+    "activateFailed": "Impossible d'activer la licence",
+    "licenseFetched_expired": "La licence a été récupérée, mais elle est toujours expirée",
+    "licenseFetched_same": "La licence a été récupérée, mais elle est identique",
+    "getChangeLogFailed": "Impossible d'obtenir le changelog",
+    "getLimitsUsageFailed": "Impossible d'obtenir l'utilisation des limites de la licence",
+    "noLicenseServerConnection": "Aucune connexion au serveur de licences RavenDB",
+    "getConfigurationSettingsFailed": "Impossible d'obtenir les paramètres de configuration de la licence",
+    "getStatusFailed": "Impossible d'obtenir l'état de la licence",
+    "tooManyRequests_one": "Trop de requêtes. Veuillez réessayer dans quelques minutes. ({{count}} minute)",
+    "tooManyRequests_many": "Trop de requêtes. Veuillez réessayer dans quelques minutes. ({{count}} minutes)",
+    "tooManyRequests_other": "Trop de requêtes. Veuillez réessayer dans quelques minutes. ({{count}} minutes)",
+    "generateLicenseFailed": "Impossible de générer la licence.",
+    "getSupportInfoFailed": "Impossible d'obtenir les informations de support de la licence",
+    "verificationFailed": "Échec de la vérification de la licence",
+    "renewFailed": "Impossible de renouveler la licence"
+}

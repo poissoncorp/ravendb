@@ -1,0 +1,38 @@
+{
+    "title": "Studio-Konfiguration",
+    "loadError": "Die Studio-Konfiguration konnte nicht geladen werden.",
+    "environment": {
+        "label": "Serverumgebung",
+        "tagInfo": "Versieht das Studio mit einem <strong>Tag</strong>, das die Serverumgebung kennzeichnet.",
+        "noEffectInfo": "Dies wirkt sich nicht auf Einstellungen oder Funktionen aus."
+    },
+    "replicationFactor": {
+        "label": "Standard-Replikationsfaktor",
+        "defaultInfo": "Legt den Standard-<strong>Replikationsfaktor</strong> für neue Datenbanken fest.",
+        "clusterSizeInfo": "Ist er nicht festgelegt, wird die Anzahl der Knoten Ihres Clusters verwendet.",
+        "addNodesInfo": "Weitere Knoten können der Datenbank jederzeit nach ihrer Erstellung hinzugefügt werden.",
+        "placeholder": "Cluster-Größe (Standard)"
+    },
+    "tableFont": {
+        "label": "Schriftart für Tabellen",
+        "info": "Wählen Sie die Schriftart für die Darstellung von Daten in <strong>Tabellen</strong> im gesamten Studio, darunter Dokument-IDs, Spaltenwerte und andere tabellarische Inhalte."
+    },
+    "codeFont": {
+        "label": "Schriftart für Code",
+        "info": "Wählen Sie die Schriftart für die Darstellung von <strong>Code</strong> im gesamten Studio, darunter Code-Editoren und Beispiele."
+    },
+    "fontPreview": "Vorschau",
+    "fontPreviewColumns": {
+        "name": "Name",
+        "active": "Aktiv",
+        "city": "Stadt"
+    },
+    "collapseDocsSwitch": "Dokumente beim Öffnen einklappen",
+    "usageStatsSwitch": "Das Studio verbessern, indem anonyme Nutzungsstatistiken erfasst werden",
+    "about": {
+        "scope": "Dies ist die Ansicht <strong>Serverweite Studio-Konfiguration</strong>.",
+        "scopeDetails": "Die verfügbaren Optionen der Studio-Konfiguration gelten serverweit für alle Datenbanken.",
+        "environmentPerDatabase": "Das Umgebungs-Tag lässt sich pro Datenbank in der Ansicht „Datenbank-Studio-Konfiguration“ anpassen.",
+        "docsLink": "Dokumentation - Client-Konfiguration"
+    }
+}

@@ -1,0 +1,294 @@
+{
+  "title": "用户访问管理",
+  "about": {
+    "intro": "在此视图中管理服务器证书和客户端证书。",
+    "serverHeading": "<strong>服务器证书</strong>：",
+    "serverExportItem": "可以导出服务器证书，并在另一台 RavenDB 服务器上注册，从而在两台服务器之间建立单向信任。",
+    "serverReplaceItem": "可以按需替换服务器证书，替换将应用于所有集群节点。",
+    "clientHeading": "客户端证书：",
+    "clientGenerateItem": "管理员可以生成客户端证书，并可设置密码短语和有效期，同时指定安全级别（Cluster Admin / Operator / User）。",
+    "clientPermissionsItem": "安全级别为 User 时，可以按数据库授予不同的访问权限<br/>（Admin / Read-Write / Read-Only）。",
+    "clientUploadItem": "可以上传从另一台服务器导出的客户端证书，让持有现有证书的用户获得访问权限。",
+    "privateKeyItem": "RavenDB 不保存客户端证书的私钥。",
+    "docsLink": "帮助文档 - 管理证书"
+  },
+  "featureAvailability": {
+    "readOnlyCertificates": "只读证书"
+  },
+  "authDisabled": {
+    "heading": "身份验证已禁用",
+    "lead": "RavenDB 使用证书对客户端进行身份验证，但尚未设置服务器证书信息。",
+    "stepsIntro": "要为服务器设置身份验证，请执行以下步骤：",
+    "locateStep": "在服务器目录中找到 <code>settings.json</code> 文件。",
+    "pathStep": "在 <code>Security.Certificate.Path</code> 下填写 .pfx 证书路径；如果使用可执行文件或会返回 .pfx 文件的命令，请填写到 <code>Security.Certificate.Load.Exec</code> 下。",
+    "httpsStep": "请确保所有 <code>ServerUrl</code> 配置都使用 HTTPS 协议而不是 HTTP。",
+    "restartStep": "保存并重启服务器以应用更改。",
+    "httpsInfo": "只要指定了其中任一选项，RavenDB 的所有网络活动都将使用 <i>HTTPS/SSL</i>。<br/>证书路径设置的优先级高于可执行文件配置选项。",
+    "moreInfo": "更多信息请参阅 <a>RavenDB 文档 <icon/></a>"
+  },
+  "loadError": "无法加载证书",
+  "noFilterMatch": "没有符合当前筛选条件的证书",
+  "manage": {
+    "toggle": "管理用户访问",
+    "registerSsoServer": "注册 SSO 服务器证书",
+    "addSsoUser": "添加 SSO 用户",
+    "exportNoServerCert": "需要有服务器证书才能导出",
+    "exportInfo": "将服务器证书（不含私钥）导出为 .pfx 文件。手动设置集群时，如需在其他节点上注册受信任的服务器证书，可使用这些证书。",
+    "exportServerCerts": "导出服务器证书",
+    "replaceNoServerCert": "需要有服务器证书才能替换",
+    "replaceServerCerts": "替换服务器证书",
+    "generateClientCert": "生成客户端证书",
+    "uploadClientCert": "上传客户端证书"
+  },
+  "filters": {
+    "nameOrThumbprint": "按名称/指纹筛选",
+    "nameOrThumbprintPlaceholder": "例如 johndoe.certificate",
+    "database": "按数据库筛选",
+    "databasePlaceholder": "选择数据库",
+    "clearance": "按安全级别筛选",
+    "state": "按状态筛选",
+    "managementType": "按管理类型筛选",
+    "sort": "排序"
+  },
+  "sort": {
+    "nameAsc": "按名称 - 升序",
+    "nameDesc": "按名称 - 降序",
+    "expirationDateAsc": "按到期日期 - 升序",
+    "expirationDateDesc": "按到期日期 - 降序",
+    "validFromDateAsc": "按生效日期 - 升序",
+    "validFromDateDesc": "按生效日期 - 降序",
+    "lastUsedDateAsc": "按上次使用日期 - 升序",
+    "lastUsedDateDesc": "按上次使用日期 - 降序"
+  },
+  "managementType": {
+    "sso": "SSO",
+    "client": "客户端",
+    "server": "服务器"
+  },
+  "state": {
+    "valid": "有效",
+    "aboutToExpire": "即将到期",
+    "expired": "已过期",
+    "disabled": "已禁用"
+  },
+  "clearance": {
+    "admin": "Admin",
+    "clusterAdmin": "集群管理员",
+    "clusterNode": "ClusterNode",
+    "operator": "操作员",
+    "user": "用户",
+    "unknown": "未知"
+  },
+  "access": {
+    "admin": "Admin",
+    "readWrite": "读/写",
+    "read": "读取",
+    "readOnlyRestricted": "当前许可证不包含<br/><strong><icon/> 只读证书</strong>"
+  },
+  "wellKnown": {
+    "adminTitle": "系统管理员定义的已知管理员证书",
+    "issuerTitle": "系统管理员定义的已知颁发者证书",
+    "status": "已知"
+  },
+  "sso": {
+    "certificatesBadge_other": "证书：{{count}}",
+    "usersBadge_other": "用户：{{count}}"
+  },
+  "noCertificates": "没有证书",
+  "item": {
+    "emptyName": "<空名称>",
+    "aboutToExpireTitle": "此证书即将到期",
+    "currentBrowserTitle": "这是浏览器当前使用的客户端证书",
+    "currentBrowser": "当前浏览器",
+    "twoFactorTitle": "此证书需要双因素身份验证",
+    "twoFactor": "2FA",
+    "ssoServerTitle": "此证书用作 SSO 服务器",
+    "ssoServer": "SSO 服务器",
+    "ssoUser": "SSO 用户",
+    "thumbprintsCopied": "指纹已复制到剪贴板",
+    "clone": "克隆证书",
+    "edit": "编辑证书",
+    "toggle_enable": "启用证书",
+    "toggle_disable": "禁用证书",
+    "delete": "删除证书",
+    "securityClearance": "安全级别",
+    "validFrom": "生效时间",
+    "expiration": "到期时间",
+    "expiration_expired": "过期时间",
+    "lastUsed": "上次使用",
+    "notUsed": "（未使用）",
+    "entriesAuthorized": "已授权条目",
+    "identifiers": "标识符",
+    "authorizingSso": "授权 SSO",
+    "allowAnySso": "允许任意 SSO 授权",
+    "none": "无",
+    "autoRenewalDate": "自动续订日期",
+    "renewTitle": "续订此服务器证书",
+    "renewNow": "立即续订",
+    "databasePermissions": "数据库权限",
+    "clusterAdminAccess": "集群管理员访问权限",
+    "allDatabases": "全部",
+    "accessTitle_admin": "Admin 访问权限",
+    "accessTitle_read": "读取权限",
+    "accessTitle_readWrite": "读/写权限",
+    "renewConfirmTitle": "确定要续订服务器证书吗？",
+    "renewConfirm": "续订证书",
+    "toggleConfirmTitle_enable": "确定要启用此证书吗？",
+    "toggleConfirmTitle_disable": "确定要禁用此证书吗？",
+    "toggleConfirmMessage": "证书：<strong>{{name}}</strong><br/>指纹：<code>{{thumbprint}}</code>",
+    "deleteConfirmTitle": "确定要删除证书吗？",
+    "deleteConfirmMessage": "指纹：<code>{{thumbprint}}</code>"
+  },
+  "generate": {
+    "title": "生成客户端证书",
+    "submit": "生成证书"
+  },
+  "upload": {
+    "title": "上传客户端证书",
+    "fileInfo": "请选择包含一个或多个证书的 <strong>.pfx 文件</strong>。所有证书将作为同一个证书条目导入。",
+    "submit": "上传证书"
+  },
+  "clone": {
+    "title": "克隆客户端证书",
+    "submit": "克隆证书"
+  },
+  "edit": {
+    "title": "编辑客户端证书",
+    "submit": "保存更改"
+  },
+  "form": {
+    "name": "名称",
+    "passphrase": "证书密码短语"
+  },
+  "clearanceField": {
+    "label": "安全级别"
+  },
+  "expire": {
+    "label": "有效期",
+    "placeholder": "有效期（默认：60 个月）",
+    "days": "天",
+    "months": "个月"
+  },
+  "file": {
+    "label": "证书文件",
+    "selectPlaceholder": "选择文件...",
+    "browse": "浏览"
+  },
+  "permissions": {
+    "label": "数据库权限",
+    "databasePlaceholder": "选择或输入数据库",
+    "accessLevelFor": "{{database}} 的访问级别",
+    "remove": "移除 {{database}}",
+    "allDatabasesInfo_clusterAdmin": "安全级别为<strong>集群管理员</strong>时，此证书的使用者可以访问所有数据库。",
+    "allDatabasesInfo_operator": "安全级别为<strong>操作员</strong>时，此证书的使用者可以访问所有数据库。"
+  },
+  "twoFactor": {
+    "pending_disabled": "保存时禁用",
+    "pending_newKey": "保存时使用新密钥",
+    "pending_enabled": "保存时启用",
+    "title": "双因素身份验证",
+    "description": "除证书外，还需要身份验证器应用提供的验证码。",
+    "switchLabel": "要求双因素身份验证",
+    "keyLabel": "身份验证密钥",
+    "currentKeyInUse": "将继续使用当前密钥。",
+    "generateNewKey": "生成新密钥",
+    "scan": "使用身份验证器应用扫描",
+    "enterManually": "或手动输入此密钥。",
+    "generatingKey": "正在生成密钥...",
+    "keyCopied": "身份验证密钥已复制到剪贴板",
+    "copyKeyTitle": "将身份验证密钥复制到剪贴板",
+    "currentKeyStops": "保存后，当前密钥将失效。",
+    "keepCurrentKey": "保留当前密钥"
+  },
+  "permissionsConfirm": {
+    "title": "忘记分配数据库权限了吗？",
+    "message": "数据库权限部分留空会导致用户无法访问数据库。",
+    "confirm": "仍然保存"
+  },
+  "replace": {
+    "title": "替换服务器证书（整个集群）",
+    "info": "在不关闭服务器的情况下，替换集群中的所有服务器证书。更新将在集群所有节点确认替换后执行，或在距离到期不足 3 天时执行。",
+    "domainsInfo": "请确认新证书的“使用者可选名称”（SAN）字段包含以下所有域名：",
+    "fileInfo": "证书文件不能设置密码保护。",
+    "immediately": "立即替换",
+    "immediatelyWarning": "指定“立即替换”后，即使部分节点没有响应，RavenDB 也会强制替换证书。此时需要手动替换这些节点上的证书。<strong>请谨慎使用。</strong>",
+    "submit": "替换证书"
+  },
+  "ssoServer": {
+    "title": "注册 SSO 服务器证书",
+    "namePlaceholder": "例如 My SSO Server",
+    "urlLabel": "SSO 服务器 URL",
+    "urlInfo": "输入 SSO 服务器的 URL（例如 <code>https://sso.example.com</code>）。RavenDB 将从该服务器的 <code>/api/certificate</code> 获取公共证书，URL 中的其他路径会被忽略。若无法访问，请使用下方的文件上传。",
+    "fetch": "获取",
+    "fetchError": "无法从 URL 获取证书。请使用下方的文件上传。",
+    "loadedFrom": "已从 {{url}} 加载",
+    "uploadLabel": "或上传证书文件",
+    "uploadInfo": "请选择 SSO 服务器的公共证书文件（<code>.pfx</code> 或 <code>.cer</code>）。只需要公钥，不需要私钥或密码短语。",
+    "certificateRequired": "必须提供证书：请通过 URL 导入或浏览选择文件",
+    "submit": "注册证书"
+  },
+  "ssoUser": {
+    "title_add": "添加 SSO 用户",
+    "title_clone": "克隆 SSO 用户",
+    "title_edit": "编辑 SSO 用户",
+    "displayName": "显示名称",
+    "displayNamePlaceholder": "例如 Alice Smith",
+    "displayNameRequired": "必须填写显示名称",
+    "identifiers": "标识符",
+    "identifiersInfo": "将此用户映射到一个或多个身份提供商。<br/>传入的 SSO 证书扩展将与这些条目进行匹配。<br/>对于 Windows，还需指定域。",
+    "addIdentifier": "添加",
+    "identifiersRequired": "至少需要一个标识符",
+    "providerPlaceholder": "提供商",
+    "providerRequired": "必须填写提供商",
+    "domainPlaceholder": "域（例如 CORP）",
+    "domainRequired": "Windows 必须填写域",
+    "usernamePlaceholder": "用户名",
+    "usernameOrEmailPlaceholder": "用户名或电子邮件",
+    "identifierRequired": "必须填写标识符",
+    "securityClearance": "安全级别",
+    "mfaWarning_clusterAdmin": "SSO 登录会绕过 RavenDB 的双因素身份验证，RavenDB 无法在身份提供商一侧强制要求第二重验证。请确保 SSO 提供商对被授予<strong>集群管理员</strong>级别的身份要求多重身份验证。",
+    "mfaWarning_operator": "SSO 登录会绕过 RavenDB 的双因素身份验证，RavenDB 无法在身份提供商一侧强制要求第二重验证。请确保 SSO 提供商对被授予<strong>操作员</strong>级别的身份要求多重身份验证。",
+    "authorizingSso": "授权 SSO",
+    "allowAnySso": "允许任意 SSO 授权",
+    "ssoServersPlaceholder": "选择一个或多个 SSO 服务器...",
+    "ssoServersRequired": "请至少选择一个授权 SSO 服务器，或启用“允许任意 SSO 授权”",
+    "databasePermissions": "数据库权限",
+    "allDatabasesInfo_clusterAdmin": "安全级别为<strong>集群管理员</strong>时，该用户可以访问所有数据库。",
+    "allDatabasesInfo_operator": "安全级别为<strong>操作员</strong>时，该用户可以访问所有数据库。",
+    "databasePlaceholder": "选择或输入数据库",
+    "submit_add": "添加用户",
+    "submit_edit": "保存更改"
+  },
+  "ready": {
+    "title": "新证书已就绪",
+    "intro": "新证书已创建并下载到计算机。要开始使用，需要安装它，或将它移到应用程序可访问的安全位置。请根据连接 RavenDB 的方式选择下方对应的选项。",
+    "browserTab": "浏览器访问",
+    "apiTab": "应用程序访问（API）",
+    "docsLink": "查看帮助文档",
+    "close": "关闭"
+  },
+  "browserAccess": {
+    "locateHeading": "找到证书文件",
+    "locateText": "在计算机的“下载”文件夹中找到已下载的 <code>.pfx</code> 文件。该文件是受密码保护的安全包，包含新的数字身份。",
+    "installHeading": "在浏览器中安装证书",
+    "otherTab": "其他",
+    "chromeInfo": "Chrome（或任何基于 Chromium 的浏览器）可以自动选择此证书。可能需要重启所有 Chrome 实例，以确保没有缓存。",
+    "firefoxInfo": "Firefox 使用自己的内部证书存储。通过 Firefox 设置导入证书后，它会自动可用。可能需要重启 Firefox，以确保新证书被正确识别。",
+    "safariInfo": "Safari 使用 macOS 钥匙串管理证书。在“钥匙串访问”中导入证书并标记为信任后，Safari 会在需要时自动选择它。如果证书没有立即出现，可以尝试重启 Safari 或系统。",
+    "otherInfo": "不基于 Chromium 且不使用系统证书存储的浏览器，通常需要通过各自的设置或偏好设置手动导入证书。具体行为可能不同，通常建议重启浏览器以确保证书生效。",
+    "reconnectHeading": "重新连接到 Studio",
+    "reconnectText": "要启用新证书，可能需要重启浏览器。",
+    "closeWindowsItem": "完全关闭所有浏览器窗口。",
+    "reopenItem": "重新打开 Studio URL。浏览器此时应提示选择刚刚安装的新证书。",
+    "incognitoHint": "如果没有提示选择证书，请尝试使用无痕/隐私窗口。"
+  },
+  "apiAccess": {
+    "locateHeading": "找到证书文件并妥善保管",
+    "locateText": "在计算机的“下载”文件夹中找到自动下载的 <code>.pfx</code> 文件，并将它移到应用程序可访问的安全位置（例如服务器上的受保护文件夹或云端密钥保管库）。",
+    "configureHeading": "配置 RavenDB 客户端代码",
+    "configureText": "更新应用程序代码，让 <code>DocumentStore</code> 初始化指向新证书的文件路径和密码。",
+    "docsText": "详细的代码示例和更多信息，请参阅官方<a>文档 <icon/></a>。",
+    "restartHeading": "重启应用程序",
+    "restartText": "必须重启应用程序，才能将新证书文件加载到内存中。"
+  }
+}

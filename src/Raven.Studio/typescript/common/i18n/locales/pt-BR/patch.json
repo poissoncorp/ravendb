@@ -1,0 +1,199 @@
+{
+  "title": "Patch",
+  "about": {
+    "heading": "Sobre esta tela",
+    "description": "Veja mais informações sobre este recurso",
+    "intro": "O <strong>patch</strong> permite modificar documentos existentes executando um script diretamente no servidor, sem trazer os documentos para o cliente. <strong>Nesta tela</strong>, você pode aplicar essas atualizações a vários documentos em uma única operação.",
+    "scriptParts": "<strong>Um script de patch tem duas partes</strong>:",
+    "queryPart": "<strong>A CONSULTA</strong>:<br/>Uma consulta RQL que define o conjunto de documentos a atualizar, com a mesma sintaxe usada ao consultar o banco de dados ou os índices para recuperar dados.",
+    "updatePart": "<strong>A ATUALIZAÇÃO</strong>:<br/>Um bloco de JavaScript dentro da cláusula <code>update</code> que define as modificações a aplicar aos documentos retornados pela consulta.",
+    "basicStructure": "<strong>Estrutura básica</strong>:",
+    "testingHeading": "<strong>Testar o script de patch</strong>:",
+    "testingPreview": "Antes de aplicar qualquer alteração, você pode clicar em <strong>Testar</strong> para visualizar o efeito da seção update em um documento selecionado. O documento original permanece inalterado.",
+    "testingQueryIgnored": "Durante o teste, a consulta é ignorada; apenas a seção <strong>update</strong> é executada.",
+    "runningHeading": "<strong>Executar o script de patch</strong>:",
+    "runningExecutes": "Quando o patch é executado, o servidor executa a consulta e aplica a cláusula update a cada documento retornado por ela.",
+    "runningProgress": "Enquanto o patch é executado, uma caixa de diálogo de progresso permite acompanhar a operação ou cancelá-la. Os documentos já modificados antes do cancelamento não são revertidos.<br/>A operação deixa de processar os demais documentos.",
+    "docsPatchView": "Documentação - Tela Patch",
+    "docsSetBasedPatchOperations": "Documentação - Operações de patch baseadas em conjunto"
+  },
+  "save": {
+    "namePlaceholder": "Nome do patch",
+    "buttonTitle": "Salvar o patch com o nome informado",
+    "buttonWithName": "Salvar...",
+    "overwriteTitle": "O patch {{name}} já existe",
+    "overwriteMessage": "Substituir o patch existente?",
+    "overwriteNo": "Não",
+    "overwriteConfirm": "Substituir",
+    "success": "O patch foi salvo."
+  },
+  "savedPatches": {
+    "loadTitle": "Carregar um patch salvo",
+    "loadButton": "Carregar patch",
+    "previewHeading": "Visualização do patch",
+    "nameLabel": "Nome:",
+    "load": "Carregar",
+    "selectHeading": "Selecionar patch",
+    "filterPlaceholder": "filtrar",
+    "filterTitle": "Filtrar os patches salvos por nome",
+    "deleteMessage": "Tem certeza de que deseja excluir o patch '{{name}}'?",
+    "recentName": "Patch recente",
+    "recentNameWithSource": "Patch recente ({{source}})"
+  },
+  "settings": {
+    "button": "Configurações",
+    "staleIndexesHeading": "Comportamento do patch com índices desatualizados:",
+    "patchImmediately": "Aplicar o patch imediatamente",
+    "defineTimeout": "Definir o timeout de espera até o índice ficar atualizado",
+    "timeoutWarning": "Uma exceção é lançada quando o timeout é excedido",
+    "disableAutoIndex": "Não criar um novo índice automático",
+    "ignoreMaxSteps": "Ignorar o número máximo de etapas do script",
+    "limitOperations": "Limitar o número de operações",
+    "maxOperationsPlaceholder": "Máximo de operações",
+    "perSecond": "por segundo"
+  },
+  "samples": {
+    "filterArrayItem": "Filtrar um item de um array",
+    "denormalizeCompanyName": "Desnormalizar o nome da empresa",
+    "useJavaScript": "Usar JavaScript no patch",
+    "accessMetadata": "Acessar os metadados",
+    "addTimeSeriesEntry": "Adicionar uma entrada de série temporal",
+    "updateCollectionField": "Atualizar um campo em uma coleção inteira",
+    "renameField": "Renomear um campo",
+    "updateArrayItems": "Atualizar cada item de um array",
+    "incrementCounter": "Incrementar um contador",
+    "createRelatedDocument": "Criar um documento relacionado",
+    "patchById": "Aplicar patch em documentos por ID",
+    "deleteByQuery": "Excluir documentos por consulta",
+    "changeCollection": "Alterar a coleção"
+  },
+  "methods": {
+    "documents": {
+      "category": "Operações com documentos",
+      "id": "Retorna o ID de um objeto de documento. Use <code>id(this)</code> para o documento que está recebendo o patch. Use <code>id(documentVariable)</code> para qualquer variável de documento disponível no script, como um alias da consulta ou um documento relacionado carregado.",
+      "getMetadata": "Retorna os metadados do documento, por ex., <code>@id</code>, <code>@collection</code>, <code>@last-modified</code>. Também disponível como <code>metadataFor(document)</code>.",
+      "lastModified": "Retorna a hora da última modificação do documento em milissegundos do JavaScript desde a época Unix (UTC).",
+      "load": "Retorna o(s) documento(s) com o ID informado, ou undefined se não for encontrado.",
+      "loadPath": "Retorna o(s) documento(s) referenciado(s) pelos IDs encontrados em <code>pathString</code> dentro do documento informado (por ex., <code>Foo.Bar</code> ou <code>Foo.Bars[].Buzz</code>), ou null se não for encontrado.",
+      "put": "Cria ou atualiza um documento e retorna o ID dele. Use <code>null</code> ou <code>undefined</code> para gerar um ID.",
+      "del": "Exclui o documento com o ID especificado e retorna <code>true</code> se ele foi excluído; caso contrário, retorna <code>false</code>.",
+      "archiveAt": "Agenda o arquivamento do documento para o horário UTC especificado.",
+      "unarchive": "Desarquiva o documento especificado."
+    },
+    "counters": {
+      "category": "Operações com contadores",
+      "counter": "Obtém o valor do contador, ou null se o contador não existir.",
+      "counterRaw": "Obtém os valores do contador por nó, a partir do documento ou do ID do documento. O valor total é a soma dos valores de todos os nós.",
+      "incrementCounter": "Incrementa um contador a partir do documento ou do ID do documento e retorna <code>true</code>. É criado implicitamente se não existir; os valores podem ser negativos.",
+      "deleteCounter": "Exclui um contador a partir do documento ou do ID do documento e retorna <code>true</code>."
+    },
+    "timeSeries": {
+      "category": "Séries temporais",
+      "getEntries": "Obtém todas as entradas ou um intervalo de entradas da série temporal.",
+      "append": "Acrescenta uma nova entrada a uma série temporal.",
+      "increment": "Incrementa uma entrada de série temporal incremental. Omita <code>timestamp</code> para usar a hora atual.",
+      "deleteEntries": "Exclui todas as entradas ou as entradas do intervalo de tempo especificado.",
+      "getStats": "Retorna as estatísticas da série temporal: <code>Start</code>, <code>End</code> e <code>Count</code>."
+    },
+    "attachments": {
+      "category": "Operações com anexos",
+      "deleteAttachment": "Exclui o anexo especificado do documento.",
+      "copyFrom": "Copia um anexo de um documento de origem para o documento de destino. Retorna <code>false</code> se o anexo de origem não for encontrado.",
+      "remote": "Agenda o envio do anexo ao armazenamento remoto para o horário UTC especificado."
+    },
+    "compareExchange": {
+      "category": "Compare Exchange",
+      "cmpxchg": "Retorna o valor armazenado no item de Compare Exchange da chave informada, ou <code>null</code> se ele não existir."
+    },
+    "strings": {
+      "category": "Manipulação de strings",
+      "startsWith": "Retorna <code>true</code> se <code>inputString</code> começa com o prefixo especificado. A comparação não diferencia maiúsculas de minúsculas.",
+      "endsWith": "Retorna <code>true</code> se <code>inputString</code> termina com o sufixo especificado. A comparação não diferencia maiúsculas de minúsculas.",
+      "regex": "Retorna <code>true</code> se <code>inputString</code> corresponde ao padrão de regex especificado.",
+      "format": "Formata a string, substituindo cada <code>{index}</code> pelo argumento correspondente, com índice começando em zero."
+    },
+    "arrays": {
+      "category": "Arrays e objetos",
+      "map": "Retorna um array com <code>mapFunction(value, key)</code> aplicada a cada propriedade (ou item) de <code>input</code>."
+    },
+    "math": {
+      "category": "Operações matemáticas",
+      "min": "Retorna o menor valor. Aceita números, strings, booleanos e valores null/undefined.",
+      "max": "Retorna o maior valor. Aceita números, strings, booleanos e valores null/undefined."
+    },
+    "spatial": {
+      "category": "Espacial",
+      "distance": "Retorna a distância entre dois pontos. <code>units</code> pode ser <code>'kilometers'</code> (padrão), <code>'miles'</code> ou <code>'cartesian'</code>."
+    },
+    "conversion": {
+      "category": "Conversão e datas",
+      "scalarToRawString": "Retorna o valor do campo preservando os valores brutos de string e numéricos. Útil para números acima do intervalo de <code>double</code> ou strings grandes.",
+      "convertJsTimeToTimeSpanString": "Retorna a string <code>TimeSpan</code> do .NET para o valor em milissegundos do JavaScript informado.",
+      "convertToTimeSpanString": "Retorna um <code>TimeSpan</code> montado a partir dos componentes de tempo informados.",
+      "compareDates": "Subtrai ou compara duas datas. <code>operationType</code> é um <code>ExpressionType</code>, como <code>GreaterThan</code> ou <code>Equal</code>.",
+      "toStringWithFormat": "Formata uma data, número, booleano ou string de data usando um formato e uma cultura opcionais do .NET."
+    },
+    "crypto": {
+      "category": "Métodos criptográficos",
+      "randomUUID": "Gera um UUID v4 aleatório.",
+      "getRandomValues": "Preenche o array tipado informado (<code>ArrayBufferView</code>) com valores aleatórios criptograficamente seguros.",
+      "getRandomValuesBase64": "Gera <code>lenInBytes</code> bytes aleatórios criptograficamente seguros e os retorna codificados em Base64.",
+      "digest": "Calcula um hash de <code>data</code> codificado em Base64 usando <code>SHA-256</code>, <code>SHA-384</code> ou <code>SHA-512</code>.",
+      "sign": "Calcula uma assinatura HMAC de <code>data</code> codificada em Base64.",
+      "verify": "Verifica uma assinatura HMAC de <code>data</code>.",
+      "encryptAesGcm": "Criptografa <code>data</code> com AES-GCM e a retorna codificada em Base64.",
+      "decryptAesGcm": "Descriptografa <code>data</code> em AES-GCM. <code>outputType</code>: <code>'string'</code> (padrão), <code>'raw'</code> ou <code>'buffer'</code>."
+    },
+    "debugging": {
+      "category": "Depuração",
+      "output": "Imprime uma mensagem na saída de depuração durante o teste. Também disponível como <code>console.log(message)</code>."
+    }
+  },
+  "run": {
+    "calculatingTitle": "Calculando os documentos correspondentes antes de aplicar o patch",
+    "executeTitle": "Executar patch",
+    "matchingDocuments": "Número de documentos que correspondem à consulta do patch:",
+    "filteredWarning": "O número real de documentos processados pode ser menor se documentos forem filtrados pelo script “update”",
+    "staleTimeout": "Timeout de espera até o índice ficar atualizado:",
+    "noAutoIndex": "Nenhum índice automático será criado",
+    "maxStepsIgnored": "O número máximo de etapas do script será ignorado",
+    "operationsLimit": "Limite de número de operações:",
+    "question": "Tem certeza de que deseja aplicar este patch aos documentos correspondentes?",
+    "patchAll": "Aplicar a todos"
+  },
+  "test": {
+    "enterTitle": "Execução de teste do patch. Nenhum dado é modificado.",
+    "button": "Testar",
+    "runTitle": "Testar o script de patch no documento selecionado",
+    "doneTitle": "Sair do modo de teste",
+    "done": "Concluir",
+    "documentIdLabel": "ID do documento",
+    "documentIdPlaceholder": "Digite o ID do documento para o teste do patch",
+    "previewTitle": "Mostrar a visualização do documento",
+    "loadDocumentTitle": "Carregar o documento na visualização “Antes”",
+    "loadDocument": "Carregar documento",
+    "tabs": {
+      "previewTitle": "Mostrar o documento antes e depois do patch",
+      "preview": "Visualização do documento",
+      "loadedTitle": "Mostrar informações sobre os itens carregados durante a execução do teste",
+      "loaded": "Carregados",
+      "modifiedTitle": "Mostrar informações sobre os itens criados ou modificados durante a execução do teste",
+      "modified": "Modificados",
+      "deletedTitle": "Mostrar informações sobre os itens excluídos durante a execução do teste",
+      "deleted": "Excluídos",
+      "outputTitle": "Mostrar a saída gerada durante a execução do teste",
+      "output": "Saída"
+    },
+    "before": "Antes",
+    "after": "Depois",
+    "loadedData": "Dados carregados",
+    "modifiedData": "Dados modificados",
+    "deletedData": "Dados excluídos",
+    "outputData": "Dados de saída",
+    "noOutput": "Nenhum dado disponível.",
+    "mapReduceNotSupported": "A operação de patch não tem suporte em índices Map-Reduce",
+    "loadFailed": "Não foi possível carregar o documento.",
+    "completed": "Teste concluído"
+  },
+  "documentNotFound": "O documento não existe."
+}

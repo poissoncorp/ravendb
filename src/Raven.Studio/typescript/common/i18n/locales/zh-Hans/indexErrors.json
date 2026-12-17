@@ -1,0 +1,65 @@
+{
+  "title": "索引错误",
+  "about": {
+    "intro": "如果索引函数格式错误，或文档数据已损坏或缺失，索引期间可能出现错误。错误率超过一定阈值时，索引状态会标记为<i>错误</i>，且无法再对其进行查询。",
+    "listIntro": "此视图列出所有集群节点上所有索引的当前索引错误：",
+    "filterItem": "<strong>筛选显示的索引</strong><br/>可按指定索引或操作筛选显示的索引列表。<br/>操作指发生错误的索引环节，例如 <i>Map</i>、<i>Reduce</i> 或<i>分析器</i>。",
+    "deleteItem": "<strong>删除错误</strong><br/>可删除所选索引的错误。<br/>注意，删除操作只会移除错误，不会改变索引状态。索引仍处于<b>错误</b>状态，不会恢复为<b>正常</b>状态。"
+  },
+  "filter": {
+    "indexesTitle": "选择要查看的索引",
+    "actionsTitle": "按操作选择要查看的索引",
+    "selected_indexes": "已选索引（{{selectedCount}}）",
+    "selected_actions": "已选操作（{{selectedCount}}）",
+    "allSelected_indexes": "已选择全部索引",
+    "allSelected_actions": "已选择全部操作",
+    "noItems_indexes": "没有存在索引错误的索引",
+    "noItems_actions": "没有存在索引错误的操作"
+  },
+  "panel": {
+    "status": {
+      "error": "错误",
+      "loading": "正在加载",
+      "errors": "错误",
+      "ok": "正常"
+    },
+    "expandDetails": "展开错误详细信息",
+    "collapseDetails": "折叠错误详细信息",
+    "deleteErrorsTitle": "点击删除所选索引的错误",
+    "deleteErrors": "删除错误",
+    "totalCount": "总数",
+    "errorsCount_other": "{{count}} 个错误",
+    "utc": "UTC：",
+    "relative": "相对时间：",
+    "mostRecent": "最近一次",
+    "loadError": "加载标识时出错"
+  },
+  "columns": {
+    "show": "显示",
+    "indexName": "索引名称",
+    "documentId": "文档 ID",
+    "date": "日期",
+    "action": "操作",
+    "error": "错误",
+    "showErrorDetails": "显示错误详细信息"
+  },
+  "sheet": {
+    "title": "索引错误详细信息",
+    "indexName": "索引名称",
+    "documentId": "文档 ID",
+    "date": "日期",
+    "action": "操作",
+    "close": "关闭"
+  },
+  "deleteModal": {
+    "title": "确定要删除 <nodeIcon/> <strong>{{nodeTag}}</strong> 上的错误吗？",
+    "title_shard": "确定要删除 <nodeIcon/> <strong>{{nodeTag}}</strong> <shardIcon/> <strong>#{{shardNumber}}</strong> 上的错误吗？",
+    "allIndexes": "将删除<strong>所有</strong>索引的错误。<br/>如需删除<b>指定索引</b>的错误，请在下拉列表中选择。",
+    "selectedIndexes_other": "将删除 <b>{{count}}</b> 个索引的错误：",
+    "info": "当前的索引错误将被清除，但处于<b>错误状态</b>的索引不会恢复为<b>正常</b>状态。",
+    "typeToConfirm": "输入 DELETE 确认",
+    "requireTypedConfirmation": "需要输入确认",
+    "loadSettingsFailed": "无法加载 Studio 全局设置",
+    "success": "已清除 {{location}} 的索引错误"
+  }
+}

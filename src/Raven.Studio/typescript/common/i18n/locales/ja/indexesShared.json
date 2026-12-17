@@ -1,0 +1,11 @@
+{
+  "deleteConfirm": {
+    "intro_other": "<strong>{{count}}</strong> 個のインデックスを削除します。",
+    "reduceResultsCollections": "(Reduce 結果コレクション: {{reduceOutputCollection}})",
+    "reduceResultsCollections_withReference": "(Reduce 結果コレクション: {{reduceOutputCollection}}、{{referenceCollection}})",
+    "skippingLocked": "ロックされているインデックスはスキップします:",
+    "reduceResultsWarning": "このインデックスによって「Reduce 結果コレクション」が作成されています。",
+    "reduceResultsNote": "<strong>注意</strong>:<br/>「削除」をクリックするとインデックスは削除されますが、Reduce 結果コレクションは削除されません。これらのコレクションのドキュメントは手動で削除する必要があります。",
+    "reduceResultsImportant": "<strong>重要</strong>:<br/>クラスターで実行している場合、これらのドキュメントの削除はノード間でレプリケーションされないため、<strong>各ノードで個別に</strong>削除する必要があります。"
+  }
+}

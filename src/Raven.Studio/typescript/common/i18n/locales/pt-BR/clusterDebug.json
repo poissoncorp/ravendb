@@ -1,0 +1,84 @@
+{
+  "title": "Depuração do cluster",
+  "about": {
+    "intro": "Esta tela mostra o estado e as entradas do log de comandos do Raft de cada nó do cluster.",
+    "summary": "<strong>Resumo</strong>:<br/>Exibe estatísticas do log de comandos do Raft de cada nó e o estado da conexão do nó com os demais nós do cluster.",
+    "logEntries": "<strong>Entradas de log</strong>:<br/>Lista todas as entradas de log de cada nó. Cada entrada representa um comando do Raft adicionado ao log, com o seu status. O tamanho 0 indica que o comando foi confirmado no nó."
+  },
+  "globalInfo": {
+    "term": "Termo",
+    "clusterVersion": "Versão do cluster"
+  },
+  "node": "Nó {{nodeTag}}",
+  "currentNode": "Atual",
+  "summary": {
+    "heading": "Resumo",
+    "rawJsonTitle": "Ver as informações e entradas brutas do log do Raft (JSON)",
+    "rolePhase": "Função / Fase",
+    "rolePhaseInfo": {
+      "role": "A função do nó:<br/>(<i>Leader, Follower, Candidate ou Passive</i>).",
+      "phase": "Os Followers também indicam a fase atual:<br/>(<i>Initial, Negotiation, Snapshot ou Steady</i>)."
+    },
+    "unableToConnect": "Não foi possível conectar",
+    "connectionIssue": "Houve um problema de conexão com <icon/> {{nodeTag}}",
+    "installingSnapshot": "{{role}} / Instalando snapshot",
+    "viewDetails": "Ver detalhes",
+    "snapshotDialogTitle": "Progresso da instalação do snapshot do cluster no nó: {{nodeTag}}",
+    "progress": "Progresso",
+    "progressInfo": "Porcentagem dos comandos do Raft confirmados no nó em relação ao total do log.",
+    "firstEntryIndex": "Índice da primeira entrada: <strong>{{index}}</strong>",
+    "lastCommitIndexDetail": "Índice do último commit: <strong>{{index}}</strong>",
+    "lastLogEntryIndex": "Índice da última entrada do log: <strong>{{index}}</strong>",
+    "queueSize": "Tamanho da fila",
+    "queueSizeInfo": "Número de comandos do Raft que ainda faltam ser confirmados no nó.",
+    "lastCommitIndex": "Índice do último commit",
+    "lastCommitIndexInfo": "O índice do último comando do Raft confirmado no nó.",
+    "warning": "Aviso:",
+    "noCommits": "Nenhum commit há mais de 2 minutos",
+    "lastCommittedDate": "Data do último commit",
+    "lastCommittedDateInfo": "O momento em que o último comando do Raft foi confirmado no nó.",
+    "notAvailable": "n/d",
+    "lastAppendDate": "Data da última adição",
+    "lastAppendDateInfo": "O momento em que o último comando foi adicionado ao log do Raft.",
+    "localVersion": "Versão local",
+    "localVersionInfo": {
+      "commandId": "Cada comando do Raft tem um número de ID associado (que não é o índice do log). Versões mais novas do RavenDB podem introduzir comandos com números de versão maiores, desconhecidos pelos nós que executam versões mais antigas.",
+      "highestVersion": "Este valor mostra o maior número de versão de comando do Raft conhecido pelo nó."
+    },
+    "connection": "Conexão",
+    "connectionInfo": "O estado da conexão do nó com os demais nós do cluster.",
+    "connectionDetailsTitle": "Clique para ver os detalhes da conexão",
+    "connectionDialogTitle": "Detalhes da conexão",
+    "criticalError": "Erro crítico do cluster",
+    "viewError": "Ver erro",
+    "goToNode": "Acesse o nó {{nodeTag}} para ver os detalhes do erro.",
+    "criticalErrorNotFound": "Não foi possível encontrar o alerta de erro crítico."
+  },
+  "snapshotInstallation": {
+    "time": "Hora",
+    "message": "Mensagem"
+  },
+  "entries": {
+    "heading": "Entradas de log",
+    "columns": {
+      "preview": "Visualização",
+      "previewTitle": "Mostrar a visualização do item",
+      "index": "Índice",
+      "commandType": "Tipo de comando",
+      "created": "Criada em",
+      "size": "Tamanho",
+      "term": "Termo",
+      "status": "Status",
+      "statusCommitted": "Confirmada",
+      "statusAppended": "Adicionada",
+      "deleteTitle": "Excluir entrada de log"
+    },
+    "previewDialogTitle": "Entrada do log do cluster",
+    "deleteConfirm": {
+      "title": "Excluir a entrada de log?",
+      "confirmText": "Entendo o risco, excluir",
+      "message": "Você vai excluir a entrada de log com o índice <code>{{index}}</code>.",
+      "warning": "Excluir uma entrada do log de comandos do Raft pode causar inconsistências nos dados e instabilidade no cluster. Se todos os nós estiverem conectados e não houver erros de rede, este comando do Raft será excluído de TODOS os nós do cluster. Prossiga com cuidado."
+    }
+  }
+}

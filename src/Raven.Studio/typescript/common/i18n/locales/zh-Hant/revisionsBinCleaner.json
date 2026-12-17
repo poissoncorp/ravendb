@@ -1,0 +1,16 @@
+{
+    "title": "修訂資源回收筒清理器",
+    "loadError": "無法載入修訂資源回收筒清理器",
+    "enableSwitch": "啟用修訂資源回收筒清理器",
+    "minimumAgeSwitch": "設定項目的最短保留時間",
+    "minimumAgeOffWarning": "關閉「設定項目的最短保留時間」後，修訂資源回收筒中的所有項目都將被刪除。",
+    "customFrequencySwitch": "設定自訂清理頻率",
+    "defaultPlaceholder": "預設（{{value}}）",
+    "secondsAddon": "秒",
+    "about": {
+        "automaticDeletion": "<strong>自動刪除</strong>：<br/>在此檢視中，可設定自動刪除儲存在<a>修訂資源回收筒</a>中的<strong><code>「刪除修訂」</code></strong>。可設定以下項目：",
+        "minimumAge": "<strong>最短保留時間</strong><br/>在修訂資源回收筒中存放時間超過此時長的修訂，將在清理器執行時被移除。",
+        "cleanerFrequency": "<strong>清理頻率</strong><br/>定義清理器移除修訂的執行頻率。",
+        "manualDeletion": "<strong>手動刪除</strong>：<br/>可在<a>修訂資源回收筒檢視</a>中手動刪除個別的「刪除修訂」。"
+    }
+}

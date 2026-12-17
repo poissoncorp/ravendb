@@ -1,0 +1,77 @@
+{
+    "heading_new": "Nouvelle tâche Azure Service Bus Sink",
+    "heading_edit": "Modifier la tâche Azure Service Bus Sink",
+    "licenseRestricted": "Votre licence actuelle ne prend pas en charge cette fonctionnalité.<br /><a href='{{upgradeUrl}}' target='_blank'>Passez à une offre supérieure</a> pour y accéder.",
+    "cancelTitle": "Revenir à la vue des tâches en cours",
+    "taskName": "Nom de la tâche",
+    "taskNamePlaceholder": "Saisissez un nom descriptif pour la tâche Azure Service Bus Sink (facultatif)",
+    "taskState": "État de la tâche",
+    "stateEnabled": "Activée",
+    "stateDisabled": "Désactivée",
+    "responsibleNodeTitle": "Activer pour définir un nœud responsable de la tâche",
+    "responsibleNodeNotSupportedSharded": "Non pris en charge dans les bases de données avec sharding",
+    "setResponsibleNode": "Définir un nœud responsable",
+    "connectionString": {
+        "label": "Chaîne de connexion",
+        "noneDefinedTitle": "Aucune chaîne de connexion n'a été définie",
+        "select": "Sélectionner une chaîne de connexion",
+        "createNew": "Créer une chaîne de connexion",
+        "noneDefinedYet": "Aucune chaîne de connexion n'a encore été définie"
+    },
+    "testConnection": {
+        "title": "Tester la connexion de la chaîne de connexion",
+        "button": "Tester la connexion",
+        "success": "Connexion à Azure Service Bus établie",
+        "failed": "Échec du test de connexion",
+        "details_hide": "masquer les détails",
+        "details_show": "afficher les détails"
+    },
+    "scripts": {
+        "heading": "Scripts",
+        "add": "Ajouter un script",
+        "empty": "Aucun script n'a été défini.",
+        "nameTitle": "Nom du script",
+        "queues": "Files d'attente :",
+        "queuesTitle": "Files d'attente sources",
+        "editTitle": "Modifier le script",
+        "deleteTitle": "Supprimer le script"
+    },
+    "editScript": {
+        "name": "Nom :",
+        "namePlaceholder": "Saisissez le nom du script",
+        "script": "Script :",
+        "syntax": "Syntaxe",
+        "queuePlaceholder": "Saisissez le nom de la file d'attente",
+        "addQueue": "Ajouter la file d'attente",
+        "queuesSelected": "Noms des files d'attente sources :",
+        "removeQueueTitle": "Retirer la file d'attente",
+        "saveTitle_add": "Ajouter ce script",
+        "saveTitle_update": "Mettre à jour ce script",
+        "add": "Ajouter",
+        "update": "Mettre à jour",
+        "openTestAreaTitle": "Cliquer pour ouvrir la zone de test",
+        "testScript": "Tester le script"
+    },
+    "test": {
+        "message": "Message :",
+        "jsonFormat": "(format JSON)",
+        "test": "Tester",
+        "closeTestArea": "Fermer la zone de test",
+        "hint": "Saisissez le <strong>message</strong> utilisé pour le test et cliquez sur le bouton <strong>Tester</strong>",
+        "put": "Écrits",
+        "loaded": "Chargés",
+        "deleted": "Supprimés",
+        "debugOutput": "Sortie de débogage"
+    },
+    "about": {
+        "task": "Définissez une tâche en cours <strong>Azure Service Bus Sink</strong> pour consommer et traiter les messages entrants des files d'attente Azure Service Bus.",
+        "scripts": "Ajoutez un ou plusieurs <strong>scripts</strong> qui chargent, écrivent (put) ou suppriment des documents dans RavenDB selon les messages entrants :",
+        "taskDefinitionItem": "Dans la définition de la tâche :<br/>définissez la chaîne de connexion (chaîne de connexion et nom de la file d'attente).",
+        "scriptDefinitionItem": "Dans la définition du script :<br/>définissez la file d'attente Azure Service Bus à laquelle le script s'abonnera.<br/>Le script peut être testé pour prévisualiser les documents obtenus.",
+        "jsonItem": "Les messages entrants doivent être au format JSON uniquement.",
+        "notIdle": "Une base de données dotée d'une tâche Azure Service Bus Sink ne passera pas à l'état inactif,<br/>ce qui garantit le traitement continu des messages entrants."
+    },
+    "featureAvailability": {
+        "azureServiceBusSink": "Azure Service Bus Sink"
+    }
+}

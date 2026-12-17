@@ -1,0 +1,22 @@
+{
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "delete": "Löschen",
+    "refresh": "Aktualisieren",
+    "loadFromFile": "Aus Datei laden",
+    "usefulLinks": "nützliche Links",
+    "defaultPlaceholder": "Standard ({{value}})",
+    "abort": "Abbrechen",
+    "back": "Zurück",
+    "next": "Weiter",
+    "edit": "Bearbeiten",
+    "close": "Schließen",
+    "copy": "Kopieren",
+    "test": "Testen",
+    "whenToUse": "Wann verwenden?",
+    "responsibleNode": {
+        "setLabel": "Verantwortlichen Knoten festlegen",
+        "nodeOption": "Knoten {{nodeTag}}",
+        "pinLabel": "Knoten anheften"
+    }
+}

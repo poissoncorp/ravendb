@@ -1,0 +1,14 @@
+{
+  "host": "主机",
+  "userName": "用户名",
+  "password": "密码",
+  "viewHiddenCharactersTitle": "显示隐藏的字符",
+  "hideCharactersTitle": "隐藏字符",
+  "certificate": "证书",
+  "certificateLoaded": "<certificate>",
+  "selectFile": "选择文件...",
+  "browse": "浏览",
+  "validation": {
+    "urlProtocol": "URL 必须以 ftp:// 或 ftps:// 开头"
+  }
+}

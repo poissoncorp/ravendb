@@ -1,0 +1,20 @@
+{
+  "title": "Destino",
+  "local": "Local",
+  "overrideViaScript": "Substituir a configuração por um script externo",
+  "backupDirectory": "Diretório do backup",
+  "folderPathPlaceholder_relative": "Caminho relativo do backup",
+  "folderPathPlaceholder_full": "Caminho completo do diretório do backup",
+  "location": {
+    "heading": "Os arquivos de backup serão criados em:",
+    "nodeTag": "Tag do nó:",
+    "path": "Caminho:",
+    "error": "Erro:",
+    "freeDiskSpace": "Espaço livre em disco:",
+    "total": "Total:",
+    "pathUnreachable": "(Caminho inacessível)"
+  },
+  "useCustomS3Host": "Usar um host S3 personalizado",
+  "testCredentials": "Testar credenciais",
+  "createdInPath": "Os arquivos de backup serão criados no caminho:"
+}

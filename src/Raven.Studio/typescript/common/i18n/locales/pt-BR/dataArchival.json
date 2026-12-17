@@ -1,0 +1,21 @@
+{
+  "title": "Arquivamento de dados",
+  "loadError": "Não foi possível carregar o arquivamento de dados",
+  "saveSuccess": "A configuração do arquivamento de dados foi salva.",
+  "enableSwitch": "Ativar o arquivamento de dados",
+  "customFrequencySwitch": "Definir frequência de arquivamento personalizada",
+  "frequencyPlaceholder": "Padrão ({{seconds}})",
+  "secondsAddon": "segundos",
+  "maxItemsSwitch": "Definir o número máximo de documentos a processar em uma única execução",
+  "itemsAddon": "itens",
+  "about": {
+    "intro": "Quando o <strong>arquivamento de dados</strong> está ativado:",
+    "scanItem": "O servidor examina o banco de dados na <strong>frequência</strong> especificada, procurando documentos que devem ser arquivados.",
+    "metadataItem": "Todo documento que tiver uma propriedade de metadados <code>@archive-at</code> cujo horário já tenha passado no momento da verificação será arquivado:",
+    "compressedItem": "O documento arquivado será comprimido",
+    "replacedItem": "A propriedade de metadados <code>@archive-at</code> será substituída por: <code>@archived: true</code>",
+    "indexingItem": "Em cada índice ou assinatura, você pode configurar se os documentos arquivados serão incluídos nos processos de indexação e de assinatura",
+    "exampleLabel": "Exemplo de um documento agendado para arquivamento:",
+    "docsLink": "Documentação - Arquivamento de dados - Visão geral"
+  }
+}

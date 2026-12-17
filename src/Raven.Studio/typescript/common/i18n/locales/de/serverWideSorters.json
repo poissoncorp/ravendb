@@ -1,0 +1,30 @@
+{
+    "title": "Serverweite Sorter",
+    "testInfo": "Um serverweite Sorter zu testen, öffnen Sie in einer Datenbank die Ansicht „Benutzerdefinierte Sorter“",
+    "addButton": "Serverweiten benutzerdefinierten Sorter hinzufügen",
+    "heading": "Serverweite benutzerdefinierte Sorter",
+    "loadError": "Die benutzerdefinierten Sorter konnten nicht geladen werden.",
+    "empty": "Es wurden keine serverweiten benutzerdefinierten Sorter definiert",
+    "item": {
+        "newNameFallback": "Name des neuen Sorters",
+        "saveButton": "Änderungen speichern",
+        "discardButton": "Verwerfen",
+        "nameLabel": "Name",
+        "namePlaceholder": "Name des Sorters eingeben",
+        "loadFromFile": "Aus Datei laden"
+    },
+    "about": {
+        "sorters": "Mit einem <strong>benutzerdefinierten Sorter</strong> legen Sie fest, wie Dokumente in den Abfrageergebnissen<br/>nach Ihren eigenen Anforderungen angeordnet werden.",
+        "inThisView": "<strong>In dieser Ansicht</strong> können Sie eigene Sorter hinzufügen:",
+        "allDatabasesItem": "Die hier hinzugefügten benutzerdefinierten Sorter können in Abfragen in ALLEN Datenbanken Ihres Clusters verwendet werden.",
+        "coraxItem": "Hinweis: Benutzerdefinierte Sorter werden bei Abfragen an Corax-Indizes nicht unterstützt.",
+        "provideCode": "Geben Sie <code>C#</code>-Code im Editor ein oder laden Sie ihn aus einer Datei hoch:",
+        "nameItem": "Der Name des Sorters muss mit dem Klassennamen des Sorters in Ihrem Code übereinstimmen.",
+        "inheritItem": "Erbt von <code>Lucene.Net.Search.FieldComparator</code>",
+        "compilableItem": "Der Code muss kompilierbar sein und alle erforderlichen <code>using</code>-Anweisungen enthalten.",
+        "docsLink": "Dokumentation - Benutzerdefinierte Sorter"
+    },
+    "featureAvailability": {
+        "serverWide": "Serverweite benutzerdefinierte Sorter"
+    }
+}

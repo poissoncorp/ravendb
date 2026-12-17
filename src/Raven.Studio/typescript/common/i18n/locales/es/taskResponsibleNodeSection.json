@@ -1,0 +1,8 @@
+{
+    "noNodesAvailable": "Ahora mismo no se puede seleccionar el nodo responsable porque no hay nodos disponibles.",
+    "responsibleNode": "Nodo responsable",
+    "selectNode": "Seleccionar nodo responsable",
+    "node": "Nodo {{nodeTag}}",
+    "pinNodeTitle": "Actívalo para fijar el nodo seleccionado",
+    "pinNode": "Fijar nodo"
+}

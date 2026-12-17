@@ -1,0 +1,54 @@
+{
+    "analyzers": {
+        "deleteSucceeded": "Analyseur personnalisé à l'échelle du serveur supprimé : {{name}}",
+        "deleteFailed": "Impossible de supprimer l'analyseur personnalisé à l'échelle du serveur : {{name}}",
+        "getFailed": "Impossible d'obtenir les analyseurs personnalisés à l'échelle du serveur",
+        "saveSucceeded": "Analyseur personnalisé à l'échelle du serveur enregistré : {{name}}",
+        "saveFailed": "Impossible d'enregistrer l'analyseur personnalisé à l'échelle du serveur"
+    },
+    "connectionStrings": {
+        "deleteSucceeded": "Chaîne de connexion à l'échelle du serveur supprimée : {{name}}",
+        "deleteFailed": "Impossible de supprimer la chaîne de connexion à l'échelle du serveur : {{name}}",
+        "getFailed": "Impossible d'obtenir les chaînes de connexion à l'échelle du serveur",
+        "saveFailed": "Impossible d'enregistrer la chaîne de connexion à l'échelle du serveur",
+        "saveSucceeded": "La chaîne de connexion à l'échelle du serveur a été enregistrée",
+        "testFailed": {
+            "ai": "Impossible de tester la connexion à l'IA",
+            "amazonSqs": "Impossible de tester la connexion au serveur Amazon SQS",
+            "azureQueueStorage": "Impossible de tester la connexion au serveur Azure Queue Storage",
+            "azureServiceBus": "Impossible de tester la connexion au serveur Azure Service Bus",
+            "elasticSearch": "Impossible de tester la connexion à Elasticsearch",
+            "kafka": "Impossible de tester la connexion au serveur Kafka",
+            "rabbitMq": "Impossible de tester la connexion au serveur RabbitMQ",
+            "snowflake": "Impossible de tester la connexion à Snowflake",
+            "sql": "Impossible de tester la connexion SQL"
+        }
+    },
+    "sorters": {
+        "deleteSucceeded": "Sorter personnalisé à l'échelle du serveur supprimé : {{name}}",
+        "deleteFailed": "Impossible de supprimer le sorter personnalisé à l'échelle du serveur : {{name}}",
+        "getFailed": "Impossible d'obtenir les sorters personnalisés à l'échelle du serveur",
+        "saveSucceeded": "Sorter personnalisé à l'échelle du serveur enregistré : {{name}}",
+        "saveFailed": "Impossible d'enregistrer le sorter personnalisé à l'échelle du serveur"
+    },
+    "tasks": {
+        "deleteFailed": "Impossible de supprimer la tâche {{type}} à l'échelle du serveur : {{name}}",
+        "getFailed": "Impossible d'obtenir la tâche à l'échelle du serveur : {{name}}",
+        "getAllFailed": "Impossible d'obtenir toutes les tâches à l'échelle du serveur",
+        "getBackupConfigFailed": "Impossible d'obtenir la configuration à l'échelle du serveur",
+        "getBackupLocationFailed": "Impossible de calculer le chemin complet de la sauvegarde",
+        "getInfoFailed": "Impossible d'obtenir les informations de la tâche {{type}} à l'échelle du serveur nommée : {{name}}.",
+        "backupSaved_created": "La tâche de sauvegarde à l'échelle du serveur a été créée",
+        "backupSaved_updated": "La tâche de sauvegarde à l'échelle du serveur a été mise à jour",
+        "saveBackupFailed": "Impossible d'enregistrer la tâche de sauvegarde à l'échelle du serveur : {{name}}",
+        "externalReplicationSaved_created": "La tâche de réplication externe à l'échelle du serveur a été créée",
+        "externalReplicationSaved_updated": "La tâche de réplication externe à l'échelle du serveur a été mise à jour",
+        "saveExternalReplicationFailed": "Impossible d'enregistrer la tâche de réplication externe à l'échelle du serveur : {{name}}",
+        "toggleFailed_disable": "Impossible de désactiver la tâche à l'échelle du serveur {{name}}. ",
+        "toggleFailed_enable": "Impossible d'activer la tâche à l'échelle du serveur {{name}}. "
+    },
+    "backupCredentials": {
+        "testFailed": "Impossible de tester la connexion",
+        "connectionFailed": "Échec de la connexion à {{type}}"
+    }
+}

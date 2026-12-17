@@ -1,0 +1,97 @@
+{
+  "heading_new": "Neue Embeddings-Generierung",
+  "heading_edit": "Embeddings-Generierung bearbeiten",
+  "about": {
+    "intro": "In dieser Ansicht konfigurieren Sie einen laufenden Task, der mit einem KI-Dienst Embeddings aus dem Inhalt Ihrer Dokumente erzeugt.<br/>Die erzeugten Embeddings werden in einer eigenen Collection gespeichert und können für die Vektorsuche verwendet werden.",
+    "configurationIncludes": "Die Konfiguration umfasst:",
+    "destination": "<strong>Ziel-KI-Dienst:</strong><br/>Wählen Sie einen <a>Connection-String</a>, um den KI-Dienst und das Modell festzulegen.",
+    "sourceData": "<strong>Quelldaten:</strong><br/>Wählen Sie die Quell-Collection. Extrahieren Sie Text direkt aus Dokumenteigenschaften oder transformieren Sie ihn mit einem Skript. Legen Sie die Chunking-Methode zum Aufteilen des Inhalts fest.",
+    "quantization": "<strong>Quantisierungsmethode:</strong><br/>Wählen Sie das Format, in dem die erzeugten Embeddings gespeichert werden.",
+    "expiration": "<strong>Ablauf der Embeddings:</strong><br/>Legen Sie fest, wie lange die erzeugten Embeddings in der Datenbank aufbewahrt werden.",
+    "queryTime": "<strong>Einstellungen zur Abfragezeit:</strong><br/>Embeddings werden auch für die Suchbegriffe von Vektorsuchabfragen erzeugt. Konfigurieren Sie Chunking und Cache-Ablauf für diese Embeddings.",
+    "ongoingProcessing": "<strong>Laufende Verarbeitung:</strong><br/>Sobald ein Dokument der ausgewählten Collection geändert wird, extrahiert der Task den aktualisierten Text und erzeugt dessen Embeddings neu.",
+    "overviewDocsLink": "Dokumentation - Übersicht zur Generierung von Embeddings",
+    "taskDocsLink": "Dokumentation - Der Task zur Embeddings-Generierung",
+    "chunkingDocsLink": "Dokumentation - Chunking-Methoden und Tokens",
+    "quantizationDocsLink": "Dokumentation - Quantisierungsoptionen"
+  },
+  "featureAvailability": {
+    "embeddedModel": "Eingebettetes Modell",
+    "externalModels": "Externe Modelle"
+  },
+  "task": {
+    "nameLabel": "Task-Name",
+    "namePlaceholder": "Aussagekräftigen Namen für den KI-Task eingeben",
+    "identifierLabel": "Bezeichner",
+    "identifierInfo": "Ein eindeutiger Bezeichner, der in Dokumentpfaden verwendet wird.<br/>Ohne Angabe wird er automatisch aus dem Task-Namen erzeugt.",
+    "identifierPlaceholder": "Bezeichner eingeben (optional)",
+    "regenerateIdentifierTitle": "Bezeichner aus dem Task-Namen erzeugen",
+    "regenerateIdentifier": "Neu erzeugen",
+    "stateLabel": "Task-Status",
+    "stateEnabled": "Aktiviert",
+    "stateDisabled": "Deaktiviert",
+    "encryptedDatabase": "Hinweis: Die Datenbank <strong>{{databaseName}}</strong> ist verschlüsselt",
+    "allowNonEncryptedChannel": "Task über einen unverschlüsselten Kommunikationskanal zulassen",
+    "responsibleNodeShardedTitle": "In Datenbanken mit Sharding nicht unterstützt",
+    "responsibleNodeTitle": "Aktivieren, um einen verantwortlichen Knoten für den Task festzulegen",
+    "responsibleNodeToggle": "Verantwortlichen Knoten festlegen",
+    "connectionStringLabel": "Connection-String",
+    "selectConnectionString": "Connection-String auswählen",
+    "createConnectionString": "Neuen KI-Connection-String erstellen"
+  },
+  "testConnection": {
+    "title": "Verbindung zum KI-Dienst testen",
+    "button": "Verbindung testen",
+    "connectionStringNotFound": "Connection-String nicht gefunden",
+    "connectionStringNotFoundTitle": "Warnung",
+    "success": "Verbindung zum Server hergestellt",
+    "failed": "Der Verbindungstest ist fehlgeschlagen: {{error}}",
+    "hideDetails": "Details ausblenden",
+    "showDetails": "Details anzeigen"
+  },
+  "documentExpiration": {
+    "enable": "Dokumentablauf aktivieren",
+    "info": "Die von diesem Task erzeugten Embeddings werden zwischengespeichert.<br/>Damit sie nach der festgelegten Dauer ablaufen und gelöscht werden, aktivieren Sie den Dokumentablauf."
+  },
+  "source": {
+    "collectionLabel": "Collection",
+    "collectionPlaceholder": "Collection auswählen (oder eingeben)",
+    "embeddingsSourceLabel": "Quelle der Embeddings",
+    "selectEmbeddingsSource": "Quelle der Embeddings auswählen",
+    "script": "Skript",
+    "paths": "Pfade",
+    "pathConfigurations": "Pfadkonfigurationen",
+    "sourceTextPath": "Pfad des Quelltexts",
+    "sourceTextPathPlaceholder": "Pfad des Quelltexts eingeben",
+    "addPathConfiguration": "Pfadkonfiguration hinzufügen",
+    "pathColumn": "Pfad",
+    "removePathTitle": "Pfad entfernen",
+    "scriptLabel": "Skript",
+    "syntax": "Syntax"
+  },
+  "chunking": {
+    "chunkingMethod": "Chunking-Methode",
+    "chunkingMethodInfo": "Die ausgewählte Chunking-Methode wird als Standard verwendet, wenn im Skript keine bestimmte Methode angegeben ist.",
+    "maxTokensPerChunk": "Max. Tokens pro Chunk",
+    "overlapTokens": "Überlappungs-Tokens",
+    "defaultPlaceholder": "Standard: {{value}}",
+    "defaultValueInfo": "Dieser Wert wird als Standard verwendet, wenn im Skript kein bestimmter Wert festgelegt ist.",
+    "overlapTokensApplicability": "Nur anwendbar, wenn die Chunking-Methode<br/><em>„Nur Text: Nach Absätzen aufteilen“</em> oder <em>„Markdown: Nach Absätzen aufteilen“</em> lautet."
+  },
+  "quantization": {
+    "label": "Quantisierung",
+    "info": "Wählen Sie das Format, in dem die vom KI-Modell erzeugten Embedding-Vektoren gespeichert werden:",
+    "single": "<code>Single</code> - Keine Quantisierung.<br/>Ein 32-Bit-Gleitkommawert pro Dimension.<br/>Liefert die genaueste Vektordarstellung.",
+    "int8": "<code>Int8</code> - Ein 8-Bit-Ganzzahlwert pro Dimension.<br/>Verringert den Speicherbedarf auf etwa ein Viertel.<br/>Bietet gute Leistung bei mäßigem Genauigkeitsverlust.",
+    "binary": "<code>Binary</code> - 1 Bit pro Dimension.<br/>Minimiert den Speicherbedarf und ermöglicht eine sehr schnelle Suche, jedoch mit sehr hohem Genauigkeitsverlust. Geeignet, wenn eine grobe Ähnlichkeit genügt."
+  },
+  "cacheExpiration": {
+    "label": "Ablauf des Embeddings-Cache",
+    "info": "Legen Sie fest, wie lange die erzeugten Embeddings in der Datenbank aufbewahrt werden."
+  },
+  "regenerateEmbeddings": "Embeddings für alle Dokumente neu erzeugen",
+  "querying": {
+    "title": "Abfragen",
+    "info": "Bei einer Vektorsuche werden auch aus dem angegebenen <strong>Suchbegriff</strong> Embeddings erzeugt, die mit den gespeicherten Vektoren verglichen werden.<br/>Die folgenden Optionen gelten für den Suchbegriff der Abfrage."
+  }
+}

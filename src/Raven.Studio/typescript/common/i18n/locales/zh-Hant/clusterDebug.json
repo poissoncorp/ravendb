@@ -1,0 +1,84 @@
+{
+  "title": "叢集偵錯",
+  "about": {
+    "intro": "此檢視顯示叢集中每個節點的 Raft 命令日誌狀態和項目。",
+    "summary": "<strong>摘要</strong>：<br/>顯示每個節點的 Raft 命令日誌相關統計資訊，以及該節點與叢集中其他節點的連線狀態。",
+    "logEntries": "<strong>日誌項目</strong>：<br/>列出每個節點的所有日誌項目。每個項目代表附加到日誌中的一條 Raft 命令及其狀態。大小為 0 表示該命令已在節點上提交。"
+  },
+  "globalInfo": {
+    "term": "任期",
+    "clusterVersion": "叢集版本"
+  },
+  "node": "節點 {{nodeTag}}",
+  "currentNode": "目前",
+  "summary": {
+    "heading": "摘要",
+    "rawJsonTitle": "檢視原始 Raft 日誌資訊和項目（JSON）",
+    "rolePhase": "角色 / 階段",
+    "rolePhaseInfo": {
+      "role": "節點的角色：<br/>（<i>Leader、Follower、Candidate 或 Passive</i>）。",
+      "phase": "Follower 還會顯示其目前階段：<br/>（<i>Initial、Negotiation、Snapshot 或 Steady</i>）。"
+    },
+    "unableToConnect": "無法連線",
+    "connectionIssue": "與 <icon/> {{nodeTag}} 的連線出現問題",
+    "installingSnapshot": "{{role}} / 正在安裝快照",
+    "viewDetails": "檢視詳細資訊",
+    "snapshotDialogTitle": "節點 {{nodeTag}} 的叢集快照安裝進度",
+    "progress": "進度",
+    "progressInfo": "節點上已提交的 Raft 命令佔日誌中命令總數的百分比。",
+    "firstEntryIndex": "首個項目索引：<strong>{{index}}</strong>",
+    "lastCommitIndexDetail": "最後提交索引：<strong>{{index}}</strong>",
+    "lastLogEntryIndex": "最後日誌項目索引：<strong>{{index}}</strong>",
+    "queueSize": "佇列大小",
+    "queueSizeInfo": "節點上尚待提交的 Raft 命令數量。",
+    "lastCommitIndex": "最後提交索引",
+    "lastCommitIndexInfo": "節點上最後一條已提交的 Raft 命令的索引。",
+    "warning": "警告：",
+    "noCommits": "超過 2 分鐘沒有提交",
+    "lastCommittedDate": "最後提交時間",
+    "lastCommittedDateInfo": "節點上最後一條 Raft 命令的提交時間。",
+    "notAvailable": "不適用",
+    "lastAppendDate": "最後附加時間",
+    "lastAppendDateInfo": "最後一條命令附加到 Raft 日誌的時間。",
+    "localVersion": "本機版本",
+    "localVersionInfo": {
+      "commandId": "每條 Raft 命令都有一個 ID 編號（不是日誌索引）。較新的 RavenDB 版本可能引入版本號更高的命令，執行舊版本的節點無法識別這些命令。",
+      "highestVersion": "此值表示該節點已知的最高 Raft 命令版本號。"
+    },
+    "connection": "連線",
+    "connectionInfo": "節點與叢集中其他節點的連線狀態。",
+    "connectionDetailsTitle": "按一下檢視連線詳細資訊",
+    "connectionDialogTitle": "連線詳細資訊",
+    "criticalError": "叢集嚴重錯誤",
+    "viewError": "檢視錯誤",
+    "goToNode": "請前往節點 {{nodeTag}} 檢視錯誤詳細資訊",
+    "criticalErrorNotFound": "未找到嚴重錯誤警示"
+  },
+  "snapshotInstallation": {
+    "time": "時間",
+    "message": "訊息"
+  },
+  "entries": {
+    "heading": "日誌項目",
+    "columns": {
+      "preview": "預覽",
+      "previewTitle": "顯示項目預覽",
+      "index": "索引",
+      "commandType": "命令類型",
+      "created": "建立時間",
+      "size": "大小",
+      "term": "任期",
+      "status": "狀態",
+      "statusCommitted": "已提交",
+      "statusAppended": "已附加",
+      "deleteTitle": "刪除日誌項目"
+    },
+    "previewDialogTitle": "叢集日誌項目",
+    "deleteConfirm": {
+      "title": "刪除日誌項目？",
+      "confirmText": "我了解風險，刪除",
+      "message": "即將刪除索引為 <code>{{index}}</code> 的日誌項目。",
+      "warning": "從 Raft 命令日誌中刪除日誌項目可能導致資料不一致和叢集不穩定。如果所有節點都已連線且沒有網路錯誤，這條 Raft 命令將從叢集的所有節點中刪除。請謹慎操作。"
+    }
+  }
+}

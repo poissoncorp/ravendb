@@ -1,0 +1,243 @@
+{
+  "taskTypes": {
+    "externalReplication": "Externe Replikation",
+    "replicationHub": "Replication Hub",
+    "replicationSink": "Replication Sink",
+    "azureQueueStorageEtl": "Azure Queue Storage ETL",
+    "amazonSqsEtl": "Amazon SQS ETL"
+  },
+  "connectionStatus": {
+    "active": "Aktiv",
+    "reconnect": "Neu verbinden",
+    "notActive": "Nicht aktiv",
+    "notOnNode": "Nicht auf dem Knoten",
+    "none": "Keine"
+  },
+  "state": {
+    "enabled": "Aktiviert",
+    "disabled": "Deaktiviert",
+    "partial": "Teilweise"
+  },
+  "delayDescription": "Dokumente werden mit einer Verzögerung von <strong>{{delayTimeHumane}}</strong> repliziert",
+  "applyToAllCollections": "Auf alle Collections anwenden",
+  "validation": {
+    "includeOptionRequired": "Hinweis: Mindestens eine Option unter „Einbeziehen“ muss aktiviert sein.",
+    "transformationScriptNotDefined": "Das Transformationsskript ist nicht definiert",
+    "collectionRequired": "Mindestens eine Collection ist erforderlich",
+    "valueGreaterThanZero": "Geben Sie einen Wert größer als 0 ein",
+    "replicationModeRequired": "Wählen Sie mindestens einen Replikationsmodus aus"
+  },
+  "exportDatabase": {
+    "itemsToWarnAbout": {
+      "counters": "Zähler",
+      "timeSeries": "Zeitreihen",
+      "revisions": "Revisionen"
+    }
+  },
+  "migrateRavenDb": {
+    "versionNotAvailable": "k. A.",
+    "versionUnknown": "Unbekannt",
+    "serverVersion": "{{majorVersion}} (Build: {{buildVersion}})",
+    "resourceType_fileSystem": "Dateisystem",
+    "resourceType_database": "Datenbank",
+    "unauthorized": "Kein Zugriff auf den Server. Geben Sie Ihre Zugangsdaten ein.",
+    "fieldRequired": "Dieses Feld ist erforderlich.",
+    "configurationOptionRequired": "Hinweis: Mindestens eine Option unter „Konfiguration“ muss aktiviert sein."
+  },
+  "elasticSearchEtl": {
+    "indexNotDefined": "Der Elasticsearch-Index ist nicht definiert"
+  },
+  "snowflakeEtl": {
+    "tableNotDefined": "Die Snowflake-Tabelle ist nicht definiert"
+  },
+  "sqlEtl": {
+    "tableNotDefined": "Die SQL-Tabelle ist nicht definiert"
+  },
+  "queueEtl": {
+    "duplicateQueueNames": "Doppelte Queue-Namen"
+  },
+  "queueSink": {
+    "scriptNotDefined": "Das Skript ist nicht definiert",
+    "queueRequired": "Mindestens eine Queue ist erforderlich"
+  },
+  "embeddingsGeneration": {
+    "chunkingMethods": {
+      "plainTextSplit": "Nur Text: Aufteilen",
+      "plainTextSplitLines": "Nur Text: Nach Zeilen aufteilen",
+      "plainTextSplitParagraphs": "Nur Text: Nach Absätzen aufteilen",
+      "markdownSplitLines": "Markdown: Nach Zeilen aufteilen",
+      "markdownSplitParagraphs": "Markdown: Nach Absätzen aufteilen",
+      "htmlStrip": "HTML: Tags entfernen"
+    },
+    "quantizationTypes": {
+      "single": "Single (ohne Quantisierung)",
+      "int8": "Int8",
+      "binary": "Binary"
+    },
+    "selectQuantizationType": "Quantisierungstyp auswählen",
+    "selectChunkingMethod": "Chunking-Methode auswählen",
+    "embeddingsSource": {
+      "script": "Skript",
+      "paths": "Pfade"
+    },
+    "identifierFormat": "Erlaubt sind nur Kleinbuchstaben (a-z), Ziffern (0-9) und Bindestriche (-).",
+    "pathRequired": "Mindestens ein Pfad ist erforderlich",
+    "overlapTokensTooLarge": "Die Anzahl der Überlappungs-Tokens darf die maximale Token-Anzahl pro Chunk nicht überschreiten",
+    "pathExists": "Der Pfad ist bereits vorhanden"
+  },
+  "subscription": {
+    "changeVectorRequired": "Geben Sie einen Change Vector ein"
+  },
+  "replicationAccess": {
+    "filteringPathRequired": "Fügen Sie mindestens einen Filterpfad hinzu",
+    "filteringPathOrHubToSinkRequired": "Fügen Sie mindestens einen Filterpfad hinzu oder verwenden Sie die Pfade von Hub zu Sink",
+    "singleDocumentPatternWarning": "Pfadmuster, die nicht auf * (Sternchen) enden, treffen nur auf ein einzelnes Dokument zu",
+    "hubToSinkPaths_one": "Hub zu Sink ({{count}} Pfad)",
+    "hubToSinkPaths_other": "Hub zu Sink ({{count}} Pfade)",
+    "sinkToHubPaths_one": "Sink zu Hub ({{count}} Pfad)",
+    "sinkToHubPaths_other": "Sink zu Hub ({{count}} Pfade)",
+    "bothDirectionsPaths": "{{hubToSink}}, {{sinkToHub}}",
+    "exportBeforeSaving": "Exportieren Sie die Zugriffskonfiguration oder laden Sie das Zertifikat herunter, bevor Sie speichern.",
+    "certificateSource_server": "Serverzertifikat verwenden",
+    "certificateSource_own": "Eigenes Zertifikat angeben",
+    "certificateNotExtracted": "Aus dieser Datei konnte kein Zertifikat extrahiert werden",
+    "privateKeyRequired": "Ein Zertifikat mit privatem Schlüssel ist erforderlich",
+    "extractCertificateFailed": "Aus der Datei konnte kein Zertifikat extrahiert werden. Prüfen Sie, ob die Datei eine .pfx-Datei mit genau einem privaten Schlüssel ist, und kontrollieren Sie das angegebene Passwort.",
+    "prefixPathWildcard": "Steht „*“ am Ende, muss das vorherige Zeichen „/“ oder „-“ sein",
+    "certificateExpired": "Abgelaufen am {{date}}"
+  },
+  "serverWide": {
+    "noDatabasesAdded": "Keine Datenbanken hinzugefügt"
+  },
+  "smugglerDatabaseRecord": {
+    "connectionStringsNotSelected": {
+      "ravenDb": "RavenDB-Connection-Strings wurden nicht ausgewählt.",
+      "sql": "SQL-Connection-Strings wurden nicht ausgewählt.",
+      "snowflake": "Snowflake-Connection-Strings wurden nicht ausgewählt.",
+      "olap": "OLAP-Connection-Strings wurden nicht ausgewählt.",
+      "elasticsearch": "Elasticsearch-Connection-Strings wurden nicht ausgewählt.",
+      "queue": "Queue-Connection-Strings wurden nicht ausgewählt.",
+      "ai": "KI-Connection-Strings wurden nicht ausgewählt."
+    }
+  },
+  "sqlMigration": {
+    "attachment": "Anhang",
+    "mySqlDataProvider": "VERALTET: MySQL Server (MySql.Data.MySqlClient)"
+  },
+  "backup": {
+    "title_manual": "Backup erstellen",
+    "title_new": "Neues periodisches Backup",
+    "title_edit": "Periodisches Backup bearbeiten",
+    "uploadModes": {
+      "default": "Standard",
+      "directUpload": "Direkter Upload"
+    },
+    "noDestination": "Es ist kein Ziel definiert",
+    "fullOrIncrementalRequired": "Wählen Sie ein vollständiges oder ein inkrementelles Backup aus",
+    "compressionLevels": {
+      "optimal": "Optimal",
+      "fastest": "Am schnellsten",
+      "noCompression": "Keine Komprimierung",
+      "smallestSize": "Kleinste Größe"
+    },
+    "compressionAlgorithms": {
+      "default": "Standard"
+    },
+    "retention": {
+      "noBackupsRemoved": "Es werden keine Backups entfernt.",
+      "backupsRemoved": "Backups, die älter als <strong>{{retentionTimeHumane}}</strong> sind, werden beim nächsten geplanten Backup-Task entfernt",
+      "minimumPeriod": "Die Aufbewahrungsdauer muss größer als 1 Tag sein"
+    },
+    "encryption": {
+      "modes": {
+        "useDatabaseKey": "Mit dem Datenbank-Verschlüsselungsschlüssel verschlüsseln",
+        "useProvidedKey": "Eigenen Verschlüsselungsschlüssel angeben"
+      },
+      "keySourceTitle": {
+        "select": "Modus für den Verschlüsselungsschlüssel auswählen",
+        "snapshotUsesDatabaseKey": "Beim Typ Snapshot wird der Datenbank-Verschlüsselungsschlüssel verwendet",
+        "databaseNotEncrypted": "Die Datenbank ist nicht verschlüsselt. Geben Sie für den Backup-Task einen eigenen Verschlüsselungsschlüssel an."
+      },
+      "confirmUnencryptedBackup": "Bestätigen Sie, dass Sie ein unverschlüsseltes Backup der verschlüsselten Datenbank erstellen möchten",
+      "backupTypeNotSelected": "Es wurde kein Backup-Typ ausgewählt. Wählen Sie einen Backup-Typ aus, um fortzufahren.",
+      "snapshotUnencryptedNotAllowed": "Es wurde der Backup-Typ „Snapshot“ ausgewählt. Ein unverschlüsseltes Backup kann für verschlüsselte Datenbanken nur mit dem Backup-Typ „Backup“ definiert werden.",
+      "snapshotEncryptedNotSupported": "Es wurde der Backup-Typ „Snapshot“ ausgewählt. Ein verschlüsseltes Backup für unverschlüsselte Datenbanken wird nur mit dem Backup-Typ „Backup“ unterstützt."
+    },
+    "awsRegions": {
+      "afSouth1": "Africa (Cape Town)",
+      "apEast1": "Asia Pacific (Hong Kong)",
+      "apSouth2": "Asia Pacific (Hyderabad)",
+      "apSoutheast3": "Asia Pacific (Jakarta)",
+      "apSoutheast4": "Asia Pacific (Melbourne)",
+      "apSouth1": "Asia Pacific (Mumbai)",
+      "apNortheast3": "Asia Pacific (Osaka)",
+      "apNortheast2": "Asia Pacific (Seoul)",
+      "apSoutheast1": "Asia Pacific (Singapore)",
+      "apSoutheast2": "Asia Pacific (Sydney)",
+      "apNortheast1": "Asia Pacific (Tokyo)",
+      "caCentral1": "Canada (Central)",
+      "cnNorth1": "China (Beijing)",
+      "cnNorthwest1": "China (Ningxia)",
+      "euCentral1": "Europe (Frankfurt)",
+      "euWest1": "Europe (Ireland)",
+      "euWest2": "Europe (London)",
+      "euSouth1": "Europe (Milan)",
+      "euWest3": "Europe (Paris)",
+      "euNorth1": "Europe (Stockholm)",
+      "euSouth2": "Europe (Spain)",
+      "euCentral2": "Europe (Zurich)",
+      "ilCentral1": "Israel (Tel Aviv)",
+      "meSouth1": "Middle East (Bahrain)",
+      "meCentral1": "Middle East (UAE)",
+      "saEast1": "South America (São Paulo)",
+      "usEast1": "US East (N. Virginia)",
+      "usEast2": "US East (Ohio)",
+      "usWest1": "US West (N. California)",
+      "usWest2": "US West (Oregon)",
+      "usGovEast1": "AWS GovCloud (US-East)",
+      "usGovWest1": "AWS GovCloud (US-West)"
+    },
+    "invalidRegion": "Ungültige Region",
+    "regionFormat": "Die AWS-Region muss einen Bindestrich („-“) enthalten und darf nicht damit beginnen oder enden",
+    "info": {
+      "differences": "Unterschiede zwischen Backup und Snapshot:",
+      "data": "Daten",
+      "dataBackup": "Ein <strong>Backup</strong> enthält Dokumente, Identities und Indexdefinitionen.<br />Indexdaten sind nicht enthalten: Die Indizes werden beim Wiederherstellen der Datenbank aus den gesicherten Definitionen neu aufgebaut.",
+      "dataSnapshot": "Ein <strong>Snapshot</strong> enthält die Rohdaten einschließlich der Indizes (Definitionen und Daten oder nur Definitionen).",
+      "indexDataDifferences": "Unterschiede, wenn der Snapshot sowohl Indexdefinitionen als auch Indexdaten sichert:",
+      "speed": "Geschwindigkeit",
+      "speedDetails": "Ein <strong>Backup</strong> ist in der Regel deutlich schneller als ein <strong>Snapshot</strong>",
+      "size": "Größe",
+      "sizeDetails": "Ein <strong>Backup</strong> ist in der Regel deutlich kleiner als ein <strong>Snapshot</strong>",
+      "restore": "Wiederherstellung",
+      "restoreDetails": "Die Wiederherstellung eines <strong>Snapshots</strong> ist in der Regel schneller als die eines <strong>Backups</strong>",
+      "notes": "Hinweise:",
+      "incrementalSnapshot": "Ein inkrementeller Snapshot entspricht eines inkrementellen Backups",
+      "incrementalSnapshotSharded": "Ein inkrementeller Snapshot wird in Datenbanken mit Sharding nicht unterstützt"
+    },
+    "ageInfo": {
+      "minimumTime": "Legen Sie fest, wie lange Backups (und Snapshots) mindestens im System aufbewahrt werden.",
+      "fullBackupDeleted": "Ein <strong>vollständiges Backup</strong>, das älter als die angegebene Aufbewahrungsdauer ist, wird vom RavenDB-Server gelöscht.",
+      "incrementalBackups": "Sind <strong>inkrementelle Backups</strong> vorhanden, werden das vollständige Backup und seine inkrementellen Backups nur entfernt, wenn das <em>letzte inkrementelle Backup</em> älter als die festgelegte Aufbewahrungsdauer ist.",
+      "deletionSchedule": "Das Löschen erfolgt, wenn der Backup-Task nach seinem Zeitplan ausgelöst wird."
+    },
+    "ftpHostInfo": {
+      "protocol": "Um das Serverprotokoll anzugeben, stellen Sie dem Host die Protokollkennung voran (ftp und ftps werden unterstützt).",
+      "defaultProtocol": "Ohne Angabe eines Protokolls wird das Standardprotokoll (ftp://) verwendet.",
+      "completeUrl": "Sie können auch eine vollständige URL eingeben",
+      "example": "z. B. <strong>{{url}}</strong>"
+    },
+    "serverWideSnapshotEncryption": {
+      "intro": "Bei Auswahl des Backup-Typs <strong>„Snapshot“</strong> hängt die Verschlüsselung von der Datenbank ab, auf der der Task ausgeführt wird.",
+      "encrypted": "Ist die gesicherte Datenbank <strong>verschlüsselt</strong>, wird auch der Snapshot verschlüsselt (mit dem Datenbankschlüssel).",
+      "notEncrypted": "Ist die gesicherte Datenbank <strong>nicht verschlüsselt</strong>, wird auch der Snapshot nicht verschlüsselt."
+    },
+    "targetOperation": "Backup",
+    "storageCreatedManually": "{{storageName}} muss manuell erstellt werden, damit diese Aktion ({{targetOperation}}) funktioniert.",
+    "testCredentials": "Mit der Schaltfläche „Zugangsdaten testen“ können Sie prüfen, ob es vorhanden ist.",
+    "bucketNamingGuidelines": "Richtlinien für Bucket-Namen"
+  },
+  "externalScriptNotAllowedForNonClusterAdmins": "Die Konfiguration über ein externes Skript ist für Benutzer ohne Cluster-Administratorrechte nicht zulässig.",
+  "etlTaskNameLocked": "Der Name des ETL-Tasks kann nach dem Erstellen nicht mehr geändert werden. Löschen Sie den Task und erstellen Sie ihn neu, um einen anderen Namen zu verwenden.",
+  "taskNameLocked": "Der Task-Name kann nach dem Erstellen nicht mehr geändert werden. Löschen Sie den Task und erstellen Sie ihn neu, um einen anderen Namen zu verwenden."
+}

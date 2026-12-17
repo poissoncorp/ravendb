@@ -1,0 +1,8 @@
+{
+    "deleteConfirm": "Sie sind dabei, den folgenden benutzerdefinierten Sorter zu <span>löschen</span>:",
+    "deleteConfirm_serverWide": "Sie sind dabei, den folgenden serverweiten benutzerdefinierten Sorter zu <span>löschen</span>:",
+    "validation": {
+        "nameTaken": "Ein Sorter mit diesem Namen existiert bereits",
+        "classNameMismatch": "Der Klassenname muss mit dem oben angegebenen Namen des Sorters übereinstimmen"
+    }
+}

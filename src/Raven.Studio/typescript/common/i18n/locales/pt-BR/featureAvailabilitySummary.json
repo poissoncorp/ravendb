@@ -1,0 +1,18 @@
+{
+  "heading": "Licenciamento",
+  "description_plans": "Veja quais planos incluem este recurso e outros recursos interessantes",
+  "description_quill": "Veja quais recursos esta licença inclui",
+  "modalTitle_plans": "Comparação de licenças",
+  "modalTitle_quill": "Recursos da licença",
+  "developerLicenseInfo": "Se você está desenvolvendo, pode testar este e muitos outros recursos com uma <a>licença Developer <icon/></a> gratuita",
+  "noLicense": "Nenhuma licença detectada.<br/>Você está usando o RavenDB com a <strong>licença AGPL v3</strong>.<br/>Valem as restrições de recursos da licença Community.",
+  "developerInfo": "A licença Developer ativa os <strong>recursos da licença Enterprise</strong>, mas <strong>não pode ser usada comercialmente</strong>.",
+  "seeDetails": "Ver detalhes",
+  "cloudOnDemand": "Você pode ativar este recurso no RavenDB Cloud Portal ou entrando em contato com o suporte.",
+  "defaultValue": "O valor padrão para a sua licença é {{value}}.",
+  "current": "Atual",
+  "getLicense": "Obter licença",
+  "close": "Fechar",
+  "cloudPricing": "Preços do Cloud",
+  "seeFullComparison": "Ver a comparação completa"
+}

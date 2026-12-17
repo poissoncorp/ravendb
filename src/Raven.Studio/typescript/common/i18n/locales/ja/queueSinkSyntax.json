@@ -1,0 +1,33 @@
+{
+    "close": "閉じる",
+    "samples": {
+        "title": "スクリプトのサンプル",
+        "assignCollection": "コレクションを割り当ててドキュメントを追加",
+        "mapAndPut": "ドキュメントをマップして追加",
+        "copyTitle": "コードサンプルをコピー",
+        "copied": "サンプルをクリップボードにコピーしました"
+    },
+    "methods": {
+        "title": "メソッドのシグネチャ",
+        "intro": "スクリプトでは次の関数を使用できます:",
+        "fullList": "すべての関数の一覧は、RavenDB のオンラインドキュメントを参照してください。"
+    },
+    "functions": {
+        "documents": "ドキュメント:",
+        "load": "ID を指定してドキュメントを読み込む",
+        "put": "指定した名前とデータでドキュメントを追加する",
+        "del": "ID を指定してドキュメントを削除する",
+        "counters": "カウンター:",
+        "counter": "ドキュメントまたはドキュメント ID を指定してカウンターの値を取得する",
+        "incrementCounter": "ドキュメントまたはドキュメント ID を指定してカウンターを加算する",
+        "deleteCounter": "ドキュメントまたはドキュメント ID を指定してカウンターを削除する",
+        "timeSeries": "時系列:",
+        "timeSeriesGet": "時系列のエントリを取得する",
+        "timeSeriesAppend": "時系列に新しいエントリを追加する",
+        "timeSeriesDelete": "時系列のエントリを削除する",
+        "general": "全般:",
+        "output": "テスト時にデバッグ情報を出力する",
+        "docsTitle": "スクリプト関数のドキュメントを開きます",
+        "syntaxTutorial": "構文のチュートリアル"
+    }
+}

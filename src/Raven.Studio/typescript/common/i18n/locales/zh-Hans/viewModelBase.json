@@ -1,0 +1,10 @@
+{
+    "accessForbidden": "禁止访问，正在重定向到数据库视图。",
+    "unsavedChanges": {
+        "title": "未保存的更改",
+        "message": "有未保存的更改，要如何处理？",
+        "discard": "放弃更改",
+        "stay": "留在此页面"
+    },
+    "unsavedData": "有未保存的数据。"
+}

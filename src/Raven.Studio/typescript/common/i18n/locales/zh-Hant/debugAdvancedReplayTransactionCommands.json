@@ -1,0 +1,10 @@
+{
+  "title": "重播交易命令",
+  "databaseName": "資料庫名稱",
+  "selectDatabase": "選取資料庫",
+  "inputFile": "輸入檔案",
+  "selectFile": "選取檔案...",
+  "browse": "瀏覽",
+  "startReplay": "開始重播",
+  "nextTaskIdFailed": "無法取得下一個工作 ID。"
+}

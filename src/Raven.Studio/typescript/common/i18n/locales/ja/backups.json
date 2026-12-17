@@ -1,0 +1,39 @@
+{
+  "restoreDatabase": {
+    "title": "バックアップから新しいデータベースを作成する画面へ移動",
+    "button": "バックアップからデータベースを復元"
+  },
+  "about": {
+    "backups": "<strong>バックアップ</strong>は特定の時点のデータを保存し、その時点のデータベースに復元できるようにします。",
+    "viewEnablesCreating": "この画面では次のものを作成できます。",
+    "manualBackup": "<strong>手動バックアップ</strong><br/>このデータベースの 1 回限りのバックアップを作成します。",
+    "periodicBackups": "<strong>定期バックアップ</strong><br/>このデータベースのバックアップを、定義したスケジュールで自動的に作成する継続タスクを定義します。",
+    "docsLink": "ヘルプ - バックアップ"
+  },
+  "manualBackup": {
+    "heading": "手動バックアップ",
+    "createTitle": "データベースを今すぐバックアップ",
+    "create": "バックアップを作成",
+    "loadError": "データを読み込めませんでした: {{message}}",
+    "empty": "手動バックアップは作成されていません",
+    "neverBackedUp": "バックアップ未実施",
+    "recentBackup": "最新のバックアップ",
+    "type": "種類",
+    "backupType_Backup": "バックアップ",
+    "backupType_Snapshot": "スナップショット",
+    "destinations": "保存先",
+    "destinationLocal": "ローカル",
+    "noDestinations": "保存先が定義されていません",
+    "encrypted": "バックアップは暗号化されています",
+    "notEncrypted": "バックアップは暗号化されていません",
+    "nodeTitle": "このバックアップを作成したクラスターノード"
+  },
+  "periodicBackup": {
+    "serverWideTasksTitle": "サーバー全体のタスク画面へ移動",
+    "serverWideTasksLink": "サーバー全体のタスク画面へ移動",
+    "heading_other": "定期バックアップ ({{count}})",
+    "createTitle": "定期バックアップの継続タスクを作成",
+    "create": "定期バックアップを作成",
+    "empty": "定期バックアップのタスクは作成されていません"
+  }
+}

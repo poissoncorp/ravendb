@@ -1,0 +1,311 @@
+{
+  "title": "Strings de conexão",
+  "loadError": "Não foi possível carregar as strings de conexão",
+  "addNewTitle": "Adicionar string de conexão",
+  "addNew": "Adicionar",
+  "serverWideLinkTitle": "Ir para a tela de strings de conexão em todo o servidor",
+  "serverWideLink": "Ir para as strings de conexão em todo o servidor",
+  "empty": "Nenhuma string de conexão",
+  "panel": {
+    "editTitle": "Editar string de conexão",
+    "deleteTitle": "Excluir string de conexão",
+    "managedServerWide": "Esta string de conexão é gerenciada em todo o servidor. Para editá-la ou excluí-la, acesse <a>Strings de conexão em todo o servidor</a>.",
+    "usedByTask": "A string de conexão está em uso por uma tarefa em andamento",
+    "deleteConfirm": "Excluir a string de conexão <strong>{{name}}</strong>?",
+    "identifierLabel": "Identificador",
+    "identifierCopied": "Identificador copiado para a área de transferência"
+  },
+  "about": {
+    "dataStorage": "O RavenDB foi projetado para interagir com diversas soluções de armazenamento de dados por meio de replicação, ETL ou processamento de dados de entrada.",
+    "manage": "Nesta tela, você gerencia todas as strings de conexão que podem ser usadas ao definir uma tarefa em andamento para cada armazenamento de dados.",
+    "createdInTask": "As novas strings de conexão criadas na tela de uma tarefa em andamento também aparecem aqui.",
+    "inUse": "As strings de conexão em uso por tarefas em andamento não podem ser excluídas, pois são essenciais para o funcionamento da tarefa e para o acesso aos dados.",
+    "serverWide": "As strings de conexão também podem ser definidas no nível do cluster, na <a>tela de strings de conexão em todo o servidor</a>. Elas são propagadas para todos os bancos de dados do cluster, exceto os que forem excluídos.",
+    "docsOverview": "Documentação - Visão geral das strings de conexão",
+    "docsPerDatabase": "Documentação - Strings de conexão por banco de dados"
+  },
+  "featureAvailability": {
+    "ai": "IA",
+    "azureQueueStorageEtl": "Azure Queue Storage ETL",
+    "amazonSqsEtl": "Amazon SQS ETL",
+    "azureServiceBusEtl": "Azure Service Bus ETL",
+    "availableConnectors": "Conectores disponíveis"
+  },
+  "edit": {
+    "title_new": "Criar uma string de conexão",
+    "title_edit": "Editar string de conexão",
+    "typeLabel": "Tipo",
+    "typePlaceholder": "Selecione um tipo de string de conexão",
+    "typeAi": "IA",
+    "typeAzureQueueStorage": "Azure Queue Storage",
+    "typeAmazonSqs": "Amazon SQS",
+    "typeAzureServiceBus": "Azure Service Bus",
+    "saveTitle": "Salvar credenciais",
+    "saveButton": "Salvar string de conexão"
+  },
+  "form": {
+    "nameLabel": "Nome",
+    "namePlaceholder": "Informe um nome para a string de conexão",
+    "nameNoServerWidePrefix": "O nome não pode começar com o prefixo “{{prefix}}”",
+    "nameNotUnique": "O nome deve ser único",
+    "authenticationLabel": "Autenticação",
+    "authenticationPlaceholder": "Selecione uma opção de autenticação",
+    "successfullyConnected": "Conexão estabelecida",
+    "failedConnection": "Falha na conexão",
+    "testConnection": "Testar conexão",
+    "connectionStringLabel": "String de conexão",
+    "connectionStringPlaceholder": "Informe uma string de conexão",
+    "syntax": "Sintaxe",
+    "example": "Exemplo: <code>{{example}}</code>",
+    "urlNumber": "URL nº {{number}}",
+    "deleteUrl": "Excluir URL",
+    "usedInTasks": "Usada nas tarefas",
+    "excludedDatabasesLabel": "Bancos de dados excluídos",
+    "excludedDatabasesPlaceholder": "Selecione os bancos de dados a excluir (opcional)"
+  },
+  "ai": {
+    "identifierLabel": "Identificador",
+    "identifierInfo": "Um identificador único usado nos caminhos de documentos. Se não for informado, será gerado automaticamente a partir do nome da string de conexão.",
+    "identifierPlaceholder": "Informe um identificador para a string de conexão",
+    "regenerateTitle": "Clique para gerar o identificador a partir do nome da string de conexão",
+    "regenerate": "Gerar novamente",
+    "identifierFormat": "Somente letras minúsculas (a-z), números (0-9) e hifens (-) são permitidos.",
+    "modelType": {
+      "label": "Tipo de modelo",
+      "info": "Selecione o tipo de modelo que esta conexão vai usar",
+      "chat": "Chat",
+      "chatDescription": "Modelo de IA conversacional e de geração de conteúdo",
+      "textEmbeddings": "Embeddings de texto",
+      "textEmbeddingsDescription": "Modelo de geração de embeddings para busca vetorial e comparação de similaridade"
+    },
+    "connectorLabel": "Conector",
+    "connectorPlaceholder": "Selecione o conector",
+    "connectorPlaceholder_noModelType": "Selecione o conector (selecione antes o tipo de modelo)",
+    "embeddedConnector": "Embutido (bge-micro-v2)",
+    "usedByTaskInfo": "Algumas opções não podem ser editadas porque esta string de conexão está em uso por uma tarefa.<br/>Para alterá-las, crie uma nova string de conexão.",
+    "apiKeyLabel": "Chave de API",
+    "endpointLabel": "Endpoint",
+    "endpointPlaceholder": "Selecione um endpoint (ou informe um novo)",
+    "modelLabel": "Modelo",
+    "modelPlaceholder": "Selecione um modelo ou informe um novo (informe a chave de API para ver os modelos disponíveis)",
+    "reasoningEffortLabel": "Esforço de raciocínio",
+    "reasoningEffortPlaceholder": "Selecione um esforço de raciocínio ou informe um novo (deixe vazio para usar o padrão do modelo)",
+    "dimensionsLabel": "Dimensões",
+    "dimensionsInfo": "O número de dimensões dos embeddings gerados.",
+    "defaultPlaceholder": "Padrão: {{value}}",
+    "modelSelectPlaceholder": "Selecione um modelo (ou informe um novo)",
+    "aiVersionLabel": "Versão da IA",
+    "embeddingsMaxConcurrentBatchesLabel": "Máximo de lotes de consulta simultâneos",
+    "embeddingsMaxConcurrentBatchesInfo": "O número máximo de lotes de embeddings de consulta que podem ser processados ao mesmo tempo.",
+    "promptCacheKey": {
+      "label": "Chave de cache de prompt",
+      "info": "Controla se o RavenDB inclui o campo <code>prompt_cache_key</code> nas requisições de chat completion enviadas ao provedor de IA.",
+      "reuse": "Isso permite que o provedor reutilize prefixos de prompt em cache, em vez de reprocessar todo o histórico da conversa a cada turno da mesma conversa, reduzindo a latência e o custo.",
+      "defaultItem_sent": "<strong>Padrão:</strong> enviada para agentes de IA e, para tarefas de GenAI, somente quando elas têm ferramentas de consulta. Uma tarefa de GenAI sem ferramentas de consulta envia cada documento uma única vez, então a chave não ajudaria.",
+      "defaultItem_notSent": "<strong>Padrão:</strong> <code>False</code><br/>Por padrão, o servidor não envia a chave de cache.",
+      "alwaysSend": "<strong>True:</strong> sempre enviar a chave de cache.",
+      "neverSend": "<strong>False:</strong> nunca enviar a chave de cache.",
+      "optionDefault": "Padrão",
+      "optionTrue": "True",
+      "optionFalse": "False"
+    },
+    "temperature": {
+      "label": "Temperatura",
+      "info": "Controla a aleatoriedade e a criatividade da saída do modelo. Os valores válidos costumam ir de <code>0.0</code> a <code>2.0</code>:",
+      "higher": "Valores mais altos (por ex. <code>1.0</code> ou mais) geram respostas mais variadas e criativas.",
+      "lower": "Valores mais baixos (por ex. <code>0.2</code>) geram uma saída mais focada, consistente e determinística.",
+      "ollamaDefault": "Se não for definida,<br/>o Ollama usa a temperatura <code>0.8</code>.",
+      "placeholder": "por ex. 0.4"
+    },
+    "anthropic": {
+      "apiKeyInfo": "A chave de API usada para autenticar as requisições à API Claude da Anthropic.",
+      "endpointInfo": "O endpoint da API Claude. Se não for definido, será usado {{url}}.",
+      "modelInfo": "O modelo Claude a usar.",
+      "maxOutputTokensLabel": "Máximo de tokens de saída",
+      "maxOutputTokensInfo": "O número máximo de tokens que o Claude pode gerar em uma única resposta, enviado como <code>max_tokens</code>. Os tokens de raciocínio contam para esse limite. Se não for definido, será usado <code>{{value}}</code>.",
+      "reasoningEffortInfo": "Ativa o raciocínio adaptativo e define quanto raciocínio o Claude faz antes de responder. Valores mais baixos reduzem a latência e o custo.",
+      "reasoningEffortValues": "Os valores usuais são <code>low</code>, <code>medium</code>, <code>high</code>, <code>xhigh</code> e <code>max</code>. O esforço exige o Claude 4.6 ou posterior, e nem todo modelo aceita todos os níveis.",
+      "reasoningEffortNotValidated": "O valor é enviado em minúsculas e não é validado pelo RavenDB. Se não for definido, nenhuma configuração de raciocínio é enviada e o modelo aplica o próprio padrão.",
+      "promptCacheLabel": "Cache de prompt",
+      "promptCacheInfo": "Armazena em cache o prompt enviado à Anthropic, para agentes de IA e tarefas de GenAI. A Anthropic cobra a gravação no cache acima do preço normal de entrada e a leitura do cache bem abaixo dele, então o cache só compensa quando o mesmo prompt é enviado de novo dentro do tempo de vida do cache: os turnos de uma conversa com um agente de IA ou uma tarefa de GenAI cujas ferramentas de consulta o modelo chama. Uma tarefa de GenAI sem ferramentas de consulta envia cada documento uma única vez, então o cache só acrescentaria o custo de gravação.",
+      "promptCacheDefault": "<strong>Padrão:</strong> armazena em cache agentes de IA e tarefas de GenAI com ferramentas de consulta.",
+      "promptCacheTrue": "<strong>True:</strong> armazena prompts em cache.",
+      "promptCacheFalse": "<strong>False:</strong> nunca armazena em cache.",
+      "apiVersionLabel": "Versão da API",
+      "apiVersionInfo": "A versão da API da Anthropic, enviada no cabeçalho <code>anthropic-version</code>. Se não for definida, será usado <code>{{value}}</code>."
+    },
+    "openAi": {
+      "apiKeyInfo": "A chave de API usada para autenticar as requisições à OpenAI ou a qualquer provedor compatível com a OpenAI.",
+      "endpointInfo": "O endpoint para gerar respostas com a OpenAI ou com qualquer provedor compatível com a OpenAI.",
+      "modelInfo": "O modelo a usar com a OpenAI ou com qualquer provedor compatível com a OpenAI.",
+      "organizationIdLabel": "ID da organização",
+      "organizationIdHeader": "O ID da organização a usar no cabeçalho de requisição <code>OpenAI-Organization</code>.",
+      "organizationIdUsage": "Usuários que pertencem a várias organizações podem definir este valor para indicar qual organização é usada em uma requisição de API. O uso dessas requisições conta na cota da organização indicada.",
+      "organizationIdNotSet": "Se não for definido, o cabeçalho será omitido e a cobrança vai para a organização padrão. Você pode alterar a organização padrão nas configurações do seu usuário.<br/><a>Saiba mais</a>",
+      "projectIdLabel": "ID do projeto",
+      "projectIdHeader": "O ID do projeto a usar no cabeçalho de requisição <code>OpenAI-Project</code>.",
+      "projectIdUsage": "Usuários que acessam seus projetos por uma chave de API de usuário legada podem definir este valor para indicar qual projeto é usado em uma requisição de API. O uso dessas requisições conta como uso do projeto indicado.",
+      "projectIdNotSet": "Se não for definido, o cabeçalho será omitido e o projeto padrão será acessado.",
+      "reasoningEffortInfo": "O <code>reasoning_effort</code> enviado ao provedor, que controla a profundidade do raciocínio dos modelos compatíveis (como a família GPT-5). Valores mais baixos reduzem o raciocínio interno, o que pode melhorar a latência e reduzir a variabilidade das respostas.",
+      "reasoningEffortValues": "Os valores usuais são <code>none</code>, <code>minimal</code>, <code>low</code>, <code>medium</code>, <code>high</code>, <code>xhigh</code> e <code>max</code>. Cada família de modelos aceita um subconjunto diferente: por exemplo, <code>minimal</code> é rejeitado pelo <code>gpt-5.1</code> e posteriores, que aceitam <code>none</code>.",
+      "reasoningEffortNotValidated": "O valor é enviado como informado e não é validado pelo RavenDB. Os provedores exigem correspondência exata: por exemplo, a OpenAI aceita somente valores em minúsculas. Se não for definido, o campo é omitido e o modelo aplica o próprio padrão."
+    },
+    "azureOpenAi": {
+      "apiKeyInfo": "A chave de API usada para autenticar as requisições ao serviço Azure OpenAI.",
+      "endpointInfo": "O endpoint do Azure OpenAI para gerar respostas.",
+      "modelInfo": "O modelo do Azure OpenAI a usar.",
+      "modelPlaceholder": "Selecione um modelo ou informe um novo (informe a chave de API e o endpoint para ver os modelos disponíveis)",
+      "deploymentNameLabel": "Nome da implantação",
+      "deploymentNameInfo": "O nome do modelo implantado do Azure OpenAI a usar.<br/><a>Saiba mais</a>",
+      "dimensionsInfo": "O número de dimensões dos embeddings gerados.<br/>Aceito somente nos modelos “text-embedding-3” e posteriores."
+    },
+    "google": {
+      "compatibility": "Esta configuração oferece suporte somente ao Google AI. Não é compatível com o Vertex AI.",
+      "aiVersionInfo": "A versão do Google AI a usar.",
+      "apiKeyInfo": "A chave de API usada para autenticar as requisições aos serviços de IA do Google.",
+      "endpointInfo": "O endpoint para gerar respostas com os serviços de IA do Google.",
+      "modelInfo": "O modelo de embeddings de texto do Google AI a usar."
+    },
+    "huggingFace": {
+      "apiKeyInfo": "A chave de API usada para autenticar as requisições aos serviços de embeddings de texto do Hugging Face.",
+      "endpointInfo": "O endpoint do Hugging Face para gerar embeddings a partir de texto. Se não for informado, será usado o endpoint padrão.",
+      "modelInfo": "O modelo de embeddings de texto do Hugging Face a usar."
+    },
+    "mistralAi": {
+      "apiKeyInfo": "A chave de API usada para autenticar as requisições à API da Mistral AI.",
+      "endpointInfo": "O endpoint da Mistral AI para gerar embeddings a partir de texto.",
+      "modelInfo": "O ID do modelo de embeddings de texto da Mistral AI a usar."
+    },
+    "ollama": {
+      "uriLabel": "URI",
+      "uriInfo": "A URI da API do Ollama a usar.",
+      "modelInfo": "O modelo do Ollama a usar.",
+      "modelPlaceholder": "Selecione um modelo ou informe um novo (informe a URI para ver os modelos disponíveis)",
+      "thinkingModeLabel": "Modo de raciocínio",
+      "thinkingModeInfo": "Controla se o modelo exibe suas etapas internas de raciocínio antes de retornar a resposta final.",
+      "thinkingModeEnabled": "<strong>Com “Ativado”:</strong><br/>O modelo exibe uma série de etapas intermediárias de raciocínio antes da resposta final. Isso pode melhorar a qualidade em tarefas complexas, mas aumenta o tempo de resposta e o uso de tokens.",
+      "thinkingModeDisabled": "<strong>Com “Desativado”:</strong><br/>O modelo retorna somente a resposta final, sem expor as etapas intermediárias. Costuma ser mais rápido e econômico (usa menos tokens), mas pode reduzir a qualidade em raciocínios complexos.",
+      "thinkingModeDefault": "<strong>Com “Padrão”:</strong><br/>Será usado o padrão embutido do modelo. Esse valor pode variar conforme o modelo selecionado.",
+      "thinkingModeTradeOff": "Defina este parâmetro de acordo com o equilíbrio entre a complexidade da tarefa e os requisitos de velocidade e custo.",
+      "thinkDefault": "Padrão",
+      "thinkEnabled": "Ativado",
+      "thinkDisabled": "Desativado"
+    },
+    "vertex": {
+      "compatibility": "Esta configuração oferece suporte somente a embeddings do Vertex AI. Não é compatível com o Google AI.",
+      "aiVersionInfo": "A versão do Vertex AI a usar.",
+      "credentialsLabel": "JSON de credenciais do Google",
+      "credentialsInfo": "As credenciais do Google usadas para autenticar as requisições aos serviços do Vertex AI.",
+      "credentialsPlaceholder": "por ex.\n{{example}}",
+      "credentialsToggle_hide": "Ocultar credenciais",
+      "credentialsToggle_show": "Mostrar credenciais",
+      "modelInfo": "O modelo de embeddings de texto do Vertex AI a usar.",
+      "locationLabel": "Local",
+      "locationInfo": "O local/região do Google Cloud em que o seu recurso do Vertex AI está implantado (por ex., us-central1)."
+    }
+  },
+  "azure": {
+    "authConnectionString": "String de conexão",
+    "authPasswordless": "Sem senha",
+    "clientIdLabel": "Client ID",
+    "clientIdPlaceholder": "Informe um Client ID",
+    "clientSecretLabel": "Client Secret",
+    "clientSecretPlaceholder": "Informe um Client Secret",
+    "tenantIdLabel": "ID do locatário",
+    "tenantIdPlaceholder": "Informe um ID do locatário"
+  },
+  "azureQueueStorage": {
+    "storageAccountNameLabel": "Nome da conta de armazenamento",
+    "storageAccountNamePlaceholder": "Informe o nome da conta de armazenamento",
+    "connectionStringRequiredFields": "Defina todos os campos obrigatórios: DefaultEndpointsProtocol, AccountName e AccountKey"
+  },
+  "azureServiceBus": {
+    "namespaceLabel": "Namespace do Service Bus",
+    "namespaceFormat": "Formato",
+    "namespacePlaceholder": "Informe o namespace do Service Bus (por ex. mynamespace.servicebus.windows.net)"
+  },
+  "elasticSearch": {
+    "uploadCertificateError": "Não foi possível carregar o certificado",
+    "nodesUrlsLabel": "URLs dos nós",
+    "addUrl": "Adicionar URL",
+    "auth": {
+      "none": "Sem autenticação",
+      "basic": "Básica",
+      "apiKey": "Chave de API",
+      "encodedApiKey": "Chave de API codificada",
+      "certificate": "Certificado"
+    },
+    "usernameLabel": "Nome de usuário",
+    "usernamePlaceholder": "Informe um nome de usuário",
+    "passwordLabel": "Senha",
+    "passwordPlaceholder": "Informe uma senha",
+    "apiKeyIdLabel": "ID da chave de API",
+    "apiKeyIdPlaceholder": "Informe um ID de chave de API",
+    "apiKeyLabel": "Chave de API",
+    "apiKeyPlaceholder": "Informe uma chave de API",
+    "encodedApiKeyLabel": "Chave de API codificada",
+    "encodedApiKeyPlaceholder": "Informe uma chave de API codificada",
+    "certificateFileLabel": "Arquivo do certificado",
+    "uploadCertificate": "Carregar certificado existente",
+    "certificateValidFrom": "Válido desde",
+    "certificateExpiration": "Expiração",
+    "certificateExpired": "Expirou em {{date}}"
+  },
+  "kafka": {
+    "bootstrapServersLabel": "Bootstrap Servers",
+    "bootstrapServersPlaceholder": "Informe os Bootstrap Servers, separados por vírgula",
+    "useRavenCertificate": "Usar o certificado do RavenDB",
+    "connectionOptionsLabel": "Opções de conexão <small>(opcional)</small>",
+    "connectionOptionNumber": "Opção de conexão nº {{number}}",
+    "optionKeyPlaceholder": "Informe a chave da opção",
+    "optionValuePlaceholder": "Informe o valor da opção",
+    "addConnectionOption": "Adicionar opção de conexão",
+    "bootstrapServersFormat": "O formato deve ser: 'hostA:portNumber,hostB:portNumber,...'",
+    "bootstrapServersNoProtocol": "Um bootstrap server não pode começar com http/https",
+    "certificateInfo": "As seguintes <strong>opções de configuração</strong> serão definidas automaticamente ao usar o certificado do servidor RavenDB:"
+  },
+  "raven": {
+    "databaseLabel": "Banco de dados",
+    "databasePlaceholder": "Informe o nome do banco de dados de destino",
+    "discoveryUrlsLabel": "URLs de descoberta",
+    "addDiscoveryUrl": "Adicionar a próxima URL de descoberta",
+    "aboutError": {
+      "title": "Sobre este erro",
+      "endpoints": "Cada servidor RavenDB tem endpoints HTTP e TCP. O primeiro é usado para o gerenciamento do sistema e para as requisições REST entre cliente e servidor; o segundo, para a comunicação entre servidores e a comunicação avançada entre cliente e servidor.",
+      "tcpAfterHttp": "O teste de conexão só verifica o endpoint TCP depois de uma conexão HTTP bem-sucedida.",
+      "tcpFailed": "Parece que o servidor atual conseguiu se conectar ao servidor de destino por HTTP, mas não conseguiu por TCP.",
+      "httpFailed": "Parece que o servidor atual não conseguiu se conectar ao nó de destino por HTTP.",
+      "verify": "Verifique se:",
+      "verifyUrl": "A URL está correta",
+      "verifyMachines": "O RavenDB e a máquina de destino estão em execução",
+      "verifyFirewall": "Nenhuma configuração de firewall, em nenhuma das máquinas, bloqueia o uso dessa URL",
+      "verifyNetwork": "Nenhuma configuração de rede impede a comunicação"
+    }
+  },
+  "sql": {
+    "factoryLabel": "Factory",
+    "factoryPlaceholder": "Selecione o nome da factory",
+    "deprecatedFactory": "OBSOLETO: {{factory}}",
+    "mySqlDeprecated": "Este conector está obsoleto. O MySqlConnector será usado no lugar dele. Atualize a Factory para: MySqlConnector.MySqlConnectorFactory.",
+    "sqlClientDeprecated": "Este conector está obsoleto. O Microsoft SqlClient será usado no lugar dele. Atualize a Factory para: Microsoft.Data.SqlClient.",
+    "connectionStringPlaceholder": "Informe a string de conexão",
+    "connectionStringForFactoryPlaceholder": "Informe a string de conexão completa para {{factory}}",
+    "moreExamples": "Mais exemplos estão na <a>referência completa da sintaxe<icon/></a>"
+  },
+  "snowflake": {
+    "connectionStringPlaceholder": "Informe a string de conexão"
+  },
+  "rabbitMq": {
+    "connectionStringPlaceholder": "Informe a string de conexão do RabbitMQ"
+  },
+  "amazonSqs": {
+    "authBasic": "Básica",
+    "authPasswordless": "Sem senha",
+    "accessKeyLabel": "Chave de acesso",
+    "accessKeyPlaceholder": "Informe uma chave de acesso",
+    "secretKeyLabel": "Chave secreta",
+    "secretKeyPlaceholder": "Informe uma chave secreta",
+    "regionNameLabel": "Nome da região",
+    "regionNamePlaceholder": "Informe o nome da região"
+  }
+}

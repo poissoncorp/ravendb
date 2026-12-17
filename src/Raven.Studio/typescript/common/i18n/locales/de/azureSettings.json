@@ -1,0 +1,19 @@
+{
+  "storageContainer": "Speichercontainer",
+  "storageContainerInfo": {
+    "storageName": "Speichercontainer"
+  },
+  "remoteFolderName": "Name des Remote-Ordners",
+  "accountName": "Kontoname",
+  "authentication": "Authentifizierung",
+  "accountKey": "Kontoschlüssel",
+  "sasToken": "SAS-Token",
+  "viewHiddenCharactersTitle": "Verborgene Zeichen anzeigen",
+  "hideCharactersTitle": "Zeichen ausblenden",
+  "validation": {
+    "containerNameLength": "Der Containername muss zwischen 3 und 63 Zeichen lang sein.",
+    "allowedCharacters": "Zulässig sind Kleinbuchstaben, Ziffern und Bindestriche.",
+    "containerNameStartEnd": "Der Containername muss mit einem Buchstaben oder einer Ziffer beginnen und enden.",
+    "consecutiveDashes": "Aufeinanderfolgende Bindestriche sind in Containernamen nicht zulässig."
+  }
+}

@@ -1,0 +1,50 @@
+{
+    "autoComplete": {
+        "suggestion": "suggestion",
+        "methodicalSyntaxNotSupported": "Syntaxe méthodique non prise en charge"
+    },
+    "definition": {
+        "reduceEmpty": "La fonction reduce est vide",
+        "referenceCollectionSameAsOutput": "Le nom de la collection de référence ne peut pas être identique à celui de la collection de sortie du reduce."
+    },
+    "fieldOptions": {
+        "yes": "Oui",
+        "no": "Non",
+        "inherit": "Hériter ({{value}})",
+        "termVector": {
+            "no": "Non",
+            "withOffsets": "Avec décalages",
+            "withPositions": "Avec positions",
+            "withPositionsAndOffsets": "Avec positions et décalages",
+            "yes": "Oui"
+        },
+        "indexing": {
+            "default": "Par défaut",
+            "no": "Non",
+            "exact": "Exact",
+            "search": "Recherche",
+            "searchImplied": "Recherche (implicite)"
+        },
+        "analyzer": {
+            "usedWithExact": "{{analyzer}} est utilisé avec Indexing.Exact. Pour définir un autre analyseur, sélectionnez d'abord l'option « Indexing.Search ».",
+            "usedWithDefault": "{{analyzer}} est utilisé avec Indexing.Default. Pour définir un autre analyseur, sélectionnez d'abord l'option « Indexing.Search ».",
+            "searchImplied": "Impossible de modifier l'analyseur lorsque la recherche est implicite"
+        },
+        "indexOrStore": "« Indexing » et « Store » ne peuvent pas être tous deux définis sur « No ». Un champ doit être indexé ou stocké."
+    },
+    "spatial": {
+        "precisionAtEquator_kilometers": "Précision à l'équateur ; X : {{x}}, Y : {{y}} kilomètres",
+        "precisionAtEquator_miles": "Précision à l'équateur ; X : {{x}}, Y : {{y}} miles",
+        "precision": "Précision ; X : {{x}}, Y : {{y}}"
+    },
+    "vector": {
+        "invalidDestinationType": "Le type d'embedding de destination n'est pas valide pour le type d'embedding source sélectionné.",
+        "dimensionsSetByEmbedder": "Les dimensions sont définies en interne par l'embedder.",
+        "dimensionsPositive": "Le nombre de dimensions du vecteur doit être positif.",
+        "edgesPositive": "Le nombre d'arêtes doit être positif.",
+        "candidatesPositive": "Le nombre de nœuds candidats doit être positif."
+    },
+    "testIndex": {
+        "entryPreview": "Aperçu de l'entrée"
+    }
+}

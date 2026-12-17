@@ -1,0 +1,316 @@
+{
+  "loadingPlaceholder": "読み込み中",
+  "licenseServerUnreachable": "<code>api.ravendb.net</code> の RavenDB ライセンスサーバーに接続できません",
+  "passiveState": {
+    "heading": "実行中のサーバーは<strong>パッシブ状態</strong>で、まだクラスターに参加していません。",
+    "licenseInfo": "ライセンス情報は、サーバーがクラスターに参加している場合にのみ表示されます。",
+    "bootstrapIntro": "クラスターをブートストラップするには、次のいずれかを行います:",
+    "createDatabase": "<a>新しいデータベース</a>を作成する",
+    "registerLicense": "ライセンスを登録する",
+    "bootstrapCluster": "<a>クラスター</a>の画面でクラスターをブートストラップする<br/>(または別のノードを追加すると、両方のノードがクラスターに参加します)"
+  },
+  "license": {
+    "title": "ライセンス",
+    "licenseType": "ライセンスの種類",
+    "expires": "有効期限",
+    "updatesExpiration": "アップデートの有効期限",
+    "expirationDate": "{{date}} UTC",
+    "expirationInfo_expired": "ライセンスは {{date}} UTC (現地時間: {{localDate}}) に期限切れになりました。",
+    "expirationInfo_active": "ライセンスは {{date}} UTC (現地時間: {{localDate}}) の終わりに期限切れになります。",
+    "cloudAutoRenewal": "Cloud ライセンスは自動的に更新されます。",
+    "licenseServer": "ライセンスサーバー",
+    "connected": "接続済み",
+    "connectionException": "例外: {{exception}}",
+    "checkConnectionTitle": "クリックして接続を確認",
+    "testAgain": "再テスト",
+    "renewAction": "現在のライセンスを更新します (有効期限が延長されます)",
+    "renewTitle": "更新",
+    "renew": "ライセンスを更新",
+    "replaceAction": "現在のライセンスを別のライセンスに置き換えます",
+    "replaceTitle": "ライセンスの置き換え",
+    "replace": "置き換え",
+    "forceUpdateAction": "現在のライセンスをライセンスサーバーと同期します",
+    "forceUpdateTitle": "ライセンスの強制更新",
+    "forceUpdate": "強制更新",
+    "registerAction": "新しいライセンスを登録します",
+    "registerTitle": "新しいライセンスの登録",
+    "register": "ライセンスを登録",
+    "forceUpdateConfirm": {
+      "title": "ライセンスを強制更新しますか？",
+      "message": "ライセンスを強制的に更新します。",
+      "confirm": "更新"
+    },
+    "tooltip": {
+      "disabledInConfiguration": "{{operation}}はサーバーの構成で無効になっています。",
+      "disabledInConfiguration_noPrivileges": "{{operation}}はサーバーの構成で無効になっています。権限が不足しています。この操作ができるのは Cluster Admin のみです。",
+      "noPrivileges": "権限が不足しています。この操作ができるのは Cluster Admin のみです。"
+    }
+  },
+  "aiAssistant": {
+    "title": "AI アシスタント",
+    "tokensUsage": "トークン使用量",
+    "tokensUsageInfo": "利用可能なトークン数はライセンスによって異なり、AI アシスタントの動作に使用されます。",
+    "resets": "リセット日: {{date}}",
+    "checkingUsage": "使用量を確認中...",
+    "checkUsageFailed": "使用量を確認できませんでした。もう一度お試しください。",
+    "remaining": "残り <strong>{{remaining}}%</strong>",
+    "consent": "同意",
+    "consentInfo": "AI アシスタントを使用するには、利用規約に同意する必要があります。",
+    "withdrawConsentInfo": "同意を撤回する場合は、サポートにお問い合わせください。",
+    "checkingConsent": "同意を確認中...",
+    "notAccepted": "未同意",
+    "accepted": "同意済み",
+    "reviewConsent": "同意内容を確認",
+    "retry": "再試行"
+  },
+  "versions": {
+    "title": "ソフトウェアのバージョン",
+    "serverVersion": "サーバーのバージョン",
+    "notAvailable": "なし",
+    "changelog": "変更履歴",
+    "updates": "アップデート",
+    "checkForUpdates": "アップデートを確認",
+    "loadError": "最新バージョンを読み込めませんでした",
+    "updateAvailable": "アップデートがあります",
+    "whatsNew": "新機能",
+    "usingLatest": "最新バージョンを使用しています"
+  },
+  "supportSummary": {
+    "title": "サポートとコミュニティ",
+    "supportType": "サポートの種類",
+    "supportPlan_community": "Community",
+    "supportPlan_professional": "Professional",
+    "supportPlan_production": "Production",
+    "supportPlan_partial": "Partial",
+    "cloudSupport": "Cloud サポート",
+    "requestSupport": "サポートを依頼",
+    "solveTogether": "一緒に解決しましょう",
+    "developersCommunity": "開発者コミュニティ",
+    "joinDiscord": "Discord に参加"
+  },
+  "tabs": {
+    "licenseDetails": "ライセンスの詳細",
+    "supportPlan": "サポートプラン"
+  },
+  "licenseDetails": {
+    "licenseId": "ライセンス ID",
+    "licenseTo": "ライセンスの宛先",
+    "noLicense": "ライセンスなし - AGPLv3 の制限が適用されます",
+    "getFreeLicense": "無料ライセンスを入手",
+    "filterPlaceholder": "フィルター: 例: ETL",
+    "filterTitle": "機能をフィルター",
+    "licenseType": "ライセンスの種類",
+    "current": "現在",
+    "cloudPricing": "Cloud の料金",
+    "upgradeLicense": "ライセンスをアップグレード",
+    "noMatches": "一致する項目が見つかりませんでした",
+    "nodesValue_other": "{{count}} ノード",
+    "memoryValue": "{{value}} GB RAM",
+    "features": {
+      "general": {
+        "eligibleForCommercialUse": "商用利用の可否",
+        "numberOfDatabases": "データベース数",
+        "singleDatabaseSize": "単一データベースのサイズ",
+        "managementStudio": "管理用 Studio (GUI)"
+      },
+      "ai": {
+        "aiAgent": "AI エージェント",
+        "aiAssistant": "AI アシスタント"
+      },
+      "clustering": {
+        "title": "クラスタリング",
+        "maxClusterSize": "クラスターの最大サイズ",
+        "maxCores": "クラスター内の最大コア数",
+        "maxMemory": "クラスターの最大メモリ使用量",
+        "clusterDashboard": "クラスターのダッシュボード",
+        "clusterTransactions": "クラスタートランザクション",
+        "highlyAvailableTasks": "高可用性タスク",
+        "dynamicDatabaseDistribution": "データベースの動的な分散"
+      },
+      "indexes": {
+        "title": "インデックス",
+        "staticAndAuto": "静的と自動",
+        "staticPerDatabase": "データベースあたりの静的インデックス",
+        "staticPerCluster": "クラスターあたりの静的インデックス",
+        "autoPerDatabase": "データベースあたりの自動インデックス",
+        "autoPerCluster": "クラスターあたりの自動インデックス",
+        "javaScriptIndexes": "JavaScript インデックス",
+        "countersIndexing": "カウンターのインデックス作成",
+        "compareExchangeIndexing": "Compare Exchange のインデックス作成",
+        "additionalAssemblies": "NuGet の追加アセンブリ",
+        "attachmentsSupport": "添付ファイルのサポート",
+        "rollingDeployment": "ローリングインデックスデプロイ",
+        "indexCleanup": "インデックスのクリーンアップ"
+      },
+      "sharding": {
+        "title": "シャーディング",
+        "singleNode": "単一ノードのシャーディング",
+        "multiNode": "複数ノードのシャーディング",
+        "maxReplicationFactor": "レプリケーション係数の最大値"
+      },
+      "timeSeries": {
+        "title": "時系列",
+        "timeSeries": "時系列",
+        "incremental": "インクリメンタル時系列",
+        "rollupsAndRetention": "ロールアップと保持"
+      },
+      "monitoring": {
+        "title": "モニタリング",
+        "clusterDashboard": "クラスターのダッシュボード",
+        "monitoringEndpoints": "モニタリングエンドポイント"
+      },
+      "extensions": {
+        "title": "拡張機能",
+        "counters": "カウンター",
+        "countersBulkInsert": "カウンターのバルクインサート",
+        "documentRevisions": "ドキュメントのリビジョン",
+        "defaultRevisionsConfiguration": "リビジョンの既定の構成",
+        "maxRevisionsToKeep": "保持するリビジョンの最大数",
+        "maxRevisionsRetention": "リビジョンの最大保持期間 (日)",
+        "expirationAndRefresh": "ドキュメントの有効期限と更新",
+        "minRefreshFrequency": "更新頻度の最小値 (時間)",
+        "minExpirationFrequency": "有効期限チェック頻度の最小値 (時間)",
+        "attachments": "添付ファイル",
+        "documentsCompression": "ドキュメント圧縮",
+        "tcpCompression": "TCP 圧縮"
+      },
+      "externalReplication": {
+        "title": "外部レプリケーション",
+        "immediate": "即時",
+        "delayed": "遅延",
+        "filtered": "フィルター付き",
+        "replicationSink": "Replication Sink",
+        "replicationHub": "Replication Hub"
+      },
+      "backups": {
+        "title": "バックアップ",
+        "local": "ローカル",
+        "cloudAndRemote": "クラウドとリモート",
+        "encrypted": "暗号化バックアップ",
+        "snapshot": "スナップショットバックアップ",
+        "periodic": "定期バックアップ"
+      },
+      "embeddingsGeneration": {
+        "title": "埋め込み生成",
+        "embeddedModel": "組み込みモデル",
+        "externalModels": "外部モデル"
+      },
+      "integration": {
+        "title": "連携",
+        "postgreSqlProtocol": "PostgreSQL プロトコルのサポート",
+        "etlToKafka": "Kafka への ETL",
+        "etlToRabbitMq": "RabbitMQ への ETL",
+        "etlToAzureQueueStorage": "Azure Queue Storage への ETL",
+        "etlToAmazonSqs": "Amazon SQS への ETL",
+        "kafkaSink": "Kafka Sink",
+        "rabbitMqSink": "RabbitMQ Sink",
+        "cdcSink": "CDC Sink",
+        "grafanaPlugin": "データ用 Grafana プラグイン"
+      },
+      "security": {
+        "title": "セキュリティ",
+        "certificates": "証明書",
+        "readOnlyCertificates": "読み取り専用の証明書",
+        "encryptionInTransit": "転送中の暗号化",
+        "storageEncryption": "ストレージの暗号化"
+      },
+      "subscriptions": {
+        "title": "サブスクリプション",
+        "dataSubscriptions": "データサブスクリプション",
+        "concurrent": "データサブスクリプションの同時実行",
+        "revisions": "サブスクリプションでのリビジョン",
+        "perDatabase": "データベースあたりのサブスクリプション",
+        "perCluster": "クラスターあたりのサブスクリプション"
+      },
+      "serverWide": {
+        "title": "サーバー全体",
+        "backups": "バックアップ",
+        "externalReplications": "外部レプリケーション",
+        "customSorters": "カスタムソーター",
+        "customAnalyzers": "カスタムアナライザー"
+      },
+      "settings": {
+        "title": "設定",
+        "dataArchival": "データのアーカイブ",
+        "customSorters": "カスタムソーター",
+        "customSortersPerDatabase": "データベースあたりのカスタムソーター",
+        "customSortersPerCluster": "クラスターあたりのカスタムソーター",
+        "customAnalyzers": "カスタムアナライザー",
+        "customAnalyzersPerDatabase": "データベースあたりのカスタムアナライザー",
+        "customAnalyzersPerCluster": "クラスターあたりのカスタムアナライザー",
+        "clientConfiguration": "クライアント構成",
+        "studioConfiguration": "Studio の構成",
+        "documentSchema": "ドキュメントスキーマ",
+        "remoteAttachments": "リモート添付ファイル"
+      }
+    },
+    "showDifferences": "相違点を表示",
+    "showAll": "すべてのライセンスプロパティを表示",
+    "developerLicenseInfo": "開発用途には、無料の <a>Developer ライセンス <icon/></a> をご利用いただけます"
+  },
+  "supportDetails": {
+    "connectionError": "ライセンスサーバーへの接続を確認してください。",
+    "supportCharacterAlt": "サポートキャラクター",
+    "supportAlt": "サポート",
+    "youAreUsing": "現在のプラン",
+    "typeHeader_community": "無料の Community サポート",
+    "typeHeader_cloud": "Cloud サポート",
+    "typeHeader_extended": "Extended サポート",
+    "typeHeader_professional": "Professional サポート",
+    "typeHeader_production": "Production サポート",
+    "typeHeader_partial": "Partial サポート",
+    "communityForum": "コミュニティフォーラムで、ほかのユーザーや RavenDB の開発者からサポートを受けたり交流したりできます。",
+    "joinCommunity": "コミュニティに参加",
+    "elevateExperience": "さらに快適にお使いいただくために",
+    "supportCoverage": "RavenDB サポートにお任せください。ちょっとした質問から業務に不可欠な緊急事態まで、コア開発者が 24 時間体制で専門的な支援とアドバイスを提供します。",
+    "whatYouGet": "ご利用いただける内容:",
+    "phoneAndEmail": "電話とメールによるサポート",
+    "coreDevelopersAccess": "RavenDB のコア開発者への相談",
+    "upToTwoHourSla": "最大 2 時間の SLA",
+    "availability": "24 時間 365 日対応",
+    "upgradeYourSupport": "サポートをアップグレード",
+    "nextBusinessDaySla": "翌営業日対応の SLA",
+    "twoHourSla": "2 時間の SLA",
+    "requestSupport": "サポートを依頼",
+    "termsAndConditions": "利用規約",
+    "joinOurCommunity": "コミュニティに参加",
+    "getTwoHourSla": "2 時間の SLA を利用",
+    "hereForYou": "24 時間 365 日、サポートします",
+    "upgradeToProduction": "Production にアップグレード"
+  },
+  "footer": {
+    "copyright": "Copyright © 2009 - {{year}} RavenDB. All rights reserved."
+  },
+  "changeLog": {
+    "whatsNewTitle": "新機能",
+    "changelogTitle": "変更履歴",
+    "versionPlaceholder": "バージョン",
+    "buildTitle": "{{version}} - {{date}}",
+    "buildTitle_new": "<strong><icon/>新規</strong> - {{version}} - {{date}}",
+    "downgradeAllowedTooltip": "このアップデート後も、現在のバージョンに戻せます",
+    "downgradeNotAllowedTooltip": "このアップデート後は、現在のバージョンに戻せません",
+    "canDowngrade": "ダウングレード可",
+    "cannotDowngrade": "ダウングレード不可",
+    "upgradeAllowedTooltip": "ライセンスはこのバージョンへのアップグレードに対応しています",
+    "upgradeNotAllowedTooltip": "ライセンスは対象バージョンでは使用できません。アップデートの前に、お問い合わせのうえライセンスを更新してください。",
+    "canUpgrade": "アップグレード可",
+    "licenseUpgradeRequired": "アップデートするには、ライセンスのアップグレードが必要です",
+    "close": "閉じる",
+    "updateInstructions": "アップデート手順"
+  },
+  "requestSupport": {
+    "title": "サポートを依頼",
+    "contactEmail": "連絡先メールアドレス",
+    "emailPlaceholder": "メールアドレス",
+    "supportId": "サポート ID",
+    "licenseId": "ライセンス ID",
+    "message": "メッセージ <span>(省略可)</span>",
+    "includeDebugPackage": "デバッグパッケージを含める",
+    "includeAllDatabases": "すべてのデータベースを含める",
+    "server": "サーバー",
+    "databases": "データベース",
+    "logs": "ログ",
+    "close": "閉じる",
+    "submit": "サポートを依頼"
+  }
+}

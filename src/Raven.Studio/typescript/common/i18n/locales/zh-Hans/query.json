@@ -1,0 +1,233 @@
+{
+  "title": "查询",
+  "syntax": "语法",
+  "asteriskWarning": "查询包含 <strong>*.*</strong>。是否想使用 <strong>*:*</strong>？",
+  "runFailed": "无法运行查询",
+  "durationMs": "{{duration}} 毫秒",
+  "durationBelowOneMs": "<1 毫秒",
+  "save": {
+    "namePlaceholder": "查询名称",
+    "buttonTitle": "以指定名称保存查询",
+    "saveEllipsis": "保存...",
+    "alreadyExists": "查询 {{name}} 已存在",
+    "overwriteQuestion": "要覆盖现有查询吗？",
+    "no": "否",
+    "overwrite": "覆盖",
+    "saved": "查询已保存"
+  },
+  "savedQueries": {
+    "loadTitle": "加载已保存的查询",
+    "button": "加载查询",
+    "preview": "查询预览",
+    "name": "名称：",
+    "load": "加载",
+    "select": "选择查询",
+    "filterPlaceholder": "筛选",
+    "filterTitle": "按名称筛选已保存的查询",
+    "deleteTitle": "查询",
+    "deleteConfirm": "确定要删除查询“{{name}}”吗？",
+    "recentQuery": "最近的查询",
+    "recentQueryFor": "最近的查询（{{name}}）"
+  },
+  "settings": {
+    "title": "设置",
+    "cacheEnabled": "启用缓存",
+    "disableAutoIndex": "不创建新的自动索引",
+    "storedFieldsOnly": "仅显示已存储的索引字段",
+    "rawEntries_documents": "显示原始索引条目，而非匹配的文档",
+    "rawEntries_results": "显示原始索引条目，而非索引结果",
+    "ignoreLimit": "忽略索引查询大小限制",
+    "projectionBehavior": "投影行为"
+  },
+  "abort": {
+    "button": "中止查询",
+    "confirmTitle": "中止查询",
+    "confirmMessage": "确定要中止当前正在运行的查询吗？"
+  },
+  "results": {
+    "title": "结果",
+    "rawOutputTitle": "显示原始输出",
+    "noResults": "未找到结果。",
+    "noStoredFields": "索引 <strong>{{name}}</strong> 不包含任何已存储的字段。",
+    "indexEntryPreview": "索引条目预览",
+    "staleIndex": "索引处于陈旧状态，显示的结果可能不完整。",
+    "dataChanged": "数据已更改，结果可能包含重复项或非最新的条目。",
+    "refresh": "刷新。",
+    "fanOutWarning": "在 RQL 中将 <code>LIMIT</code> 或 <code>OFFSET</code> 与 <code>DISTINCT</code> 或 Fanout 索引一起使用，可能导致分页结果不可预测。<a href=\"{{url}}\" target=\"_blank\">查看详情。</a>"
+  },
+  "spatial": {
+    "showingFirst_other": "地图上显示前 {{formattedCount}} 条结果。",
+    "loadMore": "加载更多。",
+    "loadFailed": "无法获取空间结果。",
+    "reload": "重新加载。",
+    "streetsMap": "街道地图",
+    "topographyMap": "地形图",
+    "popupDocument": "文档：{{id}}",
+    "pointFields": "点字段：",
+    "polygons": "多边形",
+    "circles": "圆形",
+    "attribution": "© {{link}} 贡献者"
+  },
+  "index": {
+    "dropdown": "索引“{{name}}”",
+    "allDocuments": "所有文档",
+    "view": "查看索引",
+    "edit": "编辑索引",
+    "explainTitle": "显示使用该索引处理查询的原因",
+    "explain": "说明使用该索引的原因",
+    "explainUnavailable": "仅适用于动态索引",
+    "termsTitle": "转到索引词项",
+    "terms": "查看索引词项",
+    "performanceTitle": "转到索引性能",
+    "performance": "索引性能",
+    "visualizer": "Map-Reduce 可视化工具",
+    "visualizerUnavailable": "仅适用于 Map-Reduce 索引",
+    "notFound": "未找到索引",
+    "notFoundOrRecentQuery": "未找到索引或最近的查询：{{name}}"
+  },
+  "summary": {
+    "collection": "集合",
+    "usedToGetResults_cached": "已用于获取缓存结果，耗时 <strong>{{duration}}</strong>",
+    "usedToGetResults_fresh": "已用于获取结果，耗时 <strong>{{duration}}</strong>",
+    "storedFieldsOnly": "。仅显示<strong>已存储的索引字段</strong>。",
+    "rawIndexEntries": "。显示<strong>原始索引条目</strong>。",
+    "timingsInfo": "如需查看耗时详细信息，请包含<a target=\"_blank\" href=\"{{url}}\">查询耗时</a>"
+  },
+  "deleteDocuments": {
+    "buttonTitle": "删除所有与查询匹配的文档",
+    "button": "删除文档",
+    "unselectItems": "删除文档前请取消选择所有项",
+    "mapIndexesOnly": "仅适用于 Map 索引（不含基于计数器或时间序列定义的索引）",
+    "dialogTitle": "确定要删除与查询匹配的文档吗？",
+    "noDocumentsTitle": "没有可删除的文档",
+    "deleting": "将删除",
+    "documentsFrom_other": "个文档，来源：",
+    "matchingQuery": "这些文档与以下查询匹配：",
+    "noMatchingDocuments": "没有与查询匹配的文档：",
+    "success": "文档已删除",
+    "failed": "无法删除文档：{{message}}"
+  },
+  "stats": {
+    "buttonTitle": "查看查询统计信息",
+    "button": "统计信息",
+    "title": "查询统计信息",
+    "totalResults": "结果总数：",
+    "status": "状态",
+    "stale": "陈旧",
+    "upToDate": "最新",
+    "duration": "时长：",
+    "index": "索引：",
+    "etag": "Etag：",
+    "close": "关闭"
+  },
+  "export": {
+    "buttonTitle": "将查询结果导出为 CSV/JSON",
+    "button": "导出到文件",
+    "format": "格式",
+    "columns": "列",
+    "allColumns": "全部",
+    "visibleColumns": "可见",
+    "export": "导出"
+  },
+  "display": {
+    "buttonTitle": "选择在结果中显示的文档字段",
+    "button": "显示",
+    "collapseResults": "折叠结果",
+    "expandResults": "展开结果"
+  },
+  "plot": {
+    "selectionLabel": "选择",
+    "buttonTitle": "绘制时间序列数据",
+    "button": "绘制时间序列"
+  },
+  "tabs": {
+    "results": "结果",
+    "spatialMap": "空间地图",
+    "includesRevisions": "Includes（修订）",
+    "includes": "Includes（{{name}}）",
+    "explanations": "说明",
+    "queryPlan": "查询计划",
+    "highlight": "Highlight（{{fieldName}}）",
+    "timings": "耗时"
+  },
+  "explanations": {
+    "columns": {
+      "show": "显示",
+      "showTitle": "显示详细说明",
+      "id": "ID",
+      "explanation": "说明"
+    },
+    "detailsTitle": "{{id}} 的说明"
+  },
+  "revisions": {
+    "columns": {
+      "show": "显示",
+      "showTitle": "显示修订预览",
+      "revision": "修订",
+      "sourceDocument": "源文档",
+      "lastModified": "上次修改时间",
+      "changeVector": "Change Vector"
+    },
+    "detailsTitle": "修订项"
+  },
+  "plan": {
+    "range": "范围：{{low}} ; {{high}}",
+    "boosting": "Boosting：",
+    "boostFactor": "（系数：{{factor}}）",
+    "boostingTitle_true": "Boosting：是",
+    "boostingTitle_false": "Boosting：否",
+    "boostingTitleWithFactor_true": "Boosting：是（系数：{{factor}}）",
+    "boostingTitleWithFactor_false": "Boosting：否（系数：{{factor}}）",
+    "count": "数量：{{value}}",
+    "countApproximate": "数量：约 {{value}}",
+    "countUnknown": "数量：<unknown>",
+    "field": "字段：",
+    "comparer": "比较器 #{{index}}：",
+    "comparerOrder_ascending": "顺序：升序",
+    "comparerOrder_descending": "顺序：降序",
+    "fieldType": "字段类型：{{fieldType}}",
+    "iteratorDirection_backward": "迭代器方向：向后",
+    "iteratorDirection_forward": "迭代器方向：向前",
+    "order_ascending": "顺序：升序",
+    "order_descending": "顺序：降序",
+    "operationType": "操作类型：{{operationName}}"
+  },
+  "timings": {
+    "useLogScale": "使用对数刻度",
+    "cached": "使用缓存的耗时"
+  },
+  "timeSeries": {
+    "tab": "TS - {{documentId}}",
+    "tabDocuments_other": "TS - {{count}} 个文档",
+    "graphFor": "时间序列图：",
+    "tableFor": "时间序列表：",
+    "connectPoints": "连接数据点",
+    "legend": "图例",
+    "valueName": "值 #{{number}}",
+    "localTimeZone": "所有日期均为本地时区"
+  },
+  "explain": {
+    "title": "动态查询说明",
+    "indexUsed": "使用的索引：",
+    "otherCandidates": "其他候选索引：",
+    "indexName": "索引名称",
+    "rejectionReason": "未选用原因",
+    "noOtherCandidates": "没有其他候选索引可处理此查询。",
+    "ok": "确定"
+  },
+  "syntaxDialog": {
+    "close": "关闭",
+    "title": "查询示例",
+    "documentationTitle": "转到 RQL 文档",
+    "tutorial": "RQL 教程",
+    "copyTitle": "复制代码示例",
+    "copied": "示例已复制到剪贴板",
+    "samples": {
+      "simpleCollectionQuery": "简单集合查询",
+      "javaScriptSelect": "使用 JavaScript select",
+      "groupBy": "Group by",
+      "queryingIndex": "查询索引",
+      "vectorSearch": "向量搜索"
+    }
+  }
+}

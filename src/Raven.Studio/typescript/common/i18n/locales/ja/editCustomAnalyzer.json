@@ -1,0 +1,9 @@
+{
+  "heading_new": "新しいカスタムアナライザー",
+  "heading_edit": "カスタムアナライザーを編集",
+  "cancelTitle": "カスタムアナライザーの画面に戻ります",
+  "loadFromFileTitle": "ファイルからカスタムアナライザーを読み込みます",
+  "nameLabel": "アナライザー名",
+  "namePlaceholder": "アナライザー名を入力",
+  "codeLabel": "コード:"
+}

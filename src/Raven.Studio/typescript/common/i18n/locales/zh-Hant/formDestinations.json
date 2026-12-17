@@ -1,0 +1,91 @@
+{
+    "destinations": "目的地",
+    "types": {
+        "local": "本機"
+    },
+    "testCredentials": "測試認證資訊",
+    "overrideViaScript": "透過外部指令碼覆寫組態",
+    "remoteFolderName": "遠端資料夾名稱",
+    "editor": {
+        "destination": "目的地",
+        "apply": "套用組態"
+    },
+    "panel": {
+        "stateEnabled": "已啟用",
+        "stateDisabled": "已停用",
+        "enable": "啟用",
+        "disable": "停用"
+    },
+    "script": {
+        "arguments": "引數",
+        "timeoutPlaceholder": "10000（預設）"
+    },
+    "local": {
+        "folderPath": "資料夾路徑",
+        "backupDirectory": "備份目錄",
+        "nodeTag": "節點標籤：<strong>{{nodeTag}}</strong>",
+        "path": "路徑：<strong>{{path}}</strong>",
+        "freeSpace": "可用空間：<strong>{{freeSpace}}</strong>",
+        "unreachable": "（無法存取路徑）"
+    },
+    "aws": {
+        "region": "區域",
+        "regionSelectPlaceholder": "選取 AWS 區域",
+        "accessKey": "Access Key",
+        "secretKey": "Secret Key",
+        "secretKeyPlaceholder": "輸入 Secret Key",
+        "sessionToken": "Session Token"
+    },
+    "s3": {
+        "provider": "提供者",
+        "customServerUrl": "自訂伺服器 URL",
+        "forcePathStyle": "強制路徑樣式",
+        "forcePathStyleInfo": "是否對 S3 物件強制使用路徑樣式 URL（例如 <code>https://{Server-URL}/{Bucket-Name}</code>，而非 <code>https://{Bucket-Name}.{Server-URL}</code>）",
+        "disableChecksumInfo": "上傳時停用 S3 Checksum 驗證",
+        "bucketName": "Bucket 名稱",
+        "storageClass": "儲存類別"
+    },
+    "glacier": {
+        "vaultName": "Vault 名稱"
+    },
+    "azure": {
+        "accountName": "帳戶名稱",
+        "authentication": "驗證",
+        "accountKey": "帳戶金鑰",
+        "accountKeyPlaceholder": "輸入帳戶金鑰",
+        "sasToken": "SAS 權杖",
+        "sasTokenPlaceholder": "輸入 SAS 權杖",
+        "storageContainer": "儲存體容器"
+    },
+    "googleCloud": {
+        "showCredentials": "顯示認證資訊",
+        "hideCredentials": "隱藏認證資訊",
+        "bucket": "Bucket",
+        "namingGuidelines": "Bucket 命名準則"
+    },
+    "ftp": {
+        "host": "伺服器 URL",
+        "username": "使用者名稱",
+        "password": "密碼",
+        "passwordPlaceholder": "輸入密碼",
+        "certificate": "用戶端憑證",
+        "selectFile": "選取檔案...",
+        "browse": "瀏覽"
+    },
+    "validation": {
+        "atLeastOneDestination": "請至少選取一個目的地",
+        "awsRegionDash": "AWS 區域必須包含「-」，且不能以「-」開頭或結尾",
+        "s3BucketStart": "Bucket 名稱必須以字母或數字開頭",
+        "s3BucketEnd": "Bucket 名稱必須以字母或數字結尾",
+        "s3BucketConsecutivePeriods": "Bucket 名稱不能包含連續的句號",
+        "s3BucketIpAddress": "Bucket 名稱不能採用 IP 位址格式（例如 192.168.5.4）",
+        "azureContainerStart": "容器名稱必須以字母或數字開頭",
+        "azureContainerEnd": "容器名稱必須以字母或數字結尾",
+        "azureContainerConsecutiveDashes": "容器名稱中不允許出現連續的連字號",
+        "googleBucketLength": "Bucket 名稱必須包含 3 到 63 個字元。包含句點的名稱最多可包含 222 個字元，但以句點分隔的每個部分不能超過 63 個字元",
+        "googleBucketAllowedCharacters": "Bucket 名稱只能包含小寫字母、數字、連字號（-）、底線（_）和句點（.）",
+        "googleBucketStart": "Bucket 名稱必須以字母或數字開頭",
+        "googleBucketEnd": "Bucket 名稱必須以字母或數字結尾",
+        "glacierVaultAllowedCharacters": "允許的字元為 a-z、A-Z、0-9、「_」（底線）、「-」（連字號）和「.」（句點）"
+    }
+}

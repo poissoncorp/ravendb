@@ -1,0 +1,30 @@
+{
+  "sharded": {
+    "featureNotAvailable": "功能不可用",
+    "notAvailable": "<icon/> 分片資料庫不支援從其他資料庫移轉資料"
+  },
+  "title": "從其他資料庫移轉資料",
+  "overwriteWarning": "注意：移轉將覆寫所有現有文件。",
+  "migratorPath": {
+    "label": "Migrator 路徑",
+    "info": "對於 RavenDB 4.x 及更高版本，<strong>Raven.Migrator</strong> 可執行檔位於 <strong>Tools</strong> 套件中。<br/>Tools 套件可從 <a>ravendb.net</a> 網站下載。",
+    "definedByAdministrator": "Raven.Migrator 可執行檔的路徑已由管理員定義",
+    "deployTools": "請透過 <a>RavenDB Cloud 入口網站</a>部署 RavenDB Tools",
+    "placeholder": "輸入包含 Raven.Migrator 可執行檔的目錄的完整路徑",
+    "foundTitle": "在指定的路徑下找到了 Raven.Migrator"
+  },
+  "databaseSource": "資料庫來源",
+  "azureEndpointUrl": "Azure 端點 URL",
+  "primaryKey": "主要金鑰",
+  "databaseName": "資料庫名稱",
+  "migrateAllCollections": "移轉所有集合",
+  "collections": "集合",
+  "transformScript": {
+    "toggle": "使用轉換指令碼",
+    "info": "轉換指令碼以 JavaScript 撰寫"
+  },
+  "submit": {
+    "all": "移轉所有集合",
+    "selected_other": "移轉 {{formattedCount}} 個集合"
+  }
+}

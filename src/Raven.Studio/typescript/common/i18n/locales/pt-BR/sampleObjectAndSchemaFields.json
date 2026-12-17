@@ -1,0 +1,17 @@
+{
+  "generateError": "Não foi possível gerar o esquema. Verifique o objeto de exemplo",
+  "sampleObject": {
+    "label": "Objeto de exemplo de resposta",
+    "tooltip": "Este objeto define a estrutura da saída esperada do modelo. Ele não é enviado ao modelo.<br/>O RavenDB o usará para gerar um <strong>esquema JSON</strong>, que será incluído na requisição ao modelo.",
+    "autoGenerateHint": "O servidor gerará um esquema automaticamente a partir deste objeto"
+  },
+  "jsonSchema": {
+    "label": "Esquema JSON",
+    "tooltip": "O esquema JSON define a estrutura e os tipos da saída esperada do modelo.<br/>Este esquema é incluído na requisição ao modelo.<br/><br/>Se você não fornecer um esquema, o RavenDB gerará um automaticamente com base no objeto de exemplo de resposta.<br/><br/>Se você fornecer um objeto de exemplo e um esquema, o esquema terá precedência e será enviado ao modelo.",
+    "viewTitle": "Clique para ver e editar o esquema gerado pelo servidor",
+    "view": "Ver o esquema",
+    "regenerateTitle": "Gerar o esquema novamente a partir do objeto de exemplo de resposta",
+    "regenerate": "Gerar o esquema novamente",
+    "sentToModelHint": "Este esquema será enviado ao modelo"
+  }
+}

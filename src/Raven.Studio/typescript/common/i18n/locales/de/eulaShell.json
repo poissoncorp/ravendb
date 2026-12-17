@@ -1,0 +1,8 @@
+{
+  "title": "RavenDB-Endbenutzer-Lizenzvertrag",
+  "studioVersion": "Studio-Version",
+  "serverVersion": "Server-Version",
+  "unknownRoute": "Unbekannte Route",
+  "routeDoesNotExist": "Die Route {{route}} existiert nicht, Sie werden weitergeleitet ...",
+  "failedToLoadModule": "Das Modul der Route konnte nicht geladen werden!"
+}

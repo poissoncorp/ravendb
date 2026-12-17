@@ -1,0 +1,20 @@
+{
+  "title": "管理員 JS 主控台",
+  "warning": {
+    "title": "警告",
+    "message": "除非確定自己在做什麼，否則請勿使用主控台。在管理員主控台中執行指令碼可能導致伺服器當機、資料遺失或其他無法復原的損害。"
+  },
+  "scriptTarget": "指令碼目標",
+  "targets": {
+    "server": "伺服器",
+    "orchestrator": "{{name}}（協調器）"
+  },
+  "accessibleVariable": "在指令碼中可透過 <code>{{variable}}</code> 變數存取",
+  "script": "指令碼",
+  "scriptResult": "指令碼結果",
+  "about": {
+    "intro": "<strong>管理員 JS 主控台</strong>是一項專用功能，主要用於排查並解決伺服器錯誤。它提供與底層系統互動的直接介面，可執行指令碼來完成複雜的伺服器作業。",
+    "usage": "它主要供系統管理員或 RavenDB 技術支援人員進行進階疑難排解和修復。",
+    "docsLink": "說明文件 - 管理員 JS 主控台"
+  }
+}

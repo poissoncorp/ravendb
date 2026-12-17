@@ -1,0 +1,42 @@
+{
+  "items": {
+    "datafile": "数据文件",
+    "tables": "表",
+    "trees": "树",
+    "free": "空闲",
+    "preAllocatedBuffers": "预分配缓冲区",
+    "preAllocatedBuffersSpace": "预分配缓冲区空间",
+    "structure": "结构",
+    "tableData": "表数据",
+    "indexes": "索引",
+    "journals": "Journal",
+    "journal": "Journal #{{number}}",
+    "temporaryFiles": "临时文件"
+  },
+  "size": {
+    "preAllocatedTitle": "已预留 {{originalSize}}，其中 {{allocatedSize}} 可用",
+    "preAllocated": "{{allocatedSize}}（共 {{originalSize}}）",
+    "streamTitle": "流长度：{{length}} / 分配总量：{{allocatedSize}}"
+  },
+  "tooltip": {
+    "name": "名称：{{name}}",
+    "type": "类型：<strong>{{type}}</strong>",
+    "entries": "条目：<strong>{{entries}}</strong>",
+    "size": "大小：<strong>{{size}}</strong>"
+  },
+  "table": {
+    "type": "类型",
+    "name": "名称",
+    "pages": "页数",
+    "entries": "条目",
+    "dataAndJournals": "数据 + Journal",
+    "temporaryBuffers": "临时缓冲区",
+    "size": "大小（∑ {{size}}）",
+    "size_total": "总大小（∑ {{size}}）",
+    "percentOfTotal": "占总量 %",
+    "disabled": "已禁用",
+    "loadError": "加载错误",
+    "storedInJournalsDirectory": "存储在 Journal 目录中"
+  },
+  "loadDatabasesError": "无法加载数据库"
+}

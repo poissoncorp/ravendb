@@ -1,0 +1,7 @@
+{
+    "aceEditor": {
+        "fullScreenHint": "Shift+F11 キーで全画面表示にします",
+        "enterFullScreen": "Shift + F11 キーで全画面表示にします",
+        "leaveFullScreen": "Shift + F11 キーまたは Esc キーで全画面表示を終了します"
+    }
+}

@@ -1,0 +1,54 @@
+{
+  "analyzers": {
+    "deleteSucceeded": "已删除服务器级自定义分析器：{{name}}",
+    "deleteFailed": "无法删除服务器级自定义分析器：{{name}}",
+    "getFailed": "无法获取服务器级自定义分析器",
+    "saveSucceeded": "已保存服务器级自定义分析器 {{name}}",
+    "saveFailed": "无法保存服务器级自定义分析器"
+  },
+  "connectionStrings": {
+    "deleteSucceeded": "已删除服务器级连接字符串：{{name}}",
+    "deleteFailed": "无法删除服务器级连接字符串：{{name}}",
+    "getFailed": "无法获取服务器级连接字符串",
+    "saveFailed": "无法保存服务器级连接字符串",
+    "saveSucceeded": "服务器级连接字符串已保存",
+    "testFailed": {
+      "ai": "无法测试 AI 连接",
+      "amazonSqs": "无法测试 Amazon SQS 服务器连接",
+      "azureQueueStorage": "无法测试 Azure Queue Storage 服务器连接",
+      "azureServiceBus": "无法测试 Azure Service Bus 服务器连接",
+      "elasticSearch": "无法测试 Elasticsearch 连接",
+      "kafka": "无法测试 Kafka 服务器连接",
+      "rabbitMq": "无法测试 RabbitMQ 服务器连接",
+      "snowflake": "无法测试 Snowflake 连接",
+      "sql": "无法测试 SQL 连接"
+    }
+  },
+  "sorters": {
+    "deleteSucceeded": "已删除服务器级自定义排序器：{{name}}",
+    "deleteFailed": "无法删除服务器级自定义排序器：{{name}}",
+    "getFailed": "无法获取服务器级自定义排序器",
+    "saveSucceeded": "已保存服务器级自定义排序器 {{name}}",
+    "saveFailed": "无法保存服务器级自定义排序器"
+  },
+  "tasks": {
+    "deleteFailed": "无法删除服务器级 {{type}} 任务：{{name}}",
+    "getFailed": "无法获取服务器级任务：{{name}}",
+    "getAllFailed": "无法获取所有服务器级任务",
+    "getBackupConfigFailed": "无法获取服务器级配置",
+    "getBackupLocationFailed": "无法计算完整备份路径",
+    "getInfoFailed": "无法获取服务器级 {{type}} 任务 {{name}} 的信息。",
+    "backupSaved_created": "服务器级备份任务已创建",
+    "backupSaved_updated": "服务器级备份任务已更新",
+    "saveBackupFailed": "无法保存服务器级备份任务：{{name}}",
+    "externalReplicationSaved_created": "服务器级外部复制任务已创建",
+    "externalReplicationSaved_updated": "服务器级外部复制任务已更新",
+    "saveExternalReplicationFailed": "无法保存服务器级外部复制任务：{{name}}",
+    "toggleFailed_disable": "无法禁用服务器级任务 {{name}}。",
+    "toggleFailed_enable": "无法启用服务器级任务 {{name}}。"
+  },
+  "backupCredentials": {
+    "testFailed": "无法测试连接",
+    "connectionFailed": "连接 {{type}} 失败"
+  }
+}

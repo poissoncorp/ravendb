@@ -1,0 +1,28 @@
+{
+    "filterPlaceholder": "Filtrer les index",
+    "filterTitle": "Filtrer les index (Alt+/)",
+    "expandTitle": "Développer les détails des statistiques d'E/S des index",
+    "expand": "Développer",
+    "collapseTitle": "Réduire les détails des statistiques d'E/S des index",
+    "collapse": "Réduire",
+    "exportTitle": "Exporter le graphique actuel des statistiques d'E/S dans un fichier",
+    "export": "Exporter",
+    "import": "Importer",
+    "importTitle": "Importer un fichier de graphique des statistiques d'E/S",
+    "legend": {
+        "compression": "Compression",
+        "journalWrite": "Écriture du journal",
+        "dataFlush": "Flush des données",
+        "dataSync": "Synchronisation des données"
+    },
+    "bufferUsage": "Utilisation du buffer de données : {{usage}} %",
+    "bufferFull": "Le buffer de données est plein, effacez les données du graphique pour continuer",
+    "clearSelection": "Effacer la sélection",
+    "closeImportTitle": "Revenir au graphique des statistiques d'E/S actuellement sélectionné",
+    "closeImport": "Fermer l'importation ({{fileName}})",
+    "monitoring": "Suivi (tail -f)",
+    "clearGraph": "Effacer le graphique",
+    "noData": "Aucune donnée.",
+    "loading": "Chargement...",
+    "connecting": "Tentative de connexion"
+}

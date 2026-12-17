@@ -1,0 +1,56 @@
+{
+  "titleFallback": "AI 智能体",
+  "loadError": "无法加载配置",
+  "tokensUsed": "已使用的 Token：{{tokens}}",
+  "disabledBadge": "已禁用",
+  "about": {
+    "chatView": "在此聊天视图中，可向智能体发送用户提示词，这些提示词会转发给 LLM，并接收其回复，从而与智能体交互。",
+    "tools": "必要时，LLM 可以指示智能体调用预定义的工具，用于运行查询并从数据库检索数据，或执行特定操作。",
+    "interaction": "可以查看智能体与 LLM 之间的完整交互，包括对话期间触发的工具调用。在聊天显示和原始数据格式之间切换，即可查看每个用户请求的处理方式。",
+    "storage": "聊天会话保存在 <code>@conversations</code> 集合中的专用文档里。"
+  },
+  "newChat": "新建聊天",
+  "newChatTitle": "点击使用此智能体与 LLM 开始新的聊天",
+  "editDocument": "编辑文档",
+  "editConfiguration": "编辑配置",
+  "rawData": "原始数据",
+  "rawDataTitle": "开启后，以原始数据格式查看聊天通信",
+  "persistence": {
+    "heading": "定义对话 ID 或前缀以及过期时间",
+    "headingInfo": "聊天对话以文档形式存储在 <code>@conversations</code> 集合中。<br/><br/>可配置文档 ID 前缀，以及这些文档是否在一段时间后过期。",
+    "idPrefixLabel": "对话 ID 或前缀",
+    "idPrefixInfo": "使用此智能体创建的每个已保存聊天的文档 ID 所用的前缀。",
+    "idPrefixPlaceholder": "例如 Chats/",
+    "enableExpiration": "启用文档过期",
+    "setExpiration": "设置过期时间",
+    "setExpirationInfo": "开启后，对话文档会在指定时间后自动删除。<br/>如果禁用，这些文档将被永久保留。"
+  },
+  "documentUpdated": "此文档已更新。要在聊天中查看最新版本，请<button>点击此处刷新</button>。",
+  "documentDeleted": "此文档已删除，<a>点击此处查看最近的对话</a>。",
+  "attachments": {
+    "dropzoneIconsAlt": "文件图标",
+    "dropzoneTitle": "拖放文件以将其添加到对话",
+    "supportedTypes": "支持的类型：{{types}}",
+    "unsupportedFileType": "不支持的文件类型：{{files}}",
+    "removeTitle": "移除附件",
+    "addTitle": "添加附件",
+    "chooseLocation": "选择位置",
+    "localFiles": "本地文件",
+    "documentAttachments": "文档附件",
+    "documentId": "文档 ID",
+    "documentIdPlaceholder": "输入文档 ID 前缀",
+    "noDocuments": "未找到文档",
+    "addToPrompt": "添加到提示词",
+    "loadError": "无法加载附件",
+    "noAttachments": "未找到附件",
+    "selectAtLeastOne": "请至少选择一个附件"
+  },
+  "prompt": {
+    "placeholder": "向智能体提问",
+    "required_other": "提示词为必填",
+    "position": "第 {{current}} 个，共 {{total}} 个",
+    "addTitle": "添加提示词",
+    "addAnother": "再添加一个提示词",
+    "remove": "移除提示词"
+  }
+}

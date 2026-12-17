@@ -1,0 +1,215 @@
+{
+  "zone_local": "Local",
+  "zone_utc": "UTC",
+  "dateWithZone_local": "{{date}} (local)",
+  "dateWithZone_utc": "{{date}}Z (UTC)",
+  "valueNumber": "Valor nº {{index}}",
+  "aggregation": {
+    "first": "Primeiro",
+    "last": "Último",
+    "min": "Mínimo",
+    "max": "Máximo",
+    "sum": "Soma",
+    "count": "Contagem"
+  },
+  "header": {
+    "goToDocument": "Ir para o documento: {{documentId}}",
+    "timeSeriesLabel": "Série temporal",
+    "rawData": "Estes são dados brutos",
+    "rawDataInfo": {
+      "rawData": "Os dados abaixo são <strong>dados brutos da série temporal</strong>. As entradas podem ser editadas conforme necessário.",
+      "aggregation": "Os dados brutos podem ser agregados pelo período configurado na tela <a>Configurações de séries temporais</a>."
+    },
+    "rollupData": "Dados gerados por <a>políticas de séries temporais</a>",
+    "rollupInfo": {
+      "notRawData": "Os dados abaixo não são dados brutos.",
+      "rolledUp": "Cada entrada é um <strong>dado de rollup</strong>, agregado para um <strong>período específico</strong> definido por uma <a>política de séries temporais</a>.",
+      "availability": "Os dados de rollup só ficam disponíveis quando o período de agregação definido pela política termina."
+    },
+    "moreThanFiveValues": "As entradas desta série temporal têm mais de 5 valores. Nenhum dado será gerado pelas <a>políticas de rollup.</a>"
+  },
+  "toolbar": {
+    "creatingNew": "<criando nova>",
+    "newEntryTitle": "Adicionar entrada à série temporal: {{name}}",
+    "newEntry": "Nova entrada",
+    "toggleDropdown": "Alternar menu suspenso",
+    "addTimeSeries": "Adicionar série temporal",
+    "deleteButton_all": "Excluir tudo",
+    "deleteButton_range": "Excluir intervalo",
+    "deleteButton_selection": "Excluir seleção",
+    "timezoneTitle": "Fuso horário usado para exibir os timestamps abaixo",
+    "timezone": "Fuso horário:",
+    "utcTitle": "Exibir os timestamps em UTC (como os dados são armazenados)",
+    "localTitle": "Exibir os timestamps no fuso horário local do navegador",
+    "filter": "Filtrar",
+    "plot": "Gráfico",
+    "plotRawTitle": "Exibir a série temporal em gráfico como dados brutos (sem agrupamento)",
+    "plotRaw": "Dados brutos",
+    "plotGrouped": {
+      "secondsTitle": "Exibir a série temporal em gráfico agrupada por segundos",
+      "seconds": "Agrupado por segundos",
+      "minutesTitle": "Exibir a série temporal em gráfico agrupada por minutos",
+      "minutes": "Agrupado por minutos",
+      "hoursTitle": "Exibir a série temporal em gráfico agrupada por horas",
+      "hours": "Agrupado por horas",
+      "daysTitle": "Exibir a série temporal em gráfico agrupada por dias",
+      "days": "Agrupado por dias",
+      "monthsTitle": "Exibir a série temporal em gráfico agrupada por meses",
+      "months": "Agrupado por meses",
+      "quartersTitle": "Exibir a série temporal em gráfico agrupada por trimestres",
+      "quarters": "Agrupado por trimestres",
+      "yearsTitle": "Exibir a série temporal em gráfico agrupada por anos",
+      "years": "Agrupado por anos"
+    },
+    "plotQueryName": "Série temporal: {{name}} (ID do documento: {{documentId}})"
+  },
+  "grid": {
+    "edit": "Editar",
+    "editTitle": "Editar item",
+    "date_local": "Data (local)",
+    "date_utc": "Data (UTC)",
+    "aggregatedValueNumber": "{{aggregation}} (Valor nº {{index}})",
+    "notAvailable": "n/d",
+    "tag": "Tag",
+    "empty": "Nenhuma entrada por enquanto."
+  },
+  "notFound": "Não foi possível encontrar a série temporal: {{name}}",
+  "unableToFind": "Não foi possível encontrar a série temporal com o nome: {{name}}",
+  "deletedValues": "Valores da série temporal excluídos",
+  "filterBadge": {
+    "between_local": "Entre {{start}} - {{end}} (local)",
+    "between_utc": "Entre {{start}} - {{end}} (UTC)",
+    "before_local": "Antes de {{end}} (local)",
+    "before_utc": "Antes de {{end}} (UTC)",
+    "after_local": "Depois de {{start}} (local)",
+    "after_utc": "Depois de {{start}} (UTC)",
+    "editTitle": "Editar filtro",
+    "clearTitle": "Limpar filtro"
+  },
+  "filterModal": {
+    "title": "Filtrar série temporal",
+    "description": "Filtre os pontos de dados ocorridos entre os timestamps inicial e final especificados.",
+    "completeRange": "Complete o intervalo para aplicar.",
+    "apply": "Aplicar filtro"
+  },
+  "rangePicker": {
+    "presets": {
+      "today": "Hoje",
+      "last3Days": "Últimos 3 dias",
+      "last7Days": "Últimos 7 dias",
+      "thisWeek": "Esta semana",
+      "thisMonth": "Este mês",
+      "lastYear": "Último ano",
+      "untilToday": "Até hoje",
+      "until3DaysAgo": "Até 3 dias atrás",
+      "until7DaysAgo": "Até 7 dias atrás",
+      "until30DaysAgo": "Até 30 dias atrás",
+      "untilStartOfWeek": "Até o início da semana",
+      "untilStartOfMonth": "Até o início do mês",
+      "untilStartOfYear": "Até o início do ano",
+      "sinceToday": "Desde hoje",
+      "since3DaysAgo": "Desde 3 dias atrás",
+      "since7DaysAgo": "Desde 7 dias atrás",
+      "since30DaysAgo": "Desde 30 dias atrás",
+      "sinceStartOfWeek": "Desde o início da semana",
+      "sinceStartOfMonth": "Desde o início do mês",
+      "sinceStartOfYear": "Desde o início do ano"
+    },
+    "timezone": "Fuso horário",
+    "mode": {
+      "between": "Entre",
+      "before": "Antes de",
+      "after": "Depois de"
+    },
+    "startDate": "Data inicial",
+    "endDate": "Data final",
+    "date": "Data",
+    "time": "Hora",
+    "endBeforeStart": "A data final deve ser maior ou igual à data inicial.",
+    "summary": {
+      "between_local": "Inclui todas as entradas entre <strong>{{start}}</strong> e <strong>{{end}}</strong> (local).",
+      "between_utc": "Inclui todas as entradas entre <strong>{{start}}</strong> e <strong>{{end}}</strong> (UTC).",
+      "before_local": "Inclui todas as entradas anteriores a <strong>{{end}}</strong> (local).",
+      "before_utc": "Inclui todas as entradas anteriores a <strong>{{end}}</strong> (UTC).",
+      "after_local": "Inclui todas as entradas posteriores a <strong>{{start}}</strong> (local).",
+      "after_utc": "Inclui todas as entradas posteriores a <strong>{{start}}</strong> (UTC)."
+    }
+  },
+  "datePicker": {
+    "previousMonth": "Mês anterior",
+    "month": "Mês",
+    "year": "Ano",
+    "nextMonth": "Próximo mês"
+  },
+  "timePicker": {
+    "hour": "Hora",
+    "minute": "Min",
+    "second": "Seg",
+    "now": "Agora",
+    "apply": "Aplicar"
+  },
+  "deleteRangeModal": {
+    "title": "Excluir intervalo",
+    "description": "Exclui permanentemente todos os pontos de dados do intervalo especificado em <strong>{{name}}</strong>. Esta ação não pode ser desfeita.",
+    "checkingCount": "Verificando quantas entradas correspondem a este intervalo…",
+    "countFailed": "Não foi possível determinar quantas entradas correspondem a este intervalo. Você ainda pode excluir, mas a quantidade é desconhecida.",
+    "emptyRange": "Nenhuma entrada corresponde a este intervalo, então não há nada para excluir.",
+    "willBeDeleted_one": "<strong>{{formattedCount}} entrada</strong> será excluída.",
+    "willBeDeleted_other": "<strong>{{formattedCount}} entradas</strong> serão excluídas.",
+    "willBeDeleted_many": "<strong>{{formattedCount}} entradas</strong> serão excluídas.",
+    "tooManyToCount": "Este intervalo contém mais entradas do que é possível contar aqui.",
+    "deleting": {
+      "between_local": "Você está excluindo as entradas de {{start}} a {{end}} (local), incluindo os dois limites.",
+      "between_utc": "Você está excluindo as entradas de {{start}} a {{end}} (UTC), incluindo os dois limites.",
+      "upTo_local": "Você está excluindo todas as entradas até {{end}} (local), inclusive.",
+      "upTo_utc": "Você está excluindo todas as entradas até {{end}} (UTC), inclusive.",
+      "from_local": "Você está excluindo todas as entradas a partir de {{start}} (local).",
+      "from_utc": "Você está excluindo todas as entradas a partir de {{start}} (UTC).",
+      "all": "Você está excluindo todas as entradas."
+    },
+    "narrowRange": "Reduza o intervalo para ver a quantidade exata.",
+    "cannotBeUndone": "Esta ação não pode ser desfeita.",
+    "completeRange": "Complete o intervalo para excluir.",
+    "noEntries": "Nenhuma entrada corresponde a este intervalo.",
+    "deletingProgress": "Excluindo…",
+    "deleteButton": "Excluir intervalo",
+    "deleteCount_one": "Excluir {{formattedCount}} entrada",
+    "deleteCount_other": "Excluir {{formattedCount}} entradas",
+    "deleteCount_many": "Excluir {{formattedCount}} entradas"
+  },
+  "deleteDialog": {
+    "title": "Excluir entradas da série temporal",
+    "deletingAll": "Você está excluindo <strong>todas</strong> as entradas da série temporal <strong>{{name}}</strong>.",
+    "deletingSelection_one": "Você está excluindo <strong>{{formattedCount}}</strong> entrada da série temporal <strong>{{name}}</strong>.",
+    "deletingSelection_other": "Você está excluindo <strong>{{formattedCount}}</strong> entradas da série temporal <strong>{{name}}</strong>.",
+    "deletingSelection_many": "Você está excluindo <strong>{{formattedCount}}</strong> entradas da série temporal <strong>{{name}}</strong>."
+  },
+  "entry": {
+    "documentId": "ID do documento",
+    "createIncremental": "Criar uma série temporal incremental",
+    "incrementalInfo": {
+      "incremental": "A <strong>série temporal incremental</strong> permite incrementar ou decrementar valores por um delta.<br/>O conteúdo total do valor é o conteúdo mesclado de todos os nós.",
+      "regular": "Nas <strong>séries temporais regulares</strong>, os valores modificados substituem o valor atual."
+    },
+    "seriesName": "Nome da série",
+    "seriesNamePlaceholder_incremental": "INC:Nome da série temporal",
+    "seriesNamePlaceholder_regular": "Nome da série temporal",
+    "timestamp": "Timestamp",
+    "timestampPlaceholder": "Digite o timestamp",
+    "localAddon": "(local)",
+    "invalidDate": "Data inválida",
+    "tag": "Tag",
+    "tagPlaceholder": "Digite a tag (opcional)",
+    "showValuesPerNode": "Mostrar valores por nó",
+    "values": "Valores",
+    "removeValue": "Remover valor",
+    "totalValue": "Valor total",
+    "incrementBy": "Incrementar em",
+    "node": "Nó {{nodeTag}}",
+    "databaseId": "ID do banco de dados: {{databaseId}}",
+    "addValue": "Adicionar valor",
+    "rollupNote": "Observação: os valores desta série temporal são o resultado de uma política de rollup predefinida.",
+    "rollupImpact": "Editar ou excluir qualquer valor pode afetar outras agregações e consultas.",
+    "tooManyValues": "Atenção: os dados agregados de rollup não são criados para uma série temporal se uma entrada tiver mais de 5 valores."
+  }
+}

@@ -1,0 +1,322 @@
+{
+    "notAvailable": "N/D",
+    "yes": "Sim",
+    "no": "Não",
+    "collapse": "Recolher",
+    "expand": "Expandir",
+    "error": "Erro",
+    "reset": "Redefinir",
+    "loading": "Carregando...",
+    "copyToClipboard": "Copiar para a área de transferência",
+    "serverWideTasks": "Tarefas em todo o servidor",
+    "taskType": {
+        "internalReplication": "Replicação interna",
+        "externalReplication": "Replicação externa",
+        "replicationHub": "Replication Hub",
+        "replicationSink": "Replication Sink",
+        "periodicBackup": "Backup periódico",
+        "subscription": "Assinatura",
+        "cdcSink": "CDC Sink",
+        "amazonSqsEtl": "ETL do Amazon SQS",
+        "azureQueueStorageEtl": "ETL do Azure Queue Storage",
+        "azureServiceBusSink": "Azure Service Bus Sink",
+        "embeddingsGeneration": "Geração de embeddings",
+        "genAi": "GenAI",
+        "kafkaSink": "Kafka Sink",
+        "rabbitMqSink": "RabbitMQ Sink"
+    },
+    "header": {
+        "addTask_ai": "Adicionar tarefa de IA",
+        "addTask_database": "Adicionar tarefa do banco de dados",
+        "serverWideTasksTitle": "Ir para a tela de tarefas em todo o servidor"
+    },
+    "about": {
+        "intro": "<strong>As tarefas em andamento são trabalhos atribuídos ao banco de dados</strong>.<br/> Alguns exemplos: fazer o backup periódico do banco de dados, replicar para outra instância do RavenDB ou transferir dados para sistemas externos, como Kafka, RabbitMQ, Azure Queue Storage etc.",
+        "thisView": "<strong>Esta tela lista todas as tarefas em andamento definidas para o banco de dados.</strong><br/> Clique no botão \"Adicionar tarefa do banco de dados\" para ver todas as tarefas disponíveis e escolher uma da lista.",
+        "background": "<strong>Executada em segundo plano</strong>,<br/> cada tarefa em andamento é tratada por um nó designado entre os nós do grupo de bancos de dados:",
+        "responsibleNode": "Para cada tarefa, você pode especificar qual nó será o responsável por ela e se o cluster pode atribuir outro nó quando esse estiver inativo.",
+        "clusterDecides": "Se nenhum nó for especificado, o cluster decidirá qual nó tratará a tarefa.",
+        "docsLink": "Documentação - Tarefas em andamento"
+    },
+    "filter": {
+        "nameLabel": "Filtrar por nome",
+        "namePlaceholder": "por ex. Geração de embeddings",
+        "nameTitle": "Filtrar tarefas em andamento",
+        "typeLabel": "Filtrar por tipo",
+        "all": "Todos"
+    },
+    "filterType": {
+        "ai": "IA",
+        "replication": "Replicação",
+        "etl": "ETL",
+        "sink": "Sink",
+        "backup": "Backup",
+        "subscription": "Assinatura"
+    },
+    "selectActions": {
+        "selectAllTitle": "Selecionar tudo ou nada",
+        "selectAll": "Selecionar tudo",
+        "selected_one": "<strong>{{count}}</strong> selecionada",
+        "selected_many": "<strong>{{count}}</strong> selecionadas",
+        "selected_other": "<strong>{{count}}</strong> selecionadas",
+        "setStateTitle": "Definir o estado (ativada/desativada) das tarefas em andamento selecionadas",
+        "setState": "Definir estado",
+        "enable": "Ativar",
+        "disable": "Desativar"
+    },
+    "subscriptionsLimit": {
+        "cluster_limitReached": "O cluster atingiu o <strong>número máximo de assinaturas</strong> por cluster que sua licença permite <strong>({{used}}/{{limit}})</strong><br/><strong><a>Faça upgrade da licença</a> </strong>para adicionar mais",
+        "cluster_closeToLimit": "O cluster está chegando ao <strong>número máximo de assinaturas</strong> por cluster que sua licença permite <strong>({{used}}/{{limit}})</strong><br/><strong><a>Faça upgrade da licença</a> </strong>para adicionar mais",
+        "database_limitReached": "O banco de dados atingiu o <strong>número máximo de assinaturas</strong> por banco de dados que sua licença permite <strong>({{used}}/{{limit}})</strong><br/><strong><a>Faça upgrade da licença</a> </strong>para adicionar mais",
+        "database_closeToLimit": "O banco de dados está chegando ao <strong>número máximo de assinaturas</strong> por banco de dados que sua licença permite <strong>({{used}}/{{limit}})</strong><br/><strong><a>Faça upgrade da licença</a> </strong>para adicionar mais"
+    },
+    "empty": "Nenhuma tarefa foi criada para este grupo de bancos de dados.",
+    "connectionDetailsLoadError": "Não foi possível obter os detalhes da conexão do cliente",
+    "sections": {
+        "ai": "IA",
+        "replication": "Replicação",
+        "backups": "Backups",
+        "subscriptions": "Assinaturas",
+        "etl": "ETL (RavenDB ⇛ DESTINO)",
+        "sink": "SINK (ORIGEM ⇛ RavenDB)"
+    },
+    "addTask": {
+        "title_ai": "Adicionar tarefa de IA",
+        "title_database": "Adicionar tarefa do banco de dados",
+        "clusterWideHint": "Precisa de uma tarefa em todo o cluster? Veja:",
+        "searchLabel": "Pesquisar por nome",
+        "searchPlaceholder": "por ex. Replicação externa",
+        "searchTitle": "Filtrar tarefas",
+        "categoryFilterLabel": "Filtrar por categoria",
+        "about": {
+            "intro": "Escolha uma tarefa em andamento para definir e adicionar ao banco de dados.<br/>Os tipos de tarefa podem ser filtrados por categoria ou pesquisados por nome.",
+            "categoriesIntro": "As categorias disponíveis são:",
+            "categories": {
+                "ai": "IA",
+                "replication": "Replicação",
+                "backups": "Backups",
+                "subscriptions": "Assinaturas",
+                "etl": "ETL (do RavenDB para destinos externos)",
+                "sink": "Sink (de origens externas para o RavenDB)"
+            }
+        }
+    },
+    "taskDetails": {
+        "toggleTitle": "Clique para ver os detalhes",
+        "type": "Tipo",
+        "identifier": "Identificador",
+        "identifierCopied": "O identificador foi copiado para a área de transferência",
+        "nextBatchStartingPoint": "Ponto de partida do próximo lote",
+        "changeVectorCopied": "O Change Vector foi copiado para a área de transferência",
+        "replicationDelayTime": "Tempo de atraso da replicação",
+        "nodeUrl": "URL do nó",
+        "bootstrapServers": "Bootstrap Servers",
+        "destination": "Destino",
+        "destinationTitle": "Destino <database>@<server>",
+        "destinationDescription": "Descrição do destino",
+        "destinationDatabase": "Banco de dados de destino",
+        "actualDestinationUrl": "URL real do destino",
+        "topologyDiscoveryUrls": "URLs de descoberta de topologia",
+        "healthStatus": "Estado de integridade",
+        "healthPopover": {
+            "healthy": "Esta tarefa está íntegra, sem erros ou com uma taxa de erros baixa.",
+            "impaired": "Esta tarefa precisa de atenção porque a taxa de erros aumentou.",
+            "failed": "Esta tarefa precisa de atenção porque a taxa de erros é alta."
+        },
+        "errors": "Erros",
+        "errorsPerNode": "Erros por nó"
+    },
+    "replicationSink": {
+        "hubName": "Nome do Hub",
+        "mode": "Modo",
+        "hubDatabase": "Banco de dados do Hub",
+        "actualHubUrl": "URL real do Hub",
+        "topologyDiscoveryUrl": "URL de descoberta de topologia",
+        "hubCursor": "Cursor do Hub",
+        "sinkCursor": "Cursor do Sink"
+    },
+    "replicationHub": {
+        "delayTime": "Tempo de atraso da replicação",
+        "mode": "Modo de replicação",
+        "hasFiltering": "Tem filtro",
+        "hasFilteringYes": "Verdadeiro",
+        "hasFilteringNo": "Falso",
+        "noMatchingSinks": "Nenhum Sink corresponde aos filtros selecionados",
+        "noSinks": "Nenhum Sink conectado"
+    },
+    "sinksHeader": {
+        "title": "Replication Sinks",
+        "filterTitle": "Filtrar Sinks",
+        "toggleAllTitle_collapse": "Recolher todos os Sinks",
+        "toggleAllTitle_expand": "Expandir todos os Sinks",
+        "resultsCount_one": "<strong>{{visible}}</strong> de {{total}} Sink",
+        "resultsCount_many": "<strong>{{visible}}</strong> de {{total}} Sinks",
+        "resultsCount_other": "<strong>{{visible}}</strong> de {{total}} Sinks",
+        "resultsStatus_one": "{{visible}} de {{total}} Sink exibido",
+        "resultsStatus_many": "{{visible}} de {{total}} Sinks exibidos",
+        "resultsStatus_other": "{{visible}} de {{total}} Sinks exibidos",
+        "sortedByTitle": "Ordenado por {{field}}: {{direction}}",
+        "sortByLabel": "Ordenar por:",
+        "sortMenuTitle": "Ordenar",
+        "sortFieldAriaLabel": "Ordenar por",
+        "sortDirectionAriaLabel": "Direção da ordenação",
+        "ascending": "Crescente",
+        "descending": "Decrescente",
+        "problemsFirst": "Com problemas primeiro",
+        "healthyFirst": "Sem problemas primeiro"
+    },
+    "sinkFilters": {
+        "databaseName": "Nome do banco de dados do Sink",
+        "databaseNamePlaceholder": "por ex. Orders",
+        "url": "URL real do Sink",
+        "urlPlaceholder": "por ex. sink.example.com",
+        "state": "Estado da replicação",
+        "status": "Status da replicação",
+        "hasErrors": "Com erros",
+        "node": "Nó que processa o Sink",
+        "nodeOption": "Nó {{nodeTag}}"
+    },
+    "sinkReplicationState": {
+        "upToDate": "Atualizada",
+        "running": "Em execução",
+        "disabled": "Desativada",
+        "unknown": "Desconhecida"
+    },
+    "sinkConnectionStatus": {
+        "none": "Nenhuma",
+        "active": "Ativa",
+        "notActive": "Inativa",
+        "reconnect": "Reconectar",
+        "notOnThisNode": "Não está neste nó"
+    },
+    "connectedSink": {
+        "nameTitle": "Banco de dados do Sink: {{database}}",
+        "toggleDetailsTitle_collapse": "Recolher os detalhes da distribuição de {{database}}",
+        "toggleDetailsTitle_expand": "Expandir os detalhes da distribuição de {{database}}",
+        "actualSinkUrl": "URL real do Sink",
+        "replicationStatus": "Status da replicação",
+        "errorDetailsTitle": "Mostrar detalhes do erro"
+    },
+    "periodicBackup": {
+        "backupType": {
+            "incremental": "Incremental",
+            "snapshot": "Snapshot",
+            "full": "Backup completo"
+        },
+        "noBackupDestinations": "Nenhum destino de backup",
+        "backupInProgressOnNode": "Backup em andamento no nó {{nodeTag}}",
+        "noDestinationsDefined": "Nenhum destino definido",
+        "neverBackedUp": "Nenhum backup feito até agora",
+        "nextBackup": "em {{duration}} ({{backupType}}) ",
+        "nextBackup_delayed": "em {{duration}} ({{backupType}}), backup adiado de: {{date}}",
+        "noBackupsRemoved": "Nenhum backup será removido",
+        "destinations": "Destinos",
+        "lastExecutedOnNode": "Última execução no nó",
+        "lastBackup_full": "Último backup completo",
+        "lastBackup_snapshot": "Último snapshot",
+        "lastIncrementalBackup": "Último backup incremental",
+        "nextEstimatedBackup": "Próximo backup estimado",
+        "backupNowTitle": "Clique para disparar a tarefa de backup agora",
+        "showBackupProgress": "Mostrar o progresso do backup",
+        "backupNow": "Fazer backup agora",
+        "backupStarted": "Backup iniciado",
+        "backupStartedValue": "{{duration}} ({{backupType}})",
+        "retentionPolicy": "Política de retenção",
+        "encrypted": "O backup é criptografado",
+        "notEncrypted": "O backup não é criptografado",
+        "serverWideStatusInfo": "O estado pode ser gerenciado na página de tarefas em todo o servidor",
+        "backupNowDialog": {
+            "title": "Fazer backup agora",
+            "selectType": "Selecione o tipo de backup",
+            "incremental": "Backup incremental"
+        }
+    },
+    "subscription": {
+        "shard": "Shard",
+        "changeVector": "Change Vector",
+        "changeVectorNotAvailable": "ainda indisponível",
+        "lastBatchAckTime": "Hora da última confirmação de lote",
+        "lastClientConnectionTime": "Hora da última conexão de cliente",
+        "changeVectorForNextBatch": "Change Vector do próximo lote",
+        "connectedClients": "Clientes conectados",
+        "subscriptionMode": "Modo da assinatura",
+        "noClientsConnected": "Nenhum cliente conectado",
+        "connectionStrategy": "Estratégia de conexão",
+        "clientUri": "URI do cliente",
+        "disconnectTitle": "Desconectar o cliente desta assinatura (cancelar a inscrição do cliente)",
+        "disconnect": "Desconectar"
+    },
+    "cdcSink": {
+        "factoryName": "Nome da factory",
+        "skipInitialLoad": "Ignorar a carga inicial",
+        "lastCheckpoint": "Último checkpoint",
+        "tables": "Tabelas",
+        "tablesEnabled": "{{enabled}} / {{total}} ativadas",
+        "lastBatchTime": "Hora do último lote",
+        "timeSinceLastBatch": "Tempo desde o último lote",
+        "lastActivityTime": "Hora da última atividade",
+        "timeSinceLastActivity": "Tempo desde a última atividade"
+    },
+    "distribution": {
+        "node": "Nó",
+        "status": "Status",
+        "lastDbEtag": "Último Etag do banco de dados",
+        "lastSentEtag": "Último Etag enviado",
+        "connectionStatus": "Status da conexão",
+        "errors": "Erros",
+        "healthStatus": "Estado de integridade",
+        "transactionalIds": "IDs transacionais",
+        "state": "Estado",
+        "nextBatchRetryTime": "Próxima tentativa do lote: <b>{{time}}</b>",
+        "retryNow": "Tentar novamente agora",
+        "viewError": "Ver erro",
+        "noStoredErrors": "Nenhum erro está armazenado no momento. O estado de integridade reflete a atividade recente de erros e voltará ao normal automaticamente à medida que novos lotes forem concluídos."
+    },
+    "progressCircle": {
+        "upToDate": "atualizada",
+        "running": "Em execução",
+        "disabled": "Desativada",
+        "ok": "OK"
+    },
+    "progressSheet": {
+        "heading": "Detalhes de {{title}}",
+        "unableToLoadStatus": "Não foi possível carregar o estado da tarefa",
+        "noProgressData": "Não há dados de progresso disponíveis.",
+        "replicationOverview": "Visão geral do processo de replicação",
+        "debugInfo": "Informações de depuração",
+        "scriptPreview": "Visualização do script",
+        "taskType": "Tipo de tarefa",
+        "taskName": "Nome da tarefa",
+        "transformationName": "Nome da transformação",
+        "collections": "Coleções",
+        "allCollections": "Todas as coleções",
+        "transformScript": "Script de transformação",
+        "noTransformScript": "Nenhum script de transformação foi definido. Os documentos são enviados sem nenhuma modificação."
+    },
+    "changeVectorDetails": {
+        "itemCopied": "O item foi copiado para a área de transferência",
+        "sourceDatabaseCv": "CV do banco de dados de origem",
+        "lastAcceptedCv": "Último CV aceito (do destino)"
+    },
+    "replicationCursor": {
+        "copied": "{{label}} foi copiado para a área de transferência",
+        "copyAriaLabel": "Copiar {{label}} para a área de transferência",
+        "moreEntries_one": "... (+{{count}} a mais)",
+        "moreEntries_many": "... (+{{count}} a mais)",
+        "moreEntries_other": "... (+{{count}} a mais)"
+    },
+    "errorModal": {
+        "copied": "A mensagem de erro foi copiada para a área de transferência"
+    },
+    "transactionalId": "ID transacional",
+    "transactionalIdCopied": "O ID transacional foi copiado para a área de transferência.",
+    "progressItem": {
+        "documents": "documentos",
+        "tombstones": "tombstones",
+        "revisions": "revisões",
+        "attachments": "anexos",
+        "counters": "contadores",
+        "timeSeries": "séries temporais",
+        "timeSeriesDeletedRanges": "intervalos excluídos de séries temporais"
+    }
+}

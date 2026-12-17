@@ -1,0 +1,27 @@
+{
+  "documents": {
+    "title": "文件",
+    "showDocuments": "顯示文件",
+    "id": "ID",
+    "putDocument": "寫入文件"
+  },
+  "counters": {
+    "title": "計數器",
+    "name": "名稱",
+    "valueBefore": "修改前的值",
+    "noValueBefore": "<None>",
+    "valueAfter": "修改後的值",
+    "created": "<已建立計數器>"
+  },
+  "timeSeries": {
+    "title": "時間序列",
+    "showValues": "顯示值",
+    "name": "名稱",
+    "entryTag": "項目標籤",
+    "noTag": "<None>",
+    "timestamp": "時間戳記",
+    "valuesAppended": "附加的值",
+    "created": "<已建立時間序列>"
+  },
+  "empty": "沒有可用的資料"
+}

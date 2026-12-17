@@ -1,0 +1,50 @@
+{
+  "autoComplete": {
+    "suggestion": "Vorschlag",
+    "methodicalSyntaxNotSupported": "Methodensyntax wird nicht unterstützt"
+  },
+  "definition": {
+    "reduceEmpty": "Die Reduce-Funktion ist leer.",
+    "referenceCollectionSameAsOutput": "Der Name der Referenz-Collection darf nicht mit dem der Reduce-Ausgabe-Collection übereinstimmen."
+  },
+  "fieldOptions": {
+    "yes": "Ja",
+    "no": "Nein",
+    "inherit": "Erben ({{value}})",
+    "termVector": {
+      "no": "Nein",
+      "withOffsets": "Mit Offsets",
+      "withPositions": "Mit Positionen",
+      "withPositionsAndOffsets": "Mit Positionen und Offsets",
+      "yes": "Ja"
+    },
+    "indexing": {
+      "default": "Standard",
+      "no": "Nein",
+      "exact": "Exact",
+      "search": "Search",
+      "searchImplied": "Search (implizit)"
+    },
+    "analyzer": {
+      "usedWithExact": "{{analyzer}} wird bei Indexing.Exact verwendet. Um einen anderen Analyzer festzulegen, wählen Sie zuerst die Option „Indexing.Search“.",
+      "usedWithDefault": "{{analyzer}} wird bei Indexing.Default verwendet. Um einen anderen Analyzer festzulegen, wählen Sie zuerst die Option „Indexing.Search“.",
+      "searchImplied": "Der Analyzer kann nicht bearbeitet werden, solange Search implizit ist."
+    },
+    "indexOrStore": "„Indexing“ und „Store“ dürfen nicht gleichzeitig auf „Nein“ stehen. Ein Feld muss indiziert oder gespeichert werden."
+  },
+  "spatial": {
+    "precisionAtEquator_kilometers": "Genauigkeit am Äquator; X: {{x}}, Y: {{y}} Kilometer",
+    "precisionAtEquator_miles": "Genauigkeit am Äquator; X: {{x}}, Y: {{y}} Meilen",
+    "precision": "Genauigkeit; X: {{x}}, Y: {{y}}"
+  },
+  "vector": {
+    "invalidDestinationType": "Der Ziel-Embedding-Typ ist für den ausgewählten Quell-Embedding-Typ ungültig.",
+    "dimensionsSetByEmbedder": "Die Dimensionen werden intern vom Embedder festgelegt.",
+    "dimensionsPositive": "Die Anzahl der Vektordimensionen muss positiv sein.",
+    "edgesPositive": "Die Anzahl der Kanten muss positiv sein.",
+    "candidatesPositive": "Die Anzahl der Kandidatenknoten muss positiv sein."
+  },
+  "testIndex": {
+    "entryPreview": "Eintragsvorschau"
+  }
+}

@@ -1,0 +1,22 @@
+{
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "refresh": "Actualiser",
+    "loadFromFile": "Charger depuis un fichier",
+    "usefulLinks": "liens utiles",
+    "defaultPlaceholder": "Par défaut ({{value}})",
+    "abort": "Abandonner",
+    "back": "Précédent",
+    "next": "Suivant",
+    "edit": "Modifier",
+    "close": "Fermer",
+    "copy": "Copier",
+    "test": "Tester",
+    "whenToUse": "Quand l'utiliser  ?",
+    "responsibleNode": {
+        "setLabel": "Définir un nœud responsable",
+        "nodeOption": "Nœud {{nodeTag}}",
+        "pinLabel": "Épingler le nœud"
+    }
+}

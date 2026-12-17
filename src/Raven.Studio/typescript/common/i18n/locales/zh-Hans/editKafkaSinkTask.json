@@ -1,0 +1,78 @@
+{
+  "heading_new": "新建 Kafka Sink",
+  "heading_edit": "编辑 Kafka Sink",
+  "licenseRestricted": "当前许可证不支持此功能。<br /><a href='{{upgradeUrl}}' target='_blank'>升级方案</a>后即可使用。",
+  "cancelTitle": "返回持续任务视图",
+  "taskName": "任务名称",
+  "taskNamePlaceholder": "输入 Kafka Sink 任务的描述性名称（可选）",
+  "taskState": "任务状态",
+  "stateEnabled": "已启用",
+  "stateDisabled": "已禁用",
+  "responsibleNodeTitle": "开启后可为任务指定负责节点",
+  "responsibleNodeNotSupportedSharded": "分片数据库不支持",
+  "setResponsibleNode": "指定负责节点",
+  "createNewConnectionString": "新建 Kafka 连接字符串",
+  "connectionString": {
+    "label": "连接字符串",
+    "noneDefinedTitle": "未定义连接字符串",
+    "select": "选择连接字符串",
+    "bootstrapServers": "Bootstrap Servers：",
+    "noneDefinedYet": "尚未定义连接字符串"
+  },
+  "testConnection": {
+    "title": "测试新连接字符串的连接",
+    "button": "测试连接",
+    "success": "已成功连接到 Kafka 服务器",
+    "failed": "连接测试失败！",
+    "details_hide": "隐藏详细信息",
+    "details_show": "显示详细信息"
+  },
+  "scripts": {
+    "heading": "脚本",
+    "add": "添加脚本",
+    "empty": "未定义脚本。",
+    "nameTitle": "脚本名称",
+    "topics": "Topic：",
+    "topicsTitle": "源 Topic",
+    "editTitle": "编辑脚本",
+    "deleteTitle": "删除脚本"
+  },
+  "editScript": {
+    "name": "名称：",
+    "namePlaceholder": "输入脚本名称",
+    "script": "脚本：",
+    "syntax": "语法",
+    "topicPlaceholder": "输入 Topic 名称",
+    "addTopic": "添加 Topic",
+    "topicsSelected": "源 Topic 名称：",
+    "removeTopicTitle": "移除 Topic",
+    "saveTitle_add": "添加此脚本",
+    "saveTitle_update": "更新此脚本",
+    "add": "添加",
+    "update": "更新",
+    "openTestAreaTitle": "点击打开测试区",
+    "testScript": "测试脚本"
+  },
+  "test": {
+    "message": "消息：",
+    "jsonFormat": "（JSON 格式）",
+    "test": "测试",
+    "closeTestArea": "关闭测试区",
+    "hint": "输入用于测试的<strong>消息</strong>，然后点击<strong>测试</strong>按钮",
+    "put": "写入",
+    "loaded": "已加载",
+    "deleted": "已删除",
+    "debugOutput": "调试输出"
+  },
+  "about": {
+    "task": "创建 <strong>Kafka Sink</strong> 持续任务，可接收并处理来自 Kafka Topic 的消息。",
+    "scripts": "添加一个或多个<strong>脚本</strong>，根据收到的消息在 RavenDB 中加载、写入或删除文档：",
+    "taskDefinitionItem": "在任务定义中：<br/>定义连接字符串（Bootstrap Servers 和其他连接选项）。",
+    "scriptDefinitionItem": "在脚本定义中：<br/>定义脚本要订阅的 Kafka Topic。<br/>可测试脚本，预览生成的文档。",
+    "jsonItem": "收到的消息只能是 JSON。",
+    "notIdle": "定义了 Kafka Sink 任务的数据库不会进入空闲状态，<br/>以确保持续处理收到的消息。"
+  },
+  "featureAvailability": {
+    "kafkaSink": "Kafka Sink"
+  }
+}

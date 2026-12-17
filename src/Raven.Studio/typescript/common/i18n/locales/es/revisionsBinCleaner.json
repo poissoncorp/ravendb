@@ -1,0 +1,16 @@
+{
+  "title": "Limpiador de la papelera de revisiones",
+  "loadError": "No se pudo cargar el limpiador de la papelera de revisiones",
+  "enableSwitch": "Habilitar el limpiador de la papelera de revisiones",
+  "minimumAgeSwitch": "Establecer la antigüedad mínima de las entradas que se conservan",
+  "minimumAgeOffWarning": "Se eliminarán todos los elementos de la papelera de revisiones al desactivar 'Establecer la antigüedad mínima de las entradas que se conservan'.",
+  "customFrequencySwitch": "Establecer una frecuencia personalizada del limpiador",
+  "defaultPlaceholder": "Predeterminado ({{value}})",
+  "secondsAddon": "segundos",
+  "about": {
+    "automaticDeletion": "<strong>Eliminación automática</strong>:<br/>Esta vista permite configurar la eliminación automática de las <strong><code>\"Delete Revisions\"</code></strong> almacenadas en la <a>papelera de revisiones</a>. Puedes establecer lo siguiente:",
+    "minimumAge": "<strong>Antigüedad mínima</strong><br/>Las revisiones que lleven en la papelera de revisiones más tiempo que esta duración se quitarán cuando se ejecute el limpiador.",
+    "cleanerFrequency": "<strong>Frecuencia del limpiador</strong><br/>Define con qué frecuencia se ejecuta el limpiador para quitar revisiones.",
+    "manualDeletion": "<strong>Eliminación manual</strong>:<br/>Las \"Delete Revisions\" se pueden eliminar una a una desde la <a>vista de la papelera de revisiones</a>."
+  }
+}

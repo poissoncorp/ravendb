@@ -1,0 +1,12 @@
+{
+  "deleteConfirm": {
+    "intro_one": "Sie löschen den Index:",
+    "intro_other": "Sie löschen <strong>{{count}}</strong> Indizes:",
+    "reduceResultsCollections": "(Collections der Reduce-Ergebnisse: {{reduceOutputCollection}})",
+    "reduceResultsCollections_withReference": "(Collections der Reduce-Ergebnisse: {{reduceOutputCollection}}, {{referenceCollection}})",
+    "skippingLocked": "Gesperrte Indizes werden übersprungen:",
+    "reduceResultsWarning": "Die Index-Funktion hat Collections der Reduce-Ergebnisse erstellt.",
+    "reduceResultsNote": "<strong>Hinweis</strong>:<br/>„Löschen“ entfernt die Indizes, aber nicht die Collections der Reduce-Ergebnisse. Die Dokumente in diesen Collections müssen Sie manuell entfernen.",
+    "reduceResultsImportant": "<strong>Wichtig</strong>:<br/>In einem Cluster müssen diese Dokumente auf <strong>jedem Knoten einzeln</strong> gelöscht werden, da das Löschen nicht zwischen Knoten repliziert wird."
+  }
+}

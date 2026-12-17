@@ -1,0 +1,18 @@
+{
+    "heading": "许可",
+    "description_plans": "查看哪些方案包含此功能及其他功能",
+    "description_quill": "查看此许可证包含哪些功能",
+    "modalTitle_plans": "许可证对比",
+    "modalTitle_quill": "许可证功能",
+    "developerLicenseInfo": "开发时，可使用免费的 <a>Developer 许可证 <icon/></a>测试此功能及更多功能",
+    "noLicense": "未检测到许可证。<br/>当前使用 <strong>AGPL v3 许可证</strong>运行 RavenDB。<br/>适用 Community 许可证的功能限制。",
+    "developerInfo": "Developer 许可证可启用 <strong>Enterprise 许可证功能</strong>，但<strong>不可用于商业用途</strong>。",
+    "seeDetails": "查看详细信息",
+    "cloudOnDemand": "可在 RavenDB Cloud 门户中启用此功能，或联系支持团队。",
+    "defaultValue": "当前许可证的默认值为 {{value}}。",
+    "current": "当前",
+    "getLicense": "获取许可证",
+    "close": "关闭",
+    "cloudPricing": "Cloud 定价",
+    "seeFullComparison": "查看完整对比"
+}

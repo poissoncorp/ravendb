@@ -1,0 +1,9 @@
+{
+  "title": "Tem certeza?",
+  "deleting": "Excluindo",
+  "documentsCount_one": "({{formattedCount}} documento)",
+  "documentsCount_other": "({{formattedCount}} documentos)",
+  "documentsCount_many": "({{formattedCount}} documentos)",
+  "hiloNote": "Observação: os documentos @hilo não serão excluídos.",
+  "hiloHint": "Para excluir os documentos @hilo, acesse a coleção @hilo."
+}

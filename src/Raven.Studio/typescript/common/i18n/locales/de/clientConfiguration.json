@@ -1,0 +1,48 @@
+{
+  "title": "Client-Konfiguration",
+  "loadError": "Die Client-Konfiguration konnte nicht geladen werden.",
+  "serverWideLinkTitle": "Zur serverweiten Client-Konfiguration wechseln",
+  "serverWideLink": "Zur serverweiten Client-Konfiguration",
+  "useServerConfig": "Serverkonfiguration verwenden",
+  "useDatabaseConfig": "Datenbankkonfiguration verwenden",
+  "serverConfigHeading": "Serverkonfiguration",
+  "serverSettingsTitle": "Servereinstellungen",
+  "databaseConfigHeading": "Datenbankkonfiguration",
+  "identityPartsSeparator": {
+    "label": "Trennzeichen für Identity-Teile",
+    "info": "Legen Sie das Standardtrennzeichen für automatisch generierte Dokument-IDs fest (<i>Identity</i>, <i>HiLo</i> und <i>serverseitig</i>).<br/>Zulässig ist jedes Zeichen außer <code>'|'</code> (senkrechter Strich).",
+    "placeholder": "'/' (Standard)"
+  },
+  "maxRequests": {
+    "label": "Maximale Anzahl von Anfragen pro Session",
+    "serverInfo": "Legen Sie diese Zahl fest, um die Anzahl der Anfragen (<code>Reads</code> & <code>Writes</code>) pro Session in der Client-API zu begrenzen.",
+    "databaseInfo": "Legen Sie diese Zahl fest, um die Anzahl der Anfragen<br/>(<code>Reads</code> & <code>Writes</code>) pro Session in der Client-API zu begrenzen.",
+    "placeholder": "30 (Standard)"
+  },
+  "loadBalancing": {
+    "heading": "Lastverteilung für Client-Anfragen",
+    "tutorialLinkTitle": "Zur Dokumentation wechseln",
+    "tutorialLink": "Tutorial zur Lastverteilung",
+    "behaviorLabel": "Verhalten der Lastverteilung",
+    "behaviorInfo": "Legen Sie die Lastverteilungsmethode für <strong>Lese-</strong> und <strong>Schreibanfragen</strong> fest.",
+    "behaviorInfoNone": "<code>None</code><br/><strong>Leseanfragen</strong> - Der Knoten, den der Client anspricht, richtet sich nach der Konfiguration des Lesevorgangs der Lastverteilung.<br/><strong>Schreibanfragen</strong> - werden an den bevorzugten Knoten gesendet.",
+    "behaviorInfoSessionContext": "<code>Use session context</code><br/>Alle <strong>Lese- und Schreibanfragen</strong> von Sessions mit demselben Kontext werden an denselben Knoten geleitet.<br/>Der Session-Kontext wird aus einem Kontext-String (vom Client angegeben) und einem optionalen Seed als Hash berechnet.",
+    "nonePlaceholder": "Keine",
+    "seedLabel": "Seed",
+    "seedInfo": "Eine optionale Seed-Zahl.<br/>Wird beim Berechnen des Hashs des Session-Kontexts verwendet.",
+    "seedPlaceholder": "0 (Standard)",
+    "readBehaviorLabel": "Verhalten der Lastverteilung beim Lesen",
+    "readBehaviorInfo": "Legen Sie die Lastverteilungsmethode fest, die der Client bei <code>Read</code>-Anfragen an einen Knoten verwendet.<br/><code>Write</code>-Anfragen werden an den bevorzugten Knoten gesendet."
+  },
+  "about": {
+    "viewItem": "Dies ist die Ansicht <strong>Client-Konfiguration der Datenbank</strong>.<br/>Die hier festgelegten Werte gelten für jeden Client, der mit dieser Datenbank kommuniziert.",
+    "overrideServerWideItem": "Sind in der Ansicht <strong>Serverweite Client-Konfiguration</strong> Werte festgelegt,<br/> können Sie diese hier überschreiben<br/> und einzelne Werte speziell für diese Datenbank anpassen.",
+    "overrideClientItem": "Wenn Sie die Client-Konfiguration in dieser Ansicht auf dem Server festlegen, <strong>überschreibt</strong> sie die vorhandenen Einstellungen des Clients, die ursprünglich in Ihrem Client-Code festgelegt wurden.",
+    "updateItem": "Wird die Client-Konfiguration des Servers geändert, erhält der laufende Client die aktualisierten Einstellungen bei seiner nächsten Anfrage an den Server.",
+    "dynamicControlItem": "So können Administratoren das <strong>Verhalten des Clients dynamisch steuern</strong>, auch nachdem er gestartet wurde. Beispielsweise lässt sich die Lastverteilung der Client-Anfragen im laufenden Betrieb an veränderte Anforderungen anpassen.",
+    "docsLink": "Dokumentation - Client-Konfiguration"
+  },
+  "featureAvailability": {
+    "clientConfiguration": "Client-Konfiguration"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "entry": {
+    "title_new": "Neuer Zeitreiheneintrag",
+    "title_edit": "Zeitreiheneintrag bearbeiten",
+    "title_newIncremental": "Neuer Zeitreiheneintrag - inkrementell",
+    "title_editIncremental": "Zeitreiheneintrag bearbeiten - inkrementell",
+    "title_newRollup": "Neuer Zeitreiheneintrag - Rollup",
+    "title_editRollup": "Zeitreiheneintrag bearbeiten - Rollup",
+    "title_newIncrementalRollup": "Neuer Zeitreiheneintrag - inkrementell - Rollup",
+    "title_editIncrementalRollup": "Zeitreiheneintrag bearbeiten - inkrementell - Rollup",
+    "maxRollupValuesReached": "Die maximale Anzahl möglicher Rollup-Werte ({{limit}}) ist erreicht.",
+    "maxValuesReached": "Die maximale Anzahl möglicher Werte ({{limit}}) ist erreicht."
+  },
+  "validation": {
+    "nameContainsAt": "Ein Zeitreihenname darf kein „@“ enthalten. Dieses Zeichen ist für Zeitreihen-Rollups reserviert.",
+    "incrementalPrefixRequired": "Der Name einer inkrementellen Zeitreihe muss mit dem Präfix „{{prefix}}“ beginnen.",
+    "regularPrefixNotAllowed": "Der Name einer regulären Zeitreihe darf nicht mit dem Präfix „{{prefix}}“ beginnen.",
+    "invalidDate": "Geben Sie ein gültiges Datum ein.",
+    "valueRequired": "Mindestens ein Wert ist erforderlich.",
+    "rollupValueRequired": "Mindestens ein Rollup-Wert ist erforderlich."
+  }
+}

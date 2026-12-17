@@ -1,0 +1,15 @@
+{
+    "instructions": "Appliquez les étapes suivantes afin que le serveur de destination fasse confiance aux données reçues de ce serveur source, où la tâche est définie :",
+    "download": {
+        "start": "Téléchargez le certificat du serveur depuis ce serveur",
+        "source": "source",
+        "beforeLink": "(dans la vue",
+        "certificatesView": "Certificats",
+        "end": ")."
+    },
+    "upload": {
+        "start": "Accédez à la vue Certificats du serveur",
+        "destination": "de destination",
+        "end": "et téléversez-y ce certificat."
+    }
+}

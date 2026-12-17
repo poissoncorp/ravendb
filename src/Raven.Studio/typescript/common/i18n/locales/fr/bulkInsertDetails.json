@@ -1,0 +1,10 @@
+{
+    "timeElapsed": "Temps écoulé  :",
+    "itemsProcessed": "Éléments traités  :",
+    "processingSpeed": "Vitesse de traitement  :",
+    "docsPerSecond": "{{speed}} docs / s",
+    "batchCount": "Nombre de lots  :",
+    "lastProcessedId": "ID du dernier document traité",
+    "operationFailed": "Échec de l'opération  !",
+    "copyErrorMessage": "Copier le message d'erreur"
+}

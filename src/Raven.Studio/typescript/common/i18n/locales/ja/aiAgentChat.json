@@ -1,0 +1,56 @@
+{
+  "titleFallback": "AI エージェント",
+  "loadError": "構成を読み込めませんでした",
+  "tokensUsed": "使用トークン数: {{tokens}}",
+  "disabledBadge": "無効",
+  "about": {
+    "chatView": "このチャット画面では、ユーザープロンプトを送信してエージェント経由で LLM に転送し、その応答を受け取ることで、エージェントとやり取りできます。",
+    "tools": "必要に応じて、LLM はエージェントに定義済みのツールの呼び出しを指示できます。ツールは、クエリを実行してデータベースからデータを取得したり、特定の操作を実行したりします。",
+    "interaction": "会話中に呼び出されたツールを含め、エージェントと LLM のやり取り全体を確認できます。チャット表示と生データ形式を切り替えると、各ユーザーリクエストがどのように処理されたかを確認できます。",
+    "storage": "チャットセッションは、<code>@conversations</code> コレクション内の専用ドキュメントに保存されます。"
+  },
+  "newChat": "新しいチャット",
+  "newChatTitle": "クリックしてこのエージェントで LLM との新しいチャットを開始します",
+  "editDocument": "ドキュメントを編集",
+  "editConfiguration": "構成を編集",
+  "rawData": "生データ",
+  "rawDataTitle": "オンにすると、チャットの通信内容を生データ形式で表示します",
+  "persistence": {
+    "heading": "会話 ID またはプレフィックスと有効期限を定義",
+    "headingInfo": "チャットの会話は、<code>@conversations</code> コレクションにドキュメントとして保存されます。<br/><br/>ドキュメント ID のプレフィックスと、これらのドキュメントを一定期間後に期限切れにするかどうかを構成します。",
+    "idPrefixLabel": "会話 ID またはプレフィックス",
+    "idPrefixInfo": "このエージェントで作成され保存される各チャットのドキュメント ID に使うプレフィックスです。",
+    "idPrefixPlaceholder": "例: Chats/",
+    "enableExpiration": "ドキュメントの有効期限を有効にする",
+    "setExpiration": "有効期限を設定",
+    "setExpirationInfo": "オンにすると、指定した期間が過ぎた会話ドキュメントが自動的に削除されます。<br/>オフの場合、これらのドキュメントは無期限に保持されます。"
+  },
+  "documentUpdated": "このドキュメントは更新されました。チャットで最新バージョンを表示するには、<button>ここをクリックして更新</button>してください。",
+  "documentDeleted": "このドキュメントは削除されました。<a>ここをクリックして最近の会話を表示</a>してください。",
+  "attachments": {
+    "dropzoneIconsAlt": "ファイルのアイコン",
+    "dropzoneTitle": "ファイルをドロップして会話に追加",
+    "supportedTypes": "対応する種類: {{types}}",
+    "unsupportedFileType": "対応していないファイルの種類: {{files}}",
+    "removeTitle": "添付ファイルを削除",
+    "addTitle": "添付ファイルを追加",
+    "chooseLocation": "場所を選択",
+    "localFiles": "ローカルファイル",
+    "documentAttachments": "ドキュメントの添付ファイル",
+    "documentId": "ドキュメント ID",
+    "documentIdPlaceholder": "ドキュメント ID のプレフィックスを入力",
+    "noDocuments": "ドキュメントが見つかりませんでした",
+    "addToPrompt": "プロンプトに追加",
+    "loadError": "添付ファイルを読み込めませんでした",
+    "noAttachments": "添付ファイルが見つかりませんでした",
+    "selectAtLeastOne": "添付ファイルを 1 つ以上選択してください"
+  },
+  "prompt": {
+    "placeholder": "エージェントに何でも質問してください",
+    "required_other": "プロンプトは必須です",
+    "position": "{{current}} / {{total}}",
+    "addTitle": "プロンプトを追加",
+    "addAnother": "別のプロンプトを追加",
+    "remove": "プロンプトを削除"
+  }
+}

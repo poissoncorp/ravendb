@@ -1,0 +1,35 @@
+{
+  "noIndexSelected": "インデックスを選択してください",
+  "noIndexes": "利用できるインデックスがありません",
+  "mapIndexesNotAvailable": "「MapReduce」ビジュアライザーでは Map インデックスを利用できません。",
+  "documentIdPlaceholder": "ドキュメント ID",
+  "back": "戻る",
+  "reduceTreeForKey": "キーの Reduce ツリー:",
+  "instructions": {
+    "selectIndex": "インデックスを選択します。",
+    "enterDocumentIds": "ドキュメント ID を入力します。",
+    "selectArea": "ドラッグして注目する範囲を選択します。マウスのスクロールホイールでズームできます。",
+    "clickTree": "ツリーをクリックすると MapReduce の詳細を表示します。"
+  },
+  "previousTree": "前の Map-Reduce ツリーへ移動",
+  "nextTree": "次の Map-Reduce ツリーへ移動",
+  "removeDocument": {
+    "title": "削除しますか？",
+    "message": "ドキュメント {{name}} を分析から削除しますか？",
+    "cancel": "いいえ",
+    "confirm": "削除"
+  },
+  "details": {
+    "nestedSection": "ネスト\nされた\nセクション",
+    "leafsCollapsed_other": "{{count}} 個のリーフを折りたたみ済み",
+    "entries": "エントリ:",
+    "aggregation": "集計:"
+  },
+  "treeExplorer": {
+    "title": "MapReduce ページのエントリ",
+    "aggregationResult": "集計結果",
+    "entries": "エントリ ({{entriesCount}})",
+    "sourceDocument": "ソースドキュメント",
+    "close": "閉じる"
+  }
+}

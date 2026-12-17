@@ -1,0 +1,54 @@
+{
+    "analyzers": {
+        "deleteSucceeded": "Der serverweite benutzerdefinierte Analyzer wurde gelöscht: {{name}}",
+        "deleteFailed": "Der serverweite benutzerdefinierte Analyzer konnte nicht gelöscht werden: {{name}}",
+        "getFailed": "Die serverweiten benutzerdefinierten Analyzer konnten nicht abgerufen werden.",
+        "saveSucceeded": "Der serverweite benutzerdefinierte Analyzer wurde gespeichert: {{name}}",
+        "saveFailed": "Der serverweite benutzerdefinierte Analyzer konnte nicht gespeichert werden."
+    },
+    "connectionStrings": {
+        "deleteSucceeded": "Der serverweite Connection-String wurde gelöscht: {{name}}",
+        "deleteFailed": "Der serverweite Connection-String konnte nicht gelöscht werden: {{name}}",
+        "getFailed": "Die serverweiten Connection-Strings konnten nicht abgerufen werden.",
+        "saveFailed": "Der serverweite Connection-String konnte nicht gespeichert werden.",
+        "saveSucceeded": "Der serverweite Connection-String wurde gespeichert.",
+        "testFailed": {
+            "ai": "Die KI-Verbindung konnte nicht getestet werden.",
+            "amazonSqs": "Die Verbindung zum Amazon-SQS-Server konnte nicht getestet werden.",
+            "azureQueueStorage": "Die Verbindung zum Azure-Queue-Storage-Server konnte nicht getestet werden.",
+            "azureServiceBus": "Die Verbindung zum Azure-Service-Bus-Server konnte nicht getestet werden.",
+            "elasticSearch": "Die Elasticsearch-Verbindung konnte nicht getestet werden.",
+            "kafka": "Die Verbindung zum Kafka-Server konnte nicht getestet werden.",
+            "rabbitMq": "Die Verbindung zum RabbitMQ-Server konnte nicht getestet werden.",
+            "snowflake": "Die Snowflake-Verbindung konnte nicht getestet werden.",
+            "sql": "Die SQL-Verbindung konnte nicht getestet werden."
+        }
+    },
+    "sorters": {
+        "deleteSucceeded": "Der serverweite benutzerdefinierte Sorter wurde gelöscht: {{name}}",
+        "deleteFailed": "Der serverweite benutzerdefinierte Sorter konnte nicht gelöscht werden: {{name}}",
+        "getFailed": "Die serverweiten benutzerdefinierten Sorter konnten nicht abgerufen werden.",
+        "saveSucceeded": "Der serverweite benutzerdefinierte Sorter wurde gespeichert: {{name}}",
+        "saveFailed": "Der serverweite benutzerdefinierte Sorter konnte nicht gespeichert werden."
+    },
+    "tasks": {
+        "deleteFailed": "Der serverweite Task konnte nicht gelöscht werden. Typ: {{type}}, Name: {{name}}",
+        "getFailed": "Der serverweite Task konnte nicht abgerufen werden: {{name}}",
+        "getAllFailed": "Die serverweiten Tasks konnten nicht abgerufen werden.",
+        "getBackupConfigFailed": "Die serverweite Konfiguration konnte nicht abgerufen werden.",
+        "getBackupLocationFailed": "Der vollständige Backup-Pfad konnte nicht berechnet werden.",
+        "getInfoFailed": "Die Informationen zum serverweiten Task konnten nicht abgerufen werden. Typ: {{type}}, Name: {{name}}",
+        "backupSaved_created": "Der serverweite Backup-Task wurde erstellt.",
+        "backupSaved_updated": "Der serverweite Backup-Task wurde aktualisiert.",
+        "saveBackupFailed": "Der serverweite Backup-Task konnte nicht gespeichert werden: {{name}}",
+        "externalReplicationSaved_created": "Der serverweite Task für externe Replikation wurde erstellt.",
+        "externalReplicationSaved_updated": "Der serverweite Task für externe Replikation wurde aktualisiert.",
+        "saveExternalReplicationFailed": "Der serverweite Task für externe Replikation konnte nicht gespeichert werden: {{name}}",
+        "toggleFailed_disable": "Der serverweite Task konnte nicht deaktiviert werden: {{name}}. ",
+        "toggleFailed_enable": "Der serverweite Task konnte nicht aktiviert werden: {{name}}. "
+    },
+    "backupCredentials": {
+        "testFailed": "Die Verbindung konnte nicht getestet werden.",
+        "connectionFailed": "Die Verbindung ist fehlgeschlagen: {{type}}"
+    }
+}

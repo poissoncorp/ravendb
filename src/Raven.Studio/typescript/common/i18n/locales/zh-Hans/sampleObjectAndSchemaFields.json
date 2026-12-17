@@ -1,0 +1,17 @@
+{
+    "generateError": "无法生成 Schema，请检查示例对象",
+    "sampleObject": {
+        "label": "示例响应对象",
+        "tooltip": "此对象定义期望模型输出的结构，不会发送给模型。<br/>RavenDB 将用它生成 <strong>JSON Schema</strong>，并包含在发给模型的请求中。",
+        "autoGenerateHint": "服务器将根据此对象自动生成 Schema"
+    },
+    "jsonSchema": {
+        "label": "JSON Schema",
+        "tooltip": "JSON Schema 定义期望模型输出的结构和类型。<br/>此 Schema 会包含在发给模型的请求中。<br/><br/>未提供 Schema 时，RavenDB 会根据示例响应对象自动生成。<br/><br/>同时提供示例对象和 Schema 时，以 Schema 为准并发送给模型。",
+        "viewTitle": "点击查看和编辑服务器生成的 Schema",
+        "view": "查看 Schema",
+        "regenerateTitle": "根据示例响应对象重新生成 Schema",
+        "regenerate": "重新生成 Schema",
+        "sentToModelHint": "此 Schema 将发送给模型"
+    }
+}

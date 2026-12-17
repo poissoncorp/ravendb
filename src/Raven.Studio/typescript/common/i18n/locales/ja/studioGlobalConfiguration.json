@@ -1,0 +1,38 @@
+{
+  "title": "Studio の構成",
+  "loadError": "Studio の構成を読み込めませんでした",
+  "environment": {
+    "label": "サーバー環境",
+    "tagInfo": "サーバー環境を示す<strong>タグ</strong>を Studio に表示します。",
+    "noEffectInfo": "設定や機能には影響しません。"
+  },
+  "replicationFactor": {
+    "label": "既定のレプリケーション係数",
+    "defaultInfo": "新しいデータベースを作成するときの既定の<strong>レプリケーション係数</strong>を設定します。",
+    "clusterSizeInfo": "設定しない場合は、クラスター内のノード数が使用されます。",
+    "addNodesInfo": "ノードは、データベースの作成後にいつでも追加できます。",
+    "placeholder": "クラスターのサイズ (既定)"
+  },
+  "tableFont": {
+    "label": "テーブルのフォント",
+    "info": "Studio 全体の<strong>テーブル</strong>でデータを表示するフォントを選択します。ドキュメント ID、列の値、その他の表形式のコンテンツが対象です。"
+  },
+  "codeFont": {
+    "label": "コードのフォント",
+    "info": "Studio 全体で<strong>コード</strong>を表示するフォントを選択します。コードエディターとサンプルが対象です。"
+  },
+  "fontPreview": "プレビュー",
+  "fontPreviewColumns": {
+    "name": "名前",
+    "active": "有効",
+    "city": "市区町村"
+  },
+  "collapseDocsSwitch": "ドキュメントを開くときに折りたたむ",
+  "usageStatsSwitch": "匿名の使用統計を収集して Studio の改善に協力する",
+  "about": {
+    "scope": "ここは<strong>サーバー全体の Studio の構成</strong>の画面です。",
+    "scopeDetails": "利用可能な Studio の構成オプションは、サーバー全体のすべてのデータベースに適用されます。",
+    "environmentPerDatabase": "環境タグは、データベースの Studio の構成の画面でデータベースごとにカスタマイズできます。",
+    "docsLink": "ヘルプ - クライアント構成"
+  }
+}

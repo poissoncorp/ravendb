@@ -1,0 +1,10 @@
+{
+    "tabs": {
+        "threadsRuntime": "Thread-Laufzeitinfos",
+        "memoryMappedFiles": "Memory-Mapped-Dateien",
+        "observerLog": "Cluster-Observer-Log",
+        "clusterDebug": "Cluster-Debug",
+        "recordTransactionCommands": "Transaktionsbefehle aufzeichnen",
+        "replayTransactionCommands": "Transaktionsbefehle wiedergeben"
+    }
+}

@@ -1,0 +1,96 @@
+{
+  "settings": {
+    "toggle": "Configurações",
+    "dynamicDistribution": "Distribuição dinâmica do banco de dados",
+    "noLicenseWarning": "Sua licença atual não inclui o recurso de distribuição dinâmica de nós.",
+    "encryptedWarning": "A distribuição dinâmica do banco de dados não está disponível quando o banco de dados é criptografado.",
+    "singleNodeWarning": "Há apenas um nó no grupo."
+  },
+  "addShard": "Adicionar shard",
+  "addNode": "Adicionar nó",
+  "nodeGroup": {
+    "title": "Grupo de bancos de dados"
+  },
+  "orchestrators": {
+    "title": "Orquestradores",
+    "deleteConfirmTitle": "Excluir o orquestrador do nó <strong>{{nodeTag}}</strong>?",
+    "remove": "Remover"
+  },
+  "shardGroup": {
+    "title": "Shard #{{shardNumber}}"
+  },
+  "reorder": {
+    "reorderNodes": "Reordenar nós",
+    "save": "Salvar ordem",
+    "shuffleOrder": "Embaralhar a ordem dos nós<br/>após a recuperação de falhas",
+    "maintainOrder": "Tentar manter a ordem dos nós"
+  },
+  "node": {
+    "promoteConfirmTitle": "Promover o nó {{nodeTag}} a Member?",
+    "promoteTitle": "Promover a Member",
+    "promote": "Promover",
+    "advanced": "Avançado",
+    "debugShard": "Depurar este shard",
+    "deleteFromGroup": "Excluir do grupo",
+    "softDelete": "Exclusão lógica",
+    "softDeleteDescription": "Interrompe a replicação e mantém os arquivos do banco de dados no nó",
+    "hardDelete": "Exclusão física",
+    "hardDeleteDescription": "Interrompe a replicação e remove os arquivos do banco de dados do nó",
+    "deleteLocked": "Não é possível excluir o banco de dados do nó por causa do modo de bloqueio definido"
+  },
+  "deletionInProgress": {
+    "title": "Exclusão em andamento",
+    "label": "Excluindo"
+  },
+  "deleteModal": {
+    "lastNodeTitle": "Excluir o banco de dados <strong>{{databaseName}}</strong>?",
+    "shardTitle_hard": "Fazer a exclusão física do shard <strong>#{{shardNumber}}</strong> do nó <strong>{{nodeTag}}</strong>?",
+    "shardTitle_soft": "Fazer a exclusão lógica do shard <strong>#{{shardNumber}}</strong> do nó <strong>{{nodeTag}}</strong>?",
+    "databaseTitle_hard": "Fazer a exclusão física do banco de dados <strong>{{databaseName}}</strong> do nó <strong>{{nodeTag}}</strong>?",
+    "databaseTitle_soft": "Fazer a exclusão lógica do banco de dados <strong>{{databaseName}}</strong> do nó <strong>{{nodeTag}}</strong>?",
+    "lastNodeDeletesDatabase": "O nó <strong>{{nodeTag}}</strong> é o único do grupo, então <strong>o banco de dados {{databaseName}} é excluído do cluster.</strong>",
+    "lastNodeFilesDeleted": "Os arquivos do banco de dados são excluídos do nó {{nodeTag}}. Não é possível desfazer isso.",
+    "lastNodeFilesKept": "Os arquivos do banco de dados permanecem no nó {{nodeTag}}.",
+    "leavesGroup": "O nó <strong>{{nodeTag}}</strong> sai do grupo e deixa de replicar.",
+    "filesDeleted": "Os arquivos do banco de dados dele são excluídos do nó {{nodeTag}}.",
+    "filesKept": "Os arquivos do banco de dados dele permanecem no nó {{nodeTag}}.",
+    "tombstonesWarning": "Os outros nós deixam de manter tombstones do nó {{nodeTag}}. <strong>Se ele voltar ao grupo com esses arquivos, os documentos excluídos nesse meio tempo permanecem nele.</strong>",
+    "useHardDeleteInstead": "Usar exclusão física",
+    "copyDataHint": "Precisa de uma cópia dos dados? Primeiro <backup>faça um backup</backup> ou <export>exporte</export>.",
+    "typedConfirmLabel": "Digite DELETE para confirmar",
+    "requireTypedConfirm": "Exigir confirmação digitada",
+    "deleteButton_hard": "Exclusão física",
+    "deleteButton_soft": "Exclusão lógica",
+    "loadSettingsError": "Não foi possível carregar as configurações globais do Studio"
+  },
+  "nodeSelect": {
+    "nodeTag": "Tag do nó",
+    "node": "Nó {{nodeTag}}",
+    "selectClusterNode": "Selecionar nó do cluster"
+  },
+  "addNodeDialog": {
+    "title": "Adicionar um novo nó ao grupo de bancos de dados",
+    "mentorTooltip": "O nó mentor é responsável por replicar os dados para o nó recém-adicionado",
+    "setPreferredMentor": "Definir nó mentor preferencial",
+    "preferredMentor": "Mentor preferencial",
+    "selectPreferredMentor": "Selecione o mentor preferencial",
+    "encryptionConfiguration": "Configuração de criptografia"
+  },
+  "addOrchestratorDialog": {
+    "title": "Adicionar um novo orquestrador ao grupo de bancos de dados",
+    "addButton": "Adicionar orquestrador"
+  },
+  "addShardDialog": {
+    "imageAlt": "Shard",
+    "title": "Adicionar um novo shard",
+    "replicationConfiguration": "Configuração de replicação",
+    "replicationFactorTooltip": "Define o número de nós que conterão o banco de dados",
+    "replicationFactor": "Fator de replicação",
+    "replicationFactorPlaceholder": "Digite o número de nós",
+    "manualMode": "Definir manualmente a disposição dos nós",
+    "manualModeDescription": "Selecione os nós de replicação na lista abaixo.",
+    "availableNodes": "Nós disponíveis",
+    "allClusterNodes": "Todos os nós do cluster",
+    "addButton": "Adicionar shard"
+  }
+}

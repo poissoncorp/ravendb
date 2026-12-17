@@ -1,0 +1,156 @@
+{
+  "minLevel": "最低層級：",
+  "settings": "設定",
+  "download": "下載",
+  "close": "關閉",
+  "viewLogs": {
+    "title": "此檢視中的日誌",
+    "paused": "已暫停",
+    "bufferFullPopover": "日誌緩衝區已滿。請在「顯示設定」中增加緩衝區大小，或清除所有項目。",
+    "resumeTitle": "按一下以繼續記錄",
+    "pauseTitle": "按一下以暫停記錄",
+    "resume": "繼續",
+    "pause": "暫停",
+    "clear": "清除",
+    "monitorTitle": "切換監看模式（tail -f）",
+    "monitor": "監看（tail -f）",
+    "export": "匯出"
+  },
+  "diskLogs": {
+    "title": "磁碟日誌"
+  },
+  "filterState": {
+    "active": "有已啟用的篩選條件",
+    "notActive": "沒有已啟用的篩選條件"
+  },
+  "list": {
+    "searchPlaceholder": "搜尋...",
+    "collapseAll": "全部摺疊",
+    "expandAll": "全部展開",
+    "displaySettings": "顯示設定",
+    "bufferFullAlert": "日誌緩衝區已滿。請在「顯示設定」中增加緩衝區大小，或<button>清除所有項目</button>。",
+    "fieldNames": {
+      "threadId": "執行緒 ID",
+      "nodeTag": "節點標籤"
+    }
+  },
+  "tableValue": {
+    "null": "null",
+    "false": "false",
+    "true": "true"
+  },
+  "persistInfo": "若未儲存，最低層級將在伺服器重新啟動後重設。",
+  "persistMinLevel": "將最低層級儲存到 <code>settings.json</code>",
+  "persistConfiguration": "將此組態儲存到 <code>settings.json</code>",
+  "defaultFilterAction": {
+    "label": "預設篩選動作",
+    "info": "未定義任何篩選條件時，此動作<strong>不適用</strong>。<br/>在以下情況下，此動作<strong>適用</strong>：",
+    "noMatchItem": "日誌項目不符合任何已定義的篩選條件時。",
+    "neutralItem": "日誌項目符合動作為 <code>Neutral</code> 的篩選條件，且之後沒有其他適用的篩選條件時。"
+  },
+  "filters": {
+    "label": "篩選條件",
+    "addButton": "新增篩選條件"
+  },
+  "filterField": {
+    "minLevel": "最低層級",
+    "maxLevel": "最高層級",
+    "action": "動作",
+    "actionInfo": {
+      "intro": "所選動作將套用至所有符合該篩選條件記錄規則（條件 + 最低層級 + 最高層級）的日誌項目：",
+      "ignore": "<code>Ignore</code> - 不記錄該日誌項目。",
+      "ignoreFinal": "<code>IgnoreFinal</code> - 不記錄該日誌項目。<br/>之後所有與此篩選條件記錄規則相同的篩選條件都將被忽略。",
+      "log": "<code>Log</code> - 記錄該日誌項目。",
+      "logFinal": "<code>LogFinal</code> - 記錄該日誌項目。<br/>之後所有與此篩選條件記錄規則相同的篩選條件都將被忽略。",
+      "neutral": "<code>Neutral</code> - 由下一個符合該日誌項目的篩選條件決定動作。若沒有其他篩選條件符合，則套用「預設篩選動作」。"
+    },
+    "condition": "條件",
+    "conditionInfo": {
+      "intro": "此運算式將針對日誌項目求值。<br/>範例：",
+      "database": "與<strong>資料庫「DB1」</strong>相關的日誌項目：",
+      "databaseWithException": "<strong>資料庫「DB2」</strong>中帶有<strong>例外狀況</strong>的日誌項目：",
+      "index": "與<strong>索引「MyIndex」</strong>相關的日誌項目：",
+      "logger": "來自特定<strong>日誌記錄器</strong>的日誌項目：",
+      "length": "長度超過指定值的日誌項目：",
+      "learnMore": "深入了解條件："
+    },
+    "minLevelDisabled": "最低層級不能高於最高層級",
+    "maxLevelDisabled": "最高層級不能低於最低層級"
+  },
+  "diskDownload": {
+    "title": "下載 - 磁碟日誌",
+    "startDatePlaceholder": "選取開始日期",
+    "localAddon": "本機",
+    "minimumDateTitle": "將使用最早日期",
+    "useMinimumDate": "使用最早開始日期",
+    "endDatePlaceholder": "選取結束日期",
+    "maximumDateTitle": "將使用最晚結束日期",
+    "useMaximumDate": "使用最晚結束日期",
+    "downloadStarted": "即將開始下載..."
+  },
+  "diskSettings": {
+    "title": "設定 - 磁碟日誌",
+    "enable": "啟用",
+    "selectAll": "全選",
+    "selectEventTypes": "選取事件類型",
+    "msAddon": "毫秒",
+    "bytesAddon": "位元組",
+    "readOnly": "唯讀",
+    "readOnlyInfo": "這些設定無法在此編輯，但可以透過伺服器組態進行設定。",
+    "readOnlyInfoSingle": "此設定無法在此編輯，但可以透過伺服器組態進行設定。",
+    "currentMinLevel": "目前最低層級",
+    "table": {
+      "path": "路徑",
+      "level": "層級",
+      "minLevel": "最低層級",
+      "archiveAboveSize": "超過此大小時封存",
+      "maxArchivedDays": "封存最長保留天數",
+      "maxArchivedFiles": "封存檔案數上限",
+      "archiveFileCompression": "封存檔案壓縮"
+    },
+    "logs": {
+      "title": "日誌",
+      "heading": "設定篩選條件和最低層級",
+      "minLevelInfo": "只會記錄此層級及更高層級的日誌項目，即使有篩選條件符合較低層級的項目也是如此。"
+    },
+    "auditLogs": {
+      "title": "稽核日誌"
+    },
+    "microsoftLogs": {
+      "title": "Microsoft 日誌",
+      "heading": "設定最低層級"
+    },
+    "trafficWatch": {
+      "title": "Traffic Watch",
+      "filterByChangeType": "依變更類型篩選",
+      "filterByStatusCode": "依 HTTP 狀態碼篩選",
+      "selectStatusCodes": "選取狀態碼",
+      "filterByDatabase": "依資料庫篩選",
+      "selectDatabases": "選取資料庫",
+      "filterByHttpMethod": "依 HTTP 方法篩選",
+      "selectHttpMethods": "選取 HTTP 方法",
+      "filterByCertificateThumbprint": "依憑證指紋篩選",
+      "certificateThumbprintPlaceholder": "憑證指紋",
+      "addThumbprint": "新增",
+      "minRequestSize": "最小請求大小",
+      "minRequestDuration": "最短請求時間",
+      "minDurationPlaceholder": "最短時間",
+      "minResponseSize": "最小回應大小"
+    },
+    "eventListener": {
+      "title": "事件監聽器",
+      "eventTypes": "事件類型",
+      "minDuration": "最短時間",
+      "minDurationPlaceholder": "最短時間（毫秒）",
+      "allocationsLoggingInterval": "記憶體配置記錄間隔",
+      "allocationsLoggingCount": "記憶體配置記錄數量"
+    }
+  },
+  "displaySettings": {
+    "title": "設定 - 顯示",
+    "maxLogsCount": "日誌數量上限"
+  },
+  "viewSettings": {
+    "title": "設定 - 此檢視中的日誌"
+  }
+}

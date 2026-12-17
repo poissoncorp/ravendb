@@ -1,0 +1,117 @@
+{
+    "heading_new": "Neue Replication Sink",
+    "heading_edit": "Replication Sink bearbeiten",
+    "licenseRestricted": "Mit Ihrer Lizenz ist diese Funktion nicht möglich.<br /><a href='{{upgradeUrl}}' target='_blank'>Wechseln Sie auf einen höheren Plan</a>, um sie zu nutzen.",
+    "cancelTitle": "Zurück zur Ansicht der laufenden Tasks",
+    "importConfigurationTitle": "Konfiguration aus der auf dem Hub erstellten Konfigurationsdatei importieren",
+    "importConfiguration": "Konfiguration vom Hub importieren",
+    "importConfigurationInvalid": "Ungültiges Konfigurationsformat",
+    "importConfigurationParseFailed": "Die Konfiguration konnte nicht gelesen werden.",
+    "task": {
+        "nameLabel": "Name des Sink-Tasks",
+        "namePlaceholder": "Aussagekräftigen Namen für den Sink-Task eingeben (optional)",
+        "hubNameLabel": "Name des Hub-Tasks",
+        "hubNamePlaceholder": "Namen des Replication-Hub-Tasks eingeben",
+        "stateLabel": "Status des Tasks",
+        "stateEnabled": "Aktiviert",
+        "stateDisabled": "Deaktiviert",
+        "responsibleNodeShardedTitle": "Bei Datenbanken mit Sharding nicht unterstützt",
+        "responsibleNodeTitle": "Einschalten, um einen zuständigen Knoten für den Task festzulegen",
+        "responsibleNodeToggle": "Zuständigen Knoten festlegen",
+        "allowHubToSink": "Replikation vom Hub zur Sink zulassen",
+        "allowSinkToHub": "Replikation von der Sink zum Hub zulassen"
+    },
+    "connectionString": {
+        "createNew": "Neuen RavenDB-Connection-String erstellen",
+        "label": "Connection-String",
+        "noneDefinedTitle": "Es sind keine Connection-Strings definiert.",
+        "select": "Connection-String auswählen",
+        "destinationDb": "Zieldatenbank:",
+        "noneDefinedYet": "Es wurden noch keine Connection-Strings definiert."
+    },
+    "testConnection": {
+        "success": "Verbindung zum Knoten hergestellt",
+        "failed": "Der Verbindungstest ist fehlgeschlagen.",
+        "hideDetails": "Details ausblenden",
+        "showDetails": "Details anzeigen",
+        "aboutError": "Zu diesem Fehler",
+        "endpoints": "Jeder RavenDB-Server hat einen HTTP- und einen TCP-Endpunkt. Der erste dient der Systemverwaltung und den REST-Anfragen zwischen Client und Server, der zweite der Kommunikation zwischen Servern und der erweiterten Kommunikation zwischen Client und Server.",
+        "tcpAfterHttp": "Der TCP-Endpunkt wird erst nach einer erfolgreichen HTTP-Verbindung getestet.",
+        "tcpFailed": "Der aktuelle Server konnte sich per HTTP mit dem gewünschten Server verbinden, aber nicht per TCP.",
+        "httpFailed": "Der aktuelle Server konnte sich per HTTP nicht mit dem gewünschten Knoten verbinden.",
+        "verify": "Bitte prüfen Sie Folgendes:",
+        "urlCorrect": "Die URL ist korrekt.",
+        "serversRunning": "RavenDB und der Zielrechner sind gestartet und laufen.",
+        "noFirewall": "Keine Firewall-Einstellungen auf einem der beiden Rechner blockieren diese URL.",
+        "noNetworkIssues": "Keine Netzwerkkonfiguration verhindert die Kommunikation."
+    },
+    "access": {
+        "heading": "Replikationszugriff",
+        "nameLabel": "Name des Zugriffs",
+        "namePlaceholder": "Namen für den Replikationszugriff eingeben"
+    },
+    "certificate": {
+        "sourceLabel": "Zertifikatsquelle",
+        "sourceTitle": "Zertifikatsquelle auswählen",
+        "provideOwn": "Eigenes Zertifikat verwenden",
+        "useServer": "Serverzertifikat verwenden",
+        "info": {
+            "authenticate": "Mit dem Zertifikat authentifiziert sich die Sink beim Verbinden mit dem Hub.",
+            "keys": "Die Sink behält sowohl den <strong>öffentlichen als auch den privaten Schlüssel</strong>.",
+            "matchingKey": "Der Hub-Task muss den passenden öffentlichen Schlüssel enthalten."
+        },
+        "download": "Herunterladen",
+        "downloadInfo": {
+            "serverCertificates": "Lädt die Serverzertifikate des Clusters als *.pfx-Datei herunter.",
+            "publicKeysOnly": "Es werden nur öffentliche Schlüssel heruntergeladen."
+        },
+        "fileLabel": "Zertifikatsdatei",
+        "filePlaceholder": "*.pfx hochladen oder Konfiguration vom Hub importieren",
+        "browse": "Durchsuchen",
+        "passphraseLabel": "Passphrase des Zertifikats",
+        "label": "Zertifikat",
+        "thumbprintTitle": "Fingerabdruck des Zertifikats",
+        "removeTitle": "Zertifikat entfernen",
+        "validFrom": "Gültig ab",
+        "expiration": "Ablaufdatum"
+    },
+    "paths": {
+        "heading": "Replizierte Dokumente nach ID-Pfaden filtern",
+        "hubToSinkLabel": "Vom Hub zur Sink",
+        "hubToSinkInfo": {
+            "allowed": "Diese ID-Pfade legen fest, <strong>welche Dokumente die Sink vom Hub annimmt</strong>.",
+            "hubDefinition": "Die Dokumente werden nur dann vom Hub gesendet, wenn diese Pfade auch in der Definition des Hub-Tasks zugelassen sind."
+        },
+        "placeholder": "ID-Pfad der Dokumente eingeben. Mit <path>/* werden alle untergeordneten Pfade erfasst.",
+        "addPath": "Pfad hinzufügen",
+        "removeTitle": "Präfixpfad entfernen",
+        "useForBothDirections": "Obige Pfade (<i>Hub zu Sink</i>) für beide Richtungen verwenden",
+        "sinkToHubLabel": "Von der Sink zum Hub",
+        "sinkToHubInfo": {
+            "allowed": "Diese ID-Pfade legen fest, <strong>welche Dokumente von dieser Sink an den Hub gesendet werden dürfen</strong>.",
+            "hubDefinition": "Die Dokumente werden nur dann an den Hub gesendet, wenn diese Pfade auch in der Definition des Hub-Tasks zugelassen sind."
+        },
+        "allChildPathsInfo": "Um alle Dokumente unterhalb eines Pfads zu senden, verwenden Sie <code>&lt;Pfad&gt;/*</code> oder <code>&lt;Pfad&gt;-*</code>",
+        "sameAsHubToSink": "Wie <i>Hub zu Sink</i>"
+    },
+    "about": {
+        "definition": "Mit einem <strong>Replication-Sink</strong>-Task richten Sie einen Kommunikationskanal zwischen dieser Datenbank und einem zentralen Replication Hub in einem anderen RavenDB-Cluster ein.",
+        "initiatedBySink": "Die Verbindung zum Hub wird immer von der Sink aufgebaut.",
+        "multipleSinks": "Mehrere Sinks können sich mit demselben Replication Hub verbinden.",
+        "bidirectional": "Die Datenreplikation kann in beide Richtungen erfolgen.",
+        "replicatedData": "Repliziert werden nur Dokumente und die zugehörigen Daten (Anhänge, Revisionen, Zähler und Zeitreihen).",
+        "secureServer": "Bei einem SICHEREN Server:",
+        "replicationAccess": "<strong>Replikationszugriff</strong>:<br/>Legen Sie im Sink-Task einen Replikationszugriff mit einem Zertifikat fest. Damit authentifiziert sich der Sink-Task und baut die Verbindung zum Replication Hub auf.",
+        "filteredReplication": "<strong>Gefilterte Replikation</strong>:<br/>In der Zugriffsdefinition können Sie die zu replizierenden Dokumente nach ihren ID-Pfaden filtern.",
+        "sinkToHub": "Die <strong>Replikation von der Sink zum Hub</strong> ist nur mit einem sicheren Server verfügbar.",
+        "taskDefinition": "Die Task-Definition umfasst:",
+        "connectionString": "Ein Connection-String zum Replication Hub.",
+        "direction": "Die Replikationsrichtung.",
+        "accessDefinition": "Die Definition des Replikationszugriffs.",
+        "responsibleNode": "Optional ein zuständiger Knoten für diesen Task.",
+        "docsLink": "Dokumentation - Replication Sink"
+    },
+    "featureAvailability": {
+        "replicationSink": "Replication Sink"
+    }
+}

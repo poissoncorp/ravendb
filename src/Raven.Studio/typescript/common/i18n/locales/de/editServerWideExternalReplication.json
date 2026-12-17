@@ -1,0 +1,61 @@
+{
+    "licenseRestricted": "Mit Ihrer Lizenz ist diese Funktion nicht möglich.<br /><a href='{{upgradeUrl}}' target='_blank'>Plan upgraden</a>, um sie zu nutzen.",
+    "heading_new": "Neue serverweite externe Replikation",
+    "heading_edit": "Serverweite externe Replikation bearbeiten",
+    "cancelTitle": "Zurück zur Ansicht „Serverweite Tasks“",
+    "taskName": "Task-Name",
+    "taskNamePlaceholder": "Name für den serverweiten Replikations-Task eingeben (optional)",
+    "taskState": "Task-Status",
+    "stateEnabled": "Aktiviert",
+    "stateDisabled": "Deaktiviert",
+    "delayTimeTitle": "Verzögerung für den Task festlegen",
+    "setDelayTime": "Replikationsverzögerung festlegen",
+    "delayTime": "Verzögerung",
+    "responsibleNodeTitle": "Aktivieren, um einen verantwortlichen Knoten für den Task festzulegen",
+    "setResponsibleNode": "Verantwortlichen Knoten festlegen",
+    "excludeDatabases": {
+        "title": "Datenbanken auswählen, die von der serverweiten externen Replikation ausgeschlossen werden",
+        "label": "Datenbanken ausschließen",
+        "placeholder": "Auszuschließende Datenbank auswählen (oder eingeben)",
+        "add": "Datenbank hinzufügen",
+        "excludedHeading": "Ausgeschlossene Datenbanken:",
+        "removeTitle": "Datenbank entfernen"
+    },
+    "connectionString": {
+        "label": "Connection-String",
+        "createdPerDatabase": "Für jede Datenbank wird automatisch ein Connection-String erstellt.",
+        "sourceNameAsDestination": "Der Name der Quelldatenbank wird als Name der Zieldatenbank verwendet.",
+        "discoveryUrls": "Discovery-URLs",
+        "discoveryUrlPlaceholder": "Discovery-URL zum Hinzufügen eingeben",
+        "addUrl": "URL hinzufügen",
+        "removeUrlTitle": "URL entfernen",
+        "testUrlTitle": "Verbindung zur URL testen"
+    },
+    "testConnection": {
+        "success": "Die Verbindung zum Knoten wurde hergestellt.",
+        "failed": "Der Verbindungstest ist fehlgeschlagen!",
+        "details_hide": "Details ausblenden",
+        "details_show": "Details anzeigen",
+        "aboutError": "Über diesen Fehler",
+        "endpoints": "Jeder RavenDB-Server hat sowohl einen HTTP- als auch einen TCP-Endpunkt. Der HTTP-Endpunkt dient der Systemverwaltung und den REST-Anfragen zwischen Client und Server, der TCP-Endpunkt der Kommunikation zwischen Servern und der erweiterten Kommunikation zwischen Client und Server.",
+        "tcpAfterHttp": "Der TCP-Endpunkt wird beim Verbindungstest erst nach einer erfolgreichen HTTP-Verbindung getestet.",
+        "httpSucceeded": "Der aktuelle Server konnte sich offenbar per HTTP mit dem gewünschten Server verbinden, aber nicht per TCP.",
+        "httpFailed": "Der aktuelle Server konnte sich offenbar nicht per HTTP mit dem gewünschten Knoten verbinden.",
+        "pleaseVerify": "Bitte prüfen Sie, ob:",
+        "urlCorrect": "die URL korrekt ist",
+        "machinesRunning": "sowohl RavenDB als auch der Zielrechner laufen",
+        "noFirewall": "keine Firewall-Einstellungen auf einem der Rechner die Nutzung dieser URL blockieren",
+        "noNetworkConfig": "keine Netzwerkkonfiguration die Kommunikation verhindert"
+    },
+    "about": {
+        "serverWideTask": "Ein <strong>serverweiter Task für externe Replikation</strong> erstellt für jede Datenbank in Ihrem Cluster einen laufenden Task für externe Replikation.",
+        "excludeItem": "Sie können bestimmte Datenbanken vom Task ausschließen.",
+        "configurationsItem": "Die Konfiguration des serverweiten Tasks wird auf den entsprechenden laufenden Task jeder Datenbank angewendet.",
+        "connectionString": "Der <strong>Connection-String</strong> des entsprechenden Tasks jeder Datenbank setzt sich zusammen aus:",
+        "discoveryUrlsItem": "den hier angegebenen Discovery-URLs.",
+        "databaseNameItem": "dem Namen der jeweiligen Quelldatenbank als Name der Zieldatenbank."
+    },
+    "featureAvailability": {
+        "serverWideExternalReplication": "Serverweite externe Replikation"
+    }
+}

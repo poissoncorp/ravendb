@@ -1,0 +1,45 @@
+{
+    "title": "Configuration du client à l'échelle du serveur",
+    "loadError": "Impossible de charger la configuration globale du client",
+    "identityPartsSeparator": {
+        "label": "Séparateur des parties d'identité",
+        "info": "Définit le séparateur par défaut des ID de document générés automatiquement (<i>Identity</i>, <i>HiLo</i> et <i>côté serveur</i>).<br/>Utilisez n'importe quel caractère sauf <code>'|'</code> (barre verticale).",
+        "placeholder": "'/' (par défaut)"
+    },
+    "maximumNumberOfRequests": {
+        "label": "Nombre maximal de requêtes par session",
+        "info": "Définit le nombre maximal de requêtes (<code>Reads</code> et <code>Writes</code>) par session dans l'API client.",
+        "placeholder": "30 (par défaut)"
+    },
+    "loadBalancing": {
+        "heading": "Répartition de charge des requêtes du client",
+        "tutorialTitle": "Accéder à la documentation",
+        "tutorialLink": "Tutoriel sur la répartition de charge"
+    },
+    "loadBalanceBehavior": {
+        "label": "Comportement de répartition de charge",
+        "info": "Définit la méthode de répartition de charge des requêtes de <strong>lecture</strong> et d'<strong>écriture</strong>.",
+        "noneItem": "<code>None</code><br/>Requêtes de <strong>lecture</strong> : le nœud ciblé par le client dépend de la configuration du comportement de répartition des lectures.<br/>Requêtes d'<strong>écriture</strong> : envoyées au nœud préféré.",
+        "sessionContextItem": "<code>Use session context</code><br/>Toutes les requêtes de <strong>lecture et d'écriture</strong> des sessions auxquelles le même contexte est attribué sont acheminées vers le même nœud.<br/>Le contexte de session est un hash d'une chaîne de contexte (fournie par le client) et d'un seed facultatif."
+    },
+    "seed": {
+        "label": "Seed",
+        "info": "Un nombre seed facultatif.<br/>Utilisé lors du hachage du contexte de session.",
+        "placeholder": "0 (par défaut)"
+    },
+    "readBalanceBehavior": {
+        "label": "Comportement de répartition des lectures",
+        "info": "Définit la méthode de répartition des lectures que le client utilise pour accéder à un nœud avec des requêtes <code>Read</code>.<br/>Les requêtes <code>Write</code> sont envoyées au nœud préféré."
+    },
+    "about": {
+        "thisView": "Voici la vue de la <strong>configuration du client à l'échelle du serveur</strong>.<br/>Les options de configuration du client disponibles s'appliquent à tout client qui communique avec n'importe quelle base de données du cluster.",
+        "perDatabase": "Ces valeurs peuvent être personnalisées pour chaque base de données dans la vue <strong>Configuration du client de la base de données</strong>.",
+        "override": "Définir la configuration du client sur le serveur depuis cette vue <strong>remplace</strong> les paramètres existants du client, initialement définis par le code de votre client.",
+        "nextRequest": "Lorsque la configuration du client du serveur est modifiée, le client en cours d'exécution reçoit les paramètres mis à jour lors de sa prochaine requête au serveur.",
+        "dynamicControl": "Les administrateurs peuvent ainsi <strong>contrôler dynamiquement le comportement du client</strong>, même après son démarrage. Par exemple, ajuster à la volée la répartition de charge des requêtes du client selon l'évolution de la demande du système.",
+        "docsLink": "Documentation - Configuration du client"
+    },
+    "featureAvailability": {
+        "clientConfiguration": "Configuration du client"
+    }
+}

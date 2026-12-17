@@ -1,0 +1,8 @@
+{
+    "deleteConfirm": "Vas a <span>eliminar</span> el siguiente sorter personalizado:",
+    "deleteConfirm_serverWide": "Vas a <span>eliminar</span> el siguiente sorter personalizado a nivel de servidor:",
+    "validation": {
+        "nameTaken": "Ya existe un sorter con este nombre",
+        "classNameMismatch": "El nombre de la clase debe coincidir con el nombre del sorter indicado arriba"
+    }
+}

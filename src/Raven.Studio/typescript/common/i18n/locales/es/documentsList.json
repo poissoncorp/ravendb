@@ -1,0 +1,104 @@
+{
+  "loadError": "No se pudieron cargar las colecciones",
+  "collectionRemoved": "Se eliminó {{collectionName}}",
+  "toolbar": {
+    "newDocument": "Nuevo documento",
+    "moreOptions": "Más opciones",
+    "newDocumentInCollection": "Nuevo documento en la colección actual",
+    "dataChanged": "Los datos han cambiado. Es posible que los resultados contengan duplicados o entradas desactualizadas.",
+    "queryTitle": "Consultar la colección actual",
+    "query": "Consulta",
+    "recentQueryName": "Consulta reciente ({{collectionName}})",
+    "displayTitle": "Opciones de visualización",
+    "displayTitle_custom": "Se usan columnas personalizadas y su orden",
+    "display": "Visualización",
+    "columnLayoutSettings": "Configuración de la disposición de columnas",
+    "paginationNotAvailable": "La paginación no está disponible en una base de datos con sharding",
+    "paginationTitle": "Mostrar los documentos por páginas en lugar de desplazarse",
+    "pagination": "Paginación"
+  },
+  "export": {
+    "title": "Exportar documentos como CSV/JSON",
+    "button": "Exportar a archivo",
+    "formatLabel": "Formato",
+    "columnsLabel": "Columnas",
+    "columns": {
+      "all": "Todas",
+      "visible": "Visibles"
+    },
+    "exportButton": "Exportar"
+  },
+  "columns": {
+    "selectAll": "Seleccionar todos los documentos",
+    "selectDocument": "Seleccionar documento",
+    "id": "ID",
+    "lastModified": "Última modificación",
+    "collection": "Colección",
+    "documentNoLongerExists": "El documento ya no existe"
+  },
+  "itemsName": "documentos",
+  "emptyMessage_allDocuments": "No hay documentos en la base de datos",
+  "emptyMessage_collection": "La colección está vacía",
+  "selection": {
+    "selectedCount_one": "<strong>{{formattedCount}}</strong> seleccionado",
+    "selectedCount_many": "<strong>{{formattedCount}}</strong> seleccionados",
+    "selectedCount_other": "<strong>{{formattedCount}}</strong> seleccionados",
+    "selectAll_one": "Seleccionar {{formattedCount}}",
+    "selectAll_many": "Seleccionar los {{formattedCount}}",
+    "selectAll_other": "Seleccionar los {{formattedCount}}",
+    "copyLimit_one": "Solo se puede copiar hasta {{count}} documento",
+    "copyLimit_many": "Solo se pueden copiar hasta {{count}} documentos",
+    "copyLimit_other": "Solo se pueden copiar hasta {{count}} documentos",
+    "copy": "Copiar",
+    "moreCopyOptions": "Más opciones de copia",
+    "copyIds": "Copiar ID",
+    "clearSelection": "Borrar selección",
+    "deleteConfirmTitle_one": "¿Eliminar {{formattedCount}} documento?",
+    "deleteConfirmTitle_many": "¿Eliminar {{formattedCount}} documentos?",
+    "deleteConfirmTitle_other": "¿Eliminar {{formattedCount}} documentos?",
+    "deleteSuccess": {
+      "single": "Se eliminó {{id}}",
+      "many_one": "Se eliminó {{count}} documento",
+      "many_many": "Se eliminaron {{count}} documentos",
+      "many_other": "Se eliminaron {{count}} documentos"
+    },
+    "deleteFailed": {
+      "single": "No se pudo eliminar {{id}}",
+      "many_one": "No se pudo eliminar {{count}} documento",
+      "many_many": "No se pudieron eliminar {{count}} documentos",
+      "many_other": "No se pudieron eliminar {{count}} documentos"
+    },
+    "copyFailed": "No se pudieron copiar los documentos",
+    "documentsNoLongerExist": "Los documentos ya no existen: {{ids}}",
+    "copyDocumentsTitle": "Documentos",
+    "copyIdsTitle": "ID de documento"
+  },
+  "copyModal": {
+    "close": "Cerrar",
+    "copied": "Se copió al portapapeles",
+    "copyToClipboard": "Copiar al portapapeles"
+  },
+  "deleteModal": {
+    "title_all": "¿Eliminar todos los documentos?",
+    "title_selected": "¿Eliminar los documentos seleccionados?",
+    "info_allFromAllCollections_one": "Se eliminarán todos los documentos de <b>todas</b> las colecciones ({{formattedCount}} documento).",
+    "info_allFromAllCollections_many": "Se eliminarán todos los documentos de <b>todas</b> las colecciones ({{formattedCount}} documentos).",
+    "info_allFromAllCollections_other": "Se eliminarán todos los documentos de <b>todas</b> las colecciones ({{formattedCount}} documentos).",
+    "info_selectedFromAllCollections_one": "Se eliminarán los documentos seleccionados de <b>todas</b> las colecciones ({{formattedCount}} documento).",
+    "info_selectedFromAllCollections_many": "Se eliminarán los documentos seleccionados de <b>todas</b> las colecciones ({{formattedCount}} documentos).",
+    "info_selectedFromAllCollections_other": "Se eliminarán los documentos seleccionados de <b>todas</b> las colecciones ({{formattedCount}} documentos).",
+    "info_allFromCollection_one": "Se eliminarán todos los documentos de la colección <b>{{collectionName}}</b> ({{formattedCount}} documento).",
+    "info_allFromCollection_many": "Se eliminarán todos los documentos de la colección <b>{{collectionName}}</b> ({{formattedCount}} documentos).",
+    "info_allFromCollection_other": "Se eliminarán todos los documentos de la colección <b>{{collectionName}}</b> ({{formattedCount}} documentos).",
+    "info_selectedFromCollection_one": "Se eliminarán los documentos seleccionados de la colección <b>{{collectionName}}</b> ({{formattedCount}} documento).",
+    "info_selectedFromCollection_many": "Se eliminarán los documentos seleccionados de la colección <b>{{collectionName}}</b> ({{formattedCount}} documentos).",
+    "info_selectedFromCollection_other": "Se eliminarán los documentos seleccionados de la colección <b>{{collectionName}}</b> ({{formattedCount}} documentos).",
+    "typeToConfirm": "Escribe DELETE para confirmar",
+    "requireTypedConfirmation": "Exigir confirmación escrita",
+    "loadSettingsFailed": "No se pudo cargar la configuración global de Studio",
+    "collectionDeleted": "Se eliminó la colección {{collectionName}}",
+    "documentsDeleted_one": "Se eliminó {{formattedCount}} documento de {{collectionName}}",
+    "documentsDeleted_many": "Se eliminaron {{formattedCount}} documentos de {{collectionName}}",
+    "documentsDeleted_other": "Se eliminaron {{formattedCount}} documentos de {{collectionName}}"
+  }
+}

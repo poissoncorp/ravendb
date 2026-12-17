@@ -1,0 +1,13 @@
+{
+  "timeElapsed": "Tempo decorrido:",
+  "typeLabel": "N/D:",
+  "typeLabel_collection": "Coleção:",
+  "typeLabel_index": "Índice:",
+  "processed": "Processados:",
+  "processingSpeed": "Velocidade de processamento:",
+  "docsPerSecond": "{{speed}} docs/s",
+  "estimatedTimeLeft": "Tempo restante estimado:",
+  "query": "Consulta:",
+  "operationFailed": "Operação com falha!",
+  "copyErrorMessage": "Copiar mensagem de erro"
+}

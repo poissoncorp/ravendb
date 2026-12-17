@@ -1,0 +1,6 @@
+{
+  "scheduled": "已根据查询安排 Patch",
+  "failed_test": "无法测试 Patch",
+  "failed_schedule": "无法安排 Patch",
+  "incorrectSyntax": "Patch 命令语法不正确"
+}

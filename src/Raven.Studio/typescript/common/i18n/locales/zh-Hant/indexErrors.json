@@ -1,0 +1,65 @@
+{
+  "title": "索引錯誤",
+  "about": {
+    "intro": "如果索引函式格式錯誤，或文件資料已損毀或遺失，索引期間可能出現錯誤。錯誤率超過一定閾值時，索引狀態會標記為<i>錯誤</i>，且無法再對其進行查詢。",
+    "listIntro": "此檢視列出所有叢集節點上所有索引的目前索引錯誤：",
+    "filterItem": "<strong>篩選顯示的索引</strong><br/>可依指定索引或操作篩選顯示的索引清單。<br/>操作指發生錯誤的索引環節，例如 <i>Map</i>、<i>Reduce</i> 或 <i>分析器</i>。",
+    "deleteItem": "<strong>刪除錯誤</strong><br/>可刪除所選索引的錯誤。<br/>注意，刪除操作只會移除錯誤，不會改變索引狀態。索引仍處於<b>錯誤</b>狀態，不會恢復為<b>正常</b>狀態。"
+  },
+  "filter": {
+    "indexesTitle": "選取要檢視的索引",
+    "actionsTitle": "依操作選取要檢視的索引",
+    "selected_indexes": "已選索引（{{selectedCount}}）",
+    "selected_actions": "已選操作（{{selectedCount}}）",
+    "allSelected_indexes": "已選取全部索引",
+    "allSelected_actions": "已選取全部操作",
+    "noItems_indexes": "沒有存在索引錯誤的索引",
+    "noItems_actions": "沒有存在索引錯誤的操作"
+  },
+  "panel": {
+    "status": {
+      "error": "錯誤",
+      "loading": "正在載入",
+      "errors": "錯誤",
+      "ok": "正常"
+    },
+    "expandDetails": "展開錯誤詳細資料",
+    "collapseDetails": "摺疊錯誤詳細資料",
+    "deleteErrorsTitle": "按一下以刪除所選索引的錯誤",
+    "deleteErrors": "刪除錯誤",
+    "totalCount": "總數",
+    "errorsCount_other": "{{count}} 個錯誤",
+    "utc": "UTC：",
+    "relative": "相對時間：",
+    "mostRecent": "最近一次",
+    "loadError": "載入識別值時發生錯誤"
+  },
+  "columns": {
+    "show": "顯示",
+    "indexName": "索引名稱",
+    "documentId": "文件 ID",
+    "date": "日期",
+    "action": "操作",
+    "error": "錯誤",
+    "showErrorDetails": "顯示錯誤詳細資料"
+  },
+  "sheet": {
+    "title": "索引錯誤詳細資料",
+    "indexName": "索引名稱",
+    "documentId": "文件 ID",
+    "date": "日期",
+    "action": "操作",
+    "close": "關閉"
+  },
+  "deleteModal": {
+    "title": "確定要刪除 <nodeIcon/> <strong>{{nodeTag}}</strong> 上的錯誤嗎？",
+    "title_shard": "確定要刪除 <nodeIcon/> <strong>{{nodeTag}}</strong> <shardIcon/> <strong>#{{shardNumber}}</strong> 上的錯誤嗎？",
+    "allIndexes": "將刪除<strong>所有</strong>索引的錯誤。<br/>如需刪除<b>指定索引</b>的錯誤，請在下拉式清單中選取。",
+    "selectedIndexes_other": "將刪除 <b>{{count}}</b> 個索引的錯誤：",
+    "info": "目前的索引錯誤將被清除，但處於<b>錯誤狀態</b>的索引不會恢復為<b>正常</b>狀態。",
+    "typeToConfirm": "輸入 DELETE 以確認",
+    "requireTypedConfirmation": "需要輸入確認",
+    "loadSettingsFailed": "無法載入 Studio 全域設定",
+    "success": "已清除 {{location}} 的索引錯誤"
+  }
+}

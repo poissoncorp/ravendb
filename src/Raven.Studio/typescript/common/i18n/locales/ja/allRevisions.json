@@ -1,0 +1,51 @@
+{
+ "revisionsItemsName": "リビジョン",
+ "removeButton": "リビジョンを削除",
+ "removeSelectedButton_other": "{{count}} 件のリビジョンを削除",
+ "deleteConfirm": {
+  "title_other": "選択した <strong>({{count}})</strong> 件のリビジョンを削除しますか？",
+  "message": "この操作は元に戻せません。<br/>削除したリビジョンは復元できません。"
+ },
+ "removeSuccess_other": "{{count}} 件のリビジョンを削除しました",
+ "filters": {
+  "collectionLabel": "コレクションで絞り込み",
+  "collectionPlaceholder": "コレクションを選択",
+  "typeLabel": "種類で絞り込み",
+  "types": {
+   "all": "すべて",
+   "regular": "通常",
+   "deleted": "削除済み"
+  },
+  "typePopovers": {
+   "all": "すべてのリビジョンを表示します。",
+   "regular": "ドキュメントの作成または変更で作成されたリビジョンのみを表示します。",
+   "deleted": "ドキュメントの削除で作成された「削除リビジョン」のみを表示します。"
+  }
+ },
+ "pagination": {
+  "label": "ページネーション",
+  "title": "スクロールではなくページごとにリビジョンを表示します"
+ },
+ "smallSampleWarning_other": "表には結果の一部のみが表示されています。コレクションと「すべて」以外の種類を両方選択した場合、表示されるのは最初の {{count}} 件のみです。",
+ "columns": {
+  "id": "ID",
+  "collection": "コレクション",
+  "etag": "Etag",
+  "lastModified": "最終更新日時",
+  "flags": "フラグ",
+  "shardNumber": "シャード番号",
+  "deleteRevisionPopover": "「削除リビジョン」は<br/><a>リビジョンのごみ箱</a>からのみ削除できます"
+ },
+ "about": {
+  "intro": "この画面には、データベース内のすべてのドキュメントの全リビジョンが表示されます。<br/>リビジョンは<strong>コレクション</strong>または<strong>種類</strong>で絞り込めます。",
+  "regularHeading": "<strong>通常のリビジョン</strong>:",
+  "regularCreated": "通常のリビジョンは、ドキュメントが変更されるたびに作成されます。",
+  "regularDeletable": "これらのリビジョンは、この画面から直接削除できます。<br/>削除したリビジョンはデータベースから失われ、この画面にも表示されなくなります。",
+  "deletedHeading": "<strong>削除済みリビジョン</strong>:",
+  "deletedCreated": "「削除リビジョン」は、ドキュメントが削除されたときに作成されます。これらはリビジョンのごみ箱にも表示されます。",
+  "deletedDeletableFrom": "「削除リビジョン」は次の場所から削除できます。",
+  "revisionsBinItem": "<a>リビジョンのごみ箱</a>",
+  "binCleanerItem": "または<a>リビジョンのごみ箱クリーナー</a>で自動削除を設定",
+  "caution": "リビジョンの削除は元に戻せないため、慎重に操作してください。"
+ }
+}

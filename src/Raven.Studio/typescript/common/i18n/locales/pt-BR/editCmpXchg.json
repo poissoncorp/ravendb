@@ -1,0 +1,56 @@
+{
+  "clone": "Clonar",
+  "atomicGuardWarning": "Este item de Compare Exchange é usado como <strong>Atomic Guard</strong>, identificado pelo prefixo <code>rvn-atomic/</code>.<br />Editá-lo manualmente pode comprometer as garantias de concorrência dos documentos.<br />Saiba mais na <a href='{{url}}' target='_blank'>documentação de Atomic Guard</a>.",
+  "externalChange": "O valor foi modificado fora do Studio.",
+  "clickToRefresh": "Clique aqui para atualizar.",
+  "reloadConfirm": "Recarregar o item de Compare Exchange?",
+  "key": {
+    "label": "Chave",
+    "info": "Um identificador exclusivo no banco de dados",
+    "placeholder": "Digite a chave de Compare Exchange",
+    "backslashNotAllowed": "A chave não pode conter barra invertida",
+    "atomicGuardPrefixReserved": "O prefixo 'rvn-atomic/' é reservado pelo RavenDB para Atomic Guards"
+  },
+  "value": {
+    "label": "Valor",
+    "info": "Um valor associado à chave."
+  },
+  "anyJsonInfo": "Pode ser um número, uma string, um array ou qualquer objeto JSON válido.",
+  "metadata": {
+    "label": "Metadados",
+    "info": "Os metadados são associados à chave, de forma semelhante aos metadados de um documento.",
+    "expirationInfo": "Podem ser usados para definir a <strong>expiração do item de Compare Exchange.</strong>",
+    "expiresFieldInfo": "Defina o campo <i>@expires</i> para agendar a expiração.",
+    "expiresExample": "por ex., <code>{{example}}</code>",
+    "add": "Adicionar metadados",
+    "removeTitle": "Remover os metadados do item de Compare Exchange"
+  },
+  "raftIndex": {
+    "label": "Índice do Raft",
+    "versionInfo": "O índice do Raft indica a <strong>versão do item de Compare Exchange</strong>.",
+    "concurrencyInfo": "Usado para o controle de concorrência."
+  },
+  "editor": {
+    "copyTitle": "Copiar metadados para a área de transferência",
+    "copy": "Copiar",
+    "format": "Formatar",
+    "expand": "Expandir",
+    "collapse": "Recolher",
+    "toggleNewLines": "Alternar quebras de linha",
+    "copied_Value": "O valor foi copiado para a área de transferência",
+    "copied_Metadata": "Os metadados foram copiados para a área de transferência",
+    "formatFailed": "Não foi possível formatar o JSON",
+    "invalidJson_Value": "O conteúdo do valor não é uma expressão JSON válida",
+    "invalidJson_Metadata": "O conteúdo dos metadados não é uma expressão JSON válida"
+  },
+  "saveSucceeded": "O item de Compare Exchange foi salvo. Chave: {{key}}",
+  "saveFailed": "Não foi possível salvar o item de Compare Exchange. Índice informado no salvamento: {{index}}. Chave: {{key}}, índice atual: {{currentIndex}}.",
+  "deleteConfirm": {
+    "title_single": "Excluir o item de Compare Exchange?",
+    "title_multiple": "Excluir os itens de Compare Exchange?",
+    "subTitle": "Você está excluindo um item de Compare Exchange com a chave:",
+    "subTitleMultiple_one": "Você está excluindo <strong>{{count}}</strong> item de Compare Exchange com a chave:",
+    "subTitleMultiple_other": "Você está excluindo <strong>{{count}}</strong> itens de Compare Exchange com as chaves:",
+    "subTitleMultiple_many": "Você está excluindo <strong>{{count}}</strong> itens de Compare Exchange com as chaves:"
+  }
+}

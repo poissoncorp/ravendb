@@ -1,0 +1,40 @@
+{
+  "preview": {
+    "title": "文件：{{id}}"
+  },
+  "timeSeriesConfiguration": {
+    "nothingDefined": "未定義降採樣原則、保留時間或具名值。",
+    "namesNotUnique": "時間序列名稱不得重複"
+  },
+  "namedValues": {
+    "valueRequired": "至少需要一個值",
+    "namesNotUnique": "值名稱不得重複"
+  },
+  "policy": {
+    "timeUnits": {
+      "seconds": "秒",
+      "minutes": "分鐘",
+      "hours": "小時",
+      "days": "天",
+      "months": "個月",
+      "years": "年",
+      "custom": "自訂"
+    },
+    "nameNotUnique": "原則名稱不得重複。",
+    "minimumValue": "時間單位為「秒」或「個月」時，最小值為 1",
+    "aggregationNotPositive": "彙總時間必須大於零",
+    "wholeNumber": "時間單位為「秒」或「個月」時，請使用整數",
+    "aggregationNotGreaterThanPrevious": "時間範圍必須大於上一個彙總時間（{{time}}）",
+    "aggregationNotLessThanPreviousRetention": "時間範圍必須小於上一個保留時間（{{time}}）",
+    "aggregationNotMultiple": "時間值必須能被上一個原則的彙總時間整除",
+    "retentionNotPositive": "保留時間必須大於零"
+  },
+  "timeValue": {
+    "seconds_other": "{{formattedCount}} 秒",
+    "minutes_other": "{{formattedCount}} 分鐘",
+    "hours_other": "{{formattedCount}} 小時",
+    "days_other": "{{formattedCount}} 天",
+    "months_other": "{{formattedCount}} 個月",
+    "years_other": "{{formattedCount}} 年"
+  }
+}

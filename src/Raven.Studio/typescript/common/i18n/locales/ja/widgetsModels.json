@@ -1,0 +1,34 @@
+{
+  "noData": "データなし",
+  "connecting": "接続しています...",
+  "notAvailable": "なし",
+  "cpuUsage": {
+    "utilizedCores_other": "{{utilized}}/{{count}} コア",
+    "utilizedCoresNoData": "-/- コア",
+    "cores_other": "{{count}} コア",
+    "coresNoData": "- コア"
+  },
+  "memoryUsage": {
+    "extremelyLowMemoryMode": "極端な低メモリモード",
+    "lowMemoryMode": "低メモリモード"
+  },
+  "gcInfo": {
+    "heapFragmentation": "ヒープの断片化",
+    "largeObjectHeap": "Large Object Heap",
+    "pinnedObjectHeap": "Pinned Object Heap",
+    "pauseMinutes": "{{duration}} 分",
+    "pauseMs": "{{duration}} ms"
+  },
+  "databaseOverview": {
+    "erroredIndexes_other": "エラーのインデックス: {{value}} 件",
+    "indexingErrors_other": "インデックス作成エラー: {{value}} 件",
+    "alerts_other": "アラート: {{value}} 件",
+    "performanceHints_other": "パフォーマンスのヒント: {{value}} 件",
+    "noBackupTask": "バックアップタスクが定義されていません",
+    "neverBackedUp": "バックアップ未実施",
+    "backupCreated": "バックアップを作成しました",
+    "disabled": "無効",
+    "offline": "オフライン",
+    "online": "オンライン"
+  }
+}

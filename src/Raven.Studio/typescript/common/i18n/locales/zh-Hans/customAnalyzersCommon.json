@@ -1,0 +1,7 @@
+{
+    "deleteConfirm": "即将<span>删除</span>以下自定义分析器：",
+    "deleteConfirm_serverWide": "即将<span>删除</span>以下服务器级自定义分析器：",
+    "validation": {
+        "classNameMismatch": "类名必须与上方的分析器名称相同"
+    }
+}

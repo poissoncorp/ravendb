@@ -1,0 +1,36 @@
+{
+  "addNewItem": "Neues Element hinzufügen",
+  "deleteButton": "Löschen",
+  "deleteButton_all": "Löschen (alle)",
+  "deleteButton_selected": "Löschen ({{selectedCount}})",
+  "deleteAllConfirm": {
+    "title": "ALLE Compare-Exchange-Elemente löschen?",
+    "message": "Sie sind dabei, <strong>ALLE</strong> Compare-Exchange-Elemente zu löschen.",
+    "message_filtered": "Sie sind dabei, <strong>ALLE</strong> Compare-Exchange-Elemente zu löschen, die dem aktuellen Filter entsprechen.",
+    "confirmButton": "Alle löschen"
+  },
+  "deleteConfirm": {
+    "title_one": "{{formattedCount}} Compare-Exchange-Element löschen?",
+    "title_other": "{{formattedCount}} Compare-Exchange-Elemente löschen?"
+  },
+  "columns": {
+    "key": "Compare-Exchange-Schlüssel",
+    "keyFilterPlaceholder": "Schlüssel beginnt mit...",
+    "value": "Wert",
+    "metadata": "Metadaten",
+    "raftIndex": "Raft-Index"
+  },
+  "about": {
+    "heading": "Über diese Ansicht",
+    "description": "Weitere Informationen zu dieser Funktion",
+    "intro": "<strong>Compare-Exchange</strong>-Elemente sind clusterweite Schlüssel-Wert-Paare, die atomare, verzahnte Compare-Exchange-Operationen über die Datenbankgruppe hinweg ermöglichen.",
+    "consistency": "Ihre Werte werden über den Raft-Konsensalgorithmus datenbankweit konsistent gehalten.",
+    "inThisView": "Diese Ansicht zeigt alle Compare-Exchange-Elemente.",
+    "keyColumn": "Spalte <strong>„Compare-Exchange-Schlüssel“</strong>:<br/>Der eindeutige Schlüssel des Elements. Klicken Sie auf den Schlüssel, um das Element zu bearbeiten.",
+    "valueColumn": "Spalte <strong>„Wert“</strong>:<br/>Der zu diesem Schlüssel gespeicherte Wert.",
+    "metadataColumn": "Spalte <strong>„Metadaten“</strong>:<br/>Optionale Metadaten des Elements.",
+    "raftIndexColumn": "Spalte <strong>„Raft-Index“</strong>:<br/>Die Version des Elements, wie sie vom Cluster-Konsens festgelegt wird. Sie dient der Nebenläufigkeitskontrolle.",
+    "actions": "Sie können ein neues Element hinzufügen, Elemente nach Schlüsselpräfix filtern und die geladenen Zeilen sortieren.<br/>Wählen Sie Elemente aus und löschen Sie sie. Wenn Sie alle auswählen, werden alle Elemente gelöscht, die dem aktuellen Filter entsprechen.",
+    "docsLink": "Dokumentation - Compare Exchange"
+  }
+}

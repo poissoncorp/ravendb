@@ -1,0 +1,41 @@
+{
+  "restoreDatabase": {
+    "title": "Ir para a criação de um novo banco de dados a partir de um backup",
+    "button": "Restaurar um banco de dados de um backup"
+  },
+  "about": {
+    "backups": "Os <strong>backups</strong> salvam seus dados em um ponto específico no tempo e permitem restaurar o banco de dados para esse ponto.",
+    "viewEnablesCreating": "Esta tela permite criar:",
+    "manualBackup": "<strong>Backup manual</strong><br/>Crie um backup único deste banco de dados.",
+    "periodicBackups": "<strong>Backups periódicos</strong><br/>Defina uma tarefa em andamento que cria backups periódicos deste banco de dados automaticamente, na programação definida.",
+    "docsLink": "Documentação - Backups"
+  },
+  "manualBackup": {
+    "heading": "Backup manual",
+    "createTitle": "Fazer backup do banco de dados agora",
+    "create": "Criar um backup",
+    "loadError": "Não foi possível carregar os dados: {{message}}",
+    "empty": "Nenhum backup manual criado",
+    "neverBackedUp": "Nunca teve backup",
+    "recentBackup": "Backup recente",
+    "type": "Tipo",
+    "backupType_Backup": "Backup",
+    "backupType_Snapshot": "Snapshot",
+    "destinations": "Destinos",
+    "destinationLocal": "Local",
+    "noDestinations": "Nenhum destino definido",
+    "encrypted": "O backup está criptografado",
+    "notEncrypted": "O backup não está criptografado",
+    "nodeTitle": "Nó do cluster que criou este backup"
+  },
+  "periodicBackup": {
+    "serverWideTasksTitle": "Ir para a tela de tarefas em todo o servidor",
+    "serverWideTasksLink": "Ir para a tela de tarefas em todo o servidor",
+    "heading_one": "Backup periódico ({{count}})",
+    "heading_many": "Backups periódicos ({{count}})",
+    "heading_other": "Backups periódicos ({{count}})",
+    "createTitle": "Criar uma tarefa em andamento de backup periódico",
+    "create": "Criar um backup periódico",
+    "empty": "Nenhuma tarefa de backup periódico criada"
+  }
+}

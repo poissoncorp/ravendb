@@ -1,0 +1,43 @@
+{
+    "title": "Debug-Infos sammeln",
+    "description": "Erstellt ein umfassendes Diagnosepaket zur Fehlersuche und -behebung.",
+    "downloadCluster": "Paket für den gesamten Cluster herunterladen",
+    "downloadServer": "Nur für den aktuellen Server herunterladen",
+    "abort": "Abbrechen",
+    "packageAnalyzer": "Debug-Paket-Analyzer",
+    "selectAll": "Alle auswählen",
+    "dataSource": {
+        "heading": "Datenquelle auswählen",
+        "includeServer": "Server einbeziehen",
+        "includeDatabases": "Datenbanken einbeziehen",
+        "includeLogs": "Logs einbeziehen"
+    },
+    "databases": {
+        "heading": "Datenbanken auswählen",
+        "exportAll": "Alle Datenbanken exportieren",
+        "customize": "Export anpassen",
+        "searchPlaceholder": "Nach Datenbank suchen",
+        "nameColumn": "Datenbankname",
+        "empty": "Keine Datenbanken gefunden",
+        "required": "Erforderlich"
+    },
+    "icons": {
+        "replication": "Replikation",
+        "performance": "Leistung",
+        "io": "I/O",
+        "storage": "Speicher",
+        "memory": "Arbeitsspeicher",
+        "other": "Sonstiges"
+    },
+    "abortConfirm": {
+        "title": "Sind Sie sicher?",
+        "message": "Möchten Sie die Paketerstellung abbrechen?"
+    },
+    "leaveConfirm": {
+        "title": "Erstellung des Debug-Pakets abbrechen",
+        "message": "Wenn Sie diese Seite verlassen, wird die Paketerstellung abgebrochen.<br>Wie möchten Sie fortfahren?",
+        "stay": "Auf dieser Seite bleiben",
+        "leave": "Verlassen und abbrechen"
+    },
+    "nextOperationIdError": "Die nächste Task-ID konnte nicht abgerufen werden."
+}

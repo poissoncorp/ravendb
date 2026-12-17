@@ -1,0 +1,50 @@
+{
+  "autoComplete": {
+    "suggestion": "建议",
+    "methodicalSyntaxNotSupported": "不支持方法语法"
+  },
+  "definition": {
+    "reduceEmpty": "Reduce 函数为空",
+    "referenceCollectionSameAsOutput": "引用集合的名称不能与 Reduce 输出集合相同。"
+  },
+  "fieldOptions": {
+    "yes": "是",
+    "no": "否",
+    "inherit": "继承（{{value}}）",
+    "termVector": {
+      "no": "否",
+      "withOffsets": "含偏移量",
+      "withPositions": "含位置",
+      "withPositionsAndOffsets": "含位置和偏移量",
+      "yes": "是"
+    },
+    "indexing": {
+      "default": "默认",
+      "no": "否",
+      "exact": "精确",
+      "search": "搜索",
+      "searchImplied": "搜索（隐含）"
+    },
+    "analyzer": {
+      "usedWithExact": "选择 Indexing.Exact 时使用 {{analyzer}}。如需设置其他分析器，请先选择“Indexing.Search”选项。",
+      "usedWithDefault": "选择 Indexing.Default 时使用 {{analyzer}}。如需设置其他分析器，请先选择“Indexing.Search”选项。",
+      "searchImplied": "隐含搜索时无法编辑分析器"
+    },
+    "indexOrStore": "“Indexing”和“Store”不能同时设为“No”。字段必须被索引或被存储。"
+  },
+  "spatial": {
+    "precisionAtEquator_kilometers": "赤道处的精度；X：{{x}}，Y：{{y}} 公里",
+    "precisionAtEquator_miles": "赤道处的精度；X：{{x}}，Y：{{y}} 英里",
+    "precision": "精度；X：{{x}}，Y：{{y}}"
+  },
+  "vector": {
+    "invalidDestinationType": "目标嵌入类型与所选的源嵌入类型不兼容。",
+    "dimensionsSetByEmbedder": "维度由嵌入器在内部设置。",
+    "dimensionsPositive": "向量维度数必须为正数。",
+    "edgesPositive": "边数必须为正数。",
+    "candidatesPositive": "候选节点数必须为正数。"
+  },
+  "testIndex": {
+    "entryPreview": "条目预览"
+  }
+}

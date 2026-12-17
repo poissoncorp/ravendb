@@ -1,0 +1,26 @@
+{
+    "title": "Paramètres du serveur",
+    "noAccess": {
+        "badge": "Accès insuffisant",
+        "message": "Vous n'êtes pas autorisé à afficher cette page"
+    },
+    "loadError": "Erreur lors du chargement des paramètres du serveur",
+    "columns": {
+        "configurationKey": "Clé de configuration",
+        "effectiveValue": "Valeur effective",
+        "origin": "Origine"
+    },
+    "origin": {
+        "serverDescription": "La valeur a été personnalisée et remplace les paramètres par défaut",
+        "defaultDescription": "Aucune valeur personnalisée n'a été définie"
+    },
+    "about": {
+        "intro": "La vue <strong>Paramètres du serveur</strong> affiche toutes les clés de configuration du serveur.",
+        "configurationKeyItem": "<strong>Clé de configuration</strong> :<br/> La clé apparaît en « orange » si une valeur a été personnalisée.<br/> La clé apparaît en « vert » si la valeur par défaut est utilisée.",
+        "effectiveValueItem": "<strong>Valeur effective</strong> :<br/> La valeur active actuellement appliquée à la clé de configuration.",
+        "originItem": "<strong>Origine</strong> :<br/> « Server » indique que la clé de configuration a été personnalisée.<br/> « Default » indique qu'aucune valeur personnalisée n'a été définie.",
+        "readOnly": "Cette vue est en lecture seule.<br/> Les valeurs à l'échelle du serveur peuvent être personnalisées via des variables d'environnement, le fichier <i>settings.json</i> ou des arguments de ligne de commande, comme expliqué dans la <a>vue d'ensemble de la configuration</a>.",
+        "databaseOverride": "Certaines clés de configuration peuvent être remplacées par une valeur propre à une base de données,<br/> qui prévaut alors sur la clé de configuration à l'échelle du serveur pour cette base de données.<br/> Pour modifier les clés de configuration d'une base de données, ouvrez la vue <strong>Paramètres de la base de données</strong>.",
+        "docsLink": "Documentation - Vue d'ensemble de la configuration"
+    }
+}

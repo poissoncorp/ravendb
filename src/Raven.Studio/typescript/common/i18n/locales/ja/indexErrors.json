@@ -1,0 +1,65 @@
+{
+  "title": "インデックスエラー",
+  "about": {
+    "intro": "インデックス関数の記述が不正な場合や、ドキュメントのデータが破損または欠落している場合、インデックス作成中にエラーが発生することがあります。エラー率が一定のしきい値を超えると、インデックスの状態は<i>エラー</i>になり、そのインデックスにはクエリを実行できなくなります。",
+    "listIntro": "この画面には、すべてのクラスターノードにあるすべてのインデックスの現在のエラーが一覧表示されます。",
+    "filterItem": "<strong>表示するインデックスの絞り込み</strong><br/>表示するインデックスは、インデックスまたはアクションで絞り込めます。<br/>アクションは、<i>Map</i>、<i>Reduce</i>、<i>アナライザー</i>など、エラーが発生したインデックス作成の段階を表します。",
+    "deleteItem": "<strong>エラーの削除</strong><br/>選択したインデックスのエラーを削除できます。<br/>削除されるのはエラーだけで、インデックスの状態は変わりません。インデックスは<b>エラー</b>状態のままで、<b>通常</b>状態には戻りません。"
+  },
+  "filter": {
+    "indexesTitle": "表示するインデックスを選択",
+    "actionsTitle": "表示するアクションを選択",
+    "selected_indexes": "選択したインデックス ({{selectedCount}})",
+    "selected_actions": "選択したアクション ({{selectedCount}})",
+    "allSelected_indexes": "すべてのインデックスを選択中",
+    "allSelected_actions": "すべてのアクションを選択中",
+    "noItems_indexes": "インデックス作成エラーのあるインデックスはありません",
+    "noItems_actions": "インデックス作成エラーのあるアクションはありません"
+  },
+  "panel": {
+    "status": {
+      "error": "エラー",
+      "loading": "読み込み中",
+      "errors": "エラー",
+      "ok": "OK"
+    },
+    "expandDetails": "エラーの詳細を展開",
+    "collapseDetails": "エラーの詳細を折りたたむ",
+    "deleteErrorsTitle": "クリックすると、選択したインデックスのエラーを削除します",
+    "deleteErrors": "エラーを削除",
+    "totalCount": "合計",
+    "errorsCount_other": "エラー {{count}} 件",
+    "utc": "UTC: ",
+    "relative": "相対: ",
+    "mostRecent": "最新",
+    "loadError": "アイデンティティの読み込み中にエラーが発生しました"
+  },
+  "columns": {
+    "show": "表示",
+    "indexName": "インデックス名",
+    "documentId": "ドキュメント ID",
+    "date": "日時",
+    "action": "アクション",
+    "error": "エラー",
+    "showErrorDetails": "エラーの詳細を表示"
+  },
+  "sheet": {
+    "title": "インデックス作成エラーの詳細",
+    "indexName": "インデックス名",
+    "documentId": "ドキュメント ID",
+    "date": "日時",
+    "action": "アクション",
+    "close": "閉じる"
+  },
+  "deleteModal": {
+    "title": "<nodeIcon/> <strong>{{nodeTag}}</strong> のエラーを削除しますか？",
+    "title_shard": "<nodeIcon/> <strong>{{nodeTag}}</strong> <shardIcon/> <strong>#{{shardNumber}}</strong> のエラーを削除しますか？",
+    "allIndexes": "<strong>すべての</strong>インデックスのエラーを削除します。<br/><b>特定のインデックス</b>のエラーを削除するには、ドロップダウンでインデックスを選択してください。",
+    "selectedIndexes_other": "<b>{{count}}</b> 個のインデックスのエラーを削除します。",
+    "info": "現在のインデックス作成エラーは消去されますが、<b>エラー状態</b>のインデックスが<b>通常</b>状態に戻ることはありません。",
+    "typeToConfirm": "確認のため DELETE と入力してください",
+    "requireTypedConfirmation": "入力による確認を必須にする",
+    "loadSettingsFailed": "Studio のグローバル設定を読み込めませんでした",
+    "success": "{{location}} のインデックスエラーを消去しました。"
+  }
+}

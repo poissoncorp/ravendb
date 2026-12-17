@@ -1,0 +1,33 @@
+{
+    "title": "Dokumente auf Revisionen zurücksetzen",
+    "revertButton": "Zurücksetzen",
+    "revertTooltip_all": "Dokumente aller Collections auf den angegebenen Zeitpunkt zurücksetzen",
+    "revertTooltip_selected": "Dokumente der ausgewählten Collections auf den angegebenen Zeitpunkt zurücksetzen",
+    "confirmTitle": "Dokumente auf den Stand vom {{pointInTime}} zurücksetzen?",
+    "backLink": "Zurück zur Revisionsansicht",
+    "backLinkTitle": "Zur Ansicht der Dokumentrevisionen wechseln",
+    "pointInTime": {
+        "label": "Zeitpunkt",
+        "placeholder": "Zeitpunkt auswählen",
+        "localAddon": "lokal"
+    },
+    "timeWindow": {
+        "label": "Zeitfenster",
+        "placeholder": "Standard ({{value}})",
+        "units": {
+            "minutes": "Minuten",
+            "hours": "Stunden",
+            "days": "Tage"
+        }
+    },
+    "about": {
+        "intro": "In dieser Ansicht setzen Sie Dokumente auf ihre Revisionen zum angegebenen <strong>Zeitpunkt</strong> zurück.<br/>Sie können Dokumente aller Collections oder nur ausgewählter Collections zurücksetzen.",
+        "timeWindow": "Der Parameter <strong>Zeitfenster</strong> dient der Leistungsoptimierung: Da Revisionen nicht nach Datum sortiert sind, wird das Zurücksetzen beendet, sobald ein Dokument mit Revisionen außerhalb des Zeitfensters erreicht wird.",
+        "effects": "Abhängig vom angegebenen <strong>Zeitpunkt</strong><br/>gilt beim Zurücksetzen Folgendes:",
+        "modifiedItem": "Dokumente, die nach dem Zeitpunkt<code> {{pointInTime}} </code><strong><em>geändert</em></strong> wurden, werden auf die letzte Version vor<code> {{pointInTime}} </code>zurückgesetzt (durch Erstellen einer neuen Revision).",
+        "limitItem": "Hat eine Collection eine Obergrenze für Revisionen und wurden alle davon nach dem Zeitpunkt<code> {{pointInTime}} </code><strong><em>erstellt</em></strong>, wird die älteste Revision verwendet.",
+        "createdItem": "Dokumente, die nach dem Zeitpunkt<code> {{pointInTime}} </code><strong><em>erstellt</em></strong> wurden, werden in den<strong><em> Revisionspapierkorb</em></strong> verschoben.",
+        "remainingItem": "Alle übrigen Dokumente bleiben unverändert.",
+        "docsLink": "Dokumentation - Dokumente auf Revisionen zurücksetzen"
+    }
+}

@@ -1,0 +1,54 @@
+{
+  "analyzers": {
+    "deleteSucceeded": "O analisador personalizado em todo o servidor foi excluído: {{name}}",
+    "deleteFailed": "Não foi possível excluir o analisador personalizado em todo o servidor: {{name}}",
+    "getFailed": "Não foi possível obter os analisadores personalizados em todo o servidor.",
+    "saveSucceeded": "O analisador personalizado em todo o servidor foi salvo: {{name}}",
+    "saveFailed": "Não foi possível salvar o analisador personalizado em todo o servidor."
+  },
+  "connectionStrings": {
+    "deleteSucceeded": "A string de conexão em todo o servidor foi excluída: {{name}}",
+    "deleteFailed": "Não foi possível excluir a string de conexão em todo o servidor: {{name}}",
+    "getFailed": "Não foi possível obter as strings de conexão em todo o servidor.",
+    "saveFailed": "Não foi possível salvar a string de conexão em todo o servidor.",
+    "saveSucceeded": "A string de conexão em todo o servidor foi salva.",
+    "testFailed": {
+      "ai": "Não foi possível testar a conexão de IA.",
+      "amazonSqs": "Não foi possível testar a conexão com o servidor Amazon SQS.",
+      "azureQueueStorage": "Não foi possível testar a conexão com o servidor Azure Queue Storage.",
+      "azureServiceBus": "Não foi possível testar a conexão com o servidor Azure Service Bus.",
+      "elasticSearch": "Não foi possível testar a conexão com o Elasticsearch.",
+      "kafka": "Não foi possível testar a conexão com o servidor Kafka.",
+      "rabbitMq": "Não foi possível testar a conexão com o servidor RabbitMQ.",
+      "snowflake": "Não foi possível testar a conexão com o Snowflake.",
+      "sql": "Não foi possível testar a conexão SQL."
+    }
+  },
+  "sorters": {
+    "deleteSucceeded": "O sorter personalizado em todo o servidor foi excluído: {{name}}",
+    "deleteFailed": "Não foi possível excluir o sorter personalizado em todo o servidor: {{name}}",
+    "getFailed": "Não foi possível obter os sorters personalizados em todo o servidor.",
+    "saveSucceeded": "O sorter personalizado em todo o servidor foi salvo: {{name}}",
+    "saveFailed": "Não foi possível salvar o sorter personalizado em todo o servidor."
+  },
+  "tasks": {
+    "deleteFailed": "Não foi possível excluir a tarefa em todo o servidor ({{type}}): {{name}}",
+    "getFailed": "Não foi possível obter a tarefa em todo o servidor: {{name}}",
+    "getAllFailed": "Não foi possível obter todas as tarefas em todo o servidor.",
+    "getBackupConfigFailed": "Não foi possível obter a configuração em todo o servidor.",
+    "getBackupLocationFailed": "Não foi possível calcular o caminho completo do backup.",
+    "getInfoFailed": "Não foi possível obter as informações da tarefa em todo o servidor ({{type}}) com o nome: {{name}}.",
+    "backupSaved_created": "A tarefa de backup em todo o servidor foi criada.",
+    "backupSaved_updated": "A tarefa de backup em todo o servidor foi atualizada.",
+    "saveBackupFailed": "Não foi possível salvar a tarefa de backup em todo o servidor: {{name}}",
+    "externalReplicationSaved_created": "A tarefa de replicação externa em todo o servidor foi criada.",
+    "externalReplicationSaved_updated": "A tarefa de replicação externa em todo o servidor foi atualizada.",
+    "saveExternalReplicationFailed": "Não foi possível salvar a tarefa de replicação externa em todo o servidor: {{name}}",
+    "toggleFailed_disable": "Não foi possível desativar a tarefa em todo o servidor {{name}}. ",
+    "toggleFailed_enable": "Não foi possível ativar a tarefa em todo o servidor {{name}}. "
+  },
+  "backupCredentials": {
+    "testFailed": "Não foi possível testar a conexão.",
+    "connectionFailed": "A conexão com {{type}} falhou."
+  }
+}

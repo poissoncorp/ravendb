@@ -1,0 +1,45 @@
+{
+  "title": "Configuração do cliente em todo o servidor",
+  "loadError": "Não foi possível carregar a configuração global do cliente.",
+  "identityPartsSeparator": {
+    "label": "Separador das partes da identidade",
+    "info": "Define o separador padrão dos IDs de documento gerados automaticamente (<i>Identity</i>, <i>HiLo</i> e <i>do lado do servidor</i>).<br/>Use qualquer caractere, exceto <code>'|'</code> (pipe).",
+    "placeholder": "'/' (padrão)"
+  },
+  "maximumNumberOfRequests": {
+    "label": "Número máximo de requisições por sessão",
+    "info": "Define o limite de requisições (<code>Reads</code> e <code>Writes</code>) por sessão na API do cliente.",
+    "placeholder": "30 (padrão)"
+  },
+  "loadBalancing": {
+    "heading": "Balanceamento de carga das requisições do cliente",
+    "tutorialTitle": "Ir para a documentação",
+    "tutorialLink": "Tutorial de balanceamento de carga"
+  },
+  "loadBalanceBehavior": {
+    "label": "Comportamento do balanceamento de carga",
+    "info": "Define o método de balanceamento de carga das requisições de <strong>leitura</strong> e <strong>gravação</strong>.",
+    "noneItem": "<code>None</code><br/>Requisições de <strong>leitura</strong>: o nó de destino do cliente depende da configuração do comportamento do balanceamento de leitura.<br/>Requisições de <strong>gravação</strong>: são enviadas ao nó preferencial.",
+    "sessionContextItem": "<code>Use session context</code><br/>Todas as requisições de <strong>leitura e gravação</strong> de sessões com o mesmo contexto são encaminhadas ao mesmo nó.<br/>O contexto da sessão é um hash de uma string de contexto (fornecida pelo cliente) e de um valor de seed opcional."
+  },
+  "seed": {
+    "label": "Seed",
+    "info": "Um valor de seed opcional.<br/>Usado no hash do contexto da sessão.",
+    "placeholder": "0 (padrão)"
+  },
+  "readBalanceBehavior": {
+    "label": "Comportamento do balanceamento de leitura",
+    "info": "Define o método de balanceamento de leitura que o cliente usa ao acessar um nó com requisições de <code>Read</code>.<br/>As requisições de <code>Write</code> são enviadas ao nó preferencial."
+  },
+  "about": {
+    "thisView": "Esta é a tela de <strong>configuração do cliente em todo o servidor</strong>.<br/>As opções de configuração do cliente disponíveis se aplicam a qualquer cliente que se comunique com qualquer banco de dados do cluster.",
+    "perDatabase": "Esses valores podem ser personalizados para cada banco de dados na tela de <strong>configuração do cliente do banco de dados</strong>.",
+    "override": "Definir a configuração do cliente no servidor por esta tela <strong>substitui</strong> as configurações existentes do cliente, definidas originalmente no código do cliente.",
+    "nextRequest": "Quando a configuração do cliente no servidor é alterada, o cliente em execução recebe as configurações atualizadas na próxima requisição ao servidor.",
+    "dynamicControl": "Isso permite que os administradores <strong>controlem o comportamento do cliente de forma dinâmica</strong>, mesmo depois que ele já está em execução. Por ex.: ajustar o balanceamento de carga das requisições do cliente em tempo real, conforme a demanda do sistema muda.",
+    "docsLink": "Documentação - Configuração do cliente"
+  },
+  "featureAvailability": {
+    "clientConfiguration": "Configuração do cliente"
+  }
+}

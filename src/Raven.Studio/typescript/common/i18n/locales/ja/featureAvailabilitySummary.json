@@ -1,0 +1,18 @@
+{
+    "heading": "ライセンス",
+    "description_plans": "この機能とその他の機能がどのプランに含まれるかを確認できます",
+    "description_quill": "このライセンスに含まれる機能を確認できます",
+    "modalTitle_plans": "ライセンスの比較",
+    "modalTitle_quill": "ライセンスの機能",
+    "developerLicenseInfo": "開発目的であれば、無料の <a>Developer ライセンス <icon/></a>で、この機能をはじめ多くの機能を試せます",
+    "noLicense": "ライセンスが検出されませんでした。<br/>RavenDB は <strong>AGPL v3 ライセンス</strong>で使用されています。<br/>Community ライセンスの機能制限が適用されます。",
+    "developerInfo": "Developer ライセンスでは <strong>Enterprise ライセンスの機能</strong>を使用できますが、<strong>商用利用はできません</strong>。",
+    "seeDetails": "詳細を表示",
+    "cloudOnDemand": "この機能は、RavenDB Cloud ポータルで、またはサポートに問い合わせて有効にできます。",
+    "defaultValue": "ライセンスの既定値は {{value}} です。",
+    "current": "現在",
+    "getLicense": "ライセンスを取得",
+    "close": "閉じる",
+    "cloudPricing": "Cloud の料金",
+    "seeFullComparison": "完全な比較を表示"
+}

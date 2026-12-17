@@ -1,0 +1,16 @@
+{
+  "nameLabel": "名称",
+  "nameTitle": "为此连接字符串输入任意名称",
+  "namePlaceholder": "输入连接字符串的名称",
+  "bootstrapServersLabel": "Bootstrap Servers",
+  "bootstrapServersPlaceholder": "输入 Bootstrap Servers，以逗号分隔",
+  "useRavenCertificate": "使用 RavenDB 证书",
+  "connectionOptions": {
+    "label": "连接选项",
+    "keyPlaceholder": "选项键",
+    "valuePlaceholder": "选项值",
+    "removeTitle": "移除此连接选项",
+    "addButton": "添加连接选项",
+    "empty": "未添加连接选项"
+  }
+}

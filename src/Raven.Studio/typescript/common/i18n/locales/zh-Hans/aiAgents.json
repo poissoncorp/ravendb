@@ -1,0 +1,105 @@
+{
+  "title": "AI 智能体",
+  "shardedNotAvailable": "<icon/> 分片数据库不支持 AI 智能体",
+  "addNewAgent": "添加智能体",
+  "filter": {
+    "label": "按名称筛选",
+    "placeholder": "例如 CustomerServiceAgent",
+    "title": "筛选智能体（Alt+/）"
+  },
+  "noAgentsFound": "未找到智能体",
+  "card": {
+    "nameTitle": "AI 智能体名称",
+    "disabled": "已禁用",
+    "identifierTitle": "AI 智能体标识符",
+    "identifierCopied": "智能体标识符已复制到剪贴板。",
+    "copyToClipboard": "复制到剪贴板",
+    "startNewChat": "开始新聊天",
+    "generateClientCode": "生成客户端代码",
+    "edit": "编辑",
+    "clone": "克隆",
+    "enable": "启用",
+    "disable": "禁用",
+    "deleteConfirm": {
+      "title": "即将删除 <strong>{{name}}</strong>",
+      "message": "此操作将永久删除所有数据，且无法撤销。<br/>如果确实要执行此操作，请确认，否则请取消。",
+      "confirmText": "删除智能体"
+    }
+  },
+  "generateCode": {
+    "title": "AI 智能体客户端代码",
+    "loadError": "无法生成代码"
+  },
+  "linkedConversations": "关联的对话",
+  "parameters": {
+    "title": "参数",
+    "sentToModel": "已发送到模型",
+    "internalOnly": "仅限内部",
+    "heading": "开始聊天前，请为智能体参数提供值",
+    "headingInfo": "使用查询工具时，智能体会先将这些值插入查询定义，再针对数据库执行，从而筛选数据，确保查询只检索允许范围内的数据。",
+    "sendToModel": "发送到模型",
+    "booleanTrue": "True",
+    "booleanFalse": "False",
+    "valuePlaceholder_withExample": "输入 <{{name}}> 的值（例如 {{exampleValue}}）",
+    "valuePlaceholder_withoutExample": "输入 <{{name}}> 的值",
+    "types": {
+      "string": "String",
+      "number": "Number",
+      "boolean": "Boolean",
+      "arrayOfString": "String[]",
+      "arrayOfNumber": "Number[]",
+      "arrayOfBoolean": "Boolean[]",
+      "any": "Any",
+      "null": "Null"
+    },
+    "validation": {
+      "invalidNumber": "值必须是有效的 Number 值",
+      "invalidBoolean": "值必须是有效的 Boolean 值",
+      "invalidArray": "值必须是有效的 {{label}} 值，例如 {{exampleValue}}"
+    }
+  },
+  "messages": {
+    "systemPrompt": "系统提示词",
+    "downloadAttachment": "下载附件",
+    "promptNumber": "提示词 #{{number}}",
+    "aiAgent": "AI 智能体",
+    "tokensUsed": "已使用的 Token：{{tokens}}",
+    "showMore": "显示更多",
+    "showLess": "显示更少",
+    "actionToolResponse": "操作工具的响应：<strong>{{toolName}}</strong>",
+    "submitted": "已提交",
+    "actionResponseLabel": "完成 <strong>{{name}}</strong> 的操作后，请输入响应",
+    "actionResponsePlaceholder": "完成所请求的操作后，向 LLM 提供自由文本响应，例如：\n问题已转交支持团队。",
+    "submit": "提交"
+  },
+  "transcript": {
+    "queryTool": "查询工具：{{name}}",
+    "actionTool": "操作工具：{{name}}",
+    "subAgent": "子智能体：{{name}}",
+    "tool": "工具：{{name}}",
+    "seeDetails": "查看详细信息",
+    "description": "说明",
+    "query": "查询",
+    "testQueryTitle": "点击在 Studio 的查询视图中测试此查询",
+    "testQuery": "测试查询",
+    "queryToolResult": "查询工具结果",
+    "subConversationCreated": "已创建子对话",
+    "openTestSubConversationTitle": "打开当前测试运行返回的子智能体记录",
+    "conversationDetails": "对话详细信息",
+    "subAgentFinalAnswer": "子智能体的最终回答",
+    "result": "结果",
+    "parametersFilledByLlm": "由 LLM 填写的参数",
+    "parametersSchema": "参数 Schema",
+    "sampleParametersObject": "示例参数对象"
+  },
+  "about": {
+    "intro": "AI 智能体是由 LLM 驱动的自然语言<strong>对话助手</strong>。",
+    "conversations": "智能体可以就数据与 LLM 进行对话。它能从数据库检索信息来回答提示词，并在需要时触发特定操作。",
+    "thisView": "此视图显示所有已定义的 AI 智能体。<br/> 可以添加新智能体，也可以编辑、删除现有智能体，或将其克隆作为起点。",
+    "startChat": "要与智能体交互，<br/> 请点击“开始新聊天”，直接在 Studio 中开始对话。",
+    "docsLink": "帮助文档 - AI 智能体概述"
+  },
+  "featureAvailability": {
+    "aiAgents": "AI 智能体"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "heading_new": "新建 Replication Hub",
+  "heading_edit": "编辑 Replication Hub",
+  "cancelTitle": "返回持续任务视图",
+  "exportConfigurationTitle": "导出此 Hub 配置，供 Sink 任务使用",
+  "exportConfiguration": "导出配置",
+  "licenseRestricted": "当前许可证不支持此功能。<br /><a href='{{upgradeUrl}}' target='_blank'>升级方案</a>后即可使用。",
+  "saveTitle": "保存 Hub 复制任务设置",
+  "task": {
+    "connectionInfo": "与 Hub 的连接始终由 Replication Sink 发起",
+    "nameLabel": "任务名称",
+    "namePlaceholder": "输入 Replication Hub 任务的描述性名称",
+    "stateLabel": "任务状态",
+    "stateEnabled": "已启用",
+    "stateDisabled": "已禁用",
+    "delayTimeTitle": "为任务设置延迟时间",
+    "delayTimeToggle": "设置复制延迟时间",
+    "delayTimeLabel": "延迟时间",
+    "responsibleNodeShardedTitle": "分片数据库不支持",
+    "responsibleNodeTitle": "开启后可为任务指定负责节点",
+    "responsibleNodeToggle": "指定负责节点",
+    "allowHubToSink": "允许从 Hub 复制到 Sink",
+    "allowSinkToHubTitle": "服务器必须启用安全保护，才能使用 Sink 到 Hub 模式",
+    "allowSinkToHub": "允许从 Sink 复制到 Hub",
+    "preventDeletionsTitle": "控制删除操作是否从 Sink 复制到 Hub",
+    "preventDeletions": "阻止在 Hub 上删除",
+    "allowFiltering": "允许复制过滤",
+    "filteringInfo": {
+      "toggle": "勾选此开关后，才能为此 Replication Hub 任务定义过滤。",
+      "editLater": "保存此配置后，编辑任务时即可定义复制过滤。",
+      "note": "注意：保存此配置后，无法再修改此参数。"
+    }
+  },
+  "accessList": {
+    "heading": "复制访问",
+    "headingFiltered": "已过滤的复制访问",
+    "filterTitle": "按名称或指纹过滤复制访问项",
+    "filterPlaceholder": "过滤项（共 {{total}} 项）",
+    "viewDetails": "查看详细信息",
+    "addAccess": "添加访问",
+    "empty": "尚未定义复制访问。",
+    "saveTaskFirst": "添加复制访问前，请先保存上方的 Hub 定义。",
+    "nameLabel": "名称：",
+    "expirationLabel": "到期时间：",
+    "filteringLabel": "复制过滤",
+    "hubToSinkFilteringLabel": "Hub 到 Sink 过滤",
+    "sinkToHubFilteringLabel": "Sink 到 Hub 过滤",
+    "loadMore": "加载更多项",
+    "editTitle": "编辑此复制访问",
+    "edit": "编辑",
+    "deleteTitle": "删除此复制访问"
+  },
+  "access": {
+    "headingNew": "新建复制访问",
+    "headingEdit": "编辑复制访问",
+    "nameLabel": "访问名称",
+    "namePlaceholder": "输入复制访问的名称",
+    "cancelTitle": "取消编辑此复制访问",
+    "cloneTitle": "克隆此复制访问",
+    "clone": "克隆",
+    "saveTitle": "保存此复制访问"
+  },
+  "certificate": {
+    "label": "证书",
+    "thumbprintTitle": "证书指纹",
+    "validFrom": "生效时间",
+    "expiration": "到期时间",
+    "removeTitle": "移除此证书",
+    "upload": "上传现有证书",
+    "uploadInfo": "上传自己的证书（<strong>公钥</strong>）",
+    "generate": "生成新证书",
+    "generateInfo": "RavenDB 将为你生成证书（<strong>公钥和私钥</strong>）",
+    "uploadFailed": "无法上传证书",
+    "multipleTitle": "多个证书",
+    "multipleMessage": "上传的 .pfx 文件包含多个证书。<br>请提取每个证书，并为每个复制访问项分别上传单个证书。<br><br>例如：如果 Sink 任务跨越多个 RavenDB 节点，且各节点使用不同的证书，则必须在 Hub 任务中定义多个复制访问项，每个证书对应一项。",
+    "multipleOk": "确定"
+  },
+  "paths": {
+    "heading": "按 ID 路径过滤要复制的文档",
+    "hubToSinkLabel": "从 Hub 到 Sink",
+    "hubToSinkInfo": {
+      "allowed": "这些 ID 路径定义<strong>允许从 Hub 发送哪些文档。</strong>",
+      "restrict": "定义接收此 Hub 数据的 Sink 任务时，可进一步缩小此列表的范围。"
+    },
+    "placeholder": "输入文档 ID 路径。使用 <path>/* 表示所有子路径。",
+    "addPath": "添加路径",
+    "removeTitle": "移除前缀路径",
+    "useForBothDirections": "上述路径（<i>Hub 到 Sink</i>）同时用于两个方向",
+    "sinkToHubLabel": "从 Sink 到 Hub",
+    "sinkToHubInfo": {
+      "allowed": "这些 ID 路径定义<strong>允许向此 Hub 发送哪些文档。</strong>",
+      "restrict": "定义向此 Hub 发送数据的 Sink 任务时，可进一步缩小此列表的范围。"
+    },
+    "allChildPathsInfo": "要发送某个路径下的所有文档，请使用 <code>&lt;path&gt;/*</code> 或 <code>&lt;path&gt;-*</code>",
+    "sameAsHubToSink": "与 <i>Hub 到 Sink</i> 相同"
+  },
+  "sinkInfo": {
+    "heading": "Sink 所需信息",
+    "exportDisabledReason": "导出前，请先提供所需的配置数据。",
+    "exportTitle": "将此访问配置导出为 .json 文件",
+    "exportAccessConfiguration": "导出访问配置",
+    "downloadExistingCertificateReason": "只有 RavenDB 生成的证书才能下载。",
+    "downloadNoCertificateReason": "下载前，请先添加证书。",
+    "downloadTitle": "将生成的证书下载为 .pfx 文件（公钥和私钥）",
+    "downloadCertificate": "下载生成的证书"
+  },
+  "unsavedChanges": {
+    "title": "未保存的更改",
+    "message": "有未保存的更改。要如何继续？",
+    "continue": "继续"
+  },
+  "deleteAccess": {
+    "title": "确定要继续吗？",
+    "message": "确定要删除复制访问 <strong>{{name}}</strong> 吗？"
+  },
+  "generateCertificateDialog": {
+    "title": "生成新的复制证书（公钥和私钥）",
+    "description": "此选项会生成新证书，用于 Hub 与 Sink 任务之间的通信。<br/>Hub 任务只保留<strong>公钥</strong>。<br/><strong>私钥</strong>只保留在 Sink 任务上。",
+    "saveKeyWarning": "证书生成后，请通过以下任一方式保存私钥，用于 Sink 任务的定义：",
+    "exportDescription": "全部复制访问配置（包括证书）将下载为一个 JSON 文件。",
+    "downloadDescription": "只将证书下载为 PFX 文件。",
+    "keepSafe": "请妥善保管这些文件。私钥不会保存在 Hub 任务中。",
+    "validityPrompt": "请指定生成证书的有效期：",
+    "validityLabel": "有效期",
+    "validityPlaceholder": "输入月数",
+    "months": "个月"
+  },
+  "about": {
+    "definition": "创建 <strong>Replication Hub</strong>，用于向其他集群中 RavenDB 数据库内定义的多个 Replication Sink 任务复制文档，或从这些任务接收文档：",
+    "servesManySinks": "一个 Replication Hub 可为多个 Sink 提供服务。",
+    "initiatedBySink": "与 Hub 的连接始终由 Sink 发起。",
+    "replicatedData": "只复制文档及其相关数据（附件、修订、计数器和时间序列）。",
+    "secureServer": "在安全服务器上运行时：",
+    "replicationAccess": "<strong>复制访问</strong>：<br/>可在 Hub 任务中设置多个复制访问定义，每个定义关联一个证书，Sink 任务使用该证书进行身份验证并建立与 Replication Hub 的连接。",
+    "filteredReplication": "<strong>过滤复制</strong>：<br/>在每个访问定义中，可按 ID 路径过滤要复制的文档。",
+    "sinkToHub": "<strong>Sink 到 Hub 的复制</strong>仅在安全服务器上可用。",
+    "taskDefinition": "任务定义包括：",
+    "direction": "设置复制方向。",
+    "accessDefinitions": "复制访问定义。",
+    "deletions": "控制是否在 Hub 上执行来自 Sink 的删除。",
+    "delay": "可选的数据复制延迟时间。",
+    "responsibleNode": "可指定负责处理此任务的节点。",
+    "docsLink": "帮助文档 - Replication Hub"
+  },
+  "featureAvailability": {
+    "replicationHub": "Replication Hub"
+  }
+}

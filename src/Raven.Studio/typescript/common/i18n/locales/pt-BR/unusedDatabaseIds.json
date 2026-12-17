@@ -1,0 +1,35 @@
+{
+  "title": "IDs de banco de dados não utilizados",
+  "copied": "Copiado para a área de transferência: {{id}}",
+  "usedIds": {
+    "heading": "IDs em uso",
+    "copyTitle": "Copiar ID",
+    "nodeTitle": "Nó {{nodeTag}}",
+    "shardTitle": "Shard {{shardNumber}}"
+  },
+  "unusedIds": {
+    "heading": "IDs não utilizados",
+    "removeAll": "Remover todos",
+    "removeAllTitle": "Remover da lista todos os IDs não utilizados",
+    "info": "Os IDs de banco de dados não utilizados não serão usados no Change Vector gerado para um documento novo ou modificado",
+    "placeholder": "Digite o ID do banco de dados a adicionar",
+    "addButton": "Adicionar ID",
+    "addButtonTitle": "Adicionar o ID à lista",
+    "empty": "Nenhum ID não utilizado foi adicionado",
+    "copyTitle": "Copiar para a área de transferência",
+    "removeTitle": "Remover"
+  },
+  "potentialIds": {
+    "heading": "IDs que podem ser adicionados à lista",
+    "addAll": "Adicionar todos",
+    "addAllTitle": "Adicionar à lista todos os possíveis IDs não utilizados",
+    "alreadyAdded": "Este ID já foi adicionado à lista",
+    "copyTitle": "Copiar ID"
+  },
+  "about": {
+    "usedIdsItem": "Cada instância do banco de dados no cluster tem o próprio ID de banco de dados (listado em “<strong>IDs em uso</strong>”).<br/> Esses IDs são usados para montar o Change Vector gerado para cada documento criado ou modificado no banco de dados.",
+    "scenariosItem": "Em alguns cenários, como ao restaurar um banco de dados a partir de um snapshot ou ao receber dados de um banco de dados de origem por uma tarefa de replicação externa, os Change Vectors dos documentos recebidos, que incluem os IDs do banco de dados de origem, são adicionados ao Change Vector do banco de dados de destino.",
+    "unusedIdsItem": "Para evitar o uso desses IDs de banco de dados que não são mais relevantes no banco de dados atual,<br/> adicione-os à lista de “<strong>IDs não utilizados</strong>” para que não sejam usados na criação de novos Change Vectors.",
+    "noteItem": "Observação:<br/> Não adicione a esta lista IDs de banco de dados que estejam em uso por outros nós do grupo de bancos de dados."
+  }
+}

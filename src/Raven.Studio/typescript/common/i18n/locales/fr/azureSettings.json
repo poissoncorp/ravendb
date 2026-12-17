@@ -1,0 +1,19 @@
+{
+    "storageContainer": "Conteneur de stockage",
+    "storageContainerInfo": {
+        "storageName": "Conteneur de stockage"
+    },
+    "remoteFolderName": "Nom du dossier distant",
+    "accountName": "Nom du compte",
+    "authentication": "Authentification",
+    "accountKey": "Clé de compte",
+    "sasToken": "Token SAS",
+    "viewHiddenCharactersTitle": "Afficher les caractères masqués",
+    "hideCharactersTitle": "Masquer les caractères",
+    "validation": {
+        "containerNameLength": "Le nom du conteneur doit comporter entre 3 et 63 caractères",
+        "allowedCharacters": "Caractères autorisés : lettres minuscules, chiffres et tirets",
+        "containerNameStartEnd": "Le nom du conteneur doit commencer et se terminer par une lettre ou un chiffre",
+        "consecutiveDashes": "Les tirets consécutifs ne sont pas autorisés dans les noms de conteneur"
+    }
+}

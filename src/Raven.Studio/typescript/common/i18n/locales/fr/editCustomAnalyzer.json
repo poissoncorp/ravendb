@@ -1,0 +1,9 @@
+{
+  "heading_new": "Nouvel analyseur personnalisé",
+  "heading_edit": "Modifier l'analyseur personnalisé",
+  "cancelTitle": "Retourner à la vue Analyseurs personnalisés",
+  "loadFromFileTitle": "Téléverser un analyseur personnalisé depuis un fichier",
+  "nameLabel": "Nom de l'analyseur",
+  "namePlaceholder": "Saisissez le nom de l'analyseur",
+  "codeLabel": "Code :"
+}

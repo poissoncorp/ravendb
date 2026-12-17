@@ -1,0 +1,147 @@
+{
+    "responsibleNode": {
+        "preferredNodeTitle": "Vom Benutzer bevorzugter Knoten für diesen Task",
+        "temporaryNodeTitle": "Cluster-Knoten, der vorübergehend für diesen Task zuständig ist",
+        "hubNodeTitle": "Hub-Knoten, der diesen Sink-Task bedient",
+        "clusterNodeTitle": "Cluster-Knoten, der für diesen Task zuständig ist",
+        "noNodeTitle": "Derzeit bearbeitet kein Knoten diesen Task",
+        "notAvailable": "k. A."
+    },
+    "taskNameTitle": "Name des Tasks: {{name}}",
+    "status": {
+        "taskState_Enabled": "Aktiviert",
+        "taskState_Disabled": "Deaktiviert",
+        "taskState_PartiallyEnabled": "Teilweise aktiviert",
+        "taskState_None": "Keine",
+        "enable": "Aktivieren",
+        "disable": "Deaktivieren"
+    },
+    "actions": {
+        "detailsTitle": "Für Details klicken",
+        "editTitle": "Task bearbeiten",
+        "deleteTitle": "Task löschen"
+    },
+    "connectionString": {
+        "label": "Connection-String",
+        "nameTitle": "Name des Connection-Strings",
+        "notDefined": "Dieser Connection-String ist nicht definiert."
+    },
+    "destinationUrl": "Ziel-URL",
+    "replicationMode": {
+        "both": "Hub zu Sink und Sink zu Hub",
+        "hubToSink": "Hub zu Sink",
+        "sinkToHub": "Sink zu Hub"
+    },
+    "emptyScriptsWarning": "Die folgenden Skripte stimmen mit keinem Dokument überein: {{scripts}}",
+    "operationConfirm": {
+        "title_enable": "Sie sind dabei, die folgenden Tasks zu <strong>aktivieren</strong>",
+        "title_disable": "Sie sind dabei, die folgenden Tasks zu <strong>deaktivieren</strong>",
+        "title_delete": "Sie sind dabei, die folgenden Tasks zu <strong>löschen</strong>",
+        "skipping_enable": "Bereits aktivierte Tasks werden übersprungen",
+        "skipping_disable": "Bereits deaktivierte Tasks werden übersprungen",
+        "disablingWarning_one": "Beachten Sie: Wenn Sie diesen Task <strong>deaktivieren</strong>, sammeln sich fortlaufend Tombstones an, bis er wieder aktiviert oder gelöscht wird. Das erhöht den Speicherplatzbedarf.",
+        "disablingWarning_other": "Beachten Sie: Wenn Sie diese Tasks <strong>deaktivieren</strong>, sammeln sich fortlaufend Tombstones an, bis sie wieder aktiviert oder gelöscht werden. Das erhöht den Speicherplatzbedarf.",
+        "disablingWarningWithSubscriptions": "Beachten Sie: Wenn Sie die ausgewählten Tasks (außer <strong>Subscription-Tasks</strong>) <strong>deaktivieren</strong>, sammeln sich fortlaufend Tombstones an, bis sie wieder aktiviert oder gelöscht werden. Das erhöht den Speicherplatzbedarf. Dieser Hinweis gilt nicht für Subscription-Tasks.",
+        "submit_enable": "Aktivieren",
+        "submit_disable": "Deaktivieren",
+        "submit_delete": "Löschen"
+    },
+    "operations": {
+        "toggleSuccess_enabled_one": "Der Task wurde aktiviert.",
+        "toggleSuccess_enabled_other": "Die Tasks wurden aktiviert.",
+        "toggleSuccess_disabled_one": "Der Task wurde deaktiviert.",
+        "toggleSuccess_disabled_other": "Die Tasks wurden deaktiviert.",
+        "deleteSuccess_one": "Der Task wurde gelöscht.",
+        "deleteSuccess_other": "Die Tasks wurden gelöscht."
+    },
+    "addTask": {
+        "noMatch": "Keine Tasks entsprechen Ihren Filterkriterien",
+        "subscriptionLimit_cluster": "Der Cluster hat die Höchstzahl an Subscriptions pro Cluster erreicht.",
+        "subscriptionLimit_database": "Die Datenbank hat die Höchstzahl an Subscriptions pro Datenbank erreicht.",
+        "shardingNotSupported": "Sharding wird für diesen Task nicht unterstützt",
+        "categories": {
+            "ai": "KI",
+            "replication": "Replikation",
+            "backups": "Backups",
+            "subscriptions": "Subscriptions",
+            "etlHeader": "ETL (RavenDB ⇛ ZIEL)",
+            "sink": "Sink",
+            "sinkHeader": "Sink (QUELLE ⇛ RavenDB)"
+        },
+        "tasks": {
+            "genAi": {
+                "title": "GenAI",
+                "description": "Analysieren und erweitern Sie Ihre Dokumente mit einem LLM."
+            },
+            "embeddingsGeneration": {
+                "title": "Embeddings-Generierung",
+                "description": "Erzeugt automatisch Embeddings aus dem Inhalt Ihrer Dokumente."
+            },
+            "externalReplication": {
+                "title": "Externe Replikation",
+                "description": "Erstellt ein Live-Replikat Ihrer Datenbank in einer anderen RavenDB-Datenbank in einem anderen Cluster."
+            },
+            "replicationHub": {
+                "title": "Replication Hub",
+                "description": "Repliziert Dokumente an mehrere Replication-Sink-Tasks in anderen RavenDB-Datenbanken in verschiedenen Clustern und/oder von ihnen."
+            },
+            "replicationSink": {
+                "title": "Replication Sink",
+                "description": "Verbindet sich mit einem zentralen Replication Hub in einem anderen RavenDB-Cluster, um Dokumente zu empfangen, und repliziert optional zurück."
+            },
+            "periodicBackup": {
+                "title": "Periodisches Backup",
+                "description": "Erstellt periodisch Backups oder Snapshots der Datenbank nach einem festgelegten Zeitplan."
+            },
+            "subscription": {
+                "title": "Subscription",
+                "description": "Sendet Batches von Dokumenten, die einer vordefinierten Abfrage entsprechen, zur Verarbeitung an einen Client."
+            },
+            "ravenEtl": {
+                "description": "Extrahiert und transformiert ausgewählte Datenbankdokumente und schreibt sie in eine andere RavenDB-Datenbank."
+            },
+            "elasticSearchEtl": {
+                "description": "Extrahiert und transformiert Daten aus ausgewählten Dokumenten und überträgt sie an ein Elasticsearch-Ziel."
+            },
+            "kafkaEtl": {
+                "description": "Extrahiert und transformiert Daten aus ausgewählten Dokumenten und sendet sie an Kafka-Topics."
+            },
+            "sqlEtl": {
+                "description": "Extrahiert und transformiert Daten aus ausgewählten Dokumenten und schreibt sie in eine relationale Datenbank."
+            },
+            "snowflakeEtl": {
+                "description": "Extrahiert und transformiert Daten aus ausgewählten Dokumenten und schreibt sie in eine Snowflake-Datenbank."
+            },
+            "olapEtl": {
+                "description": "Extrahiert und transformiert Daten aus ausgewählten Dokumenten und exportiert sie als Parquet-Dateien an das angegebene Ziel."
+            },
+            "rabbitMqEtl": {
+                "description": "Extrahiert und transformiert Daten aus ausgewählten Dokumenten und sendet sie an einen RabbitMQ-Exchange."
+            },
+            "azureQueueStorageEtl": {
+                "title": "Azure Queue Storage ETL",
+                "description": "Extrahiert und transformiert Daten aus ausgewählten Dokumenten und sendet sie an Azure Queue Storage."
+            },
+            "amazonSqsEtl": {
+                "title": "Amazon SQS ETL",
+                "description": "Extrahiert und transformiert Daten aus ausgewählten Dokumenten und sendet sie an Amazon-SQS-Queues."
+            },
+            "kafkaSink": {
+                "title": "Kafka Sink",
+                "description": "Verarbeitet eingehende JSON-Nachrichten aus Kafka-Topics, um Dokumente zu erstellen oder zu löschen."
+            },
+            "rabbitMqSink": {
+                "title": "RabbitMQ Sink",
+                "description": "Verarbeitet eingehende JSON-Nachrichten aus RabbitMQ-Queues, um Dokumente zu erstellen oder zu löschen."
+            },
+            "azureServiceBusSink": {
+                "title": "Azure Service Bus Sink",
+                "description": "Verarbeitet eingehende JSON-Nachrichten aus Azure-Service-Bus-Queues, um Dokumente zu erstellen oder zu löschen."
+            },
+            "cdcSink": {
+                "title": "CDC Sink",
+                "description": "Verarbeitet Change-Data-Capture-Streams aus relationalen Datenbanken und wendet Einfügungen, Aktualisierungen und Löschungen auf Dokumente in RavenDB an."
+            }
+        }
+    }
+}

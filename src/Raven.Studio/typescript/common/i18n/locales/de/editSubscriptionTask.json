@@ -1,0 +1,104 @@
+{
+    "heading_new": "Neue Subscription",
+    "heading_edit": "Subscription bearbeiten",
+    "clone": "Klonen",
+    "cloneTitle": "Diese Subscription klonen",
+    "cloneTitle_databaseLimitReached": "Die Datenbank hat die Höchstzahl an Subscriptions pro Datenbank erreicht, die Ihre Lizenz erlaubt.",
+    "cloneTitle_clusterLimitReached": "Der Cluster hat die Höchstzahl an Subscriptions pro Cluster erreicht, die Ihre Lizenz erlaubt.",
+    "cancelTitle": "Zurück zur Ansicht der laufenden Tasks",
+    "testTitle": "Diese Subscription-Definition testen",
+    "testSubscription": "Subscription testen",
+    "closeTestAreaTitle": "Testbereich schließen",
+    "closeTestArea": "Testbereich schließen",
+    "close": "Schließen",
+    "syntax": "Syntax",
+    "task": {
+        "liveConnectionTitle": "Hinweis: Beim Speichern wird die Client-Verbindung getrennt.",
+        "liveConnectionWarning": "Achtung: Sie bearbeiten eine aktive Subscription-Verbindung ...",
+        "nameLabel": "Name des Tasks",
+        "namePlaceholder": "Aussagekräftigen Namen für den Subscription-Task eingeben (optional)",
+        "nameTitle": "Hinweis: Ohne Namen erstellt der Server einen.",
+        "stateLabel": "Status des Tasks",
+        "stateEnabled": "Aktiviert",
+        "stateDisabled": "Deaktiviert",
+        "queryLabel": "RQL der Subscription:",
+        "queryPlaceholder": "Transformationsskript eingeben",
+        "revisionsLicense": "<strong>Mit Ihrer Lizenz ist die Verarbeitung von Dokumentrevisionen durch diesen Subscription-Task nicht möglich</strong>.<br/>Schöpfen Sie das volle Potenzial von <subscriptionIcon/> Subscriptions aus und <a href='{{upgradeUrl}}' target='_blank'>wechseln Sie auf einen höheren Plan</a>."
+    },
+    "archived": {
+        "label": "Verarbeitung archivierter Daten",
+        "default": "Standard",
+        "excludeArchived": "Archivierte ausschließen",
+        "includeArchived": "Archivierte einschließen",
+        "archivedOnly": "Nur archivierte",
+        "availableOptions": "Verfügbare Optionen:",
+        "archivedOnlyInfo": "<strong>Nur archivierte</strong><br />Nur archivierte Dokumente werden verarbeitet.",
+        "excludeArchivedInfo": "<strong>Archivierte ausschließen</strong> (Standardverhalten)<br />Nur nicht archivierte Dokumente werden verarbeitet.",
+        "includeArchivedInfo": "<strong>Archivierte einschließen</strong><br />Sowohl archivierte als auch nicht archivierte Dokumente werden verarbeitet."
+    },
+    "startingPoint": {
+        "toggleTitle": "Einschalten, um den Startpunkt festzulegen, ab dem Dokumente gesendet werden",
+        "toggle": "Festen Startpunkt verwenden",
+        "label": "Dokumente senden ab:",
+        "title": "Startpunkt des Subscription-Tasks festlegen",
+        "beginningOfTimeTitle": "Die Dokumente werden ab dem allerersten Dokument der Collection gesendet",
+        "beginningOfTime": "Beginn der Zeit",
+        "latestDocumentTitle": "Die Dokumente werden ab dem neuesten Dokument der Collection gesendet",
+        "latestDocument": "Neuestes Dokument",
+        "changeVectorTitle": "Die Dokumente werden ab dem Dokument gesendet, das zum angegebenen Change Vector gehört",
+        "changeVector": "Change Vector",
+        "notAvailableSharded": "(bei Datenbanken mit Sharding nicht verfügbar)",
+        "changeVectorLabel": "Change Vector:",
+        "changeVectorPlaceholder": "Change Vector eingeben, ab dem Dokumente gesendet werden"
+    },
+    "responsibleNode": {
+        "shardedTitle": "Bei Datenbanken mit Sharding nicht unterstützt",
+        "title": "Einschalten, um einen zuständigen Knoten für den Task festzulegen",
+        "toggle": "Zuständigen Knoten festlegen"
+    },
+    "nextBatch": {
+        "title": "Dieser Change Vector ist der Startpunkt des nächsten Batches",
+        "label": "Startpunkt des nächsten Batches:"
+    },
+    "test": {
+        "heading": "Subscription testen",
+        "resultsLimit": "Ergebnislimit",
+        "resultsLimitHint": "Anzahl der abzurufenden Dokumente festlegen",
+        "runTitle": "Test mit den aktuellen Einstellungen ausführen",
+        "run": "Test ausführen",
+        "timeLimit": "Timeout",
+        "timeLimitPlaceholder": "Timeout für den Vorgang festlegen (Standard: 15)",
+        "timeLimitTitle": "Timeout für den Vorgang festlegen",
+        "seconds": "Sekunden",
+        "display": "Anzeige",
+        "results": "Ergebnisse",
+        "includes": "Includes ({{name}})",
+        "noResults": "Die definierte Subscription liefert keine Ergebnisse."
+    },
+    "rqlSyntax": {
+        "heading": "RQL-Beispiele für Subscriptions",
+        "allDocuments": "Eine Subscription für alle Dokumente einer Collection:",
+        "projection": "Eine Subscription für projizierte (partielle) Dokumentdaten:",
+        "filter": "Eine Subscription, die Dokumente filtert:",
+        "revisions": "Eine Subscription für Dokumentrevisionen:",
+        "copyTitle": "Codebeispiel kopieren",
+        "copied": "Das Beispiel wurde in die Zwischenablage kopiert.",
+        "note": "<strong>Hinweis</strong>: In der <code>select</code>-Klausel ist nur die Objektliteral-Notation zulässig.",
+        "moreExamples": "Weitere Beispiele finden Sie in der folgenden Dokumentation:",
+        "creationExamplesLink": "Beispiele zum Erstellen von Subscriptions",
+        "revisionsSupportLink": "Revisionsunterstützung bei Subscriptions"
+    },
+    "about": {
+        "defineQuery": "Definieren Sie in dieser Ansicht eine <strong>Subscription-Abfrage</strong>, um auf dem RavenDB-Server einen Subscription-Task zu erstellen, den Clients abonnieren können.",
+        "matchingDocuments": "Sobald ein Client eine Verbindung zu diesem Task öffnet, sendet der Server alle Dokumente, die <strong>der definierten Abfrage entsprechen</strong>, zur Verarbeitung an den Client.",
+        "ongoingProcess": "Dies ist ein <strong>laufender Prozess</strong>: Sobald ein neues oder geändertes Dokument der Subscription-Abfrage entspricht, wird es ebenfalls an den Client gesendet.",
+        "batches": "Die Dokumente werden in <strong>Batches</strong> an den Client gesendet.<br/>Der Client verarbeitet einen Batch und erhält den nächsten erst, nachdem er die Verarbeitung bestätigt hat.",
+        "startingPoint": "Der <strong>Startpunkt</strong>, ab dem die passenden Dokumente gesendet werden, ist konfigurierbar.",
+        "testQuery": "In dieser Ansicht können Sie die <strong>Subscription-Abfrage testen</strong> und eine Vorschau der Beispieldokumente anzeigen, die an den Client gesendet werden.",
+        "docsLink": "Dokumentation - Subscription-Task"
+    },
+    "featureAvailability": {
+        "concurrentDataSubscriptions": "Gleichzeitige Daten-Subscriptions",
+        "subscriptionsRevisions": "Revisionen in Subscriptions"
+    }
+}

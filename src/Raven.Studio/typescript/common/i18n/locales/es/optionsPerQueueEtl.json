@@ -1,0 +1,16 @@
+{
+    "topic": {
+        "title": "Opciones por topic",
+        "addOptions": "Agregar opciones de topic",
+        "namePlaceholder": "Nombre del topic",
+        "removeTitle": "Quitar esta opción de topic"
+    },
+    "queue": {
+        "title": "Opciones por cola",
+        "addOptions": "Agregar opciones de cola",
+        "namePlaceholder": "Nombre de la cola",
+        "removeTitle": "Quitar esta opción de cola"
+    },
+    "noOptions": "No se definió ninguna opción de cola",
+    "deleteProcessedDocuments": "Eliminar los documentos procesados"
+}

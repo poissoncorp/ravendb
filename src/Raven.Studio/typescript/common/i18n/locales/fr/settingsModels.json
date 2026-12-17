@@ -1,0 +1,50 @@
+{
+  "connectionString": {
+    "nameAlreadyUsed": "Ce nom de chaîne de connexion est déjà utilisé"
+  },
+  "authenticationType": {
+    "basic": "Basic",
+    "connectionString": "Chaîne de connexion",
+    "passwordless": "Sans mot de passe"
+  },
+  "azureQueueStorage": {
+    "requiredFields": "Veuillez définir tous les champs obligatoires : DefaultEndpointsProtocol, AccountName et AccountKey"
+  },
+  "elasticSearch": {
+    "auth": {
+      "none": "Aucune authentification",
+      "basic": "Basic",
+      "apiKey": "Clé API",
+      "encodedApiKey": "Clé API encodée",
+      "certificate": "Certificat"
+    },
+    "certificateNotUploaded": "Certificat non téléversé",
+    "uploadCertificateFailed": "Impossible de téléverser le certificat",
+    "nodeUrlRequired": "L'URL d'au moins un nœud Elasticsearch est requise. Saisissez l'URL puis cliquez sur Ajouter."
+  },
+  "kafka": {
+    "keyAndValueRequired": "La clé et la valeur sont toutes deux requises",
+    "bootstrapServerNoProtocol": "Un Bootstrap Server ne peut pas commencer par http/https",
+    "bootstrapServersFormat": "Le format doit être : 'hostA:portNumber,hostB:portNumber,...'",
+    "serverCertificateInfo": "Les <strong>options de configuration</strong> suivantes seront définies automatiquement lorsque vous utilisez le certificat du serveur RavenDB :"
+  },
+  "olap": {
+    "destinationRequired": "Veuillez sélectionner au moins une destination"
+  },
+  "raven": {
+    "discoveryUrlRequired": "Au moins une URL de découverte est requise"
+  },
+  "sql": {
+    "deprecatedProvider": "DÉPRÉCIÉ : {{provider}}",
+    "connectionStringPlaceholder": "Saisissez la chaîne de connexion",
+    "connectionStringForProviderPlaceholder": "Saisissez la chaîne de connexion complète pour {{provider}}"
+  },
+  "databaseSettings": {
+    "noDescription": "Aucune description disponible",
+    "databaseValueDeleted": "<Valeur de la base de données supprimée>",
+    "minValue": "Veuillez saisir une valeur supérieure ou égale à {{min}}"
+  },
+  "discoveryUrl": {
+    "httpsNotSupported": "La connexion d'un serveur non sécurisé (http) à un serveur sécurisé (https) n'est pas prise en charge."
+  }
+}

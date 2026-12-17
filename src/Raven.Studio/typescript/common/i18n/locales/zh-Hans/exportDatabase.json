@@ -1,0 +1,62 @@
+{
+  "title": "将数据库导出为 .ravendbdump 文件",
+  "fileNameLabel": "目标文件名：",
+  "documents": {
+    "title": "文档和扩展数据：",
+    "includeDocuments": "包含文档",
+    "includeAttachments": "包含附件",
+    "includeCounters": "包含计数器",
+    "includeTimeSeries": "包含时间序列",
+    "includeRevisions": "包含修订",
+    "includeArtificialDocuments": "包含人工文档",
+    "includeArchivedDocuments": "包含已归档文档",
+    "includeConflicts": "包含冲突",
+    "includeTimeSeriesDeletedRanges": "包含时间序列已删除范围"
+  },
+  "clusterEntities": {
+    "title": "集群实体：",
+    "includeIndexes": "包含索引",
+    "includeIndexHistory": "包含索引历史",
+    "removeAnalyzers": "移除分析器",
+    "includeIdentities": "包含标识",
+    "includeCompareExchange": "包含 Compare Exchange",
+    "includeSubscriptions": "包含订阅",
+    "includeConfiguration": "包含配置和持续任务",
+    "customize": "自定义",
+    "ongoingTasksDisabledInfo": "导入的持续任务默认处于禁用状态。"
+  },
+  "encryptExportedFile": "加密导出的文件",
+  "advanced": {
+    "title": "高级",
+    "exportAllCollections": "导出所有集合",
+    "noCollections": "没有可用的集合",
+    "selectCollections": "选择集合：",
+    "filterPlaceholder": "筛选",
+    "useTransformScript": "使用转换脚本",
+    "transformScriptInfo": "转换脚本使用 JavaScript 编写",
+    "skipCorruptedData": "跳过损坏的数据",
+    "skipCorruptedDataInfo": {
+      "checked": "<strong>选中</strong>：遇到损坏的数据时继续导出，并在报告中记录错误。",
+      "unchecked": "<strong>未选中</strong>：遇到损坏的数据时停止导出。"
+    },
+    "setMaxReadOpsPerSecond": "设置每秒最大读取操作数",
+    "maxReadOpsPerSecondPlaceholder": "每秒最大读取操作数",
+    "compressionAlgorithm": "压缩算法：",
+    "compressionAlgorithmDefault": "默认",
+    "commandType": "导出命令 - {{commandType}}",
+    "copyCommandTitle": "将导出命令复制到剪贴板",
+    "commandCopied": "导出命令已复制到剪贴板。"
+  },
+  "warning": {
+    "exportingWithoutDocuments": "注意：导出 {{items}} 数据时未包含文档。",
+    "documentsNeeded": "将导出的文件导入到其他数据库时需要这些文档。"
+  },
+  "toggleAdvanced_open": "高级",
+  "toggleAdvanced_close": "关闭高级设置",
+  "exportDatabase": "导出数据库",
+  "errors": {
+    "invalidOptions": "导出选项无效",
+    "nextOperationIdFailed": "无法获取下一个任务 ID。",
+    "exportFailed": "无法导出数据库：{{message}}"
+  }
+}

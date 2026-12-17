@@ -1,0 +1,93 @@
+{
+  "addNode": "クラスターにノードを追加",
+  "bootstrapTitle": "クリックしてクラスターを初期化",
+  "bootstrap": "クラスターをブートストラップ",
+  "cores": {
+    "available": "利用可能なコア:",
+    "assigned": "割り当て済み:",
+    "assignedTitle": "割り当て済みの CPU コアの合計",
+    "licensed": "ライセンス:",
+    "licensedTitle": "ライセンスされたコアの合計",
+    "cluster": "クラスター",
+    "clusterTitle": "クラスター内のコアの合計"
+  },
+  "term": "任期:",
+  "passive": {
+    "state": "実行中のサーバーは<strong>パッシブ状態</strong>で、まだクラスターに参加していません。",
+    "bootstrapOptions": "<strong>クラスターをブートストラップ</strong>するには、次のいずれかを行います:",
+    "createDatabase": "新しいデータベースを作成する",
+    "bootstrapCluster": "クラスターをブートストラップする (上のボタンを参照)",
+    "addNode": "別のノードを追加する (上のボタンを参照)。両方のノードがクラスターに参加します",
+    "registerLicense": "ライセンスが未登録の場合は、<a target='_blank' href='{{aboutViewUrl}}'>バージョン情報</a>で登録する"
+  },
+  "node": {
+    "tag": "タグ",
+    "name": "ノード {{nodeTag}}",
+    "type": "種類",
+    "promoteTitle": "Watcher を Member / Promotable に昇格します",
+    "promote": "昇格",
+    "demoteTitle": "クラスターノードを Watcher に降格します",
+    "demote": "降格",
+    "operations": "操作",
+    "toggleDropdown": "ドロップダウンを切り替え",
+    "reassignCores": "コアを再割り当て",
+    "stepDown": "ステップダウン",
+    "forceTimeout": "タイムアウトを強制",
+    "removeTitle": "ノードをクラスターから削除",
+    "address": "アドレス",
+    "cores": "コア",
+    "assignedCoresLimitTitle": "割り当てられた CPU コアの上限",
+    "totalCoresTitle": "CPU コアの合計数",
+    "memory": "メモリ",
+    "memoryInGb": "{{value}} GB",
+    "installedMemoryTitle": "マシンに搭載されているメモリの合計",
+    "version": "バージョン",
+    "versionTitle": "このノードにインストールされているサーバーのバージョン: {{version}}",
+    "os": "OS",
+    "error": "エラー: {{error}}",
+    "showDetails": "詳細を表示",
+    "errorDetailsTitle": "エラーの詳細 (ノード: {{nodeTag}})"
+  },
+  "confirm": {
+    "title": "操作を実行しますか？",
+    "promote": "現在のノードを Member / Promotable に昇格しますか？",
+    "promoteButton": "昇格",
+    "demote": "現在のノードを Watcher に降格しますか？",
+    "demoteButton": "降格",
+    "stepDown": "現在の Leader をステップダウンさせますか？",
+    "stepDownButton": "ステップダウン",
+    "remove": "{{serverUrl}} をクラスターから削除しますか？",
+    "removeButton": "削除",
+    "forceTimeout": "Leader の待機に対してタイムアウトを強制しますか？",
+    "forceTimeoutButton": "強制する"
+  },
+  "topology": {
+    "title": "クラスタートポロジ",
+    "clusterDebugTitle": "クラスターのデバッグ画面に移動",
+    "clusterDebug": "クラスターのデバッグ",
+    "guideTitle": "クラスター画面のドキュメントに移動",
+    "guide": "クラスターガイド"
+  },
+  "legend": {
+    "title": "凡例:",
+    "nodeType": "ノードの種類",
+    "connectionStatus": "接続状態",
+    "activeConnection": "アクティブな接続",
+    "brokenConnection": "切断された接続"
+  },
+  "nodeTypes": {
+    "leader": "Leader",
+    "watcher": "Watcher",
+    "member": "Member",
+    "promotable": "Promotable"
+  },
+  "assignCores": {
+    "close": "閉じる",
+    "title": "ノード {{nodeTag}} が使用するコア数を入力してください",
+    "maxCores": "使用するコアの最大数:",
+    "maxCoresPlaceholder": "使用されるコアの最大数",
+    "utilizedCores": "使用中のコア:",
+    "availableCores": "ノードで利用可能なコア:",
+    "warning_other": "クラスターのライセンス上限から最大 {{count}} コアが貸与されます"
+  }
+}

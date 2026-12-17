@@ -1,0 +1,27 @@
+{
+  "title": "伺服器層級分析器",
+  "addButton": "新增伺服器層級自訂分析器",
+  "heading": "伺服器層級自訂分析器",
+  "loadError": "無法載入自訂分析器",
+  "empty": "尚未定義伺服器層級自訂分析器",
+  "item": {
+    "newNameFallback": "新分析器名稱",
+    "saveButton": "儲存變更",
+    "discardButton": "放棄",
+    "nameLabel": "名稱",
+    "namePlaceholder": "輸入分析器名稱",
+    "loadFromFile": "從檔案載入"
+  },
+  "about": {
+    "analyzers": "索引使用<strong>分析器</strong>將索引欄位拆分為詞元（詞彙）。<br/>分析器決定欄位如何斷詞。<br/>查詢索引時，這些詞彙用於確定搜尋條件並篩選查詢結果。",
+    "inThisView": "在<strong>此檢視中</strong>，除了 RavenDB 自帶的分析器外，還可以新增自己的分析器。此處新增的自訂分析器可供叢集中所有資料庫的索引使用。",
+    "provideCode": "在編輯器檢視中提供 <code>C#</code> 程式碼，或從檔案上傳。",
+    "nameItem": "分析器名稱必須與程式碼中的分析器類名相同。",
+    "inheritItem": "繼承自 <code>Lucene.Net.Analysis.Analyzer</code>",
+    "compilableItem": "程式碼必須可編譯，並包含所有必要的 <code>using</code> 陳述式。",
+    "docsLink": "說明文件 - 自訂分析器"
+  },
+  "featureAvailability": {
+    "serverWide": "伺服器層級自訂分析器"
+  }
+}

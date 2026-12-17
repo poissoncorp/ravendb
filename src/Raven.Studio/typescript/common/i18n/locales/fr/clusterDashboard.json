@@ -1,0 +1,295 @@
+{
+  "emptyState": {
+    "noWidgets": "Aucun widget ajouté",
+    "goAheadAndClick": "Cliquez",
+    "here": "ici",
+    "toAdd": "pour ajouter"
+  },
+  "addWidgetTitle": "Ajouter un widget au tableau",
+  "addWidget": {
+    "close": "Fermer",
+    "title": "Ajouter un widget",
+    "alreadyAdded": "Déjà ajouté",
+    "addAll": "Tout ajouter",
+    "widgets": {
+      "welcome": "Écran d'accueil",
+      "license": "Informations sur la licence",
+      "clusterOverview": "Vue d'ensemble du cluster",
+      "storage": "Stockage",
+      "cpu": "CPU",
+      "memory": "Mémoire",
+      "indexing": "Indexation",
+      "ioStats": "Statistiques d'E/S",
+      "traffic": "Trafic",
+      "databaseIndexing": "Indexation par base de données",
+      "databaseTraffic": "Trafic par base de données",
+      "databaseStorage": "Stockage par base de données",
+      "databaseOverview": "Vue d'ensemble des bases de données",
+      "ongoingTasks": "Tâches en cours",
+      "gc": "GC",
+      "databaseNotifications": "Notifications des bases de données"
+    }
+  },
+  "widget": {
+    "openSettings": "Ouvrir les paramètres du widget",
+    "remove": "Retirer le widget du tableau",
+    "minimize": "Réduire le widget",
+    "maximize": "Agrandir le widget",
+    "noData": "Aucune donnée",
+    "createDatabase": "Créer une base de données",
+    "databaseColumn": "Base de données",
+    "chartTime": "Heure :"
+  },
+  "welcome": {
+    "title": "Premiers pas",
+    "intro": {
+      "welcome": "Bienvenue dans RavenDB.",
+      "overview": "Vous obtenez ici une vue d'ensemble du cluster.",
+      "getStarted": "Pour commencer, suivez ces étapes :"
+    },
+    "createDatabaseAlt": "Créer une base de données",
+    "create": "Créer",
+    "newDatabase": "une base de données",
+    "setupClusterAlt": "Configurer le cluster",
+    "setupCluster": "Configurer votre cluster",
+    "connectAlt": "Se connecter à votre base de données",
+    "learnHowTo": "Découvrez comment",
+    "connectClient": "connecter votre client à la base de données",
+    "searchIndexAlt": "Recherche / index",
+    "learnMoreAbout": "En savoir plus sur",
+    "querying": "les requêtes",
+    "and": "et",
+    "indexes": "les index",
+    "hide": "Masquer ce widget"
+  },
+  "clusterOverview": {
+    "title": "Vue d'ensemble du cluster",
+    "connecting": "Connexion...",
+    "nodeStates": {
+      "leader": "Leader",
+      "leaderElect": "LeaderElect",
+      "follower": "Follower",
+      "candidate": "Candidate",
+      "passive": "Passive"
+    },
+    "nodeTypes": {
+      "member": "Member",
+      "promotable": "Promotable",
+      "watcher": "Watcher"
+    },
+    "open": "Ouvrir",
+    "startTimeTitle": "Heure de démarrage : {{startTime}}",
+    "uptime": "Uptime :",
+    "fewSeconds": "quelques secondes",
+    "serverVersionTitle": "Version du serveur",
+    "version": "Version :"
+  },
+  "cpu": {
+    "title": "CPU",
+    "ravendbUsage": "Utilisation du CPU par RavenDB",
+    "machineUsage": "Utilisation du CPU de la machine"
+  },
+  "memory": {
+    "title": "Mémoire",
+    "ravendbUsage": "Utilisation de la mémoire par RavenDB",
+    "managedAllocations": "Allocations gérées",
+    "unmanagedAllocations": "Allocations non gérées",
+    "luceneManagedTermCache": "Allocations gérées de Lucene pour le cache des termes",
+    "luceneUnmanagedTermCache": "Allocations non gérées de Lucene pour le cache des termes",
+    "luceneUnmanagedSorting": "Allocations non gérées de Lucene pour le tri",
+    "encryptionBuffersInUse": "Buffers de chiffrement en cours d'utilisation",
+    "encryptionBuffersPool": "Pool de buffers de chiffrement",
+    "dirtyMemory": "Mémoire dirty",
+    "memoryMapped": "Mémoire mappée",
+    "machineUsage": "Utilisation de la mémoire de la machine",
+    "swap": "Swap",
+    "swapInUseTitle": "Swap utilisé",
+    "totalSwapTitle": "Swap total",
+    "available": "Disponible",
+    "availableForProcessing": "Disponible pour le traitement"
+  },
+  "indexing": {
+    "title": "Indexation",
+    "mapIndexes": "Index Map",
+    "indexedItemsPerSecond": "Éléments indexés/s",
+    "mapReduceIndexes": "Index Map-Reduce",
+    "mappedItemsPerSecond": "Éléments mappés/s",
+    "reducedEntriesPerSecond": "Entrées mappées réduites/s"
+  },
+  "ioStats": {
+    "title": "Statistiques d'E/S",
+    "iops": "IOPS",
+    "throughput": "Débit",
+    "diskQueue": "File d'attente du disque",
+    "settings": {
+      "title": "Paramètres du widget Statistiques d'E/S",
+      "splitGraphs": "Afficher des graphiques distincts pour la lecture et l'écriture pour :"
+    }
+  },
+  "storage": {
+    "title": "Stockage",
+    "ravenDataTitle": "Utilisé par les données de RavenDB",
+    "tempBuffersTitle": "Utilisé par les buffers temporaires de RavenDB",
+    "usedTitle": "Stockage utilisé",
+    "freeTitle": "Stockage libre",
+    "totalTitle": "Stockage total disponible",
+    "settings": {
+      "title": "Paramètres du widget Stockage",
+      "scaleDriveSizeTitle": "Activer pour afficher la taille mise à l'échelle",
+      "scaleDriveSize": "Mettre à l'échelle la taille du disque"
+    }
+  },
+  "traffic": {
+    "title": "Trafic",
+    "requestsPerSecond": "Requêtes/s",
+    "avgRequestTime": "Durée moyenne des requêtes",
+    "ms": "ms",
+    "writesPerSecond": "Écritures/s",
+    "items": "Éléments",
+    "documents": "Documents",
+    "attachments": "Pièces jointes",
+    "counters": "Compteurs",
+    "timeSeries": "Séries temporelles",
+    "dataWrittenPerSecond": "Données écrites/s"
+  },
+  "license": {
+    "title": "Licence",
+    "licenseType": "Type de licence",
+    "updatesExpiration": "Expiration des mises à jour",
+    "licenseExpiration": "Expiration de la licence",
+    "cloudAutoRenew": "Les licences cloud sont renouvelées automatiquement",
+    "supportType": "Type de support",
+    "serverCertificateExpiration": "Expiration du certificat du serveur",
+    "details": "Détails de la licence"
+  },
+  "gc": {
+    "title": "GC",
+    "totalHeapSizeAfterGc": "Taille totale du tas après GC",
+    "pinnedTitle": "Les données sont épinglées. Cliquez sur un graphique pour les désépingler",
+    "gcKind": "Type de GC",
+    "concurrent": "Concurrent",
+    "compacted": "Compacté",
+    "generation": "Génération",
+    "generationsHeading": "Générations (avant GC → après GC)",
+    "legend": {
+      "gen0": "Gen0",
+      "gen1": "Gen1",
+      "gen2": "Gen2",
+      "lohTitle": "Large Object Heap",
+      "loh": "LOH",
+      "pohTitle": "Pinned Object Heap",
+      "poh": "POH"
+    },
+    "pauses": "Pauses du GC",
+    "pauseTimePercent": "Temps de pause %",
+    "backgroundPausesTitle": "Le GC en arrière-plan fait deux pauses",
+    "pause": "Pause",
+    "pauseWarning": "Des pauses du GC supérieures à 5 % peuvent introduire une certaine latence, mais restent gérables et offrent des performances acceptables.",
+    "pauseDanger": "Des pauses du GC supérieures à 10 % indiquent généralement des problèmes de performances. Les utilisateurs peuvent constater des délais perceptibles, surtout si les pauses du GC sont longues ou fréquentes."
+  },
+  "databaseIndexing": {
+    "title": "Indexation par base de données",
+    "targetDescription": "Vue Performances d'indexation",
+    "columns": {
+      "indexedPerSecond": "Indexés/s",
+      "indexedPerSecondTitle": "Éléments indexés par seconde",
+      "mappedPerSecond": "Mappés/s",
+      "mappedPerSecondTitle": "Éléments mappés par seconde",
+      "reducedPerSecond": "Réduits/s",
+      "reducedPerSecondTitle": "Entrées mappées réduites par seconde"
+    }
+  },
+  "databaseTraffic": {
+    "title": "Trafic par base de données",
+    "targetDescription": "Vue Traffic Watch",
+    "columns": {
+      "requestsPerSecond": "Requêtes/s",
+      "requestsPerSecondTitle": "Requêtes adressées au nœud par seconde",
+      "writesPerSecond": "Écritures/s",
+      "writesPerSecondTitle": "Éléments écrits par le nœud par seconde",
+      "dataWrittenPerSecond": "Données écrites/s",
+      "dataWrittenPerSecondTitle": "Octets écrits par le nœud par seconde",
+      "avgRequestTime": "Durée moy. req.",
+      "avgRequestTimeTitle": "Durée moyenne des requêtes",
+      "avgRequestTimeValue": "{{duration}} ms"
+    }
+  },
+  "databaseStorage": {
+    "title": "Stockage par base de données",
+    "targetDescription": "Vue Rapport de stockage",
+    "columns": {
+      "data": "Données",
+      "dataTitle": "Utilisation du stockage par les fichiers de données",
+      "temp": "Temp.",
+      "tempTitle": "Utilisation du stockage par les fichiers temporaires",
+      "total": "Total",
+      "totalTitle": "Utilisation totale du stockage par les fichiers (données + temporaires)"
+    }
+  },
+  "databaseOverview": {
+    "title": "Vue d'ensemble des bases de données",
+    "summary": {
+      "total": "Total",
+      "online": "En ligne",
+      "offline": "Hors ligne",
+      "disabled": "Désactivées"
+    },
+    "targetDescription": "Vue Documents",
+    "columns": {
+      "documents": "Documents",
+      "alerts": "Alertes",
+      "indexes": "Index",
+      "indexingErrors": "Erreurs d'indexation",
+      "ongoingTasks": "Tâches en cours",
+      "backups": "Sauvegardes",
+      "state": "État"
+    }
+  },
+  "ongoingTasks": {
+    "title": "Tâches en cours",
+    "taskTypes": {
+      "replication": "Réplication externe",
+      "replicationHub": "Replication Hub",
+      "replicationSink": "Replication Sink",
+      "azureQueueStorageEtl": "Azure Queue Storage ETL",
+      "amazonSqsEtl": "Amazon SQS ETL",
+      "embeddingsGeneration": "Génération d'embeddings",
+      "genAi": "GenAI",
+      "kafkaSink": "Kafka Sink",
+      "rabbitMqSink": "RabbitMQ Sink",
+      "azureServiceBusSink": "Azure Service Bus Sink",
+      "backup": "Sauvegarde",
+      "subscription": "Abonnement",
+      "cdcSink": "CDC Sink"
+    },
+    "taskTitle": "Tâche : {{name}}",
+    "countTitle_one": "Total de {{count}} tâche : {{taskType}}",
+    "countTitle_many": "Total de {{count}} tâches : {{taskType}}",
+    "countTitle_other": "Total de {{count}} tâches : {{taskType}}",
+    "columns": {
+      "task": "Tâche",
+      "taskTitle": "Type de tâche",
+      "count": "Nombre",
+      "countTitle": "Nombre de tâches",
+      "databaseLinkTitle": "Tâches en cours de la base de données {{database}}",
+      "nodesTitle": "Nœuds qui exécutent les tâches",
+      "nodeLinkTitle": "Tâches en cours de la base de données {{database}} sur le nœud {{nodeTag}}"
+    }
+  },
+  "databaseNotifications": {
+    "title": "Notifications des bases de données",
+    "summary": {
+      "total": "Total <span>{{total}}</span>",
+      "alerts": "Alertes <span>{{alerts}}</span>",
+      "performanceHints": "Conseils de performance <span>{{hints}}</span>"
+    },
+    "columns": {
+      "node": "Nœud",
+      "expandAllNodes": "Développer tous les nœuds",
+      "expandNode": "Développer le nœud",
+      "alerts": "Alertes",
+      "performanceHints": "Conseils de performance"
+    },
+    "onlineOnlyInfo": "Cette liste n'affiche que les bases de données actuellement en ligne. Les bases de données hors ligne n'y figurent pas."
+  }
+}

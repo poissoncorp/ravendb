@@ -1,0 +1,6 @@
+{
+  "killFailed": "Die Abfrage konnte nicht abgebrochen werden.",
+  "errorQueryingIndex": "Der Index konnte nicht abgefragt werden.",
+  "indexNotFound": "Der Index wurde nicht gefunden.",
+  "incorrectSyntax": "Die Syntax des Abfragebefehls ist ungültig."
+}

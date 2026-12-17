@@ -1,0 +1,40 @@
+{
+ "preview": {
+  "title": "ドキュメント: {{id}}"
+ },
+ "timeSeriesConfiguration": {
+  "nothingDefined": "ロールアップポリシー、保持期間、名前付きの値のいずれも定義されていません。",
+  "namesNotUnique": "時系列の名前は一意にしてください"
+ },
+ "namedValues": {
+  "valueRequired": "値が少なくとも 1 つ必要です",
+  "namesNotUnique": "値の名前は一意にしてください"
+ },
+ "policy": {
+  "timeUnits": {
+   "seconds": "秒",
+   "minutes": "分",
+   "hours": "時間",
+   "days": "日",
+   "months": "か月",
+   "years": "年",
+   "custom": "カスタム"
+  },
+  "nameNotUnique": "ポリシー名は一意にしてください。",
+  "minimumValue": "時間単位が「秒」または「か月」の場合、最小値は 1 です",
+  "aggregationNotPositive": "集計時間は 0 より大きくしてください",
+  "wholeNumber": "時間単位が「秒」または「か月」の場合は整数を指定してください",
+  "aggregationNotGreaterThanPrevious": "期間は直前の集計時間 ({{time}}) より大きくしてください",
+  "aggregationNotLessThanPreviousRetention": "期間は直前の保持期間 ({{time}}) より小さくしてください",
+  "aggregationNotMultiple": "時間の値は、直前のポリシーの集計時間で割り切れる値にしてください",
+  "retentionNotPositive": "保持期間は 0 より大きくしてください"
+ },
+ "timeValue": {
+  "seconds_other": "{{formattedCount}} 秒",
+  "minutes_other": "{{formattedCount}} 分",
+  "hours_other": "{{formattedCount}} 時間",
+  "days_other": "{{formattedCount}} 日",
+  "months_other": "{{formattedCount}} か月",
+  "years_other": "{{formattedCount}} 年"
+ }
+}

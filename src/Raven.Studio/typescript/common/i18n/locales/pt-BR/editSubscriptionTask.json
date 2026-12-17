@@ -1,0 +1,104 @@
+{
+    "heading_new": "Nova assinatura",
+    "heading_edit": "Editar assinatura",
+    "clone": "Clonar",
+    "cloneTitle": "Clonar esta assinatura",
+    "cloneTitle_databaseLimitReached": "O banco de dados atingiu o número máximo de assinaturas por banco de dados que sua licença permite.",
+    "cloneTitle_clusterLimitReached": "O cluster atingiu o número máximo de assinaturas por cluster que sua licença permite.",
+    "cancelTitle": "Voltar à tela de tarefas em andamento",
+    "testTitle": "Testar a definição desta assinatura",
+    "testSubscription": "Testar assinatura",
+    "closeTestAreaTitle": "Fechar a área de teste",
+    "closeTestArea": "Fechar área de teste",
+    "close": "Fechar",
+    "syntax": "Sintaxe",
+    "task": {
+        "liveConnectionTitle": "Observação: a conexão do cliente será encerrada ao salvar!",
+        "liveConnectionWarning": "Atenção: você está editando uma assinatura com conexão ativa...",
+        "nameLabel": "Nome da tarefa",
+        "namePlaceholder": "Informe um nome descritivo para a tarefa de assinatura (opcional)",
+        "nameTitle": "Observação: se nenhum nome for informado, o servidor criará um",
+        "stateLabel": "Estado da tarefa",
+        "stateEnabled": "Ativada",
+        "stateDisabled": "Desativada",
+        "queryLabel": "RQL da assinatura:",
+        "queryPlaceholder": "Informe o script de transformação",
+        "revisionsLicense": "<strong>Sua licença não permite que esta tarefa de assinatura processe revisões de documentos</strong>.<br/>Aproveite todo o potencial das <subscriptionIcon/> assinaturas <a href='{{upgradeUrl}}' target='_blank'>fazendo upgrade</a> do seu plano."
+    },
+    "archived": {
+        "label": "Tratamento de dados arquivados",
+        "default": "Padrão",
+        "excludeArchived": "Excluir arquivados",
+        "includeArchived": "Incluir arquivados",
+        "archivedOnly": "Somente arquivados",
+        "availableOptions": "Opções disponíveis:",
+        "archivedOnlyInfo": "<strong>Somente arquivados</strong><br />Somente os documentos arquivados serão processados.",
+        "excludeArchivedInfo": "<strong>Excluir arquivados</strong> (comportamento padrão)<br />Somente os documentos não arquivados serão processados.",
+        "includeArchivedInfo": "<strong>Incluir arquivados</strong><br />Os documentos arquivados e os não arquivados serão processados."
+    },
+    "startingPoint": {
+        "toggleTitle": "Ative para definir o ponto de partida a partir do qual os documentos serão enviados",
+        "toggle": "Usar um ponto de partida definido",
+        "label": "Enviar documentos a partir de:",
+        "title": "Defina o ponto de partida da tarefa de assinatura",
+        "beginningOfTimeTitle": "Os documentos serão enviados a partir do primeiro documento da coleção",
+        "beginningOfTime": "Início dos tempos",
+        "latestDocumentTitle": "Os documentos serão enviados a partir do último documento da coleção",
+        "latestDocument": "Último documento",
+        "changeVectorTitle": "Os documentos serão enviados a partir do documento relacionado ao Change Vector especificado",
+        "changeVector": "Change Vector",
+        "notAvailableSharded": "(indisponível em bancos de dados com sharding)",
+        "changeVectorLabel": "Change Vector:",
+        "changeVectorPlaceholder": "Informe o Change Vector a partir do qual os documentos serão enviados"
+    },
+    "responsibleNode": {
+        "shardedTitle": "Não há suporte em bancos de dados com sharding",
+        "title": "Ative para definir um nó responsável pela tarefa",
+        "toggle": "Definir nó responsável"
+    },
+    "nextBatch": {
+        "title": "Este Change Vector é o ponto de partida do próximo lote",
+        "label": "Ponto de partida do próximo lote:"
+    },
+    "test": {
+        "heading": "Testar assinatura",
+        "resultsLimit": "Limite de resultados",
+        "resultsLimitHint": "Defina o número de documentos a buscar",
+        "runTitle": "Executar o teste com as configurações atuais",
+        "run": "Executar teste",
+        "timeLimit": "Limite de tempo",
+        "timeLimitPlaceholder": "Defina o timeout da operação (padrão: 15)",
+        "timeLimitTitle": "Defina o timeout da operação",
+        "seconds": "segundos",
+        "display": "Exibir",
+        "results": "Resultados",
+        "includes": "Includes ({{name}})",
+        "noResults": "Não há resultados para a assinatura definida."
+    },
+    "rqlSyntax": {
+        "heading": "Exemplos de RQL de assinatura",
+        "allDocuments": "Uma assinatura de todos os documentos de uma coleção:",
+        "projection": "Uma assinatura de dados projetados (parciais) dos documentos:",
+        "filter": "Uma assinatura que filtra documentos:",
+        "revisions": "Uma assinatura de revisões de documentos:",
+        "copyTitle": "Copiar exemplo de código",
+        "copied": "O exemplo foi copiado para a área de transferência",
+        "note": "<strong>Observação</strong>: na cláusula <code>select</code>, só é possível usar a notação literal de objeto.",
+        "moreExamples": "Mais exemplos estão disponíveis na documentação a seguir:",
+        "creationExamplesLink": "Exemplos de criação de assinaturas",
+        "revisionsSupportLink": "Suporte a revisões em assinaturas"
+    },
+    "about": {
+        "defineQuery": "Defina uma <strong>consulta de assinatura</strong> nesta tela para criar uma tarefa de assinatura no servidor RavenDB, à qual os clientes podem se inscrever.",
+        "matchingDocuments": "Quando um cliente abre uma conexão com esta tarefa, o servidor envia ao cliente, para processamento, todos os documentos <strong>que correspondem à consulta definida</strong>.",
+        "ongoingProcess": "Este é um <strong>processo contínuo</strong>: sempre que um documento novo ou atualizado corresponder à consulta da assinatura, ele também será enviado ao cliente.",
+        "batches": "Os documentos são enviados ao cliente em <strong>lotes</strong>.<br/>O cliente processa um lote e só recebe o próximo depois de confirmar que o lote foi processado.",
+        "startingPoint": "É possível configurar o <strong>ponto de partida</strong> a partir do qual os documentos correspondentes são enviados.",
+        "testQuery": "Você pode <strong>testar a consulta da assinatura</strong> nesta tela para visualizar exemplos de documentos que serão enviados ao cliente.",
+        "docsLink": "Documentação - Tarefa de assinatura"
+    },
+    "featureAvailability": {
+        "concurrentDataSubscriptions": "Assinaturas de dados simultâneas",
+        "subscriptionsRevisions": "Revisões em assinaturas"
+    }
+}

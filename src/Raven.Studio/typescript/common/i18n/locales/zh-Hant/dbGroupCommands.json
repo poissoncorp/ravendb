@@ -1,0 +1,17 @@
+{
+  "addNodeSucceeded": "已新增節點 {{nodeTag}}",
+  "addNodeFailed": "無法將節點新增至資料庫群組",
+  "addNodeToShardSucceeded": "節點 {{nodeTag}} 已新增至分片 {{databaseName}}",
+  "addNodeToShardFailed": "無法將節點新增至分片",
+  "addOrchestratorSucceeded": "節點 {{nodeTag}} 已作為協調器新增至 {{databaseName}}",
+  "addOrchestratorFailed": "無法將協調器新增至資料庫群組",
+  "addShardSucceeded": "已建立新分片",
+  "addShardFailed": "無法建立新分片",
+  "promoteNodeFailed": "無法提升節點 {{nodeTag}}",
+  "reorderNodesSucceeded": "已儲存節點順序",
+  "reorderNodesFailed": "無法變更節點順序",
+  "startReshardingFailed": "無法啟動重新分片作業",
+  "dynamicDistributionToggled_on": "已開啟資料庫動態分散",
+  "dynamicDistributionToggled_off": "已關閉資料庫動態分散",
+  "dynamicDistributionToggleFailed": "無法切換資料庫分散模式"
+}

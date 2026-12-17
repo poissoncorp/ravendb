@@ -1,0 +1,17 @@
+{
+  "addNodeSucceeded": "已添加节点 {{nodeTag}}",
+  "addNodeFailed": "无法向数据库组添加节点",
+  "addNodeToShardSucceeded": "节点 {{nodeTag}} 已添加到分片 {{databaseName}}",
+  "addNodeToShardFailed": "无法向分片添加节点",
+  "addOrchestratorSucceeded": "节点 {{nodeTag}} 已作为协调器添加到 {{databaseName}}",
+  "addOrchestratorFailed": "无法向数据库组添加协调器",
+  "addShardSucceeded": "已创建新分片",
+  "addShardFailed": "无法创建新分片",
+  "promoteNodeFailed": "无法提升节点 {{nodeTag}}",
+  "reorderNodesSucceeded": "节点顺序已保存",
+  "reorderNodesFailed": "无法更改节点顺序",
+  "startReshardingFailed": "无法启动重新分片操作",
+  "dynamicDistributionToggled_on": "已开启数据库动态分布",
+  "dynamicDistributionToggled_off": "已关闭数据库动态分布",
+  "dynamicDistributionToggleFailed": "无法切换数据库分布模式"
+}

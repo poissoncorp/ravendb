@@ -1,0 +1,34 @@
+{
+  "addTitle": "新しいクラスターノードを保存します",
+  "add": "追加",
+  "form": {
+    "urlPlaceholder": "サーバーの URL を入力",
+    "tag": "タグ",
+    "tagPlaceholder": "ノードタグを手動で指定 (省略可)",
+    "addAsWatcher": "ノードを Watcher として追加する",
+    "watcherInfo": "Watcher は、クラスターの投票には参加しませんが、クラスターによって完全に管理されるノードです。<br />Watcher にはデータベースや処理を割り当てることができます。",
+    "useAvailableCores": "利用可能なコアを使用する",
+    "maxCores": "使用するコアの最大数",
+    "maxCoresPlaceholder": "新しいノードが使用するコアの最大数を入力"
+  },
+  "test": {
+    "title": "新しく作成したノードへの接続をテストします",
+    "button": "接続をテスト",
+    "success": "ノードに接続しました",
+    "failed": "接続テストに失敗しました。",
+    "hideDetails": "詳細を非表示",
+    "showDetails": "詳細を表示"
+  },
+  "about": {
+    "title": "このエラーについて",
+    "endpoints": "RavenDB サーバーには HTTP と TCP の両方のエンドポイントがあります。HTTP はシステム管理やクライアントとサーバー間の REST リクエストに使用され、TCP はサーバー間の通信や高度なクライアントとサーバー間の通信に使用されます。",
+    "tcpAfterHttp": "接続テストでは、HTTP 接続に成功した後にのみ TCP エンドポイントをテストします。",
+    "tcpFailed": "現在のサーバーは対象のサーバーに HTTP で接続できましたが、TCP では接続できなかったようです。",
+    "httpFailed": "現在のサーバーは対象のノードに HTTP で接続できなかったようです。",
+    "verify": "次の点を確認してください:",
+    "urlCorrect": "URL が正しい",
+    "upAndRunning": "RavenDB と対象のマシンの両方が稼働している",
+    "noFirewall": "どちらのマシンにも、その URL の使用をブロックするファイアウォールの設定がない",
+    "noNetworkConfig": "通信を妨げるネットワーク構成がない"
+  }
+}

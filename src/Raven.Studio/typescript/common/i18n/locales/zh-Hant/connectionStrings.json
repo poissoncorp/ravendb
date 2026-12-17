@@ -1,0 +1,311 @@
+{
+  "title": "連接字串",
+  "loadError": "無法載入連接字串",
+  "addNewTitle": "新增連接字串",
+  "addNew": "新增",
+  "serverWideLinkTitle": "前往伺服器層級連接字串檢視",
+  "serverWideLink": "前往伺服器層級連接字串檢視",
+  "empty": "沒有連接字串",
+  "panel": {
+    "editTitle": "編輯連接字串",
+    "deleteTitle": "刪除連接字串",
+    "managedServerWide": "此連接字串由伺服器層級統一管理。如需編輯或刪除，請前往<a>伺服器層級連接字串</a>。",
+    "usedByTask": "連接字串正被持續性工作使用",
+    "deleteConfirm": "確定要刪除連接字串 <strong>{{name}}</strong> 嗎？",
+    "identifierLabel": "ID",
+    "identifierCopied": "ID 已複製到剪貼簿"
+  },
+  "about": {
+    "dataStorage": "RavenDB 可透過複寫、ETL 或傳入資料處理，與多種資料儲存方案互動。",
+    "manage": "在此檢視中，您可以管理定義各資料儲存的持續性工作時可能用到的所有連接字串。",
+    "createdInTask": "在持續性工作檢視中建立的連接字串也會列在此處。",
+    "inUse": "正被持續性工作使用的連接字串無法刪除，因為它們是工作運作和存取資料所必需的。",
+    "serverWide": "連接字串也可以在<a>伺服器層級連接字串檢視</a>中於叢集層級定義。這些連接字串會同步到叢集中的所有資料庫，除非指定排除某些資料庫。",
+    "docsOverview": "說明文件 - 連接字串概觀",
+    "docsPerDatabase": "說明文件 - 資料庫層級連接字串"
+  },
+  "featureAvailability": {
+    "ai": "AI",
+    "azureQueueStorageEtl": "Azure Queue Storage ETL",
+    "amazonSqsEtl": "Amazon SQS ETL",
+    "azureServiceBusEtl": "Azure Service Bus ETL",
+    "availableConnectors": "可用的連接器"
+  },
+  "edit": {
+    "title_new": "建立連接字串",
+    "title_edit": "編輯連接字串",
+    "typeLabel": "類型",
+    "typePlaceholder": "選取連接字串類型",
+    "typeAi": "AI",
+    "typeAzureQueueStorage": "Azure Queue Storage",
+    "typeAmazonSqs": "Amazon SQS",
+    "typeAzureServiceBus": "Azure Service Bus",
+    "saveTitle": "儲存認證資訊",
+    "saveButton": "儲存連接字串"
+  },
+  "form": {
+    "nameLabel": "名稱",
+    "namePlaceholder": "輸入連接字串的名稱",
+    "nameNoServerWidePrefix": "名稱不能以前綴「{{prefix}}」開頭",
+    "nameNotUnique": "名稱必須是唯一的",
+    "authenticationLabel": "驗證",
+    "authenticationPlaceholder": "選取驗證方式",
+    "successfullyConnected": "連線成功",
+    "failedConnection": "連線失敗",
+    "testConnection": "測試連線",
+    "connectionStringLabel": "連接字串",
+    "connectionStringPlaceholder": "輸入連接字串",
+    "syntax": "語法",
+    "example": "範例：<code>{{example}}</code>",
+    "urlNumber": "URL #{{number}}",
+    "deleteUrl": "刪除 URL",
+    "usedInTasks": "使用此字串的工作",
+    "excludedDatabasesLabel": "排除的資料庫",
+    "excludedDatabasesPlaceholder": "選取要排除的資料庫（選用）"
+  },
+  "ai": {
+    "identifierLabel": "ID",
+    "identifierInfo": "用於文件路徑的唯一 ID。若未指定，將根據連接字串名稱自動產生。",
+    "identifierPlaceholder": "輸入連接字串的 ID",
+    "regenerateTitle": "按一下以根據連接字串名稱產生 ID",
+    "regenerate": "重新產生",
+    "identifierFormat": "僅允許小寫字母（a-z）、數字（0-9）和連字號（-）。",
+    "modelType": {
+      "label": "模型類型",
+      "info": "選取此連線所針對的模型類型",
+      "chat": "聊天",
+      "chatDescription": "對話式 AI 和內容生成模型",
+      "textEmbeddings": "文字嵌入",
+      "textEmbeddingsDescription": "用於向量搜尋和相似度比較的嵌入生成模型"
+    },
+    "connectorLabel": "連接器",
+    "connectorPlaceholder": "選取連接器",
+    "connectorPlaceholder_noModelType": "選取連接器（請先選取模型類型）",
+    "embeddedConnector": "內建（bge-micro-v2）",
+    "usedByTaskInfo": "部分選項無法編輯，因為此連接字串正被工作使用。<br/>如需修改，請建立新的連接字串。",
+    "apiKeyLabel": "API 金鑰",
+    "endpointLabel": "端點",
+    "endpointPlaceholder": "選取端點（或輸入新的端點）",
+    "modelLabel": "模型",
+    "modelPlaceholder": "選取模型或輸入新模型（提供 API 金鑰後可檢視可用模型）",
+    "reasoningEffortLabel": "推理強度",
+    "reasoningEffortPlaceholder": "選取推理強度或輸入新值（留空則使用模型預設值）",
+    "dimensionsLabel": "維度",
+    "dimensionsInfo": "輸出嵌入的維度數。",
+    "defaultPlaceholder": "預設：{{value}}",
+    "modelSelectPlaceholder": "選取模型（或輸入新模型）",
+    "aiVersionLabel": "AI 版本",
+    "embeddingsMaxConcurrentBatchesLabel": "查詢批次的最大並行數",
+    "embeddingsMaxConcurrentBatchesInfo": "可並行處理的查詢嵌入批次的最大數量。",
+    "promptCacheKey": {
+      "label": "提示詞快取金鑰",
+      "info": "控制 RavenDB 是否在傳送給 AI 提供者的聊天補全請求中包含 <code>prompt_cache_key</code> 欄位。",
+      "reuse": "這樣提供者可以重複使用已快取的提示詞前綴，而不必在同一對話的各回合中重複處理整個對話歷程，從而降低延遲和成本。",
+      "defaultItem_sent": "<strong>預設：</strong>對 AI Agent 傳送；對 GenAI 工作僅在其具有查詢工具時傳送。不具查詢工具的 GenAI 工作只會傳送每份文件一次，快取金鑰對其沒有幫助。",
+      "defaultItem_notSent": "<strong>預設：</strong><code>False</code><br/>伺服器預設不傳送快取金鑰。",
+      "alwaysSend": "<strong>True：</strong>一律傳送快取金鑰。",
+      "neverSend": "<strong>False：</strong>從不傳送快取金鑰。",
+      "optionDefault": "預設",
+      "optionTrue": "True",
+      "optionFalse": "False"
+    },
+    "temperature": {
+      "label": "溫度",
+      "info": "控制模型輸出的隨機性和創造性。有效值通常介於 <code>0.0</code> 到 <code>2.0</code> 之間：",
+      "higher": "較高的值（例如 <code>1.0</code> 或更高）會產生更多樣、更有創意的回應。",
+      "lower": "較低的值（例如 <code>0.2</code>）會使輸出更集中、更一致、更具確定性。",
+      "ollamaDefault": "若未明確設定，<br/>Ollama 預設使用的溫度為 <code>0.8</code>。",
+      "placeholder": "例如 0.4"
+    },
+    "anthropic": {
+      "apiKeyInfo": "用於驗證傳送至 Anthropic Claude API 之請求的 API 金鑰。",
+      "endpointInfo": "Claude API 端點。若未設定，將使用 {{url}}。",
+      "modelInfo": "要使用的 Claude 模型。",
+      "maxOutputTokensLabel": "最大輸出 Token 數",
+      "maxOutputTokensInfo": "Claude 在單次回應中可產生的最大 Token 數，以 <code>max_tokens</code> 傳送。思考 Token 也計入此上限。若未設定，將使用 <code>{{value}}</code>。",
+      "reasoningEffortInfo": "啟用自適應思考，並設定 Claude 在回答前的推理量。較低的值可降低延遲和成本。",
+      "reasoningEffortValues": "常用值為 <code>low</code>、<code>medium</code>、<code>high</code>、<code>xhigh</code> 和 <code>max</code>。推理強度需要 Claude 4.6 或更新版本，且並非每個模型都接受所有等級。",
+      "reasoningEffortNotValidated": "該值以小寫形式傳送，RavenDB 不會對其驗證。若未設定，則不會傳送推理組態，模型將使用自身的預設值。",
+      "promptCacheLabel": "提示詞快取",
+      "promptCacheInfo": "為 AI Agent 和 GenAI 工作快取傳送給 Anthropic 的提示詞。Anthropic 對快取寫入的收費高於一般輸入價格，對快取讀取的收費則遠低於一般輸入價格，因此只有在快取有效期間內再次傳送相同提示詞時，快取才划算：例如 AI Agent 對話的多個回合，或模型會呼叫其查詢工具的 GenAI 工作。不具查詢工具的 GenAI 工作只會傳送每份文件一次，快取只會增加寫入成本。",
+      "promptCacheDefault": "<strong>預設：</strong>快取 AI Agent 和具有查詢工具的 GenAI 工作。",
+      "promptCacheTrue": "<strong>True：</strong>快取提示詞。",
+      "promptCacheFalse": "<strong>False：</strong>從不快取。",
+      "apiVersionLabel": "API 版本",
+      "apiVersionInfo": "Anthropic API 版本，以 <code>anthropic-version</code> 標頭傳送。若未設定，將使用 <code>{{value}}</code>。"
+    },
+    "openAi": {
+      "apiKeyInfo": "用於驗證傳送至 OpenAI 或任何相容 OpenAI 之提供者的請求的 API 金鑰。",
+      "endpointInfo": "使用 OpenAI 或任何相容 OpenAI 的提供者產生回應的端點。",
+      "modelInfo": "OpenAI 或任何相容 OpenAI 的提供者所使用的模型。",
+      "organizationIdLabel": "組織 ID",
+      "organizationIdHeader": "用於 <code>OpenAI-Organization</code> 請求標頭的組織 ID。",
+      "organizationIdUsage": "屬於多個組織的使用者可設定此值，以指定 API 請求使用哪個組織。這些 API 請求的用量將計入所指定組織的配額。",
+      "organizationIdNotSet": "若未設定，將省略該標頭，並向預設組織計費。您可在使用者設定中變更預設組織。<br/><a>深入了解</a>",
+      "projectIdLabel": "專案 ID",
+      "projectIdHeader": "用於 <code>OpenAI-Project</code> 請求標頭的專案 ID。",
+      "projectIdUsage": "透過舊版使用者 API 金鑰存取專案的使用者可設定此值，以指定 API 請求使用哪個專案。這些 API 請求的用量將計為所指定專案的用量。",
+      "projectIdNotSet": "若未設定，將省略該標頭，並存取預設專案。",
+      "reasoningEffortInfo": "傳送給提供者的 <code>reasoning_effort</code>，用於控制支援的模型（如 GPT-5 系列）的推理深度。較低的值會減少內部推理，可能改善延遲並減少回應的波動。",
+      "reasoningEffortValues": "常用值為 <code>none</code>、<code>minimal</code>、<code>low</code>、<code>medium</code>、<code>high</code>、<code>xhigh</code> 和 <code>max</code>。不同的模型系列接受不同的子集，例如 <code>gpt-5.1</code> 及更新版本會拒絕 <code>minimal</code>，而接受 <code>none</code>。",
+      "reasoningEffortNotValidated": "該值依所提供的內容原樣傳送，RavenDB 不會對其驗證。提供者會進行精確比對，例如 OpenAI 僅接受小寫值。若未設定，則省略該欄位，模型將使用自身的預設值。"
+    },
+    "azureOpenAi": {
+      "apiKeyInfo": "用於驗證傳送至 Azure OpenAI 服務之請求的 API 金鑰。",
+      "endpointInfo": "用於產生回應的 Azure OpenAI 端點。",
+      "modelInfo": "要使用的 Azure OpenAI 模型。",
+      "modelPlaceholder": "選取模型或輸入新模型（提供 API 金鑰和端點後可檢視可用模型）",
+      "deploymentNameLabel": "部署名稱",
+      "deploymentNameInfo": "要使用的已部署 Azure OpenAI 模型的名稱。<br/><a>深入了解</a>",
+      "dimensionsInfo": "輸出嵌入的維度數。<br/>僅 \"text-embedding-3\" 及更新版本的模型支援。"
+    },
+    "google": {
+      "compatibility": "此組態僅支援 Google AI，不相容 Vertex AI。",
+      "aiVersionInfo": "要使用的 Google AI 版本。",
+      "apiKeyInfo": "用於驗證傳送至 Google AI 服務之請求的 API 金鑰。",
+      "endpointInfo": "使用 Google AI 服務產生回應的端點。",
+      "modelInfo": "要使用的 Google AI 文字嵌入模型。"
+    },
+    "huggingFace": {
+      "apiKeyInfo": "用於驗證傳送至 Hugging Face 文字嵌入服務之請求的 API 金鑰。",
+      "endpointInfo": "用於從文字產生嵌入的 Hugging Face 端點。若未指定，將使用預設端點。",
+      "modelInfo": "要使用的 Hugging Face 文字嵌入模型。"
+    },
+    "mistralAi": {
+      "apiKeyInfo": "用於驗證傳送至 Mistral AI API 之請求的 API 金鑰。",
+      "endpointInfo": "用於從文字產生嵌入的 Mistral AI 端點。",
+      "modelInfo": "要使用的 Mistral AI 文字嵌入模型 ID。"
+    },
+    "ollama": {
+      "uriLabel": "URI",
+      "uriInfo": "要使用的 Ollama API URI。",
+      "modelInfo": "要使用的 Ollama 模型。",
+      "modelPlaceholder": "選取模型或輸入新模型（提供 URI 後可檢視可用模型）",
+      "thinkingModeLabel": "思考模式",
+      "thinkingModeInfo": "控制模型是否在傳回最終答案之前輸出其內部推理步驟。",
+      "thinkingModeEnabled": "<strong>設為「已啟用」時：</strong><br/>模型會先輸出一系列中間推理步驟，再給出最終答案。這可能提高複雜工作的輸出品質，但會增加回應時間和 Token 用量。",
+      "thinkingModeDisabled": "<strong>設為「已停用」時：</strong><br/>模型只傳回最終答案，不顯示中間步驟。這通常更快、更節省成本（使用的 Token 更少），但可能降低複雜推理的品質。",
+      "thinkingModeDefault": "<strong>設為「預設」時：</strong><br/>將使用模型內建的預設值。該值可能因所選模型而異。",
+      "thinkingModeTradeOff": "請依工作複雜度與速度/成本需求之間的取捨來設定此參數。",
+      "thinkDefault": "預設",
+      "thinkEnabled": "已啟用",
+      "thinkDisabled": "已停用"
+    },
+    "vertex": {
+      "compatibility": "此組態僅支援 Vertex AI 嵌入，不相容 Google AI。",
+      "aiVersionInfo": "要使用的 Vertex AI 版本。",
+      "credentialsLabel": "Google 認證資訊 JSON",
+      "credentialsInfo": "用於驗證傳送至 Vertex AI 服務之請求的 Google 認證資訊。",
+      "credentialsPlaceholder": "例如\n{{example}}",
+      "credentialsToggle_hide": "隱藏認證資訊",
+      "credentialsToggle_show": "顯示認證資訊",
+      "modelInfo": "要使用的 Vertex AI 文字嵌入模型。",
+      "locationLabel": "位置",
+      "locationInfo": "部署 Vertex AI 資源的 Google Cloud 位置/區域（例如 us-central1）。"
+    }
+  },
+  "azure": {
+    "authConnectionString": "連接字串",
+    "authPasswordless": "無密碼",
+    "clientIdLabel": "用戶端 ID",
+    "clientIdPlaceholder": "輸入用戶端 ID",
+    "clientSecretLabel": "用戶端密鑰",
+    "clientSecretPlaceholder": "輸入用戶端密鑰",
+    "tenantIdLabel": "租用戶 ID",
+    "tenantIdPlaceholder": "輸入租用戶 ID"
+  },
+  "azureQueueStorage": {
+    "storageAccountNameLabel": "儲存體帳戶名稱",
+    "storageAccountNamePlaceholder": "輸入儲存體帳戶名稱",
+    "connectionStringRequiredFields": "請定義所有必填欄位：DefaultEndpointsProtocol、AccountName 和 AccountKey"
+  },
+  "azureServiceBus": {
+    "namespaceLabel": "Service Bus 命名空間",
+    "namespaceFormat": "格式",
+    "namespacePlaceholder": "輸入 Service Bus 命名空間（例如 mynamespace.servicebus.windows.net）"
+  },
+  "elasticSearch": {
+    "uploadCertificateError": "無法上傳憑證",
+    "nodesUrlsLabel": "節點 URL",
+    "addUrl": "新增 URL",
+    "auth": {
+      "none": "無驗證",
+      "basic": "基本",
+      "apiKey": "API 金鑰",
+      "encodedApiKey": "已編碼的 API 金鑰",
+      "certificate": "憑證"
+    },
+    "usernameLabel": "使用者名稱",
+    "usernamePlaceholder": "輸入使用者名稱",
+    "passwordLabel": "密碼",
+    "passwordPlaceholder": "輸入密碼",
+    "apiKeyIdLabel": "API 金鑰 ID",
+    "apiKeyIdPlaceholder": "輸入 API 金鑰 ID",
+    "apiKeyLabel": "API 金鑰",
+    "apiKeyPlaceholder": "輸入 API 金鑰",
+    "encodedApiKeyLabel": "已編碼的 API 金鑰",
+    "encodedApiKeyPlaceholder": "輸入已編碼的 API 金鑰",
+    "certificateFileLabel": "憑證檔案",
+    "uploadCertificate": "上傳現有憑證",
+    "certificateValidFrom": "生效時間",
+    "certificateExpiration": "到期時間",
+    "certificateExpired": "已於 {{date}} 到期"
+  },
+  "kafka": {
+    "bootstrapServersLabel": "Bootstrap Servers",
+    "bootstrapServersPlaceholder": "輸入以逗號分隔的 Bootstrap Servers",
+    "useRavenCertificate": "使用 RavenDB 憑證",
+    "connectionOptionsLabel": "連線選項 <small>（選用）</small>",
+    "connectionOptionNumber": "連線選項 #{{number}}",
+    "optionKeyPlaceholder": "輸入選項鍵",
+    "optionValuePlaceholder": "輸入選項值",
+    "addConnectionOption": "新增連線選項",
+    "bootstrapServersFormat": "格式應為：'hostA:portNumber,hostB:portNumber,...'",
+    "bootstrapServersNoProtocol": "Bootstrap Server 不能以 http/https 開頭",
+    "certificateInfo": "使用 RavenDB 伺服器憑證時，將自動設定下列<strong>組態選項</strong>："
+  },
+  "raven": {
+    "databaseLabel": "資料庫",
+    "databasePlaceholder": "輸入目的地資料庫名稱",
+    "discoveryUrlsLabel": "探索 URL",
+    "addDiscoveryUrl": "新增下一個探索 URL",
+    "aboutError": {
+      "title": "關於此錯誤",
+      "endpoints": "每個 RavenDB 伺服器都有 HTTP 和 TCP 兩種端點。前者用於系統管理和用戶端與伺服器之間的 REST 請求，後者用於伺服器之間的通訊和進階的用戶端與伺服器通訊。",
+      "tcpAfterHttp": "連線測試僅在 HTTP 連線成功後才會測試 TCP 端點。",
+      "tcpFailed": "目前的伺服器似乎能透過 HTTP 連線到目標伺服器，但透過 TCP 連線失敗。",
+      "httpFailed": "目前的伺服器似乎無法透過 HTTP 連線到目標節點。",
+      "verify": "請確認：",
+      "verifyUrl": "URL 正確",
+      "verifyMachines": "RavenDB 和目標機器均已啟動並正常運作",
+      "verifyFirewall": "兩部機器上都沒有防火牆設定阻擋使用該 URL",
+      "verifyNetwork": "沒有網路組態阻礙通訊"
+    }
+  },
+  "sql": {
+    "factoryLabel": "Factory",
+    "factoryPlaceholder": "選取 Factory 名稱",
+    "deprecatedFactory": "已淘汰：{{factory}}",
+    "mySqlDeprecated": "此連接器已淘汰，將改用 MySqlConnector。請將 Factory 更新為：MySqlConnector.MySqlConnectorFactory。",
+    "sqlClientDeprecated": "此連接器已淘汰，將改用 Microsoft SqlClient。請將 Factory 更新為：Microsoft.Data.SqlClient。",
+    "connectionStringPlaceholder": "輸入連接字串",
+    "connectionStringForFactoryPlaceholder": "輸入 {{factory}} 的完整連接字串",
+    "moreExamples": "更多範例請參閱<a>完整語法參考<icon/></a>"
+  },
+  "snowflake": {
+    "connectionStringPlaceholder": "輸入連接字串"
+  },
+  "rabbitMq": {
+    "connectionStringPlaceholder": "輸入 RabbitMQ 的連接字串"
+  },
+  "amazonSqs": {
+    "authBasic": "基本",
+    "authPasswordless": "無密碼",
+    "accessKeyLabel": "Access Key",
+    "accessKeyPlaceholder": "輸入 Access Key",
+    "secretKeyLabel": "Secret Key",
+    "secretKeyPlaceholder": "輸入 Secret Key",
+    "regionNameLabel": "區域名稱",
+    "regionNamePlaceholder": "輸入區域名稱"
+  }
+}

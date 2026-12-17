@@ -1,0 +1,35 @@
+{
+  "title": "未使用のデータベース ID",
+  "copied": "{{id}} をクリップボードにコピーしました",
+  "usedIds": {
+    "heading": "使用中の ID",
+    "copyTitle": "ID をコピー",
+    "nodeTitle": "ノード {{nodeTag}}",
+    "shardTitle": "シャード {{shardNumber}}"
+  },
+  "unusedIds": {
+    "heading": "未使用の ID",
+    "removeAll": "すべて削除",
+    "removeAllTitle": "未使用の ID をすべてリストから削除します",
+    "info": "未使用のデータベース ID は、新規または変更されたドキュメントの Change Vector の生成に使用されません",
+    "placeholder": "追加するデータベース ID を入力",
+    "addButton": "ID を追加",
+    "addButtonTitle": "ID をリストに追加します",
+    "empty": "未使用の ID は追加されていません",
+    "copyTitle": "クリップボードにコピー",
+    "removeTitle": "削除"
+  },
+  "potentialIds": {
+    "heading": "リストに追加できる ID",
+    "addAll": "すべて追加",
+    "addAllTitle": "未使用の可能性がある ID をすべてリストに追加します",
+    "alreadyAdded": "この ID はすでにリストに追加されています",
+    "copyTitle": "ID をコピー"
+  },
+  "about": {
+    "usedIdsItem": "クラスター内の各データベースインスタンスには、固有のデータベース ID があります (「<strong>使用中の ID</strong>」に一覧表示されます)。<br/> この ID は、データベース内で作成または変更された各ドキュメントの Change Vector を生成するために使われます。",
+    "scenariosItem": "スナップショットからのデータベースの復元や、外部レプリケーションタスクによるソースデータベースからのデータ受信などの場合、ソースのデータベース ID を含む受信ドキュメントの Change Vector が、ターゲットデータベースの Change Vector に追加されます。",
+    "unusedIdsItem": "現在のデータベースで不要になったこれらのデータベース ID が使われないように、「<strong>未使用の ID</strong>」のリストに追加してください。<br/> 新しい Change Vector の作成時に使用されなくなります。",
+    "noteItem": "注:<br/> データベースグループ内の他のノードが現在使用しているデータベース ID は、このリストに追加しないでください。"
+  }
+}

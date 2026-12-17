@@ -1,0 +1,22 @@
+{
+ "entry": {
+  "title_new": "新しい時系列エントリ",
+  "title_edit": "時系列エントリを編集",
+  "title_newIncremental": "新しい時系列エントリ - インクリメンタル",
+  "title_editIncremental": "時系列エントリを編集 - インクリメンタル",
+  "title_newRollup": "新しい時系列エントリ - ロールアップ",
+  "title_editRollup": "時系列エントリを編集 - ロールアップ",
+  "title_newIncrementalRollup": "新しい時系列エントリ - インクリメンタル - ロールアップ",
+  "title_editIncrementalRollup": "時系列エントリを編集 - インクリメンタル - ロールアップ",
+  "maxRollupValuesReached": "ロールアップの値の上限 ({{limit}}) に達しました。",
+  "maxValuesReached": "値の上限 ({{limit}}) に達しました。"
+ },
+ "validation": {
+  "nameContainsAt": "時系列の名前に「@」は使用できません。この文字は時系列のロールアップ用に予約されています。",
+  "incrementalPrefixRequired": "インクリメンタル時系列の名前は、プレフィックス「{{prefix}}」で始めてください",
+  "regularPrefixNotAllowed": "通常の時系列の名前は、プレフィックス「{{prefix}}」で始められません",
+  "invalidDate": "有効な日付を入力してください",
+  "valueRequired": "値が少なくとも 1 つ必要です",
+  "rollupValueRequired": "ロールアップの値が少なくとも 1 つ必要です"
+ }
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Studio 配置",
+  "loadError": "无法加载 Studio 配置",
+  "serverWideLink": "转到服务器级 Studio 配置视图",
+  "serverWideLinkTitle": "转到服务器级客户端配置视图",
+  "environment": {
+    "label": "数据库环境",
+    "tagInfo": "为 Studio 应用<strong>标签</strong>，标明数据库环境。",
+    "noEffectInfo": "这不会影响任何设置或功能。"
+  },
+  "autoIndexes": {
+    "disableSwitch": "禁止创建新的自动索引",
+    "dynamicQueryInfo": "开启后，执行<strong>动态查询</strong>时不会创建新的自动索引。",
+    "existingIndexInfo": "仅当已存在匹配的自动索引时，才会返回查询结果。"
+  },
+  "about": {
+    "scope": "这是<strong>数据库 Studio 配置</strong>视图。<br/>可用的配置选项仅适用于此数据库。",
+    "docsLink": "帮助文档 - Studio 配置"
+  }
+}

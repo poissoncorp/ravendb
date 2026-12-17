@@ -1,0 +1,7 @@
+{
+    "title": "Recordatorio de la última compilación",
+    "newBuildAvailable": "Hay una nueva compilación ({{build}}) disponible para",
+    "download": "descargar",
+    "error": "Se produjo un error.",
+    "mute": "Silenciar durante una semana"
+}

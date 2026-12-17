@@ -1,0 +1,26 @@
+{
+  "title": "服务器设置",
+  "noAccess": {
+    "badge": "访问权限不足",
+    "message": "无权查看此页面"
+  },
+  "loadError": "加载服务器设置时出错",
+  "columns": {
+    "configurationKey": "配置键",
+    "effectiveValue": "生效值",
+    "origin": "来源"
+  },
+  "origin": {
+    "serverDescription": "值已自定义，覆盖了默认设置",
+    "defaultDescription": "未设置自定义值"
+  },
+  "about": {
+    "intro": "<strong>服务器设置</strong>视图显示服务器的所有配置键。",
+    "configurationKeyItem": "<strong>配置键</strong>：<br/> 如果值已自定义，键显示为“橙色”。<br/> 如果使用默认值，键显示为“绿色”。",
+    "effectiveValueItem": "<strong>生效值</strong>：<br/> 配置键当前实际应用的值。",
+    "originItem": "<strong>来源</strong>：<br/> “Server”表示配置键已自定义。<br/> “Default”表示未设置自定义值。",
+    "readOnly": "此视图为只读。<br/> 服务器级的值可以通过环境变量、<i>settings.json</i> 文件或命令行参数自定义，详见<a>配置概述</a>。",
+    "databaseOverride": "某些配置键可以被数据库专用的值覆盖，<br/> 对该数据库而言，数据库专用值优先于服务器级的配置键。<br/> 要修改特定数据库的配置键，请前往<strong>数据库设置</strong>视图。",
+    "docsLink": "帮助文档 - 配置概述"
+  }
+}

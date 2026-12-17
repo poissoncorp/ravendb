@@ -1,0 +1,38 @@
+{
+  "notAvailable": "該当なし",
+  "bucket": {
+    "pendingRemovalTooltip": "このバケットはシャード #{{ownerShard}} に移動中です。リシャーディングが完了すると、このシャード上のコピーは削除されます。"
+  },
+  "ioStats": {
+    "indexesTrack": "インデックス",
+    "invalidFileFormat": "IO 統計ファイルの形式が正しくありません",
+    "parseFailed": "JSON データを解析できませんでした",
+    "clearConfirm": {
+      "title": "グラフのデータをクリア",
+      "message": "収集した IO 統計をすべて破棄しますか？"
+    },
+    "meterType": {
+      "journalWrite": "ジャーナル書き込み",
+      "dataFlush": "Voron データフラッシュ",
+      "dataSync": "Voron データ同期",
+      "compression": "圧縮率"
+    },
+    "tooltip": {
+      "gapStartTime": "空白の開始時刻:",
+      "gapDuration": "空白の長さ:",
+      "duration": "所要時間:",
+      "size": "サイズ:",
+      "sizeInBytes": "サイズ (バイト):",
+      "allocatedSize": "割り当てサイズ:",
+      "allocatedSizeInBytes": "割り当てサイズ (バイト):",
+      "speed": "速度:",
+      "originalSize": "元のサイズ:",
+      "originalSizeInBytes": "元のサイズ (バイト):",
+      "compressedSize": "圧縮後のサイズ:",
+      "compressedSizeInBytes": "圧縮後のサイズ (バイト):",
+      "compressionRatio": "圧縮率:",
+      "compressionSpeed": "圧縮速度:",
+      "unknownSpeed": "不明"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Contrato de Licença de Usuário Final do RavenDB",
+  "studioVersion": "Versão do Studio",
+  "serverVersion": "Versão do servidor",
+  "unknownRoute": "Rota desconhecida",
+  "routeDoesNotExist": "A rota {{route}} não existe. Redirecionando...",
+  "failedToLoadModule": "Não foi possível carregar o módulo da rota."
+}

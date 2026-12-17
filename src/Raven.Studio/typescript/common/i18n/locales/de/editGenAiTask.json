@@ -1,0 +1,366 @@
+{
+  "about": {
+    "intro": "Mit einem <strong>GenAI-Task</strong> können Sie Ihre Dokumente mithilfe von <strong>LLMs</strong> analysieren und anreichern.<br/>Der Task kann vorhandene Dokumente automatisch aktualisieren oder auf Grundlage KI-generierter Inhalte neue Dokumente erstellen.",
+    "configurationIncludes": "Die Task-Konfiguration umfasst:",
+    "aiServiceAndModel": "<strong>KI-Dienst und Modell:</strong><br/>Wählen Sie einen <a>Connection-String</a>, der den KI-Anbieter und das Modell festlegt, mit denen die Verbindung hergestellt wird.",
+    "defineModelInput": "MODELLEINGABE definieren:",
+    "contextObjects": "<strong>Kontextobjekte</strong><br/>Geben Sie ein Skript an, das aus jedem Dokument der Quell-Collection Kontextobjekte erzeugt. Sie sind die Eingabeobjekte für das Modell.",
+    "prompt": "<strong>Prompt</strong><br/>Definieren Sie die Anweisung, die an das Modell gesendet wird.<br/>Sie wird auf jedes Kontextobjekt angewendet.",
+    "jsonSchema": "<strong>JSON-Schema</strong><br/>Legen Sie das erwartete Format der Ausgabeobjekte fest, die das Modell erzeugen soll.<br/>Für jedes Eingabe-Kontextobjekt wird ein Ausgabeobjekt zurückgegeben.",
+    "handleModelOutput": "<strong>MODELLAUSGABE verarbeiten:</strong><br/>Geben Sie ein „Update-Skript“ an, das jedes vom Modell zurückgegebene Ausgabeobjekt verarbeitet.<br/>Sie können vorhandene Dokumente ändern oder auf Grundlage der generierten Ergebnisse neue Dokumente erstellen.",
+    "testing": "<strong>Testen:</strong><br/>Sie können die Task-Definition in jeder Phase mit einem beliebigen Quelldokument testen.<br/>Im Playground können Sie eigene Kontextobjekte und/oder eine eigene Modellausgabe angeben<br/>und eine Vorschau des gesamten Ablaufs ansehen, bevor Sie den Task speichern.",
+    "ongoingProcessing": "<strong>Laufende Verarbeitung:</strong><br/>Sobald der Task aktiv ist, löst jede Änderung an einem Dokument der ausgewählten Collection<br/>aus, dass der Task Inhalte vom Modell abruft und das Update-Skript anwendet.",
+    "overviewDocsLink": "Dokumentation - GenAI-Task im Überblick",
+    "createTaskDocsLink": "Dokumentation - GenAI-Task erstellen"
+  },
+  "featureAvailability": {
+    "genAi": "GenAI"
+  },
+  "steps": {
+    "progress_one": "{{count}} von {{total}} Schritten abgeschlossen",
+    "progress_other": "{{count}} von {{total}} Schritten abgeschlossen",
+    "basic": "Grundeinstellungen konfigurieren",
+    "context": "Kontextobjekte generieren",
+    "modelInput": "Prompt und JSON-Schema definieren",
+    "updateScript": "Update-Skript angeben",
+    "summary": "Task-Konfiguration prüfen"
+  },
+  "footer": {
+    "cancelTitle": "Konfiguration abbrechen und zur Task-Liste zurückkehren.",
+    "back": "Zurück",
+    "next": "Weiter"
+  },
+  "basic": {
+    "title": "Grundeinstellungen des GenAI-Tasks konfigurieren",
+    "intro": "Konfigurieren Sie einen GenAI-Task, der Ihre Dokumente mithilfe eines LLM analysiert und anreichert.<br/>Der in diesem Schritt definierte Connection-String dient der Verbindung zum ausgewählten Modell.",
+    "taskName": "Task-Name",
+    "taskNamePlaceholder": "Mein Task",
+    "identifier": "Bezeichner",
+    "identifierInfo": "Ein eindeutiger Bezeichner für den Task.<br/>Er wird in den Metadaten des Quelldokuments verwendet, um ein Array eindeutiger Hashes zu speichern, die jeweils eine Modellanfrage darstellen.<br/><br/>Wenn er nicht angegeben ist, wird er automatisch aus dem Task-Namen erzeugt.",
+    "regenerateIdentifierTitle": "Bezeichner aus dem Task-Namen generieren",
+    "regenerateIdentifier": "Neu generieren",
+    "taskState": "Task-Status",
+    "stateEnabled": "Aktiviert",
+    "stateDisabled": "Deaktiviert",
+    "encryptedDatabase": "Die Datenbank <strong>{{databaseName}}</strong> ist verschlüsselt",
+    "allowNonEncryptedChannel": "Task über einen unverschlüsselten Kommunikationskanal zulassen",
+    "maxConcurrency": "Maximale Parallelität",
+    "maxConcurrencyInfo": "Die maximale Anzahl gleichzeitiger Anfragen an das Modell (Standard: {{defaultMaxConcurrency}}).<br/>Jede Anfrage enthält ein Kontextobjekt, den Prompt und das JSON-Schema.",
+    "useStartingPoint": "Definierten Startpunkt verwenden",
+    "sendDocumentsFrom": "Dokumente senden ab",
+    "startingPointBeginningOfTime": "Anfang der Zeit",
+    "startingPointLatestDocument": "Neuestes Dokument",
+    "changeVectorPlaceholder": "Change Vector eingeben, ab dem Dokumente gesendet werden",
+    "nextBatchStartingPoint": "Startpunkt des nächsten Batches <small>(schreibgeschützt)</small>",
+    "testConnectionInfo": "Testet die Verbindung zum angegebenen Connection-String.",
+    "selectConnectionToTest": "Wählen Sie einen Connection-String zum Testen aus.",
+    "testConnection": "Verbindung testen"
+  },
+  "context": {
+    "title": "Kontextobjekte generieren",
+    "intro": "Die in diesem Schritt generierten Kontextobjekte dienen dem Modell als Eingabe.<br/>Jedes Kontextobjekt wird in einer eigenen Anfrage gesendet, zusammen mit dem Prompt und dem JSON-Schema, die im nächsten Schritt definiert werden.<br/>Testen Sie das Skript zur Kontextgenerierung im Playground an einem Beispieldokument.",
+    "sourceCollection": "Quell-Collection",
+    "sourceCollectionInfo": "Wählen Sie die Collection aus, deren Dokumente die Quelle des Tasks sind.",
+    "script": "Skript zur Kontextgenerierung",
+    "scriptInfo": "Verwenden Sie in diesem Skript <code>ai.genContext</code>, um aus dem Quelldokument ein <strong>Kontextobjekt</strong> zu generieren.<br/>Jedes Kontextobjekt wird als eigene Eingabe an das Modell übergeben.",
+    "testDisabledNoDocument": "Um das Skript zur Kontextgenerierung zu testen, wählen Sie im Playground ein Beispieldokument aus oder geben Sie eines an.",
+    "testInfo": "Testet das Skript zur Kontextgenerierung am Beispieldokument.<br/>Die entstehenden Kontextobjekte werden im Ergebnisbereich angezeigt.",
+    "test": "Kontext testen",
+    "testFailed": "Die Kontextobjekte konnten nicht erstellt werden"
+  },
+  "model": {
+    "title": "Prompt und JSON-Schema definieren",
+    "intro": "Der in diesem Schritt definierte Prompt und das Schema dienen dem Modell als Eingabe für jedes Kontextobjekt, das im vorherigen Schritt generiert wurde.<br/>Testen Sie die Ausgabe des Modells für diese Eingabe im Playground.",
+    "prompt": "Prompt",
+    "promptInfo": "Definieren Sie die Anweisung, die an das Modell gesendet wird.<br/>Sie wird auf jedes im vorherigen Schritt generierte Kontextobjekt angewendet.",
+    "aiAssistSuccess": "Die KI hat Ihren Prompt anhand Ihrer Eingabe und der Informationen aus den vorherigen Schritten verfeinert.",
+    "queryToolsTitle": "Abfrage-Tools definieren",
+    "queryToolsInfo": "Definieren Sie Abfragen, mit denen das LLM Daten aus der Datenbank abrufen kann.<br/><br/>Diese Abfragen werden im Hintergrund von einem Agenten ausgeführt. Das LLM greift nicht direkt auf die Datenbank zu.",
+    "queryTools": "Abfrage-Tools",
+    "addQueryTool": "Neues Abfrage-Tool hinzufügen",
+    "enableTracing": "Konversationsdokumente aktivieren",
+    "enableTracingInfo": "Aktivieren, um die interne Interaktion zwischen dem GenAI-Task, dem LLM und dem im Hintergrund laufenden Agenten (einschließlich Abfrageaufrufen und Antworten) als Konversationsdokument in der Collection <code>@conversations</code> zu speichern.<br/><br/>Die Dokument-ID erhält als Präfix die ID des GenAI-Tasks.",
+    "setTracingExpiration": "Ablauf der Konversationsdokumente festlegen",
+    "setTracingExpirationInfo": "Aktivieren, um festzulegen, wie lange Konversationsdokumente aufbewahrt werden.",
+    "testDisabledNoContexts": "Um die Modellausgabe zu testen, generieren Sie im vorherigen Schritt Kontextobjekte oder geben Sie hier im Bearbeitungsmodus eigene ein.",
+    "testInfo": "Testet die Modellausgabe mit der kombinierten Eingabe: Kontextobjekte, Prompt und Schema.<br/>Die entstehenden Ausgabeobjekte werden im Ergebnisbereich angezeigt.",
+    "test": "Modell testen"
+  },
+  "queryTool": {
+    "title": "Abfrage-Tool konfigurieren",
+    "toolName": "Tool-Name",
+    "toolNamePlaceholder": "z. B. GetOrdersByCountryAndCompany",
+    "description": "Beschreibung",
+    "descriptionPlaceholder": "Erklären Sie dem LLM in dieser Beschreibung, wann es diese Abfrage auslösen soll.\nBeispiel 1: Verwende diese Abfrage, um Order-Dokumente aus der Datenbank abzurufen, gefiltert nach Zielland und Unternehmen.\nBeispiel 2: Verwende diese Abfrage für eine semantische Suche nach Produkten, die denen in der Bestellung des Kunden ähneln.",
+    "query": "Abfrage",
+    "queryInfo": "Definieren Sie eine Abfrage, mit der das LLM Daten aus der Datenbank abrufen kann.<br/><br/>Sie können die Abfrage mit Parametern filtern, die als Eigenschaften in den Kontextobjekten des vorherigen Schritts vorhanden sind. Verwendet Ihre Abfrage einen Parameter, der im Kontextobjekt nicht definiert ist, müssen Sie ihn unten im „Beispielparameterobjekt“ manuell deklarieren.",
+    "testQueryTitle": "Diese Abfrage in der Abfrageansicht des Studio testen",
+    "testQuery": "Abfrage testen",
+    "queryPlaceholder": "// Geben Sie die Abfrage ein, die auf der Datenbank ausgeführt wird. \n// Sie können einen vorhandenen statischen Index abfragen oder eine dynamische Abfrage erstellen. Zum Beispiel:\n// Beispiel 1: from \"Orders\" where ShipTo.Country == $country\" and Company == $company\"\n// Beispiel 2: from \"Products\" where vector.search(embedding.text(Name), $searchTerm, $similarityLevel)\n\n// Wird ein Parameter (z. B. $country) verwendet, der als Eigenschaft im Kontextobjekt (aus dem vorherigen Schritt) definiert ist,\n// wird sein Wert aus dem generierten Kontext übernommen.\n// Andernfalls müssen Sie den Parameter unten im Abschnitt „Beispielparameterobjekt“ manuell definieren.",
+    "sampleObjectLabel": "Beispielparameterobjekt",
+    "sampleObjectInfo": "Geben Sie ein JSON-Objekt an, das die Parameter definiert, die das LLM liefern soll, wenn es den Agenten bittet, dieses Abfrage-Tool auszuführen.<br/><br/>Dieses Objekt wird nicht direkt an das Modell gesendet: RavenDB erzeugt daraus ein JSON-Schema, das an das Modell gesendet wird.",
+    "sampleObjectPlaceholder": "{\n    // \"ParamName\": \"Anweisung an das LLM\",\n    // ... \n    // \"ParamName\" ist der Name eines Parameters der Abfrage, für den das LLM einen Wert liefern muss.\n    // Der Wert (\"Anweisung an das LLM\") ist eine Anweisung in natürlicher Sprache, die dem LLM sagt, welchen Wert es in diesem Feld liefern soll.\n}\nÖffnen Sie das Symbol (?), um ein Beispiel anzuzeigen.",
+    "parametersSchemaLabel": "JSON-Schema der Parameter",
+    "advancedSettings": "Erweiterte Einstellungen",
+    "allowModelQueries": "Abfragen durch das Modell zulassen",
+    "allowModelQueriesInfo": "Bei „True“ darf das Modell diese Abfrage nach eigenem Ermessen bei Bedarf ausführen.<br/><br/>Bei „False“ kann das Modell diese Abfrage nicht aufrufen (außer sie wird als Teil des initialen Kontexts ausgeführt).<br/><br/>Bei „Default“ gilt der Serverstandard.",
+    "selectTrueOrFalse": "True oder False auswählen",
+    "defaultPlaceholder": "Standard",
+    "trueOption": "True",
+    "falseOption": "False",
+    "override": "Überschreiben",
+    "addToInitialContext": "Zum initialen Kontext hinzufügen",
+    "addToInitialContextInfo": "Bei „True“ wird die Abfrage beim Aufbau des initialen Kontexts ausgeführt und ihre Ergebnisse werden dem Modell übergeben.<br/><br/>Bei „False“ wird die Abfrage für den initialen Kontext nicht ausgeführt.<br/><br/>Bei „Default“ gilt der Serverstandard."
+  },
+  "update": {
+    "title": "Update-Skript angeben",
+    "intro": "Das in diesem Schritt angegebene „Update-Skript“ ändert Ihre Quelldokumente anhand des Inhalts der Ausgabeobjekte des Modells.<br/>Testen Sie die Wirkung des Skripts im Playground an einem Beispiel-Quelldokument.",
+    "updateScript": "Update-Skript",
+    "updateScriptInfo": "Geben Sie ein Skript an, das Ihre Quelldokumente anhand der Antwort des Modells aktualisiert.<br/>Im Skript können Sie <code>$input</code> (das Kontextobjekt) und <code>$output</code> (das Antwortobjekt des Modells) verwenden.",
+    "testDisabledNoDocument": "Um das Update-Skript zu testen, wählen Sie im Playground ein Beispieldokument aus oder geben Sie eines an.",
+    "testDisabledNoContexts": "Um das Update-Skript zu testen, generieren Sie im Schritt „Kontextobjekte generieren“ Kontextobjekte oder geben Sie im Bearbeitungsmodus eigene ein.",
+    "testDisabledNoModelOutputs": "Um das Update-Skript zu testen, generieren Sie im vorherigen Schritt Modell-Ausgabeobjekte oder geben Sie hier im Bearbeitungsmodus eigene ein.",
+    "testDisabledCountMismatch": "Um das Update-Skript zu testen, muss die Anzahl der Kontextobjekte und der Modell-Ausgabeobjekte übereinstimmen.",
+    "testInfo": "Testet das Update-Skript.<br/>Das aktualisierte Beispiel-Quelldokument wird im Ergebnisbereich angezeigt.",
+    "test": "Update-Skript testen"
+  },
+  "playground": {
+    "title": "Playground",
+    "titleInfo": "Wählen Sie im Playground Beispielinhalte aus oder geben Sie sie ein, um das Ergebnis dieses Konfigurationsschritts zu testen.",
+    "expand": "Erweitern",
+    "collapse": "Reduzieren",
+    "documentTab": "Dokument",
+    "documentTabInactiveInfo": "Das ausgewählte Dokument hat in diesem Schritt keinen Einfluss auf den Test.<br/><br/>Der Test verwendet die Kontextobjekte (im vorherigen Playground-Schritt generiert oder hier angepasst) sowie den Prompt und das JSON-Schema.",
+    "contextTab": "Kontexteingabe",
+    "modelOutputTab": "Modellausgabe",
+    "modelOutputTabInactiveInfo": "Diese Konfiguration liefert dem aktiven Schritt keinen zusätzlichen Kontext.",
+    "editMode": "Bearbeitungsmodus",
+    "editModeInfo": "Im „Bearbeitungsmodus“ können Sie den Inhalt im Playground beliebig ändern.<br/>Beachten Sie, dass Änderungen, die in diesem Modus vorgenommen werden, NICHT im ursprünglichen Element gespeichert werden.",
+    "editModeConfirm": {
+      "title": "Bearbeitungsmodus des Playground aktivieren?",
+      "message": "Im Bearbeitungsmodus des Playground können Sie den ausgewählten Inhalt beliebig ändern.<br/>Beachten Sie, dass Änderungen, die in diesem Modus vorgenommen werden, NICHT im ursprünglichen Element gespeichert werden.",
+      "confirm": "Ja, Bearbeitungsmodus aktivieren"
+    },
+    "documentInfo": "In diesem Playground-Bereich können Sie ein Dokument auswählen, um das Ergebnis des Skripts zur Kontextgenerierung zu testen und die entstehenden Kontextobjekte anzusehen.<br/>Wählen Sie ein vorhandenes Dokument aus oder geben Sie manuell ein neues ein (Bearbeitungsmodus).",
+    "selectDocument": "Dokument aus der Quell-Collection auswählen",
+    "selectDocumentPlaceholder": "Z. B. Posts/01",
+    "enterDocumentManually": "Oder ein Dokument manuell eingeben",
+    "selectedDocument": "Ausgewähltes Dokument: <strong>{{documentId}}</strong>",
+    "resetSelection": "Auswahl zurücksetzen",
+    "contextInfo": "Dieser Playground-Bereich zeigt die im vorherigen Schritt generierten Kontextobjekte.<br/>Alternativ können Sie im Bearbeitungsmodus eigene Kontextobjekte manuell eingeben.<br/>Anschließend können Sie die Antwort des Modells auf die kombinierte Eingabe testen: die Kontextobjekte sowie den Prompt und das Schema aus diesem Schritt.",
+    "forceReprocess": "Neuverarbeitung erzwingen",
+    "forceReprocessInfo": "Wenn aktiviert, sendet ein Klick auf „Modell testen“ eine Testanfrage an das Modell, auch wenn sich das Beispieldokument und die Kontextobjekte (aus dem Playground) sowie der Prompt und das JSON-Schema (aus der Task-Definition) nicht geändert haben.",
+    "addContextObject": "Neues Kontextobjekt hinzufügen",
+    "modelOutputInfo": "Dieser Playground-Bereich zeigt die im vorherigen Schritt generierten Modell-Ausgabeobjekte.<br/>Alternativ können Sie im Bearbeitungsmodus eigene Ausgabeobjekte manuell eingeben.<br/>Anschließend können Sie testen, wie sich das „Update-Skript“ auf das Dokument auswirkt, das im ersten Playground-Schritt ausgewählt wurde.",
+    "addOutputObject": "Neues Ausgabeobjekt hinzufügen"
+  },
+  "testResults": {
+    "contextTitle": "Testergebnisse des Kontexts",
+    "rerun": "Test wiederholen",
+    "close": "Schließen",
+    "noResults": "Keine Ergebnisse",
+    "modelTitle": "Testergebnisse des Modells",
+    "tokensUsed": "Verwendete Tokens: {{tokens}}",
+    "updateScriptTitle": "Testergebnisse des Update-Skripts",
+    "testResult": "Testergebnis",
+    "splitView": "Geteilte Ansicht",
+    "originalDocument": "Originaldokument",
+    "modifiedDocument": "Geändertes Dokument"
+  },
+  "objectList": {
+    "empty": "Leere Liste",
+    "contextObjectId": "ID des Kontextobjekts",
+    "modelOutputObjectId": "ID des Modell-Ausgabeobjekts",
+    "modelOutputCached": "Die Modellausgabe ist zwischengespeichert. Sie können <button>„Neuverarbeitung erzwingen“ aktivieren</button> und erneut testen, um die Ergebnisse zu sehen."
+  },
+  "reasoning": {
+    "title": "Reasoning",
+    "role_system": "Rolle: system",
+    "role_user": "Rolle: user",
+    "role_assistant": "Rolle: assistant",
+    "toolCall": "Tool-Aufruf: {{name}}",
+    "parametersFilledByLlm": "Vom LLM gefüllte Parameter",
+    "results_one": "Ergebnis: {{count}}",
+    "results_other": "Ergebnisse: {{count}}"
+  },
+  "attachments": {
+    "title": "Anhänge",
+    "seeAttachments_one": "Anhang anzeigen ({{formattedCount}})",
+    "seeAttachments_other": "Anhänge anzeigen ({{formattedCount}})",
+    "someNotFound": "Einige Anhänge wurden nicht gefunden.",
+    "columns": {
+      "name": "Name",
+      "source": "Quelle",
+      "type": "Typ",
+      "data": "Daten"
+    }
+  },
+  "summary": {
+    "title": "Task-Konfiguration prüfen",
+    "intro": "Dieser Schritt fasst Ihre Task-Konfiguration zusammen.<br/>Prüfen Sie alle Einstellungen, bevor Sie den Task speichern.",
+    "edit": "Bearbeiten",
+    "basicSettings": "Grundeinstellungen",
+    "taskName": "Task-Name",
+    "taskState": "Task-Status",
+    "responsibleNode": "Verantwortlicher Knoten",
+    "connectionString": "Connection-String",
+    "maxConcurrency": "Maximale Parallelität",
+    "contextInput": "Kontexteingabe",
+    "sourceCollection": "Quell-Collection",
+    "contextGenerationScript": "Skript zur Kontextgenerierung",
+    "promptAndSchema": "Prompt und Schema",
+    "prompt": "Prompt",
+    "sampleObject": "Beispielobjekt",
+    "jsonSchema": "JSON-Schema",
+    "queryTools": "Abfrage-Tools",
+    "conversationDocuments": "Konversationsdokumente",
+    "enabled": "Aktiviert",
+    "disabled": "Deaktiviert",
+    "conversationDocumentsExpiration": "Ablauf der Konversationsdokumente",
+    "documentUpdate": "Dokumentaktualisierung",
+    "updateScript": "Update-Skript",
+    "reprocessAll": "Alle Dokumente neu verarbeiten",
+    "reprocessAllInfo": "Wenn aktiviert, versucht der Task, alle Dokumente der Quell-Collection neu zu verarbeiten.<br/><br/>Hinweis: Dokumente werden nicht neu verarbeitet, wenn der Hash in ihren Metadaten genau dem Hash entspricht, der aus der aktuellen Task-Konfiguration erzeugt wird.",
+    "back": "Zurück",
+    "show": "Anzeigen",
+    "collapse": "Reduzieren"
+  },
+  "samples": {
+    "samplePromptTab": "Beispiel-Prompt",
+    "sampleObjectTab": "Beispielobjekt",
+    "sampleSchemaTab": "Beispielschema",
+    "contextScript": {
+      "generateTitle": "Kontextobjekte generieren",
+      "generateDescription": "Durchläuft das Quelldokument und gibt pro Element ein Kontextobjekt aus.",
+      "attachmentsTitle": "Mit Anhängen",
+      "attachmentsDescription": "Hängt Dokumentanhänge (Bilder, Textdateien) an die generierten Kontextobjekte an."
+    },
+    "prompt": {
+      "spamDetectionTitle": "Prompt zur Spam-Erkennung"
+    },
+    "sampleObject": {
+      "responseTitle": "Beispiel-Antwortobjekt",
+      "responseDescription": "Die Struktur des Objekts, das das Modell zurückgeben soll."
+    },
+    "updateScript": {
+      "updateSourceTitle": "Quelldokument aktualisieren",
+      "updateSourceDescription": "Reagiert auf die Modellausgabe: Spam-Kommentare werden entfernt und in einer separaten Collection archiviert."
+    },
+    "jsonSchema": {
+      "title": "Beispiel-JSON-Schema",
+      "description": "Das Schema, das an das Modell gesendet wird und das erwartete Antwortobjekt beschreibt."
+    },
+    "queryParameters": {
+      "queryTitle": "Abfrageparameter",
+      "queryDescription": "Weist das LLM an, welchen Wert es für jeden Abfrageparameter liefern soll.",
+      "vectorSearchTitle": "Parameter der Vektorsuche",
+      "vectorSearchDescription": "Parameter für eine semantische Suchabfrage.",
+      "noParametersTitle": "Keine Parameter",
+      "noParametersDescription": "Verwenden Sie ein leeres Objekt, wenn die Abfrage keine Parameter hat."
+    },
+    "queryParametersSchema": {
+      "title": "JSON-Schema der Parameter",
+      "description": "Das aus dem Beispielparameterobjekt generierte Schema."
+    }
+  },
+  "methods": {
+    "contextObjects": {
+      "category": "Kontextobjekte",
+      "genContext": "Gibt ein Kontextobjekt aus, das aus dem übergebenen Objekt <code>ctx</code> erstellt wird. Jedes Kontextobjekt wird als eigene Anfrage an das Modell gesendet. Rufen Sie die Methode daher einmal pro Element auf, über das das Modell nachdenken soll. <code>ctx</code> muss ein einfaches Objekt sein; übergeben Sie weder <code>null</code> noch ein Array. Gibt das Kontextelement zurück, sodass Anhänge angehängt werden können. <strong>Nur im Skript zur Kontextgenerierung.</strong>",
+      "withText": "Hängt <code>data</code> als <code>text/plain</code> an das Kontextobjekt an. Gibt das Kontextelement zurück, sodass Aufrufe verkettet werden können. <code>data</code> muss ein String oder <code>null</code> sein. <strong>Nur im Skript zur Kontextgenerierung.</strong>",
+      "withPng": "Hängt <code>data</code> als <code>image/png</code> an. Verwenden Sie eine von <code>loadAttachment()</code> zurückgegebene Anhangsreferenz, einen Base64-codierten String oder <code>null</code>. So senden Sie ein Bild an ein Modell, das Bilder verarbeiten kann. <strong>Nur im Skript zur Kontextgenerierung.</strong>",
+      "withJpeg": "Hängt <code>data</code> als <code>image/jpeg</code> an. Ein direkt übergebener String muss Base64-codiert sein. <strong>Nur im Skript zur Kontextgenerierung.</strong>",
+      "withWebp": "Hängt <code>data</code> als <code>image/webp</code> an. Ein direkt übergebener String muss Base64-codiert sein. <strong>Nur im Skript zur Kontextgenerierung.</strong>",
+      "withGif": "Hängt <code>data</code> als <code>image/gif</code> an. Ein direkt übergebener String muss Base64-codiert sein. <strong>Nur im Skript zur Kontextgenerierung.</strong>",
+      "withPdf": "Hängt <code>data</code> als <code>application/pdf</code> an. Ein direkt übergebener String muss Base64-codiert sein. Nützlich, um ein ganzes Dokument an das Modell zu senden, statt zuerst seinen Text zu extrahieren. <strong>Nur im Skript zur Kontextgenerierung.</strong>"
+    },
+    "scriptInput": {
+      "category": "Skripteingabe",
+      "sourceDocument": "Das Quelldokument. Im Skript zur Kontextgenerierung ist es das Dokument, aus dem die Kontextobjekte erstellt werden. Im Update-Skript ist es das Dokument, das geändert wird, und jede Änderung daran wird gespeichert.",
+      "input": "Das Kontextobjekt, das diese Modellantwort ausgelöst hat, genau so, wie es an <code>ai.genContext()</code> übergeben wurde. Damit ordnen Sie die Antwort dem Teil des Dokuments zu, aus dem sie stammt. <strong>Nur im Update-Skript.</strong>",
+      "output": "Die Modellantwort, bereits geparst in ein Objekt, das dem im vorherigen Schritt definierten JSON-Schema entspricht. <strong>Nur im Update-Skript.</strong>"
+    },
+    "attachments": {
+      "category": "Anhänge des Quelldokuments",
+      "loadAttachment": "Lädt einen Anhang des Quelldokuments, damit er an eine der Anhangsmethoden von <code>AIContextItem</code> übergeben werden kann. Ein fehlender Anhang ergibt in einem GenAI-Task einen leeren Anhang und löst keine Exception aus. Prüfen Sie daher mit <code>hasAttachment()</code>, wenn der Anhang optional ist. <strong>Nur im Skript zur Kontextgenerierung.</strong>",
+      "hasAttachment": "Gibt zurück, ob das Quelldokument einen Anhang mit diesem Namen hat. Groß- und Kleinschreibung wird beim Vergleich nicht beachtet. <strong>Nur im Skript zur Kontextgenerierung.</strong>",
+      "getAttachments": "Gibt die Anhangsmetadaten des Quelldokuments zurück (<code>Name</code>, <code>ContentType</code>, <code>Hash</code>, <code>Size</code>) oder ein leeres Array, wenn es keine gibt. Ohne Argumente. <strong>Nur im Skript zur Kontextgenerierung.</strong>",
+      "getRevisionsCount": "Gibt zurück, wie viele Revisionen das Quelldokument hat. Ohne Argumente. <strong>Nur im Skript zur Kontextgenerierung.</strong>"
+    },
+    "documents": {
+      "category": "Dokumentoperationen",
+      "id": "Gibt die ID eines Dokumentobjekts zurück. Verwenden Sie <code>id(this)</code> für das Quelldokument oder übergeben Sie eine beliebige im Skript verfügbare Dokumentvariable, etwa ein von <code>load()</code> zurückgegebenes Dokument.",
+      "getMetadata": "Gibt die Metadaten des Dokuments zurück, z. B. <code>@id</code>, <code>@collection</code>, <code>@last-modified</code>.",
+      "lastModified": "Gibt den Zeitpunkt der letzten Änderung des Dokuments als JavaScript-Millisekunden seit der Unix-Epoche (UTC) zurück.",
+      "load": "Lädt ein verknüpftes Dokument anhand seiner ID, damit Sie seine Felder einbeziehen können. Übergeben Sie ein Array von IDs, um mehrere gleichzeitig zu laden. Gibt <code>undefined</code> zurück, wenn das Dokument nicht existiert.",
+      "loadPath": "Lädt das Dokument (oder die Dokumente), auf das ein Pfad innerhalb eines anderen Dokuments verweist, z. B. <code>\"Comments[].AuthorId\"</code>.",
+      "cmpxchg": "Gibt den unter einem Compare-Exchange-Schlüssel gespeicherten Wert oder <code>null</code> zurück.",
+      "put": "Erstellt oder überschreibt ein Dokument und gibt seine ID zurück. Übergeben Sie eine ID, die auf <code>/</code> endet, um vom Server einen Bezeichner generieren zu lassen. <strong>Nur im Update-Skript.</strong> Das Skript zur Kontextgenerierung läuft schreibgeschützt, daher löst der Aufruf dort <em>\"Cannot make modifications in readonly context\"</em> aus.",
+      "del": "Löscht ein Dokument und gibt zurück, ob es existierte. <strong>Nur im Update-Skript.</strong> Das Skript zur Kontextgenerierung läuft schreibgeschützt, daher löst der Aufruf dort <em>\"Cannot make modifications in readonly context\"</em> aus.",
+      "archiveAt": "Plant die Archivierung des Dokuments zur angegebenen UTC-Zeit. <strong>Nur im Update-Skript.</strong>"
+    },
+    "counters": {
+      "category": "Zähleroperationen (in GenAI-Skripten schreibgeschützt)",
+      "getCounters": "Gibt die Namen der Zähler des Quelldokuments zurück, gelesen aus seinen Metadaten, oder ein leeres Array, wenn es keine gibt. Ohne Argumente. <strong>Nur im Skript zur Kontextgenerierung.</strong>",
+      "hasCounter": "Gibt zurück, ob das Quelldokument einen Zähler mit diesem Namen hat. <strong>Nur im Skript zur Kontextgenerierung.</strong>",
+      "counter": "Gibt den Wert eines Zählers zurück oder <code>null</code>, wenn er nicht existiert. In beiden Skripten verfügbar.",
+      "counterRaw": "Gibt die Werte des Zählers pro Knoten statt der aggregierten Summe zurück. In beiden Skripten verfügbar."
+    },
+    "timeSeries": {
+      "category": "Zeitreihen (in GenAI-Skripten schreibgeschützt)",
+      "getTimeSeries": "Gibt die Namen der Zeitreihen des Quelldokuments zurück, gelesen aus seinen Metadaten. Gibt <code>false</code> zurück, wenn das Dokument keine Zeitreihen hat. Ohne Argumente. <strong>Nur im Skript zur Kontextgenerierung.</strong>",
+      "hasTimeSeries": "Gibt zurück, ob das Quelldokument eine Zeitreihe mit diesem Namen hat. <strong>Nur im Skript zur Kontextgenerierung.</strong>",
+      "getEntries": "Gibt Zeitreihen-Einträge zurück, optional auf einen Bereich beschränkt. In beiden Skripten verfügbar.",
+      "getStats": "Gibt die Statistiken <code>Start</code>, <code>End</code> und <code>Count</code> der Zeitreihe zurück. In beiden Skripten verfügbar."
+    },
+    "strings": {
+      "category": "String-Bearbeitung",
+      "startsWith": "Gibt zurück, ob der String mit dem angegebenen Präfix beginnt, ohne Beachtung der Groß- und Kleinschreibung.",
+      "endsWith": "Gibt zurück, ob der String mit dem angegebenen Suffix endet, ohne Beachtung der Groß- und Kleinschreibung.",
+      "regex": "Gibt zurück, ob der String zum regulären Ausdruck passt. Die Auswertung erfolgt serverseitig mit einem konfigurierbaren Timeout.",
+      "format": "Ersetzt die Platzhalter <code>{0}</code>, <code>{1}</code>, ... im String durch die angegebenen Argumente."
+    },
+    "arraysAndObjects": {
+      "category": "Arrays und Objekte",
+      "map": "Projiziert jeden Wert eines Objekts oder Arrays in ein Array. <code>mapFunction</code> wird mit <code>(value, key)</code> aufgerufen; das optionale <code>context</code> wird zu ihrem <code>this</code>."
+    },
+    "math": {
+      "category": "Mathematische Operationen",
+      "min": "Gibt den kleineren der beiden Werte zurück, nach den Vergleichsregeln von RavenDB.",
+      "max": "Gibt den größeren der beiden Werte zurück, nach den Vergleichsregeln von RavenDB."
+    },
+    "spatial": {
+      "category": "Räumlich",
+      "distance": "Gibt die Großkreisentfernung zwischen zwei Punkten zurück. <code>units</code> kann <code>\"kilometers\"</code>, <code>\"miles\"</code> oder <code>\"cartesian\"</code> sein; Letzteres gibt stattdessen eine einfache kartesische Entfernung zurück."
+    },
+    "conversion": {
+      "category": "Konvertierung und Datumsangaben",
+      "scalarToRawString": "Liest ein Feld genau so, wie es gespeichert ist, ohne die automatische Typkonvertierung von RavenDB. Nützlich für Datumsangaben, die Sie unverändert an das Modell übergeben möchten.",
+      "convertJsTimeToTimeSpanString": "Konvertiert eine Dauer in Millisekunden in eine .NET-<code>TimeSpan</code>-String, z. B. <code>\"00:05:00\"</code>.",
+      "convertToTimeSpanString": "Erstellt eine .NET-<code>TimeSpan</code>-String aus Ticks oder aus den einzelnen Zeitkomponenten.",
+      "compareDates": "Vergleicht zwei Datumsangaben oder subtrahiert sie. <code>operationType</code> kann <code>\"Subtract\"</code>, <code>\"GreaterThan\"</code>, <code>\"GreaterThanOrEqual\"</code>, <code>\"LessThan\"</code>, <code>\"LessThanOrEqual\"</code>, <code>\"Equal\"</code> oder <code>\"NotEqual\"</code> sein.",
+      "toStringWithFormat": "Formatiert ein Datum, eine Zahl, einen booleschen Wert oder einen Datums-String mit einem optionalen .NET-Format-String und Kultur, z. B. <code>\"yyyy-MM-dd\"</code>. Das zweite Argument kann entweder ein Format oder eine Kultur sein."
+    },
+    "crypto": {
+      "category": "Kryptografische Methoden",
+      "randomUuid": "Gibt eine zufällige UUID der Version 4 nach RFC 4122 zurück.",
+      "getRandomValues": "Füllt das angegebene typisierte Array mit kryptografisch starken Zufallswerten und gibt es zurück.",
+      "getRandomValuesBase64": "Gibt die angeforderte Anzahl zufälliger Bytes Base64-codiert zurück.",
+      "digest": "Gibt den Base64-Hash von <code>data</code> zurück. <code>algorithm</code> kann <code>\"SHA-256\"</code>, <code>\"SHA-384\"</code> oder <code>\"SHA-512\"</code> sein. Das asynchrone <code>crypto.subtle.digest</code> ist nicht verfügbar.",
+      "sign": "Gibt eine Base64-HMAC-Signatur von <code>data</code> mit <code>key</code> zurück.",
+      "verify": "Überprüft eine Base64-HMAC-Signatur, die mit <code>crypto.sign</code> erzeugt wurde.",
+      "encryptAesGcm": "Verschlüsselt <code>data</code> mit AES-GCM und gibt den Base64-Chiffretext zurück. Das asynchrone <code>crypto.subtle.encrypt</code> ist nicht verfügbar.",
+      "decryptAesGcm": "Entschlüsselt AES-GCM-Chiffretext. <code>outputType</code> kann <code>\"string\"</code>, <code>\"raw\"</code> oder <code>\"buffer\"</code> sein."
+    },
+    "debugging": {
+      "category": "Debugging",
+      "output": "Schreibt eine Nachricht in die Testausgabe. Verwenden Sie sie zusammen mit <strong>Kontext testen</strong> oder dem Playground, um zu prüfen, was das Skript tut."
+    }
+  },
+  "validation": {
+    "sampleObjectOrSchemaRequired": "Entweder „Beispiel-Antwortobjekt“ oder „JSON-Schema“ muss angegeben werden",
+    "schemaRegenerationRequired": "Das Beispielobjekt wurde geändert. Generieren Sie das JSON-Schema neu, damit es zur neuen Struktur des Beispielobjekts passt",
+    "toolNameFormat": "Ein Tool-Name darf nur Buchstaben, Zahlen, Unterstriche und Bindestriche enthalten",
+    "toolNameUnique": "Der Tool-Name muss eindeutig sein"
+  }
+}

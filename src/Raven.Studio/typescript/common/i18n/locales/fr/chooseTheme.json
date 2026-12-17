@@ -1,0 +1,10 @@
+{
+    "close": "Fermer",
+    "title": "Définir le thème de l'interface  :",
+    "themes": {
+        "dark": "Sombre",
+        "classic": "Classique",
+        "blue": "Bleu",
+        "light": "Clair"
+    }
+}

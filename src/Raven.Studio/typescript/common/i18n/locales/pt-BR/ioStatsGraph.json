@@ -1,0 +1,28 @@
+{
+  "filterPlaceholder": "Filtrar índices",
+  "filterTitle": "Filtrar índices (Alt+/)",
+  "expandTitle": "Expandir os detalhes das estatísticas de I/O dos índices",
+  "expand": "Expandir",
+  "collapseTitle": "Recolher os detalhes das estatísticas de I/O dos índices",
+  "collapse": "Recolher",
+  "exportTitle": "Exportar o gráfico atual de estatísticas de I/O para um arquivo",
+  "export": "Exportar",
+  "import": "Importar",
+  "importTitle": "Importar um arquivo de gráfico de estatísticas de I/O",
+  "legend": {
+    "compression": "Compressão",
+    "journalWrite": "Gravação do journal",
+    "dataFlush": "Flush de dados",
+    "dataSync": "Sincronização de dados"
+  },
+  "bufferUsage": "Uso do buffer de dados: {{usage}}%",
+  "bufferFull": "O buffer de dados está cheio. Limpe os dados do gráfico para continuar",
+  "clearSelection": "Limpar a seleção",
+  "closeImportTitle": "Voltar ao gráfico de estatísticas de I/O selecionado no momento",
+  "closeImport": "Fechar a importação ({{fileName}})",
+  "monitoring": "Monitoramento (tail -f)",
+  "clearGraph": "Limpar o gráfico",
+  "noData": "Sem dados.",
+  "loading": "Carregando...",
+  "connecting": "Tentando conectar"
+}

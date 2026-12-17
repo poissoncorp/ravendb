@@ -1,0 +1,19 @@
+{
+  "storageContainer": "Contêiner de armazenamento",
+  "storageContainerInfo": {
+    "storageName": "Contêiner de armazenamento"
+  },
+  "remoteFolderName": "Nome da pasta remota",
+  "accountName": "Nome da conta",
+  "authentication": "Autenticação",
+  "accountKey": "Chave da conta",
+  "sasToken": "Token SAS",
+  "viewHiddenCharactersTitle": "Mostrar caracteres ocultos",
+  "hideCharactersTitle": "Ocultar caracteres",
+  "validation": {
+    "containerNameLength": "O nome do contêiner deve ter entre 3 e 63 caracteres",
+    "allowedCharacters": "Caracteres permitidos: letras minúsculas, números e hifens",
+    "containerNameStartEnd": "O nome do contêiner deve começar e terminar com uma letra ou um número",
+    "consecutiveDashes": "Não é permitido usar hifens consecutivos em nomes de contêiner"
+  }
+}

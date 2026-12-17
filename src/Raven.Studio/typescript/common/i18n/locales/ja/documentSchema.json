@@ -1,0 +1,144 @@
+{
+  "title": "ドキュメントスキーマ",
+  "selectActions": {
+    "selectAllTitle": "すべて選択または選択解除",
+    "selectAll": "すべて選択",
+    "selected_other": "<strong>{{count}}</strong> 件を選択中",
+    "runTest": "テストを実行",
+    "setStateTitle": "選択したドキュメントスキーマの状態（有効/無効）を設定します",
+    "setState": "状態を設定",
+    "playgroundTitle": "プレイグラウンドを開き、サンプルスキーマを既存のドキュメントに対してテストします",
+    "playground": "スキーマプレイグラウンド",
+    "globalToggle_enable": "スキーマ検証を有効にする",
+    "globalToggle_disable": "スキーマ検証を無効にする"
+  },
+  "globalConfirm": {
+    "title_enable": "スキーマ検証をグローバルに有効にしますか？",
+    "title_disable": "スキーマ検証をグローバルに無効にしますか？",
+    "message_enable": "データベース内のすべてのコレクションで<b>スキーマ検証がグローバルに有効</b>になり、ドキュメントは定義済みのスキーマに対して検証されます。スキーマ個別に検証が<b>無効</b>にされている場合は、<b>手動で有効</b>にする必要があります。グローバル設定がスキーマごとの設定を上書きすることはありません。",
+    "message_disable": "データベース内のすべてのコレクションでスキーマ検証が無効になり、ドキュメントはスキーマに対して検証されなくなります。"
+  },
+  "filter": {
+    "collectionLabel": "コレクションで絞り込み",
+    "collectionPlaceholder": "すべてのコレクション",
+    "stateLabel": "状態で絞り込み",
+    "all": "すべて"
+  },
+  "status": {
+    "enabled": "有効",
+    "disabled": "無効"
+  },
+  "actions": {
+    "enable": "有効にする",
+    "disable": "無効にする"
+  },
+  "list": {
+    "addNewTitle": "クリックしてコレクションの新しいスキーマを追加します",
+    "addNew": "新規追加",
+    "heading": "コレクション固有のドキュメントスキーマ",
+    "headingInfo": "コレクションごとの JSON Schema を定義して管理します",
+    "loadError": "ドキュメントスキーマを読み込めませんでした。しばらくしてからもう一度お試しください。",
+    "empty": "コレクション固有のドキュメントスキーマはありません。"
+  },
+  "item": {
+    "testUnsavedPopover": "既存のドキュメントに対してテストするには、スキーマを保存する必要があります。",
+    "testTitle": "クリックしてこのスキーマを既存のドキュメントに対してテストします",
+    "saveTitle": "このスキーマへの変更を保存します",
+    "editTitle": "このスキーマを編集します",
+    "discardTitle": "このスキーマへの変更を破棄します",
+    "discard": "破棄",
+    "deleteTitle": "このスキーマを削除します",
+    "readOnlyLabel": "ドキュメントスキーマ（読み取り専用）",
+    "collectionLabel": "コレクション",
+    "collectionPlaceholder": "コレクションを選択（または新規入力）",
+    "schemaLabel": "ドキュメントスキーマ",
+    "schemaInfo": "コレクション内のドキュメントの JSON スキーマを編集します",
+    "newTitle": "新しいコレクションスキーマ"
+  },
+  "validation": {
+    "collectionExists": "このコレクションのスキーマはすでに存在します",
+    "invalidJson": "JSON が正しくありません",
+    "notJsonSchema": "JSON が JSON Schema の仕様に一致していません",
+    "missingPropertiesOrType": "スキーマには 'properties' または 'type' を定義する必要があります",
+    "invalidJsonSchema": "JSON Schema が正しくありません: {{message}}"
+  },
+  "deleteModal": {
+    "titleBulk_other": "<b>{{count}}</b> 件のコレクションのスキーマを削除しますか？",
+    "title": "<b>{{name}}</b> のスキーマを削除しますか？",
+    "messageBulk": "選択したコレクションの JSON スキーマを完全に削除します。この操作は元に戻せません。",
+    "message": "{{name}} コレクションの JSON スキーマを完全に削除します。この操作は元に戻せません。",
+    "confirmQuestion": "続行しますか？",
+    "close": "閉じる",
+    "deleteSchema": "スキーマを削除",
+    "deleteSchemas": "スキーマを削除"
+  },
+  "operationConfirm": {
+    "enableTitle": "次のドキュメントスキーマを<strong>有効</strong>にします",
+    "enableSkipping": "有効になっているスキーマはスキップします",
+    "disableTitle": "次のドキュメントスキーマを<strong>無効</strong>にします",
+    "disableSkipping": "無効になっているスキーマはスキップします"
+  },
+  "about": {
+    "defineSchema": "この画面では、標準の <a>JSON Schema 形式</a>を使って<strong>コレクションごとの JSON Schema</strong> を定義します。",
+    "enforced": "定義したスキーマによるドキュメントの検証は、次の場合に<strong>適用</strong>されます。",
+    "enforcedSession": "<i>セッション</i>や<i>バルクインサート</i>によるドキュメントの挿入: 無効なドキュメントは拒否されます。",
+    "enforcedPatch": "<i>クエリによるパッチ</i>でのドキュメントの挿入: 無効なドキュメントに遭遇した時点で操作が停止します。",
+    "enforcedImport": "データベースのインポート: 無効なドキュメントはスキップされます。",
+    "enforcedEtl": "RavenDB の ETL タスク: タスクが生成したドキュメントが宛先データベースで無効な場合、バッチ全体が拒否され、問題が解消されるまでタスクは再試行を繰り返します。",
+    "bypassed": "次の場合、検証は<strong>バイパス</strong>（スキップ）されます。",
+    "bypassedInternalReplication": "内部レプリケーション",
+    "bypassedExternalReplication": "外部レプリケーション",
+    "bypassedRestore": "バックアップからのデータベースの復元",
+    "keywords": "RavenDB は標準的な JSON Schema のほとんどのキーワードを検証しますが、次のものは<strong>対象外</strong>です。",
+    "keywordsUnevaluated": "<code>unevaluatedProperties</code> キーワードは検証されません。",
+    "keywordsRecursive": "再帰的な参照はサポートされていません。",
+    "enableDisable": "スキーマを定義すると、この画面からコレクションごと、またはすべてのコレクションに対してグローバルに、スキーマ検証を有効または無効にできます。",
+    "revisionsNote": "注: コレクションに検証スキーマが定義され有効になっている場合、そのドキュメントを以前のリビジョンに戻すことはできません。",
+    "playground": "JSON Schema を保存せずにテストするには、<strong>スキーマプレイグラウンド</strong>を使用してください。"
+  },
+  "featureAvailability": {
+    "schemaValidation": "スキーマ検証"
+  },
+  "syntaxHelp": "<code>Employees</code> コレクションのドキュメントのサンプルスキーマ:",
+  "playground": {
+    "title": "ドキュメントスキーマプレイグラウンド",
+    "intro": "保存済みのスキーマ定義に影響を与えずに、スキーマを手軽に作成してドキュメントに対してテストできます。<br/> スキーマプレイグラウンドは、スキーマを安全に試せる一時的な作業領域です。",
+    "runTest": "テストを実行",
+    "addNew": "新規追加",
+    "heading": "コレクションごとのサンプルドキュメントスキーマ",
+    "headingInfo": "既存のドキュメントに対してテストするサンプルスキーマを定義します",
+    "sampleName": "サンプルドキュメントスキーマ {{number}}",
+    "collectionLabel": "コレクション",
+    "collectionPlaceholder": "コレクションを選択",
+    "schemaLabel": "ドキュメントスキーマ",
+    "schemaInfo": "選択したコレクションに対してテストする JSON スキーマを入力します。保存されることはなく、既存のスキーマ定義も変更されません。",
+    "about": {
+      "test": "このプレイグラウンドでは、サンプルの JSON スキーマに対してドキュメントがどのように検証されるかをテストできます。",
+      "safe": "ここは安全な一時的な作業領域です。既存のドキュメントや保存済みのスキーマ定義が変更されることはありません。",
+      "steps": "コレクションごとに 1 つ以上のサンプルスキーマを定義してテストを実行し、見つかった検証エラーを確認します。"
+    }
+  },
+  "validationTest": {
+    "title": "検証スキーマのテスト",
+    "running": "検証スキーマのテストを実行しています...",
+    "documentsTested_other": "{{validated}} / {{count}} 件のドキュメントをテスト済み",
+    "unexpectedError": "検証中に予期しないエラーが発生しました。",
+    "aboutToTest": "次のコレクションのドキュメントをサンプルスキーマに対してテストします。",
+    "invalidFound_other": "サンプルスキーマに基づき、<b>{{count}} 件の無効なドキュメント</b>が見つかりました。",
+    "allValid": "サンプルスキーマに対して<success><icon/><b>すべてのドキュメントが正常に検証されました</b></success>。エラーは見つかりませんでした。",
+    "collectionAllValid": "すべて有効",
+    "collectionInvalid_other": "無効: {{count}} 件",
+    "outOfDocuments_other": "（全 {{count}} 件のドキュメント中）",
+    "documentCount_other": "（{{count}}）件のドキュメント",
+    "testSettings": "テスト設定",
+    "testSettingsInfo": "スキャンするドキュメントの最大数と最大実行時間を指定します。未設定の場合は無制限です。",
+    "maxDocumentsLabel": "スキャンするドキュメントの最大数（コレクションごと）",
+    "maxDocumentsAddon": "件",
+    "maxErrorsLabel": "返すエラーメッセージの最大数（コレクションごと）",
+    "maxErrorsAddon": "件",
+    "unlimitedPlaceholder": "例: 1000（既定: 無制限）",
+    "abort": "操作を中止",
+    "runTest": "テストを実行",
+    "errorMessageColumn": "エラーメッセージ"
+  }
+}

@@ -1,0 +1,16 @@
+{
+    "timeElapsed": "Temps écoulé  :",
+    "scannedDocuments": "Documents analysés  :",
+    "errorsCount": "Nombre d'erreurs  :",
+    "operationFailed": "Échec de l'opération  !",
+    "copyErrorMessage": "Copier le message d'erreur",
+    "columns": {
+        "documentId": "ID du document",
+        "error": "Erreur"
+    },
+    "noErrors": {
+        "found": "Aucune erreur trouvée.",
+        "matches": "Vos données correspondent au schéma fourni.",
+        "rerun": "Si vous attendiez des erreurs, relancez la validation avec un autre schéma ou un autre jeu de données."
+    }
+}

@@ -1,0 +1,26 @@
+{
+  "loadError": "Die Felder konnten nicht abgerufen werden.",
+  "title": "Index-Terme für <a>{{indexName}}</a>",
+  "loaded_one": "{{count}} geladen",
+  "loaded_other": "{{count}} geladen",
+  "noFields": "Keine Felder gefunden",
+  "field": {
+    "dynamic": "Dynamisches Feld",
+    "vector": "Vektorfeld",
+    "noEntries": "Keine Einträge gefunden.",
+    "loadMore": "Mehr laden"
+  },
+  "term": {
+    "queryName": "Index-Terme für {{indexName}} ({{fieldName}}: {{term}})",
+    "queryTitle": "Index mit diesem Term abfragen",
+    "previewTitle": "Eintrag in der Vorschau anzeigen",
+    "copied": "Der Index-Term wurde in die Zwischenablage kopiert.",
+    "copyTitle": "In die Zwischenablage kopieren"
+  },
+  "preview": {
+    "title": "Wert des Index-Terms",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "close": "Schließen"
+  }
+}

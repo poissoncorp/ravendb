@@ -1,0 +1,15 @@
+{
+    "title": "文件重新整理",
+    "loadError": "無法載入文件重新整理設定",
+    "saveSuccess": "已儲存重新整理組態",
+    "enableSwitch": "啟用文件重新整理",
+    "about": {
+        "intro": "啟用<strong>文件重新整理</strong>後：",
+        "scanItem": "伺服器會依指定的<strong>頻率</strong>掃描資料庫，尋找應重新整理的文件。",
+        "metadataItem": "掃描時，任何 <code>@refresh</code> 中繼資料屬性所指時間已過的文件，都會因移除該屬性而被修改。",
+        "triggerItem": "此修改會觸發與該文件相關的所有處理，例如重新索引，或參與持續性工作（如複寫、ETL、訂閱等），視組態而定。",
+        "exampleLabel": "排定重新整理的文件範例：",
+        "docsLink": "說明文件 - 文件重新整理"
+    },
+    "minCheckFrequency": "最短檢查頻率（小時）"
+}

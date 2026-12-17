@@ -1,0 +1,26 @@
+{
+    "title": "Servereinstellungen",
+    "noAccess": {
+        "badge": "Unzureichende Berechtigung",
+        "message": "Sie sind nicht berechtigt, diese Seite anzuzeigen"
+    },
+    "loadError": "Beim Laden der Servereinstellungen ist ein Fehler aufgetreten",
+    "columns": {
+        "configurationKey": "Konfigurationsschlüssel",
+        "effectiveValue": "Effektiver Wert",
+        "origin": "Herkunft"
+    },
+    "origin": {
+        "serverDescription": "Der Wert wurde angepasst und überschreibt die Standardeinstellungen",
+        "defaultDescription": "Es wurde kein angepasster Wert festgelegt"
+    },
+    "about": {
+        "intro": "Die Ansicht <strong>Servereinstellungen</strong> zeigt alle Konfigurationsschlüssel des Servers.",
+        "configurationKeyItem": "<strong>Konfigurationsschlüssel</strong>:<br/> Der Schlüssel erscheint „orange“, wenn ein Wert angepasst wurde.<br/> Der Schlüssel erscheint „grün“, wenn der Standardwert verwendet wird.",
+        "effectiveValueItem": "<strong>Effektiver Wert</strong>:<br/> Der aktuell für den Konfigurationsschlüssel angewendete Wert.",
+        "originItem": "<strong>Herkunft</strong>:<br/> „Server“ bedeutet, dass der Konfigurationsschlüssel angepasst wurde.<br/> „Standard“ bedeutet, dass kein angepasster Wert festgelegt wurde.",
+        "readOnly": "Diese Ansicht ist schreibgeschützt.<br/> Werte mit serverweitem Geltungsbereich lassen sich über Umgebungsvariablen, die Datei <i>settings.json</i> oder Befehlszeilenargumente anpassen, wie in der <a>Konfigurationsübersicht</a> beschrieben.",
+        "databaseOverride": "Einige Konfigurationsschlüssel können durch einen datenbankspezifischen Wert überschrieben werden,<br/> der für die jeweilige Datenbank Vorrang vor dem serverweiten Konfigurationsschlüssel hat.<br/> Um Konfigurationsschlüssel einer bestimmten Datenbank zu ändern, öffnen Sie die Ansicht <strong>Datenbankeinstellungen</strong>.",
+        "docsLink": "Dokumentation - Konfigurationsübersicht"
+    }
+}

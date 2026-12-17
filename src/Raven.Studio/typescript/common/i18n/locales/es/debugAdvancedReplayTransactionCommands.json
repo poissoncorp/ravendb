@@ -1,0 +1,10 @@
+{
+  "title": "Reproducir comandos de transacción",
+  "databaseName": "Nombre de la base de datos",
+  "selectDatabase": "Selecciona una base de datos",
+  "inputFile": "Archivo de entrada",
+  "selectFile": "Seleccionar archivo...",
+  "browse": "Examinar",
+  "startReplay": "Iniciar reproducción",
+  "nextTaskIdFailed": "No se pudo obtener el ID de la siguiente tarea."
+}

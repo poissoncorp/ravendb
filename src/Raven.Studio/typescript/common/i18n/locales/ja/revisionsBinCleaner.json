@@ -1,0 +1,16 @@
+{
+  "title": "リビジョンのごみ箱クリーナー",
+  "loadError": "リビジョンのごみ箱クリーナーを読み込めませんでした",
+  "enableSwitch": "リビジョンのごみ箱クリーナーを有効にする",
+  "minimumAgeSwitch": "保持するエントリの最小経過時間を設定する",
+  "minimumAgeOffWarning": "「保持するエントリの最小経過時間を設定する」をオフにすると、リビジョンのごみ箱内のすべての項目が削除されます。",
+  "customFrequencySwitch": "クリーナーの実行頻度を設定する",
+  "defaultPlaceholder": "既定値 ({{value}})",
+  "secondsAddon": "秒",
+  "about": {
+    "automaticDeletion": "<strong>自動削除</strong>:<br/>この画面では、<a>リビジョンのごみ箱</a>に保存されている<strong><code>\"Delete Revisions\"</code></strong>の自動削除を構成できます。次の項目を設定できます。",
+    "minimumAge": "<strong>最小経過時間</strong><br/>リビジョンのごみ箱に入ってからこの期間を超えたリビジョンは、クリーナーの実行時に削除されます。",
+    "cleanerFrequency": "<strong>クリーナーの実行頻度</strong><br/>リビジョンを削除するクリーナーを実行する頻度を定義します。",
+    "manualDeletion": "<strong>手動削除</strong>:<br/>個々の「Delete Revisions」は、<a>リビジョンのごみ箱画面</a>から手動で削除できます。"
+  }
+}

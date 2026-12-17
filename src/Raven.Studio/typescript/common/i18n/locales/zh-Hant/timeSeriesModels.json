@@ -1,0 +1,22 @@
+{
+  "entry": {
+    "title_new": "新增時間序列項目",
+    "title_edit": "編輯時間序列項目",
+    "title_newIncremental": "新增時間序列項目 - 增量",
+    "title_editIncremental": "編輯時間序列項目 - 增量",
+    "title_newRollup": "新增時間序列項目 - 降採樣",
+    "title_editRollup": "編輯時間序列項目 - 降採樣",
+    "title_newIncrementalRollup": "新增時間序列項目 - 增量 - 降採樣",
+    "title_editIncrementalRollup": "編輯時間序列項目 - 增量 - 降採樣",
+    "maxRollupValuesReached": "已達到降採樣值的數量上限（{{limit}}）。",
+    "maxValuesReached": "已達到值的數量上限（{{limit}}）。"
+  },
+  "validation": {
+    "nameContainsAt": "時間序列名稱不能包含「@」，該字元保留給時間序列降採樣使用。",
+    "incrementalPrefixRequired": "增量時間序列的名稱必須以「{{prefix}}」為前綴",
+    "regularPrefixNotAllowed": "一般時間序列的名稱不能以「{{prefix}}」為前綴",
+    "invalidDate": "請輸入有效的日期",
+    "valueRequired": "至少需要一個值",
+    "rollupValueRequired": "至少需要一個降採樣值"
+  }
+}

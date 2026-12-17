@@ -1,0 +1,6 @@
+{
+    "close": "关闭",
+    "copyTitle": "将 C# 类定义复制到剪贴板",
+    "copyToClipboard": "复制到剪贴板",
+    "copied": "{{title}} 已复制到剪贴板"
+}

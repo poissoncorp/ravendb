@@ -1,0 +1,29 @@
+{
+    "button": "AI アシスタント",
+    "disabledInSettings": "AI アシスタントは無効になっています (Ai.Assistant.Disable)。<br/>settings.json ファイルで変更できます。",
+    "window": {
+        "title": "AI アシスタント",
+        "refining": "テキストを改善しています。しばらくお待ちください。",
+        "failed": "支援を実行できませんでした。もう一度お試しください。",
+        "discard": "破棄",
+        "accept": "適用"
+    },
+    "consent": {
+        "checking": "同意状況を確認しています。しばらくお待ちください。",
+        "checkFailed": "同意状況を確認できませんでした。<button>もう一度お試しください</button>",
+        "required": "<em>AI アシスタント</em>などの組み込み AI 機能を使用するには、同意が必要です。同意するまでこの機能は利用できません。",
+        "review": "同意内容を確認"
+    },
+    "eula": {
+        "title": "AI アシスタントを使い始める",
+        "description": "組み込みの AI アシスタントは、作業を大幅に効率化します。この機能を有効にするには、利用規約を確認して同意してください。",
+        "accept": "<a>RavenDB AI アシスタント利用規約</a>に同意します",
+        "agree": "同意して有効にする"
+    },
+    "errors": {
+        "failedToCheckConsent": "同意状況を確認できませんでした。もう一度お試しください。",
+        "invalidCredentials": "ライセンスが無効です。別のライセンスを使用してください。",
+        "invalidData": "データが無効です。データを確認して、もう一度お試しください。",
+        "outOfTokens": "今月の AI アシスタントのトークンをすべて使用しました。トークンの上限は来月の初めにリセットされます。"
+    }
+}

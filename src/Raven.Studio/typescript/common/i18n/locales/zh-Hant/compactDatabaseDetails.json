@@ -1,0 +1,23 @@
+{
+    "timeElapsed": "已用時間：",
+    "operationFailed": "作業失敗！",
+    "legend": {
+        "status": "狀態",
+        "processed": "已處理",
+        "total": "總計"
+    },
+    "documents": "文件",
+    "stage": {
+        "processed": "已處理",
+        "skipped": "已略過",
+        "processing": "處理中",
+        "pending": "等待中"
+    },
+    "trees": "樹",
+    "currentTree": "目前樹：{{treeName}}",
+    "entries": "項目",
+    "hideDetails": "隱藏詳細資料",
+    "showDetails": "顯示詳細資料",
+    "copyErrorMessage": "複製錯誤訊息",
+    "monitoring": "監視（tail -f）"
+}

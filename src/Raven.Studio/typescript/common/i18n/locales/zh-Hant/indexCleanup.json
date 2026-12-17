@@ -1,0 +1,70 @@
+{
+  "title": "索引清理",
+  "loadError": "無法載入索引清理資料",
+  "about": {
+    "performance": "維護多個索引會降低效能。每次插入、更新或刪除資料時，相應的索引也需要更新，這可能會增加寫入延遲。",
+    "recommendations": "為解決這些效能問題，RavenDB 建議採取一系列措施來最佳化索引數量。請注意，合併或移除索引後，需要更新應用程式中的索引參考。",
+    "docsLink": "說明文件 - 索引清理"
+  },
+  "featureAvailability": {
+    "indexCleanup": "索引清理"
+  },
+  "nav": {
+    "mergeIndexesAlt": "合併索引",
+    "mergeIndexes": "合併<br/>索引",
+    "removeSubindexesAlt": "移除子索引",
+    "removeSubindexes": "移除<br/>子索引",
+    "removeUnusedAlt": "移除未使用的索引",
+    "removeUnused": "移除<br/>未使用的索引",
+    "unmergeableAlt": "無法合併的索引",
+    "unmergeable": "無法合併的<br/>索引",
+    "mergeSuggestionsErrorsAlt": "合併建議錯誤",
+    "mergeSuggestionsErrors": "合併建議<br/>錯誤"
+  },
+  "columns": {
+    "indexName": "索引名稱",
+    "lastQueryTime": "上次查詢時間",
+    "lastIndexingTime": "上次索引時間"
+  },
+  "mergeIndexes": {
+    "title": "合併索引",
+    "description": "將用途相近的多個索引合併為一個索引，可以減少掃描資料的次數。<br/>建立<strong>新的</strong>合併索引定義後，即可移除原有的索引。",
+    "empty": "沒有可合併的索引",
+    "reviewButton": "檢視建議的合併"
+  },
+  "removeSubindexes": {
+    "title": "移除子索引",
+    "description": "如果一個索引被另一個索引完全涵蓋（即它的所有欄位都包含在更大的索引中），維護它沒有任何價值，只會增加不必要的負荷。移除這個子集索引不會損失任何查詢最佳化效果。",
+    "empty": "沒有子集索引",
+    "deleteButton": "刪除所選子索引",
+    "subindex": "子索引",
+    "containingIndex": "包含它的索引",
+    "lastQueryTime": "上次查詢時間（子索引）",
+    "lastIndexingTime": "上次索引時間（子索引）"
+  },
+  "removeUnused": {
+    "title": "移除未使用的索引",
+    "description": "未使用的索引仍會佔用資源。下面列出了超過一週未被查詢的索引。請檢視清單，並考慮刪除不必要的索引。",
+    "empty": "沒有未使用的索引",
+    "deleteButton": "刪除所選索引",
+    "unusedIndex": "未使用的索引"
+  },
+  "unmergeable": {
+    "title": "無法合併的索引",
+    "description": "以下索引無法合併。請檢視每個索引對應的具體原因。",
+    "empty": "沒有無法合併的索引",
+    "reason": "無法合併的原因"
+  },
+  "mergeSuggestionsErrors": {
+    "title": "合併建議錯誤",
+    "description": "嘗試建立索引合併建議時遇到了以下錯誤。",
+    "error": "錯誤",
+    "hideDetails": "隱藏詳細資料",
+    "showDetails": "顯示詳細資料",
+    "copied": "錯誤訊息已複製到剪貼簿"
+  },
+  "deleteConfirm": {
+    "title_other": "確定要刪除索引嗎？",
+    "success_other": "已刪除 {{count}} 個索引"
+  }
+}

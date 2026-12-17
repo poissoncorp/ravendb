@@ -1,0 +1,21 @@
+{
+    "bucket": "バケット",
+    "bucketInfo": {
+        "storageName": "バケット"
+    },
+    "remoteFolderName": "リモートフォルダー名",
+    "credentialsJson": "Google の認証情報 JSON",
+    "credentialsPlaceholder": "例:\n{{example}}",
+    "viewCredentialsTitle": "認証情報を表示",
+    "showCredentials": "認証情報を表示",
+    "hideCredentials": "認証情報を非表示",
+    "validation": {
+        "bucketNameLength": "バケット名は 3 文字以上 63 文字以内で入力してください。ドット（.）を含む名前は最大 222 文字まで使用できますが、ドットで区切られた各部分は 63 文字以内にする必要があります",
+        "allowedCharacters": "バケット名に使用できるのは、小文字、数字、ダッシュ（-）、アンダースコア（_）、ドット（.）のみです",
+        "bucketNameStartEnd": "バケット名は数字または文字で始まり、数字または文字で終わる必要があります",
+        "adjacentSpecialCharacters": "ダッシュ、ドット、アンダースコアを隣り合わせにすることはできません",
+        "missingType": "Google の認証情報 JSON に「type」フィールドがありません",
+        "missingPrivateKey": "Google の認証情報 JSON に「private_key」フィールドがありません",
+        "missingClientEmail": "Google の認証情報 JSON に「client_email」フィールドがありません"
+    }
+}

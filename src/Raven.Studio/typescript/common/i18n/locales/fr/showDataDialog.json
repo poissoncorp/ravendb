@@ -1,0 +1,6 @@
+{
+    "close": "Fermer",
+    "copyTitle": "Copier la définition de la classe C# dans le presse-papiers",
+    "copyToClipboard": "Copier dans le presse-papiers",
+    "copied": "Copié dans le presse-papiers : {{title}}"
+}

@@ -1,0 +1,318 @@
+{
+    "notAvailable": "該当なし",
+    "yes": "はい",
+    "no": "いいえ",
+    "collapse": "折りたたむ",
+    "expand": "展開",
+    "error": "エラー",
+    "reset": "リセット",
+    "loading": "読み込み中...",
+    "copyToClipboard": "クリップボードにコピー",
+    "serverWideTasks": "サーバー全体のタスク",
+    "taskType": {
+        "internalReplication": "内部レプリケーション",
+        "externalReplication": "外部レプリケーション",
+        "replicationHub": "Replication Hub",
+        "replicationSink": "Replication Sink",
+        "periodicBackup": "定期バックアップ",
+        "subscription": "サブスクリプション",
+        "cdcSink": "CDC Sink",
+        "amazonSqsEtl": "Amazon SQS ETL",
+        "azureQueueStorageEtl": "Azure Queue Storage ETL",
+        "azureServiceBusSink": "Azure Service Bus Sink",
+        "embeddingsGeneration": "埋め込み生成",
+        "genAi": "GenAI",
+        "kafkaSink": "Kafka Sink",
+        "rabbitMqSink": "RabbitMQ Sink"
+    },
+    "header": {
+        "addTask_ai": "AI タスクを追加",
+        "addTask_database": "データベースタスクを追加",
+        "serverWideTasksTitle": "サーバー全体のタスクの画面を開きます"
+    },
+    "about": {
+        "intro": "<strong>継続タスクは、データベースに割り当てられた作業タスクです</strong>。<br/>たとえば、データベースの定期バックアップの実行、別の RavenDB インスタンスへのレプリケーション、Kafka、RabbitMQ、Azure Queue Storage などの外部フレームワークへのデータ転送があります。",
+        "thisView": "<strong>この画面には、データベースに定義されているすべての継続タスクが表示されます。</strong><br/>「データベースタスクを追加」ボタンをクリックすると、利用できるタスクの一覧から選択できます。",
+        "background": "<strong>バックグラウンドで実行</strong>され、<br/>各継続タスクはデータベースグループのノードから指定された 1 つのノードが処理します:",
+        "responsibleNode": "タスクごとに、担当するノードと、そのノードが停止しているときにクラスターが別のノードを割り当ててよいかどうかを指定できます。",
+        "clusterDecides": "指定しない場合は、クラスターがタスクを処理するノードを決定します。",
+        "docsLink": "ヘルプ - 継続タスク"
+    },
+    "filter": {
+        "nameLabel": "名前で絞り込み",
+        "namePlaceholder": "例: 埋め込み生成",
+        "nameTitle": "継続タスクを絞り込みます",
+        "typeLabel": "種類で絞り込み",
+        "all": "すべて"
+    },
+    "filterType": {
+        "ai": "AI",
+        "replication": "レプリケーション",
+        "etl": "ETL",
+        "sink": "Sink",
+        "backup": "バックアップ",
+        "subscription": "サブスクリプション"
+    },
+    "selectActions": {
+        "selectAllTitle": "すべて選択または選択解除",
+        "selectAll": "すべて選択",
+        "selected_one": "<strong>{{count}}</strong> 件選択中",
+        "selected_other": "<strong>{{count}}</strong> 件選択中",
+        "setStateTitle": "選択した継続タスクの状態（有効 / 無効）を設定します",
+        "setState": "状態を設定",
+        "enable": "有効にする",
+        "disable": "無効にする"
+    },
+    "subscriptionsLimit": {
+        "cluster_limitReached": "クラスターのサブスクリプション数が、ライセンスで許可されている<strong>クラスターあたりの上限</strong>に達しました <strong>({{used}}/{{limit}})</strong><br/>追加するには<strong><a>ライセンスをアップグレード</a></strong>してください",
+        "cluster_closeToLimit": "クラスターのサブスクリプション数が、ライセンスで許可されている<strong>クラスターあたりの上限</strong>に近づいています <strong>({{used}}/{{limit}})</strong><br/>追加するには<strong><a>ライセンスをアップグレード</a></strong>してください",
+        "database_limitReached": "データベースのサブスクリプション数が、ライセンスで許可されている<strong>データベースあたりの上限</strong>に達しました <strong>({{used}}/{{limit}})</strong><br/>追加するには<strong><a>ライセンスをアップグレード</a></strong>してください",
+        "database_closeToLimit": "データベースのサブスクリプション数が、ライセンスで許可されている<strong>データベースあたりの上限</strong>に近づいています <strong>({{used}}/{{limit}})</strong><br/>追加するには<strong><a>ライセンスをアップグレード</a></strong>してください"
+    },
+    "empty": "このデータベースグループにはタスクが作成されていません。",
+    "connectionDetailsLoadError": "クライアントの接続の詳細を取得できませんでした",
+    "sections": {
+        "ai": "AI",
+        "replication": "レプリケーション",
+        "backups": "バックアップ",
+        "subscriptions": "サブスクリプション",
+        "etl": "ETL (RavenDB ⇛ TARGET)",
+        "sink": "SINK (SOURCE ⇛ RavenDB)"
+    },
+    "addTask": {
+        "title_ai": "AI タスクを追加",
+        "title_database": "データベースタスクを追加",
+        "clusterWideHint": "クラスター全体のタスクが必要な場合は、こちらをご覧ください:",
+        "searchLabel": "名前で検索",
+        "searchPlaceholder": "例: 外部レプリケーション",
+        "searchTitle": "タスクを絞り込みます",
+        "categoryFilterLabel": "カテゴリで絞り込み",
+        "about": {
+            "intro": "データベースに定義して追加する継続タスクを選択します。<br/>タスクの種類は、カテゴリで絞り込んだり、名前で検索したりできます。",
+            "categoriesIntro": "利用できるカテゴリ:",
+            "categories": {
+                "ai": "AI",
+                "replication": "レプリケーション",
+                "backups": "バックアップ",
+                "subscriptions": "サブスクリプション",
+                "etl": "ETL（RavenDB から外部のターゲットへ）",
+                "sink": "Sink（外部のソースから RavenDB へ）"
+            }
+        }
+    },
+    "taskDetails": {
+        "toggleTitle": "クリックすると詳細を表示します",
+        "type": "種類",
+        "identifier": "識別子",
+        "identifierCopied": "識別子をクリップボードにコピーしました",
+        "nextBatchStartingPoint": "次のバッチの開始位置",
+        "changeVectorCopied": "Change Vector をクリップボードにコピーしました",
+        "replicationDelayTime": "レプリケーションの遅延時間",
+        "nodeUrl": "ノードの URL",
+        "bootstrapServers": "ブートストラップサーバー",
+        "destination": "接続先",
+        "destinationTitle": "接続先 <database>@<server>",
+        "destinationDescription": "接続先の説明",
+        "destinationDatabase": "接続先のデータベース",
+        "actualDestinationUrl": "実際の接続先 URL",
+        "topologyDiscoveryUrls": "トポロジ検出の URL",
+        "healthStatus": "ヘルス状態",
+        "healthPopover": {
+            "healthy": "このタスクは正常です。エラーがないか、エラー率が低い状態です。",
+            "impaired": "エラー率が高まっているため、このタスクは確認が必要です。",
+            "failed": "エラー率が高いため、このタスクは確認が必要です。"
+        },
+        "errors": "エラー",
+        "errorsPerNode": "ノードごとのエラー"
+    },
+    "replicationSink": {
+        "hubName": "Hub 名",
+        "mode": "モード",
+        "hubDatabase": "Hub のデータベース",
+        "actualHubUrl": "実際の Hub の URL",
+        "topologyDiscoveryUrl": "トポロジ検出の URL",
+        "hubCursor": "Hub のカーソル",
+        "sinkCursor": "Sink のカーソル"
+    },
+    "replicationHub": {
+        "delayTime": "レプリケーションの遅延時間",
+        "mode": "レプリケーションのモード",
+        "hasFiltering": "フィルターあり",
+        "hasFilteringYes": "はい",
+        "hasFilteringNo": "いいえ",
+        "noMatchingSinks": "選択したフィルターに一致する Sink はありません",
+        "noSinks": "接続されている Sink はありません"
+    },
+    "sinksHeader": {
+        "title": "Replication Sink",
+        "filterTitle": "Sink を絞り込みます",
+        "toggleAllTitle_collapse": "すべての Sink を折りたたみます",
+        "toggleAllTitle_expand": "すべての Sink を展開します",
+        "resultsCount_one": "Sink {{total}} 件中 <strong>{{visible}}</strong> 件",
+        "resultsCount_other": "Sink {{total}} 件中 <strong>{{visible}}</strong> 件",
+        "resultsStatus_one": "Sink {{total}} 件中 {{visible}} 件を表示中",
+        "resultsStatus_other": "Sink {{total}} 件中 {{visible}} 件を表示中",
+        "sortedByTitle": "{{field}}の{{direction}}で並べ替え",
+        "sortByLabel": "並べ替え:",
+        "sortMenuTitle": "並べ替え",
+        "sortFieldAriaLabel": "並べ替えの項目",
+        "sortDirectionAriaLabel": "並べ替えの順序",
+        "ascending": "昇順",
+        "descending": "降順",
+        "problemsFirst": "問題があるものを先に",
+        "healthyFirst": "正常なものを先に"
+    },
+    "sinkFilters": {
+        "databaseName": "Sink のデータベース名",
+        "databaseNamePlaceholder": "例: Orders",
+        "url": "実際の Sink の URL",
+        "urlPlaceholder": "例: sink.example.com",
+        "state": "レプリケーションの状態",
+        "status": "レプリケーションの状況",
+        "hasErrors": "エラーあり",
+        "node": "Sink を処理しているノード",
+        "nodeOption": "ノード {{nodeTag}}"
+    },
+    "sinkReplicationState": {
+        "upToDate": "最新",
+        "running": "実行中",
+        "disabled": "無効",
+        "unknown": "不明"
+    },
+    "sinkConnectionStatus": {
+        "none": "なし",
+        "active": "アクティブ",
+        "notActive": "非アクティブ",
+        "reconnect": "再接続",
+        "notOnThisNode": "このノードにはありません"
+    },
+    "connectedSink": {
+        "nameTitle": "Sink のデータベース: {{database}}",
+        "toggleDetailsTitle_collapse": "{{database}} の分散の詳細を折りたたみます",
+        "toggleDetailsTitle_expand": "{{database}} の分散の詳細を展開します",
+        "actualSinkUrl": "実際の Sink の URL",
+        "replicationStatus": "レプリケーションの状況",
+        "errorDetailsTitle": "エラーの詳細を表示"
+    },
+    "periodicBackup": {
+        "backupType": {
+            "incremental": "増分",
+            "snapshot": "スナップショット",
+            "full": "フルバックアップ"
+        },
+        "noBackupDestinations": "バックアップ先がありません",
+        "backupInProgressOnNode": "ノード {{nodeTag}} でバックアップを実行中",
+        "noDestinationsDefined": "バックアップ先が定義されていません",
+        "neverBackedUp": "バックアップ未実施",
+        "nextBackup": "{{duration}}後（{{backupType}}）",
+        "nextBackup_delayed": "{{duration}}後（{{backupType}}）、{{date}} から延期されたバックアップ",
+        "noBackupsRemoved": "削除されるバックアップはありません",
+        "destinations": "バックアップ先",
+        "lastExecutedOnNode": "最後に実行したノード",
+        "lastBackup_full": "最後のフルバックアップ",
+        "lastBackup_snapshot": "最後のスナップショット",
+        "lastIncrementalBackup": "最後の増分バックアップ",
+        "nextEstimatedBackup": "次回のバックアップ予定",
+        "backupNowTitle": "クリックすると、バックアップタスクを今すぐ実行します",
+        "showBackupProgress": "バックアップの進行状況を表示",
+        "backupNow": "今すぐバックアップ",
+        "backupStarted": "バックアップ開始",
+        "backupStartedValue": "{{duration}}（{{backupType}}）",
+        "retentionPolicy": "保持ポリシー",
+        "encrypted": "バックアップは暗号化されています",
+        "notEncrypted": "バックアップは暗号化されていません",
+        "serverWideStatusInfo": "状態は「サーバー全体のタスク」ページで管理できます",
+        "backupNowDialog": {
+            "title": "今すぐバックアップ",
+            "selectType": "バックアップの種類を選択してください",
+            "incremental": "増分バックアップ"
+        }
+    },
+    "subscription": {
+        "shard": "シャード",
+        "changeVector": "Change Vector",
+        "changeVectorNotAvailable": "まだ利用できません",
+        "lastBatchAckTime": "最後のバッチの確認応答日時",
+        "lastClientConnectionTime": "最後のクライアント接続日時",
+        "changeVectorForNextBatch": "次のバッチの Change Vector",
+        "connectedClients": "接続中のクライアント",
+        "subscriptionMode": "サブスクリプションのモード",
+        "noClientsConnected": "接続中のクライアントはありません",
+        "connectionStrategy": "接続方式",
+        "clientUri": "クライアントの URI",
+        "disconnectTitle": "このサブスクリプションからクライアントを切断します（クライアントのサブスクライブを解除）",
+        "disconnect": "切断"
+    },
+    "cdcSink": {
+        "factoryName": "ファクトリ名",
+        "skipInitialLoad": "初回ロードをスキップ",
+        "lastCheckpoint": "最後のチェックポイント",
+        "tables": "テーブル",
+        "tablesEnabled": "{{total}} 件中 {{enabled}} 件が有効",
+        "lastBatchTime": "最後のバッチの日時",
+        "timeSinceLastBatch": "最後のバッチからの経過時間",
+        "lastActivityTime": "最後のアクティビティの日時",
+        "timeSinceLastActivity": "最後のアクティビティからの経過時間"
+    },
+    "distribution": {
+        "node": "ノード",
+        "status": "状態",
+        "lastDbEtag": "データベースの最後の Etag",
+        "lastSentEtag": "最後に送信した Etag",
+        "connectionStatus": "接続状態",
+        "errors": "エラー",
+        "healthStatus": "ヘルス状態",
+        "transactionalIds": "トランザクション ID",
+        "state": "状態",
+        "nextBatchRetryTime": "次のバッチの再試行日時: <b>{{time}}</b>",
+        "retryNow": "今すぐ再試行",
+        "viewError": "エラーを表示",
+        "noStoredErrors": "現在保存されているエラーはありません。ヘルス状態は最近のエラーの発生状況を反映しており、新しいバッチが正常に完了すると自動的に回復します。"
+    },
+    "progressCircle": {
+        "upToDate": "最新",
+        "running": "実行中",
+        "disabled": "無効",
+        "ok": "OK"
+    },
+    "progressSheet": {
+        "heading": "{{title}}の詳細",
+        "unableToLoadStatus": "タスクの状態を読み込めませんでした",
+        "noProgressData": "利用できる進行状況のデータがありません。",
+        "replicationOverview": "レプリケーション処理の概要",
+        "debugInfo": "デバッグ情報",
+        "scriptPreview": "スクリプトのプレビュー",
+        "taskType": "タスクの種類",
+        "taskName": "タスク名",
+        "transformationName": "変換の名前",
+        "collections": "コレクション",
+        "allCollections": "すべてのコレクション",
+        "transformScript": "変換スクリプト",
+        "noTransformScript": "変換スクリプトが定義されていません。ドキュメントは変更されずに送信されます。"
+    },
+    "changeVectorDetails": {
+        "itemCopied": "項目をクリップボードにコピーしました",
+        "sourceDatabaseCv": "ソースデータベースの Change Vector",
+        "lastAcceptedCv": "最後に受理された Change Vector（接続先から）"
+    },
+    "replicationCursor": {
+        "copied": "{{label}}をクリップボードにコピーしました",
+        "copyAriaLabel": "{{label}}をクリップボードにコピー",
+        "moreEntries_one": "...（ほか {{count}} 件）",
+        "moreEntries_other": "...（ほか {{count}} 件）"
+    },
+    "errorModal": {
+        "copied": "エラーメッセージをクリップボードにコピーしました"
+    },
+    "transactionalId": "トランザクション ID",
+    "transactionalIdCopied": "トランザクション ID をクリップボードにコピーしました。",
+    "progressItem": {
+        "documents": "ドキュメント",
+        "tombstones": "トゥームストーン",
+        "revisions": "リビジョン",
+        "attachments": "添付ファイル",
+        "counters": "カウンター",
+        "timeSeries": "時系列",
+        "timeSeriesDeletedRanges": "時系列の削除済み範囲"
+    }
+}

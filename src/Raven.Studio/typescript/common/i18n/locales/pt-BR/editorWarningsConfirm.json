@@ -1,0 +1,9 @@
+{
+  "title": "Avisos: {{name}}",
+  "intro": "Os avisos detectados abaixo podem afetar os dados ({{name}}):",
+  "locationIn": "Local: {{source}}",
+  "description": "Descrição",
+  "goToWarningTitle": "Ir para o aviso no editor: {{source}}",
+  "location": "Linha: {{line}}, Coluna: {{column}}",
+  "saveAnyway": "Salvar mesmo assim"
+}

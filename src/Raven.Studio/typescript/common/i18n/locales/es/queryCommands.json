@@ -1,0 +1,6 @@
+{
+  "killFailed": "No se pudo detener la consulta",
+  "errorQueryingIndex": "Error al consultar el índice",
+  "indexNotFound": "No se encontró el índice",
+  "incorrectSyntax": "La sintaxis del comando de consulta es incorrecta"
+}

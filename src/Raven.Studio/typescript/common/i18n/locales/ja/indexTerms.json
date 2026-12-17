@@ -1,0 +1,25 @@
+{
+  "loadError": "フィールドの取得中にエラーが発生しました",
+  "title": "<a>{{indexName}}</a> のインデックスターム",
+  "loaded_other": "{{count}} 件を読み込み済み",
+  "noFields": "フィールドが見つかりませんでした",
+  "field": {
+    "dynamic": "動的フィールド",
+    "vector": "ベクトルフィールド",
+    "noEntries": "エントリが見つかりませんでした。",
+    "loadMore": "さらに読み込む"
+  },
+  "term": {
+    "queryName": "{{indexName}} のインデックスターム ({{fieldName}}: {{term}})",
+    "queryTitle": "このタームでインデックスにクエリを実行",
+    "previewTitle": "項目をプレビュー",
+    "copied": "インデックスタームをクリップボードにコピーしました",
+    "copyTitle": "クリップボードにコピー"
+  },
+  "preview": {
+    "title": "インデックスタームの値",
+    "previous": "前へ",
+    "next": "次へ",
+    "close": "閉じる"
+  }
+}

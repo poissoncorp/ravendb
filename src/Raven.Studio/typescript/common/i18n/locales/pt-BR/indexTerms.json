@@ -1,0 +1,27 @@
+{
+  "loadError": "Erro ao obter os campos",
+  "title": "Termos do índice <a>{{indexName}}</a>",
+  "loaded_one": "{{count}} carregado",
+  "loaded_many": "{{count}} carregados",
+  "loaded_other": "{{count}} carregados",
+  "noFields": "Nenhum campo encontrado",
+  "field": {
+    "dynamic": "Campo dinâmico",
+    "vector": "Campo vetorial",
+    "noEntries": "Nenhuma entrada encontrada.",
+    "loadMore": "Carregar mais"
+  },
+  "term": {
+    "queryName": "Termos do índice {{indexName}} ({{fieldName}}: {{term}})",
+    "queryTitle": "Consultar o índice com este termo",
+    "previewTitle": "Visualizar item",
+    "copied": "O termo do índice foi copiado para a área de transferência",
+    "copyTitle": "Copiar para a área de transferência"
+  },
+  "preview": {
+    "title": "Valor do termo de indexação",
+    "previous": "Anterior",
+    "next": "Próximo",
+    "close": "Fechar"
+  }
+}

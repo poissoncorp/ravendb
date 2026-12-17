@@ -1,0 +1,48 @@
+{
+    "columns": {
+        "toggleSelection": "選択を切り替え",
+        "preview": "プレビュー",
+        "previewTitle": "項目のプレビューを表示",
+        "node": "ノード",
+        "nodes": "ノード",
+        "timeSeries": "時系列",
+        "documentFlags": "ドキュメントのフラグ"
+    },
+    "row": {
+        "loadError": "データを読み込めませんでした"
+    },
+    "cell": {
+        "error": "エラー",
+        "goToNode": "ノード {{nodeTag}} の {{description}} に移動"
+    },
+    "flags": {
+        "attachments": "添付ファイル",
+        "revisions": "リビジョン",
+        "counters": "カウンター",
+        "timeSeries": "時系列",
+        "archived": "アーカイブ済み",
+        "shard": "シャード #"
+    },
+    "timeSeries": {
+        "iconTitle": "時系列",
+        "points": "ポイント",
+        "buckets": "バケット",
+        "dateRange": "日付範囲",
+        "notAvailable": "該当なし",
+        "showValues": "時系列の値を表示",
+        "plotTitle": "時系列のグラフを描画",
+        "plotTitle_noData": "描画するデータがありません",
+        "plotTitle_groupedByTag": "グラフを表示できるのは、時系列データを 'tag' でグループ化していない場合のみです"
+    },
+    "preview": {
+        "dateLabel_utc": "UTC:",
+        "dateLabel_local": "現地時刻:",
+        "relative": "相対:",
+        "copyToClipboard": "クリップボードにコピー",
+        "copied": "コピーしました",
+        "copiedMessage": "項目をクリップボードにコピーしました",
+        "documentTitle": "ドキュメントのプレビュー",
+        "documentIdTitle": "ドキュメント: {{id}}",
+        "documentIdTitle_sharded": "ドキュメント: {{id}} (シャード #{{shardNumber}})"
+    }
+}

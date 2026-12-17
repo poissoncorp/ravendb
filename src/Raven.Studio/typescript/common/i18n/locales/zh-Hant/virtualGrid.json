@@ -1,0 +1,48 @@
+{
+    "columns": {
+        "toggleSelection": "切換選取",
+        "preview": "預覽",
+        "previewTitle": "顯示項目預覽",
+        "node": "節點",
+        "nodes": "節點",
+        "timeSeries": "時間序列",
+        "documentFlags": "文件旗標"
+    },
+    "row": {
+        "loadError": "無法載入資料"
+    },
+    "cell": {
+        "error": "錯誤！",
+        "goToNode": "前往節點 {{nodeTag}} 上的 {{description}}"
+    },
+    "flags": {
+        "attachments": "附件",
+        "revisions": "修訂",
+        "counters": "計數器",
+        "timeSeries": "時間序列",
+        "archived": "已封存",
+        "shard": "分片 #"
+    },
+    "timeSeries": {
+        "iconTitle": "時間序列",
+        "points": "資料點",
+        "buckets": "Bucket",
+        "dateRange": "日期範圍",
+        "notAvailable": "不適用",
+        "showValues": "顯示時間序列的值",
+        "plotTitle": "繪製時間序列圖",
+        "plotTitle_noData": "沒有可繪製的資料",
+        "plotTitle_groupedByTag": "僅當時間序列資料未依「tag」分組時才可使用圖表"
+    },
+    "preview": {
+        "dateLabel_utc": "UTC：",
+        "dateLabel_local": "本機：",
+        "relative": "相對：",
+        "copyToClipboard": "複製到剪貼簿",
+        "copied": "已複製！",
+        "copiedMessage": "項目已複製到剪貼簿",
+        "documentTitle": "文件預覽",
+        "documentIdTitle": "文件：{{id}}",
+        "documentIdTitle_sharded": "文件：{{id}}（分片 #{{shardNumber}}）"
+    }
+}

@@ -1,0 +1,93 @@
+{
+  "loadError": "Die Collections konnten nicht geladen werden.",
+  "collectionRemoved": "{{collectionName}} wurde entfernt.",
+  "toolbar": {
+    "newDocument": "Neues Dokument",
+    "moreOptions": "Weitere Optionen",
+    "newDocumentInCollection": "Neues Dokument in der aktuellen Collection",
+    "dataChanged": "Die Daten haben sich geändert. Ihre Ergebnisse können Duplikate oder veraltete Einträge enthalten.",
+    "queryTitle": "Aktuelle Collection abfragen",
+    "query": "Abfrage",
+    "recentQueryName": "Letzte Abfrage ({{collectionName}})",
+    "displayTitle": "Anzeigeeinstellungen",
+    "displayTitle_custom": "Mit benutzerdefinierten Spalten und deren Reihenfolge",
+    "display": "Anzeige",
+    "columnLayoutSettings": "Einstellungen für das Spaltenlayout",
+    "paginationNotAvailable": "Die Paginierung ist in einer Datenbank mit Sharding nicht verfügbar",
+    "paginationTitle": "Die Dokumente seitenweise anzeigen statt zu scrollen",
+    "pagination": "Paginierung"
+  },
+  "export": {
+    "title": "Dokumente als CSV/JSON exportieren",
+    "button": "In Datei exportieren",
+    "formatLabel": "Format",
+    "columnsLabel": "Spalten",
+    "columns": {
+      "all": "Alle",
+      "visible": "Sichtbare"
+    },
+    "exportButton": "Exportieren"
+  },
+  "columns": {
+    "selectAll": "Alle Dokumente auswählen",
+    "selectDocument": "Dokument auswählen",
+    "id": "ID",
+    "lastModified": "Zuletzt geändert",
+    "collection": "Collection",
+    "documentNoLongerExists": "Das Dokument existiert nicht mehr"
+  },
+  "itemsName": "Dokumente",
+  "emptyMessage_allDocuments": "Die Datenbank enthält keine Dokumente",
+  "emptyMessage_collection": "Die Collection ist leer",
+  "selection": {
+    "selectedCount_one": "<strong>{{formattedCount}}</strong> ausgewählt",
+    "selectedCount_other": "<strong>{{formattedCount}}</strong> ausgewählt",
+    "selectAll_one": "Alle {{formattedCount}} auswählen",
+    "selectAll_other": "Alle {{formattedCount}} auswählen",
+    "copyLimit_one": "Es kann nur {{count}} Dokument kopiert werden",
+    "copyLimit_other": "Es können höchstens {{count}} Dokumente kopiert werden",
+    "copy": "Kopieren",
+    "moreCopyOptions": "Weitere Kopieroptionen",
+    "copyIds": "IDs kopieren",
+    "clearSelection": "Auswahl aufheben",
+    "deleteConfirmTitle_one": "{{formattedCount}} Dokument löschen?",
+    "deleteConfirmTitle_other": "{{formattedCount}} Dokumente löschen?",
+    "deleteSuccess": {
+      "single": "{{id}} wurde gelöscht",
+      "many_one": "{{count}} Dokument wurde gelöscht",
+      "many_other": "{{count}} Dokumente wurden gelöscht"
+    },
+    "deleteFailed": {
+      "single": "{{id}} konnte nicht gelöscht werden",
+      "many_one": "{{count}} Dokument konnte nicht gelöscht werden",
+      "many_other": "{{count}} Dokumente konnten nicht gelöscht werden"
+    },
+    "copyFailed": "Die Dokumente konnten nicht kopiert werden",
+    "documentsNoLongerExist": "Diese Dokumente existieren nicht mehr: {{ids}}",
+    "copyDocumentsTitle": "Dokumente",
+    "copyIdsTitle": "Dokument-IDs"
+  },
+  "copyModal": {
+    "close": "Schließen",
+    "copied": "In die Zwischenablage kopiert",
+    "copyToClipboard": "In Zwischenablage kopieren"
+  },
+  "deleteModal": {
+    "title_all": "Alle Dokumente löschen?",
+    "title_selected": "Ausgewählte Dokumente löschen?",
+    "info_allFromAllCollections_one": "Alle Dokumente aus <b>allen</b> Collections werden gelöscht ({{formattedCount}} Dokument).",
+    "info_allFromAllCollections_other": "Alle Dokumente aus <b>allen</b> Collections werden gelöscht ({{formattedCount}} Dokumente).",
+    "info_selectedFromAllCollections_one": "Das ausgewählte Dokument aus <b>allen</b> Collections wird gelöscht ({{formattedCount}} Dokument).",
+    "info_selectedFromAllCollections_other": "Die ausgewählten Dokumente aus <b>allen</b> Collections werden gelöscht ({{formattedCount}} Dokumente).",
+    "info_allFromCollection_one": "Alle Dokumente aus der Collection <b>{{collectionName}}</b> werden gelöscht ({{formattedCount}} Dokument).",
+    "info_allFromCollection_other": "Alle Dokumente aus der Collection <b>{{collectionName}}</b> werden gelöscht ({{formattedCount}} Dokumente).",
+    "info_selectedFromCollection_one": "Das ausgewählte Dokument aus der Collection <b>{{collectionName}}</b> wird gelöscht ({{formattedCount}} Dokument).",
+    "info_selectedFromCollection_other": "Die ausgewählten Dokumente aus der Collection <b>{{collectionName}}</b> werden gelöscht ({{formattedCount}} Dokumente).",
+    "typeToConfirm": "Zur Bestätigung DELETE eingeben",
+    "requireTypedConfirmation": "Eingabe zur Bestätigung verlangen",
+    "loadSettingsFailed": "Die globalen Studio-Einstellungen konnten nicht geladen werden.",
+    "collectionDeleted": "Die Collection {{collectionName}} wurde gelöscht.",
+    "documentsDeleted_one": "{{formattedCount}} Dokument aus {{collectionName}} wurde gelöscht.",
+    "documentsDeleted_other": "{{formattedCount}} Dokumente aus {{collectionName}} wurden gelöscht."
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "title": "远程附件",
+  "loadError": "无法加载远程附件",
+  "settings": {
+    "enable": "启用远程附件",
+    "checkFrequency": "设置远程附件任务的运行间隔",
+    "checkFrequencyUnit": "秒",
+    "checkFrequencyPlaceholder": "默认（60）",
+    "maxItemsToProcess": "设置单次运行处理的最大附件数",
+    "maxItemsToProcessPlaceholder": "默认（不限制）",
+    "attachmentsUnit": "个附件",
+    "concurrentUploads": "设置最大并发上传数",
+    "concurrentUploadsPlaceholder": "默认（8）"
+  },
+  "destinations": {
+    "heading": "目标",
+    "addButton": "添加",
+    "addButtonTitle": "点击定义新目标",
+    "empty": "尚未定义目标。",
+    "deleteConfirmTitle": "即将删除远程目标：'{{identifier}}'",
+    "deleteConfirmMessage": "此操作无法撤销。"
+  },
+  "destination": {
+    "statusEnabled": "已启用",
+    "statusDisabled": "已禁用",
+    "enable": "启用",
+    "disable": "禁用",
+    "toggleNoAccess": "没有修改目标所需的权限（需要数据库管理员访问权限）",
+    "editNoAccess": "没有编辑目标所需的权限（需要数据库管理员访问权限）",
+    "deleteNoAccess": "没有删除目标所需的权限（需要数据库管理员访问权限）",
+    "provider": "目标"
+  },
+  "editor": {
+    "heading_edit": "编辑目标",
+    "heading_new": "定义新目标",
+    "provider": "提供商",
+    "testCredentials": "测试凭据",
+    "applyConfiguration": "应用配置"
+  },
+  "fields": {
+    "identifier": "目标标识符",
+    "identifierPlaceholder": "输入此远程目标的唯一标识符",
+    "remoteFolderName": "远程文件夹名称 <small>（可选）</small>",
+    "remoteFolderNamePlaceholder": "输入远程文件夹名称"
+  },
+  "s3": {
+    "useCustomHost": "使用自定义 S3 主机",
+    "forcePathStyle": "强制路径样式",
+    "forcePathStyleInfo": "是否对 S3 对象强制使用路径样式 URL<br/>例如：<code>{{pathStyleUrl}}</code><br/>而不是：<code>{{virtualHostedUrl}}</code>",
+    "customServerUrl": "自定义服务器 URL",
+    "customServerUrlPlaceholder": "输入自定义服务器 URL",
+    "bucketName": "存储桶名称",
+    "bucketNamePlaceholder": "输入存储桶名称",
+    "region": "区域",
+    "region_optional": "区域 <small>（可选）</small>",
+    "regionInputPlaceholder": "输入 AWS 区域",
+    "regionSelectPlaceholder": "选择 AWS 区域（或输入新区域）",
+    "accessKey": "Access Key",
+    "accessKeyPlaceholder": "输入 Access Key",
+    "secretKey": "Secret Key",
+    "secretKeyPlaceholder": "输入 Secret Key",
+    "storageClass": "S3 存储类别"
+  },
+  "azure": {
+    "storageContainer": "存储容器",
+    "storageContainerPlaceholder": "输入存储容器",
+    "accountName": "账户名称",
+    "accountNamePlaceholder": "输入账户名称",
+    "sasTokenPlaceholder": "输入 SAS 令牌",
+    "accountKeyPlaceholder": "输入账户密钥"
+  },
+  "connection": {
+    "success": "连接成功",
+    "failure": "连接失败"
+  },
+  "validation": {
+    "identifierUnique": "标识符必须唯一"
+  },
+  "about": {
+    "intro": "为减少本地存储占用，附件可以<strong>存储在远程</strong>，而不是保存在 RavenDB 服务器上。添加附件到文档时，必须指定目标存储位置和期望的上传时间。",
+    "whenEnabled": "启用<strong>远程附件</strong>功能后：",
+    "backgroundTaskItem": "RavenDB 会运行后台任务，定期扫描数据库中标记为远程上传的附件，并将其发送到已配置的远程存储目标。",
+    "nonBlockingItem": "上传在后台处理，不会阻塞客户端操作。",
+    "inThisView": "在此视图中：",
+    "enableItem": "启用或禁用远程附件功能。",
+    "destinationsItem": "配置远程目标，包括连接详细信息和凭据。支持的目标包括 <strong>Azure Blob Storage</strong>、<strong>Amazon S3</strong> 或任何其他<strong>兼容 S3</strong> 的存储服务。",
+    "fineTuneItem": "通过设置以下项微调后台处理行为：",
+    "intervalItem": "后台任务的运行间隔",
+    "maxItemsItem": "每次运行处理的最大附件数",
+    "concurrentUploadsItem": "并发上传的附件数"
+  },
+  "featureAvailability": {
+    "remoteAttachments": "远程附件"
+  }
+}

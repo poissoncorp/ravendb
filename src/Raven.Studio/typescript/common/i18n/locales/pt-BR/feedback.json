@@ -1,0 +1,13 @@
+{
+  "concernsFeatureStart": "Seu feedback é sobre o recurso",
+  "concernsFeatureEnd": "?",
+  "yes": "Sim",
+  "no": "Não, é sobre outra coisa",
+  "likeIt": "Gostei",
+  "couldBeBetter": "Pode melhorar",
+  "namePlaceholder": "Nome",
+  "emailPlaceholder": "E-mail",
+  "messagePlaceholder": "Mensagem",
+  "bugTracker": "Bug Tracker",
+  "send": "Enviar"
+}

@@ -1,0 +1,143 @@
+{
+  "responsibleNode": {
+    "preferredNodeTitle": "用户为此任务首选的节点",
+    "temporaryNodeTitle": "临时负责此任务的集群节点",
+    "hubNodeTitle": "为此 Sink 任务提供服务的 Hub 节点",
+    "clusterNodeTitle": "负责此任务的集群节点",
+    "noNodeTitle": "当前没有节点处理此任务",
+    "notAvailable": "不适用"
+  },
+  "taskNameTitle": "任务名称：{{name}}",
+  "status": {
+    "taskState_Enabled": "已启用",
+    "taskState_Disabled": "已禁用",
+    "taskState_PartiallyEnabled": "部分启用",
+    "taskState_None": "无",
+    "enable": "启用",
+    "disable": "禁用"
+  },
+  "actions": {
+    "detailsTitle": "点击查看详细信息",
+    "editTitle": "编辑任务",
+    "deleteTitle": "删除任务"
+  },
+  "connectionString": {
+    "label": "连接字符串",
+    "nameTitle": "连接字符串名称",
+    "notDefined": "此连接字符串未定义。"
+  },
+  "destinationUrl": "目标 URL",
+  "replicationMode": {
+    "both": "Hub 到 Sink 和 Sink 到 Hub",
+    "hubToSink": "Hub 到 Sink",
+    "sinkToHub": "Sink 到 Hub"
+  },
+  "emptyScriptsWarning": "以下脚本未匹配任何文档：{{scripts}}",
+  "operationConfirm": {
+    "title_enable": "即将<strong>启用</strong>以下任务",
+    "title_disable": "即将<strong>禁用</strong>以下任务",
+    "title_delete": "即将<strong>删除</strong>以下任务",
+    "skipping_enable": "将跳过已启用的任务",
+    "skipping_disable": "将跳过已禁用的任务",
+    "disablingWarning_other": "请注意，<strong>禁用</strong>任务会导致墓碑持续累积，直到重新启用或删除任务，从而增加磁盘空间占用。",
+    "disablingWarningWithSubscriptions": "请注意，<strong>禁用</strong>所选任务（<strong>订阅</strong>任务除外）会导致墓碑持续累积，直到重新启用或删除这些任务，从而增加磁盘空间占用。此警告不适用于订阅任务。",
+    "submit_enable": "启用",
+    "submit_disable": "禁用",
+    "submit_delete": "删除"
+  },
+  "operations": {
+    "toggleSuccess_enabled_other": "任务已启用。",
+    "toggleSuccess_disabled_other": "任务已禁用。",
+    "deleteSuccess_other": "任务已删除。"
+  },
+  "addTask": {
+    "noMatch": "没有符合筛选条件的任务",
+    "subscriptionLimit_cluster": "集群已达到每个集群允许的订阅数量上限。",
+    "subscriptionLimit_database": "数据库已达到每个数据库允许的订阅数量上限。",
+    "shardingNotSupported": "此任务不支持分片",
+    "categories": {
+      "ai": "AI",
+      "replication": "复制",
+      "backups": "备份",
+      "subscriptions": "订阅",
+      "etlHeader": "ETL（RavenDB ⇛ 目标）",
+      "sink": "Sink",
+      "sinkHeader": "Sink（源 ⇛ RavenDB）"
+    },
+    "tasks": {
+      "genAi": {
+        "title": "GenAI",
+        "description": "使用 LLM 分析并丰富文档。"
+      },
+      "embeddingsGeneration": {
+        "title": "嵌入生成",
+        "description": "根据文档内容自动生成嵌入。"
+      },
+      "externalReplication": {
+        "title": "外部复制",
+        "description": "在另一个集群的 RavenDB 数据库中创建此数据库的实时副本。"
+      },
+      "replicationHub": {
+        "title": "Replication Hub",
+        "description": "将文档复制到不同集群中其他 RavenDB 数据库的多个 Replication Sink 任务，和/或从这些任务复制文档。"
+      },
+      "replicationSink": {
+        "title": "Replication Sink",
+        "description": "连接到另一个 RavenDB 集群中的中央 Replication Hub 以接收文档，也可以反向复制。"
+      },
+      "periodicBackup": {
+        "title": "定期备份",
+        "description": "按设定的计划定期创建数据库的备份或快照。"
+      },
+      "subscription": {
+        "title": "订阅",
+        "description": "将与预定义查询匹配的文档分批发送给客户端处理。"
+      },
+      "ravenEtl": {
+        "description": "提取并转换所选的数据库文档，然后写入另一个 RavenDB 数据库。"
+      },
+      "elasticSearchEtl": {
+        "description": "提取并转换所选文档中的数据，然后传输到 Elasticsearch 目标。"
+      },
+      "kafkaEtl": {
+        "description": "提取并转换所选文档中的数据，然后发送到 Kafka Topic。"
+      },
+      "sqlEtl": {
+        "description": "提取并转换所选文档中的数据，然后写入关系型数据库。"
+      },
+      "snowflakeEtl": {
+        "description": "提取并转换所选文档中的数据，然后写入 Snowflake 数据库。"
+      },
+      "olapEtl": {
+        "description": "提取并转换所选文档中的数据，然后以 Parquet 文件的形式导出到指定目标。"
+      },
+      "rabbitMqEtl": {
+        "description": "提取并转换所选文档中的数据，然后发送到 RabbitMQ 交换机。"
+      },
+      "azureQueueStorageEtl": {
+        "title": "Azure Queue Storage ETL",
+        "description": "提取并转换所选文档中的数据，然后发送到 Azure Queue Storage。"
+      },
+      "amazonSqsEtl": {
+        "title": "Amazon SQS ETL",
+        "description": "提取并转换所选文档中的数据，然后发送到 Amazon SQS 队列。"
+      },
+      "kafkaSink": {
+        "title": "Kafka Sink",
+        "description": "接收并处理来自 Kafka Topic 的 JSON 消息，以创建或删除文档。"
+      },
+      "rabbitMqSink": {
+        "title": "RabbitMQ Sink",
+        "description": "接收并处理来自 RabbitMQ 队列的 JSON 消息，以创建或删除文档。"
+      },
+      "azureServiceBusSink": {
+        "title": "Azure Service Bus Sink",
+        "description": "接收并处理来自 Azure Service Bus 队列的 JSON 消息，以创建或删除文档。"
+      },
+      "cdcSink": {
+        "title": "CDC Sink",
+        "description": "接收关系型数据库的变更数据捕获流，并将插入、更新和删除操作应用到 RavenDB 中的文档。"
+      }
+    }
+  }
+}

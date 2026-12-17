@@ -1,0 +1,61 @@
+{
+    "licenseRestricted": "Votre licence ne prend pas en charge cette fonctionnalité.<br /><a href='{{upgradeUrl}}' target='_blank'>Changez d'offre</a> pour y accéder.",
+    "heading_new": "Nouvelle réplication externe à l'échelle du serveur",
+    "heading_edit": "Modifier la réplication externe à l'échelle du serveur",
+    "cancelTitle": "Revenir à la vue des tâches à l'échelle du serveur",
+    "taskName": "Nom de la tâche",
+    "taskNamePlaceholder": "Saisissez un nom pour la tâche de réplication à l'échelle du serveur (facultatif)",
+    "taskState": "État de la tâche",
+    "stateEnabled": "Activée",
+    "stateDisabled": "Désactivée",
+    "delayTimeTitle": "Définir un délai pour la tâche",
+    "setDelayTime": "Définir un délai de réplication",
+    "delayTime": "Délai",
+    "responsibleNodeTitle": "Activez pour définir un nœud responsable de la tâche",
+    "setResponsibleNode": "Définir un nœud responsable",
+    "excludeDatabases": {
+        "title": "Sélectionnez les bases de données à exclure de la réplication externe à l'échelle du serveur",
+        "label": "Exclure des bases de données",
+        "placeholder": "Sélectionnez (ou saisissez) une base de données à exclure",
+        "add": "Ajouter la base de données",
+        "excludedHeading": "Bases de données exclues :",
+        "removeTitle": "Retirer la base de données"
+    },
+    "connectionString": {
+        "label": "Chaîne de connexion",
+        "createdPerDatabase": "Une chaîne de connexion sera créée automatiquement pour chaque base de données.",
+        "sourceNameAsDestination": "Le nom de la base de données source sera utilisé comme nom de la base de données de destination.",
+        "discoveryUrls": "URL de découverte",
+        "discoveryUrlPlaceholder": "Saisissez l'URL de découverte à ajouter",
+        "addUrl": "Ajouter l'URL",
+        "removeUrlTitle": "Retirer l'URL",
+        "testUrlTitle": "Tester la connexion à l'URL"
+    },
+    "testConnection": {
+        "success": "Connexion au nœud réussie",
+        "failed": "Échec du test de connexion !",
+        "details_hide": "masquer les détails",
+        "details_show": "afficher les détails",
+        "aboutError": "À propos de cette erreur",
+        "endpoints": "Chaque serveur RavenDB expose des endpoints HTTP et TCP. Le premier sert à l'administration du système et aux requêtes REST client-serveur, le second aux communications entre serveurs et aux communications client-serveur avancées.",
+        "tcpAfterHttp": "Le test de connexion ne vérifie l'endpoint TCP qu'après une connexion HTTP réussie.",
+        "httpSucceeded": "Il semble que le serveur actuel ait pu se connecter au serveur souhaité via HTTP, mais pas via TCP.",
+        "httpFailed": "Il semble que le serveur actuel n'ait pas pu se connecter au nœud souhaité via HTTP.",
+        "pleaseVerify": "Vérifiez que :",
+        "urlCorrect": "L'URL est correcte",
+        "machinesRunning": "RavenDB et la machine cible sont tous deux en cours d'exécution",
+        "noFirewall": "Aucun paramètre de pare-feu, sur l'une ou l'autre machine, ne bloque l'utilisation de cette URL",
+        "noNetworkConfig": "Aucune configuration réseau n'empêche la communication"
+    },
+    "about": {
+        "serverWideTask": "La définition d'une <strong>tâche de réplication externe à l'échelle du serveur</strong> crée une tâche de réplication externe en cours pour chaque base de données de votre cluster.",
+        "excludeItem": "Vous pouvez sélectionner des bases de données à exclure de la tâche.",
+        "configurationsItem": "Les paramètres de la tâche à l'échelle du serveur sont appliqués à la tâche en cours correspondante créée pour chaque base de données.",
+        "connectionString": "La <strong>chaîne de connexion</strong> utilisée dans la tâche de chaque base de données correspondante sera composée de :",
+        "discoveryUrlsItem": "Les URL de découverte indiquées ici.",
+        "databaseNameItem": "Le nom de la base de données cible sera le nom de chaque base de données source."
+    },
+    "featureAvailability": {
+        "serverWideExternalReplication": "Réplication externe à l'échelle du serveur"
+    }
+}

@@ -1,0 +1,24 @@
+{
+  "pickDocument": "Dokument mit Konflikt zum Lösen auswählen",
+  "resolvingConflictFor": "Konflikt wird gelöst für: {{documentId}}",
+  "showDetails": "Details anzeigen",
+  "hideDetails": "Details ausblenden",
+  "useThis": "Dieses verwenden",
+  "useThisTitle": "Konflikt mit diesem Dokument lösen",
+  "copyDocumentTitle": "Dokument kopieren",
+  "documentSize": "Dokumentgröße",
+  "documentSizeUnknown": "nicht berechenbar",
+  "changeVector": "Change Vector:",
+  "documentRemoved": "Das Dokument wurde entfernt.",
+  "resolveAndSave": "Lösen und speichern",
+  "noConflicts": "Keine Konflikte gefunden.",
+  "documentCopied": "Das Dokument wurde in die Zwischenablage kopiert.",
+  "conflictMarkersPresent": "Das Dokument enthält Konfliktmarkierungen.",
+  "documentNotFound": "Das Dokument mit Konflikt wurde nicht gefunden: {{documentId}}. Wurde der Konflikt möglicherweise bereits gelöst?",
+  "loadFailed": "Der Konflikt konnte nicht geladen werden.",
+  "columns": {
+    "document": "Dokument",
+    "conflictsPerDocument": "Konflikte pro Dokument",
+    "lastModified": "Zuletzt geändert"
+  }
+}

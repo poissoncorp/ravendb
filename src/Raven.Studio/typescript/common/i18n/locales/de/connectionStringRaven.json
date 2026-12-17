@@ -1,0 +1,16 @@
+{
+  "nameLabel": "Name",
+  "nameTitle": "Geben Sie einen beliebigen Namen für diesen Connection-String ein",
+  "namePlaceholder": "Namen für den Connection-String eingeben",
+  "databaseLabel": "Datenbank",
+  "databasePlaceholder": "Datenbank für den Connection-String eingeben",
+  "databaseTitle": "Zieldatenbank",
+  "discoveryUrls": {
+    "label": "Discovery-URLs",
+    "placeholder": "Hinzuzufügende Discovery-URL eingeben",
+    "addButton": "URL hinzufügen",
+    "testFailedTitle": "Verbindungstest fehlgeschlagen!",
+    "removeTitle": "URL entfernen",
+    "testTitle": "URL-Verbindung testen"
+  }
+}

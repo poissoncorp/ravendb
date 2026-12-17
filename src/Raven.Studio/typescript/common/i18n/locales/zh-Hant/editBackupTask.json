@@ -1,0 +1,68 @@
+{
+    "type": {
+        "listLabel": "備份類型",
+        "backup": {
+            "title": "備份"
+        },
+        "snapshot": {
+            "title": "快照"
+        }
+    },
+    "settings": {
+        "additionalHeading": "其他設定",
+        "encryptionHeading": "加密",
+        "taskName": "工作名稱",
+        "taskState": "工作狀態",
+        "stateEnabled": "已啟用",
+        "stateDisabled": "已停用",
+        "uploadModeDefault": "預設",
+        "compressionAlgorithmDefault": "預設",
+        "compressionLevelOptimal": "最佳",
+        "compressionLevelFastest": "最快",
+        "maxReadOpsSwitch": "設定每秒最大讀取作業數",
+        "maxReadOps": "每秒最大讀取作業數"
+    },
+    "encryption": {
+        "key": "鍵",
+        "keySavedCheckbox": "我已儲存加密金鑰",
+        "keyFileWarning": "請將它保存在私密且安全的地方。"
+    },
+    "schedule": {
+        "fullEnableLabel": "啟用完整備份",
+        "incrementalEnableLabel": "啟用增量備份"
+    },
+    "summary": {
+        "backupType": "備份類型",
+        "configurationSettings": "組態設定",
+        "responsibleNode": "負責節點",
+        "nodeValue": "節點 {{nodeTag}}",
+        "destinations": "目的地",
+        "destinationState": "狀態",
+        "destinationLocation": "位置",
+        "testCredentials": "測試認證資訊",
+        "enabledValue": "已啟用",
+        "disabledValue": "已停用"
+    },
+    "validation": {
+        "confirmKeySaved": "請確認已儲存加密金鑰"
+    },
+    "requiredFields": {
+        "responsibleNode": "負責節點"
+    },
+    "infoHub": {
+        "optionsIntro": "可用的組態選項：",
+        "typeItem": "自訂備份類型（備份或快照）",
+        "encryptionItem": "選擇加密備份資料，以提升資料安全性",
+        "docsLink": "說明文件 - 備份",
+        "manualIntro": "為此資料庫產生一次性備份。",
+        "manualAdHocItem": "在升級前或需要排程以外的備份時，建立臨機備份可能至關重要。",
+        "periodicScheduleItem": "選取完整備份和/或增量備份",
+        "periodicInAddition": "此外：",
+        "periodicNodeItem": "可指定負責處理此工作的節點",
+        "features": {
+            "periodicBackups": "定期備份",
+            "encryptedBackups": "加密備份",
+            "snapshotBackups": "快照備份"
+        }
+    }
+}

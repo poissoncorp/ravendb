@@ -1,0 +1,50 @@
+{
+  "connectionString": {
+    "nameAlreadyUsed": "O nome da string de conexão já está em uso"
+  },
+  "authenticationType": {
+    "basic": "Basic",
+    "connectionString": "String de conexão",
+    "passwordless": "Sem senha"
+  },
+  "azureQueueStorage": {
+    "requiredFields": "Defina todos os campos obrigatórios: DefaultEndpointsProtocol, AccountName e AccountKey"
+  },
+  "elasticSearch": {
+    "auth": {
+      "none": "Sem autenticação",
+      "basic": "Basic",
+      "apiKey": "Chave de API",
+      "encodedApiKey": "Chave de API codificada",
+      "certificate": "Certificado"
+    },
+    "certificateNotUploaded": "O certificado não foi carregado",
+    "uploadCertificateFailed": "Não foi possível carregar o certificado",
+    "nodeUrlRequired": "É necessária pelo menos uma URL de nó do Elasticsearch. Digite a URL e clique em Adicionar."
+  },
+  "kafka": {
+    "keyAndValueRequired": "Chave e valor são obrigatórios",
+    "bootstrapServerNoProtocol": "Um bootstrap server não pode começar com http/https",
+    "bootstrapServersFormat": "O formato deve ser: 'hostA:númeroDaPorta,hostB:númeroDaPorta,...'",
+    "serverCertificateInfo": "As seguintes <strong>opções de configuração</strong> serão definidas para você ao usar o certificado do servidor do RavenDB:"
+  },
+  "olap": {
+    "destinationRequired": "Selecione pelo menos um destino"
+  },
+  "raven": {
+    "discoveryUrlRequired": "É necessária pelo menos uma URL de descoberta"
+  },
+  "sql": {
+    "deprecatedProvider": "OBSOLETO: {{provider}}",
+    "connectionStringPlaceholder": "Digite a string de conexão",
+    "connectionStringForProviderPlaceholder": "Digite a string de conexão completa para o provedor {{provider}}"
+  },
+  "databaseSettings": {
+    "noDescription": "Não há descrição disponível",
+    "databaseValueDeleted": "<Valor do banco de dados excluído>",
+    "minValue": "Digite um valor maior ou igual a {{min}}"
+  },
+  "discoveryUrl": {
+    "httpsNotSupported": "Não há suporte para conexão de um servidor não seguro (http) a um servidor seguro (https)."
+  }
+}

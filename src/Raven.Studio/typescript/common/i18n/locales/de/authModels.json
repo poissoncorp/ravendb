@@ -1,0 +1,35 @@
+{
+    "license": {
+        "type": {
+            "none": "Keine Lizenz - AGPLv3-Einschränkungen gelten",
+            "invalid": "Ungültige Lizenz",
+            "cloudFree": "Cloud Free",
+            "cloudDeveloper": "Cloud Developer",
+            "cloudProduction": "Cloud Production",
+            "cloud": "Cloud"
+        },
+        "expirationDate": "{{date}} UTC",
+        "expirationInfo_expired": "Ihre Lizenz ist am {{date}} UTC abgelaufen, das war {{localDate}} Ihrer Ortszeit.",
+        "expirationInfo_active": "Ihre Lizenz läuft am Ende des {{date}} UTC ab, das ist {{localDate}} Ihrer Ortszeit.",
+        "shortDescription_limited_one": "{{count}} Kern, {{maxMemory}} GB RAM, max. Clustergröße: {{maxClusterSize}}",
+        "shortDescription_limited_other": "{{count}} Kerne, {{maxMemory}} GB RAM, max. Clustergröße: {{maxClusterSize}}",
+        "shortDescription_unlimitedMemory_one": "{{count}} Kern, unbegrenzt, max. Clustergröße: {{maxClusterSize}}",
+        "shortDescription_unlimitedMemory_other": "{{count}} Kerne, unbegrenzt, max. Clustergröße: {{maxClusterSize}}",
+        "shortDescription_unlimitedClusterSize_one": "{{count}} Kern, {{maxMemory}} GB RAM, max. Clustergröße: unbegrenzt",
+        "shortDescription_unlimitedClusterSize_other": "{{count}} Kerne, {{maxMemory}} GB RAM, max. Clustergröße: unbegrenzt",
+        "shortDescription_unlimited_one": "{{count}} Kern, unbegrenzt, max. Clustergröße: unbegrenzt",
+        "shortDescription_unlimited_other": "{{count}} Kerne, unbegrenzt, max. Clustergröße: unbegrenzt",
+        "support": {
+            "community": "Community",
+            "production": "Production",
+            "professional": "Professional",
+            "partial": "Partial"
+        },
+        "statusTooltip": {
+            "none": "Keine Lizenz - AGPLv3-Einschränkungen gelten",
+            "invalid": "Ungültige Lizenz",
+            "expired": "Lizenz ist abgelaufen",
+            "valid": "Gültige Lizenz"
+        }
+    }
+}

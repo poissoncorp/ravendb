@@ -1,0 +1,21 @@
+{
+    "tabs": {
+        "sampleScripts": "範例指令碼",
+        "methods": "方法",
+        "close": "關閉",
+        "searchPlaceholder": "搜尋",
+        "searchBySignature": "依簽章搜尋"
+    },
+    "methods": {
+        "noMatches": "沒有與搜尋相符的可用方法。",
+        "empty": "沒有可用方法。",
+        "signature": "方法簽章",
+        "description": "說明",
+        "returnType": "傳回類型",
+        "exampleUsage": "用法範例"
+    },
+    "loadButton": {
+        "title": "載入到編輯器",
+        "label": "載入"
+    }
+}

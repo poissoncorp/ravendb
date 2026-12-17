@@ -1,0 +1,30 @@
+{
+  "title": "服务器级排序器",
+  "testInfo": "要测试服务器级排序器，请前往数据库中的自定义排序器视图",
+  "addButton": "添加服务器级自定义排序器",
+  "heading": "服务器级自定义排序器",
+  "loadError": "无法加载自定义排序器",
+  "empty": "尚未定义服务器级自定义排序器",
+  "item": {
+    "newNameFallback": "新排序器名称",
+    "saveButton": "保存更改",
+    "discardButton": "放弃",
+    "nameLabel": "名称",
+    "namePlaceholder": "输入排序器名称",
+    "loadFromFile": "从文件加载"
+  },
+  "about": {
+    "sorters": "<strong>自定义排序器</strong>可根据具体需求，<br/>定义查询结果中文档的排序方式。",
+    "inThisView": "在<strong>此视图中</strong>，可以添加自己的排序器：",
+    "allDatabasesItem": "此处添加的自定义排序器可用于集群中所有数据库的查询。",
+    "coraxItem": "注意：查询 Corax 索引时不支持自定义排序器。",
+    "provideCode": "在编辑器视图中提供 <code>C#</code> 代码，或从文件上传：",
+    "nameItem": "排序器名称必须与代码中的排序器类名相同。",
+    "inheritItem": "继承自 <code>Lucene.Net.Search.FieldComparator</code>",
+    "compilableItem": "代码必须可编译，并包含所有必需的 <code>using</code> 语句。",
+    "docsLink": "帮助文档 - 自定义排序器"
+  },
+  "featureAvailability": {
+    "serverWide": "服务器级自定义排序器"
+  }
+}

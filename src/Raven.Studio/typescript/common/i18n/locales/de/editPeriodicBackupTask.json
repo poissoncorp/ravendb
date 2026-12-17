@@ -1,0 +1,85 @@
+{
+  "about": {
+    "periodic": {
+      "intro": "Definieren Sie einen laufenden Task, der für diese Datenbank nach dem festgelegten <strong>Zeitplan</strong> automatisch periodische Backups erstellt.",
+      "backupKindsItem": "Vollständige und/oder inkrementelle Backups auswählen",
+      "retentionItem": "Aufbewahrungsdauer der Backups festlegen",
+      "destinationsItem": "Ziele angeben, an denen die Backup-Dateien gespeichert werden",
+      "inAddition": "Außerdem:",
+      "taskStateItem": "Der Task-Status kann bei Bedarf deaktiviert werden",
+      "responsibleNodeItem": "Sie können einen verantwortlichen Knoten für diesen Task festlegen"
+    },
+    "manual": {
+      "intro": "Erstellt ein einmaliges Backup dieser Datenbank.",
+      "adHocItem": "Ein Ad-hoc-Backup kann vor einem Upgrade oder immer dann wichtig sein, wenn ein außerplanmäßiges Backup nötig ist.",
+      "noRetentionItem": "Für dieses Backup ist keine Aufbewahrungsdauer festgelegt, es wird daher nicht automatisch gelöscht.",
+      "destinationsItem": "Ziele angeben, an denen die Backup-Datei gespeichert wird"
+    },
+    "configurationOptions": "Verfügbare Konfigurationsoptionen:",
+    "backupTypeItem": "Backup-Typ anpassen (Backup oder Snapshot)",
+    "encryptionItem": "Verschlüsselung der Backup-Daten für höhere Datensicherheit wählen",
+    "docsLink": "Dokumentation - Backups"
+  },
+  "featureAvailability": {
+    "periodic": {
+      "periodicBackups": "Periodische Backups",
+      "snapshotBackups": "Snapshot-Backups"
+    },
+    "manual": {
+      "encryption": "Verschlüsselung",
+      "remoteDestinations": "Remote-Ziele",
+      "snapshotBackups": "Snapshot-Backups"
+    }
+  },
+  "licenseRestricted": "Mit Ihrer aktuellen Lizenz ist diese Funktion nicht verfügbar.<br /><a href='{{upgradeUrl}}' target='_blank'>Wechseln Sie auf einen höheren Plan</a>, um sie zu nutzen.",
+  "backupNow": "Jetzt sichern",
+  "task": {
+    "nameLabel": "Task-Name",
+    "namePlaceholder": "Aussagekräftigen Namen für den Backup-Task eingeben (optional)",
+    "stateLabel": "Task-Status",
+    "stateEnabled": "Aktiviert",
+    "stateDisabled": "Deaktiviert",
+    "backupUploadMode": "Upload-Modus des Backups",
+    "backupType": "Backup-Typ",
+    "backupTypePlaceholder": "Backup-Typ auswählen..",
+    "backupTypeOption_backup": "Backup",
+    "backupTypeOption_snapshot": "Snapshot",
+    "snapshotNotSupportedInSharded": "Snapshot wird in <icon/> Datenbanken mit Sharding nicht unterstützt",
+    "compressionAlgorithm": "Komprimierungsalgorithmus",
+    "compressionLevel": "Komprimierungsstufe",
+    "responsibleNodeShardedTitle": "In Datenbanken mit Sharding nicht unterstützt",
+    "responsibleNodeTitle": "Aktivieren, um einen verantwortlichen Knoten für den Task festzulegen",
+    "responsibleNodeToggle": "Verantwortlichen Knoten festlegen",
+    "maxReadOpsTitle": "Mit dieser Einstellung begrenzen Sie die Auswirkungen von Backups auf die Leistung der Datenbank.",
+    "maxReadOpsToggle": "Maximale Leseoperationen pro Sekunde festlegen",
+    "maxReadOpsLabel": "Maximale Leseoperationen pro Sekunde",
+    "maxReadOpsPlaceholder": "Maximale Leseoperationen pro Sekunde eingeben",
+    "excludeIndexesTitle": "Nur Indexdefinitionen sichern. Die Indizes werden bei der Wiederherstellung aus diesen Definitionen neu aufgebaut.",
+    "excludeIndexes": "Indexdaten ausschließen"
+  },
+  "schedule": {
+    "heading": "Zeitplan",
+    "full": "Vollständig",
+    "enableFull": "Vollständiges Backup aktivieren",
+    "incremental": "Inkrementell",
+    "enableIncremental": "Inkrementelles Backup aktivieren"
+  },
+  "retention": {
+    "heading": "Aufbewahrungsrichtlinie",
+    "limitByAge": "Anzahl der Backups nach Alter begrenzen",
+    "minimumRetentionTime": "Mindestaufbewahrungszeit"
+  },
+  "encryption": {
+    "heading": "Verschlüsselung",
+    "encryptBackup": "Backup verschlüsseln",
+    "allowUnencrypted": "Unverschlüsseltes Backup für verschlüsselte Datenbank zulassen",
+    "modeLabel": "Verschlüsselungsmodus",
+    "modePlaceholder": "Typ des Verschlüsselungsschlüssels auswählen..",
+    "currentKey": "Aktueller Verschlüsselungsschlüssel",
+    "currentKeyTitle": "Dieser Schlüssel ist derzeit in Verwendung",
+    "changeKey": "Verschlüsselungsschlüssel ändern",
+    "keyConfigurationHeading": "Konfiguration des Verschlüsselungsschlüssels",
+    "selectNewKeyHeading": "Neuen Verschlüsselungsschlüssel auswählen"
+  },
+  "destinationDisabled": "Das Ziel wurde vom Administrator deaktiviert"
+}

@@ -1,0 +1,7 @@
+{
+    "title": "Rappel du dernier build",
+    "newBuildAvailable": "Un nouveau build ({{build}}) est disponible au",
+    "download": "téléchargement",
+    "error": "Une erreur s'est produite.",
+    "mute": "Ignorer pendant une semaine"
+}

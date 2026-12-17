@@ -1,0 +1,35 @@
+{
+    "title": "未使用的資料庫 ID",
+    "copied": "已將 {{id}} 複製到剪貼簿",
+    "usedIds": {
+        "heading": "已使用的 ID",
+        "copyTitle": "複製 ID",
+        "nodeTitle": "節點 {{nodeTag}}",
+        "shardTitle": "分片 {{shardNumber}}"
+    },
+    "unusedIds": {
+        "heading": "未使用的 ID",
+        "removeAll": "全部移除",
+        "removeAllTitle": "從清單中移除所有未使用的 ID",
+        "info": "為新增或修改的文件產生 Change Vector 時，不會使用未使用的資料庫 ID",
+        "placeholder": "輸入要新增的資料庫 ID",
+        "addButton": "新增 ID",
+        "addButtonTitle": "將 ID 新增到清單",
+        "empty": "尚未新增未使用的 ID",
+        "copyTitle": "複製到剪貼簿",
+        "removeTitle": "移除"
+    },
+    "potentialIds": {
+        "heading": "可新增到清單的 ID",
+        "addAll": "全部新增",
+        "addAllTitle": "將所有可能未使用的 ID 新增到清單",
+        "alreadyAdded": "此 ID 已新增到清單",
+        "copyTitle": "複製 ID"
+    },
+    "about": {
+        "usedIdsItem": "叢集中的每個資料庫執行個體都有自己的資料庫 ID（列在「<strong>已使用的 ID</strong>」下）。<br/> 這些 ID 用於建構資料庫中每份新增或修改的文件所產生的 Change Vector。",
+        "scenariosItem": "在某些情況下，例如從快照還原資料庫，或透過外部複寫工作從來源資料庫接收資料時，傳入文件的 Change Vector（其中包含來源資料庫 ID）會被加入目標資料庫的 Change Vector 中。",
+        "unusedIdsItem": "為避免使用這些在目前資料庫中已不相關的資料庫 ID，<br/> 請將它們新增到「<strong>未使用的 ID</strong>」清單，這樣建立新的 Change Vector 時就不會使用它們。",
+        "noteItem": "注意：<br/> 請勿將資料庫群組中其他節點目前正在使用的資料庫 ID 新增到此清單。"
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "connectionString": {
+        "nameAlreadyUsed": "Der Name des Connection-Strings wird bereits verwendet"
+    },
+    "authenticationType": {
+        "basic": "Basic",
+        "connectionString": "Connection-String",
+        "passwordless": "Ohne Passwort"
+    },
+    "azureQueueStorage": {
+        "requiredFields": "Bitte definieren Sie alle erforderlichen Felder: DefaultEndpointsProtocol, AccountName und AccountKey"
+    },
+    "elasticSearch": {
+        "auth": {
+            "none": "Keine Authentifizierung",
+            "basic": "Basic",
+            "apiKey": "API-Schlüssel",
+            "encodedApiKey": "Codierter API-Schlüssel",
+            "certificate": "Zertifikat"
+        },
+        "certificateNotUploaded": "Zertifikat nicht hochgeladen",
+        "uploadCertificateFailed": "Das Zertifikat konnte nicht hochgeladen werden",
+        "nodeUrlRequired": "Mindestens eine Elasticsearch-Knoten-URL ist erforderlich. Geben Sie die URL ein und klicken Sie auf „Hinzufügen“."
+    },
+    "kafka": {
+        "keyAndValueRequired": "Schlüssel und Wert sind erforderlich",
+        "bootstrapServerNoProtocol": "Ein Bootstrap-Server darf nicht mit http/https beginnen",
+        "bootstrapServersFormat": "Das Format muss lauten: 'hostA:portNumber,hostB:portNumber,...'",
+        "serverCertificateInfo": "Bei Verwendung des RavenDB-Serverzertifikats werden folgende <strong>Konfigurationsoptionen</strong> automatisch gesetzt:"
+    },
+    "olap": {
+        "destinationRequired": "Bitte wählen Sie mindestens ein Ziel aus"
+    },
+    "raven": {
+        "discoveryUrlRequired": "Mindestens eine Discovery-URL ist erforderlich"
+    },
+    "sql": {
+        "deprecatedProvider": "VERALTET: {{provider}}",
+        "connectionStringPlaceholder": "Connection-String eingeben",
+        "connectionStringForProviderPlaceholder": "Vollständigen Connection-String eingeben für: {{provider}}"
+    },
+    "databaseSettings": {
+        "noDescription": "Keine Beschreibung verfügbar",
+        "databaseValueDeleted": "<Datenbankwert gelöscht>",
+        "minValue": "Bitte geben Sie einen Wert größer oder gleich {{min}} ein"
+    },
+    "discoveryUrl": {
+        "httpsNotSupported": "Eine Verbindung von einem ungesicherten Server (http) zu einem gesicherten Server (https) wird nicht unterstützt."
+    }
+}

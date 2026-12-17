@@ -1,0 +1,60 @@
+{
+  "sharded": {
+    "featureNotAvailable": "功能不可用",
+    "notAvailable": "<icon/> 分片資料庫不支援從其他 RavenDB 伺服器移轉資料"
+  },
+  "title": "從其他 RavenDB 伺服器移轉資料",
+  "overwriteWarning": "注意：移轉將覆寫所有現有文件和索引。",
+  "serverUrl": {
+    "label": "伺服器 URL",
+    "placeholder": "來源伺服器 URL"
+  },
+  "skipServerCertificateValidation": "略過伺服器憑證驗證",
+  "serverVersion": "伺服器版本",
+  "resourceType": {
+    "label": "資源類型",
+    "database": "資料庫"
+  },
+  "resourceName": {
+    "label_database": "資料庫名稱",
+    "label_fileSystem": "檔案系統名稱",
+    "placeholder_database": "來源資料庫名稱",
+    "placeholder_fileSystem": "來源檔案系統名稱"
+  },
+  "authentication": {
+    "label": "驗證方式",
+    "none": "無",
+    "apiKey": "API 金鑰",
+    "windowsCredentials": "Windows 認證資訊",
+    "userName": "使用者名稱",
+    "password": "密碼",
+    "domain": "網域",
+    "basicOverUnsecuredHttp": "允許透過不安全的 HTTP 使用基本驗證"
+  },
+  "include": {
+    "documents": "包含文件",
+    "legacyAttachments": "包含舊版附件",
+    "attachments": "包含附件",
+    "counters": "包含計數器",
+    "timeSeries": "包含時間序列",
+    "revisions": "包含修訂",
+    "conflicts": "包含衝突",
+    "indexes": "包含索引",
+    "indexHistory": "包含索引歷程記錄",
+    "removeAnalyzers": "移除分析器",
+    "identities": "包含識別值",
+    "compareExchange": "包含 Compare Exchange",
+    "subscriptions": "包含訂閱",
+    "configuration": "包含組態和持續性工作",
+    "customize": "自訂",
+    "ongoingTasksDisabled": "匯入的持續性工作預設為停用狀態。"
+  },
+  "advanced": {
+    "title": "進階",
+    "useTransformScript": "使用轉換指令碼",
+    "transformScriptInfo": "轉換指令碼以 JavaScript 撰寫",
+    "disabledReason": "輸入有效的 RavenDB 伺服器 URL 後才能使用進階區段",
+    "button": "進階"
+  },
+  "migrate": "移轉資料庫"
+}

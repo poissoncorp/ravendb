@@ -1,0 +1,25 @@
+{
+    "filterPlaceholder": "Filtern",
+    "term": "Term: {{term}}",
+    "export": "Exportieren",
+    "suspendTitle": "Der Cluster-Observer trifft keine Entscheidungen",
+    "suspend": "Cluster-Observer anhalten",
+    "resume": "Cluster-Observer fortsetzen",
+    "columns": {
+        "date": "Datum",
+        "database": "Datenbank",
+        "message": "Nachricht"
+    },
+    "termChanged": "Der Term hat sich geändert. Ihre Ergebnisse sind veraltet.",
+    "termChangedRefresh": "Aktualisieren.",
+    "leaderOnly": "Einträge des Cluster-Observer-Logs sind nur auf dem <strong>Leader</strong>-Knoten verfügbar.",
+    "noEntries": "Keine Einträge gefunden.",
+    "confirm": {
+        "title": "Sind Sie sicher?",
+        "no": "Nein",
+        "suspend": "Möchten Sie den Cluster-Observer anhalten?",
+        "suspendButton": "Ja, anhalten",
+        "resume": "Möchten Sie den Cluster-Observer fortsetzen?",
+        "resumeButton": "Ja, fortsetzen"
+    }
+}

@@ -1,0 +1,45 @@
+{
+  "title": "冲突解决",
+  "loadError": "无法加载冲突解决设置",
+  "finishEditingHint": "保存前请先完成所有脚本的编辑",
+  "addScriptButton": "新增",
+  "addScriptTitle": "添加新的冲突解决脚本",
+  "scriptsHeading": "按集合设置的脚本",
+  "noScripts": "未定义任何脚本",
+  "resolveToLatestSwitch": "如果集合未定义脚本，则使用最新版本解决冲突",
+  "script": {
+    "collectionNameFallback": "集合名称",
+    "notSaved": "脚本尚未保存",
+    "lastModified": "上次修改时间",
+    "newMark": "（新）",
+    "collectionLabel": "集合",
+    "collectionPlaceholder": "选择集合（或输入新集合）",
+    "scriptLabel": "脚本",
+    "syntaxButton": "语法",
+    "submit_add": "添加",
+    "submit_update": "更新",
+    "submitTitle_add": "添加脚本",
+    "submitTitle_update": "更新脚本",
+    "discard": "放弃",
+    "discardTitle": "放弃更改",
+    "editTitle": "编辑此脚本",
+    "deleteTitle": "删除此脚本",
+    "hideTitle": "隐藏此脚本",
+    "showTitle": "显示此脚本",
+    "nameUsed": "此集合名称已被使用"
+  },
+  "syntax": {
+    "conflictedDocuments": "存在冲突的文档",
+    "script": "脚本",
+    "result": "冲突解决结果"
+  },
+  "about": {
+    "intro": "由于 RavenDB 允许在集群中的任意节点写入，<br/>同一文档在两个不同节点上被并发更新时，可能会产生冲突。",
+    "behavior": "在此视图中，可以<strong>定义服务器在文档发生冲突时的行为</strong>。<br/>检测到冲突时，服务器会按以下流程尝试解决：",
+    "scriptItem": "如果为该集合定义了解决脚本（JavaScript 函数），<br/>将使用该脚本解决冲突。<br/>可用的脚本变量和示例请参见所提供的帮助文档链接。",
+    "noScriptItem": "否则，未定义脚本时：",
+    "latestOnItem": "如果“<strong>解决为最新版本</strong>”开关已开启：<br/>服务器会将冲突解决为最新的文档版本。",
+    "latestOffItem": "如果开关已关闭：<br/>冲突不会自动解决。<br/>可在 Studio 的<a>冲突视图</a>中手动解决冲突。",
+    "docsLink": "帮助文档 - 冲突解决"
+  }
+}

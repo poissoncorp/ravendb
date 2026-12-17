@@ -1,0 +1,38 @@
+{
+  "aiAssistant": {
+    "giveConsentFailed": "Não foi possível dar consentimento ao assistente de IA. {{reason}}"
+  },
+  "validation": {
+    "required": "Obrigatório",
+    "invalidNumber": "Informe um número válido",
+    "invalidText": "Informe um texto válido",
+    "invalidValue": "Informe um valor válido",
+    "invalidUrl": "Informe uma URL válida",
+    "invalidEmail": "Informe um e-mail válido",
+    "exactLength_one": "Informe exatamente {{count}} caractere",
+    "exactLength_many": "Informe exatamente {{count}} caracteres",
+    "exactLength_other": "Informe exatamente {{count}} caracteres",
+    "minLength_one": "Informe pelo menos {{count}} caractere",
+    "minLength_many": "Informe pelo menos {{count}} caracteres",
+    "minLength_other": "Informe pelo menos {{count}} caracteres",
+    "maxLength_one": "O texto não pode ter mais de {{count}} caractere",
+    "maxLength_many": "O texto não pode ter mais de {{count}} caracteres",
+    "maxLength_other": "O texto não pode ter mais de {{count}} caracteres",
+    "trim": "Remova os espaços em branco",
+    "integer": "Informe um número inteiro",
+    "positive": "Informe um número positivo",
+    "minNumber": "O valor deve ser maior ou igual a {{min}}",
+    "maxNumber": "O valor deve ser menor ou igual a {{max}}",
+    "minDate": "O valor deve ser {{min}} ou posterior",
+    "maxDate": "O valor deve ser {{max}} ou anterior",
+    "minItems_one": "A lista deve conter pelo menos {{count}} item",
+    "minItems_many": "A lista deve conter pelo menos {{count}} itens",
+    "minItems_other": "A lista deve conter pelo menos {{count}} itens",
+    "maxItems_one": "A lista deve conter no máximo {{count}} item",
+    "maxItems_many": "A lista deve conter no máximo {{count}} itens",
+    "maxItems_other": "A lista deve conter no máximo {{count}} itens",
+    "invalidBase64": "Informe uma string base64 válida",
+    "invalidIpv4": "Informe um endereço IPv4 válido",
+    "invalidPhone": "Informe um número de telefone válido"
+  }
+}

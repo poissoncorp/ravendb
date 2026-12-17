@@ -1,0 +1,45 @@
+{
+  "title": "Resolución de conflictos",
+  "loadError": "No se pudo cargar la resolución de conflictos",
+  "finishEditingHint": "Termina de editar todos los scripts antes de guardar",
+  "addScriptButton": "Agregar nuevo",
+  "addScriptTitle": "Agregar un nuevo script de resolución de conflictos",
+  "scriptsHeading": "Scripts por colección",
+  "noScripts": "No se ha definido ningún script",
+  "resolveToLatestSwitch": "Si no hay script definido para una colección, resolver el conflicto con la versión más reciente",
+  "script": {
+    "collectionNameFallback": "Nombre de la colección",
+    "notSaved": "El script aún no se ha guardado",
+    "lastModified": "Última modificación",
+    "newMark": "(nuevo)",
+    "collectionLabel": "Colección",
+    "collectionPlaceholder": "Selecciona una colección (o introduce una nueva)",
+    "scriptLabel": "Script",
+    "syntaxButton": "Sintaxis",
+    "submit_add": "Agregar",
+    "submit_update": "Actualizar",
+    "submitTitle_add": "Agregar script",
+    "submitTitle_update": "Actualizar script",
+    "discard": "Descartar",
+    "discardTitle": "Descartar cambios",
+    "editTitle": "Editar este script",
+    "deleteTitle": "Eliminar este script",
+    "hideTitle": "Ocultar este script",
+    "showTitle": "Mostrar este script",
+    "nameUsed": "Este nombre de colección ya está en uso"
+  },
+  "syntax": {
+    "conflictedDocuments": "Documentos en conflicto",
+    "script": "Script",
+    "result": "Resultado de la resolución del conflicto"
+  },
+  "about": {
+    "intro": "Como RavenDB acepta escrituras en cualquier nodo del clúster,<br/> puede producirse un conflicto cuando el mismo documento se actualiza simultáneamente en dos nodos distintos.",
+    "behavior": "En esta vista puedes <strong>definir el comportamiento del servidor</strong> ante un conflicto entre documentos.<br/>Cuando se detecta un conflicto, el servidor intenta resolverlo con el siguiente flujo:",
+    "scriptItem": "Si hay un script de resolución (una función de JavaScript) definido para la colección,<br/> se usa para resolver el conflicto.<br/> Consulta las variables disponibles en los scripts y ejemplos en el enlace de documentación.",
+    "noScriptItem": "Si no hay ningún script definido:",
+    "latestOnItem": "Si el interruptor “<strong>Resolver con la versión más reciente</strong>” está activado:<br/>el servidor resuelve el conflicto con la versión más reciente del documento.",
+    "latestOffItem": "Si el interruptor está desactivado:<br/> el conflicto no se resuelve automáticamente.<br/> Puedes resolverlo manualmente desde la <a>vista de conflictos</a> de Studio.",
+    "docsLink": "Documentación - Resolución de conflictos"
+  }
+}

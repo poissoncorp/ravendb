@@ -1,0 +1,7 @@
+{
+    "deleteConfirm": "次のカスタムアナライザーを<span>削除</span>しようとしています:",
+    "deleteConfirm_serverWide": "次のサーバー全体のカスタムアナライザーを<span>削除</span>しようとしています:",
+    "validation": {
+        "classNameMismatch": "クラス名は上のアナライザー名と同じにしてください"
+    }
+}

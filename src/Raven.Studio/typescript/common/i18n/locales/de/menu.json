@@ -1,0 +1,540 @@
+{
+  "documents": {
+    "title": "Dokumente",
+    "allDocuments": "Alle Dokumente",
+    "allRevisions": {
+      "title": "Alle Revisionen",
+      "revisions": "Revisionen"
+    },
+    "revisionsBin": "Revisionspapierkorb",
+    "patch": "Patch",
+    "query": "Abfrage",
+    "editDocument": {
+      "title": "Dokument bearbeiten",
+      "addNew": "Neues Dokument hinzufügen",
+      "create": "Dokument erstellen"
+    },
+    "editTimeSeries": "Zeitreihe bearbeiten",
+    "identities": {
+      "title": "Identities",
+      "addNew": "Neue Identity hinzufügen",
+      "create": "Identity erstellen"
+    },
+    "compareExchange": "Compare Exchange",
+    "editCompareExchange": {
+      "title": "Compare-Exchange-Wert bearbeiten",
+      "addNew": "Neuen Compare-Exchange-Wert hinzufügen",
+      "create": "Compare-Exchange-Wert erstellen"
+    },
+    "conflicts": "Konflikte"
+  },
+  "indexes": {
+    "title": "Indizes",
+    "query": "Abfrage",
+    "listOfIndexes": {
+      "title": "Liste der Indizes",
+      "setPriority": "Priorität festlegen",
+      "setLowPriority": "Niedrige Priorität festlegen",
+      "setNormalPriority": "Normale Priorität festlegen",
+      "setHighPriority": "Hohe Priorität festlegen",
+      "setLockMode": "Sperrmodus festlegen",
+      "unlockIndex": "Index entsperren",
+      "lockIndex": "Index sperren",
+      "setState": "Status festlegen",
+      "startIndexing": "Indizierung starten",
+      "disableIndexing": "Indizierung deaktivieren",
+      "pauseIndexingUntilRestart": "Indizierung bis zum Neustart pausieren",
+      "deleteIndex": "Index löschen",
+      "removeIndex": "Index entfernen",
+      "editIndex": "Index bearbeiten",
+      "resetIndex": "Index zurücksetzen (neu aufbauen)",
+      "resetInPlace": "An Ort und Stelle zurücksetzen",
+      "resetSideBySide": "Side-by-Side zurücksetzen",
+      "exportIndexes": "Indizes exportieren",
+      "importIndexes": "Indizes importieren"
+    },
+    "indexingPerformance": {
+      "title": "Indizierungsleistung",
+      "tooltip": "Zeigt Details zur Indizierungsleistung an",
+      "exportPerformance": "Indizierungsleistung exportieren",
+      "importPerformance": "Indizierungsleistung importieren"
+    },
+    "mapReduceVisualizer": "Map-Reduce-Visualisierung",
+    "indexCleanup": {
+      "title": "Index-Bereinigung",
+      "mergeIndexes": "Indizes zusammenführen",
+      "removeSubIndexes": "Teilindizes entfernen",
+      "deleteSubIndexes": "Teilindizes löschen",
+      "removeUnusedIndexes": "Nicht verwendete Indizes entfernen",
+      "deleteUnusedIndexes": "Nicht verwendete Indizes löschen",
+      "unmergableIndexes": "Nicht zusammenführbare Indizes"
+    },
+    "indexErrors": "Indexfehler",
+    "addNewIndex": {
+      "title": "Neuen Index hinzufügen",
+      "createIndex": "Index erstellen"
+    },
+    "editIndex": "Index bearbeiten",
+    "terms": "Terme"
+  },
+  "tasks": {
+    "title": "Tasks",
+    "backups": "Backups",
+    "backupTask": {
+      "title": "Backup-Task",
+      "addNew": "Neuen Backup-Task hinzufügen",
+      "createManual": "Manuellen Backup-Task erstellen",
+      "addNewPeriodic": "Neuen periodischen Backup-Task hinzufügen",
+      "createPeriodic": "Periodischen Backup-Task erstellen"
+    },
+    "ongoingTasks": {
+      "title": "Laufende Tasks",
+      "hub": "Hub",
+      "sink": "Sink",
+      "subscription": "Subscription",
+      "replication": "Replikation",
+      "enableTask": "Datenbank-Task aktivieren",
+      "disableTask": "Datenbank-Task deaktivieren",
+      "editTask": "Datenbank-Task bearbeiten",
+      "deleteTask": "Datenbank-Task löschen",
+      "removeTask": "Datenbank-Task entfernen"
+    },
+    "addNewOngoingTask": "Neuen laufenden Task hinzufügen",
+    "importData": {
+      "title": "Daten importieren",
+      "fromFile": "Datenbank aus Datei importieren",
+      "fromRavenDbServer": "Datenbank von RavenDB-Server importieren",
+      "fromCsv": "Dokumente aus CSV importieren",
+      "fromSql": "Dokumente aus SQL importieren",
+      "migrateDatabase": "Daten aus einer anderen Datenbank migrieren"
+    },
+    "exportDatabase": "Datenbank exportieren",
+    "createSampleData": "Beispieldaten erstellen",
+    "externalReplicationTask": {
+      "title": "Externer Replikations-Task",
+      "addNew": "Neuen externen Replikations-Task hinzufügen",
+      "create": "Externen Replikations-Task erstellen"
+    },
+    "replicationHubTask": {
+      "title": "Replication-Hub-Task",
+      "addNew": "Neuen Replication-Hub-Task hinzufügen",
+      "create": "Replication-Hub-Task erstellen"
+    },
+    "replicationSinkTask": {
+      "title": "Replication-Sink-Task",
+      "addNew": "Neuen Replication-Sink-Task hinzufügen",
+      "create": "Replication-Sink-Task erstellen"
+    },
+    "subscriptionTask": {
+      "title": "Subscription-Task",
+      "addNew": "Neuen Subscription-Task hinzufügen",
+      "create": "Subscription-Task erstellen"
+    },
+    "ravenEtlTask": {
+      "title": "RavenDB-ETL-Task",
+      "addNew": "Neuen RavenDB-ETL-Task hinzufügen",
+      "create": "RavenDB-ETL-Task erstellen"
+    },
+    "sqlEtlTask": {
+      "title": "SQL-ETL-Task",
+      "addNew": "Neuen SQL-ETL-Task hinzufügen",
+      "create": "SQL-ETL-Task erstellen"
+    },
+    "snowflakeEtlTask": {
+      "title": "Snowflake-ETL-Task",
+      "addNew": "Neuen Snowflake-ETL-Task hinzufügen",
+      "create": "Snowflake-ETL-Task erstellen"
+    },
+    "olapEtlTask": {
+      "title": "OLAP-ETL-Task",
+      "addNew": "Neuen OLAP-ETL-Task hinzufügen",
+      "create": "OLAP-ETL-Task erstellen"
+    },
+    "elasticSearchEtlTask": {
+      "title": "Elasticsearch-ETL-Task",
+      "addNew": "Neuen Elasticsearch-ETL-Task hinzufügen",
+      "create": "Elasticsearch-ETL-Task erstellen"
+    },
+    "kafkaEtlTask": {
+      "title": "Kafka-ETL-Task",
+      "addNew": "Neuen Kafka-ETL-Task hinzufügen",
+      "create": "Kafka-ETL-Task erstellen"
+    },
+    "rabbitMqEtlTask": {
+      "title": "RabbitMQ-ETL-Task",
+      "addNew": "Neuen RabbitMQ-ETL-Task hinzufügen",
+      "create": "RabbitMQ-ETL-Task erstellen"
+    },
+    "azureQueueStorageEtlTask": {
+      "title": "Azure-Queue-Storage-ETL-Task",
+      "addNew": "Neuen Azure-Queue-Storage-ETL-Task hinzufügen",
+      "create": "Azure-Queue-Storage-ETL-Task erstellen"
+    },
+    "amazonSqsEtlTask": {
+      "title": "Amazon-SQS-ETL-Task",
+      "addNew": "Neuen Amazon-SQS-ETL-Task hinzufügen",
+      "create": "Amazon-SQS-ETL-Task erstellen"
+    },
+    "embeddingsGenerationTask": {
+      "title": "Task zur Embeddings-Generierung",
+      "addNew": "Neuen Task zur Embeddings-Generierung hinzufügen",
+      "create": "Task zur Embeddings-Generierung erstellen"
+    },
+    "genAiTask": {
+      "title": "GenAI-Task",
+      "addNew": "Neuen GenAI-Task hinzufügen",
+      "create": "GenAI-Task erstellen"
+    },
+    "kafkaSinkTask": {
+      "title": "Kafka-Sink-Task",
+      "addNew": "Neuen Kafka-Sink-Task hinzufügen",
+      "create": "Kafka-Sink-Task erstellen"
+    },
+    "rabbitMqSinkTask": {
+      "title": "RabbitMQ-Sink-Task",
+      "addNew": "Neuen RabbitMQ-Sink-Task hinzufügen",
+      "create": "RabbitMQ-Sink-Task erstellen"
+    },
+    "azureServiceBusSinkTask": {
+      "title": "Azure-Service-Bus-Sink-Task",
+      "addNew": "Neuen Azure-Service-Bus-Sink-Task hinzufügen",
+      "create": "Azure-Service-Bus-Sink-Task erstellen"
+    },
+    "taskErrors": "Task-Fehler",
+    "cdcSinkTask": {
+      "title": "CDC-Sink-Task",
+      "addNew": "Neuen CDC-Sink-Task hinzufügen",
+      "create": "CDC-Sink-Task erstellen"
+    }
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "databaseSettings": "Datenbankeinstellungen",
+    "connectionStrings": {
+      "title": "Connection-Strings",
+      "addNew": "Neuen Connection-String hinzufügen",
+      "create": "Connection-String erstellen",
+      "delete": "Connection-String löschen",
+      "remove": "Connection-String entfernen",
+      "edit": "Connection-String bearbeiten",
+      "test": "Connection-String testen"
+    },
+    "conflictResolution": "Konfliktlösung",
+    "clientConfiguration": {
+      "title": "Client-Konfiguration",
+      "identityPartsSeparator": "Trennzeichen für Identity-Teile",
+      "maxNumberOfRequestsPerSession": "Maximale Anzahl von Anfragen pro Session",
+      "loadBalanceBehavior": "Verhalten der Lastverteilung",
+      "seed": "Seed",
+      "readBalanceBehavior": "Verhalten der Leselastverteilung"
+    },
+    "studioConfiguration": {
+      "title": "Studio-Konfiguration",
+      "databaseEnvironment": "Datenbankumgebung",
+      "disableCreatingNewAutoIndexes": "Erstellen neuer Auto-Indizes deaktivieren"
+    },
+    "documentRefresh": {
+      "title": "Dokumentaktualisierung",
+      "enable": "Dokumentaktualisierung aktivieren",
+      "setCustomFrequency": "Eigene Aktualisierungshäufigkeit festlegen"
+    },
+    "documentExpiration": {
+      "title": "Dokumentablauf",
+      "enable": "Dokumentablauf aktivieren",
+      "setCustomFrequency": "Eigene Ablaufhäufigkeit festlegen"
+    },
+    "documentCompression": {
+      "title": "Dokumentkomprimierung",
+      "compressAllRevisions": "Revisionen für alle Collections komprimieren"
+    },
+    "documentSchema": "Dokumentschema",
+    "documentSchemaPlayground": "Dokumentschema-Playground",
+    "documentRevisions": {
+      "title": "Dokumentrevisionen",
+      "enforceConfiguration": "Revisionskonfiguration erzwingen",
+      "addNew": "Neue Revisionskonfiguration hinzufügen",
+      "create": "Revisionskonfiguration erstellen",
+      "delete": "Revisionskonfiguration löschen",
+      "remove": "Revisionskonfiguration entfernen",
+      "edit": "Revisionskonfiguration bearbeiten",
+      "enable": "Revisionskonfiguration aktivieren",
+      "disable": "Revisionskonfiguration deaktivieren"
+    },
+    "revisionsBinCleaner": {
+      "title": "Revisionspapierkorb-Bereinigung",
+      "setAutomaticConfiguration": "Automatische Konfiguration des Revisionspapierkorbs festlegen",
+      "configureRetentionPolicies": "Aufbewahrungsrichtlinien konfigurieren",
+      "viewCurrentConfiguration": "Aktuelle Konfiguration des Revisionspapierkorbs anzeigen"
+    },
+    "revertRevisions": "Revisionen zurücksetzen",
+    "dataArchival": {
+      "title": "Datenarchivierung",
+      "enable": "Datenarchivierung aktivieren",
+      "setCustomFrequency": "Eigene Archivierungshäufigkeit festlegen"
+    },
+    "remoteAttachments": {
+      "title": "Remote-Anhänge",
+      "enable": "Remote-Anhänge aktivieren",
+      "turnOn": "Remote-Anhänge einschalten",
+      "activate": "Remote-Anhänge aktivieren",
+      "addNewDestination": "Neues Ziel hinzufügen",
+      "createDestination": "Ziel erstellen",
+      "addRemoteDestination": "Remote-Ziel hinzufügen",
+      "newAttachmentDestination": "Neues Anhangsziel",
+      "deleteDestination": "Ziel löschen",
+      "removeDestination": "Ziel entfernen",
+      "removeRemoteDestination": "Remote-Ziel entfernen",
+      "deleteRemoteAttachment": "Remote-Anhang löschen"
+    },
+    "timeSeries": {
+      "title": "Zeitreihen",
+      "enable": "Zeitreihen aktivieren",
+      "disable": "Zeitreihen deaktivieren",
+      "policyCheckFrequency": "Häufigkeit der Richtlinienprüfung",
+      "delete": "Zeitreihen löschen",
+      "remove": "Zeitreihen entfernen",
+      "edit": "Zeitreihen bearbeiten",
+      "addNewCollectionConfiguration": "Neue Collection-spezifische Konfiguration hinzufügen",
+      "createCollectionConfiguration": "Collection-spezifische Konfiguration erstellen"
+    },
+    "customSorters": {
+      "title": "Benutzerdefinierte Sorter",
+      "addNew": "Neuen benutzerdefinierten Sorter hinzufügen",
+      "create": "Benutzerdefinierten Sorter erstellen",
+      "delete": "Benutzerdefinierten Sorter löschen",
+      "remove": "Benutzerdefinierten Sorter entfernen",
+      "edit": "Benutzerdefinierten Sorter bearbeiten",
+      "test": "Benutzerdefinierten Sorter testen"
+    },
+    "customAnalyzers": {
+      "title": "Benutzerdefinierte Analyzer",
+      "addNew": "Neuen benutzerdefinierten Analyzer hinzufügen",
+      "create": "Benutzerdefinierten Analyzer erstellen",
+      "delete": "Benutzerdefinierten Analyzer löschen",
+      "remove": "Benutzerdefinierten Analyzer entfernen",
+      "edit": "Benutzerdefinierten Analyzer bearbeiten"
+    },
+    "manageDatabaseGroup": {
+      "title": "Datenbankgruppe verwalten",
+      "addNode": "Knoten hinzufügen",
+      "reorderNodes": "Knoten neu anordnen",
+      "allowDynamicDistribution": "Dynamische Datenbankverteilung zulassen",
+      "addShard": "Shard hinzufügen",
+      "deleteFromGroup": "Aus Gruppe löschen",
+      "removeFromGroup": "Aus Gruppe entfernen"
+    },
+    "integrations": {
+      "title": "Integrationen",
+      "postgreSqlCredentials": "Zugangsdaten für das PostgreSQL-Protokoll",
+      "addNewCredentials": "Neue Zugangsdaten hinzufügen",
+      "createCredentials": "Zugangsdaten erstellen",
+      "deleteCredentials": "Zugangsdaten löschen",
+      "removeCredentials": "Zugangsdaten entfernen"
+    },
+    "advanced": "Erweitert",
+    "databaseRecord": "Database Record",
+    "unusedDatabaseIds": "Nicht verwendete Datenbank-IDs"
+  },
+  "stats": {
+    "title": "Statistiken",
+    "ioStats": {
+      "title": "I/O-Statistiken",
+      "tooltip": "Zeigt den Status der I/O-Metriken an",
+      "export": "I/O-Statistiken exportieren",
+      "import": "I/O-Statistiken importieren"
+    },
+    "storageReport": "Speicherbericht",
+    "bucketsReport": "Bucket-Bericht",
+    "runningQueries": "Laufende Abfragen",
+    "ongoingTaskStats": {
+      "title": "Statistiken laufender Tasks",
+      "export": "Statistiken laufender Tasks exportieren",
+      "import": "Statistiken laufender Tasks importieren"
+    },
+    "advanced": "Erweitert",
+    "tombstones": {
+      "title": "Tombstones",
+      "forceCleanup": "Bereinigung erzwingen"
+    },
+    "debug": "Debug"
+  },
+  "aiHub": {
+    "title": "KI-Hub",
+    "connectionStrings": "KI-Connection-Strings",
+    "agents": "KI-Agenten",
+    "agent": {
+      "title": "KI-Agent",
+      "addNew": "Neuen KI-Agenten hinzufügen",
+      "create": "KI-Agenten erstellen"
+    },
+    "agentChat": "KI-Agent-Chat",
+    "tasks": "KI-Tasks",
+    "taskStats": "KI-Task-Statistiken",
+    "taskErrors": "KI-Task-Fehler"
+  },
+  "server": "Server",
+  "databases": {
+    "title": "Datenbanken",
+    "addNew": "Neue Datenbank hinzufügen",
+    "create": "Datenbank erstellen",
+    "restoreFromBackup": "Datenbank aus Backup wiederherstellen",
+    "disable": "Datenbank deaktivieren",
+    "enable": "Datenbank aktivieren",
+    "pauseIndexingUntilRestart": "Indizierung bis zum Neustart pausieren",
+    "disableIndexing": "Indizierung deaktivieren",
+    "resumeIndexing": "Indizierung fortsetzen",
+    "restart": "Datenbank neu starten",
+    "compact": "Datenbank kompaktieren",
+    "delete": "Datenbank löschen",
+    "remove": "Datenbank entfernen",
+    "allowDelete": "Löschen der Datenbank zulassen",
+    "preventDelete": "Löschen der Datenbank verhindern"
+  },
+  "clusterDashboard": {
+    "title": "Cluster-Dashboard",
+    "addWidgets": "Widgets zum Board hinzufügen",
+    "deleteWidget": "Widget vom Board löschen",
+    "removeWidget": "Widget vom Board entfernen",
+    "maximizeWidget": "Widget maximieren"
+  },
+  "manageServer": {
+    "title": "Server verwalten",
+    "cluster": {
+      "title": "Cluster",
+      "clusterTopology": "Cluster-Topologie",
+      "deleteNode": "Knoten aus Cluster löschen",
+      "removeNode": "Knoten aus Cluster entfernen",
+      "reassignCores": "Kerne neu zuweisen",
+      "forceTimeout": "Timeout erzwingen"
+    },
+    "addClusterNode": {
+      "title": "Cluster-Knoten hinzufügen",
+      "addNew": "Neuen Cluster-Knoten hinzufügen",
+      "create": "Cluster-Knoten erstellen"
+    },
+    "clientConfiguration": {
+      "title": "Client-Konfiguration",
+      "identityPartsSeparator": "Trennzeichen für Identity-Teile",
+      "maxNumberOfRequestsPerSession": "Maximale Anzahl von Anfragen pro Session",
+      "loadBalanceBehavior": "Verhalten der Lastverteilung",
+      "seed": "Seed",
+      "readBalanceBehavior": "Verhalten der Leselastverteilung"
+    },
+    "studioConfiguration": {
+      "title": "Studio-Konfiguration",
+      "serverEnvironment": "Serverumgebung",
+      "defaultReplicationFactor": "Standard-Replikationsfaktor",
+      "collapseDocuments": "Dokumente beim Öffnen einklappen",
+      "gatherUsageStatistics": "Das Studio durch anonyme Nutzungsstatistiken verbessern helfen"
+    },
+    "serverSettings": "Servereinstellungen",
+    "adminJsConsole": "Admin-JS-Konsole",
+    "userAccessManagement": {
+      "title": "Benutzerzugriffsverwaltung",
+      "certificates": "Zertifikate"
+    },
+    "serverWideTasks": {
+      "title": "Serverweite Tasks",
+      "externalReplication": "Serverweite externe Replikation",
+      "periodicBackup": "Serverweites periodisches Backup"
+    },
+    "addServerWideTask": {
+      "title": "Serverweiten Task hinzufügen",
+      "addNew": "Neuen serverweiten Task hinzufügen",
+      "create": "Serverweiten Task erstellen"
+    },
+    "editServerWideBackup": {
+      "title": "Serverweiten Backup-Task bearbeiten",
+      "addNew": "Neuen serverweiten Backup-Task hinzufügen",
+      "create": "Serverweiten Backup-Task erstellen"
+    },
+    "editServerWideExternalReplication": {
+      "title": "Serverweiten externen Replikations-Task bearbeiten",
+      "addNew": "Neuen serverweiten externen Replikations-Task hinzufügen",
+      "create": "Serverweiten externen Replikations-Task erstellen"
+    },
+    "serverWideAnalyzers": {
+      "title": "Serverweite Analyzer",
+      "addNew": "Neuen serverweiten benutzerdefinierten Analyzer hinzufügen",
+      "create": "Serverweiten benutzerdefinierten Analyzer erstellen",
+      "edit": "Serverweiten benutzerdefinierten Analyzer bearbeiten",
+      "delete": "Serverweiten benutzerdefinierten Analyzer löschen",
+      "remove": "Serverweiten benutzerdefinierten Analyzer entfernen"
+    },
+    "serverWideSorters": {
+      "title": "Serverweite Sorter",
+      "addNew": "Neuen serverweiten benutzerdefinierten Sorter hinzufügen",
+      "create": "Serverweiten benutzerdefinierten Sorter erstellen",
+      "edit": "Serverweiten benutzerdefinierten Sorter bearbeiten",
+      "delete": "Serverweiten benutzerdefinierten Sorter löschen",
+      "remove": "Serverweiten benutzerdefinierten Sorter entfernen"
+    },
+    "serverWideConnectionStrings": {
+      "title": "Serverweite Connection-Strings",
+      "addNew": "Neuen serverweiten Connection-String hinzufügen",
+      "create": "Serverweiten Connection-String erstellen",
+      "edit": "Serverweiten Connection-String bearbeiten",
+      "delete": "Serverweiten Connection-String löschen",
+      "remove": "Serverweiten Connection-String entfernen"
+    },
+    "debug": "Debug",
+    "adminLogs": {
+      "title": "Admin-Logs",
+      "exportLogs": "Logs exportieren",
+      "downloadLogs": "Logs herunterladen"
+    },
+    "trafficWatch": {
+      "title": "Traffic Watch",
+      "exportLogs": "Traffic-Logs exportieren"
+    },
+    "debugPackage": {
+      "title": "Debug-Paket",
+      "create": "Debug-Paket erstellen",
+      "gatherDebugInfo": "Debug-Informationen sammeln",
+      "download": "Debug-Paket herunterladen"
+    },
+    "debugPackageAnalyzer": {
+      "title": "Debug-Paket-Analyzer",
+      "analyze": "Debug-Paket analysieren",
+      "upload": "Debug-Paket hochladen"
+    },
+    "storageReport": "Speicherbericht",
+    "ioStats": {
+      "title": "I/O-Statistiken",
+      "tooltip": "Zeigt den Status der I/O-Metriken an",
+      "export": "I/O-Statistiken exportieren",
+      "import": "I/O-Statistiken importieren"
+    },
+    "stackTraces": {
+      "title": "Stacktraces",
+      "capture": "Stacktrace erfassen",
+      "export": "Stacktraces exportieren",
+      "import": "Stacktraces importieren"
+    },
+    "runningQueries": "Laufende Abfragen",
+    "advanced": {
+      "title": "Erweitert",
+      "threadsRuntime": "Laufzeitinfos zu Threads",
+      "memoryMappedFiles": "Memory-Mapped-Dateien",
+      "observerLog": "Cluster-Observer-Log",
+      "recordTransactionCommands": "Transaktionsbefehle aufzeichnen",
+      "replayTransactionCommands": "Transaktionsbefehle wiedergeben"
+    }
+  },
+  "about": {
+    "title": "Info",
+    "license": "Lizenz",
+    "renewLicense": "Lizenz verlängern",
+    "replaceLicense": "Lizenz ersetzen",
+    "upgradeLicense": "Lizenz upgraden",
+    "forceUpdateLicense": "Lizenzaktualisierung erzwingen",
+    "licenseDetails": "Lizenzdetails",
+    "version": "Version",
+    "serverVersion": "Serverversion",
+    "softwareVersion": "Softwareversion",
+    "checkForUpdates": "Nach Updates suchen",
+    "support": "Support",
+    "sendFeedback": "Feedback senden"
+  },
+  "releaseNotes": "Versionshinweise"
+}

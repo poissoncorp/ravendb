@@ -1,0 +1,6 @@
+{
+  "killFailed": "クエリを強制終了できませんでした",
+  "errorQueryingIndex": "インデックスへのクエリ中にエラーが発生しました",
+  "indexNotFound": "インデックスが見つかりませんでした",
+  "incorrectSyntax": "クエリコマンドの構文が正しくありません"
+}

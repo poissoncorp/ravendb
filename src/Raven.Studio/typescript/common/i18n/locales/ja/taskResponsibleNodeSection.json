@@ -1,0 +1,8 @@
+{
+    "noNodesAvailable": "利用できるノードがないため、現在は担当ノードを選択できません。",
+    "responsibleNode": "担当ノード",
+    "selectNode": "担当ノードを選択",
+    "node": "ノード {{nodeTag}}",
+    "pinNodeTitle": "オンにすると、選択したノードを固定します",
+    "pinNode": "ノードを固定"
+}

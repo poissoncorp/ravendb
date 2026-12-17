@@ -1,0 +1,10 @@
+{
+  "heading_new": "Nouveau sorter personnalisé",
+  "heading_edit": "Modifier le sorter personnalisé",
+  "cancelTitle": "Retourner à la vue Sorters personnalisés",
+  "loadFromFileTitle": "Téléverser un sorter personnalisé depuis un fichier",
+  "nameLabel": "Nom du sorter",
+  "namePlaceholder": "Saisissez le nom du sorter",
+  "codeLabel": "Code :",
+  "notFound": "Sorter personnalisé introuvable : {{name}}"
+}

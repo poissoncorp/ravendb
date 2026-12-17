@@ -1,0 +1,34 @@
+{
+  "noData": "无数据",
+  "connecting": "正在连接...",
+  "notAvailable": "不可用",
+  "cpuUsage": {
+    "utilizedCores_other": "{{utilized}}/{{count}} 个核心",
+    "utilizedCoresNoData": "-/- 个核心",
+    "cores_other": "{{count}} 个核心",
+    "coresNoData": "- 个核心"
+  },
+  "memoryUsage": {
+    "extremelyLowMemoryMode": "极低内存模式",
+    "lowMemoryMode": "低内存模式"
+  },
+  "gcInfo": {
+    "heapFragmentation": "堆碎片",
+    "largeObjectHeap": "大对象堆",
+    "pinnedObjectHeap": "固定对象堆",
+    "pauseMinutes": "{{duration}} 分钟",
+    "pauseMs": "{{duration}} 毫秒"
+  },
+  "databaseOverview": {
+    "erroredIndexes_other": "{{value}} 个出错的索引",
+    "indexingErrors_other": "{{value}} 个索引错误",
+    "alerts_other": "{{value}} 条告警",
+    "performanceHints_other": "{{value}} 条性能提示",
+    "noBackupTask": "未定义备份任务",
+    "neverBackedUp": "从未备份",
+    "backupCreated": "已创建备份",
+    "disabled": "已禁用",
+    "offline": "离线",
+    "online": "在线"
+  }
+}

@@ -1,0 +1,33 @@
+{
+    "forcePathStyle": "パススタイルを強制する",
+    "forcePathStyleTitle": "S3 オブジェクトの URL にパススタイルを強制するかどうか（例: {https://{Bucket-Name}.{Server-URL} ではなく https://{Server-URL}/{Bucket-Name}）",
+    "disableChecksumValidation": "チェックサムの検証を無効にする",
+    "disableChecksumValidationTitle": "アップロード時の S3 チェックサムの検証を無効にします",
+    "customServerUrl": "カスタムサーバーの URL",
+    "bucketName": "バケット名",
+    "bucketInfo": {
+        "storageName": "バケット",
+        "targetOperationBackup": "バックアップ"
+    },
+    "remoteFolderName": "リモートフォルダー名",
+    "storageClass": "ストレージクラス",
+    "storageClassTitle": "ストレージクラスを選択",
+    "region": "リージョン",
+    "regionPlaceholder": "AWS リージョンを選択",
+    "accessKey": "アクセスキー",
+    "applicationKeyId": "アプリケーションキー ID",
+    "secretKey": "シークレットキー",
+    "applicationKey": "アプリケーションキー",
+    "sessionToken": "セッショントークン",
+    "viewHiddenCharactersTitle": "非表示の文字を表示",
+    "hideCharactersTitle": "文字を非表示",
+    "validation": {
+        "bucketNameLength": "バケット名は 3 文字以上 63 文字以内で入力してください",
+        "allowedCharacters": "使用できる文字は、小文字、数字、ピリオド、ダッシュです",
+        "bucketNameStart": "バケット名は数字または文字で始めてください",
+        "bucketNameEnd": "バケット名は数字または文字で終えてください",
+        "consecutivePeriods": "バケット名にピリオドを連続して含めることはできません",
+        "dashesNextToPeriods": "バケット名で、ダッシュをピリオドの隣に置くことはできません（例: 「-.」や「.-」）",
+        "ipAddress": "バケット名を IP アドレスの形式にすることはできません（例: 192.168.5.4）"
+    }
+}

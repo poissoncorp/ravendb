@@ -1,0 +1,46 @@
+{
+    "title": {
+        "register": "註冊授權",
+        "replace": "取代授權",
+        "expired": "授權已過期",
+        "renew": "更新授權"
+    },
+    "close": "關閉",
+    "currentLicenseId": "目前授權 ID",
+    "daysLeftToRegister_other": "距離註冊截止還剩 <strong class=\"text-warning\">{{count}}</strong> 天",
+    "error": {
+        "invalid": "授權無效",
+        "invalidWithMessage": "授權無效：{{message}}",
+        "expired": "授權已過期",
+        "expiredOn": "授權已於 {{date}} UTC {{icon}} 過期"
+    },
+    "selectOption": "請選取以下選項之一：",
+    "renew": {
+        "title": "更新授權",
+        "description": "按一下更新目前授權。<br>授權的到期日期將被延長。",
+        "sent": "更新後的授權已傳送至：<strong class=\"text-info\">{{email}}</strong><br/>新的到期日期：<strong class=\"text-info\">{{date}}</strong>",
+        "buttonTitle_sent": "請查收郵件中更新後的授權",
+        "buttonTitle_notSent": "按一下更新授權",
+        "button": "更新"
+    },
+    "forceUpdate": {
+        "title": "強制更新",
+        "description": "按一下套用為您設定的新到期日期。",
+        "buttonTitle": "按一下應用新的到期日期",
+        "button": "強制"
+    },
+    "submitLicense": {
+        "title": "提交授權",
+        "pasteRenewedKey": "請貼上郵件中收到的更新授權金鑰，然後按一下「提交」。",
+        "obtainNewLicense": "按一下此處<strong><a target=\"_blank\" href=\"{{url}}\">取得新授權。</a></strong><br>已有授權？請在下方貼上授權金鑰，然後按一下「提交」。",
+        "pasteKeyAfterRenew": "請在此貼上按一下「更新」後透過郵件收到的更新授權金鑰。",
+        "licenseKeyPlaceholder": "例如：\n{{sample}}"
+    },
+    "connectionToLicenseServer": "與授權伺服器的連線：",
+    "licenseServerUnreachable": "無法存取 RavenDB 授權伺服器 <code>api.ravendb.net</code><br>{{exception}}",
+    "checkConnectionTitle": "按一下檢查連線",
+    "submitTitle": "按一下提交新授權",
+    "submit": "提交",
+    "dismissForOneDay": "1 天內不再提示",
+    "licenseRegistered": "授權已註冊，感謝您選擇 RavenDB。"
+}

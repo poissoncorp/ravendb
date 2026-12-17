@@ -1,0 +1,10 @@
+{
+    "heading_new": "新增自訂排序器",
+    "heading_edit": "編輯自訂排序器",
+    "cancelTitle": "返回自訂排序器檢視",
+    "loadFromFileTitle": "從檔案上傳自訂排序器",
+    "nameLabel": "排序器名稱",
+    "namePlaceholder": "輸入排序器名稱",
+    "codeLabel": "程式碼：",
+    "notFound": "找不到名為 {{name}} 的自訂排序器"
+}

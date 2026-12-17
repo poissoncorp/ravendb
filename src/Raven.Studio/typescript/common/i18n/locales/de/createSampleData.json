@@ -1,0 +1,16 @@
+{
+  "intro": "Diese Aktion füllt die Datenbank mit verschiedenen Collections, JSON-Dokumenten, Indizes und Dokumenterweiterungen wie Zeitreihen, Zählern, Anhängen und Revisionen.",
+  "docsInfo": "Die <a>RavenDB-Dokumentation</a> enthält zahlreiche Beispiele, die auf diesen Beispieldaten beruhen. So können Sie sich einfach und wirkungsvoll mit den Funktionen von RavenDB vertraut machen und mit den Daten experimentieren.",
+  "createButton_idle": "Beispieldaten erstellen",
+  "createButton_success": "Beispieldaten erstellt",
+  "requiresEmptyDatabase": "Erfordert eine leere Datenbank",
+  "goToDocuments": "Zu den Dokumenten",
+  "codeSample": {
+    "toggle_show": "C#-Klassen anzeigen",
+    "toggle_hide": "C#-Klassen ausblenden",
+    "title": "C#-Code der Beispieldaten",
+    "copy": "C#-Klassen kopieren",
+    "copied": "Die C#-Klassen wurden in die Zwischenablage kopiert.",
+    "loadError": "Die Klassen der Beispieldaten konnten nicht geladen werden."
+  }
+}

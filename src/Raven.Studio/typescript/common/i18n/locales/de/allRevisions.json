@@ -1,0 +1,55 @@
+{
+  "revisionsItemsName": "Revisionen",
+  "removeButton": "Revisionen entfernen",
+  "removeSelectedButton_one": "{{count}} Revision entfernen",
+  "removeSelectedButton_other": "{{count}} Revisionen entfernen",
+  "deleteConfirm": {
+    "title_one": "Ausgewählte Revision <strong>({{count}})</strong> löschen?",
+    "title_other": "Ausgewählte Revisionen <strong>({{count}})</strong> löschen?",
+    "message": "Dieser Vorgang kann nicht rückgängig gemacht werden. <br/>Entfernte Revisionen lassen sich nicht wiederherstellen."
+  },
+  "removeSuccess_one": "{{count}} Revision wurde entfernt.",
+  "removeSuccess_other": "{{count}} Revisionen wurden entfernt.",
+  "filters": {
+    "collectionLabel": "Nach Collection filtern",
+    "collectionPlaceholder": "Collection auswählen",
+    "typeLabel": "Nach Typ filtern",
+    "types": {
+      "all": "Alle",
+      "regular": "Reguläre",
+      "deleted": "Gelöschte"
+    },
+    "typePopovers": {
+      "all": "Alle Revisionen anzeigen.",
+      "regular": "Nur Revisionen anzeigen, die beim Erstellen oder Ändern eines Dokuments entstanden sind.",
+      "deleted": "Nur „Löschrevisionen“ anzeigen, die beim Löschen eines Dokuments entstanden sind."
+    }
+  },
+  "pagination": {
+    "label": "Paginierung",
+    "title": "Die Revisionen seitenweise anzeigen statt zu scrollen"
+  },
+  "smallSampleWarning_one": "Die Tabelle zeigt nur einen Teil der Ergebnisse. Wenn sowohl eine Collection als auch ein anderer Typ als „Alle“ ausgewählt ist, ist nur {{count}} Ergebnis sichtbar.",
+  "smallSampleWarning_other": "Die Tabelle zeigt nur einen Teil der Ergebnisse. Wenn sowohl eine Collection als auch ein anderer Typ als „Alle“ ausgewählt ist, sind nur die ersten {{count}} Ergebnisse sichtbar.",
+  "columns": {
+    "id": "ID",
+    "collection": "Collection",
+    "etag": "Etag",
+    "lastModified": "Zuletzt geändert",
+    "flags": "Flags",
+    "shardNumber": "Shard-Nummer",
+    "deleteRevisionPopover": "Eine „Löschrevision“ kann nur in der<br/><a>Ansicht Revisionspapierkorb</a> gelöscht werden"
+  },
+  "about": {
+    "intro": "Diese Ansicht zeigt ALLE Revisionen aller Dokumente der Datenbank.<br/>Sie können die Revisionen nach <strong>Collection</strong> oder <strong>Typ</strong> filtern:",
+    "regularHeading": "<strong>Reguläre Revisionen</strong>:",
+    "regularCreated": "Eine reguläre Revision wird bei jeder Änderung eines Dokuments erstellt.",
+    "regularDeletable": "Diese Revisionen können direkt in dieser Ansicht gelöscht werden.<br/> Eine entfernte Revision ist in der Datenbank nicht mehr verfügbar und wird in dieser Ansicht nicht mehr aufgeführt.",
+    "deletedHeading": "<strong>Gelöschte Revisionen</strong>:",
+    "deletedCreated": "Beim Löschen eines Dokuments wird eine „Löschrevision“ erstellt. Diese Revisionen werden auch in der Ansicht Revisionspapierkorb aufgeführt.",
+    "deletedDeletableFrom": "„Löschrevisionen“ können gelöscht werden:",
+    "revisionsBinItem": "In der <a>Ansicht Revisionspapierkorb</a>",
+    "binCleanerItem": "Oder über die automatische Löschung mit der <a>Revisionspapierkorb-Bereinigung</a>",
+    "caution": "Gehen Sie beim Löschen von Revisionen vorsichtig vor, da dieser Vorgang nicht rückgängig gemacht werden kann."
+  }
+}

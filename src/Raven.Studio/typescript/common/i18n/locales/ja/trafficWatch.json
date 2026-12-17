@@ -1,0 +1,97 @@
+{
+  "pause": "一時停止",
+  "resume": "再開",
+  "export": "エクスポート",
+  "typesSelector": {
+    "nSelected": " 種類を選択中",
+    "allSelected": "すべての種類"
+  },
+  "sizeFilter": {
+    "requestSize": "リクエストのサイズ",
+    "responseSize": "レスポンスのサイズ",
+    "minLabel": "最小 (バイト)",
+    "minPlaceholder": "最小",
+    "maxLabel": "最大 (バイト)",
+    "maxPlaceholder": "最大"
+  },
+  "filterPlaceholder": "フィルター",
+  "showErrorsOnly": "エラーのみ表示",
+  "adminLogsInfo": "Traffic Watch のログ記録を設定するには、<a>管理者ログ</a>の画面に移動してください",
+  "stats": {
+    "button": "統計",
+    "general": "全般",
+    "sourceIps": "ソース IP",
+    "httpRequestsTitle": "HTTP リクエスト数 <br> (WebSocket を含む)",
+    "httpRequests": "HTTP リクエスト",
+    "tcpOperations": "TCP 操作",
+    "requestDuration": "リクエストの所要時間 (HTTP)",
+    "requestDurationTitle": "リクエストの所要時間のパーセンタイル <br> (WebSocket を除く。直近 2048 件に基づいて計算)",
+    "responseSize": "レスポンスのサイズ (HTTP)",
+    "responseSizeTitle": "レスポンスのサイズのパーセンタイル <br> (WebSocket を除く。直近 2048 件に基づいて計算)",
+    "average": "平均",
+    "minimum": "最小",
+    "maximum": "最大",
+    "filteredData": "フィルターしたデータの統計を表示中"
+  },
+  "monitoring": "モニタリング (tail -f)",
+  "clear": "クリア",
+  "columns": {
+    "timestamp": "タイムスタンプ",
+    "source": "ソース",
+    "httpStatus": "HTTP ステータス",
+    "requestSize": "リクエストのサイズ",
+    "responseSize": "レスポンスのサイズ",
+    "databaseName": "データベース名",
+    "duration": "所要時間",
+    "method": "メソッド",
+    "type": "種類",
+    "details": "詳細",
+    "tag": "タグ",
+    "customInfo": "カスタム情報",
+    "queryTimings": "クエリのタイミング",
+    "username": "ユーザー名"
+  },
+  "durationMs": "{{duration}} ミリ秒",
+  "notAvailable": "なし",
+  "tcpDetails_node": "{{operation}} (ノード {{node}} から)",
+  "tcpDetails_version": "{{operation}} (バージョン {{version}})",
+  "tcpDetails_nodeAndVersion": "{{operation}} (ノード {{node}} から、バージョン {{version}})",
+  "openQueryTimings": "クエリのタイミングを開く",
+  "runQuery": {
+    "button": "クエリを実行",
+    "button_multiple": "クエリを実行...",
+    "queryName": "Traffic Watch クエリ"
+  },
+  "sourceDetails": {
+    "source": "ソース:",
+    "proxy": "プロキシ:",
+    "ssoUser": "SSO ユーザー:",
+    "certificate": "証明書:",
+    "thumbprint": "サムプリント:"
+  },
+  "sourceCopy": {
+    "source": "ソース: {{ip}}",
+    "proxy": "プロキシ = {{ip}}",
+    "ssoUser": "SSO ユーザー = {{identity}}",
+    "certificateName": "証明書名 = {{name}}",
+    "certificateThumbprint": "証明書のサムプリント = {{thumbprint}}"
+  },
+  "wellKnownAdminCertificate": "既知の管理者証明書",
+  "empty": "現在、エントリはありません。",
+  "paused": "Traffic Watch ログは一時停止中です",
+  "connecting": "接続中",
+  "bufferFull": "ログバッファーがいっぱいです。",
+  "clearAllEntries": "すべてのエントリをクリアします。",
+  "queryTimingsDialog": {
+    "title": "クエリのタイミング",
+    "closeTitle": "クリックして閉じる",
+    "logScale": "対数スケールを使用する",
+    "close": "閉じる"
+  },
+  "queriesDialog": {
+    "title": "クエリを実行",
+    "cancelTitle": "クリックしてキャンセル",
+    "selectQuery": "実行するクエリを選択してください:",
+    "runTitle": "クリックしてクエリを実行"
+  }
+}

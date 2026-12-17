@@ -1,0 +1,29 @@
+{
+    "button": "Assistant IA",
+    "disabledInSettings": "L'assistant IA est désactivé (Ai.Assistant.Disable).<br/>Il peut être modifié dans le fichier settings.json.",
+    "window": {
+        "title": "Assistant IA",
+        "refining": "Affinage du texte en cours...",
+        "failed": "L'assistance a échoué. Veuillez réessayer.",
+        "discard": "Rejeter",
+        "accept": "Accepter"
+    },
+    "consent": {
+        "checking": "Vérification du consentement...",
+        "checkFailed": "Impossible de vérifier le consentement. <button>Réessayer</button>",
+        "required": "Pour utiliser nos fonctionnalités d'IA intégrées, comme l'<em>assistant IA</em>, vous devez donner votre consentement. La fonctionnalité restera indisponible tant que celui-ci n'aura pas été accordé.",
+        "review": "Consulter le consentement"
+    },
+    "eula": {
+        "title": "Premiers pas avec l'assistant IA",
+        "description": "L'assistant IA intégré est conçu pour dynamiser votre flux de travail. Pour activer cette fonctionnalité, consultez et acceptez les conditions d'utilisation.",
+        "accept": "J'accepte les <a>conditions d'utilisation de l'assistant IA de RavenDB</a>",
+        "agree": "Accepter et activer"
+    },
+    "errors": {
+        "failedToCheckConsent": "Impossible de vérifier le consentement. Veuillez réessayer.",
+        "invalidCredentials": "Licence non valide. Utilisez une autre licence.",
+        "invalidData": "Données non valides. Vérifiez vos données et réessayez.",
+        "outOfTokens": "Vous avez utilisé tous vos tokens d'assistant IA pour ce mois. Votre quota de tokens sera réinitialisé au début du mois prochain."
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "instructions": "Führen Sie die folgenden Schritte aus, damit der Ziel-Server dem Quell-Server, auf dem der Task definiert ist, beim Empfang von Daten vertraut:",
+    "download": {
+        "start": "Laden Sie das Server-Zertifikat von diesem",
+        "source": "Quell-Server",
+        "beforeLink": "herunter (in der Ansicht",
+        "certificatesView": "Zertifikate",
+        "end": ")."
+    },
+    "upload": {
+        "start": "Öffnen Sie auf dem",
+        "destination": "Ziel-Server",
+        "end": "die Ansicht „Zertifikate“ und laden Sie dieses Zertifikat hoch."
+    }
+}

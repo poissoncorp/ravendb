@@ -1,0 +1,37 @@
+{
+    "basic": "Basis",
+    "advanced": "Erweitert",
+    "periods": {
+        "hour": "Stunde",
+        "month": "Monat",
+        "year": "Jahr"
+    },
+    "daysOfWeek": {
+        "sunday": "Sonntag",
+        "monday": "Montag",
+        "tuesday": "Dienstag",
+        "wednesday": "Mittwoch",
+        "thursday": "Donnerstag",
+        "friday": "Freitag",
+        "saturday": "Samstag"
+    },
+    "months": {
+        "january": "Januar",
+        "february": "Februar",
+        "march": "März",
+        "april": "April",
+        "may": "Mai",
+        "june": "Juni",
+        "july": "Juli",
+        "august": "August",
+        "september": "September",
+        "october": "Oktober",
+        "november": "November",
+        "december": "Dezember"
+    },
+    "month": "Monat",
+    "hour": "Stunde",
+    "hourAm": "{{hour}} Uhr vorm.",
+    "hourPm": "{{hour}} Uhr nachm.",
+    "nextRunNotAvailable": "k. A."
+}

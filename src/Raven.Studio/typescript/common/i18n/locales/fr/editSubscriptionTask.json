@@ -1,0 +1,104 @@
+{
+  "heading_new": "Nouvel abonnement",
+  "heading_edit": "Modifier l'abonnement",
+  "clone": "Cloner",
+  "cloneTitle": "Cloner cet abonnement",
+  "cloneTitle_databaseLimitReached": "La base de données a atteint le nombre maximal d'abonnements autorisé par votre licence pour chaque base de données.",
+  "cloneTitle_clusterLimitReached": "Le cluster a atteint le nombre maximal d'abonnements autorisé par votre licence pour chaque cluster.",
+  "cancelTitle": "Revenir à la vue Tâches en cours",
+  "testTitle": "Tester la définition de cet abonnement",
+  "testSubscription": "Tester l'abonnement",
+  "closeTestAreaTitle": "Fermer la zone de test",
+  "closeTestArea": "Fermer la zone de test",
+  "close": "Fermer",
+  "syntax": "Syntaxe",
+  "task": {
+    "liveConnectionTitle": "Remarque : la connexion du client sera interrompue à l'enregistrement !",
+    "liveConnectionWarning": "Attention : vous modifiez la connexion d'un abonnement actif...",
+    "nameLabel": "Nom de la tâche",
+    "namePlaceholder": "Saisissez un nom descriptif pour la tâche d'abonnement (facultatif)",
+    "nameTitle": "Remarque : si aucun nom n'est fourni, le serveur en créera un pour vous",
+    "stateLabel": "État de la tâche",
+    "stateEnabled": "Activée",
+    "stateDisabled": "Désactivée",
+    "queryLabel": "RQL de l'abonnement :",
+    "queryPlaceholder": "Saisissez le script de transformation",
+    "revisionsLicense": "<strong>Votre licence ne prend pas en charge le traitement des révisions de documents par cette tâche d'abonnement</strong>.<br/>Tirez pleinement parti des <subscriptionIcon/> abonnements en <a href='{{upgradeUrl}}' target='_blank'>passant à une offre supérieure</a>."
+  },
+  "archived": {
+    "label": "Traitement des données archivées",
+    "default": "Par défaut",
+    "excludeArchived": "Exclure les documents archivés",
+    "includeArchived": "Inclure les documents archivés",
+    "archivedOnly": "Documents archivés uniquement",
+    "availableOptions": "Options disponibles :",
+    "archivedOnlyInfo": "<strong>Documents archivés uniquement</strong><br />Seuls les documents archivés seront traités.",
+    "excludeArchivedInfo": "<strong>Exclure les documents archivés</strong> (comportement par défaut)<br />Seuls les documents non archivés seront traités.",
+    "includeArchivedInfo": "<strong>Inclure les documents archivés</strong><br />Les documents archivés et non archivés seront tous traités."
+  },
+  "startingPoint": {
+    "toggleTitle": "Activez pour définir le point de départ à partir duquel les documents seront envoyés",
+    "toggle": "Utiliser un point de départ défini",
+    "label": "Envoyer les documents à partir de :",
+    "title": "Définir le point de départ de la tâche d'abonnement",
+    "beginningOfTimeTitle": "Les documents seront envoyés à partir du tout premier document de la collection",
+    "beginningOfTime": "Début des temps",
+    "latestDocumentTitle": "Les documents seront envoyés à partir du dernier document de la collection",
+    "latestDocument": "Dernier document",
+    "changeVectorTitle": "Les documents seront envoyés à partir du document lié au Change Vector indiqué",
+    "changeVector": "Change Vector",
+    "notAvailableSharded": "(indisponible pour une base de données avec sharding)",
+    "changeVectorLabel": "Change Vector :",
+    "changeVectorPlaceholder": "Saisissez le Change Vector à partir duquel envoyer les documents"
+  },
+  "responsibleNode": {
+    "shardedTitle": "Non pris en charge dans les bases de données avec sharding",
+    "title": "Activez pour définir un nœud responsable de la tâche",
+    "toggle": "Définir un nœud responsable"
+  },
+  "nextBatch": {
+    "title": "Ce Change Vector est le point de départ du lot suivant",
+    "label": "Point de départ du lot suivant :"
+  },
+  "test": {
+    "heading": "Tester l'abonnement",
+    "resultsLimit": "Limite de résultats",
+    "resultsLimitHint": "Définir le nombre de documents à récupérer",
+    "runTitle": "Lancer le test avec les paramètres actuels",
+    "run": "Lancer le test",
+    "timeLimit": "Limite de temps",
+    "timeLimitPlaceholder": "Définir le timeout de l'opération (par défaut : 15)",
+    "timeLimitTitle": "Définir le timeout de l'opération",
+    "seconds": "secondes",
+    "display": "Affichage",
+    "results": "Résultats",
+    "includes": "Includes ({{name}})",
+    "noResults": "Aucun résultat pour l'abonnement défini."
+  },
+  "rqlSyntax": {
+    "heading": "Exemples de RQL d'abonnement",
+    "allDocuments": "Un abonnement à tous les documents d'une collection :",
+    "projection": "Un abonnement aux données projetées (partielles) des documents :",
+    "filter": "Un abonnement qui filtre les documents :",
+    "revisions": "Un abonnement aux révisions de documents :",
+    "copyTitle": "Copier l'exemple de code",
+    "copied": "L'exemple a été copié dans le presse-papiers.",
+    "note": "<strong>Remarque</strong> : seule la notation littérale d'objet peut être utilisée avec la clause <code>select</code>.",
+    "moreExamples": "D'autres exemples sont disponibles dans la documentation suivante :",
+    "creationExamplesLink": "Exemples de création d'abonnements",
+    "revisionsSupportLink": "Prise en charge des révisions dans les abonnements"
+  },
+  "about": {
+    "defineQuery": "Définissez une <strong>requête d'abonnement</strong> dans cette vue pour créer, sur le serveur RavenDB, une tâche d'abonnement à laquelle les clients peuvent s'abonner.",
+    "matchingDocuments": "Lorsqu'un client ouvre une connexion à cette tâche, le serveur lui envoie pour traitement tous les documents <strong>correspondant à la requête définie</strong>.",
+    "ongoingProcess": "Il s'agit d'un <strong>processus continu</strong> : chaque fois qu'un document nouveau ou mis à jour correspond à la requête d'abonnement, il est aussi envoyé au client.",
+    "batches": "Les documents sont envoyés au client par <strong>lots</strong>.<br/>Le client traite un lot et ne reçoit le suivant qu'après avoir confirmé que le lot a été traité.",
+    "startingPoint": "Le <strong>point de départ</strong> à partir duquel envoyer les documents correspondants peut être configuré.",
+    "testQuery": "Vous pouvez <strong>tester la requête d'abonnement</strong> dans cette vue pour afficher un aperçu des documents qui seront envoyés au client.",
+    "docsLink": "Documentation - Tâche d'abonnement"
+  },
+  "featureAvailability": {
+    "concurrentDataSubscriptions": "Abonnements simultanés aux données",
+    "subscriptionsRevisions": "Révisions dans les abonnements"
+  }
+}

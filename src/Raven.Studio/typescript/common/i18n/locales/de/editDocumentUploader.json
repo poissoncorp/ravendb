@@ -1,0 +1,9 @@
+{
+  "overwrite": {
+    "title_one": "Vorhandenen Anhang überschreiben?",
+    "title_other": "Vorhandene Anhänge überschreiben?",
+    "message": "Das Dokument enthält bereits: {{names}}. Beim Überschreiben wird der aktuelle Inhalt ersetzt, beim Überspringen werden nur die neuen Dateien hochgeladen.",
+    "skip": "Nein, vorhandene überspringen",
+    "confirm": "Ja, überschreiben"
+  }
+}

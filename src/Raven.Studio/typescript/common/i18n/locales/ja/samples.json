@@ -1,0 +1,21 @@
+{
+    "tabs": {
+        "sampleScripts": "サンプルスクリプト",
+        "methods": "メソッド",
+        "close": "閉じる",
+        "searchPlaceholder": "検索",
+        "searchBySignature": "シグネチャで検索"
+    },
+    "methods": {
+        "noMatches": "検索に一致するメソッドはありません。",
+        "empty": "利用できるメソッドはありません。",
+        "signature": "メソッドのシグネチャ",
+        "description": "説明",
+        "returnType": "戻り値の型",
+        "exampleUsage": "使用例"
+    },
+    "loadButton": {
+        "title": "エディターに読み込む",
+        "label": "読み込む"
+    }
+}

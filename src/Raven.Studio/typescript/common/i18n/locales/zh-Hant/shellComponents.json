@@ -1,0 +1,28 @@
+{
+    "aiAssistant": {
+        "giveConsentFailed": "無法向 AI 助理授與同意。{{reason}}"
+    },
+    "validation": {
+        "required": "必填",
+        "invalidNumber": "請輸入有效的數字",
+        "invalidText": "請輸入有效的文字",
+        "invalidValue": "請輸入有效的值",
+        "invalidUrl": "請輸入有效的 URL",
+        "invalidEmail": "請輸入有效的電子郵件位址",
+        "exactLength_other": "請輸入 {{count}} 個字元",
+        "minLength_other": "請至少輸入 {{count}} 個字元",
+        "maxLength_other": "文字不能超過 {{count}} 個字元",
+        "trim": "請刪除空白字元",
+        "integer": "請輸入整數",
+        "positive": "請輸入正數",
+        "minNumber": "值必須大於或等於 {{min}}",
+        "maxNumber": "值必須小於或等於 {{max}}",
+        "minDate": "值不能早於 {{min}}",
+        "maxDate": "值不能晚於 {{max}}",
+        "minItems_other": "清單至少包含 {{count}} 項",
+        "maxItems_other": "清單最多包含 {{count}} 項",
+        "invalidBase64": "請輸入有效的 base64 字串",
+        "invalidIpv4": "請輸入有效的 IPv4 位址",
+        "invalidPhone": "請輸入有效的電話號碼"
+    }
+}

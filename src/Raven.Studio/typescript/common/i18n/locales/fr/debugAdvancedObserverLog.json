@@ -1,0 +1,25 @@
+{
+    "filterPlaceholder": "Filtrer",
+    "term": "Mandat : {{term}}",
+    "export": "Exporter",
+    "suspendTitle": "L'observateur du cluster ne prendra plus aucune décision",
+    "suspend": "Suspendre l'observateur du cluster",
+    "resume": "Reprendre l'observateur du cluster",
+    "columns": {
+        "date": "Date",
+        "database": "Base de données",
+        "message": "Message"
+    },
+    "termChanged": "Le mandat a changé. Vos résultats sont obsolètes.",
+    "termChangedRefresh": "Actualiser.",
+    "leaderOnly": "Les entrées du log de l'observateur du cluster ne sont disponibles que sur le nœud <strong>Leader</strong>.",
+    "noEntries": "Aucune entrée trouvée.",
+    "confirm": {
+        "title": "Confirmer ?",
+        "no": "Non",
+        "suspend": "Suspendre l'observateur du cluster ?",
+        "suspendButton": "Oui, suspendre",
+        "resume": "Reprendre l'observateur du cluster ?",
+        "resumeButton": "Oui, reprendre"
+    }
+}

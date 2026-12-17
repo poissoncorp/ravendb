@@ -1,0 +1,42 @@
+{
+  "items": {
+    "datafile": "Arquivo de dados",
+    "tables": "Tabelas",
+    "trees": "Árvores",
+    "free": "Livre",
+    "preAllocatedBuffers": "Buffers pré-alocados",
+    "preAllocatedBuffersSpace": "Espaço dos buffers pré-alocados",
+    "structure": "Estrutura",
+    "tableData": "Dados da tabela",
+    "indexes": "Índices",
+    "journals": "Journals",
+    "journal": "Journal #{{number}}",
+    "temporaryFiles": "Arquivos temporários"
+  },
+  "size": {
+    "preAllocatedTitle": "{{allocatedSize}} disponíveis de {{originalSize}} reservados",
+    "preAllocated": "{{allocatedSize}} (de {{originalSize}})",
+    "streamTitle": "tamanho do stream: {{length}} / alocação total: {{allocatedSize}}"
+  },
+  "tooltip": {
+    "name": "Nome: {{name}}",
+    "type": "Tipo: <strong>{{type}}</strong>",
+    "entries": "Entradas: <strong>{{entries}}</strong>",
+    "size": "Tamanho: <strong>{{size}}</strong>"
+  },
+  "table": {
+    "type": "Tipo",
+    "name": "Nome",
+    "pages": "Nº de páginas",
+    "entries": "Entradas",
+    "dataAndJournals": "Dados + Journals",
+    "temporaryBuffers": "Buffers temporários",
+    "size": "Tamanho (∑ {{size}})",
+    "size_total": "Tamanho total (∑ {{size}})",
+    "percentOfTotal": "% do total",
+    "disabled": "Desativado",
+    "loadError": "Erro de carregamento",
+    "storedInJournalsDirectory": "Armazenado no diretório de Journals"
+  },
+  "loadDatabasesError": "Não foi possível carregar os bancos de dados."
+}

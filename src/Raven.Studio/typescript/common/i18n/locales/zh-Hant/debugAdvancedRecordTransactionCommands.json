@@ -1,0 +1,17 @@
+{
+  "title": "錄製交易命令",
+  "warning": "警告！除非清楚自己在做什麼，否則錄製交易命令<strong>可能影響伺服器效能！</strong>",
+  "databaseName": "資料庫名稱",
+  "selectDatabase": "選取資料庫",
+  "outputFilePath": "輸出檔案路徑",
+  "outputFilePathPlaceholder": "輸入用於儲存錄製輸出的完整檔案路徑",
+  "startRecording": "開始錄製",
+  "recordings": {
+    "title": "交易命令錄製：",
+    "status": "狀態",
+    "database": "資料庫",
+    "completed": "已完成",
+    "running": "執行中",
+    "stop": "停止"
+  }
+}

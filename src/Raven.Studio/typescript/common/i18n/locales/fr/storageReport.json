@@ -1,0 +1,49 @@
+{
+  "basePathTitle": "Chemin de base",
+  "documentCompression": {
+    "title": "Définir les collections à compresser - Aller à la vue Compression des documents",
+    "link": "Compression des documents"
+  },
+  "compactDatabase": {
+    "title": "Cliquez pour compacter cette base de données",
+    "button": "Compacter la base de données"
+  },
+  "table": {
+    "type": "Type",
+    "name": "Nom",
+    "pages": "Nombre de pages",
+    "entries": "Entrées",
+    "dataAndJournals": "Données + journaux",
+    "temporaryBuffers": "Buffers temporaires",
+    "size": "Taille (∑ {{size}})",
+    "size_total": "Taille totale (∑ {{size}})",
+    "percentOfTotal": "% du total",
+    "storedInJournalsDirectory": "Stocké dans le dossier des journaux"
+  },
+  "items": {
+    "datafile": "Fichier de données",
+    "journals": "Journaux",
+    "journal": "Journal n°{{number}}",
+    "temporaryFiles": "Fichiers temporaires",
+    "tables": "Tables",
+    "trees": "Arbres",
+    "free": "Libre",
+    "preAllocatedBuffers": "Buffers préalloués",
+    "preAllocatedBuffersSpace": "Espace des buffers préalloués",
+    "structure": "Structure",
+    "tableData": "Données de table",
+    "indexes": "Index",
+    "groupedData": "Données groupées"
+  },
+  "size": {
+    "preAllocatedTitle": "{{allocatedSize}} disponibles sur {{originalSize}} réservés",
+    "preAllocated": "{{allocatedSize}} (sur {{originalSize}})",
+    "streamTitle": "longueur du flux : {{length}} / allocation totale : {{allocatedSize}}"
+  },
+  "tooltip": {
+    "name": "Nom :",
+    "type": "Type :",
+    "entries": "Entrées :",
+    "size": "Taille :"
+  }
+}

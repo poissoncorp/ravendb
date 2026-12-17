@@ -1,0 +1,48 @@
+{
+  "title": "客户端配置",
+  "loadError": "无法加载客户端配置",
+  "serverWideLinkTitle": "转到服务器级客户端配置视图",
+  "serverWideLink": "转到服务器级客户端配置视图",
+  "useServerConfig": "使用服务器配置",
+  "useDatabaseConfig": "使用数据库配置",
+  "serverConfigHeading": "服务器配置",
+  "serverSettingsTitle": "服务器设置",
+  "databaseConfigHeading": "数据库配置",
+  "identityPartsSeparator": {
+    "label": "标识部分分隔符",
+    "info": "设置自动生成的文档 ID 使用的默认分隔符（<i>Identity</i>、<i>HiLo</i> 和<i>服务器端</i>）。<br/>可使用除 <code>'|'</code>（竖线）以外的任意字符。",
+    "placeholder": "'/'（默认）"
+  },
+  "maxRequests": {
+    "label": "每个会话的最大请求数",
+    "serverInfo": "设置此数值，可限制客户端 API 中每个会话的请求数（<code>Reads</code> 和 <code>Writes</code>）。",
+    "databaseInfo": "设置此数值，可限制客户端 API 中<br/>每个会话的请求数（<code>Reads</code> 和 <code>Writes</code>）。",
+    "placeholder": "30（默认）"
+  },
+  "loadBalancing": {
+    "heading": "客户端请求负载均衡",
+    "tutorialLinkTitle": "转到帮助文档",
+    "tutorialLink": "负载均衡教程",
+    "behaviorLabel": "负载均衡行为",
+    "behaviorInfo": "设置<strong>读取</strong>和<strong>写入</strong>请求的负载均衡方式。",
+    "behaviorInfoNone": "<code>None</code><br/><strong>读取</strong>请求：客户端访问的节点取决于读取均衡行为的配置。<br/><strong>写入</strong>请求：发送到首选节点。",
+    "behaviorInfoSessionContext": "<code>Use session context</code><br/>分配了相同上下文的会话，其所有<strong>读取和写入</strong>请求都会路由到同一个节点。<br/>会话上下文由上下文字符串（由客户端提供）和可选的种子经哈希得出。",
+    "nonePlaceholder": "无",
+    "seedLabel": "种子",
+    "seedInfo": "可选的种子数值。<br/>用于对会话上下文进行哈希。",
+    "seedPlaceholder": "0（默认）",
+    "readBehaviorLabel": "读取均衡行为",
+    "readBehaviorInfo": "设置客户端通过 <code>Read</code> 请求访问节点时使用的读取均衡方式。<br/><code>Write</code> 请求会发送到首选节点。"
+  },
+  "about": {
+    "viewItem": "这是<strong>数据库客户端配置</strong>视图。<br/>在此视图中设置的值将应用于与此数据库通信的所有客户端。",
+    "overrideServerWideItem": "如果<strong>服务器级客户端配置</strong>视图中已设置某些值，<br/>则可在此视图中覆盖服务器级客户端配置，<br/>并为此数据库自定义特定的值。",
+    "overrideClientItem": "在此视图中于服务器上设置客户端配置，将<strong>覆盖</strong>客户端现有的设置（这些设置最初由客户端代码设定）。",
+    "updateItem": "修改服务器的客户端配置后，正在运行的客户端会在下次向服务器发出请求时收到更新后的设置。",
+    "dynamicControlItem": "这使管理员即使在客户端启动后，也能<strong>动态控制客户端行为</strong>。例如，可根据系统需求的变化，即时管理客户端请求的负载均衡。",
+    "docsLink": "帮助文档 - 客户端配置"
+  },
+  "featureAvailability": {
+    "clientConfiguration": "客户端配置"
+  }
+}

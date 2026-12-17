@@ -1,0 +1,59 @@
+{
+  "title": "自訂排序器",
+  "shardedNotAvailable": "<icon/> 分片資料庫不支援自訂排序器",
+  "addButton": "新增自訂排序器",
+  "addButtonLimitPopover_database": "資料庫已達到每個資料庫允許的自訂排序器數量上限。<br/>請刪除未使用的排序器或<a>升級授權</a>",
+  "addButtonLimitPopover_cluster": "叢集已達到每個叢集允許的自訂排序器數量上限。<br/>請刪除未使用的排序器或<a>升級授權</a>",
+  "databaseLimitAlert_limitReached": "資料庫已達到授權允許的每個資料庫<strong>自訂排序器數量上限</strong><strong>（{{used}}/{{limit}}）</strong><br/>請刪除未使用的排序器或<strong><a>升級授權</a></strong>",
+  "databaseLimitAlert_closeToLimit": "資料庫即將達到授權允許的每個資料庫<strong>自訂排序器數量上限</strong><strong>（{{used}}/{{limit}}）</strong><br/>請刪除未使用的排序器或<strong><a>升級授權</a></strong>",
+  "clusterLimitAlert_limitReached": "叢集已達到授權允許的每個叢集<strong>自訂排序器數量上限</strong><strong>（{{used}}/{{limit}}）</strong><br/>請刪除未使用的排序器或<strong><a>升級授權</a></strong>",
+  "clusterLimitAlert_closeToLimit": "叢集即將達到授權允許的每個叢集<strong>自訂排序器數量上限</strong><strong>（{{used}}/{{limit}}）</strong><br/>請刪除未使用的排序器或<strong><a>升級授權</a></strong>",
+  "databaseHeading": "資料庫自訂排序器",
+  "serverWideHeading": "伺服器層級自訂排序器",
+  "serverWideLinkTitle": "前往伺服器層級自訂排序器檢視",
+  "loadError": "無法載入自訂排序器",
+  "empty": "未定義自訂排序器",
+  "serverWideEmpty": "未定義伺服器層級自訂排序器",
+  "item": {
+    "newNameFallback": "新排序器名稱",
+    "overridesServerWide": "此資料庫排序器會覆寫同名的伺服器層級排序器。",
+    "testDisabledPopover": "如需測試，請先結束編輯模式",
+    "exitTestTitle": "結束測試模式",
+    "testTitle": "測試自訂排序器",
+    "saveButton": "儲存變更",
+    "discardButton": "捨棄",
+    "editDisabledPopover": "如需編輯，請先結束測試模式",
+    "editTitle": "編輯自訂排序器",
+    "deleteTitle": "刪除自訂排序器",
+    "nameLabel": "名稱",
+    "namePlaceholder": "輸入排序器名稱",
+    "loadFromFile": "從檔案載入"
+  },
+  "test": {
+    "runButton": "執行測試",
+    "rqlLabel": "輸入測試用 RQL：",
+    "resultsHeading": "測試結果",
+    "resultsLimit": "最多顯示 128 筆結果",
+    "resultsTab": "結果",
+    "diagnosticsTab": "診斷",
+    "messageColumn": "訊息"
+  },
+  "featureAvailability": {
+    "limitPerDatabase": "每個資料庫的上限",
+    "limitPerCluster": "每個叢集的上限",
+    "serverWide": "伺服器層級自訂排序器"
+  },
+  "about": {
+    "intro": "<strong>自訂排序器</strong>可依特定需求，<br/>定義查詢結果中文件的排序方式。",
+    "inThisView": "<strong>在此檢視中</strong>，您可以新增自己的排序器：",
+    "databaseScopeItem": "在此處新增的自訂排序器只能用於此資料庫中的查詢。",
+    "serverWideScopeItem": "所列的伺服器層級自訂排序器也可用於此資料庫。",
+    "testItem": "可在此檢視中使用範例查詢測試自訂排序器。",
+    "coraxItem": "注意：查詢 Corax 索引時不支援自訂排序器。",
+    "provideCode": "在編輯器中提供 <code>C#</code> 程式碼，或從檔案上傳：",
+    "nameItem": "排序器名稱必須與程式碼中排序器的類別名稱一致。",
+    "inheritItem": "繼承自 <code>Lucene.Net.Search.FieldComparator</code>",
+    "compilableItem": "程式碼必須可編譯，並包含所有必要的 <code>using</code> 陳述式。",
+    "docsLink": "說明文件 - 自訂排序器"
+  }
+}

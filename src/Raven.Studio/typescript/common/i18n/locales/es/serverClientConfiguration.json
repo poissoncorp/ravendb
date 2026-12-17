@@ -1,0 +1,45 @@
+{
+  "title": "Configuración del cliente a nivel de servidor",
+  "loadError": "No se pudo cargar la configuración global del cliente",
+  "identityPartsSeparator": {
+    "label": "Separador de las partes de la identidad",
+    "info": "Establece el separador predeterminado de los ID de documento generados automáticamente (<i>Identity</i>, <i>HiLo</i> y <i>Server-side</i>).<br/>Puedes usar cualquier carácter excepto <code>'|'</code> (barra vertical).",
+    "placeholder": "'/' (predeterminado)"
+  },
+  "maximumNumberOfRequests": {
+    "label": "Número máximo de solicitudes por sesión",
+    "info": "Establece este número para limitar las solicitudes (<code>Reads</code> y <code>Writes</code>) por sesión en la API del cliente.",
+    "placeholder": "30 (predeterminado)"
+  },
+  "loadBalancing": {
+    "heading": "Balanceo de carga de las solicitudes del cliente",
+    "tutorialTitle": "Ir a la documentación",
+    "tutorialLink": "Tutorial de balanceo de carga"
+  },
+  "loadBalanceBehavior": {
+    "label": "Comportamiento del balanceo de carga",
+    "info": "Establece el método de balanceo de carga de las solicitudes de <strong>lectura</strong> y de <strong>escritura</strong>.",
+    "noneItem": "<code>None</code><br/>Solicitudes de <strong>lectura</strong>: el nodo al que se dirige el cliente depende de la configuración del comportamiento del balanceo de lectura.<br/>Solicitudes de <strong>escritura</strong>: se envían al nodo preferido.",
+    "sessionContextItem": "<code>Use session context</code><br/>Todas las solicitudes de <strong>lectura y escritura</strong> de las sesiones con el mismo contexto se dirigen al mismo nodo.<br/>El contexto de la sesión se obtiene aplicando un hash a una cadena de contexto (que proporciona el cliente) y a una semilla opcional."
+  },
+  "seed": {
+    "label": "Semilla",
+    "info": "Un número de semilla opcional.<br/>Se usa al aplicar el hash al contexto de la sesión.",
+    "placeholder": "0 (predeterminado)"
+  },
+  "readBalanceBehavior": {
+    "label": "Comportamiento del balanceo de lectura",
+    "info": "Establece el método de balanceo de lectura que usará el cliente al acceder a un nodo con solicitudes de <code>Read</code>.<br/>Las solicitudes de <code>Write</code> se envían al nodo preferido."
+  },
+  "about": {
+    "thisView": "Esta es la vista de <strong>configuración del cliente a nivel de servidor</strong>.<br/>Las opciones de configuración del cliente disponibles se aplicarán a cualquier cliente que se comunique con cualquier base de datos del clúster.",
+    "perDatabase": "Estos valores se pueden personalizar para cada base de datos en la vista de <strong>configuración del cliente de la base de datos</strong>.",
+    "override": "Si estableces la configuración del cliente en el servidor desde esta vista, se <strong>sobrescribirán</strong> los ajustes que el cliente ya tenga, que se definieron inicialmente en el código del cliente.",
+    "nextRequest": "Cuando se modifica la configuración del cliente en el servidor, el cliente en ejecución recibe los ajustes actualizados la próxima vez que haga una solicitud al servidor.",
+    "dynamicControl": "Esto permite a los administradores <strong>controlar dinámicamente el comportamiento del cliente</strong> incluso después de que haya empezado a ejecutarse. Por ejemplo, gestionar el balanceo de carga de las solicitudes del cliente sobre la marcha según cambie la demanda del sistema.",
+    "docsLink": "Documentación - Configuración del cliente"
+  },
+  "featureAvailability": {
+    "clientConfiguration": "Configuración del cliente"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Nettoyage de la corbeille des révisions",
+  "loadError": "Impossible de charger le nettoyage de la corbeille des révisions",
+  "enableSwitch": "Activer le nettoyage de la corbeille des révisions",
+  "minimumAgeSwitch": "Définir l'ancienneté minimale des entrées à conserver",
+  "minimumAgeOffWarning": "Tous les éléments de la corbeille des révisions seront supprimés lorsque l'option « Définir l'ancienneté minimale des entrées à conserver » est désactivée.",
+  "customFrequencySwitch": "Définir une fréquence de nettoyage personnalisée",
+  "defaultPlaceholder": "Par défaut ({{value}})",
+  "secondsAddon": "secondes",
+  "about": {
+    "automaticDeletion": "<strong>Suppression automatique</strong> :<br/>Cette vue permet de configurer la suppression automatique des <strong><code>« révisions de suppression »</code></strong> stockées dans la <a>corbeille des révisions</a>. Vous pouvez définir :",
+    "minimumAge": "<strong>Ancienneté minimale</strong><br/>Les révisions présentes dans la corbeille des révisions depuis plus longtemps que cette durée sont supprimées à chaque exécution du nettoyage.",
+    "cleanerFrequency": "<strong>Fréquence de nettoyage</strong><br/>Définit la fréquence d'exécution du nettoyage qui supprime les révisions.",
+    "manualDeletion": "<strong>Suppression manuelle</strong> :<br/>Les « révisions de suppression » peuvent aussi être supprimées une à une depuis la <a>vue Corbeille des révisions</a>."
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "sort": {
+    "ascending": "{{field}} 遞增",
+    "descending": "{{field}} 遞減",
+    "rangeAscending": "{{field}} 範圍",
+    "rangeDescending": "{{field}} 範圍遞減"
+  }
+}

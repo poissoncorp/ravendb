@@ -1,0 +1,15 @@
+{
+    "selectionLabel": "Sélection",
+    "dataChanged": "Les données ont changé. Les résultats peuvent contenir des doublons ou des entrées obsolètes.",
+    "emptyBin": "La corbeille des révisions est vide.",
+    "columns": {
+        "id": "ID",
+        "changeVector": "Change Vector",
+        "deletionDate": "Date de suppression"
+    },
+    "deleteConfirm": {
+        "title": "Supprimer les révisions ?",
+        "message": "Les « révisions de suppression » sélectionnées seront retirées,<br/>et toutes les révisions qui leur sont associées seront définitivement supprimées.<br/><br/>Cette action est irréversible.",
+        "confirmButton": "Oui, supprimer"
+    }
+}

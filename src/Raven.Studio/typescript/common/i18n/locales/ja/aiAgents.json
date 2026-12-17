@@ -1,0 +1,105 @@
+{
+  "title": "AI エージェント",
+  "shardedNotAvailable": "<icon/> シャーディングされたデータベースでは AI エージェントを利用できません",
+  "addNewAgent": "新しいエージェントを追加",
+  "filter": {
+    "label": "名前で絞り込み",
+    "placeholder": "例: CustomerServiceAgent",
+    "title": "エージェントを絞り込みます (Alt+/)"
+  },
+  "noAgentsFound": "エージェントが見つかりませんでした",
+  "card": {
+    "nameTitle": "AI エージェント名",
+    "disabled": "無効",
+    "identifierTitle": "AI エージェントの識別子",
+    "identifierCopied": "エージェントの識別子をクリップボードにコピーしました。",
+    "copyToClipboard": "クリップボードにコピー",
+    "startNewChat": "新しいチャットを開始",
+    "generateClientCode": "クライアントコードを生成",
+    "edit": "編集",
+    "clone": "複製",
+    "enable": "有効にする",
+    "disable": "無効にする",
+    "deleteConfirm": {
+      "title": "<strong>{{name}}</strong> を削除します",
+      "message": "この操作によりすべてのデータが完全に削除され、元に戻せません。<br/>この操作で問題なければ、確定してください。やめる場合はキャンセルしてください。",
+      "confirmText": "エージェントを削除"
+    }
+  },
+  "generateCode": {
+    "title": "AI エージェントのクライアントコード",
+    "loadError": "コードを生成できませんでした"
+  },
+  "linkedConversations": "関連付けられた会話",
+  "parameters": {
+    "title": "パラメーター",
+    "sentToModel": "モデルに送信",
+    "internalOnly": "内部のみ",
+    "heading": "チャットを開始する前に、エージェントのパラメーターの値を入力してください",
+    "headingInfo": "クエリツールが使われると、エージェントはデータベースに対して実行する前にこれらの値をクエリ定義に挿入します。これによりデータが絞り込まれ、クエリは許可された範囲内のデータだけを取得します。",
+    "sendToModel": "モデルに送信する",
+    "booleanTrue": "True",
+    "booleanFalse": "False",
+    "valuePlaceholder_withExample": "<{{name}}> の値を入力 (例: {{exampleValue}})",
+    "valuePlaceholder_withoutExample": "<{{name}}> の値を入力 ",
+    "types": {
+      "string": "String",
+      "number": "Number",
+      "boolean": "Boolean",
+      "arrayOfString": "String[]",
+      "arrayOfNumber": "Number[]",
+      "arrayOfBoolean": "Boolean[]",
+      "any": "Any",
+      "null": "Null"
+    },
+    "validation": {
+      "invalidNumber": "値は有効な Number 値である必要があります",
+      "invalidBoolean": "値は有効な Boolean 値である必要があります",
+      "invalidArray": "値は有効な {{label}} 値である必要があります (例: {{exampleValue}})"
+    }
+  },
+  "messages": {
+    "systemPrompt": "システムプロンプト",
+    "downloadAttachment": "添付ファイルをダウンロード",
+    "promptNumber": "プロンプト #{{number}}",
+    "aiAgent": "AI エージェント",
+    "tokensUsed": "使用トークン数: {{tokens}}",
+    "showMore": "もっと見る",
+    "showLess": "閉じる",
+    "actionToolResponse": "アクションツールからの応答: <strong>{{toolName}}</strong>",
+    "submitted": "送信済み",
+    "actionResponseLabel": "<strong>{{name}}</strong> のアクションの完了後に応答を入力してください",
+    "actionResponsePlaceholder": "要求されたアクションの完了後に LLM へ返す応答を、自由な文章で入力してください。例:\nこの問題はサポートチームに転送されました。",
+    "submit": "送信"
+  },
+  "transcript": {
+    "queryTool": "クエリツール: {{name}}",
+    "actionTool": "アクションツール: {{name}}",
+    "subAgent": "サブエージェント: {{name}}",
+    "tool": "ツール: {{name}}",
+    "seeDetails": "詳細を表示",
+    "description": "説明",
+    "query": "クエリ",
+    "testQueryTitle": "クリックして Studio のクエリ画面でこのクエリをテストします",
+    "testQuery": "クエリをテスト",
+    "queryToolResult": "クエリツールの結果",
+    "subConversationCreated": "サブ会話を作成しました",
+    "openTestSubConversationTitle": "現在のテスト実行で返されたサブエージェントのトランスクリプトを開きます",
+    "conversationDetails": "会話の詳細",
+    "subAgentFinalAnswer": "サブエージェントの最終回答",
+    "result": "結果",
+    "parametersFilledByLlm": "LLM が入力したパラメーター",
+    "parametersSchema": "パラメーターのスキーマ",
+    "sampleParametersObject": "パラメーターオブジェクトのサンプル"
+  },
+  "about": {
+    "intro": "AI エージェントは、LLM を搭載した自然言語の<strong>対話型アシスタント</strong>です。",
+    "conversations": "エージェントを使うと、データについて LLM と会話できます。データベースから情報を取得してプロンプトに回答したり、必要に応じて特定のアクションを実行したりできます。",
+    "thisView": "この画面には、定義済みのすべての AI エージェントが表示されます。<br/> 新しいエージェントの追加のほか、既存のエージェントの編集、削除、複製 (出発点として利用) ができます。",
+    "startChat": "エージェントとやり取りするには、<br/>「新しいチャットを開始」をクリックして、Studio から直接会話を始めてください。",
+    "docsLink": "ヘルプ - AI エージェントの概要"
+  },
+  "featureAvailability": {
+    "aiAgents": "AI エージェント"
+  }
+}

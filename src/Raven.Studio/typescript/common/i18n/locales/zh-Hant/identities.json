@@ -1,0 +1,33 @@
+{
+  "title": "識別值",
+  "addButton": "新增識別值",
+  "loadError": "載入識別值時發生錯誤",
+  "columns": {
+    "prefix": "文件 ID 前綴",
+    "latestValue": "最新值",
+    "edit": "編輯",
+    "editTitle": "編輯識別值設定"
+  },
+  "modal": {
+    "title_new": "新增識別值",
+    "title_edit": "編輯識別值",
+    "prefixLabel": "前綴",
+    "prefixPlaceholder": "輸入文件 ID 前綴",
+    "valueLabel": "值",
+    "valuePlaceholder": "輸入識別值",
+    "separatorInfo": "組態中目前生效的識別值分隔符號為：",
+    "nextDocumentInfo": "下一份使用前綴「<strong>{{prefix}}|</strong>」建立的文件，其 ID 將為：「<code>{{prefix}}{{separator}}{{nextValue}}</code>」",
+    "prefixExample": "<Prefix>",
+    "nextValueExample": "<Value + 1>",
+    "close": "關閉",
+    "saveButton": "儲存識別值"
+  },
+  "about": {
+    "identity": "<strong>識別值</strong>是資料庫中唯一的文件 ID。建立文件時，如果在要求的文件 ID 後加上直線後綴，伺服器就會產生該 ID。",
+    "composition": "識別值 ID 由集合名稱和一個數字組成，該數字在每次建立文件時持續遞增。",
+    "inThisView": "此檢視顯示資料庫中所有集合的<strong>最新識別值</strong>。<br/>可以為集合設定新值，或更新現有值。",
+    "prefixColumn": "<strong>「文件 ID 前綴」</strong>欄：<br/>此欄顯示伺服器上已設定識別值的集合名稱。",
+    "latestValueColumn": "<strong>「最新值」</strong>欄：<br/>此欄顯示伺服器上為每個集合設定的最新識別值數字。<br/>為集合建立的下一個識別值 ID，會在產生的文件 ID 中使用該最新數字加 1 的值。",
+    "docsLink": "說明文件 - 識別值"
+  }
+}

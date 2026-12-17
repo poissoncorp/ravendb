@@ -1,0 +1,365 @@
+{
+  "heading_new": "新增索引",
+  "heading_edit": "編輯索引",
+  "toolbar": {
+    "cancelTitle": "返回索引清單",
+    "clone": "建立複本",
+    "cloneTitle": "建立此索引的複本",
+    "cloneTitle_databaseLimitReached": "資料庫已達到授權允許的每個資料庫靜態索引數量上限。",
+    "cloneTitle_clusterLimitReached": "叢集已達到授權允許的每個叢集靜態索引數量上限。",
+    "copyCSharp": "複製 C#",
+    "copyCSharpTitle": "複製索引的 C# 程式碼",
+    "cSharpDefinitionTitle": "C# 索引定義",
+    "query": "查詢",
+    "queryTitle": "查詢索引",
+    "terms": "詞彙",
+    "termsTitle": "前往索引詞彙",
+    "advanced": "進階",
+    "dump": "傾印",
+    "dumpTitle": "傾印原始 Lucene 索引檔案",
+    "optimize": "最佳化",
+    "optimizeTitle": "最佳化 Lucene 索引檔案",
+    "convertToStatic": "轉換為靜態索引",
+    "convertToStaticTitle": "轉換為靜態索引",
+    "deleteIndexTitle": "刪除索引：{{name}}",
+    "deleteThisIndexTitle": "刪除此索引"
+  },
+  "history": {
+    "button": "索引歷程記錄",
+    "viewHistoryTitle": "檢視此索引的歷程記錄",
+    "viewClonedFromHistoryTitle": "檢視複本來源索引的歷程記錄",
+    "creationTime": "索引建立時間",
+    "utc": "UTC：",
+    "relative": "相對時間：",
+    "clickToLoad": "按一下以載入此索引版本",
+    "loadIndex": "載入索引",
+    "loadIndexTitle": "載入此索引版本的完整定義",
+    "toggleDropdown": "切換下拉式選單",
+    "loadMapAndReduce": "僅載入 Map 和 Reduce",
+    "loadMapAndReduceTitle": "僅載入 Map 和 Reduce 方法",
+    "definitionPreview": "索引定義預覽",
+    "createdBy": "建立者：",
+    "rollingDeploymentStats": "滾動部署統計資料",
+    "columns": {
+      "node": "節點",
+      "started": "開始時間",
+      "finished": "完成時間",
+      "duration": "持續時間"
+    },
+    "notAvailable": "不適用"
+  },
+  "messages": {
+    "loadIndexFailed": "無法載入索引 {{indexName}}",
+    "indexNotFound": "找不到索引 {{indexName}}"
+  },
+  "mergeSuggestion": "這是一個新索引的建議，它將合併以下索引：<br />{{indexes}}。<br />儲存前請檢查索引定義。<br />儲存後，下一個對話方塊將列出可以刪除的原始索引。",
+  "indexName": {
+    "title": "索引名稱",
+    "placeholder": "輸入索引名稱",
+    "alreadyUsed": "該名稱已被現有索引使用。"
+  },
+  "deploymentMode": {
+    "title": "部署模式",
+    "databaseDefault_rolling": "資料庫預設值（滾動，一次一個節點）",
+    "databaseDefault_parallel": "資料庫預設值（平行，所有節點同時）",
+    "rolling": "滾動（一次一個節點）",
+    "parallel": "平行（所有節點同時）"
+  },
+  "syntax": "語法",
+  "format": "格式",
+  "maps": {
+    "title": "Map",
+    "removeTitle": "從索引中移除此 Map",
+    "add": "新增 Map"
+  },
+  "reduce": {
+    "title": "Reduce",
+    "removeTitle": "從索引中移除 Reduce 函式",
+    "add": "新增 Reduce",
+    "outputToCollection": "將 Reduce 結果輸出到集合",
+    "outputToCollectionInfo": "Reduce 結果將儲存為文件，並建立在所提供名稱的集合下。",
+    "collectionNamePlaceholder": "輸入 Reduce 結果集合的名稱",
+    "createReferences": "建立指向結果集合的參考",
+    "createReferencesInfo": {
+      "referenceCollection": "將建立一個<i>參考集合</i>，其中的文件參考上述 <i>Reduce 結果集合</i>。",
+      "customize": "可以在下方自訂集合名稱和參考文件的 ID 模式。"
+    },
+    "referencePattern": "參考文件 ID 模式",
+    "referencePatternPlaceholder": "輸入參考文件 ID 的模式",
+    "referencePatternInfo": {
+      "usage": "輸入的<strong>模式</strong>用於建立參考集合中文件的 ID。",
+      "example": "模式中可以任意組合索引欄位和固定文字。<br>例如 <strong>{{example}}</strong>"
+    },
+    "referenceCollectionName": "參考文件集合名稱",
+    "referenceCollectionNamePlaceholder": "輸入參考文件集合的名稱（選擇性）",
+    "referenceCollectionNameInfo": {
+      "enterName": "輸入參考文件集合的名稱。",
+      "defaultName": "<strong>預設名稱</strong>為：<strong>{{defaultName}}。</strong>"
+    }
+  },
+  "tabs": {
+    "fields": "欄位",
+    "configuration": "組態",
+    "archivedData": "已封存資料",
+    "additionalAssemblies": "其他組件",
+    "additionalSources": "其他來源檔案",
+    "schemaDefinitions": "Schema 定義"
+  },
+  "fields": {
+    "addField": "新增欄位",
+    "addCompoundField": "新增複合欄位",
+    "compoundFieldsCoraxOnly": "複合欄位僅適用於 Corax 搜尋引擎。",
+    "vectorSearchCoraxOnly": "向量搜尋僅適用於 Corax 搜尋引擎。",
+    "changeToCorax": "改用 Corax",
+    "changedToCorax": "索引搜尋引擎已改為 Corax",
+    "addDefaultFieldOptions": "新增預設欄位選項",
+    "duplicateNames": "欄位名稱有重複",
+    "compoundFieldsIgnored": "使用 <code>Lucene</code> 搜尋引擎時，所有已定義的<code>複合欄位</code>都將被忽略。",
+    "compoundFields": "複合欄位",
+    "empty": "尚未新增欄位"
+  },
+  "compoundField": {
+    "firstFieldPlaceholder": "第一個欄位名稱",
+    "secondFieldPlaceholder": "第二個欄位名稱"
+  },
+  "fieldOptions": {
+    "defaultFieldOptions": "預設欄位選項",
+    "fieldNamePlaceholder": "欄位名稱",
+    "switchToRegularTitle": "按一下以切換回一般欄位組態",
+    "setVectorPropertiesTitle": "按一下以設定向量欄位的屬性",
+    "configureVectorField": "設定向量欄位",
+    "advanced": "進階",
+    "removeTitle": "從索引中移除此欄位",
+    "store": "儲存",
+    "storeInfo": {
+      "title": "請確認是否需要在索引中儲存該欄位：",
+      "notNecessary": "查詢索引時，依欄位篩選<strong>無需儲存該欄位</strong>。",
+      "fullTextSearch": "不儲存欄位也可以進行全文搜尋。",
+      "onlyWhen": "<strong>僅在以下情況儲存欄位</strong>：需要在索引期間計算某個值，<br>並在查詢時用於投影。",
+      "disadvantage": "缺點：",
+      "indexSizeIncrease": "索引的磁碟佔用會增加（欄位值儲存在索引中）。",
+      "advantage": "優點：",
+      "fetchedFromIndex": "值直接從索引中取得（而不是從文件儲存體中取得）。",
+      "tutorial": "儲存教學課程"
+    },
+    "yes": "是",
+    "no": "否",
+    "fullTextSearch": "全文搜尋",
+    "highlighting": "醒目提示",
+    "suggestions": "建議",
+    "spatial": "空間",
+    "type": "類型",
+    "strategy": "策略",
+    "radiusUnits": "半徑單位",
+    "minX": "最小 X",
+    "minY": "最小 Y",
+    "maxTreeLevel": "最大樹狀層級",
+    "maxX": "最大 X",
+    "maxY": "最大 Y",
+    "precisionTitle": "精確度",
+    "precision": "精確度：",
+    "termVector": "TermVector",
+    "indexing": "索引",
+    "indexingNotDefinedTitle": "未定義索引方式。由於已定義分析器，預設使用搜尋",
+    "analyzer": "分析器"
+  },
+  "vectorField": {
+    "dimensions": "維度",
+    "dimensionsPlaceholder": "來源嵌入的維度數",
+    "candidatesForIndexing": "索引候選數",
+    "candidatesForIndexingPlaceholder": "候選數",
+    "edges": "邊數",
+    "edgesPlaceholder": "邊的數量",
+    "destinationEmbeddingType": "目的地嵌入類型",
+    "sourceEmbeddingType": "來源嵌入類型"
+  },
+  "configuration": {
+    "add": "新增自訂索引組態",
+    "inheritSearchEngine": "繼承（{{engine}}）",
+    "keyPlaceholder": "索引組態鍵",
+    "unknownKeyTitle": "無法辨識的單一索引組態選項，伺服器可能會忽略。",
+    "ignoredOnEncryptedTitle": "在加密資料庫上會被忽略。\n加密資料庫不支援 HNSW 節點快取，因此向量查詢會從磁碟讀取 HNSW 圖。",
+    "valuePlaceholder": "值",
+    "removeTitle": "移除此自訂組態"
+  },
+  "archivedData": {
+    "defaultBehaviorInfo": "已封存資料預設的索引行為取決於索引的資料來源：",
+    "dataSource": "資料來源：",
+    "defaultIndexingBehavior": "預設索引行為：",
+    "documents": "文件",
+    "counters": "計數器",
+    "timeSeries": "時間序列",
+    "excludeArchivedDocuments": "排除已封存文件",
+    "includeArchivedDocuments": "包含已封存文件",
+    "queryingInfo": "查詢索引時，結果僅基於已納入索引的文件中的資料。",
+    "processingBehavior": "處理行為",
+    "behavior": {
+      "default": "預設",
+      "archivedOnly": "僅已封存",
+      "includeArchived": "包含已封存",
+      "excludeArchived": "排除已封存"
+    },
+    "behaviorDescription": {
+      "archivedOnly": "=> 僅包含已封存文件",
+      "includeArchived": "=> 同時包含已封存和未封存的文件",
+      "excludeArchived": "=> 僅包含未封存文件"
+    }
+  },
+  "additionalAssemblies": {
+    "add": "新增組件",
+    "source": "組件來源",
+    "sourceTitle": "選取組件來源類型",
+    "serverRuntime": "伺服器執行階段",
+    "path": "路徑",
+    "assemblyName": "組件名稱",
+    "assemblyNamePlaceholder": "輸入組件名稱",
+    "assemblyPath": "組件路徑",
+    "assemblyPathPlaceholder": "輸入組件路徑",
+    "packageName": "套件名稱",
+    "packageNamePlaceholder": "輸入套件名稱",
+    "packageVersion": "套件版本",
+    "packageVersionPlaceholder": "輸入套件版本",
+    "useDefaultPackageSource": "使用預設套件來源 URL",
+    "packageSourceUrl": "套件來源 URL",
+    "packageSourceUrlPlaceholder": "輸入套件來源 URL",
+    "usings": "Using 指示詞",
+    "namespacePlaceholder": "輸入命名空間（例如 System.Net）",
+    "addNamespace": "新增命名空間",
+    "removeNamespaceTitle": "移除命名空間",
+    "removeTitle": "刪除此其他組件資訊",
+    "empty": "尚未新增其他組件"
+  },
+  "additionalSources": {
+    "upload": "上傳來源檔案",
+    "downloadTitle": "下載此檔案",
+    "removeTitle": "移除此項目",
+    "clickToView": "按一下來源檔案即可檢視",
+    "empty": "尚未上傳其他來源檔案"
+  },
+  "schemaDefinitions": {
+    "add": "新增 Schema 定義",
+    "selectCollectionLabel": "選取 Schema 定義對應的集合",
+    "selectCollection": "選取集合",
+    "formatTitle": "格式化 JSON",
+    "removeTitle": "刪除此 Schema 定義",
+    "empty": "尚未新增 Schema 定義"
+  },
+  "test": {
+    "title": "測試索引",
+    "scanLimit": "掃描上限",
+    "scanLimitPlaceholder": "設定要處理的文件數量上限",
+    "scanLimitTitle": "設定要處理的文件數量（預設 10,000）",
+    "timeLimit": "時間限制",
+    "timeLimitPlaceholder": "設定作業逾時時間（預設：15）",
+    "timeLimitTitle": "設定作業逾時時間",
+    "seconds": "秒",
+    "run": "執行測試",
+    "runTitle": "使用目前設定執行測試",
+    "toggleResultsTitle": "顯示/隱藏測試結果",
+    "query": "查詢",
+    "queryPlaceholder": "輸入轉換指令碼",
+    "display": "顯示",
+    "results": "結果",
+    "indexEntries": "索引項目",
+    "mapResults": "Map 結果",
+    "reduceResults": "Reduce 結果",
+    "noResults": "沒有測試結果。"
+  },
+  "autoIndex": {
+    "index": "索引",
+    "mapReduce": "Map-Reduce",
+    "map": "Map",
+    "collection": "集合",
+    "groupBy": "分組依據",
+    "reduceKey": "Reduce 鍵",
+    "indexFields": "索引欄位",
+    "noAggregationFields": "沒有彙總欄位",
+    "search": "搜尋",
+    "highlighting": "醒目提示",
+    "exact": "精確",
+    "vectorSearch": "向量搜尋",
+    "spatial": "空間"
+  },
+  "about": {
+    "intro": "在此檢視中建立新索引或編輯現有索引。<br/>儲存索引後，將立即開始索引。",
+    "indexTypes": "可以建立多種索引類型：<br/>Map / Multi-Map / Map-Reduce / Multi-Map-Reduce",
+    "deploymentMode": "選擇索引的部署模式：<br/>平行 / 滾動",
+    "fields": "可以為以下功能設定索引欄位：<br/>全文搜尋、醒目提示、建議、空間查詢，<br/>以及儲存索引欄位。",
+    "configuration": "自訂索引組態：<br/>例如選擇索引引擎：Corax / Lucene",
+    "additionalSources": "新增其他組件和來源檔案，透過參考其他檔案中的類別和方法來增強索引函式。",
+    "test": "儲存索引之前，可以在此檢視中對其進行測試。",
+    "history": "編輯現有索引時可檢視索引歷程記錄，<br/>其中顯示最新的索引版本。",
+    "docsLink": "說明文件 - 索引檢視"
+  },
+  "featureAvailability": {
+    "additionalAssembliesFromNuGet": "來自 NuGet 的其他組件"
+  },
+  "dialog": {
+    "close": "關閉",
+    "closeTitle": "關閉此對話方塊"
+  },
+  "syntaxSamples": {
+    "exampleHeading": "<strong>{{language}} </strong>範例",
+    "copyTitle": "複製程式碼範例",
+    "copied": "範例已複製到剪貼簿"
+  },
+  "mapSyntax": {
+    "title": "索引的 Map 函式",
+    "description": "Map 函式會投影出用於搜尋或供 Reduce 函式分組的欄位。<br/>使用 Multi-Map 時，每個 Map 函式應投影<strong>相同的</strong>欄位集合。",
+    "examplesInfo": "以下範例為位於美國的公司資料建立索引。",
+    "exampleHeading": "<strong>{{language}} </strong>Map 範例"
+  },
+  "mapReduceSyntax": {
+    "title": "索引的 Reduce 函式",
+    "description": "Reduce 函式會根據指定欄位對 Map 階段的結果分組，並對其值加總。<br/>Map 和 Reduce 函式的輸出必須具有<strong>相同的</strong>結構。",
+    "examplesInfo": "以下 Map-Reduce 索引定義範例，針對單價大於 10 且未停產的產品，依供應商和類別編製總收入索引。",
+    "exampleHeading": "<strong>{{language}} </strong>Map-Reduce 範例："
+  },
+  "additionalSyntax": {
+    "title": "其他來源檔案與組件",
+    "externalCode": "索引的 Map 和 Reduce 方法可以參考外部來源檔案中的程式碼。",
+    "uploadRequired": "為使索引能夠編譯，必須將相關來源檔案上傳到索引定義中。",
+    "whereToAdd": "可以在<strong>「其他來源檔案」頁籤</strong>中上傳其他來源檔案。<br/>參考的其他組件可以在<strong>「其他組件」頁籤</strong>中新增（僅限 C#）。",
+    "toUse": "使用方法：",
+    "addPackage": "在「其他組件」頁籤中新增 <strong>DocumentFormat.OpenXml</strong> NuGet 套件。",
+    "uploadSource": "在「其他來源檔案」頁籤中上傳來源檔案。"
+  },
+  "dump": {
+    "title": "傾印索引",
+    "directoryPath": "目錄路徑",
+    "directoryPathPlaceholder": "輸入用於傾印原始索引檔案的資料夾路徑",
+    "context": "上下文",
+    "dumpFiles": "傾印索引檔案"
+  },
+  "optimize": {
+    "title": "最佳化索引",
+    "removeUnnecessaryData": "最佳化過程會移除索引中不必要的資料，並將其重寫為更佳的形式。",
+    "indexDisabled": "最佳化期間，索引將被停用。",
+    "noReindexing": "最佳化索引不會觸發重新索引。",
+    "optimizeFiles": "最佳化索引檔案"
+  },
+  "convertToStatic": {
+    "title": "轉換為靜態索引",
+    "createTitle": "建立靜態索引",
+    "create": "建立新的靜態索引",
+    "downloadJsonTitle": "將靜態索引下載為 JSON",
+    "downloadJson": "下載 JSON",
+    "downloadCsharpTitle": "將靜態索引下載為 C# 類別",
+    "downloadCsharp": "下載 C# 類別"
+  },
+  "deleteConfirm": {
+    "title_single": "確定要刪除索引嗎？",
+    "title_multiple": "確定要刪除這些索引嗎？",
+    "subTitle": "即將刪除索引：",
+    "subTitleMultiple_other": "即將刪除 <strong>{{count}}</strong> 個索引：",
+    "reduceResultsCollections": "（Reduce 結果集合：{{collection}}、{{referenceCollection}}）",
+    "reduceResultsCollection": "（Reduce 結果集合：{{collection}}）",
+    "skippingLocked": "將略過已鎖定的索引：",
+    "warning": {
+      "collectionsCreated": "索引已建立「Reduce 結果集合」。",
+      "note": "<strong>注意</strong>：<br/>按一下「刪除」將移除索引，但不會移除 Reduce 結果集合。需要手動刪除這些集合中的文件。",
+      "important": "<strong>重要</strong>：<br/>在叢集中執行時，必須在<strong>每個節點上分別</strong>刪除這些文件，因為文件的刪除不會在節點之間複寫。"
+    },
+    "success_other": "已刪除 {{count}} 個索引"
+  }
+}

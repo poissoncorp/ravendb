@@ -1,0 +1,7 @@
+{
+    "sampleDataFailed": "サンプルデータを作成できませんでした",
+    "sampleDataCreated": "サンプルデータを作成しました",
+    "uploadFailed": "データをアップロードできませんでした",
+    "csvImported": "CSV ファイルをインポートしました。",
+    "migrateFailed": "データベースを移行できませんでした"
+}

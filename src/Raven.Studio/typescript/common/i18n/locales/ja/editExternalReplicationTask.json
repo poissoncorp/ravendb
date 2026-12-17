@@ -1,0 +1,56 @@
+{
+    "licenseRestricted": "現在のライセンスではこの機能を利用できません。<br /><a href='{{upgradeUrl}}' target='_blank'>プランをアップグレード</a>してください。",
+    "heading_new": "外部レプリケーションの新規作成",
+    "heading_edit": "外部レプリケーションの編集",
+    "cancelTitle": "継続タスクの一覧に戻る",
+    "taskName": "タスク名",
+    "taskNamePlaceholder": "レプリケーションタスクのわかりやすい名前を入力してください（省略可）",
+    "taskState": "タスクの状態",
+    "stateEnabled": "有効",
+    "stateDisabled": "無効",
+    "delayTimeTitle": "オンにするとタスクの遅延時間を設定します",
+    "setDelayTime": "レプリケーションの遅延時間を設定する",
+    "delayTime": "遅延時間",
+    "responsibleNodeTitle": "オンにするとタスクの担当ノードを設定します",
+    "responsibleNodeNotSupportedSharded": "シャーディングされたデータベースではサポートされていません",
+    "setResponsibleNode": "担当ノードを設定する",
+    "createNewConnectionString": "RavenDB の接続文字列を新規作成",
+    "connectionString": {
+        "label": "接続文字列",
+        "noneDefinedTitle": "接続文字列が定義されていません",
+        "select": "接続文字列を選択",
+        "destinationDb": "宛先データベース:",
+        "noneDefinedYet": "接続文字列はまだ定義されていません"
+    },
+    "testConnection": {
+        "success": "ノードに接続しました",
+        "failed": "接続テストに失敗しました。",
+        "details_hide": "詳細を非表示",
+        "details_show": "詳細を表示",
+        "aboutError": "このエラーについて",
+        "endpoints": "RavenDB サーバーには HTTP と TCP のエンドポイントがあります。HTTP はシステム管理とクライアントからの REST リクエストに使用され、TCP はサーバー間の通信とクライアントとの高度な通信に使用されます。",
+        "tcpAfterHttp": "接続テストでは、HTTP 接続に成功した後にのみ TCP エンドポイントをテストします。",
+        "httpSucceeded": "現在のサーバーは HTTP で接続先のサーバーに接続できましたが、TCP では接続できなかったようです。",
+        "httpFailed": "現在のサーバーは HTTP で接続先のノードに接続できなかったようです。",
+        "pleaseVerify": "次の点を確認してください。",
+        "urlCorrect": "URL が正しい",
+        "machinesRunning": "RavenDB と接続先のマシンの両方が稼働している",
+        "noFirewall": "どちらのマシンにも、その URL の利用を妨げるファイアウォール設定がない",
+        "noNetworkConfig": "通信を妨げるネットワーク構成がない"
+    },
+    "about": {
+        "task": "<strong>外部レプリケーション</strong>の継続タスクを作成すると、別のクラスターにある RavenDB データベースにデータのレプリカをリアルタイムで保持できます。",
+        "failoverItem": "ソースクラスターが停止した場合、レプリカをフェイルオーバーに利用できます。",
+        "whatIsReplicated": "レプリケーションされるもの:",
+        "documentsItem": "ドキュメントとその関連データ（添付ファイル、リビジョン、カウンター、時系列）がレプリケーションされます。",
+        "clusterItemsItem": "サーバーおよびクラスターレベルの項目（インデックス、アイデンティティ、Compare Exchange 項目、継続タスクの定義など）はレプリケーションされません。",
+        "taskDefinition": "タスクの定義に含まれるもの:",
+        "connectionStringItem": "宛先データベースへの接続文字列。ターゲットクラスターのサーバーの URL を含みます。",
+        "delayItem": "データのレプリケーションの遅延時間（省略可）。",
+        "responsibleNodeItem": "このタスクを処理する担当ノードを設定できます。",
+        "docsLink": "ヘルプ - 外部レプリケーション"
+    },
+    "featureAvailability": {
+        "externalReplication": "外部レプリケーション"
+    }
+}

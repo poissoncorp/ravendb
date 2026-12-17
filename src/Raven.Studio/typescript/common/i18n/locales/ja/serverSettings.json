@@ -1,0 +1,26 @@
+{
+  "title": "サーバー設定",
+  "noAccess": {
+    "badge": "アクセス権限が不足しています",
+    "message": "このページを表示する権限がありません"
+  },
+  "loadError": "サーバー設定の読み込み中にエラーが発生しました",
+  "columns": {
+    "configurationKey": "構成キー",
+    "effectiveValue": "有効な値",
+    "origin": "設定元"
+  },
+  "origin": {
+    "serverDescription": "値がカスタマイズされ、既定の設定を上書きしています",
+    "defaultDescription": "カスタマイズされた値は設定されていません"
+  },
+  "about": {
+    "intro": "<strong>サーバー設定</strong>の画面には、サーバーのすべての構成キーが表示されます。",
+    "configurationKeyItem": "<strong>構成キー</strong>:<br/> 値がカスタマイズされている場合、キーはオレンジ色で表示されます。<br/> 既定値が使用されている場合、キーは緑色で表示されます。",
+    "effectiveValueItem": "<strong>有効な値</strong>:<br/> 構成キーに現在適用されている値です。",
+    "originItem": "<strong>設定元</strong>:<br/> 「Server」: 構成キーがカスタマイズされていることを示します。<br/> 「Default」: カスタマイズされた値が設定されていないことを示します。",
+    "readOnly": "この画面は読み取り専用です。<br/> サーバー全体のスコープの値は、<a>構成の概要</a>で説明されているとおり、環境変数、<i>settings.json</i> ファイル、またはコマンドライン引数でカスタマイズできます。",
+    "databaseOverride": "一部の構成キーは、データベース固有の値で上書きできます。<br/> その場合、そのデータベースではサーバー全体の構成キーよりもデータベース固有の値が優先されます。<br/> 特定のデータベースの構成キーを変更するには、<strong>データベース設定</strong>の画面に移動してください。",
+    "docsLink": "ヘルプ - 構成の概要"
+  }
+}

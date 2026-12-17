@@ -1,0 +1,73 @@
+{
+  "notAuthorized": "No tienes autorización para ver esta página.",
+  "filterPlaceholder": "Filtrar claves",
+  "refreshTitle": "Recargar la configuración",
+  "edit": "Editar",
+  "pendingValuesNote": "Nota: los valores pendientes solo surtirán efecto cuando se recargue la base de datos",
+  "reload": {
+    "title": "Hay varias formas de recargar la base de datos:",
+    "restartDatabase": "Reinicia la base de datos desde la vista de bases de datos de Studio.",
+    "disableAndEnable": "Deshabilita y vuelve a habilitar la base de datos desde la vista de bases de datos de Studio.<br/>Así se recarga la base de datos en TODOS los nodos del clúster de inmediato.",
+    "restartNodes": "Reinicia RavenDB en todos los nodos.<br/>La configuración de la base de datos surtirá efecto en cada nodo que se reinicie."
+  },
+  "columns": {
+    "category": "Categoría",
+    "configurationKey": "Clave de configuración",
+    "value": "Valor",
+    "effectiveValueInUse": "Valor efectivo en uso",
+    "pendingValue": "Valor pendiente",
+    "effectiveValue": "Valor efectivo",
+    "origin": "Origen"
+  },
+  "origin": {
+    "database": "Base de datos",
+    "server": "Servidor",
+    "default": "Predeterminado"
+  },
+  "originTitle": {
+    "database": "El valor se personalizó para la base de datos y reemplaza el del servidor y el predeterminado",
+    "server": "El valor se personalizó para el servidor y reemplaza el predeterminado",
+    "default": "No se ha establecido ningún valor personalizado"
+  },
+  "customizedEntriesCountTitle": "Número de entradas personalizadas de la categoría",
+  "noMatchingCategory": "Ninguna categoría coincide",
+  "noMatchingEntries": "Ninguna entrada coincide.",
+  "entry": {
+    "unauthorized": "No tienes autorización para acceder al valor.",
+    "sourceTitle_server": "Esta es una configuración a nivel de servidor",
+    "sourceTitle_default": "Esta es la configuración predeterminada",
+    "serverWideOnlyTitle": "Esta es una entrada a nivel de servidor.<br/>Se puede editar en el archivo <strong>settings.json</strong> de la carpeta del ejecutable de RavenDB.",
+    "overrideTitle": "Personalizar el valor de la base de datos",
+    "override": "Reemplazar",
+    "pendingTitle": "Esta configuración surtirá efecto solo después de recargar la base de datos",
+    "pending": "Esta configuración está pendiente",
+    "valuePlaceholder": "Introduce un valor nuevo (o déjalo vacío para null)",
+    "numberPlaceholder_nullable": "Introduce un número nuevo (o déjalo vacío para null)",
+    "numberPlaceholder_notNullable": "Introduce un número nuevo",
+    "pathPlaceholder": "Introduce una ruta nueva",
+    "timePlaceholder_nullable": "Introduce un tiempo nuevo (o déjalo vacío para null)",
+    "timePlaceholder_notNullable": "Introduce un tiempo nuevo",
+    "sizePlaceholder_nullable": "Introduce un tamaño nuevo (o déjalo vacío para null)",
+    "sizePlaceholder_notNullable": "Introduce un tamaño nuevo",
+    "setDefaultTitle": "Usar el valor predeterminado",
+    "setDefault": "Restablecer predeterminado"
+  },
+  "refreshed": "Se actualizó la configuración de la base de datos",
+  "unsavedChanges": {
+    "title": "Cambios sin guardar",
+    "message": "Tienes cambios sin guardar. ¿Cómo quieres continuar?",
+    "stayButton": "Seguir en el modo de edición",
+    "discardButton": "Descartar cambios"
+  },
+  "editModeConfirm": {
+    "title": "¿Eres experto?",
+    "message": "Modifica la configuración de la base de datos solo si sabes lo que haces.",
+    "okButton": "Aceptar"
+  },
+  "saveConfirm": {
+    "note": "Nota:",
+    "reloadRequired": "Después de guardar, hay que recargar la base de datos para que estos cambios de configuración surtan efecto.",
+    "notAppliedWithoutReload": "Si no se recarga la base de datos, los cambios NO se aplicarán (aunque se hayan escrito en el registro de la base de datos).",
+    "settingsToSave": "Se guardará la siguiente configuración de la base de datos:"
+  }
+}

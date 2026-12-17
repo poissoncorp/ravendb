@@ -1,0 +1,59 @@
+{
+    "title": "Sorters personnalisés",
+    "shardedNotAvailable": "Les sorters personnalisés ne sont pas disponibles pour les bases de données avec sharding <icon/>",
+    "addButton": "Ajouter un sorter personnalisé",
+    "addButtonLimitPopover_database": "La base de données a atteint le nombre maximal de sorters personnalisés autorisé par base de données.<br/> Supprimez les sorters inutilisés ou <a>mettez à niveau votre licence</a>",
+    "addButtonLimitPopover_cluster": "Le cluster a atteint le nombre maximal de sorters personnalisés autorisé par cluster.<br/> Supprimez les sorters inutilisés ou <a>mettez à niveau votre licence</a>",
+    "databaseLimitAlert_limitReached": "La base de données a atteint le <strong>nombre maximal de sorters personnalisés</strong> autorisé par base de données par votre licence <strong>({{used}}/{{limit}})</strong><br/> Supprimez les sorters inutilisés ou <strong><a>mettez à niveau votre licence</a></strong>",
+    "databaseLimitAlert_closeToLimit": "La base de données approche du <strong>nombre maximal de sorters personnalisés</strong> autorisé par base de données par votre licence <strong>({{used}}/{{limit}})</strong><br/> Supprimez les sorters inutilisés ou <strong><a>mettez à niveau votre licence</a></strong>",
+    "clusterLimitAlert_limitReached": "Le cluster a atteint le <strong>nombre maximal de sorters personnalisés</strong> autorisé par cluster par votre licence <strong>({{used}}/{{limit}})</strong><br/> Supprimez les sorters inutilisés ou <strong><a>mettez à niveau votre licence</a></strong>",
+    "clusterLimitAlert_closeToLimit": "Le cluster approche du <strong>nombre maximal de sorters personnalisés</strong> autorisé par cluster par votre licence <strong>({{used}}/{{limit}})</strong><br/> Supprimez les sorters inutilisés ou <strong><a>mettez à niveau votre licence</a></strong>",
+    "databaseHeading": "Sorters personnalisés de la base de données",
+    "serverWideHeading": "Sorters personnalisés à l'échelle du serveur",
+    "serverWideLinkTitle": "Aller à la vue des sorters personnalisés à l'échelle du serveur",
+    "loadError": "Impossible de charger les sorters personnalisés",
+    "empty": "Aucun sorter personnalisé n'a été défini",
+    "serverWideEmpty": "Aucun sorter personnalisé à l'échelle du serveur n'a été défini",
+    "item": {
+        "newNameFallback": "Nom du nouveau sorter",
+        "overridesServerWide": "Ce sorter de la base de données remplace le sorter à l'échelle du serveur de même nom.",
+        "testDisabledPopover": "Pour tester, quittez d'abord le mode édition",
+        "exitTestTitle": "Quitter le mode test",
+        "testTitle": "Tester le sorter personnalisé",
+        "saveButton": "Enregistrer les modifications",
+        "discardButton": "Abandonner",
+        "editDisabledPopover": "Pour modifier, quittez d'abord le mode test",
+        "editTitle": "Modifier le sorter personnalisé",
+        "deleteTitle": "Supprimer le sorter personnalisé",
+        "nameLabel": "Nom",
+        "namePlaceholder": "Saisissez un nom de sorter",
+        "loadFromFile": "Charger depuis un fichier"
+    },
+    "test": {
+        "runButton": "Lancer le test",
+        "rqlLabel": "Saisissez la requête RQL de test :",
+        "resultsHeading": "Résultats du test",
+        "resultsLimit": "Affichage de 128 résultats au maximum",
+        "resultsTab": "Résultats",
+        "diagnosticsTab": "Diagnostics",
+        "messageColumn": "Message"
+    },
+    "featureAvailability": {
+        "limitPerDatabase": "Limite par base de données",
+        "limitPerCluster": "Limite par cluster",
+        "serverWide": "Sorters personnalisés à l'échelle du serveur"
+    },
+    "about": {
+        "intro": "Un <strong>sorter personnalisé</strong> permet de définir l'ordre des documents dans les résultats d'une requête<br/> selon vos besoins spécifiques.",
+        "inThisView": "<strong>Dans cette vue</strong>, vous pouvez ajouter vos propres sorters :",
+        "databaseScopeItem": "Les sorters personnalisés ajoutés ici ne peuvent être utilisés que dans les requêtes de cette base de données.",
+        "serverWideScopeItem": "Les sorters personnalisés à l'échelle du serveur listés ici peuvent aussi être appliqués dans cette base de données.",
+        "testItem": "Les sorters personnalisés peuvent être testés dans cette vue avec une requête d'exemple.",
+        "coraxItem": "Remarque : les sorters personnalisés ne sont pas pris en charge lors de l'interrogation d'index Corax.",
+        "provideCode": "Fournissez du code <code>C#</code> dans l'éditeur, ou téléversez-le depuis un fichier :",
+        "nameItem": "Le nom du sorter doit être identique au nom de la classe du sorter dans votre code.",
+        "inheritItem": "Héritez de <code>Lucene.Net.Search.FieldComparator</code>",
+        "compilableItem": "Le code doit être compilable et inclure toutes les instructions <code>using</code> nécessaires.",
+        "docsLink": "Documentation - Sorters personnalisés"
+    }
+}

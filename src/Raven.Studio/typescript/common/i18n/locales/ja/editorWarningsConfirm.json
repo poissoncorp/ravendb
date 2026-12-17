@@ -1,0 +1,9 @@
+{
+ "title": "{{name}}の警告",
+ "intro": "検出された次の警告は、{{name}}のデータに影響する可能性があります。",
+ "locationIn": "{{source}}内の場所",
+ "description": "説明",
+ "goToWarningTitle": "{{source}}エディターの警告に移動します",
+ "location": "行: {{line}}、列: {{column}}",
+ "saveAnyway": "このまま保存"
+}

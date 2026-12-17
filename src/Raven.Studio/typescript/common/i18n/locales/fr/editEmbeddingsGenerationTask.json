@@ -1,0 +1,97 @@
+{
+    "heading_new": "Nouvelle génération d'embeddings",
+    "heading_edit": "Modifier la génération d'embeddings",
+    "about": {
+        "intro": "Dans cette vue, vous pouvez configurer une tâche en cours qui génère des embeddings à partir du contenu de vos documents à l'aide d'un service d'IA.<br/>Les embeddings générés sont enregistrés dans une collection dédiée et peuvent servir à la recherche vectorielle.",
+        "configurationIncludes": "La configuration comprend :",
+        "destination": "<strong>Service d'IA de destination :</strong><br/>Sélectionnez une <a>chaîne de connexion</a> pour indiquer le service d'IA et le modèle à utiliser.",
+        "sourceData": "<strong>Données sources :</strong><br/>Sélectionnez la collection source. Extrayez le texte directement des propriétés du document ou transformez-le à l'aide d'un script. Définissez la méthode de découpage du contenu.",
+        "quantization": "<strong>Méthode de quantification :</strong><br/>Choisissez le format d'enregistrement des embeddings générés.",
+        "expiration": "<strong>Expiration des embeddings :</strong><br/>Définissez la durée de conservation des embeddings générés dans la base de données.",
+        "queryTime": "<strong>Paramètres au moment de la requête :</strong><br/>Des embeddings sont aussi générés pour les termes de recherche utilisés dans les requêtes de recherche vectorielle. Configurez le découpage et l'expiration du cache pour ces embeddings.",
+        "ongoingProcessing": "<strong>Traitement continu :</strong><br/>Chaque fois qu'un document de la collection sélectionnée est modifié, la tâche se déclenche pour extraire le texte mis à jour et régénérer ses embeddings.",
+        "overviewDocsLink": "Documentation - Vue d'ensemble de la génération d'embeddings",
+        "taskDocsLink": "Documentation - La tâche de génération d'embeddings",
+        "chunkingDocsLink": "Documentation - Méthodes de découpage et tokens",
+        "quantizationDocsLink": "Documentation - Options de quantification"
+    },
+    "featureAvailability": {
+        "embeddedModel": "Modèle intégré",
+        "externalModels": "Modèles externes"
+    },
+    "task": {
+        "nameLabel": "Nom de la tâche",
+        "namePlaceholder": "Saisissez un nom descriptif pour la tâche d'IA",
+        "identifierLabel": "Identifiant",
+        "identifierInfo": "Identifiant unique utilisé dans les chemins de documents.<br/>S'il n'est pas renseigné, il est généré automatiquement à partir du nom de la tâche.",
+        "identifierPlaceholder": "Saisissez un identifiant (facultatif)",
+        "regenerateIdentifierTitle": "Cliquer pour générer l'identifiant à partir du nom de la tâche",
+        "regenerateIdentifier": "Régénérer",
+        "stateLabel": "État de la tâche",
+        "stateEnabled": "Activée",
+        "stateDisabled": "Désactivée",
+        "encryptedDatabase": "Remarque : la base de données <strong>{{databaseName}}</strong> est chiffrée",
+        "allowNonEncryptedChannel": "Autoriser la tâche sur un canal de communication non chiffré",
+        "responsibleNodeShardedTitle": "Non pris en charge dans les bases de données avec sharding",
+        "responsibleNodeTitle": "Activer pour définir un nœud responsable de la tâche",
+        "responsibleNodeToggle": "Définir un nœud responsable",
+        "connectionStringLabel": "Chaîne de connexion",
+        "selectConnectionString": "Sélectionner une chaîne de connexion",
+        "createConnectionString": "Créer une chaîne de connexion d'IA"
+    },
+    "testConnection": {
+        "title": "Tester la connexion au service d'IA",
+        "button": "Tester la connexion",
+        "connectionStringNotFound": "Chaîne de connexion introuvable",
+        "connectionStringNotFoundTitle": "Avertissement",
+        "success": "Connexion au serveur établie",
+        "failed": "Échec du test de connexion : {{error}}",
+        "hideDetails": "masquer les détails",
+        "showDetails": "afficher les détails"
+    },
+    "documentExpiration": {
+        "enable": "Activer l'expiration des documents",
+        "info": "Les embeddings créés par cette tâche seront mis en cache.<br/>Pour qu'ils expirent et soient supprimés après la durée indiquée, activez l'« expiration des documents »."
+    },
+    "source": {
+        "collectionLabel": "Collection",
+        "collectionPlaceholder": "Sélectionner (ou saisir) une collection",
+        "embeddingsSourceLabel": "Source des embeddings",
+        "selectEmbeddingsSource": "Sélectionner une source d'embeddings",
+        "script": "Script",
+        "paths": "Chemins",
+        "pathConfigurations": "Configurations de chemins",
+        "sourceTextPath": "Chemin du texte source",
+        "sourceTextPathPlaceholder": "Saisissez le chemin du texte source",
+        "addPathConfiguration": "Ajouter une configuration de chemin",
+        "pathColumn": "Chemin",
+        "removePathTitle": "Retirer le chemin",
+        "scriptLabel": "Script",
+        "syntax": "Syntaxe"
+    },
+    "chunking": {
+        "chunkingMethod": "Méthode de découpage",
+        "chunkingMethodInfo": "La méthode de découpage sélectionnée sera utilisée par défaut lorsqu'aucune méthode précise n'est utilisée dans le script.",
+        "maxTokensPerChunk": "Nombre maximal de tokens par chunk",
+        "overlapTokens": "Tokens de chevauchement",
+        "defaultPlaceholder": "Par défaut : {{value}}",
+        "defaultValueInfo": "Cette valeur sera utilisée par défaut lorsqu'aucune valeur précise n'est définie dans le script.",
+        "overlapTokensApplicability": "Applicable uniquement lorsque la méthode de découpage est<br/><em>« Texte brut : découpage par paragraphes »</em> ou <em>« Markdown : découpage par paragraphes »</em>."
+    },
+    "quantization": {
+        "label": "Quantification",
+        "info": "Choisissez le format de stockage des vecteurs d'embeddings qui seront générés par le modèle d'IA :",
+        "single": "<code>Single</code> - Aucune quantification.<br/>Une valeur à virgule flottante de 32 bits par dimension.<br/>Offre la représentation vectorielle la plus précise.",
+        "int8": "<code>Int8</code> - Un entier de 8 bits par dimension.<br/>Réduit la taille de stockage d'environ 4 fois.<br/>Offre de bonnes performances avec une perte de précision modérée.",
+        "binary": "<code>Binary</code> - 1 bit par dimension.<br/>Réduit au minimum l'espace de stockage et permet une recherche très rapide, mais avec une perte de précision très élevée. Convient lorsqu'une similarité approximative suffit."
+    },
+    "cacheExpiration": {
+        "label": "Expiration du cache des embeddings",
+        "info": "Définissez la durée de conservation des embeddings générés dans la base de données."
+    },
+    "regenerateEmbeddings": "Régénérer les embeddings de tous les documents",
+    "querying": {
+        "title": "Interrogation",
+        "info": "Lors d'une requête de recherche vectorielle, des embeddings sont aussi générés à partir du <strong>terme de recherche</strong> fourni pour être comparés aux vecteurs stockés.<br/>Les options ci-dessous s'appliquent au terme de recherche utilisé dans la requête."
+    }
+}

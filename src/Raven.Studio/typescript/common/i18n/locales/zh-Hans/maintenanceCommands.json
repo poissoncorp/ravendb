@@ -1,0 +1,19 @@
+{
+  "adminJsScriptSucceeded": "脚本已执行",
+  "adminJsScriptFailed": "脚本执行失败",
+  "fetchStackTracesFailed": "无法获取堆栈跟踪",
+  "nodeStackTracesNotFound": "未找到指定节点的堆栈跟踪。",
+  "getAdminLogsConfigurationFailed": "无法获取管理日志配置",
+  "getEventListenerConfigurationFailed": "无法获取事件监听器配置",
+  "getServerSettingsFailed": "无法加载服务器设置",
+  "fetchThreadStackTraceFailed": "无法获取线程 {{threadId}} 的堆栈跟踪",
+  "getTrafficWatchConfigurationFailed": "无法获取 Traffic Watch 日志配置",
+  "removeDebugPackageAnalysisFailed": "无法删除调试包分析",
+  "saveAdminLogsConfigurationSucceeded": "管理日志配置已设置",
+  "saveAdminLogsConfigurationFailed": "无法设置管理日志配置",
+  "saveEventListenerConfigurationSucceeded": "事件监听器配置已设置",
+  "saveEventListenerConfigurationFailed": "无法设置事件监听器配置",
+  "saveTrafficWatchConfigurationSucceeded": "Traffic Watch 日志配置已设置",
+  "saveTrafficWatchConfigurationFailed": "无法设置 Traffic Watch 日志配置",
+  "analyzeDebugPackageFailed": "无法分析调试包"
+}

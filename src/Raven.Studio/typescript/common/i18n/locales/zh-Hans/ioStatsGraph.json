@@ -1,0 +1,28 @@
+{
+    "filterPlaceholder": "筛选索引",
+    "filterTitle": "筛选索引（Alt+/）",
+    "expandTitle": "展开索引 IO 统计详细信息",
+    "expand": "展开",
+    "collapseTitle": "折叠索引 IO 统计详细信息",
+    "collapse": "折叠",
+    "exportTitle": "将当前 IO 统计图导出到文件",
+    "export": "导出",
+    "import": "导入",
+    "importTitle": "导入 IO 统计图文件",
+    "legend": {
+        "compression": "压缩",
+        "journalWrite": "Journal 写入",
+        "dataFlush": "数据刷写",
+        "dataSync": "数据同步"
+    },
+    "bufferUsage": "数据缓冲区使用率：{{usage}}%",
+    "bufferFull": "数据缓冲区已满，请清除图表数据后继续",
+    "clearSelection": "清除选择",
+    "closeImportTitle": "返回当前选中的 IO 统计图",
+    "closeImport": "关闭导入（{{fileName}}）",
+    "monitoring": "监控（tail -f）",
+    "clearGraph": "清除图表",
+    "noData": "无数据。",
+    "loading": "正在加载...",
+    "connecting": "正在尝试连接"
+}

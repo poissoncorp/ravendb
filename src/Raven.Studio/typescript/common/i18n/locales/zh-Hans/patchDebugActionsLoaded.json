@@ -1,0 +1,25 @@
+{
+  "documents": {
+    "title": "文档",
+    "id": "ID",
+    "notFound": "<未找到文档>"
+  },
+  "counters": {
+    "title": "计数器",
+    "name": "名称",
+    "notFound": "<未找到计数器>",
+    "value": "值"
+  },
+  "timeSeries": {
+    "title": "时间序列",
+    "showValues": "显示值",
+    "name": "名称",
+    "noEntries": "<未找到条目>",
+    "entryTag": "条目标签",
+    "noTag": "<None>",
+    "timeStamp": "时间戳",
+    "values": "值",
+    "type": "类型"
+  },
+  "empty": "无可用数据"
+}

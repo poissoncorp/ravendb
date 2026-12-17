@@ -1,0 +1,48 @@
+{
+  "title": "Configuración del cliente",
+  "loadError": "No se pudo cargar la configuración del cliente",
+  "serverWideLinkTitle": "Ir a la vista de configuración del cliente a nivel de servidor",
+  "serverWideLink": "Ir a la vista de configuración del cliente a nivel de servidor",
+  "useServerConfig": "Usar la configuración del servidor",
+  "useDatabaseConfig": "Usar la configuración de la base de datos",
+  "serverConfigHeading": "Configuración del servidor",
+  "serverSettingsTitle": "Configuración del servidor",
+  "databaseConfigHeading": "Configuración de la base de datos",
+  "identityPartsSeparator": {
+    "label": "Separador de las partes de la identidad",
+    "info": "Define el separador predeterminado de los ID de documento generados automáticamente (<i>Identity</i>, <i>HiLo</i> y <i>del lado del servidor</i>).<br/>Puedes usar cualquier carácter excepto <code>'|'</code> (barra vertical).",
+    "placeholder": "'/' (predeterminado)"
+  },
+  "maxRequests": {
+    "label": "Número máximo de solicitudes por sesión",
+    "serverInfo": "Define este número para limitar las solicitudes (<code>Reads</code> y <code>Writes</code>) por sesión en la API del cliente.",
+    "databaseInfo": "Define este número para limitar las solicitudes<br/>(<code>Reads</code> y <code>Writes</code>) por sesión en la API del cliente.",
+    "placeholder": "30 (predeterminado)"
+  },
+  "loadBalancing": {
+    "heading": "Balanceo de carga de las solicitudes del cliente",
+    "tutorialLinkTitle": "Ir a la documentación",
+    "tutorialLink": "Tutorial de balanceo de carga",
+    "behaviorLabel": "Comportamiento del balanceo de carga",
+    "behaviorInfo": "Define el método de balanceo de carga para las solicitudes de <strong>lectura</strong> y de <strong>escritura</strong>.",
+    "behaviorInfoNone": "<code>None</code><br/>Solicitudes de <strong>lectura</strong>: el nodo al que se dirige el cliente depende de la configuración del comportamiento de balanceo de lectura.<br/>Solicitudes de <strong>escritura</strong>: se envían al nodo preferido.",
+    "behaviorInfoSessionContext": "<code>Use session context</code><br/>Todas las solicitudes de <strong>lectura y escritura</strong> de las sesiones con el mismo contexto se dirigen al mismo nodo.<br/>El contexto de sesión se calcula con un hash de una cadena de contexto (proporcionada por el cliente) y una semilla opcional.",
+    "nonePlaceholder": "Ninguno",
+    "seedLabel": "Semilla",
+    "seedInfo": "Un número de semilla opcional.<br/>Se usa al calcular el hash del contexto de sesión.",
+    "seedPlaceholder": "0 (predeterminado)",
+    "readBehaviorLabel": "Comportamiento del balanceo de lectura",
+    "readBehaviorInfo": "Define el método de balanceo de lectura que usará el cliente al acceder a un nodo con solicitudes <code>Read</code>.<br/>Las solicitudes <code>Write</code> se envían al nodo preferido."
+  },
+  "about": {
+    "viewItem": "Esta es la vista de <strong>configuración del cliente de la base de datos</strong>.<br/>Los valores definidos aquí se aplican a cualquier cliente que se comunique con esta base de datos.",
+    "overrideServerWideItem": "Si la vista de <strong>configuración del cliente a nivel de servidor</strong> tiene valores definidos,<br/> esta vista permite reemplazarlos<br/> y personalizar valores concretos para esta base de datos.",
+    "overrideClientItem": "Definir la configuración del cliente en el servidor desde esta vista <strong>reemplaza</strong> la configuración existente del cliente, que se definió inicialmente en el código del cliente.",
+    "updateItem": "Cuando se modifica la configuración del cliente del servidor, el cliente en ejecución recibe la configuración actualizada la próxima vez que envía una solicitud al servidor.",
+    "dynamicControlItem": "Esto permite a los administradores <strong>controlar dinámicamente el comportamiento del cliente</strong> incluso después de que haya empezado a ejecutarse. Por ejemplo, gestionar sobre la marcha el balanceo de carga de las solicitudes del cliente según cambie la demanda del sistema.",
+    "docsLink": "Documentación - Configuración del cliente"
+  },
+  "featureAvailability": {
+    "clientConfiguration": "Configuración del cliente"
+  }
+}

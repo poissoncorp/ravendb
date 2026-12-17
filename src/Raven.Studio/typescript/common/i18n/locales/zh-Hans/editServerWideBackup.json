@@ -1,0 +1,81 @@
+{
+  "heading_new": "新建服务器级备份任务",
+  "heading_edit": "编辑服务器级备份任务",
+  "licenseRestrictedTooltip": "当前许可证不支持此功能。<br /><a>升级方案</a>即可使用。",
+  "cancelTitle": "返回服务器级任务视图",
+  "taskName": "任务名称",
+  "taskNamePlaceholder": "输入服务器级备份任务的名称",
+  "taskState": "任务状态",
+  "stateEnabled": "已启用",
+  "stateDisabled": "已禁用",
+  "backupUploadMode": "备份上传模式",
+  "backupType": "备份类型",
+  "backupTypePlaceholder": "选择备份类型...",
+  "snapshotNotSupportedInSharded": "<icon/> 分片数据库不支持快照",
+  "compressionAlgorithm": "压缩算法",
+  "compressionLevel": "压缩级别",
+  "responsibleNodeTitle": "启用后可为任务指定负责节点",
+  "setResponsibleNode": "指定负责节点",
+  "excludeIndexesTitle": "仅备份索引定义。还原时将根据这些定义重建索引。",
+  "excludeIndexes": "排除索引数据",
+  "excludeDatabases": {
+    "title": "选择要从服务器级备份中排除的数据库",
+    "label": "排除数据库",
+    "placeholder": "选择（或输入）要排除的数据库",
+    "add": "添加数据库",
+    "excludedHeading": "已排除的数据库：",
+    "removeTitle": "移除数据库",
+    "shardedTitle": "分片数据库不支持快照。现有和新建的分片数据库都将从此任务中排除。",
+    "shardedExcluded": "由于不支持快照，下列所有分片数据库都会<strong>自动排除</strong>"
+  },
+  "schedule": {
+    "heading": "计划",
+    "full": "完整",
+    "enableFull": "启用完整备份",
+    "incremental": "增量",
+    "enableIncremental": "启用增量备份"
+  },
+  "retention": {
+    "heading": "保留策略",
+    "limitByAge": "按保留时长限制备份数量",
+    "minimumRetentionTime": "最短保留时间"
+  },
+  "encryption": {
+    "heading": "加密",
+    "encryptBackup": "加密备份",
+    "allowUnencrypted": "允许对加密数据库进行未加密备份",
+    "currentKey": "当前加密密钥",
+    "currentKeyTitle": "此密钥正在使用中",
+    "changeKey": "更改加密密钥",
+    "keyConfigurationHeading": "加密密钥配置",
+    "selectNewKeyHeading": "选择新的加密密钥",
+    "keyUsageNote": "此处定义的加密密钥仅在被备份的数据库<strong>未加密</strong>时使用。<br/>如果被备份的数据库<strong>已加密</strong>，备份将使用数据库自身的密钥。"
+  },
+  "destinationDisabled": "管理员已禁用此目标",
+  "popovers": {
+    "bucketRequired": "需要手动创建存储桶，此服务器级备份才能正常工作。",
+    "storageContainerRequired": "需要手动创建存储容器，此服务器级备份才能正常工作。",
+    "vaultRequired": "需要手动创建 Vault，此服务器级备份才能正常工作。",
+    "testCredentials": "可以使用“测试凭据”按钮验证其是否存在。",
+    "bucketNamingGuidelines": "存储桶命名指南"
+  },
+  "about": {
+    "serverWideTask": "定义<strong>服务器级备份任务</strong>后，会为集群中的每个数据库创建一个持续的定期备份任务。",
+    "excludeItem": "可以选择要从任务中排除的数据库。",
+    "configurationsItem": "服务器级任务中的配置将应用于为每个数据库创建的对应持续备份任务。",
+    "configurationOptions": "可用的配置选项：",
+    "backupTypeItem": "自定义备份类型（备份或快照）",
+    "backupKindsItem": "选择完整备份和/或增量备份",
+    "retentionItem": "设置备份保留期限",
+    "destinationsItem": "指定备份文件的存储目标",
+    "encryptionItem": "选择加密备份数据，以提高数据安全性",
+    "inAddition": "此外：",
+    "responsibleNodeItem": "可以指定负责处理此任务的节点。",
+    "disablingItem": "禁用此任务会同时禁用每个数据库对应的任务。",
+    "docsLink": "帮助文档 - 服务器级备份任务"
+  },
+  "featureAvailability": {
+    "serverWideBackups": "服务器级备份",
+    "snapshotBackups": "快照备份"
+  }
+}

@@ -1,0 +1,70 @@
+{
+ "title": "インデックスのクリーンアップ",
+ "loadError": "インデックスのクリーンアップのデータを読み込めませんでした",
+ "about": {
+  "performance": "多数のインデックスを維持すると、パフォーマンスが低下することがあります。データの挿入、更新、削除のたびに対応するインデックスも更新する必要があり、書き込みの待ち時間が増える原因になります。",
+  "recommendations": "こうしたパフォーマンスの問題に対処するため、RavenDB はインデックスの数を最適化するための操作を提案します。インデックスをマージまたは削除した場合は、アプリケーション内のインデックスの参照を更新する必要があります。",
+  "docsLink": "ヘルプ - インデックスのクリーンアップ"
+ },
+ "featureAvailability": {
+  "indexCleanup": "インデックスのクリーンアップ"
+ },
+ "nav": {
+  "mergeIndexesAlt": "インデックスをマージ",
+  "mergeIndexes": "インデックスを<br/>マージ",
+  "removeSubindexesAlt": "サブインデックスを削除",
+  "removeSubindexes": "サブインデックスを<br/>削除",
+  "removeUnusedAlt": "未使用のインデックスを削除",
+  "removeUnused": "未使用のインデックスを<br/>削除",
+  "unmergeableAlt": "マージできないインデックス",
+  "unmergeable": "マージできない<br/>インデックス",
+  "mergeSuggestionsErrorsAlt": "マージ提案のエラー",
+  "mergeSuggestionsErrors": "マージ提案の<br/>エラー"
+ },
+ "columns": {
+  "indexName": "インデックス名",
+  "lastQueryTime": "最終クエリ日時",
+  "lastIndexingTime": "最終インデックス作成日時"
+ },
+ "mergeIndexes": {
+  "title": "インデックスをマージ",
+  "description": "目的が似ている複数のインデックスを 1 つにまとめると、データをスキャンする回数を減らせます。<br/><strong>新しい</strong>マージ済みインデックスの定義を作成したら、元のインデックスを削除できます。",
+  "empty": "マージするインデックスはありません",
+  "reviewButton": "マージの提案を確認"
+ },
+ "removeSubindexes": {
+  "title": "サブインデックスを削除",
+  "description": "あるインデックスが別のインデックスに完全に含まれている場合 (すべてのフィールドが大きい方のインデックスにある場合)、そのインデックスを維持しても利点はなく、余計な負荷が増えるだけです。クエリの最適化の利点を失わずに、サブセットのインデックスを削除できます。",
+  "empty": "サブセットのインデックスはありません",
+  "deleteButton": "選択したサブインデックスを削除",
+  "subindex": "サブインデックス",
+  "containingIndex": "包含するインデックス",
+  "lastQueryTime": "最終クエリ日時 (サブインデックス)",
+  "lastIndexingTime": "最終インデックス作成日時 (サブインデックス)"
+ },
+ "removeUnused": {
+  "title": "未使用のインデックスを削除",
+  "description": "未使用のインデックスもリソースを消費します。1 週間以上クエリされていないインデックスを以下に一覧表示します。一覧を確認し、不要なインデックスの削除を検討してください。",
+  "empty": "未使用のインデックスはありません",
+  "deleteButton": "選択したインデックスを削除",
+  "unusedIndex": "未使用のインデックス"
+ },
+ "unmergeable": {
+  "title": "マージできないインデックス",
+  "description": "次のインデックスはマージできません。各インデックスの具体的な理由を確認してください。",
+  "empty": "マージできないインデックスはありません",
+  "reason": "マージできない理由"
+ },
+ "mergeSuggestionsErrors": {
+  "title": "マージ提案のエラー",
+  "description": "インデックスのマージ提案を作成する際に、次のエラーが発生しました。",
+  "error": "エラー",
+  "hideDetails": "詳細を非表示",
+  "showDetails": "詳細を表示",
+  "copied": "エラーをクリップボードにコピーしました"
+ },
+ "deleteConfirm": {
+  "title_other": "インデックスを削除しますか？",
+  "success_other": "{{count}} 件のインデックスを削除しました"
+ }
+}

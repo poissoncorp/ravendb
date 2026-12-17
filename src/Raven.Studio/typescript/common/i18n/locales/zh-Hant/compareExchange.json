@@ -1,0 +1,35 @@
+{
+  "addNewItem": "新增項目",
+  "deleteButton": "刪除",
+  "deleteButton_all": "刪除（全部）",
+  "deleteButton_selected": "刪除（{{selectedCount}}）",
+  "deleteAllConfirm": {
+    "title": "確定要刪除所有 Compare Exchange 項目嗎？",
+    "message": "即將刪除<strong>所有</strong> Compare Exchange 項目。",
+    "message_filtered": "即將刪除符合目前篩選條件的<strong>所有</strong> Compare Exchange 項目。",
+    "confirmButton": "全部刪除"
+  },
+  "deleteConfirm": {
+    "title_other": "確定要刪除 {{formattedCount}} 個 Compare Exchange 項目嗎？"
+  },
+  "columns": {
+    "key": "Compare Exchange 鍵",
+    "keyFilterPlaceholder": "鍵開頭為...",
+    "value": "值",
+    "metadata": "中繼資料",
+    "raftIndex": "Raft 索引"
+  },
+  "about": {
+    "heading": "關於此檢視",
+    "description": "深入了解此功能",
+    "intro": "<strong>Compare Exchange</strong> 項目是叢集範圍的鍵值組，可在整個資料庫群組內提供不可部分完成的 compare-exchange 操作。",
+    "consistency": "它們的值透過 Raft 共識演算法在整個資料庫內保持一致。",
+    "inThisView": "此檢視顯示所有 Compare Exchange 項目。",
+    "keyColumn": "<strong>「Compare Exchange 鍵」</strong>欄：<br/>項目的唯一鍵。按一下鍵即可編輯該項目。",
+    "valueColumn": "<strong>「值」</strong>欄：<br/>此鍵儲存的值。",
+    "metadataColumn": "<strong>「中繼資料」</strong>欄：<br/>與該項目關聯的選擇性中繼資料。",
+    "raftIndexColumn": "<strong>「Raft 索引」</strong>欄：<br/>項目的版本，由叢集共識設定，用於並行控制。",
+    "actions": "可以新增項目、依鍵前綴篩選項目，並對已載入的資料列排序。<br/>可以選取並刪除項目，選取全部將刪除符合目前篩選條件的所有項目。",
+    "docsLink": "說明文件 - Compare Exchange"
+  }
+}

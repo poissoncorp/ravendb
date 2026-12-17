@@ -1,0 +1,11 @@
+{
+    "deleteSucceeded": "已刪除 AI Agent：{{agentId}}",
+    "deleteFailed": "無法刪除 AI Agent",
+    "generateCodeFailed": "無法為 AI Agent 產生程式碼",
+    "getOneFailed": "無法取得 ID 為 {{agentId}} 的 AI Agent",
+    "getAllFailed": "無法取得 AI Agent",
+    "unknownError": "未知錯誤",
+    "runFailed": "無法執行 AI Agent",
+    "saveFailed": "無法儲存 AI Agent",
+    "testFailed": "無法測試 AI Agent"
+}

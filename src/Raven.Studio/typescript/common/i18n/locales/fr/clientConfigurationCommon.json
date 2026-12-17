@@ -1,0 +1,14 @@
+{
+    "readBalanceBehavior": {
+        "none": "Aucun",
+        "roundRobin": "Round Robin",
+        "fastestNode": "Nœud le plus rapide"
+    },
+    "loadBalanceBehavior": {
+        "none": "Aucun",
+        "useSessionContext": "Utiliser le contexte de session"
+    },
+    "validation": {
+        "identityPartsSeparatorPipe": "Le séparateur des parties d'identité ne peut pas être « | »"
+    }
+}

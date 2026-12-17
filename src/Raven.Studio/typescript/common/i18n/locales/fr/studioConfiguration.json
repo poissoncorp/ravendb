@@ -1,0 +1,9 @@
+{
+    "environments": {
+        "none": "Aucun",
+        "development": "Développement",
+        "testing": "Test",
+        "production": "Production"
+    },
+    "defaultFont": "Par défaut"
+}

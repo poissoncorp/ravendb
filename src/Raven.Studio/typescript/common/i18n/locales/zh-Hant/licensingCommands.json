@@ -1,0 +1,18 @@
+{
+  "saveLicenseSettingsFailed": "無法儲存授權設定",
+  "licenseUpdated": "授權已更新",
+  "activationDisabled": "此伺服器已停用授權啟用",
+  "activateFailed": "無法啟用授權",
+  "licenseFetched_expired": "已取得授權，但仍處於過期狀態",
+  "licenseFetched_same": "已取得授權，但與目前授權相同",
+  "getChangeLogFailed": "無法取得變更日誌",
+  "getLimitsUsageFailed": "無法取得授權限制的使用情況",
+  "noLicenseServerConnection": "無法連線到 RavenDB 授權伺服器",
+  "getConfigurationSettingsFailed": "無法取得授權組態設定",
+  "getStatusFailed": "無法取得授權狀態",
+  "tooManyRequests_other": "請求過多，請稍後重試。（{{count}} 分鐘）",
+  "generateLicenseFailed": "無法產生授權。",
+  "getSupportInfoFailed": "無法取得授權支援資訊",
+  "verificationFailed": "授權驗證失敗",
+  "renewFailed": "無法續訂授權"
+}

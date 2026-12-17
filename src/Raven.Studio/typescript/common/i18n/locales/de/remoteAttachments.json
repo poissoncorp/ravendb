@@ -1,0 +1,95 @@
+{
+    "title": "Remote-Anhänge",
+    "loadError": "Die Remote-Anhänge konnten nicht geladen werden",
+    "settings": {
+        "enable": "Remote-Anhänge aktivieren",
+        "checkFrequency": "Intervall zwischen den Läufen des Remote-Anhang-Tasks festlegen",
+        "checkFrequencyUnit": "Sekunden",
+        "checkFrequencyPlaceholder": "Standard (60)",
+        "maxItemsToProcess": "Maximale Anzahl der Anhänge pro Lauf festlegen",
+        "maxItemsToProcessPlaceholder": "Standard (unbegrenzt)",
+        "attachmentsUnit": "Anhänge",
+        "concurrentUploads": "Maximale Anzahl gleichzeitiger Uploads festlegen",
+        "concurrentUploadsPlaceholder": "Standard (8)"
+    },
+    "destinations": {
+        "heading": "Ziele",
+        "addButton": "Neu hinzufügen",
+        "addButtonTitle": "Neues Ziel definieren",
+        "empty": "Es wurden keine Ziele definiert.",
+        "deleteConfirmTitle": "Das Remote-Ziel '{{identifier}}' wird gelöscht",
+        "deleteConfirmMessage": "Dieser Vorgang kann nicht rückgängig gemacht werden."
+    },
+    "destination": {
+        "statusEnabled": "Aktiviert",
+        "statusDisabled": "Deaktiviert",
+        "enable": "Aktivieren",
+        "disable": "Deaktivieren",
+        "toggleNoAccess": "Sie haben nicht die erforderlichen Berechtigungen, um Ziele zu ändern (Zugriff als Datenbankadministrator erforderlich)",
+        "editNoAccess": "Sie haben nicht die erforderlichen Berechtigungen, um Ziele zu bearbeiten (Zugriff als Datenbankadministrator erforderlich)",
+        "deleteNoAccess": "Sie haben nicht die erforderlichen Berechtigungen, um Ziele zu löschen (Zugriff als Datenbankadministrator erforderlich)",
+        "provider": "Ziel"
+    },
+    "editor": {
+        "heading_edit": "Ziel bearbeiten",
+        "heading_new": "Neues Ziel definieren",
+        "provider": "Anbieter",
+        "testCredentials": "Zugangsdaten testen",
+        "applyConfiguration": "Konfiguration übernehmen"
+    },
+    "fields": {
+        "identifier": "Kennung des Ziels",
+        "identifierPlaceholder": "Eindeutige Kennung für dieses Remote-Ziel eingeben",
+        "remoteFolderName": "Name des Remote-Ordners <small>(optional)</small>",
+        "remoteFolderNamePlaceholder": "Namen des Remote-Ordners eingeben"
+    },
+    "s3": {
+        "useCustomHost": "Benutzerdefinierten S3-Host verwenden",
+        "forcePathStyle": "Pfadstil erzwingen",
+        "forcePathStyleInfo": "Gibt an, ob URLs im Pfadstil für S3-Objekte erzwungen werden<br/>Zum Beispiel: <code>{{pathStyleUrl}}</code><br/>statt: <code>{{virtualHostedUrl}}</code>",
+        "customServerUrl": "Benutzerdefinierte Server-URL",
+        "customServerUrlPlaceholder": "Benutzerdefinierte Server-URL eingeben",
+        "bucketName": "Bucket-Name",
+        "bucketNamePlaceholder": "Bucket-Namen eingeben",
+        "region": "Region",
+        "region_optional": "Region <small>(optional)</small>",
+        "regionInputPlaceholder": "AWS-Region eingeben",
+        "regionSelectPlaceholder": "AWS-Region auswählen (oder neue eingeben)",
+        "accessKey": "Zugriffsschlüssel",
+        "accessKeyPlaceholder": "Zugriffsschlüssel eingeben",
+        "secretKey": "Geheimer Schlüssel",
+        "secretKeyPlaceholder": "Geheimen Schlüssel eingeben",
+        "storageClass": "S3-Speicherklasse"
+    },
+    "azure": {
+        "storageContainer": "Speichercontainer",
+        "storageContainerPlaceholder": "Speichercontainer eingeben",
+        "accountName": "Kontoname",
+        "accountNamePlaceholder": "Kontonamen eingeben",
+        "sasTokenPlaceholder": "SAS-Token eingeben",
+        "accountKeyPlaceholder": "Kontoschlüssel eingeben"
+    },
+    "connection": {
+        "success": "Verbindung hergestellt",
+        "failure": "Verbindung fehlgeschlagen"
+    },
+    "validation": {
+        "identifierUnique": "Die Kennung muss eindeutig sein"
+    },
+    "about": {
+        "intro": "Um den lokalen Speicherplatz zu entlasten, können Anhänge <strong>extern gespeichert</strong> werden, statt auf Ihrem RavenDB-Server zu verbleiben. Das Speicherziel und der gewünschte Upload-Zeitpunkt müssen beim Hinzufügen des Anhangs zu einem Dokument angegeben werden.",
+        "whenEnabled": "Wenn die Funktion <strong>Remote-Anhänge</strong> aktiviert ist:",
+        "backgroundTaskItem": "RavenDB führt einen Hintergrund-Task aus, der die Datenbank regelmäßig nach Anhängen durchsucht, die für den Remote-Upload markiert sind, und sie an die konfigurierten Remote-Speicherziele sendet.",
+        "nonBlockingItem": "Uploads laufen im Hintergrund und blockieren keine Client-Vorgänge.",
+        "inThisView": "In dieser Ansicht:",
+        "enableItem": "Die Funktion Remote-Anhänge aktivieren oder deaktivieren.",
+        "destinationsItem": "Remote-Ziele konfigurieren, einschließlich Verbindungsdetails und Zugangsdaten. Unterstützte Ziele sind <strong>Azure Blob Storage</strong>, <strong>Amazon S3</strong> und jeder andere <strong>S3-kompatible</strong> Speicherdienst.",
+        "fineTuneItem": "Das Verhalten der Hintergrundverarbeitung durch folgende Einstellungen anpassen:",
+        "intervalItem": "Das Intervall zwischen den Läufen des Hintergrund-Tasks",
+        "maxItemsItem": "Die maximale Anzahl der Anhänge pro Lauf",
+        "concurrentUploadsItem": "Die Anzahl der gleichzeitig hochgeladenen Anhänge"
+    },
+    "featureAvailability": {
+        "remoteAttachments": "Remote-Anhänge"
+    }
+}

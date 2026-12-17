@@ -1,0 +1,20 @@
+{
+    "title": "Ziel",
+    "local": "Lokal",
+    "overrideViaScript": "Konfiguration über externes Skript überschreiben",
+    "backupDirectory": "Backup-Verzeichnis",
+    "folderPathPlaceholder_relative": "Relativer Backup-Pfad",
+    "folderPathPlaceholder_full": "Vollständiger Verzeichnispfad des Backups",
+    "location": {
+        "heading": "Die Backup-Dateien werden erstellt in:",
+        "nodeTag": "Knoten-Tag:",
+        "path": "Pfad:",
+        "error": "Fehler:",
+        "freeDiskSpace": "Freier Speicherplatz:",
+        "total": "Gesamt:",
+        "pathUnreachable": "(Pfad nicht erreichbar)"
+    },
+    "useCustomS3Host": "Benutzerdefinierten S3-Host verwenden",
+    "testCredentials": "Zugangsdaten testen",
+    "createdInPath": "Die Backup-Dateien werden erstellt im Pfad:"
+}

@@ -1,0 +1,193 @@
+{
+    "copyToClipboard": "Copiar al portapapeles",
+    "showLess": "Mostrar menos",
+    "optional": "(opcional)",
+    "activeDatabaseGuard": {
+        "noLongerAvailable": "La base de datos <strong>{{databaseName}}</strong> ya no está disponible"
+    },
+    "aiTokensUsage": {
+        "prompt": "Tokens del prompt",
+        "completion": "Tokens de la respuesta",
+        "reasoning": "Tokens de razonamiento",
+        "cached": "Tokens en caché",
+        "total": "Total de tokens usados"
+    },
+    "selection": {
+        "title": "Seleccionar todo o nada",
+        "selectAll": "Seleccionar todo",
+        "deselectAll": "Deseleccionar todo",
+        "resetSelection": "Restablecer la selección"
+    },
+    "code": {
+        "language": {
+            "plaintext": "Texto sin formato",
+            "markup": "Marcado",
+            "clike": "Tipo C"
+        },
+        "disableWrapping": "Desactivar el ajuste de línea",
+        "enableWrapping": "Activar el ajuste de línea",
+        "wrap": "Ajustar",
+        "copied": "Copiado al portapapeles",
+        "copy": "Copiar",
+        "runQuery": "Ejecutar consulta",
+        "changeDatabase": {
+            "title": "Cambiar la base de datos activa",
+            "message": "Esta consulta está pensada para la base de datos <strong>{{databaseName}}</strong>.<br/><br/>Al hacer clic en “Cambiar y ejecutar”, la base de datos activa pasará a ser <strong>{{databaseName}}</strong> y se ejecutará la consulta.",
+            "confirm": "Cambiar y ejecutar"
+        }
+    },
+    "confirmDialog": {
+        "yes": "Sí"
+    },
+    "counterBadge": {
+        "licenseLimit": "Límite de la licencia: <strong>{{limit}}</strong>"
+    },
+    "databaseGroup": {
+        "status": {
+            "active": "Activo",
+            "error": "Error",
+            "catchingUp": "Poniéndose al día"
+        },
+        "responsibleNodeTitle": "Nodo del grupo de bases de datos responsable de poner al día este nodo",
+        "error": "Error",
+        "errorDetailsTitle": "Haz clic para ver los detalles del error",
+        "errorDetails": "Detalles del error",
+        "errorDialogTitle": "Detalles del error del nodo {{nodeTag}}"
+    },
+    "dialog": {
+        "close": "Cerrar"
+    },
+    "durationPicker": {
+        "days": "Días",
+        "hours": "Horas",
+        "minutes": "Minutos",
+        "seconds": "Segundos"
+    },
+    "expandableList": {
+        "showMore_one": "Mostrar {{count}} más",
+        "showMore_other": "Mostrar {{count}} más",
+        "showMore_many": "Mostrar {{count}} más"
+    },
+    "featureNotAvailable": {
+        "badge": "Función no disponible",
+        "inYourLicense": "Tu licencia actual no admite esta función.<br/><a>Mejora tu plan</a> para acceder a ella."
+    },
+    "fileDropzone": {
+        "dropHere_single": "Suelta un archivo aquí",
+        "dropHere_multiple": "Suelta los archivos aquí",
+        "tooManyFiles_one": "Se puede cargar un máximo de {{count}} archivo",
+        "tooManyFiles_other": "Se pueden cargar un máximo de {{count}} archivos",
+        "tooManyFiles_many": "Se pueden cargar un máximo de {{count}} archivos",
+        "unsupportedFiles": "Solo se admiten archivos {{extensions}}",
+        "tryAgain": "Reintentar",
+        "dropOrBrowse_single": "Suelta un archivo aquí o <link>haz clic para examinar</link>",
+        "dropOrBrowse_multiple": "Suelta los archivos aquí o <link>haz clic para examinar</link>",
+        "andMore_one": "y {{count}} más",
+        "andMore_other": "y {{count}} más",
+        "andMore_many": "y {{count}} más",
+        "changeFile": "Cambiar archivo"
+    },
+    "fileUpload": {
+        "heading": "Archivos adjuntos",
+        "uploading": "Cargando {{position}} de {{total}}",
+        "bytesProgress": "{{loaded}} de {{total}}",
+        "uploadedCount_one": "{{count}} cargado",
+        "uploadedCount_other": "{{count}} cargados",
+        "uploadedCount_many": "{{count}} cargados",
+        "failedCount_one": "{{count}} con errores",
+        "failedCount_other": "{{count}} con errores",
+        "failedCount_many": "{{count}} con errores",
+        "skippedCount_one": "{{count}} omitido",
+        "skippedCount_other": "{{count}} omitidos",
+        "skippedCount_many": "{{count}} omitidos",
+        "cancelledCount_one": "{{count}} cancelado",
+        "cancelledCount_other": "{{count}} cancelados",
+        "cancelledCount_many": "{{count}} cancelados",
+        "filesSummary_one": "{{formattedCount}} archivo • {{size}}",
+        "filesSummary_other": "{{formattedCount}} archivos • {{size}}",
+        "filesSummary_many": "{{formattedCount}} archivos • {{size}}",
+        "clearAll": "Borrar todo",
+        "remove": "Quitar {{name}}",
+        "cancelUpload": "Cancelar la carga de {{name}}",
+        "uploadProgress": "Progreso de la carga de {{name}}",
+        "status": {
+            "uploaded": "Cargado",
+            "failed": "Con errores",
+            "cancelled": "Cancelado",
+            "skipped": "Omitido: el archivo adjunto ya existe"
+        },
+        "showAll_one": "Mostrar {{count}} archivo",
+        "showAll_other": "Mostrar los {{count}} archivos",
+        "showAll_many": "Mostrar los {{count}} archivos"
+    },
+    "form": {
+        "hidePassword": "Ocultar contraseña",
+        "showPassword": "Mostrar contraseña",
+        "enterPath": "Escribe la ruta"
+    },
+    "formCollectionsSelect": {
+        "selectedCollections": "Colecciones seleccionadas",
+        "allCollections": "Todas las colecciones",
+        "placeholder_creatable": "Selecciona una colección (o escribe una nueva)",
+        "placeholder_existing": "Selecciona una colección",
+        "addAll": "Agregar todas",
+        "removeAll": "Quitar todas",
+        "empty": "No se ha seleccionado ninguna colección"
+    },
+    "formEncryption": {
+        "imageAlt": "Cifrado",
+        "title": "Cifrado en reposo",
+        "keyLabel": "Clave (codificación Base64)",
+        "regenerateKey": "Regenerar clave",
+        "copied": "Los datos de la clave de cifrado se copiaron al portapapeles",
+        "download": "Descargar clave de cifrado",
+        "print": "Imprimir clave de cifrado",
+        "saveWarning": "Guarda la clave en un lugar seguro. No se podrá volver a consultar. Si pierdes esta clave, podrías perder el acceso a tus datos",
+        "qrCodeInfo": "Esta es la clave de cifrado en formato de código QR, para copiarla fácilmente a un dispositivo móvil.",
+        "whatsThis": "¿qué es esto?",
+        "savedConfirmation": "He guardado la clave de cifrado",
+        "invalidKey": "La clave de cifrado no es válida"
+    },
+    "licenseRestrictedBadge": {
+        "productionPlan": "Disponible en el plan Production",
+        "professionalOrAbove": "Disponible desde la licencia Professional",
+        "enterprise": "Disponible en la licencia Enterprise",
+        "enterpriseAi": "Disponible en la licencia RavenDB AI"
+    },
+    "licenseRestrictedMessage": {
+        "licensingOptions": "Opciones de licencia"
+    },
+    "loadError": {
+        "title": "Error al cargar los datos"
+    },
+    "loadingView": {
+        "loading": "Cargando"
+    },
+    "locationDistribution": {
+        "seeDetails": "Ver detalles"
+    },
+    "locationSpecificDetails": {
+        "shard": "SHARD",
+        "shardAlt": "Número de shard",
+        "node": "NODO",
+        "nodeAlt": "Etiqueta del nodo"
+    },
+    "location": {
+        "node": "Nodo {{nodeTag}}",
+        "orchestrator": "Orquestador",
+        "shard": "Shard {{shardNumber}}"
+    },
+    "namedProgress": {
+        "title_completed": "Se procesaron todos los elementos ({{processed}})",
+        "title_inProgress": "{{processed}} de {{total}} procesados (faltan {{remaining}})"
+    },
+    "runScriptButton": {
+        "keys": {
+            "ctrl": "ctrl",
+            "enter": "intro"
+        }
+    },
+    "splashScreen": {
+        "loading": "Cargando..."
+    }
+}

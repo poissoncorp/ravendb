@@ -1,0 +1,15 @@
+{
+  "filterPlaceholder": "フィルター",
+  "summary": {
+    "files": "メモリマップトファイル:",
+    "sizeOnDisk": "ディスク上のサイズ:",
+    "mappedSize": "マップされたサイズ:"
+  },
+  "columns": {
+    "directory": "ディレクトリ",
+    "fileName": "ファイル名",
+    "fileSize": "ファイルサイズ",
+    "totalMapped": "マップ合計"
+  },
+  "noEntries": "エントリが見つかりませんでした。"
+}

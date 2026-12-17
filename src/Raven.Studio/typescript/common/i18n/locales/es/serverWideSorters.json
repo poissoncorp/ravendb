@@ -1,0 +1,30 @@
+{
+  "title": "Sorters a nivel de servidor",
+  "testInfo": "Para probar los sorters a nivel de servidor, ve a la vista de sorters personalizados de una base de datos",
+  "addButton": "Agregar un sorter personalizado a nivel de servidor",
+  "heading": "Sorters personalizados a nivel de servidor",
+  "loadError": "No se pudieron cargar los sorters personalizados",
+  "empty": "No se definió ningún sorter personalizado a nivel de servidor",
+  "item": {
+    "newNameFallback": "Nombre del nuevo sorter",
+    "saveButton": "Guardar cambios",
+    "discardButton": "Descartar",
+    "nameLabel": "Nombre",
+    "namePlaceholder": "Escribe el nombre del sorter",
+    "loadFromFile": "Cargar desde archivo"
+  },
+  "about": {
+    "sorters": "Un <strong>sorter personalizado</strong> te permite definir cómo se ordenan los documentos en los resultados de una consulta<br/>según tus necesidades.",
+    "inThisView": "<strong>En esta vista</strong> puedes agregar tus propios sorters:",
+    "allDatabasesItem": "Los sorters personalizados que agregues aquí se pueden usar en las consultas de TODAS las bases de datos del clúster.",
+    "coraxItem": "Nota: los sorters personalizados no se admiten al consultar índices de Corax.",
+    "provideCode": "Escribe código <code>C#</code> en el editor o cárgalo desde un archivo:",
+    "nameItem": "El nombre del sorter debe coincidir con el de la clase del sorter en tu código.",
+    "inheritItem": "Debe heredar de <code>Lucene.Net.Search.FieldComparator</code>",
+    "compilableItem": "El código debe poder compilarse e incluir todas las instrucciones <code>using</code> necesarias.",
+    "docsLink": "Documentación - Sorters personalizados"
+  },
+  "featureAvailability": {
+    "serverWide": "Sorters personalizados a nivel de servidor"
+  }
+}

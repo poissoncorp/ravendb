@@ -1,0 +1,77 @@
+{
+  "heading_new": "Nueva tarea de Azure Service Bus Sink",
+  "heading_edit": "Editar tarea de Azure Service Bus Sink",
+  "licenseRestricted": "Tu licencia actual no admite esta función.<br /><a href='{{upgradeUrl}}' target='_blank'>Mejora tu plan</a> para acceder a ella.",
+  "cancelTitle": "Volver a la vista de tareas en curso",
+  "taskName": "Nombre de la tarea",
+  "taskNamePlaceholder": "Escribe un nombre descriptivo para la tarea de Azure Service Bus Sink (opcional)",
+  "taskState": "Estado de la tarea",
+  "stateEnabled": "Habilitada",
+  "stateDisabled": "Deshabilitada",
+  "responsibleNodeTitle": "Actívalo para establecer un nodo responsable de la tarea",
+  "responsibleNodeNotSupportedSharded": "No se admite en bases de datos con sharding",
+  "setResponsibleNode": "Establecer nodo responsable",
+  "connectionString": {
+    "label": "Cadena de conexión",
+    "noneDefinedTitle": "No se ha definido ninguna cadena de conexión",
+    "select": "Selecciona una cadena de conexión",
+    "createNew": "Crear cadena de conexión",
+    "noneDefinedYet": "Aún no se ha definido ninguna cadena de conexión"
+  },
+  "testConnection": {
+    "title": "Probar la conexión de la cadena de conexión",
+    "button": "Probar conexión",
+    "success": "Se conectó correctamente a Azure Service Bus",
+    "failed": "La prueba de conexión falló.",
+    "details_hide": "ocultar detalles",
+    "details_show": "mostrar detalles"
+  },
+  "scripts": {
+    "heading": "Scripts",
+    "add": "Agregar script",
+    "empty": "No se ha definido ningún script.",
+    "nameTitle": "Nombre del script",
+    "queues": "Colas:",
+    "queuesTitle": "Colas de origen",
+    "editTitle": "Editar script",
+    "deleteTitle": "Eliminar script"
+  },
+  "editScript": {
+    "name": "Nombre:",
+    "namePlaceholder": "Escribe el nombre del script",
+    "script": "Script:",
+    "syntax": "Sintaxis",
+    "queuePlaceholder": "Escribe el nombre de la cola",
+    "addQueue": "Agregar cola",
+    "queuesSelected": "Nombres de las colas de origen:",
+    "removeQueueTitle": "Quitar cola",
+    "saveTitle_add": "Agregar este script",
+    "saveTitle_update": "Actualizar este script",
+    "add": "Agregar",
+    "update": "Actualizar",
+    "openTestAreaTitle": "Haz clic para abrir la zona de pruebas",
+    "testScript": "Probar script"
+  },
+  "test": {
+    "message": "Mensaje:",
+    "jsonFormat": "(formato JSON)",
+    "test": "Probar",
+    "closeTestArea": "Cerrar zona de pruebas",
+    "hint": "Escribe el <strong>mensaje</strong> que se usará en la prueba y haz clic en el botón <strong>Probar</strong>",
+    "put": "Guardados",
+    "loaded": "Cargados",
+    "deleted": "Eliminados",
+    "debugOutput": "Salida de depuración"
+  },
+  "about": {
+    "task": "Define una tarea en curso de <strong>Azure Service Bus Sink</strong> para consumir y procesar los mensajes entrantes de las colas de Azure Service Bus.",
+    "scripts": "Agrega uno o más <strong>scripts</strong> que carguen, guarden (Put) o eliminen documentos en RavenDB según los mensajes entrantes:",
+    "taskDefinitionItem": "En la definición de la tarea:<br/>define la cadena de conexión (cadena de conexión y nombre de la cola).",
+    "scriptDefinitionItem": "En la definición del script:<br/>define la cola de Azure Service Bus a la que se suscribirá el script.<br/>Puedes probar el script para ver una vista previa de los documentos resultantes.",
+    "jsonItem": "Solo se esperan mensajes entrantes en formato JSON.",
+    "notIdle": "Una base de datos con una tarea de Azure Service Bus Sink definida NO pasará a estar inactiva,<br/>lo que garantiza el procesamiento continuo de los mensajes entrantes."
+  },
+  "featureAvailability": {
+    "azureServiceBusSink": "Azure Service Bus Sink"
+  }
+}

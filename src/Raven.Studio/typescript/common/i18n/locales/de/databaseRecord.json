@@ -1,0 +1,31 @@
+{
+  "title": "Database Record",
+  "loadError": "Der Database Record konnte nicht geladen werden.",
+  "fetchError": "Der Database Record konnte nicht abgerufen werden!",
+  "editButton": "Datensatz bearbeiten",
+  "hideEmptyValuesSwitch": "Leere Werte ausblenden",
+  "expandButton": "Datensatz erweitern",
+  "collapseButton": "Datensatz reduzieren",
+  "editConfirm": {
+    "title": "Bearbeitungsmodus aktivieren?",
+    "confirmButton": "Ich kenne das Risiko und möchte fortfahren",
+    "riskWarning": "Eingriffe in den Database Record können zu unerwünschtem Verhalten führen, bis hin zum Verlust der Datenbank samt aller Daten."
+  },
+  "saveConfirm": {
+    "title": "Änderungen speichern?",
+    "confirmButton": "Ja, Änderungen speichern"
+  },
+  "discardConfirm": {
+    "title": "Änderungen verwerfen?",
+    "confirmButton": "Ja, Änderungen verwerfen"
+  },
+  "noAccess": {
+    "badge": "Unzureichende Zugriffsrechte",
+    "message": "Sie sind nicht berechtigt, diese Seite anzuzeigen."
+  },
+  "about": {
+    "storesItem": "Der Database Record enthält alle Einstellungen und Konfigurationen der Datenbank und wird laufend aktualisiert. Jeder Knoten im Cluster führt eine aktuelle Kopie dieses Dokuments.",
+    "editingItem": "Vom Bearbeiten des Database Records wird dringend abgeraten.<br/>Änderungen können unbeabsichtigte Folgen haben, bis hin zum Verlust der gesamten Datenbank und ihrer Daten.",
+    "docsLink": "Dokumentation - Database Record"
+  }
+}

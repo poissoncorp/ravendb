@@ -1,0 +1,16 @@
+{
+  "title": "Dokumentkomprimierung",
+  "loadError": "Die Konfiguration der Dokumentkomprimierung konnte nicht geladen werden.",
+  "storageReportLink": "Speicherbericht",
+  "compressedDocuments": "Dokumente, die komprimiert werden:",
+  "newDocumentsItem_all": "Neue Dokumente, die in allen Collections erstellt werden",
+  "newDocumentsItem_selected": "Neue Dokumente, die in den ausgewählten Collections erstellt werden",
+  "modifiedDocumentsItem_all": "Vorhandene Dokumente, die in allen Collections geändert und gespeichert werden",
+  "modifiedDocumentsItem_selected": "Vorhandene Dokumente, die in den ausgewählten Collections geändert und gespeichert werden",
+  "compressRevisionsSwitch": "Revisionen für alle Collections komprimieren",
+  "about": {
+    "storageItem": "Aktivieren Sie die Dokumentkomprimierung, um Daten platzsparend zu speichern.<br/>Der Speicherplatzbedarf wird mit dem Komprimierungsalgorithmus zstd verringert.",
+    "scopeItem": "Die Dokumentkomprimierung lässt sich für alle Collections, ausgewählte Collections und alle Revisionen festlegen.",
+    "docsLink": "Dokumentation - Dokumentkomprimierung"
+  }
+}

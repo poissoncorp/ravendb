@@ -1,0 +1,144 @@
+{
+    "title": "文件 Schema",
+    "selectActions": {
+        "selectAllTitle": "全選或取消全選",
+        "selectAll": "全選",
+        "selected_other": "已選取 <strong>{{count}}</strong> 項",
+        "runTest": "執行測試",
+        "setStateTitle": "設定所選文件 Schema 的狀態（啟用/停用）",
+        "setState": "設定狀態",
+        "playgroundTitle": "開啟 Playground，針對現有文件測試範例 Schema",
+        "playground": "Schema Playground",
+        "globalToggle_enable": "啟用 Schema 驗證",
+        "globalToggle_disable": "停用 Schema 驗證"
+    },
+    "globalConfirm": {
+        "title_enable": "確定要全域啟用 Schema 驗證嗎？",
+        "title_disable": "確定要全域停用 Schema 驗證嗎？",
+        "message_enable": "此操作將為資料庫中的所有集合<b>全域啟用 Schema 驗證</b>，文件將依其定義的 Schema 進行驗證。如果某個 Schema 已<b>個別停用</b>驗證，則需要<b>手動啟用</b>。全域設定不會覆寫各 Schema 的個別組態。",
+        "message_disable": "此操作將為資料庫中的所有集合停用 Schema 驗證，文件將不再依其 Schema 進行驗證。"
+    },
+    "filter": {
+        "collectionLabel": "依集合篩選",
+        "collectionPlaceholder": "所有集合",
+        "stateLabel": "依狀態篩選",
+        "all": "全部"
+    },
+    "status": {
+        "enabled": "已啟用",
+        "disabled": "已停用"
+    },
+    "actions": {
+        "enable": "啟用",
+        "disable": "停用"
+    },
+    "list": {
+        "addNewTitle": "按一下為集合新增 Schema",
+        "addNew": "新增",
+        "heading": "集合專屬的文件 Schema",
+        "headingInfo": "為每個集合定義及管理 JSON Schema",
+        "loadError": "無法載入文件 Schema，請稍後再試。",
+        "empty": "沒有集合專屬的文件 Schema。"
+    },
+    "item": {
+        "testUnsavedPopover": "必須先儲存 Schema，才能針對現有文件進行測試。",
+        "testTitle": "按一下針對現有文件測試此 Schema",
+        "saveTitle": "儲存對此 Schema 的變更",
+        "editTitle": "編輯此 Schema",
+        "discardTitle": "捨棄對此 Schema 的變更",
+        "discard": "捨棄",
+        "deleteTitle": "刪除此 Schema",
+        "readOnlyLabel": "文件 Schema（唯讀）",
+        "collectionLabel": "集合",
+        "collectionPlaceholder": "選取集合（或輸入新集合）",
+        "schemaLabel": "文件 Schema",
+        "schemaInfo": "編輯該集合中文件的 JSON Schema",
+        "newTitle": "新增集合 Schema"
+    },
+    "validation": {
+        "collectionExists": "該集合的 Schema 已存在",
+        "invalidJson": "JSON 無效",
+        "notJsonSchema": "JSON 不符合 JSON Schema 規格",
+        "missingPropertiesOrType": "Schema 必須定義 'properties' 或 'type'",
+        "invalidJsonSchema": "JSON Schema 無效：{{message}}"
+    },
+    "deleteModal": {
+        "titleBulk_other": "確定要刪除 <b>{{count}}</b> 個集合的 Schema 嗎？",
+        "title": "確定要刪除 <b>{{name}}</b> 的 Schema 嗎？",
+        "messageBulk": "此操作將永久刪除所選集合的 JSON Schema，且無法復原。",
+        "message": "此操作將永久刪除集合 {{name}} 的 JSON Schema，且無法復原。",
+        "confirmQuestion": "確定要繼續嗎？",
+        "close": "關閉",
+        "deleteSchema": "刪除 Schema",
+        "deleteSchemas": "刪除 Schema"
+    },
+    "operationConfirm": {
+        "enableTitle": "即將<strong>啟用</strong>以下文件 Schema",
+        "enableSkipping": "已略過已啟用的 Schema",
+        "disableTitle": "即將<strong>停用</strong>以下文件 Schema",
+        "disableSkipping": "已略過已停用的 Schema"
+    },
+    "about": {
+        "defineSchema": "在此檢視中，可使用標準的 <a>JSON Schema 格式</a>為<strong>每個集合定義 JSON Schema</strong>。",
+        "enforced": "在以下情況中，會<strong>強制</strong>依已定義的 Schema 驗證文件：",
+        "enforcedSession": "透過 <i>Session</i> 和 <i>Bulk Insert</i> 插入文件：無效文件會遭到拒絕。",
+        "enforcedPatch": "透過 <i>Patch by Query</i> 插入文件：遇到無效文件時，操作會停止。",
+        "enforcedImport": "匯入資料庫：無效文件會被略過。",
+        "enforcedEtl": "RavenDB ETL 工作：如果工作產生的文件對目的地資料庫無效，則整個批次會遭到拒絕，工作會進入重試迴圈，直到問題解決。",
+        "bypassed": "在以下情況中，驗證會被<strong>繞過</strong>（略過）：",
+        "bypassedInternalReplication": "內部複寫",
+        "bypassedExternalReplication": "外部複寫",
+        "bypassedRestore": "從備份還原資料庫",
+        "keywords": "RavenDB 會驗證大多數標準 JSON Schema 關鍵字，<strong>以下除外</strong>：",
+        "keywordsUnevaluated": "不驗證 <code>unevaluatedProperties</code> 關鍵字。",
+        "keywordsRecursive": "不支援遞迴參照。",
+        "enableDisable": "定義 Schema 後，可在此檢視中依集合或為所有集合全域啟用或停用 Schema 驗證。",
+        "revisionsNote": "注意：如果集合已定義並啟用驗證 Schema，則無法將其文件還原到先前的修訂。",
+        "playground": "如需在不儲存的情況下測試 JSON Schema，請使用<strong>Schema Playground</strong>。"
+    },
+    "featureAvailability": {
+        "schemaValidation": "Schema 驗證"
+    },
+    "syntaxHelp": "集合 <code>Employees</code> 中文件的範例 Schema：",
+    "playground": {
+        "title": "文件 Schema Playground",
+        "intro": "無需影響已儲存的 Schema 定義，即可快速建立 Schema 並針對文件進行測試。<br/> Schema Playground 是暫時的工作區，可在其中安心嘗試各種 Schema。",
+        "runTest": "執行測試",
+        "addNew": "新增",
+        "heading": "各集合的範例文件 Schema",
+        "headingInfo": "定義範例 Schema，針對現有文件進行測試",
+        "sampleName": "範例文件 Schema {{number}}",
+        "collectionLabel": "集合",
+        "collectionPlaceholder": "選取集合",
+        "schemaLabel": "文件 Schema",
+        "schemaInfo": "輸入 JSON Schema，針對所選集合進行測試。它不會被儲存，也不會修改現有的 Schema 定義。",
+        "about": {
+            "test": "在此 Playground 中，可測試文件對範例 JSON Schema 的驗證情況。",
+            "safe": "這是安全的暫時工作區，不會變更現有文件或已儲存的 Schema 定義。",
+            "steps": "為每個集合定義一個或多個範例 Schema，執行測試，然後檢視發現的驗證錯誤。"
+        }
+    },
+    "validationTest": {
+        "title": "驗證 Schema 測試",
+        "running": "正在執行驗證 Schema 測試...",
+        "documentsTested_other": "已測試 {{validated}} / {{count}} 份文件",
+        "unexpectedError": "驗證期間發生未預期的錯誤。",
+        "aboutToTest": "即將針對以下集合的範例 Schema 測試文件：",
+        "invalidFound_other": "根據範例 Schema，發現 <b>{{count}} 份無效文件</b>。",
+        "allValid": "<success><icon/><b>所有文件均已通過驗證</b></success>，符合範例 Schema，未發現錯誤。",
+        "collectionAllValid": "全部有效",
+        "collectionInvalid_other": "{{count}} 份無效",
+        "outOfDocuments_other": "（共 {{count}} 份文件）",
+        "documentCount_other": "（{{count}} 份文件）",
+        "testSettings": "測試設定",
+        "testSettingsInfo": "指定最大文件數和執行時間，留空表示不限制。",
+        "maxDocumentsLabel": "最多掃描文件數（每個集合）",
+        "maxDocumentsAddon": "份文件",
+        "maxErrorsLabel": "最多傳回錯誤訊息數（每個集合）",
+        "maxErrorsAddon": "個錯誤",
+        "unlimitedPlaceholder": "例如 1000（預設：不限制）",
+        "abort": "中止操作",
+        "runTest": "執行測試",
+        "errorMessageColumn": "錯誤訊息"
+    }
+}

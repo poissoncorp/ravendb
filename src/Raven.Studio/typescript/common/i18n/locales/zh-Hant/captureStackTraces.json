@@ -1,0 +1,22 @@
+{
+  "captureFor": "擷取堆疊追蹤範圍：",
+  "scope": {
+    "server": "僅目前的伺服器",
+    "cluster": "整個叢集"
+  },
+  "capture": "擷取",
+  "exportTitle": "將目前的堆疊追蹤匯出到檔案",
+  "export": "匯出",
+  "import": "匯入",
+  "importTitle": "從檔案匯入堆疊追蹤",
+  "showFor": "顯示堆疊追蹤：",
+  "node": "節點 {{nodeTag}}（{{nodeUrl}}）",
+  "unknownUrl": "<未知的 URL>",
+  "loadFromPackageFailed": "無法從偵錯套件載入堆疊追蹤：{{error}}",
+  "threads_other": "執行緒",
+  "cpu": "CPU",
+  "copyStackTitle": "將堆疊複製到剪貼簿",
+  "stackTraceNotAvailable": "無法使用堆疊追蹤",
+  "threadIdsAndMore_other": "[{{firstId}}、{{secondId}} 及另外 {{count}} 個] {{threadName}}",
+  "stackCopied": "已將堆疊追蹤複製到剪貼簿"
+}

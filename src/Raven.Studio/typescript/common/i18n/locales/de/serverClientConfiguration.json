@@ -1,0 +1,45 @@
+{
+    "title": "Serverweite Client-Konfiguration",
+    "loadError": "Die globale Client-Konfiguration konnte nicht geladen werden.",
+    "identityPartsSeparator": {
+        "label": "Trennzeichen für Identity-Teile",
+        "info": "Legt das Standardtrennzeichen für automatisch generierte Dokument-IDs fest (<i>Identity</i>, <i>HiLo</i> und <i>serverseitig</i>).<br/>Zulässig ist jedes Zeichen außer <code>'|'</code> (Pipe).",
+        "placeholder": "'/' (Standard)"
+    },
+    "maximumNumberOfRequests": {
+        "label": "Maximale Anzahl von Anfragen pro Session",
+        "info": "Begrenzt die Anzahl der Anfragen (<code>Reads</code> und <code>Writes</code>) pro Session in der Client-API.",
+        "placeholder": "30 (Standard)"
+    },
+    "loadBalancing": {
+        "heading": "Lastverteilung von Client-Anfragen",
+        "tutorialTitle": "Zur Dokumentation wechseln",
+        "tutorialLink": "Tutorial zur Lastverteilung"
+    },
+    "loadBalanceBehavior": {
+        "label": "Verhalten der Lastverteilung",
+        "info": "Legt die Methode der Lastverteilung für <strong>Lese-</strong> und <strong>Schreibanfragen</strong> fest.",
+        "noneItem": "<code>None</code><br/><strong>Read</strong>-Anfragen: Der Zielknoten des Clients richtet sich nach der Konfiguration des Read-Balance-Verhaltens.<br/><strong>Write</strong>-Anfragen: Werden an den bevorzugten Knoten gesendet.",
+        "sessionContextItem": "<code>Use session context</code><br/>Alle <strong>Lese- und Schreibanfragen</strong> von Sessions mit demselben Kontext werden an denselben Knoten geleitet.<br/>Der Session-Kontext wird aus einem Kontext-String (vom Client vorgegeben) und einem optionalen Seed gehasht."
+    },
+    "seed": {
+        "label": "Seed",
+        "info": "Ein optionaler Seed-Wert.<br/>Wird beim Hashen des Session-Kontexts verwendet.",
+        "placeholder": "0 (Standard)"
+    },
+    "readBalanceBehavior": {
+        "label": "Read-Balance-Verhalten",
+        "info": "Legt die Methode der Lastverteilung fest, die der Client bei <code>Read</code>-Anfragen an einen Knoten verwendet.<br/><code>Write</code>-Anfragen werden an den bevorzugten Knoten gesendet."
+    },
+    "about": {
+        "thisView": "Dies ist die Ansicht <strong>Serverweite Client-Konfiguration</strong>.<br/>Die verfügbaren Optionen der Client-Konfiguration gelten für jeden Client, der mit einer beliebigen Datenbank im Cluster kommuniziert.",
+        "perDatabase": "Diese Werte lassen sich pro Datenbank in der Ansicht <strong>Datenbank-Client-Konfiguration</strong> anpassen.",
+        "override": "Wenn Sie die Client-Konfiguration über diese Ansicht auf dem Server festlegen, werden die bestehenden Einstellungen des Clients, die ursprünglich im Client-Code gesetzt wurden, <strong>überschrieben</strong>.",
+        "nextRequest": "Wird die Client-Konfiguration des Servers geändert, erhält der laufende Client die aktualisierten Einstellungen bei seiner nächsten Anfrage an den Server.",
+        "dynamicControl": "So können Administratoren das <strong>Verhalten des Clients dynamisch steuern</strong>, auch nachdem er gestartet wurde. Zum Beispiel lässt sich die Lastverteilung der Client-Anfragen im laufenden Betrieb an wechselnde Anforderungen des Systems anpassen.",
+        "docsLink": "Dokumentation - Client-Konfiguration"
+    },
+    "featureAvailability": {
+        "clientConfiguration": "Client-Konfiguration"
+    }
+}

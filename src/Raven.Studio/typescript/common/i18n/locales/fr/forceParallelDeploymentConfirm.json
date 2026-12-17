@@ -1,0 +1,15 @@
+{
+    "title": "Choisir l'action à forcer",
+    "allNodes": {
+        "heading": "Indexation parallèle - Tous les nœuds",
+        "description": "Le déploiement de l'indexation se poursuivra en mode parallèle sur tous les nœuds.",
+        "forceButton": "Forcer le parallèle - Tous"
+    },
+    "currentNode": {
+        "heading": "Indexation parallèle - Nœud actuel uniquement",
+        "description": "Le déploiement de l'indexation sur ce nœud uniquement se poursuivra en parallèle des autres nœuds.",
+        "otherNodesDescription": "Le déploiement de l'indexation sur tous les autres nœuds se poursuivra en mode progressif (rolling).",
+        "forceButton": "Forcer le parallèle - Actuel"
+    },
+    "close": "Fermer"
+}

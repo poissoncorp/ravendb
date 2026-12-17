@@ -1,0 +1,261 @@
+{
+    "options": {
+        "title": "匯入資料",
+        "description": "選取最符合需求的匯入方式。",
+        "file": {
+            "title": "從檔案（.ravendbdump）",
+            "description": "從單一 .ravendbdump 備份檔還原完整的資料庫，包括文件、索引和設定。"
+        },
+        "ravenDb": {
+            "title": "從 RavenDB 伺服器",
+            "description": "直接從另一個執行中的 RavenDB 伺服器執行個體移轉所選的集合、文件和索引。"
+        },
+        "csv": {
+            "title": "從 CSV 檔案",
+            "description": "將 CSV 檔案的欄對應到文件屬性，把文件匯入到新集合或現有集合。"
+        },
+        "sql": {
+            "title": "從 SQL",
+            "description": "使用連接字串和自訂指令碼將資料表轉換為文件，從 SQL 資料庫移轉資料。"
+        },
+        "noSql": {
+            "title": "從 NoSQL",
+            "description": "從 Azure Cosmos DB 匯入文件。"
+        }
+    },
+    "sections": {
+        "selectFile": "選取要匯入的檔案",
+        "dataToImport": "要匯入的資料",
+        "collectionsToImport": "要匯入的集合",
+        "documentsAndExtensions": "文件和擴充資料",
+        "configurationToImport": "要匯入的組態",
+        "databaseEntities": "資料庫實體",
+        "databaseSettings": "資料庫設定",
+        "importProcessingAndSecurity": "匯入處理和安全性"
+    },
+    "includeRequired": "注意：至少要勾選一個「包含」選項。",
+    "toggleAll_select": "全選",
+    "toggleAll_deselect": "取消全選",
+    "close": "關閉",
+    "migrate": {
+        "title": "從其他 RavenDB 伺服器移轉資料",
+        "overwriteNote": "注意：移轉將覆寫所有現有文件和索引。",
+        "migrateButton": "移轉資料庫",
+        "serverUrl": "伺服器 URL",
+        "skipCertificateValidation": "略過伺服器憑證驗證",
+        "serverVersion": "伺服器版本",
+        "resourceType": "資源類型",
+        "resourceTypeDatabase": "資料庫",
+        "authenticationMethod": "驗證方式",
+        "authentication": {
+            "none": "無",
+            "apiKey": "API 金鑰",
+            "windows": "Windows 認證資訊"
+        },
+        "userName": "使用者名稱",
+        "password": "密碼",
+        "domain": "網域",
+        "apiKey": "API 金鑰",
+        "enableBasicAuthentication": "允許透過不安全的 HTTP 使用基本驗證",
+        "resourceName_database": "資料庫名稱",
+        "resourceName_fileSystem": "檔案系統名稱",
+        "unauthorized": "未獲授權存取伺服器，請輸入認證資訊",
+        "versionNotAvailable": "不適用"
+    },
+    "importFile": {
+        "title": "從 .ravendbdump 檔案匯入資料",
+        "overwriteNote": "注意：匯入將覆寫所有現有文件和索引。",
+        "importButton": "匯入資料庫",
+        "commandButton": "使用匯入命令",
+        "uploadInProgressTitle": "正在上傳",
+        "uploadInProgressMessage": "請等待上傳完成。",
+        "ok": "確定",
+        "invalidOptions": "匯入選項無效",
+        "nextTaskIdError": "無法取得下一個工作 ID。",
+        "commandModal": {
+            "title": "匯入命令",
+            "description": "選取所用的 shell，並複製匯入資料庫傾印檔的命令。"
+        },
+        "backupFile": "所選檔案是 <strong>RavenDB 備份檔</strong>。若要從 RavenDB 備份檔還原資料，請使用<strong>還原</strong>選項（位於「建立新資料庫」下）。",
+        "licenseRestrictions": {
+            "title": "部分資料可能無法匯入",
+            "description": "目前的授權不包含以下功能。此檔案中的相關資料將被自動略過。"
+        },
+        "otherRestrictions": {
+            "title": "部分資料無法匯入",
+            "description": "以下功能對此資料庫或目前的憑證不可用。此檔案中的相關資料將被自動略過。"
+        },
+        "minPeriod": {
+            "title": "頻率受授權限制",
+            "description": "目前的授權限制了以下設定的頻率。如果此檔案中的頻率更短，整個匯入將失敗，請關閉相應的設定以將其排除在匯入之外。"
+        },
+        "collections": {
+            "title": "選取要匯入的集合",
+            "importAll": "匯入所有集合",
+            "customize": "自訂要匯入的集合",
+            "inputLabel": "要匯入的集合",
+            "add": "新增",
+            "collectionName": "集合名稱",
+            "remove": "移除集合",
+            "nameRequired": "請輸入集合名稱"
+        },
+        "itemsWithoutDocuments": "匯入 {{items}} 資料時未包含文件。將匯出的檔案匯入到其他資料庫時需要這些文件。",
+        "optimizationAndSecurity": "匯入最佳化和安全性",
+        "setMaxReadOps": "設定每秒最大讀取作業數",
+        "maxReadOpsPlaceholder": "每秒最大讀取作業數",
+        "isEncrypted": "匯入的檔案已加密",
+        "encryptionKeyPlaceholder": "鍵",
+        "encryptionKeyHint": "加密金鑰（Base64 編碼）",
+        "validation": {
+            "fileRequired": "請選取要匯入的檔案",
+            "snapshotFile": "所選檔案是 RavenDB 快照檔，無法匯入。若要從 RavenDB 快照檔還原資料，請使用「還原」選項（位於「建立新資料庫」下）。"
+        }
+    },
+    "documents": {
+        "title": "選取文件和擴充資料",
+        "toggles": {
+            "isIncludeDocuments": "包含文件",
+            "isIncludeAttachments": "包含附件",
+            "isIncludeCounters": "包含計數器",
+            "isIncludeRevisions": "包含修訂",
+            "isIncludeTimeSeries": "包含時間序列",
+            "isIncludeTimeSeriesDeletedRanges": "包含時間序列已刪除範圍",
+            "isIncludeLegacyAttachments": "包含舊版附件",
+            "isIncludeDocumentsTombstones": "包含文件墓碑",
+            "isIncludeArtificialDocuments": "包含人工文件",
+            "isIncludeArchivedDocuments": "包含已封存文件",
+            "isIncludeExpiredDocuments": "包含已到期文件",
+            "isIncludeConflicts": "包含衝突",
+            "isIncludeCompareExchange": "包含 Compare Exchange",
+            "isIncludeCompareExchangeTombstones": "包含 Compare Exchange 墓碑",
+            "isIncludeSubscriptions": "包含訂閱"
+        },
+        "artificialDocumentsInfo": "匯入人工文件可能會導致使用 OutputReduceToCollection 的 Map-Reduce 索引匯入出錯。",
+        "archivedDocuments": "已封存文件",
+        "itemsWithoutDocuments": {
+            "counters": "計數器",
+            "timeSeries": "時間序列",
+            "revisions": "修訂"
+        }
+    },
+    "configuration": {
+        "databaseEntities": "選取資料庫實體",
+        "includeIndexes": "包含索引",
+        "includeIndexHistory": "包含索引歷程記錄",
+        "removeAnalyzers": "移除分析器",
+        "includeIdentities": "包含識別值",
+        "includeTasks": "包含連接字串和持續性工作",
+        "customizeTasks_customize": "自訂",
+        "customizeTasks_reset": "重設為預設",
+        "ongoingTasks": "持續性工作",
+        "selectAllOngoingTasks": "選取所有持續性工作",
+        "connectionStrings": "連接字串",
+        "selectAllConnectionStrings": "選取所有連接字串",
+        "tasksDisabledInfo": "匯入的持續性工作預設為停用狀態。",
+        "missingConnectionString": "選取此工作時未選取其連接字串。該工作會被匯入，但在此資料庫中存在相符的連接字串之前不會執行。",
+        "databaseSettings": "選取資料庫設定",
+        "importAllSettings": "匯入所有設定",
+        "customizeSettings": "自訂",
+        "settingName": "設定名稱",
+        "selectAllDatabaseSettings": "選取所有資料庫設定"
+    },
+    "databaseSettings": {
+        "settings": "設定",
+        "conflictSolverConfig": "衝突解決器組態",
+        "client": "用戶端組態",
+        "revisions": "修訂組態",
+        "refresh": "文件重新整理",
+        "expiration": "文件到期",
+        "documentsCompression": "文件壓縮",
+        "schemaValidation": "文件 Schema",
+        "dataArchival": "資料封存",
+        "timeSeries": "時間序列組態",
+        "sorters": "自訂排序器",
+        "analyzers": "自訂分析器",
+        "postgreSqlIntegration": "PostgreSQL 整合"
+    },
+    "ongoingTasks": {
+        "periodicBackups": "定期備份",
+        "externalReplications": "外部複寫",
+        "ravenEtls": "RavenDB ETL",
+        "sqlEtls": "SQL ETL",
+        "snowflakeEtls": "Snowflake ETL",
+        "olapEtls": "OLAP ETL",
+        "elasticSearchEtls": "Elasticsearch ETL",
+        "queueEtls": "佇列 ETL（Kafka、RabbitMQ、Azure Queue Storage、Amazon SQS）",
+        "hubReplications": "Replication Hub",
+        "sinkReplications": "Replication Sink",
+        "embeddingsGeneration": "嵌入生成",
+        "genAi": "GenAI",
+        "cdcSinks": "CDC Sink",
+        "aiAgents": "AI Agent",
+        "remoteAttachments": "遠端附件"
+    },
+    "connectionStrings": {
+        "ravenConnectionStrings": "RavenDB 連接字串",
+        "sqlConnectionStrings": "SQL 連接字串",
+        "snowflakeConnectionStrings": "Snowflake 連接字串",
+        "olapConnectionStrings": "OLAP 連接字串",
+        "elasticSearchConnectionStrings": "Elasticsearch 連接字串",
+        "queueConnectionStrings": "佇列連接字串（Kafka、RabbitMQ、Azure Queue Storage、Amazon SQS）",
+        "aiConnectionStrings": "AI 連接字串"
+    },
+    "restrictions": {
+        "tooltip_license": "使用{{label}}建立的資料不會被匯入：目前的授權不包含此功能",
+        "tooltip_sharding": "分片資料庫不支援{{label}}，不會匯入",
+        "tooltip_access": "目前的憑證權限不足，無法匯入{{label}}"
+    },
+    "transformScript": {
+        "title": "資料轉換和完整性",
+        "useScript": "使用轉換指令碼",
+        "info": "轉換指令碼以 JavaScript 撰寫",
+        "required": "啟用轉換指令碼時，必須提供指令碼",
+        "invalidJavaScript": "JavaScript 無效：{{message}}"
+    },
+    "resultModal": {
+        "title_import": "資料庫匯入",
+        "date": "日期",
+        "duration": "持續時間",
+        "status": "狀態",
+        "shardProgress": "報告僅包含分片 #{{shardNumber}} 的進度。所有分片的作業完成後，將提供完整報告。",
+        "columns": {
+            "status": "狀態",
+            "read": "讀取",
+            "skipped": "已略過",
+            "errors": "錯誤"
+        },
+        "datesInUtc": "所有日期均為 UTC",
+        "details_show": "顯示詳細資料",
+        "details_hide": "隱藏詳細資料",
+        "operationStatus": {
+            "completed": "已完成",
+            "failed": "失敗",
+            "canceled": "已取消",
+            "inProgress": "進行中"
+        },
+        "rows": {
+            "databaseRecord": "資料庫記錄",
+            "documents": "文件",
+            "attachments": "附件",
+            "counters": "計數器",
+            "timeSeries": "時間序列",
+            "tombstones": "墓碑",
+            "revisions": "修訂",
+            "conflicts": "衝突",
+            "indexes": "索引",
+            "identities": "識別值",
+            "compareExchange": "Compare Exchange",
+            "compareExchangeTombstones": "Compare Exchange 墓碑",
+            "subscriptions": "訂閱",
+            "timeSeriesDeletedRanges": "時間序列已刪除範圍"
+        },
+        "rowStatus": {
+            "skipped": "已略過",
+            "processedWithErrors": "已處理（有錯誤）",
+            "processed": "已處理",
+            "processing": "處理中",
+            "pending": "等待中",
+            "notProcessed": "未處理"
+        }
+    }
+}

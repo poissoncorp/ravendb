@@ -1,0 +1,33 @@
+{
+  "aiAssistant": {
+    "giveConsentFailed": "Die Zustimmung zum KI-Assistenten konnte nicht erteilt werden. {{reason}}"
+  },
+  "validation": {
+    "required": "Erforderlich",
+    "invalidNumber": "Geben Sie eine gültige Zahl ein.",
+    "invalidText": "Geben Sie einen gültigen Text ein.",
+    "invalidValue": "Geben Sie einen gültigen Wert ein.",
+    "invalidUrl": "Geben Sie eine gültige URL ein.",
+    "invalidEmail": "Geben Sie eine gültige E-Mail-Adresse ein.",
+    "exactLength_one": "Geben Sie genau {{count}} Zeichen ein.",
+    "exactLength_other": "Geben Sie genau {{count}} Zeichen ein.",
+    "minLength_one": "Geben Sie mindestens {{count}} Zeichen ein.",
+    "minLength_other": "Geben Sie mindestens {{count}} Zeichen ein.",
+    "maxLength_one": "Der Text darf höchstens {{count}} Zeichen lang sein.",
+    "maxLength_other": "Der Text darf höchstens {{count}} Zeichen lang sein.",
+    "trim": "Entfernen Sie die Leerzeichen.",
+    "integer": "Geben Sie eine ganze Zahl ein.",
+    "positive": "Geben Sie eine positive Zahl ein.",
+    "minNumber": "Der Wert muss größer oder gleich {{min}} sein.",
+    "maxNumber": "Der Wert muss kleiner oder gleich {{max}} sein.",
+    "minDate": "Der Wert muss {{min}} oder später sein.",
+    "maxDate": "Der Wert muss {{max}} oder früher sein.",
+    "minItems_one": "Die Liste muss mindestens {{count}} Element enthalten.",
+    "minItems_other": "Die Liste muss mindestens {{count}} Elemente enthalten.",
+    "maxItems_one": "Die Liste darf höchstens {{count}} Element enthalten.",
+    "maxItems_other": "Die Liste darf höchstens {{count}} Elemente enthalten.",
+    "invalidBase64": "Geben Sie einen gültigen Base64-String ein.",
+    "invalidIpv4": "Geben Sie eine gültige IPv4-Adresse ein.",
+    "invalidPhone": "Geben Sie eine gültige Telefonnummer ein."
+  }
+}

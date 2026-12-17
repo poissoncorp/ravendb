@@ -1,0 +1,16 @@
+{
+    "topic": {
+        "title": "トピックごとのオプション",
+        "addOptions": "トピックのオプションを追加",
+        "namePlaceholder": "トピック名",
+        "removeTitle": "このトピックのオプションを削除"
+    },
+    "queue": {
+        "title": "キューごとのオプション",
+        "addOptions": "キューのオプションを追加",
+        "namePlaceholder": "キュー名",
+        "removeTitle": "このキューのオプションを削除"
+    },
+    "noOptions": "キューのオプションが定義されていません",
+    "deleteProcessedDocuments": "処理済みのドキュメントを削除する"
+}

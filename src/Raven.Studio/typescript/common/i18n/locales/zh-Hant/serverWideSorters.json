@@ -1,0 +1,30 @@
+{
+  "title": "伺服器層級排序器",
+  "testInfo": "要測試伺服器層級排序器，請前往資料庫中的自訂排序器檢視",
+  "addButton": "新增伺服器層級自訂排序器",
+  "heading": "伺服器層級自訂排序器",
+  "loadError": "無法載入自訂排序器",
+  "empty": "尚未定義伺服器層級自訂排序器",
+  "item": {
+    "newNameFallback": "新排序器名稱",
+    "saveButton": "儲存變更",
+    "discardButton": "放棄",
+    "nameLabel": "名稱",
+    "namePlaceholder": "輸入排序器名稱",
+    "loadFromFile": "從檔案載入"
+  },
+  "about": {
+    "sorters": "<strong>自訂排序器</strong>可根據具體需求，<br/>定義查詢結果中文件的排序方式。",
+    "inThisView": "在<strong>此檢視中</strong>，可以新增自己的排序器：",
+    "allDatabasesItem": "此處新增的自訂排序器可用於叢集中所有資料庫的查詢。",
+    "coraxItem": "注意：查詢 Corax 索引時不支援自訂排序器。",
+    "provideCode": "在編輯器檢視中提供 <code>C#</code> 程式碼，或從檔案上傳：",
+    "nameItem": "排序器名稱必須與程式碼中的排序器類名相同。",
+    "inheritItem": "繼承自 <code>Lucene.Net.Search.FieldComparator</code>",
+    "compilableItem": "程式碼必須可編譯，並包含所有必要的 <code>using</code> 陳述式。",
+    "docsLink": "說明文件 - 自訂排序器"
+  },
+  "featureAvailability": {
+    "serverWide": "伺服器層級自訂排序器"
+  }
+}

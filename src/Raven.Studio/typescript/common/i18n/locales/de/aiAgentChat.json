@@ -1,0 +1,57 @@
+{
+    "titleFallback": "KI-Agent",
+    "loadError": "Die Konfiguration konnte nicht geladen werden",
+    "tokensUsed": "Verwendete Tokens: {{tokens}}",
+    "disabledBadge": "Deaktiviert",
+    "about": {
+        "chatView": "In dieser Chat-Ansicht interagieren Sie mit dem Agenten: Sie senden Benutzer-Prompts, die an das LLM weitergeleitet werden, und erhalten dessen Antworten.",
+        "tools": "Bei Bedarf kann das LLM den Agenten anweisen, vordefinierte Tools aufzurufen, entweder um Abfragen auszuführen und Daten aus der Datenbank abzurufen oder um bestimmte Aktionen auszuführen.",
+        "interaction": "Sie können die vollständige Interaktion zwischen Agent und LLM einsehen, einschließlich der Tool-Aufrufe während der Unterhaltung. Wechseln Sie zwischen Chat-Darstellung und Rohdatenformat, um zu prüfen, wie jede Benutzeranfrage verarbeitet wird.",
+        "storage": "Die Chat-Sitzung wird in einem eigenen Dokument in der Collection <code>@conversations</code> gespeichert."
+    },
+    "newChat": "Neuer Chat",
+    "newChatTitle": "Neuen Chat mit dem LLM über diesen Agenten starten",
+    "editDocument": "Dokument bearbeiten",
+    "editConfiguration": "Konfiguration bearbeiten",
+    "rawData": "Rohdaten",
+    "rawDataTitle": "Aktivieren, um die Chat-Kommunikation im Rohdatenformat anzuzeigen",
+    "persistence": {
+        "heading": "Unterhaltungs-ID oder Präfix und Ablauf festlegen",
+        "headingInfo": "Chat-Unterhaltungen werden als Dokumente in der Collection <code>@conversations</code> gespeichert.<br/><br/>Konfigurieren Sie das Präfix der Dokument-ID und ob diese Dokumente nach einer bestimmten Zeit ablaufen sollen.",
+        "idPrefixLabel": "Unterhaltungs-ID oder Präfix",
+        "idPrefixInfo": "Präfix für die Dokument-ID jedes gespeicherten Chats, der mit diesem Agenten erstellt wird.",
+        "idPrefixPlaceholder": "z. B. Chats/",
+        "enableExpiration": "Dokumentablauf aktivieren",
+        "setExpiration": "Ablauf festlegen",
+        "setExpirationInfo": "Aktivieren, um Unterhaltungsdokumente nach einer festgelegten Zeit automatisch zu löschen.<br/>Ist die Option deaktiviert, bleiben diese Dokumente unbegrenzt erhalten."
+    },
+    "documentUpdated": "Dieses Dokument wurde aktualisiert. Um die neueste Version im Chat zu sehen, <button>hier klicken und aktualisieren</button>.",
+    "documentDeleted": "Dieses Dokument wurde gelöscht. <a>Hier klicken, um die letzten Unterhaltungen anzuzeigen</a>.",
+    "attachments": {
+        "dropzoneIconsAlt": "Dateisymbole",
+        "dropzoneTitle": "Dateien hier ablegen, um sie zur Unterhaltung hinzuzufügen",
+        "supportedTypes": "Unterstützte Typen: {{types}}",
+        "unsupportedFileType": "Nicht unterstützter Dateityp: {{files}}",
+        "removeTitle": "Anhang entfernen",
+        "addTitle": "Anhänge hinzufügen",
+        "chooseLocation": "Speicherort wählen",
+        "localFiles": "Lokale Dateien",
+        "documentAttachments": "Dokumentanhänge",
+        "documentId": "Dokument-ID",
+        "documentIdPlaceholder": "Präfix der Dokument-ID eingeben",
+        "noDocuments": "Keine Dokumente gefunden",
+        "addToPrompt": "Zum Prompt hinzufügen",
+        "loadError": "Die Anhänge konnten nicht geladen werden",
+        "noAttachments": "Keine Anhänge gefunden",
+        "selectAtLeastOne": "Wählen Sie mindestens einen Anhang aus"
+    },
+    "prompt": {
+        "placeholder": "Fragen Sie den Agenten, was Sie möchten",
+        "required_one": "Ein Prompt ist erforderlich",
+        "required_other": "Prompts sind erforderlich",
+        "position": "{{current}} von {{total}}",
+        "addTitle": "Prompt hinzufügen",
+        "addAnother": "Weiteren Prompt hinzufügen",
+        "remove": "Prompt entfernen"
+    }
+}

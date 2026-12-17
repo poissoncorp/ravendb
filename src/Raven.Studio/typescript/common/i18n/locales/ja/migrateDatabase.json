@@ -1,0 +1,31 @@
+{
+    "sharded": {
+        "featureNotAvailable": "この機能は利用できません",
+        "notAvailable": "別のデータベースからのデータ移行は、<icon/> シャーディングされたデータベースでは利用できません"
+    },
+    "title": "別のデータベースからデータを移行",
+    "overwriteWarning": "注意: 移行すると、既存のドキュメントが上書きされます。",
+    "migratorPath": {
+        "label": "Migrator のパス",
+        "info": "RavenDB 4.x 以降では、<strong>Raven.Migrator</strong> の実行ファイルは <strong>Tools</strong> パッケージに含まれています。<br/>Tools パッケージは <a>ravendb.net</a> からダウンロードできます。",
+        "definedByAdministrator": "Raven.Migrator の実行ファイルのパスは、管理者によって設定されています",
+        "deployTools": "<a>RavenDB Cloud Portal</a> から RavenDB Tools をデプロイしてください",
+        "placeholder": "Raven.Migrator の実行ファイルを含むディレクトリのフルパスを入力",
+        "foundTitle": "指定したパスで Raven.Migrator が見つかりました"
+    },
+    "databaseSource": "移行元のデータベース",
+    "azureEndpointUrl": "Azure エンドポイントの URL",
+    "primaryKey": "主キー",
+    "databaseName": "データベース名",
+    "migrateAllCollections": "すべてのコレクションを移行する",
+    "collections": "コレクション",
+    "transformScript": {
+        "toggle": "変換スクリプトを使用する",
+        "info": "変換スクリプトは JavaScript で記述します"
+    },
+    "submit": {
+        "all": "すべてのコレクションを移行",
+        "selected_one": "{{formattedCount}} 個のコレクションを移行",
+        "selected_other": "{{formattedCount}} 個のコレクションを移行"
+    }
+}

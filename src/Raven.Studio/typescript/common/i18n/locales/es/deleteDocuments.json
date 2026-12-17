@@ -1,0 +1,15 @@
+{
+    "title": "¿Eliminar?",
+    "deletingDocument": "Vas a eliminar <strong>{{documentId}}</strong>",
+    "deletingDocuments_one": "Vas a eliminar <strong>{{count}}</strong> documento:",
+    "deletingDocuments_other": "Vas a eliminar <strong>{{count}}</strong> documentos:",
+    "deletingDocuments_many": "Vas a eliminar <strong>{{count}}</strong> documentos:",
+    "deletedDocument": "Se eliminó {{documentId}}",
+    "deletedDocuments_one": "Se eliminó {{count}} documento",
+    "deletedDocuments_other": "Se eliminaron {{count}} documentos",
+    "deletedDocuments_many": "Se eliminaron {{count}} documentos",
+    "deleteDocumentFailed": "No se pudo eliminar {{documentId}}",
+    "deleteDocumentsFailed_one": "No se pudo eliminar {{count}} documento",
+    "deleteDocumentsFailed_other": "No se pudieron eliminar {{count}} documentos",
+    "deleteDocumentsFailed_many": "No se pudieron eliminar {{count}} documentos"
+}

@@ -1,0 +1,8 @@
+{
+  "noNodesAvailable": "No momento, não é possível selecionar o nó responsável porque não há nós disponíveis.",
+  "responsibleNode": "Nó responsável",
+  "selectNode": "Selecione o nó responsável",
+  "node": "Nó {{nodeTag}}",
+  "pinNodeTitle": "Ative para fixar o nó selecionado",
+  "pinNode": "Fixar nó"
+}

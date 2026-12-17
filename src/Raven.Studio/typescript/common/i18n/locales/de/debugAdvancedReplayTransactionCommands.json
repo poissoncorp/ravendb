@@ -1,0 +1,10 @@
+{
+    "title": "Transaktionsbefehle wiedergeben",
+    "databaseName": "Datenbankname",
+    "selectDatabase": "Datenbank auswählen",
+    "inputFile": "Eingabedatei",
+    "selectFile": "Datei auswählen...",
+    "browse": "Durchsuchen",
+    "startReplay": "Wiedergabe starten",
+    "nextTaskIdFailed": "Die nächste Task-ID konnte nicht abgerufen werden."
+}

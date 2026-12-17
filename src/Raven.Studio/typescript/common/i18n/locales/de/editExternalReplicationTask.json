@@ -1,0 +1,56 @@
+{
+  "licenseRestricted": "Mit Ihrer aktuellen Lizenz ist diese Funktion nicht verfügbar.<br /><a href='{{upgradeUrl}}' target='_blank'>Wechseln Sie auf einen höheren Plan</a>, um sie zu nutzen.",
+  "heading_new": "Neue Externe Replikation",
+  "heading_edit": "Externe Replikation bearbeiten",
+  "cancelTitle": "Zur Ansicht „Laufende Tasks“ zurückkehren",
+  "taskName": "Task-Name",
+  "taskNamePlaceholder": "Aussagekräftigen Namen für den Replikations-Task eingeben (optional)",
+  "taskState": "Task-Status",
+  "stateEnabled": "Aktiviert",
+  "stateDisabled": "Deaktiviert",
+  "delayTimeTitle": "Aktivieren, um eine Verzögerungszeit für den Task festzulegen",
+  "setDelayTime": "Replikationsverzögerung festlegen",
+  "delayTime": "Verzögerungszeit",
+  "responsibleNodeTitle": "Aktivieren, um einen verantwortlichen Knoten für den Task festzulegen",
+  "responsibleNodeNotSupportedSharded": "In Datenbanken mit Sharding nicht unterstützt",
+  "setResponsibleNode": "Verantwortlichen Knoten festlegen",
+  "createNewConnectionString": "Neuen RavenDB-Connection-String erstellen",
+  "connectionString": {
+    "label": "Connection-String",
+    "noneDefinedTitle": "Keine Connection-Strings definiert",
+    "select": "Connection-String auswählen",
+    "destinationDb": "Zieldatenbank:",
+    "noneDefinedYet": "Es wurden noch keine Connection-Strings definiert"
+  },
+  "testConnection": {
+    "success": "Verbindung zum Knoten hergestellt",
+    "failed": "Der Verbindungstest ist fehlgeschlagen.",
+    "details_hide": "Details ausblenden",
+    "details_show": "Details anzeigen",
+    "aboutError": "Zu diesem Fehler",
+    "endpoints": "Jeder RavenDB-Server hat sowohl einen HTTP- als auch einen TCP-Endpunkt. Der HTTP-Endpunkt dient der Systemverwaltung und den REST-Anfragen von Clients an den Server, der TCP-Endpunkt der Kommunikation zwischen Servern und der erweiterten Kommunikation zwischen Client und Server.",
+    "tcpAfterHttp": "Der TCP-Endpunkt wird erst nach einer erfolgreichen HTTP-Verbindung getestet.",
+    "httpSucceeded": "Der aktuelle Server konnte den gewünschten Server offenbar über HTTP erreichen, aber nicht über TCP.",
+    "httpFailed": "Der aktuelle Server konnte den gewünschten Knoten offenbar nicht über HTTP erreichen.",
+    "pleaseVerify": "Prüfen Sie Folgendes:",
+    "urlCorrect": "Die URL ist korrekt",
+    "machinesRunning": "RavenDB und der Zielrechner sind gestartet und betriebsbereit",
+    "noFirewall": "Keine Firewall-Einstellungen auf einem der Rechner blockieren diese URL",
+    "noNetworkConfig": "Keine Netzwerkkonfiguration verhindert die Kommunikation"
+  },
+  "about": {
+    "task": "Planen Sie einen laufenden Task <strong>Externe Replikation</strong>, um ein Live-Replikat Ihrer Daten in einer anderen RavenDB-Datenbank in einem anderen Cluster zu erhalten.",
+    "failoverItem": "Das Replikat kann als Failover-Lösung dienen, falls der Quell-Cluster ausfällt.",
+    "whatIsReplicated": "Was repliziert wird:",
+    "documentsItem": "Dokumente und ihre zugehörigen Daten (Anhänge, Revisionen, Zähler, Zeitreihen) werden repliziert.",
+    "clusterItemsItem": "Elemente auf Server- und Cluster-Ebene (z. B. Indizes, Identities, Compare-Exchange-Elemente, Definitionen laufender Tasks usw.) werden nicht repliziert.",
+    "taskDefinition": "Die Task-Definition umfasst:",
+    "connectionStringItem": "Ein Connection-String zur Zieldatenbank mit den URLs der Server des Ziel-Clusters.",
+    "delayItem": "Eine optionale Verzögerung der Datenreplikation.",
+    "responsibleNodeItem": "Es kann ein verantwortlicher Knoten für diesen Task festgelegt werden.",
+    "docsLink": "Dokumentation - Externe Replikation"
+  },
+  "featureAvailability": {
+    "externalReplication": "Externe Replikation"
+  }
+}

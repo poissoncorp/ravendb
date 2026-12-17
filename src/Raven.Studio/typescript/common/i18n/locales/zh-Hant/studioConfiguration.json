@@ -1,0 +1,9 @@
+{
+    "environments": {
+        "none": "無",
+        "development": "開發",
+        "testing": "測試",
+        "production": "正式"
+    },
+    "defaultFont": "預設"
+}

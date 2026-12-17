@@ -1,0 +1,49 @@
+{
+    "notAvailableSharded": "<icon/> 分片資料庫不支援整合",
+    "title": "整合",
+    "postgreSqlHeading": "PostgreSQL 通訊協定認證資訊",
+    "addNew": {
+        "licenseRestricted": "目前的授權不允許新增認證資訊。",
+        "noPermissions": "沒有新增認證資訊的權限。",
+        "title": "新增認證資訊",
+        "button": "新增"
+    },
+    "list": {
+        "loadError": "無法載入認證資訊",
+        "empty": "尚未定義認證資訊"
+    },
+    "item": {
+        "deleteConfirmTitle": "確定要刪除認證資訊嗎？",
+        "deleteConfirmMessage": "即將刪除 PostgreSQL 使用者的認證資訊：{{username}}",
+        "newName": "新認證資訊",
+        "save": "儲存認證資訊",
+        "discardTitle": "捨棄變更",
+        "discard": "捨棄",
+        "deleteTitle": "刪除認證資訊",
+        "usernameLabel": "使用者名稱",
+        "usernamePlaceholder": "輸入使用者名稱",
+        "passwordLabel": "密碼",
+        "passwordPlaceholder": "輸入密碼",
+        "generatePasswordTitle": "產生隨機密碼",
+        "generatePassword": "產生密碼",
+        "copyTitle": "複製到剪貼簿",
+        "passwordCopied": "密碼已複製到剪貼簿。"
+    },
+    "alerts": {
+        "licenseUpgradeRequired": "若要使用此功能，授權必須包含以下任一功能：PostgreSQL 整合或 Power BI。",
+        "licensingOptions": "授權選項",
+        "postgreSqlNotEnabled": "必須在 <code>settings.json</code> 檔案中明確啟用 PostgreSQL 支援。<a>在此</a>深入了解。"
+    },
+    "about": {
+        "credentials": "在此檢視中，可定義第三方用戶端連線至 RavenDB 時必須提供的認證資訊。",
+        "secureServer": "僅當 RavenDB 安裝為安全伺服器時，用戶端才需要提供認證資訊。",
+        "postgreSqlSupport": "PostgreSQL 支援：",
+        "postgreSqlProtocol": "RavenDB 實作了 PostgreSQL 通訊協定，使用 PostgreSQL 的用戶端（例如 Power BI）可以從 RavenDB 資料庫擷取資料。",
+        "verifyLicense": "請確認授權支援 PostgreSQL 通訊協定。<br/>還必須在 RavenDB 設定中明確啟用 PostgreSQL 通訊協定支援。",
+        "docsLink": "說明文件 - 整合"
+    },
+    "featureAvailability": {
+        "postgreSql": "PostgreSQL",
+        "powerBi": "Power BI"
+    }
+}

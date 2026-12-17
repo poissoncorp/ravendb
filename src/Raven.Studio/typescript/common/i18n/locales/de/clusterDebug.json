@@ -1,0 +1,84 @@
+{
+    "title": "Cluster-Debug",
+    "about": {
+        "intro": "Diese Ansicht zeigt den Zustand und die Einträge des Raft-Befehlslogs für jeden Knoten im Cluster.",
+        "summary": "<strong>Zusammenfassung</strong>:<br/>Zeigt Statistiken zum Raft-Befehlslog jedes Knotens sowie den Verbindungsstatus des Knotens zu den anderen Knoten im Cluster.",
+        "logEntries": "<strong>Logeinträge</strong>:<br/>Listet alle Logeinträge jedes Knotens auf. Jeder Eintrag steht für einen Raft-Befehl, der an das Log angehängt wurde, samt seinem Status. Die Größe 0 bedeutet, dass der Befehl auf dem Knoten committet wurde."
+    },
+    "globalInfo": {
+        "term": "Term",
+        "clusterVersion": "Cluster-Version"
+    },
+    "node": "Knoten {{nodeTag}}",
+    "currentNode": "Aktuell",
+    "summary": {
+        "heading": "Zusammenfassung",
+        "rawJsonTitle": "Rohdaten der Raft-Loginformationen und -einträge anzeigen (JSON)",
+        "rolePhase": "Rolle / Phase",
+        "rolePhaseInfo": {
+            "role": "Die Rolle des Knotens:<br/>(<i>Leader, Follower, Candidate oder Passive</i>).",
+            "phase": "Follower zeigen zusätzlich ihre aktuelle Phase an:<br/>(<i>Initial, Negotiation, Snapshot oder Steady</i>)."
+        },
+        "unableToConnect": "Verbindung nicht möglich",
+        "connectionIssue": "Es gab ein Verbindungsproblem mit <icon/> {{nodeTag}}",
+        "installingSnapshot": "{{role}} / Snapshot wird installiert",
+        "viewDetails": "Details anzeigen",
+        "snapshotDialogTitle": "Fortschritt der Cluster-Snapshot-Installation für Knoten: {{nodeTag}}",
+        "progress": "Fortschritt",
+        "progressInfo": "Anteil der auf dem Knoten committeten Raft-Befehle an der Gesamtzahl im Log, in Prozent.",
+        "firstEntryIndex": "Index des ersten Eintrags: <strong>{{index}}</strong>",
+        "lastCommitIndexDetail": "Index des letzten Commits: <strong>{{index}}</strong>",
+        "lastLogEntryIndex": "Index des letzten Logeintrags: <strong>{{index}}</strong>",
+        "queueSize": "Warteschlangengröße",
+        "queueSizeInfo": "Anzahl der Raft-Befehle, die auf dem Knoten noch committet werden müssen.",
+        "lastCommitIndex": "Index des letzten Commits",
+        "lastCommitIndexInfo": "Der Index des letzten Raft-Befehls, der auf dem Knoten committet wurde.",
+        "warning": "Warnung:",
+        "noCommits": "Seit über 2 Minuten keine Commits",
+        "lastCommittedDate": "Zeitpunkt des letzten Commits",
+        "lastCommittedDateInfo": "Der Zeitpunkt, zu dem der letzte Raft-Befehl auf dem Knoten committet wurde.",
+        "notAvailable": "k. A.",
+        "lastAppendDate": "Zeitpunkt des letzten Anhängens",
+        "lastAppendDateInfo": "Der Zeitpunkt, zu dem der letzte Befehl an das Raft-Log angehängt wurde.",
+        "localVersion": "Lokale Version",
+        "localVersionInfo": {
+            "commandId": "Jeder Raft-Befehl hat eine ID-Nummer (nicht den Logindex). Neuere RavenDB-Versionen können Befehle mit höheren Versionsnummern einführen, die Knoten mit älteren Versionen nicht kennen.",
+            "highestVersion": "Dieser Wert zeigt die höchste Versionsnummer eines Raft-Befehls, die dem Knoten bekannt ist."
+        },
+        "connection": "Verbindung",
+        "connectionInfo": "Der Verbindungsstatus des Knotens zu den anderen Knoten im Cluster.",
+        "connectionDetailsTitle": "Klicken, um Verbindungsdetails anzuzeigen",
+        "connectionDialogTitle": "Verbindungsdetails",
+        "criticalError": "Kritischer Cluster-Fehler",
+        "viewError": "Fehler anzeigen",
+        "goToNode": "Wechseln Sie zu Knoten {{nodeTag}}, um die Fehlerdetails anzuzeigen.",
+        "criticalErrorNotFound": "Der Alert zum kritischen Fehler wurde nicht gefunden."
+    },
+    "snapshotInstallation": {
+        "time": "Zeit",
+        "message": "Nachricht"
+    },
+    "entries": {
+        "heading": "Logeinträge",
+        "columns": {
+            "preview": "Vorschau",
+            "previewTitle": "Vorschau des Elements anzeigen",
+            "index": "Index",
+            "commandType": "Befehlstyp",
+            "created": "Erstellt",
+            "size": "Größe",
+            "term": "Term",
+            "status": "Status",
+            "statusCommitted": "Committet",
+            "statusAppended": "Angehängt",
+            "deleteTitle": "Logeintrag löschen"
+        },
+        "previewDialogTitle": "Cluster-Logeintrag",
+        "deleteConfirm": {
+            "title": "Logeintrag löschen?",
+            "confirmText": "Risiko ist mir bekannt, löschen",
+            "message": "Sie sind dabei, den Logeintrag mit dem Index <code>{{index}}</code> zu löschen.",
+            "warning": "Das Löschen eines Eintrags aus dem Raft-Befehlslog kann zu Dateninkonsistenzen und Instabilität des Clusters führen. Sind alle Knoten verbunden und gibt es keine Netzwerkfehler, wird dieser Raft-Befehl von ALLEN Knoten im Cluster gelöscht. Gehen Sie mit Vorsicht vor."
+        }
+    }
+}

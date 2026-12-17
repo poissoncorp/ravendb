@@ -1,0 +1,33 @@
+{
+  "close": "Fermer",
+  "samples": {
+    "title": "Exemples de scripts",
+    "assignCollection": "Affecter une collection et enregistrer le document",
+    "mapAndPut": "Mapper et enregistrer le document",
+    "copyTitle": "Copier l'exemple de code",
+    "copied": "L'exemple a été copié dans le presse-papiers."
+  },
+  "methods": {
+    "title": "Signatures des méthodes",
+    "intro": "Les fonctions suivantes peuvent être utilisées dans le script :",
+    "fullList": "Consultez la documentation en ligne de RavenDB pour la liste complète."
+  },
+  "functions": {
+    "documents": "Documents :",
+    "load": "charge un document par ID",
+    "put": "enregistre un document avec le nom et les données indiqués",
+    "del": "supprime un document par ID",
+    "counters": "Compteurs :",
+    "counter": "obtient la valeur d'un compteur par document/ID de document",
+    "incrementCounter": "incrémente un compteur par document/ID de document",
+    "deleteCounter": "supprime un compteur par document/ID de document",
+    "timeSeries": "Séries temporelles :",
+    "timeSeriesGet": "obtient les entrées d'une série temporelle",
+    "timeSeriesAppend": "ajoute une nouvelle entrée à une série temporelle",
+    "timeSeriesDelete": "supprime des entrées d'une série temporelle",
+    "general": "Général :",
+    "output": "affiche des informations de débogage lors des tests",
+    "docsTitle": "Accéder à la documentation des fonctions de script",
+    "syntaxTutorial": "Tutoriel sur la syntaxe"
+  }
+}

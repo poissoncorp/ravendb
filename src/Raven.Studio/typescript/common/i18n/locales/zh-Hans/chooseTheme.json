@@ -1,0 +1,10 @@
+{
+    "close": "关闭",
+    "title": "设置界面主题：",
+    "themes": {
+        "dark": "深色",
+        "classic": "经典",
+        "blue": "蓝色",
+        "light": "浅色"
+    }
+}

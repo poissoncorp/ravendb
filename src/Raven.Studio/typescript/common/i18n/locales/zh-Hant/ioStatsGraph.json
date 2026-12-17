@@ -1,0 +1,28 @@
+{
+    "filterPlaceholder": "篩選索引",
+    "filterTitle": "篩選索引（Alt+/）",
+    "expandTitle": "展開索引 IO 統計詳細資料",
+    "expand": "展開",
+    "collapseTitle": "收合索引 IO 統計詳細資料",
+    "collapse": "收合",
+    "exportTitle": "將目前的 IO 統計圖匯出到檔案",
+    "export": "匯出",
+    "import": "匯入",
+    "importTitle": "匯入 IO 統計圖檔案",
+    "legend": {
+        "compression": "壓縮",
+        "journalWrite": "Journal 寫入",
+        "dataFlush": "資料 Flush",
+        "dataSync": "資料同步"
+    },
+    "bufferUsage": "資料緩衝區使用率：{{usage}}%",
+    "bufferFull": "資料緩衝區已滿，請清除圖表資料後繼續",
+    "clearSelection": "清除選取",
+    "closeImportTitle": "返回目前選取的 IO 統計圖",
+    "closeImport": "關閉匯入（{{fileName}}）",
+    "monitoring": "監控（tail -f）",
+    "clearGraph": "清除圖表",
+    "noData": "沒有資料。",
+    "loading": "正在載入...",
+    "connecting": "正在嘗試連線"
+}

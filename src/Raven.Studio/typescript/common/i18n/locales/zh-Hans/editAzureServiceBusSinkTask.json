@@ -1,0 +1,77 @@
+{
+  "heading_new": "新建 Azure Service Bus Sink",
+  "heading_edit": "编辑 Azure Service Bus Sink",
+  "licenseRestricted": "当前许可证不支持此功能。<br /><a href='{{upgradeUrl}}' target='_blank'>升级方案</a>即可使用。",
+  "cancelTitle": "返回持续任务视图",
+  "taskName": "任务名称",
+  "taskNamePlaceholder": "输入 Azure Service Bus Sink 任务的描述性名称（可选）",
+  "taskState": "任务状态",
+  "stateEnabled": "已启用",
+  "stateDisabled": "已禁用",
+  "responsibleNodeTitle": "开启以为任务设置负责节点",
+  "responsibleNodeNotSupportedSharded": "分片数据库不支持",
+  "setResponsibleNode": "设置负责节点",
+  "connectionString": {
+    "label": "连接字符串",
+    "noneDefinedTitle": "未定义连接字符串",
+    "select": "选择连接字符串",
+    "createNew": "创建新连接字符串",
+    "noneDefinedYet": "尚未定义连接字符串"
+  },
+  "testConnection": {
+    "title": "测试连接字符串的连接",
+    "button": "测试连接",
+    "success": "已成功连接到 Azure Service Bus",
+    "failed": "连接测试失败",
+    "details_hide": "隐藏详细信息",
+    "details_show": "显示详细信息"
+  },
+  "scripts": {
+    "heading": "脚本",
+    "add": "添加脚本",
+    "empty": "尚未定义脚本。",
+    "nameTitle": "脚本名称",
+    "queues": "队列：",
+    "queuesTitle": "源队列",
+    "editTitle": "编辑脚本",
+    "deleteTitle": "删除脚本"
+  },
+  "editScript": {
+    "name": "名称：",
+    "namePlaceholder": "输入脚本名称",
+    "script": "脚本：",
+    "syntax": "语法",
+    "queuePlaceholder": "输入队列名称",
+    "addQueue": "添加队列",
+    "queuesSelected": "源队列名称：",
+    "removeQueueTitle": "移除队列",
+    "saveTitle_add": "添加此脚本",
+    "saveTitle_update": "更新此脚本",
+    "add": "添加",
+    "update": "更新",
+    "openTestAreaTitle": "点击打开测试区",
+    "testScript": "测试脚本"
+  },
+  "test": {
+    "message": "消息：",
+    "jsonFormat": "（JSON 格式）",
+    "test": "测试",
+    "closeTestArea": "关闭测试区",
+    "hint": "输入用于测试的<strong>消息</strong>，然后点击<strong>测试</strong>按钮",
+    "put": "写入",
+    "loaded": "已加载",
+    "deleted": "已删除",
+    "debugOutput": "调试输出"
+  },
+  "about": {
+    "task": "定义 <strong>Azure Service Bus Sink</strong> 持续任务，以接收并处理来自 Azure Service Bus 队列的传入消息。",
+    "scripts": "添加一个或多个<strong>脚本</strong>，根据传入消息在 RavenDB 中加载、写入或删除文档：",
+    "taskDefinitionItem": "在任务定义中：<br/>定义连接字符串（连接字符串和队列名称）。",
+    "scriptDefinitionItem": "在脚本定义中：<br/>定义脚本要订阅的 Azure Service Bus 队列。<br/>可测试脚本以预览生成的文档。",
+    "jsonItem": "传入消息只能是 JSON 格式。",
+    "notIdle": "定义了 Azure Service Bus Sink 任务的数据库不会进入空闲状态，<br/>以确保持续处理传入消息。"
+  },
+  "featureAvailability": {
+    "azureServiceBusSink": "Azure Service Bus Sink"
+  }
+}

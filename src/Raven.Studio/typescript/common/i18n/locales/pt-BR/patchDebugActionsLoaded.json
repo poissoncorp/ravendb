@@ -1,0 +1,25 @@
+{
+  "documents": {
+    "title": "Documentos",
+    "id": "ID",
+    "notFound": "<Documento não encontrado>"
+  },
+  "counters": {
+    "title": "Contadores",
+    "name": "Nome",
+    "notFound": "<Contador não encontrado>",
+    "value": "Valor"
+  },
+  "timeSeries": {
+    "title": "Séries temporais",
+    "showValues": "Mostrar valores",
+    "name": "Nome",
+    "noEntries": "<Nenhuma entrada encontrada>",
+    "entryTag": "Tag da entrada",
+    "noTag": "<None>",
+    "timeStamp": "Timestamp",
+    "values": "Valores",
+    "type": "Tipo"
+  },
+  "empty": "Nenhum dado disponível"
+}

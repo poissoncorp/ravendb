@@ -1,0 +1,43 @@
+{
+  "title": "Recopilar información de depuración",
+  "description": "Genera un paquete de diagnóstico completo que ayude a solucionar problemas.",
+  "downloadCluster": "Descargar paquete de todo el clúster",
+  "downloadServer": "Descargar solo del servidor actual",
+  "abort": "Cancelar",
+  "packageAnalyzer": "Analizador de paquetes de depuración",
+  "selectAll": "Seleccionar todo",
+  "dataSource": {
+    "heading": "Selecciona el origen de los datos",
+    "includeServer": "Incluir servidor",
+    "includeDatabases": "Incluir bases de datos",
+    "includeLogs": "Incluir logs"
+  },
+  "databases": {
+    "heading": "Selecciona las bases de datos",
+    "exportAll": "Exportar todas las bases de datos",
+    "customize": "Personalizar exportación",
+    "searchPlaceholder": "Buscar base de datos",
+    "nameColumn": "Nombre de la base de datos",
+    "empty": "No se encontraron bases de datos",
+    "required": "Obligatorio"
+  },
+  "icons": {
+    "replication": "Replicación",
+    "performance": "Rendimiento",
+    "io": "E/S",
+    "storage": "Almacenamiento",
+    "memory": "Memoria",
+    "other": "Otros"
+  },
+  "abortConfirm": {
+    "title": "¿Seguro?",
+    "message": "¿Cancelar la creación del paquete?"
+  },
+  "leaveConfirm": {
+    "title": "Cancelar la creación del paquete de depuración",
+    "message": "Si sales de esta página, se cancelará la creación del paquete.<br>¿Cómo quieres continuar?",
+    "stay": "Permanecer en esta página",
+    "leave": "Salir y cancelar"
+  },
+  "nextOperationIdError": "No se pudo obtener el ID de la siguiente tarea."
+}

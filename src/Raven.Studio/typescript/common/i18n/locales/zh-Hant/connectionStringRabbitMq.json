@@ -1,0 +1,7 @@
+{
+  "nameLabel": "名稱",
+  "nameTitle": "為此連接字串輸入任意名稱",
+  "namePlaceholder": "輸入連接字串的名稱",
+  "connectionStringLabel": "連接字串",
+  "connectionStringPlaceholder": "輸入 RabbitMQ 的連接字串"
+}

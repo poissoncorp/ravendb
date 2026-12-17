@@ -1,0 +1,16 @@
+{
+  "title": "Chaînes de connexion IA",
+  "addButton": "Ajouter",
+  "addButtonTitle": "Ajouter une chaîne de connexion",
+  "empty": "Aucune chaîne de connexion",
+  "loadError": "Impossible de charger les chaînes de connexion",
+  "about": {
+    "intro": "Cette vue permet de définir et de gérer les chaînes de connexion aux services de modèles d'IA.",
+    "reuse": "Chaque chaîne de connexion indique les informations nécessaires pour se connecter à un fournisseur donné et peut être réutilisée dans plusieurs <a>tâches IA</a> de la base de données.",
+    "supportedProviders": "Fournisseurs pris en charge :",
+    "docsLink": "Documentation - Chaînes de connexion IA"
+  },
+  "featureAvailability": {
+    "ai": "IA"
+  }
+}

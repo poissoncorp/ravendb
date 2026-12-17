@@ -1,0 +1,7 @@
+{
+    "title": "最新版本提醒",
+    "newBuildAvailable": "有新版本（{{build}}）可供",
+    "download": "下載",
+    "error": "發生錯誤！",
+    "mute": "靜音一週"
+}

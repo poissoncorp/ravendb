@@ -1,0 +1,133 @@
+{
+  "title": "任务错误",
+  "description": "分析并查看任务错误的更多详细信息。",
+  "empty": "持续任务运行正常。可在此视图中监控并解决今后出现的任务错误。",
+  "tasksWithErrors_other": "<b>{{count}}</b> 个任务出错",
+  "pillGroup": {
+    "tasks_other": "<b>{{count}}</b> 个任务",
+    "errors_other": "<b> {{count}}</b> 个错误"
+  },
+  "filters": {
+    "searchLabel": "按任务/脚本名称筛选",
+    "searchPlaceholder": "例如 MyPeriodicBackupTask",
+    "searchTitle": "筛选持续任务",
+    "nodeLabel": "按节点筛选",
+    "nodeOption": "节点 {{tag}}",
+    "shardLabel": "按分片筛选",
+    "shardOption": "分片 #{{number}}",
+    "taskTypeLabel": "按任务类型筛选",
+    "taskTypes": {
+      "azureQueueStorageEtl": "Azure Queue Storage ETL",
+      "elasticSearchEtl": "Elasticsearch ETL",
+      "amazonSqsEtl": "Amazon SQS ETL",
+      "embeddingsGeneration": "嵌入生成",
+      "genAi": "GenAI",
+      "cdcSink": "CDC Sink"
+    },
+    "healthLabel": "按任务健康状态筛选",
+    "groupByLabel": "分组方式",
+    "groupByTask": "任务",
+    "groupByNone": "无"
+  },
+  "columns": {
+    "show": "显示",
+    "taskType": "任务类型",
+    "task": "任务",
+    "errorType": "错误类型",
+    "errorStep": "错误步骤",
+    "date": "日期",
+    "node": "节点",
+    "shard": "分片",
+    "document": "文档",
+    "affectedDocuments": "受影响的文档",
+    "currentTaskHealth": "当前任务健康状态",
+    "content": "内容",
+    "error": "错误"
+  },
+  "table": {
+    "noMatch": "没有符合当前筛选条件的任务。",
+    "deleteAllErrors": "删除所有错误"
+  },
+  "panel": {
+    "deleteErrors": "删除错误",
+    "toggleDetailsTitle": "点击查看详细信息",
+    "errors": "错误",
+    "scripts": "脚本",
+    "nodePopover": "此任务当前运行所在的节点",
+    "shardPopover": "此任务当前运行所在的分片"
+  },
+  "details": {
+    "title": "任务错误详细信息",
+    "taskName": "任务名称/脚本名称",
+    "taskType": "任务类型",
+    "errorType": "错误类型",
+    "errorStep": "错误步骤",
+    "documentId": "文档 ID",
+    "affectedDocuments": "受影响的文档",
+    "date": "日期",
+    "currentTaskHealth": "当前任务健康状态",
+    "localization": "位置"
+  },
+  "errorType": {
+    "item": "项错误",
+    "process": "处理错误"
+  },
+  "errorTypePopover": {
+    "item": "处理单个文档时发生的错误。该文档已被跳过，任务会继续处理其余文档。",
+    "process": "批处理级别发生的错误，可能影响批次中的多个文档。"
+  },
+  "errorStep": {
+    "transformation": "转换",
+    "load": "加载",
+    "configuration": "配置",
+    "extraction": "提取",
+    "modelInference": "模型推理",
+    "persistence": "持久化",
+    "unknown": "未知"
+  },
+  "health": {
+    "healthy": "正常",
+    "impaired": "受损",
+    "failed": "失败",
+    "unknown": "未知"
+  },
+  "healthPopover": {
+    "healthy": "此任务状态良好，没有错误或错误率较低。",
+    "impaired": "此任务的错误率有所上升，需要关注。",
+    "failed": "此任务的错误率较高，需要关注。"
+  },
+  "deleteModal": {
+    "taskTitle": "确定要删除任务 {{taskName}} 的所有错误吗？",
+    "allTitle": "确定要删除所有错误吗？",
+    "taskDescription_other": "即将删除任务 <b>{{taskName}}</b> 的全部 <b>{{count}} 个错误</b>。",
+    "errorStateInfo": "删除当前任务错误后，处于<b>错误状态</b>的任务不会恢复为<b>正常</b>状态。",
+    "allDescription_other": "即将删除 <b>{{count}}</b> 个任务的错误。",
+    "typeToConfirm": "输入 DELETE 以确认",
+    "requireTypedConfirmation": "要求输入确认文本",
+    "deleted": "任务错误已删除。",
+    "deleteFailed": "无法删除任务错误。",
+    "loadSettingsFailed": "无法加载 Studio 全局设置"
+  },
+  "about": {
+    "intro": "此视图显示持续任务的近期错误，包括 <strong>ETL 任务</strong>（RavenDB、SQL、OLAP、Elasticsearch、Kafka、RabbitMQ、Azure Queue Storage、Amazon SQS、Snowflake）、<strong>AI 任务</strong>（嵌入生成、GenAI）和 <strong>CDC Sink</strong>。",
+    "errorTypesHeading": "错误类型",
+    "itemError": "<strong>项错误</strong> - 处理单个文档时发生的错误。该文档已被跳过，任务继续处理其余文档。",
+    "processError": "<strong>处理错误</strong> - 处理批次时发生的错误，可能影响多个文档。",
+    "errorStepsHeading": "错误步骤",
+    "transformationStep": "<strong>转换</strong> - 执行转换脚本时出错。",
+    "loadStep": "<strong>加载</strong> - 将数据加载到目标时出错。",
+    "modelInferenceStep": "<strong>模型推理</strong> - 与 AI 模型通信时出错（仅限 AI 任务）。",
+    "persistenceStep": "<strong>持久化</strong> - 将结果保存回数据库时出错（仅限 AI 任务）。",
+    "configurationStep": "<strong>配置</strong> - 与任务配置相关的错误。",
+    "taskHealthHeading": "任务健康状态",
+    "healthStatus": "每个任务都有一个基于近期错误率的健康状态<br/>（使用指数加权移动平均计算）：",
+    "healthy": "<strong>正常</strong> - 没有错误，或错误率较低。",
+    "impaired": "<strong>受损</strong> - 错误率上升，需要关注。",
+    "failed": "<strong>失败</strong> - 错误率较高，需要立即处理。",
+    "healthRecovery": "随着新的批次成功完成，健康状态会自动恢复。",
+    "errorStorageHeading": "错误存储",
+    "storageLimit": "错误会持久保存在磁盘上。每个任务最多存储 500 个项错误和 500 个处理错误。达到上限后，较早的错误会被自动移除。",
+    "manualDelete": "可以手动删除当前任务错误。<br/>不过，删除错误并不会使处于错误状态的任务恢复为正常状态。随着新的批次成功完成，任务健康状态会逐步恢复。",
+    "docsLink": "帮助文档 - 任务错误概述"
+  }
+}

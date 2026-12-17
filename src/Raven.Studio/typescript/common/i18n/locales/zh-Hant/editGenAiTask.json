@@ -1,0 +1,363 @@
+{
+  "about": {
+    "intro": "您可以設定 <strong>GenAI 工作</strong>，使用 <strong>LLM</strong> 分析並豐富您的文件。<br/>工作可根據 AI 生成的內容，自動更新現有文件或建立新文件。",
+    "configurationIncludes": "工作組態包括：",
+    "aiServiceAndModel": "<strong>AI 服務和模型：</strong><br/>選取<a>連接字串</a>，以定義要連線的 AI 提供者和模型。",
+    "defineModelInput": "定義模型輸入：",
+    "contextObjects": "<strong>上下文物件</strong><br/>提供指令碼，從來源集合的每份文件建立上下文物件。這些物件將作為模型的輸入物件。",
+    "prompt": "<strong>提示詞</strong><br/>定義傳送給模型的指示。<br/>此指示會套用到每個上下文物件。",
+    "jsonSchema": "<strong>JSON Schema</strong><br/>指定模型應生成之輸出物件的預期格式。<br/>每個輸入上下文物件都會傳回一個輸出物件。",
+    "handleModelOutput": "<strong>處理模型輸出：</strong><br/>提供「更新指令碼」，處理模型傳回的每個輸出物件。<br/>可視需要根據生成的結果修改現有文件或建立新文件。",
+    "testing": "<strong>測試：</strong><br/>可在任何階段使用任何來源文件測試工作定義。<br/>使用 Playground 提供自訂上下文物件和/或模型輸出，<br/>並在儲存工作前預覽完整流程。",
+    "ongoingProcessing": "<strong>持續處理：</strong><br/>工作啟用後，所選集合中的任何文件一有修改，<br/>就會觸發工作向模型擷取內容並套用更新指令碼。",
+    "overviewDocsLink": "說明文件 - GenAI 工作概觀",
+    "createTaskDocsLink": "說明文件 - 建立 GenAI 工作"
+  },
+  "featureAvailability": {
+    "genAi": "GenAI"
+  },
+  "steps": {
+    "progress_other": "已完成 {{count}}/{{total}} 個步驟",
+    "basic": "設定基本設定",
+    "context": "生成上下文物件",
+    "modelInput": "定義提示詞和 JSON Schema",
+    "updateScript": "提供更新指令碼",
+    "summary": "檢閱工作組態"
+  },
+  "footer": {
+    "cancelTitle": "取消組態並返回工作清單。",
+    "back": "上一步",
+    "next": "下一步"
+  },
+  "basic": {
+    "title": "設定 GenAI 工作的基本設定",
+    "intro": "設定 GenAI 工作，使用 LLM 分析並豐富您的文件。<br/>此步驟中定義的連接字串將用於連線到所選模型。",
+    "taskName": "工作名稱",
+    "taskNamePlaceholder": "我的工作",
+    "identifier": "ID",
+    "identifierInfo": "工作的唯一 ID。<br/>用於在來源文件的中繼資料中保存一組唯一雜湊值，每個雜湊值代表一次模型請求。<br/><br/>若未指定，將根據工作名稱自動產生。",
+    "regenerateIdentifierTitle": "按一下以根據工作名稱產生 ID",
+    "regenerateIdentifier": "重新產生",
+    "taskState": "工作狀態",
+    "stateEnabled": "已啟用",
+    "stateDisabled": "已停用",
+    "encryptedDatabase": "資料庫 <strong>{{databaseName}}</strong> 已加密",
+    "allowNonEncryptedChannel": "允許工作在未加密的通訊通道上執行",
+    "maxConcurrency": "最大並行數",
+    "maxConcurrencyInfo": "同時傳送給模型的請求數上限（預設值：{{defaultMaxConcurrency}}）。<br/>每個請求包含：一個上下文物件、提示詞和 JSON Schema。",
+    "useStartingPoint": "使用已定義的起點",
+    "sendDocumentsFrom": "傳送文件的起點",
+    "startingPointBeginningOfTime": "最早時間",
+    "startingPointLatestDocument": "最新文件",
+    "changeVectorPlaceholder": "輸入要從哪個 Change Vector 開始傳送文件",
+    "nextBatchStartingPoint": "下一批次的起點 <small>（唯讀）</small>",
+    "testConnectionInfo": "測試與指定連接字串的連線。",
+    "selectConnectionToTest": "請選取要測試的連接字串。",
+    "testConnection": "測試連線"
+  },
+  "context": {
+    "title": "生成上下文物件",
+    "intro": "此步驟生成的上下文物件將作為模型的輸入。<br/>每個上下文物件會連同下一步定義的提示詞和 JSON Schema，以獨立的請求傳送。<br/>可使用 Playground，以範例文件測試上下文生成指令碼。",
+    "sourceCollection": "來源集合",
+    "sourceCollectionInfo": "選取作為工作文件來源的集合。",
+    "script": "上下文生成指令碼",
+    "scriptInfo": "在此指令碼中使用 <code>ai.genContext</code>，從來源文件生成<strong>上下文物件</strong>。<br/>每個上下文物件都會作為獨立的輸入傳遞給模型。",
+    "testDisabledNoDocument": "若要測試上下文生成指令碼，請在 Playground 中選取或提供範例文件。",
+    "testInfo": "按一下即可用範例文件測試上下文生成指令碼。<br/>產生的上下文物件會顯示在結果窗格中。",
+    "test": "測試上下文",
+    "testFailed": "無法建立上下文物件"
+  },
+  "model": {
+    "title": "定義提示詞和 JSON Schema",
+    "intro": "此步驟中定義的提示詞和 Schema，將作為上一步生成的每個上下文物件的模型輸入。<br/>可使用 Playground 測試模型針對此輸入的輸出。",
+    "prompt": "提示詞",
+    "promptInfo": "定義傳送給模型的指示。<br/>此指示會套用到上一步生成的每個上下文物件。",
+    "aiAssistSuccess": "AI 已根據您的輸入和先前步驟的資訊修飾提示詞。",
+    "queryToolsTitle": "定義查詢工具",
+    "queryToolsInfo": "定義 LLM 可用來從資料庫擷取資料的查詢。<br/><br/>這些查詢由 Agent 在背景執行，LLM 不會直接存取資料庫。",
+    "queryTools": "查詢工具",
+    "addQueryTool": "新增查詢工具",
+    "enableTracing": "啟用對話文件",
+    "enableTracingInfo": "開啟後，會將 GenAI 工作、LLM 與在背景執行的 Agent 之間的內部互動（包括查詢呼叫和回應），以對話文件的形式儲存在 <code>@conversations</code> 集合中。<br/><br/>文件 ID 會以 GenAI 工作 ID 作為前綴。",
+    "setTracingExpiration": "設定對話文件的到期時間",
+    "setTracingExpirationInfo": "開啟後可設定對話文件的保留時間。",
+    "testDisabledNoContexts": "若要測試模型輸出，請在上一步生成上下文物件，或使用編輯模式在此輸入自訂的上下文物件。",
+    "testInfo": "按一下即可使用組合的輸入（上下文物件、提示詞和 Schema）測試模型輸出。<br/>產生的輸出物件會顯示在結果窗格中。",
+    "test": "測試模型"
+  },
+  "queryTool": {
+    "title": "設定查詢工具",
+    "toolName": "工具名稱",
+    "toolNamePlaceholder": "例如 GetOrdersByCountryAndCompany",
+    "description": "描述",
+    "descriptionPlaceholder": "請在此描述中向 LLM 說明應在何時觸發此查詢。\n範例 1：使用此查詢從資料庫擷取依目的地國家和公司篩選的 Order 文件。\n範例 2：使用此查詢對與客戶訂單中商品相似的產品執行語意搜尋。",
+    "query": "查詢",
+    "queryInfo": "定義 LLM 可用來從資料庫擷取資料的查詢。<br/><br/>可使用在上一步定義的上下文物件中公開為屬性的參數來篩選查詢。若查詢使用的參數未在上下文物件中定義，則必須在下方的「範例參數物件」中手動宣告。",
+    "testQueryTitle": "按一下即可在 Studio 的查詢檢視中測試此查詢",
+    "testQuery": "測試查詢",
+    "queryPlaceholder": "// 輸入將對資料庫執行的查詢。\n// 可查詢現有的靜態索引，也可使用動態查詢。例如：\n// 範例 1：from \"Orders\" where ShipTo.Country == $country\" and Company == $company\"\n// 範例 2：from \"Products\" where vector.search(embedding.text(Name), $searchTerm, $similarityLevel)\n\n// 使用參數（如 $country）時，若它已在上下文物件（來自上一步）中定義為屬性，\n// 其值將取自生成的上下文。\n// 否則，必須在下方的「範例參數物件」區段中手動定義該參數。",
+    "sampleObjectLabel": "範例參數物件",
+    "sampleObjectInfo": "提供 JSON 物件，定義 LLM 要求 Agent 執行此查詢工具時應提供的參數。<br/><br/>此物件不會直接傳送給模型，RavenDB 會用它來生成 JSON Schema，再傳送給模型。",
+    "sampleObjectPlaceholder": "{\n    // \"ParamName\": \"給 LLM 的指示\",\n    // ... \n    // \"ParamName\" 是查詢中需要 LLM 提供值的參數名稱。\n    // 值（\"給 LLM 的指示\"）是自然語言指示，告訴 LLM 應在此欄位提供什麼值。\n}\n按一下 (?) 圖示即可檢視範例。",
+    "parametersSchemaLabel": "參數 JSON Schema",
+    "advancedSettings": "進階設定",
+    "allowModelQueries": "允許模型查詢",
+    "allowModelQueriesInfo": "為 True 時，模型可依自己的判斷視需要執行此查詢。<br/><br/>為 False 時，模型無法呼叫此查詢（除非作為初始上下文的一部分執行）。<br/><br/>為「預設」時，套用伺服器預設值。",
+    "selectTrueOrFalse": "選取 True 或 False",
+    "defaultPlaceholder": "預設",
+    "trueOption": "True",
+    "falseOption": "False",
+    "override": "覆寫",
+    "addToInitialContext": "加入初始上下文",
+    "addToInitialContextInfo": "為 True 時，會在建置初始上下文期間執行此查詢，並將結果提供給模型。<br/><br/>為 False 時，不會為初始上下文執行此查詢。<br/><br/>為「預設」時，套用伺服器預設值。"
+  },
+  "update": {
+    "title": "提供更新指令碼",
+    "intro": "此步驟提供的「更新指令碼」將根據模型輸出物件的內容修改您的來源文件。<br/>可使用 Playground 測試指令碼對範例來源文件的效果。",
+    "updateScript": "更新指令碼",
+    "updateScriptInfo": "提供指令碼，使用模型的回應更新您的來源文件。<br/>在指令碼中可參照 <code>$input</code>（上下文物件）和 <code>$output</code>（模型的回應物件）。",
+    "testDisabledNoDocument": "若要測試更新指令碼，請在 Playground 中選取或提供範例文件。",
+    "testDisabledNoContexts": "若要測試更新指令碼，請在「生成上下文物件」步驟生成上下文物件，或使用編輯模式輸入自訂的上下文物件。",
+    "testDisabledNoModelOutputs": "若要測試更新指令碼，請在上一步生成模型輸出物件，或使用編輯模式在此輸入自訂的輸出物件。",
+    "testDisabledCountMismatch": "若要測試更新指令碼，上下文物件和模型輸出物件的數量必須相同。",
+    "testInfo": "按一下即可測試更新指令碼。<br/>更新後的範例來源文件會顯示在結果窗格中。",
+    "test": "測試更新指令碼"
+  },
+  "playground": {
+    "title": "Playground",
+    "titleInfo": "使用 Playground 選取或輸入範例內容，以測試此組態步驟的結果。",
+    "expand": "展開",
+    "collapse": "摺疊",
+    "documentTab": "文件",
+    "documentTabInactiveInfo": "所選文件不會影響此步驟的測試。<br/><br/>測試會使用上下文物件（在上一個 Playground 步驟生成，或在此自訂）以及提示詞和 JSON Schema。",
+    "contextTab": "上下文輸入",
+    "modelOutputTab": "模型輸出",
+    "modelOutputTabInactiveInfo": "此組態不會為目前的步驟提供任何額外的上下文。",
+    "editMode": "編輯模式",
+    "editModeInfo": "在「編輯模式」下，您可以隨意修改 Playground 中的內容。<br/>請注意，在此模式下對內容所做的任何變更都「不會」儲存到原始項目。",
+    "editModeConfirm": {
+      "title": "即將進入 Playground 編輯模式",
+      "message": "在 Playground 編輯模式下，您可以隨意修改所選內容。<br/>請注意，在此模式下對內容所做的任何變更都「不會」儲存到原始項目。",
+      "confirm": "進入編輯模式"
+    },
+    "documentInfo": "在此 Playground 區域中，您可以選取文件來測試上下文生成指令碼的結果，並檢視產生的上下文物件。<br/>可選擇現有文件，或手動輸入新文件（編輯模式）。",
+    "selectDocument": "從來源集合選取文件",
+    "selectDocumentPlaceholder": "例如 Posts/01",
+    "enterDocumentManually": "或手動輸入文件",
+    "selectedDocument": "已選取的文件：<strong>{{documentId}}</strong>",
+    "resetSelection": "重設選取項目",
+    "contextInfo": "此 Playground 區域顯示上一步生成的上下文物件。<br/>您也可以使用編輯模式手動輸入自訂的上下文物件。<br/>接著可根據組合的輸入（上下文物件，以及此步驟定義的提示詞和 Schema）測試模型的回應。",
+    "forceReprocess": "強制重新處理",
+    "forceReprocessInfo": "啟用後，即使 Playground 中的範例文件和上下文物件，以及工作定義中的提示詞和 JSON Schema 都沒有變更，按一下「測試模型」仍會向模型傳送測試請求。",
+    "addContextObject": "新增上下文物件",
+    "modelOutputInfo": "此 Playground 區域顯示上一步生成的模型輸出物件。<br/>您也可以使用編輯模式手動輸入自訂的輸出物件。<br/>接著可測試「更新指令碼」對第一個 Playground 步驟中所選文件的影響。",
+    "addOutputObject": "新增輸出物件"
+  },
+  "testResults": {
+    "contextTitle": "上下文測試結果",
+    "rerun": "重新執行測試",
+    "close": "關閉",
+    "noResults": "沒有結果",
+    "modelTitle": "模型測試結果",
+    "tokensUsed": "使用的 Token：{{tokens}}",
+    "updateScriptTitle": "更新指令碼測試結果",
+    "testResult": "測試結果",
+    "splitView": "分割檢視",
+    "originalDocument": "原始文件",
+    "modifiedDocument": "修改後的文件"
+  },
+  "objectList": {
+    "empty": "空清單",
+    "contextObjectId": "上下文物件 ID",
+    "modelOutputObjectId": "模型輸出物件 ID",
+    "modelOutputCached": "模型輸出已快取。可<button>啟用「強制重新處理」</button>後再次測試以查看結果。"
+  },
+  "reasoning": {
+    "title": "推理",
+    "role_system": "角色：system",
+    "role_user": "角色：user",
+    "role_assistant": "角色：assistant",
+    "toolCall": "工具呼叫：{{name}}",
+    "parametersFilledByLlm": "由 LLM 填入的參數",
+    "results_other": "結果：{{count}}"
+  },
+  "attachments": {
+    "title": "附件",
+    "seeAttachments_other": "查看附件（{{formattedCount}}）",
+    "someNotFound": "找不到部分附件。",
+    "columns": {
+      "name": "名稱",
+      "source": "來源",
+      "type": "類型",
+      "data": "資料"
+    }
+  },
+  "summary": {
+    "title": "檢閱工作組態",
+    "intro": "此步驟彙整您的工作組態。<br/>儲存工作前，請檢閱所有設定。",
+    "edit": "編輯",
+    "basicSettings": "基本設定",
+    "taskName": "工作名稱",
+    "taskState": "工作狀態",
+    "responsibleNode": "負責節點",
+    "connectionString": "連接字串",
+    "maxConcurrency": "最大並行數",
+    "contextInput": "上下文輸入",
+    "sourceCollection": "來源集合",
+    "contextGenerationScript": "上下文生成指令碼",
+    "promptAndSchema": "提示詞和 Schema",
+    "prompt": "提示詞",
+    "sampleObject": "範例物件",
+    "jsonSchema": "JSON Schema",
+    "queryTools": "查詢工具",
+    "conversationDocuments": "對話文件",
+    "enabled": "已啟用",
+    "disabled": "已停用",
+    "conversationDocumentsExpiration": "對話文件到期時間",
+    "documentUpdate": "文件更新",
+    "updateScript": "更新指令碼",
+    "reprocessAll": "重新處理所有文件",
+    "reprocessAllInfo": "啟用後，工作會嘗試重新處理來源集合中的所有文件。<br/><br/>注意：若文件中繼資料中的雜湊值與目前工作組態產生的雜湊值完全相符，則不會重新處理該文件。",
+    "back": "上一步",
+    "show": "顯示",
+    "collapse": "摺疊"
+  },
+  "samples": {
+    "samplePromptTab": "範例提示詞",
+    "sampleObjectTab": "範例物件",
+    "sampleSchemaTab": "範例 Schema",
+    "contextScript": {
+      "generateTitle": "生成上下文物件",
+      "generateDescription": "逐一處理來源文件，每個項目輸出一個上下文物件。",
+      "attachmentsTitle": "含附件",
+      "attachmentsDescription": "將文件附件（圖片、文字檔）附加到生成的上下文物件。"
+    },
+    "prompt": {
+      "spamDetectionTitle": "垃圾內容偵測提示詞"
+    },
+    "sampleObject": {
+      "responseTitle": "範例回應物件",
+      "responseDescription": "模型應傳回的物件形狀。"
+    },
+    "updateScript": {
+      "updateSourceTitle": "更新來源文件",
+      "updateSourceDescription": "根據模型輸出採取動作：移除垃圾留言，並將其封存到另一個集合。"
+    },
+    "jsonSchema": {
+      "title": "範例 JSON Schema",
+      "description": "將傳送給模型的 Schema，用來描述預期的回應物件。"
+    },
+    "queryParameters": {
+      "queryTitle": "查詢參數",
+      "queryDescription": "指示 LLM 為每個查詢參數提供什麼值。",
+      "vectorSearchTitle": "向量搜尋參數",
+      "vectorSearchDescription": "語意搜尋查詢的參數。",
+      "noParametersTitle": "無參數",
+      "noParametersDescription": "查詢不需要參數時，請使用空物件。"
+    },
+    "queryParametersSchema": {
+      "title": "參數 JSON Schema",
+      "description": "根據範例參數物件生成的 Schema。"
+    }
+  },
+  "methods": {
+    "contextObjects": {
+      "category": "上下文物件",
+      "genContext": "根據您傳入的 <code>ctx</code> 物件輸出一個上下文物件。每個上下文物件都會以獨立的請求傳送給模型，因此請為每個希望模型推理的項目呼叫一次。<code>ctx</code> 必須是一般物件，不可傳入 <code>null</code> 或陣列。傳回上下文項目，因此可接著串接附件。<strong>僅限上下文生成指令碼。</strong>",
+      "withText": "將 <code>data</code> 以 <code>text/plain</code> 附加到上下文物件。傳回上下文項目，因此可串接呼叫。<code>data</code> 必須是字串或 <code>null</code>。<strong>僅限上下文生成指令碼。</strong>",
+      "withPng": "將 <code>data</code> 以 <code>image/png</code> 附加。可使用 <code>loadAttachment()</code> 傳回的附件參照、Base64 編碼的字串或 <code>null</code>。用於將圖片傳送給支援視覺的模型。<strong>僅限上下文生成指令碼。</strong>",
+      "withJpeg": "將 <code>data</code> 以 <code>image/jpeg</code> 附加。直接提供的字串必須是 Base64 編碼。<strong>僅限上下文生成指令碼。</strong>",
+      "withWebp": "將 <code>data</code> 以 <code>image/webp</code> 附加。直接提供的字串必須是 Base64 編碼。<strong>僅限上下文生成指令碼。</strong>",
+      "withGif": "將 <code>data</code> 以 <code>image/gif</code> 附加。直接提供的字串必須是 Base64 編碼。<strong>僅限上下文生成指令碼。</strong>",
+      "withPdf": "將 <code>data</code> 以 <code>application/pdf</code> 附加。直接提供的字串必須是 Base64 編碼。適合將整份文件傳送給模型，而不必先擷取其文字。<strong>僅限上下文生成指令碼。</strong>"
+    },
+    "scriptInput": {
+      "category": "指令碼輸入",
+      "sourceDocument": "來源文件。在上下文生成指令碼中，它是用來建立上下文物件的文件；在更新指令碼中，它是正在修改的文件，您對它所做的任何變更都會被保存。",
+      "input": "產生此模型回應的上下文物件，也就是傳給 <code>ai.genContext()</code> 的上下文。可用它將回應對應回文件中的來源部分。<strong>僅限更新指令碼。</strong>",
+      "output": "模型的回應，已剖析為符合上一步所定義 JSON Schema 的物件。<strong>僅限更新指令碼。</strong>"
+    },
+    "attachments": {
+      "category": "來源文件附件",
+      "loadAttachment": "載入來源文件的附件，以便傳給其中一個 <code>AIContextItem</code> 附件方法。在 GenAI 工作中，找不到的附件會解析為空附件而不會擲回例外，因此附件為選用時，請先用 <code>hasAttachment()</code> 檢查。<strong>僅限上下文生成指令碼。</strong>",
+      "hasAttachment": "傳回來源文件是否有此名稱的附件。比較時不分大小寫。<strong>僅限上下文生成指令碼。</strong>",
+      "getAttachments": "傳回來源文件的附件中繼資料（<code>Name</code>、<code>ContentType</code>、<code>Hash</code>、<code>Size</code>），沒有附件時傳回空陣列。不接受引數。<strong>僅限上下文生成指令碼。</strong>",
+      "getRevisionsCount": "傳回來源文件的修訂數量。不接受引數。<strong>僅限上下文生成指令碼。</strong>"
+    },
+    "documents": {
+      "category": "文件作業",
+      "id": "傳回文件物件的 ID。對來源文件使用 <code>id(this)</code>，或傳入指令碼中可用的任何文件變數，例如 <code>load()</code> 傳回的文件。",
+      "getMetadata": "傳回文件的中繼資料，例如 <code>@id</code>、<code>@collection</code>、<code>@last-modified</code>。",
+      "lastModified": "以 JavaScript 毫秒數（自 Unix 紀元起算，UTC）傳回文件的最後修改時間。",
+      "load": "依 ID 載入相關文件，以便納入其欄位。傳入 ID 陣列可一次載入多份文件。文件不存在時傳回 <code>undefined</code>。",
+      "loadPath": "載入另一份文件內某個路徑所參照的文件，例如 <code>\"Comments[].AuthorId\"</code>。",
+      "cmpxchg": "傳回儲存在某個 Compare Exchange 鍵下的值，不存在時傳回 <code>null</code>。",
+      "put": "建立或覆寫文件，並傳回其 ID。傳入以 <code>/</code> 結尾的 ID，可取得伺服器產生的 ID。<strong>僅限更新指令碼。</strong>上下文生成指令碼以唯讀方式執行，在其中呼叫會擲回 <em>「Cannot make modifications in readonly context」</em>。",
+      "del": "刪除文件，並傳回該文件原本是否存在。<strong>僅限更新指令碼。</strong>上下文生成指令碼以唯讀方式執行，在其中呼叫會擲回 <em>「Cannot make modifications in readonly context」</em>。",
+      "archiveAt": "排定在指定的 UTC 時間封存文件。<strong>僅限更新指令碼。</strong>"
+    },
+    "counters": {
+      "category": "計數器作業（在 GenAI 指令碼中為唯讀）",
+      "getCounters": "傳回來源文件的計數器名稱（讀取自其中繼資料），沒有計數器時傳回空陣列。不接受引數。<strong>僅限上下文生成指令碼。</strong>",
+      "hasCounter": "傳回來源文件是否有此名稱的計數器。<strong>僅限上下文生成指令碼。</strong>",
+      "counter": "傳回計數器的值，計數器不存在時傳回 <code>null</code>。兩種指令碼都可使用。",
+      "counterRaw": "傳回計數器在各節點的值，而非彙總後的總計。兩種指令碼都可使用。"
+    },
+    "timeSeries": {
+      "category": "時間序列（在 GenAI 指令碼中為唯讀）",
+      "getTimeSeries": "傳回來源文件的時間序列名稱（讀取自其中繼資料）。文件沒有時間序列時傳回 <code>false</code>。不接受引數。<strong>僅限上下文生成指令碼。</strong>",
+      "hasTimeSeries": "傳回來源文件是否有此名稱的時間序列。<strong>僅限上下文生成指令碼。</strong>",
+      "getEntries": "傳回時間序列項目，可選擇限制在某個範圍內。兩種指令碼都可使用。",
+      "getStats": "傳回該序列的 <code>Start</code>、<code>End</code> 和 <code>Count</code> 統計資料。兩種指令碼都可使用。"
+    },
+    "strings": {
+      "category": "字串操作",
+      "startsWith": "傳回字串是否以指定的前綴開頭，不分大小寫。",
+      "endsWith": "傳回字串是否以指定的後綴結尾，不分大小寫。",
+      "regex": "傳回字串是否符合規則運算式。在伺服器端評估，逾時時間可設定。",
+      "format": "以指定的引數取代字串中的 <code>{0}</code>、<code>{1}</code> 等預留位置。"
+    },
+    "arraysAndObjects": {
+      "category": "陣列與物件",
+      "map": "將物件或陣列的每個值投影成一個陣列。呼叫 <code>mapFunction</code> 時會傳入 <code>(value, key)</code>；選用的 <code>context</code> 會成為其 <code>this</code>。"
+    },
+    "math": {
+      "category": "數學運算",
+      "min": "依 RavenDB 的比較規則，傳回兩個值中較小者。",
+      "max": "依 RavenDB 的比較規則，傳回兩個值中較大者。"
+    },
+    "spatial": {
+      "category": "空間",
+      "distance": "傳回兩點之間的大圓距離。<code>units</code> 可為 <code>\"kilometers\"</code>、<code>\"miles\"</code> 或 <code>\"cartesian\"</code>，後者改為傳回單純的笛卡兒距離。"
+    },
+    "conversion": {
+      "category": "轉換與日期",
+      "scalarToRawString": "依儲存時的原樣讀取欄位，不經 RavenDB 的自動類型轉換。適合需要原封不動傳給模型的日期字串。",
+      "convertJsTimeToTimeSpanString": "將以毫秒表示的時間長度轉換為 .NET <code>TimeSpan</code> 字串，例如 <code>\"00:05:00\"</code>。",
+      "convertToTimeSpanString": "根據刻度數或各個時間元件，建立 .NET <code>TimeSpan</code> 字串。",
+      "compareDates": "比較或相減兩個日期。<code>operationType</code> 可為 <code>\"Subtract\"</code>、<code>\"GreaterThan\"</code>、<code>\"GreaterThanOrEqual\"</code>、<code>\"LessThan\"</code>、<code>\"LessThanOrEqual\"</code>、<code>\"Equal\"</code> 或 <code>\"NotEqual\"</code>。",
+      "toStringWithFormat": "使用選用的 .NET 格式字串和文化特性，格式化日期、數字、布林值或日期字串，例如 <code>\"yyyy-MM-dd\"</code>。第二個引數可以是格式或文化特性。"
+    },
+    "crypto": {
+      "category": "密碼編譯方法",
+      "randomUuid": "傳回隨機的 RFC 4122 第 4 版 UUID。",
+      "getRandomValues": "以密碼學強度的隨機值填滿指定的具類型陣列，並傳回該陣列。",
+      "getRandomValuesBase64": "傳回指定數量的隨機位元組，以 Base64 編碼。",
+      "digest": "傳回 <code>data</code> 的 Base64 雜湊值。<code>algorithm</code> 可為 <code>\"SHA-256\"</code>、<code>\"SHA-384\"</code> 或 <code>\"SHA-512\"</code>。不提供非同步的 <code>crypto.subtle.digest</code>。",
+      "sign": "使用 <code>key</code> 傳回 <code>data</code> 的 Base64 HMAC 簽章。",
+      "verify": "驗證由 <code>crypto.sign</code> 產生的 Base64 HMAC 簽章。",
+      "encryptAesGcm": "以 AES-GCM 加密 <code>data</code>，並傳回 Base64 密文。不提供非同步的 <code>crypto.subtle.encrypt</code>。",
+      "decryptAesGcm": "解密 AES-GCM 密文。<code>outputType</code> 可為 <code>\"string\"</code>、<code>\"raw\"</code> 或 <code>\"buffer\"</code>。"
+    },
+    "debugging": {
+      "category": "偵錯",
+      "output": "將訊息寫入測試輸出。可搭配<strong>測試上下文</strong>或 Playground 使用，以檢查指令碼的執行情況。"
+    }
+  },
+  "validation": {
+    "sampleObjectOrSchemaRequired": "必須提供「範例回應物件」或「JSON Schema」其中之一",
+    "schemaRegenerationRequired": "範例物件已修改。請重新生成 JSON Schema，以確保與新的範例物件結構相符",
+    "toolNameFormat": "工具名稱只能包含字母、數字、底線和連字號",
+    "toolNameUnique": "工具名稱不得重複"
+  }
+}

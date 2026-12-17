@@ -1,0 +1,25 @@
+{
+  "filterPlaceholder": "依索引名稱或查詢篩選",
+  "databasesSelector": {
+    "nSelected": " 個資料庫已選取",
+    "allSelected": "已選取所有資料庫"
+  },
+  "monitoring": "監控（tail -f）",
+  "columns": {
+    "abort": "中止",
+    "abortTitle": "中止此查詢",
+    "databaseName": "資料庫名稱",
+    "indexName": "索引名稱",
+    "duration": "持續時間",
+    "streaming": "串流",
+    "query": "查詢",
+    "details": "詳細資訊"
+  },
+  "durationMs": "{{duration}} 毫秒",
+  "empty": "目前沒有正在執行的查詢。",
+  "abortConfirm": {
+    "title": "中止查詢",
+    "message": "確定要中止索引 {{indexName}} 的查詢嗎？"
+  },
+  "aborting": "正在中止查詢"
+}

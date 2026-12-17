@@ -1,0 +1,29 @@
+{
+    "addNode": {
+        "nodeTagPattern": "Le tag du nœud ne doit contenir que des lettres majuscules."
+    },
+    "graph": {
+        "state": {
+            "waiting": "EN ATTENTE",
+            "passive": "PASSIVE",
+            "voting": "VOTANT"
+        }
+    },
+    "node": {
+        "osName32Bit": "{{name}} 32 bits",
+        "osTooltip": {
+            "name": "Nom du système d'exploitation : <strong>{{name}}</strong>",
+            "version": "Version : <strong>{{version}}</strong>",
+            "buildVersion_kernel": "Version du noyau : <strong>{{version}}</strong>",
+            "buildVersion_build": "Version du build : <strong>{{version}}</strong>"
+        },
+        "memoryTooltip": "Limite de licence sur un seul nœud.<br> Ne s'applique pas aux fichiers mappés en mémoire gérés par le système d'exploitation.",
+        "state": {
+            "waiting": "En attente",
+            "passive": "Passive",
+            "voting": "Votant",
+            "active": "Actif",
+            "error": "Erreur"
+        }
+    }
+}

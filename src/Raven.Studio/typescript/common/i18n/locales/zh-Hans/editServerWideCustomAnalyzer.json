@@ -1,0 +1,9 @@
+{
+  "cancelTitle": "返回服务器级自定义分析器视图",
+  "loadFromFileTitle": "从文件上传自定义分析器",
+  "heading_new": "新建服务器级自定义分析器",
+  "heading_edit": "编辑服务器级自定义分析器",
+  "nameLabel": "分析器名称",
+  "namePlaceholder": "输入服务器级分析器的名称",
+  "codeLabel": "代码："
+}

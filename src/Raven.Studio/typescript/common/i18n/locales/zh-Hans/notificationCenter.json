@@ -1,0 +1,181 @@
+{
+    "footer": {
+        "postpone": "推迟",
+        "dontShowAgain": "不再显示",
+        "close": "关闭",
+        "dismiss": "忽略",
+        "dismissTitle": "忽略此通知"
+    },
+    "table": {
+        "count": {
+            "toolCall_other": "{{formattedCount}} 次工具调用",
+            "toolCall_filtered_other": "{{visibleCount}} / {{formattedCount}} 次工具调用",
+            "source_other": "{{formattedCount}} 个来源",
+            "source_filtered_other": "{{visibleCount}} / {{formattedCount}} 个来源",
+            "index_other": "{{formattedCount}} 个索引",
+            "index_filtered_other": "{{visibleCount}} / {{formattedCount}} 个索引",
+            "document_other": "{{formattedCount}} 个文档",
+            "document_filtered_other": "{{visibleCount}} / {{formattedCount}} 个文档",
+            "reference_other": "{{formattedCount}} 个引用",
+            "reference_filtered_other": "{{visibleCount}} / {{formattedCount}} 个引用",
+            "error_other": "{{formattedCount}} 个错误",
+            "error_filtered_other": "{{visibleCount}} / {{formattedCount}} 个错误",
+            "limit_other": "{{formattedCount}} 项限制",
+            "limit_filtered_other": "{{visibleCount}} / {{formattedCount}} 项限制",
+            "warning_other": "{{formattedCount}} 条警告",
+            "warning_filtered_other": "{{visibleCount}} / {{formattedCount}} 条警告",
+            "request_other": "{{formattedCount}} 个请求",
+            "request_filtered_other": "{{visibleCount}} / {{formattedCount}} 个请求",
+            "write_other": "{{formattedCount}} 次写入",
+            "write_filtered_other": "{{visibleCount}} / {{formattedCount}} 次写入",
+            "statement_other": "{{formattedCount}} 条语句",
+            "statement_filtered_other": "{{visibleCount}} / {{formattedCount}} 条语句",
+            "operation_other": "{{formattedCount}} 个操作",
+            "operation_filtered_other": "{{visibleCount}} / {{formattedCount}} 个操作"
+        },
+        "copyAsCsv": "复制为 CSV",
+        "copiedAsCsv": "表格已以 CSV 格式复制到剪贴板",
+        "exportToCsv": "导出为 CSV",
+        "showDetails": "在表格下方显示详细信息",
+        "previewTitle": "详细信息",
+        "notAvailable": "不适用",
+        "dateFilterPlaceholder": "例如：10月20日",
+        "sizeFilterPlaceholder": "例如：> 5 MB"
+    },
+    "fields": {
+        "date": "日期",
+        "indexName": "索引名称",
+        "type": "类型",
+        "action": "操作",
+        "query": "查询",
+        "error": "错误",
+        "errorMessage": "错误消息",
+        "duration": "持续时间",
+        "durationMs": "持续时间（毫秒）",
+        "referenceId": "引用 ID"
+    },
+    "recentError": {
+        "bugTracker": "Bug 跟踪器"
+    },
+    "operation": {
+        "timeElapsed": "已用时间：",
+        "failed": "操作失败！"
+    },
+    "virtualOperations": {
+        "bulkInsertTitle": "批量插入：已插入项",
+        "bulkInsertFailuresTitle": "批量插入：失败项",
+        "updateByQueryTitle": "按查询更新",
+        "updateByQueryFailuresTitle": "按查询更新：失败项",
+        "deleteByQueryTitle": "按查询删除",
+        "deleteByQueryFailuresTitle": "按查询删除：失败项",
+        "documents": "文档",
+        "attachments": "附件",
+        "counters": "计数器",
+        "timeSeries": "时间序列",
+        "processedDocuments": "已处理文档",
+        "collectionOrIndex": "集合/索引"
+    },
+    "newVersionAvailable": {
+        "buildType": "构建类型",
+        "releaseDate": "发布日期",
+        "download": "下载",
+        "whatsNew": "新增内容"
+    },
+    "mismatchedReferenceLoad": {
+        "sourceId": "源 ID",
+        "actualCollection": "实际集合",
+        "mismatchedCollections": "不匹配的集合"
+    },
+    "blockingTombstones": {
+        "source": "阻塞来源",
+        "sourceName": "{{type}} \"{{source}}\"",
+        "collection": "集合",
+        "tombstonesCount": "墓碑数量",
+        "size": "大小",
+        "sizeExport": "大小（字节）",
+        "blockerType": {
+            "externalReplication": "外部复制",
+            "replicationHub": "Replication Hub",
+            "replicationSink": "Replication Sink",
+            "queueEtl": "队列 ETL",
+            "index": "索引",
+            "backup": "备份"
+        }
+    },
+    "cpuCreditsBalance": {
+        "pausedIndexes": "已暂停的索引"
+    },
+    "serverLimits": {
+        "name": "名称",
+        "limit": "限制",
+        "value": "值",
+        "max": "最大值"
+    },
+    "conflictExceeded": {
+        "id": "ID",
+        "exceededValue": "超出的值",
+        "deletedRevisions": "已删除的修订"
+    },
+    "complexFields": {
+        "fields": "字段"
+    },
+    "aiAgentTokenThreshold": {
+        "agentName": "智能体名称",
+        "conversationId": "对话 ID",
+        "tokenCount": "Token 数",
+        "tokenThreshold": "Token 阈值",
+        "recommendation": "建议：",
+        "toolName": "工具名称",
+        "arguments": "参数",
+        "id": "ID"
+    },
+    "remoteAttachmentError": {
+        "ids": "ID",
+        "identifier": "标识符",
+        "hash": "哈希",
+        "documentIds": "文档 ID"
+    },
+    "etlTaskHealthChange": {
+        "previousHealthStatus": "之前的健康状态",
+        "previousHealthStatusChangeAt": "之前的健康状态变更时间"
+    },
+    "indexing": {
+        "exceedingDocuments": "超限文档数",
+        "sampleDocumentId": "示例文档 ID",
+        "outputsPerDocument": "每个文档的输出数",
+        "suggestions_other": "建议："
+    },
+    "slowSql": {
+        "statement": "语句",
+        "durationValue": "{{duration}} 毫秒"
+    },
+    "indexingReferences": {
+        "lastWarningDate": "上次警告日期",
+        "previewTitle": "加载次数最多的引用",
+        "lastWarningTime": "上次警告时间",
+        "numberOfLoads": "加载次数"
+    },
+    "slowIo": {
+        "path": "路径",
+        "speed": "速度",
+        "speedExport": "速度（MB/秒）",
+        "speedValue": "{{dataWritten}} MB，用时 {{duration}} 秒（{{speed}} MB/秒）"
+    },
+    "paging": {
+        "numberOfResults": "结果数",
+        "pageSize": "页大小",
+        "pageSizeNotSet": "未设置",
+        "docsSize": "文档大小",
+        "docsSizeExport": "文档大小（字节）",
+        "details": "详细信息"
+    },
+    "requestLatency": {
+        "durationFilterPlaceholder": "单位毫秒，例如 > 1200"
+    },
+    "hugeDocuments": {
+        "documentId": "文档 ID",
+        "documentSize": "文档大小",
+        "documentSizeExport": "文档大小（字节）",
+        "lastAccess": "上次访问"
+    }
+}

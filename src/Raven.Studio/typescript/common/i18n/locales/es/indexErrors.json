@@ -1,0 +1,69 @@
+{
+  "title": "Errores de índices",
+  "about": {
+    "intro": "Durante la indexación puede producirse un error si la función de indexación está mal formada o si los datos del documento están dañados o faltan. Cuando la tasa de errores supera cierto umbral, el estado del índice pasa a <i>Error</i> y ya no se pueden hacer consultas sobre él.",
+    "listIntro": "Esta vista muestra los errores actuales de todos los índices en todos los nodos del clúster:",
+    "filterItem": "<strong>Filtrar los índices mostrados</strong><br/>Puedes filtrar la lista por índices concretos o por acción.<br/>La acción es la parte del proceso de indexación en la que se produjo el error, como <i>map</i>, <i>reduce</i> o <i>analyzer</i>.",
+    "deleteItem": "<strong>Eliminar errores</strong><br/>Puedes eliminar los errores de los índices seleccionados.<br/>Ten en cuenta que solo se eliminan los errores; el estado del índice no cambia. Seguirá en estado <b>Error</b> y no volverá al estado <b>Normal</b>."
+  },
+  "filter": {
+    "indexesTitle": "Selecciona los índices que quieres ver",
+    "actionsTitle": "Selecciona las acciones que quieres ver",
+    "selected_indexes": "Índices seleccionados ({{selectedCount}})",
+    "selected_actions": "Acciones seleccionadas ({{selectedCount}})",
+    "allSelected_indexes": "Todos los índices seleccionados",
+    "allSelected_actions": "Todas las acciones seleccionadas",
+    "noItems_indexes": "No hay índices con errores de indexación",
+    "noItems_actions": "No hay acciones con errores de indexación"
+  },
+  "panel": {
+    "status": {
+      "error": "Error",
+      "loading": "Cargando",
+      "errors": "Errores",
+      "ok": "OK"
+    },
+    "expandDetails": "Expandir los detalles de los errores",
+    "collapseDetails": "Contraer los detalles de los errores",
+    "deleteErrorsTitle": "Haz clic para eliminar los errores de los índices seleccionados",
+    "deleteErrors": "Eliminar errores",
+    "totalCount": "Total",
+    "errorsCount_one": "{{count}} error",
+    "errorsCount_many": "{{count}} errores",
+    "errorsCount_other": "{{count}} errores",
+    "utc": "UTC: ",
+    "relative": "Relativa: ",
+    "mostRecent": "Más reciente",
+    "loadError": "Error al cargar las identidades"
+  },
+  "columns": {
+    "show": "Mostrar",
+    "indexName": "Nombre del índice",
+    "documentId": "ID de documento",
+    "date": "Fecha",
+    "action": "Acción",
+    "error": "Error",
+    "showErrorDetails": "Mostrar detalles del error"
+  },
+  "sheet": {
+    "title": "Detalles del error de indexación",
+    "indexName": "Nombre del índice",
+    "documentId": "ID de documento",
+    "date": "Fecha",
+    "action": "Acción",
+    "close": "Cerrar"
+  },
+  "deleteModal": {
+    "title": "¿Eliminar los errores de <nodeIcon/> <strong>{{nodeTag}}</strong>?",
+    "title_shard": "¿Eliminar los errores de <nodeIcon/> <strong>{{nodeTag}}</strong> <shardIcon/> <strong>#{{shardNumber}}</strong>?",
+    "allIndexes": "Se eliminarán los errores de <strong>TODOS</strong> los índices. <br/>Para eliminar los errores de <b>índices concretos</b>, selecciónalos en la lista desplegable.",
+    "selectedIndexes_one": "Vas a eliminar los errores de <b>{{count}}</b> índice:",
+    "selectedIndexes_many": "Vas a eliminar los errores de <b>{{count}}</b> índices:",
+    "selectedIndexes_other": "Vas a eliminar los errores de <b>{{count}}</b> índices:",
+    "info": "Aunque se borrarán los errores de indexación actuales, un índice en estado <b>Error</b> no volverá al estado <b>Normal</b>.",
+    "typeToConfirm": "Escribe DELETE para confirmar",
+    "requireTypedConfirmation": "Exigir confirmación escrita",
+    "loadSettingsFailed": "No se pudo cargar la configuración global de Studio",
+    "success": "Se borraron los errores de índices de {{location}}."
+  }
+}

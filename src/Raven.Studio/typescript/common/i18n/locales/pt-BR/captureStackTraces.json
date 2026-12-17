@@ -1,0 +1,26 @@
+{
+  "captureFor": "Capturar stack traces de:",
+  "scope": {
+    "server": "somente o servidor atual",
+    "cluster": "todo o cluster"
+  },
+  "capture": "Capturar",
+  "exportTitle": "Exportar os stack traces atuais para um arquivo",
+  "export": "Exportar",
+  "import": "Importar",
+  "importTitle": "Importar stack traces de um arquivo",
+  "showFor": "Mostrar stack traces de:",
+  "node": "Nó {{nodeTag}} ({{nodeUrl}})",
+  "unknownUrl": "<URL desconhecida>",
+  "loadFromPackageFailed": "Não foi possível carregar os stack traces do pacote de depuração: {{error}}",
+  "threads_one": "THREAD",
+  "threads_many": "THREADS",
+  "threads_other": "THREADS",
+  "cpu": "CPU",
+  "copyStackTitle": "Copiar o stack trace para a área de transferência",
+  "stackTraceNotAvailable": "O stack trace não está disponível",
+  "threadIdsAndMore_one": "[{{firstId}},{{secondId}} e mais {{count}}] {{threadName}}",
+  "threadIdsAndMore_many": "[{{firstId}},{{secondId}} e mais {{count}}] {{threadName}}",
+  "threadIdsAndMore_other": "[{{firstId}},{{secondId}} e mais {{count}}] {{threadName}}",
+  "stackCopied": "O stack trace foi copiado para a área de transferência"
+}

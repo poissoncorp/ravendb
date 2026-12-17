@@ -1,0 +1,27 @@
+{
+  "documents": {
+    "title": "Dokumente",
+    "showDocuments": "Dokumente anzeigen",
+    "id": "ID",
+    "putDocument": "Dokument ablegen"
+  },
+  "counters": {
+    "title": "Zähler",
+    "name": "Name",
+    "valueBefore": "Wert vorher",
+    "noValueBefore": "<None>",
+    "valueAfter": "Wert nachher",
+    "created": "<Zähler erstellt>"
+  },
+  "timeSeries": {
+    "title": "Zeitreihen",
+    "showValues": "Werte anzeigen",
+    "name": "Name",
+    "entryTag": "Eintrags-Tag",
+    "noTag": "<None>",
+    "timestamp": "Zeitstempel",
+    "valuesAppended": "Angehängte Werte",
+    "created": "<Zeitreihe erstellt>"
+  },
+  "empty": "Keine Daten verfügbar"
+}

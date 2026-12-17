@@ -1,0 +1,318 @@
+{
+  "loadingPlaceholder": "Carregando",
+  "licenseServerUnreachable": "Não foi possível acessar o servidor de licenças do RavenDB em <code>api.ravendb.net</code>",
+  "passiveState": {
+    "heading": "O servidor em execução está no <strong>estado Passive</strong> e ainda não faz parte de um cluster.",
+    "licenseInfo": "As informações da licença só ficam visíveis quando o servidor faz parte de um cluster.",
+    "bootstrapIntro": "Para inicializar um cluster, faça uma das seguintes ações:",
+    "createDatabase": "Criar um <a>novo banco de dados</a>",
+    "registerLicense": "Registrar uma licença",
+    "bootstrapCluster": "Inicializar o cluster na <a>tela do cluster</a><br/>(ou adicionar outro nó, de modo que os dois nós façam parte do cluster)"
+  },
+  "license": {
+    "title": "Licença",
+    "licenseType": "Tipo de licença",
+    "expires": "Expira em",
+    "updatesExpiration": "Expiração das atualizações",
+    "expirationDate": "{{date}} UTC",
+    "expirationInfo_expired": "Sua licença expirou em {{date}} UTC, ou seja, em {{localDate}} no seu horário local.",
+    "expirationInfo_active": "Sua licença expira no fim de {{date}} UTC, ou seja, em {{localDate}} no seu horário local.",
+    "cloudAutoRenewal": "As licenças de nuvem são renovadas automaticamente.",
+    "licenseServer": "Servidor de licenças",
+    "connected": "Conectado",
+    "connectionException": "Exceção: {{exception}}",
+    "checkConnectionTitle": "Clique para verificar a conexão",
+    "testAgain": "Testar novamente",
+    "renewAction": "Renovar a licença atual (a data de expiração será estendida)",
+    "renewTitle": "Renovar",
+    "renew": "Renovar licença",
+    "replaceAction": "Substituir a licença atual por outra",
+    "replaceTitle": "Substituição de licença",
+    "replace": "Substituir",
+    "forceUpdateAction": "Sincronizar a licença atual com o servidor de licenças",
+    "forceUpdateTitle": "Forçar atualização da licença",
+    "forceUpdate": "Forçar atualização",
+    "registerAction": "Registrar uma nova licença",
+    "registerTitle": "Registro de nova licença",
+    "register": "Registrar licença",
+    "forceUpdateConfirm": {
+      "title": "Forçar a atualização da licença?",
+      "message": "A licença atual será sincronizada com o servidor de licenças.",
+      "confirm": "Sim, atualizar"
+    },
+    "tooltip": {
+      "disabledInConfiguration": "{{operation}} está desativado na configuração do servidor.",
+      "disabledInConfiguration_noPrivileges": "{{operation}} está desativado na configuração do servidor. Você não tem privilégios suficientes. Somente um administrador do cluster pode fazer isso.",
+      "noPrivileges": "Você não tem privilégios suficientes. Somente um administrador do cluster pode fazer isso."
+    }
+  },
+  "aiAssistant": {
+    "title": "Assistente de IA",
+    "tokensUsage": "Uso de tokens",
+    "tokensUsageInfo": "O número de tokens disponíveis depende da sua licença e alimenta o Assistente de IA.",
+    "resets": "Redefinição em {{date}}",
+    "checkingUsage": "Verificando o uso...",
+    "checkUsageFailed": "Não foi possível verificar o uso. Tente novamente.",
+    "remaining": "<strong>{{remaining}}%</strong> restantes",
+    "consent": "Consentimento",
+    "consentInfo": "Para usar o Assistente de IA, é preciso aceitar os Termos de Uso.",
+    "withdrawConsentInfo": "Para retirar o consentimento, entre em contato com o suporte.",
+    "checkingConsent": "Verificando o consentimento...",
+    "notAccepted": "Não aceito",
+    "accepted": "Aceito",
+    "reviewConsent": "Revisar o consentimento",
+    "retry": "Tentar novamente"
+  },
+  "versions": {
+    "title": "Versão do software",
+    "serverVersion": "Versão do servidor",
+    "notAvailable": "n/d",
+    "changelog": "Histórico de alterações",
+    "updates": "Atualizações",
+    "checkForUpdates": "Verificar atualizações",
+    "loadError": "Não foi possível carregar a versão mais recente",
+    "updateAvailable": "Atualização disponível",
+    "whatsNew": "Novidades",
+    "usingLatest": "Você está usando a versão mais recente"
+  },
+  "supportSummary": {
+    "title": "Suporte e comunidade",
+    "supportType": "Tipo de suporte",
+    "supportPlan_community": "Community",
+    "supportPlan_professional": "Professional",
+    "supportPlan_production": "Production",
+    "supportPlan_partial": "Partial",
+    "cloudSupport": "Suporte do Cloud",
+    "requestSupport": "Solicitar suporte",
+    "solveTogether": "Vamos resolver juntos",
+    "developersCommunity": "Comunidade de desenvolvedores",
+    "joinDiscord": "Entre no nosso Discord"
+  },
+  "tabs": {
+    "licenseDetails": "Detalhes da licença",
+    "supportPlan": "Plano de suporte"
+  },
+  "licenseDetails": {
+    "licenseId": "ID da licença",
+    "licenseTo": "Licenciado para",
+    "noLicense": "Sem licença - restrições da AGPLv3 aplicadas",
+    "getFreeLicense": "Obter licença gratuita",
+    "filterPlaceholder": "Filtrar: p. ex. ETL",
+    "filterTitle": "Filtrar propriedades da licença",
+    "licenseType": "Tipo de licença",
+    "current": "Atual",
+    "cloudPricing": "Preços do Cloud",
+    "upgradeLicense": "Fazer upgrade da licença",
+    "noMatches": "Nenhum resultado encontrado",
+    "nodesValue_one": "{{count}} nó",
+    "nodesValue_many": "{{count}} nós",
+    "nodesValue_other": "{{count}} nós",
+    "memoryValue": "{{value}} GB de RAM",
+    "features": {
+      "general": {
+        "eligibleForCommercialUse": "Permite uso comercial",
+        "numberOfDatabases": "Número de bancos de dados",
+        "singleDatabaseSize": "Tamanho de um único banco de dados",
+        "managementStudio": "Studio de gerenciamento (GUI)"
+      },
+      "ai": {
+        "aiAgent": "Agente de IA",
+        "aiAssistant": "Assistente de IA"
+      },
+      "clustering": {
+        "title": "Clusterização",
+        "maxClusterSize": "Tamanho máximo do cluster",
+        "maxCores": "Máximo de núcleos no cluster",
+        "maxMemory": "Uso máximo de memória do cluster",
+        "clusterDashboard": "Dashboard do cluster",
+        "clusterTransactions": "Transações do cluster",
+        "highlyAvailableTasks": "Tarefas de alta disponibilidade",
+        "dynamicDatabaseDistribution": "Distribuição dinâmica de bancos de dados"
+      },
+      "indexes": {
+        "title": "Índices",
+        "staticAndAuto": "Estáticos e automáticos",
+        "staticPerDatabase": "Índices estáticos por banco de dados",
+        "staticPerCluster": "Índices estáticos por cluster",
+        "autoPerDatabase": "Índices automáticos por banco de dados",
+        "autoPerCluster": "Índices automáticos por cluster",
+        "javaScriptIndexes": "Índices JavaScript",
+        "countersIndexing": "Indexação de contadores",
+        "compareExchangeIndexing": "Indexação de Compare Exchange",
+        "additionalAssemblies": "Assemblies adicionais do NuGet",
+        "attachmentsSupport": "Suporte a anexos",
+        "rollingDeployment": "Implantação de índices em modo Rolling",
+        "indexCleanup": "Limpeza de índices"
+      },
+      "sharding": {
+        "title": "Sharding",
+        "singleNode": "Sharding de nó único",
+        "multiNode": "Sharding de vários nós",
+        "maxReplicationFactor": "Fator de replicação máximo"
+      },
+      "timeSeries": {
+        "title": "Séries temporais",
+        "timeSeries": "Séries temporais",
+        "incremental": "Séries temporais incrementais",
+        "rollupsAndRetention": "Rollups e retenção"
+      },
+      "monitoring": {
+        "title": "Monitoramento",
+        "clusterDashboard": "Dashboard do cluster",
+        "monitoringEndpoints": "Endpoints de monitoramento"
+      },
+      "extensions": {
+        "title": "Extensões",
+        "counters": "Contadores",
+        "countersBulkInsert": "Bulk insert de contadores",
+        "documentRevisions": "Revisões de documentos",
+        "defaultRevisionsConfiguration": "Configuração padrão de revisões",
+        "maxRevisionsToKeep": "Número máximo de revisões a manter",
+        "maxRevisionsRetention": "Tempo máximo de retenção das revisões (dias)",
+        "expirationAndRefresh": "Expiração e atualização de documentos",
+        "minRefreshFrequency": "Frequência mínima de atualização (h)",
+        "minExpirationFrequency": "Frequência mínima de expiração (h)",
+        "attachments": "Anexos",
+        "documentsCompression": "Compressão de documentos",
+        "tcpCompression": "Compressão TCP"
+      },
+      "externalReplication": {
+        "title": "Replicação externa",
+        "immediate": "Imediata",
+        "delayed": "Com atraso",
+        "filtered": "Filtrada",
+        "replicationSink": "Replication Sink",
+        "replicationHub": "Replication Hub"
+      },
+      "backups": {
+        "title": "Backups",
+        "local": "Local",
+        "cloudAndRemote": "Nuvem e remoto",
+        "encrypted": "Backups criptografados",
+        "snapshot": "Backups de snapshot",
+        "periodic": "Backups periódicos"
+      },
+      "embeddingsGeneration": {
+        "title": "Geração de embeddings",
+        "embeddedModel": "Modelo embutido",
+        "externalModels": "Modelos externos"
+      },
+      "integration": {
+        "title": "Integração",
+        "postgreSqlProtocol": "Suporte ao protocolo PostgreSQL",
+        "etlToKafka": "ETL para Kafka",
+        "etlToRabbitMq": "ETL para RabbitMQ",
+        "etlToAzureQueueStorage": "ETL para Azure Queue Storage",
+        "etlToAmazonSqs": "ETL para Amazon SQS",
+        "kafkaSink": "Kafka Sink",
+        "rabbitMqSink": "RabbitMQ Sink",
+        "cdcSink": "CDC Sink",
+        "grafanaPlugin": "Plugin do Grafana para dados"
+      },
+      "security": {
+        "title": "Segurança",
+        "certificates": "Certificados",
+        "readOnlyCertificates": "Certificados somente leitura",
+        "encryptionInTransit": "Criptografia em trânsito",
+        "storageEncryption": "Criptografia do armazenamento"
+      },
+      "subscriptions": {
+        "title": "Assinaturas",
+        "dataSubscriptions": "Assinaturas de dados",
+        "concurrent": "Assinaturas de dados simultâneas",
+        "revisions": "Revisões em assinaturas",
+        "perDatabase": "Assinaturas por banco de dados",
+        "perCluster": "Assinaturas por cluster"
+      },
+      "serverWide": {
+        "title": "Em todo o servidor",
+        "backups": "Backups",
+        "externalReplications": "Replicações externas",
+        "customSorters": "Sorters personalizados",
+        "customAnalyzers": "Analisadores personalizados"
+      },
+      "settings": {
+        "title": "Configurações",
+        "dataArchival": "Arquivamento de dados",
+        "customSorters": "Sorters personalizados",
+        "customSortersPerDatabase": "Sorters personalizados por banco de dados",
+        "customSortersPerCluster": "Sorters personalizados por cluster",
+        "customAnalyzers": "Analisadores personalizados",
+        "customAnalyzersPerDatabase": "Analisadores personalizados por banco de dados",
+        "customAnalyzersPerCluster": "Analisadores personalizados por cluster",
+        "clientConfiguration": "Configuração do cliente",
+        "studioConfiguration": "Configuração do Studio",
+        "documentSchema": "Esquema de documentos",
+        "remoteAttachments": "Anexos remotos"
+      }
+    },
+    "showDifferences": "Mostrar diferenças",
+    "showAll": "Mostrar todas as propriedades da licença",
+    "developerLicenseInfo": "Oferecemos uma <a>licença Developer <icon/></a> gratuita para fins de desenvolvimento"
+  },
+  "supportDetails": {
+    "connectionError": "Verifique a conexão com o servidor de licenças.",
+    "supportCharacterAlt": "Personagem do suporte",
+    "supportAlt": "Suporte",
+    "youAreUsing": "Você está usando",
+    "typeHeader_community": "Suporte Community gratuito",
+    "typeHeader_cloud": "Suporte do Cloud",
+    "typeHeader_extended": "Suporte Extended",
+    "typeHeader_professional": "Suporte Professional",
+    "typeHeader_production": "Suporte Production",
+    "typeHeader_partial": "Suporte Partial",
+    "communityForum": "Tire dúvidas e conecte-se com outros usuários e desenvolvedores do RavenDB em nosso fórum da comunidade.",
+    "joinCommunity": "Participar da comunidade",
+    "elevateExperience": "Leve sua experiência a outro nível",
+    "supportCoverage": "O suporte do RavenDB está ao seu lado. De uma dúvida simples a uma emergência crítica, nossos desenvolvedores principais estarão disponíveis a qualquer hora para oferecer ajuda e orientação especializadas.",
+    "whatYouGet": "O que você recebe:",
+    "phoneAndEmail": "Suporte por telefone e e-mail",
+    "coreDevelopersAccess": "Acesso aos desenvolvedores principais do RavenDB",
+    "upToTwoHourSla": "SLA de até 2 horas",
+    "availability": "Disponibilidade 24 horas por dia, 7 dias por semana",
+    "upgradeYourSupport": "Faça upgrade do suporte",
+    "nextBusinessDaySla": "SLA de até o próximo dia útil",
+    "twoHourSla": "SLA de 2 horas",
+    "requestSupport": "Solicitar suporte",
+    "termsAndConditions": "Termos e condições",
+    "joinOurCommunity": "Participe da nossa comunidade",
+    "getTwoHourSla": "Obter SLA de 2 horas",
+    "hereForYou": "Estamos aqui para você 24 horas por dia, 7 dias por semana",
+    "upgradeToProduction": "Fazer upgrade para Production"
+  },
+  "footer": {
+    "copyright": "Copyright © 2009 - {{year}} RavenDB. Todos os direitos reservados."
+  },
+  "changeLog": {
+    "whatsNewTitle": "Novidades",
+    "changelogTitle": "Histórico de alterações",
+    "versionPlaceholder": "VERSÃO",
+    "buildTitle": "{{version}} - {{date}}",
+    "buildTitle_new": "<strong><icon/>NOVA</strong> - {{version}} - {{date}}",
+    "downgradeAllowedTooltip": "Esta atualização permite voltar para a versão atual",
+    "downgradeNotAllowedTooltip": "Esta atualização não permite voltar para a versão atual",
+    "canDowngrade": "Downgrade permitido",
+    "cannotDowngrade": "Downgrade não permitido",
+    "upgradeAllowedTooltip": "Sua licença permite o upgrade para esta versão",
+    "upgradeNotAllowedTooltip": "Sua licença não pode ser usada com a versão de destino. Antes de atualizar, entre em contato conosco e atualize sua licença.",
+    "canUpgrade": "Upgrade permitido",
+    "licenseUpgradeRequired": "Sua licença precisa de upgrade para que a atualização seja feita",
+    "close": "Fechar",
+    "updateInstructions": "Instruções de atualização"
+  },
+  "requestSupport": {
+    "title": "Solicitar suporte",
+    "contactEmail": "E-mail de contato",
+    "emailPlaceholder": "E-mail",
+    "supportId": "ID do suporte",
+    "licenseId": "ID da licença",
+    "message": "Mensagem <span>(opcional)</span>",
+    "includeDebugPackage": "Incluir pacote de depuração",
+    "includeAllDatabases": "Incluir todos os bancos de dados",
+    "server": "Servidor",
+    "databases": "Bancos de dados",
+    "logs": "Logs",
+    "close": "Fechar",
+    "submit": "Solicitar suporte"
+  }
+}

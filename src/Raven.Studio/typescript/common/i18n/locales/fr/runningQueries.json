@@ -1,0 +1,25 @@
+{
+    "filterPlaceholder": "Filtrer par nom d'index ou requête",
+    "databasesSelector": {
+        "nSelected": " bases de données sélectionnées",
+        "allSelected": "Toutes les bases de données sélectionnées"
+    },
+    "monitoring": "Suivi (tail -f)",
+    "columns": {
+        "abort": "Interrompre",
+        "abortTitle": "Interrompre cette requête",
+        "databaseName": "Nom de la base de données",
+        "indexName": "Nom de l'index",
+        "duration": "Durée",
+        "streaming": "Streaming",
+        "query": "Requête",
+        "details": "Détails"
+    },
+    "durationMs": "{{duration}} ms",
+    "empty": "Aucune requête en cours pour le moment.",
+    "abortConfirm": {
+        "title": "Interrompre la requête ?",
+        "message": "Interrompre la requête de l'index : {{indexName}} ?"
+    },
+    "aborting": "Interruption de la requête"
+}

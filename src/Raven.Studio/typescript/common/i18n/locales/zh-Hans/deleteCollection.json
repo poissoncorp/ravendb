@@ -1,0 +1,7 @@
+{
+  "title": "确定要继续吗？",
+  "deleting": "正在删除",
+  "documentsCount_other": "（{{formattedCount}} 个文档）",
+  "hiloNote": "注意：不会删除 @hilo 文档。",
+  "hiloHint": "如需删除 @hilo 文档，请前往 @hilo 集合。"
+}

@@ -1,0 +1,15 @@
+{
+  "selectionLabel": "选择",
+  "dataChanged": "数据已更改。结果可能包含重复项或已过时的条目。",
+  "emptyBin": "修订回收站为空。",
+  "columns": {
+    "id": "Id",
+    "changeVector": "Change Vector",
+    "deletionDate": "删除日期"
+  },
+  "deleteConfirm": {
+    "title": "确定要删除修订吗？",
+    "message": "所选的“删除修订”项将被移除，<br/>其所有关联的修订也将被永久删除。<br/><br/>此操作无法撤销。",
+    "confirmButton": "删除"
+  }
+}

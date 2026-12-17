@@ -1,0 +1,49 @@
+{
+  "notAvailableSharded": "Las integraciones no están disponibles para las bases de datos con sharding <icon/>",
+  "title": "Integraciones",
+  "postgreSqlHeading": "Credenciales del protocolo de PostgreSQL",
+  "addNew": {
+    "licenseRestricted": "Tu licencia no permite agregar credenciales nuevas.",
+    "noPermissions": "No tienes permisos para agregar credenciales nuevas.",
+    "title": "Agregar credenciales nuevas",
+    "button": "Agregar"
+  },
+  "list": {
+    "loadError": "No se pudieron cargar las credenciales",
+    "empty": "No se ha definido ninguna credencial"
+  },
+  "item": {
+    "deleteConfirmTitle": "¿Eliminar las credenciales?",
+    "deleteConfirmMessage": "Vas a eliminar las credenciales de PostgreSQL del usuario: {{username}}",
+    "newName": "Credenciales nuevas",
+    "save": "Guardar credenciales",
+    "discardTitle": "Descartar los cambios",
+    "discard": "Descartar",
+    "deleteTitle": "Eliminar credenciales",
+    "usernameLabel": "Nombre de usuario",
+    "usernamePlaceholder": "Escribe tu nombre de usuario",
+    "passwordLabel": "Contraseña",
+    "passwordPlaceholder": "Escribe tu contraseña",
+    "generatePasswordTitle": "Generar una contraseña aleatoria",
+    "generatePassword": "Generar contraseña",
+    "copyTitle": "Copiar al portapapeles",
+    "passwordCopied": "Se copió la contraseña al portapapeles."
+  },
+  "alerts": {
+    "licenseUpgradeRequired": "Para usar esta función, tu licencia debe incluir alguna de estas funciones: integración con PostgreSQL o Power BI.",
+    "licensingOptions": "Opciones de licencias",
+    "postgreSqlNotEnabled": "Hay que habilitar explícitamente la compatibilidad con PostgreSQL en el archivo <code>settings.json</code>. Más información <a>aquí</a>."
+  },
+  "about": {
+    "credentials": "En esta vista puedes definir las credenciales que deben proporcionar los clientes de terceros al conectarse a RavenDB.",
+    "secureServer": "Los clientes solo tienen que proporcionar las credenciales cuando RavenDB está instalado como servidor seguro.",
+    "postgreSqlSupport": "Compatibilidad con PostgreSQL:",
+    "postgreSqlProtocol": "RavenDB implementa el protocolo de PostgreSQL, lo que permite a los clientes que usan PostgreSQL (p. ej., Power BI) obtener datos de una base de datos de RavenDB.",
+    "verifyLicense": "Comprueba que tu licencia admite el protocolo de PostgreSQL.<br/>La compatibilidad con el protocolo de PostgreSQL también debe habilitarse explícitamente en la configuración de RavenDB.",
+    "docsLink": "Documentación - Integraciones"
+  },
+  "featureAvailability": {
+    "postgreSql": "PostgreSQL",
+    "powerBi": "Power BI"
+  }
+}

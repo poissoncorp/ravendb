@@ -1,0 +1,9 @@
+{
+    "title": "Seleccionar ruta",
+    "computer": "Equipo",
+    "goBack": "Volver",
+    "loadError": "No se pudieron cargar las rutas",
+    "noResults": "No se encontraron resultados",
+    "pathLabel": "Ruta",
+    "select": "Seleccionar"
+}

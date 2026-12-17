@@ -1,0 +1,85 @@
+{
+  "about": {
+    "periodic": {
+      "intro": "创建持续任务，按定义的<strong>计划</strong>自动为此数据库定期创建备份。",
+      "backupKindsItem": "选择完整备份和/或增量备份",
+      "retentionItem": "设置备份保留期限",
+      "destinationsItem": "指定备份文件的存储位置",
+      "inAddition": "此外：",
+      "taskStateItem": "可按需禁用任务",
+      "responsibleNodeItem": "可指定负责处理此任务的节点"
+    },
+    "manual": {
+      "intro": "为此数据库生成一次性备份。",
+      "adHocItem": "升级前或需要计划外备份时，创建临时备份可能必不可少。",
+      "noRetentionItem": "此备份未定义保留期限，因此不会被自动删除。",
+      "destinationsItem": "指定备份文件的存储位置"
+    },
+    "configurationOptions": "可用的配置选项：",
+    "backupTypeItem": "自定义备份类型（备份或快照）",
+    "encryptionItem": "可对备份数据加密，提高数据安全性",
+    "docsLink": "帮助文档 - 备份"
+  },
+  "featureAvailability": {
+    "periodic": {
+      "periodicBackups": "定期备份",
+      "snapshotBackups": "快照备份"
+    },
+    "manual": {
+      "encryption": "加密",
+      "remoteDestinations": "远程目标位置",
+      "snapshotBackups": "快照备份"
+    }
+  },
+  "licenseRestricted": "当前许可证不支持此功能。<br /><a href='{{upgradeUrl}}' target='_blank'>升级方案</a>后即可使用。",
+  "backupNow": "立即备份",
+  "task": {
+    "nameLabel": "任务名称",
+    "namePlaceholder": "输入备份任务的描述性名称（可选）",
+    "stateLabel": "任务状态",
+    "stateEnabled": "已启用",
+    "stateDisabled": "已禁用",
+    "backupUploadMode": "备份上传模式",
+    "backupType": "备份类型",
+    "backupTypePlaceholder": "选择备份类型..",
+    "backupTypeOption_backup": "备份",
+    "backupTypeOption_snapshot": "快照",
+    "snapshotNotSupportedInSharded": "<icon/> 分片数据库不支持快照",
+    "compressionAlgorithm": "压缩算法",
+    "compressionLevel": "压缩级别",
+    "responsibleNodeShardedTitle": "分片数据库不支持",
+    "responsibleNodeTitle": "开启后可为任务指定负责节点",
+    "responsibleNodeToggle": "指定负责节点",
+    "maxReadOpsTitle": "此设置用于限制备份操作对数据库性能的影响。",
+    "maxReadOpsToggle": "设置每秒最大读取操作数",
+    "maxReadOpsLabel": "每秒最大读取操作数",
+    "maxReadOpsPlaceholder": "输入每秒最大读取操作数",
+    "excludeIndexesTitle": "只备份索引定义。还原时将根据这些定义重建索引。",
+    "excludeIndexes": "排除索引数据"
+  },
+  "schedule": {
+    "heading": "计划",
+    "full": "完整",
+    "enableFull": "启用完整备份",
+    "incremental": "增量",
+    "enableIncremental": "启用增量备份"
+  },
+  "retention": {
+    "heading": "保留策略",
+    "limitByAge": "按保留时间限制备份数量",
+    "minimumRetentionTime": "最短保留时间"
+  },
+  "encryption": {
+    "heading": "加密",
+    "encryptBackup": "加密备份",
+    "allowUnencrypted": "允许对已加密的数据库创建未加密的备份",
+    "modeLabel": "加密模式",
+    "modePlaceholder": "选择加密密钥类型..",
+    "currentKey": "当前加密密钥",
+    "currentKeyTitle": "此密钥正在使用",
+    "changeKey": "更改加密密钥",
+    "keyConfigurationHeading": "加密密钥配置",
+    "selectNewKeyHeading": "选择新的加密密钥"
+  },
+  "destinationDisabled": "目标位置已被管理员禁用"
+}

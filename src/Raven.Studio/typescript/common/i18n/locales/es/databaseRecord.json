@@ -1,0 +1,31 @@
+{
+  "title": "Registro de la base de datos",
+  "loadError": "No se pudo cargar el registro de la base de datos",
+  "fetchError": "No se pudo obtener el registro de la base de datos.",
+  "editButton": "Editar registro",
+  "hideEmptyValuesSwitch": "Ocultar valores vacíos",
+  "expandButton": "Expandir registro",
+  "collapseButton": "Contraer registro",
+  "editConfirm": {
+    "title": "Vas a entrar en el modo de edición",
+    "confirmButton": "Entiendo el riesgo y quiero continuar",
+    "riskWarning": "Manipular el registro de la base de datos puede causar un comportamiento no deseado, incluida la pérdida de la base de datos con todos sus datos."
+  },
+  "saveConfirm": {
+    "title": "¿Guardar los cambios?",
+    "confirmButton": "Sí, guardar los cambios"
+  },
+  "discardConfirm": {
+    "title": "¿Descartar los cambios?",
+    "confirmButton": "Sí, descartar los cambios"
+  },
+  "noAccess": {
+    "badge": "Acceso insuficiente",
+    "message": "No tienes autorización para ver esta página"
+  },
+  "about": {
+    "storesItem": "El registro de la base de datos almacena todos los ajustes y la configuración de la base de datos y se actualiza de forma continua. Cada nodo del clúster mantiene una copia actualizada de este documento.",
+    "editingItem": "No se recomienda en absoluto editar el registro de la base de datos.<br/>Los cambios pueden tener consecuencias imprevistas, como la pérdida de toda la base de datos y sus datos.",
+    "docsLink": "Documentación - Registro de la base de datos"
+  }
+}

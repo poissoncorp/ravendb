@@ -1,0 +1,33 @@
+{
+  "title": "Rétablir des documents à partir des révisions",
+  "revertButton": "Rétablir",
+  "revertTooltip_all": "Rétablir les documents de toutes les collections à la date et à l'heure indiquées",
+  "revertTooltip_selected": "Rétablir les documents des collections sélectionnées à la date et à l'heure indiquées",
+  "confirmTitle": "Rétablir les documents à leur état au {{pointInTime}} ?",
+  "backLink": "Retourner à la vue Révisions",
+  "backLinkTitle": "Aller à la vue Révisions des documents",
+  "pointInTime": {
+    "label": "Point dans le temps",
+    "placeholder": "Sélectionnez le point dans le temps",
+    "localAddon": "local"
+  },
+  "timeWindow": {
+    "label": "Fenêtre de temps",
+    "placeholder": "par défaut ({{value}})",
+    "units": {
+      "minutes": "minutes",
+      "hours": "heures",
+      "days": "jours"
+    }
+  },
+  "about": {
+    "intro": "Cette vue permet de rétablir les documents dans l'état de leurs révisions au <strong>point dans le temps</strong> indiqué.<br/>Vous pouvez rétablir les documents de toutes les collections ou seulement ceux des collections sélectionnées.",
+    "timeWindow": "Le paramètre <strong>Fenêtre de temps</strong> sert à optimiser les performances : les révisions n'étant pas triées par date, le processus s'arrête dès qu'il rencontre un document versionné hors de la fenêtre.",
+    "effects": "En fonction du <strong>point dans le temps</strong> indiqué,<br/>voici ce qui se passe lors du rétablissement :",
+    "modifiedItem": "Les documents<strong><em> modifiés </em></strong>après le point dans le temps :<code> {{pointInTime}} </code>seront rétablis (par création d'une nouvelle révision) à leur dernière version antérieure au<code> {{pointInTime}} </code>.",
+    "limitItem": "Si une collection a une limite maximale de révisions et que toutes ont été<strong><em> créées </em></strong>après le point dans le temps :<code> {{pointInTime}} </code>la plus ancienne révision sera utilisée.",
+    "createdItem": "Les documents<strong><em> créés </em></strong>après le point dans le temps :<code> {{pointInTime}} </code>seront déplacés vers la<strong><em> corbeille des révisions</em></strong>.",
+    "remainingItem": "Les autres documents ne seront pas modifiés.",
+    "docsLink": "Documentation - Rétablir des documents à partir des révisions"
+  }
+}

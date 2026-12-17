@@ -1,0 +1,33 @@
+{
+  "forcePathStyle": "Forcer le style de chemin",
+  "forcePathStyleTitle": "Force l'utilisation d'URL de style chemin pour les objets S3 (p. ex. https://{Server-URL}/{Bucket-Name} au lieu de https://{Bucket-Name}.{Server-URL})",
+  "disableChecksumValidation": "Désactiver la validation des sommes de contrôle",
+  "disableChecksumValidationTitle": "Désactive la validation des sommes de contrôle S3 pour les téléversements",
+  "customServerUrl": "URL de serveur personnalisée",
+  "bucketName": "Nom du bucket",
+  "bucketInfo": {
+    "storageName": "Bucket",
+    "targetOperationBackup": "sauvegarde"
+  },
+  "remoteFolderName": "Nom du dossier distant",
+  "storageClass": "Classe de stockage",
+  "storageClassTitle": "Sélectionner la classe de stockage",
+  "region": "Région",
+  "regionPlaceholder": "Sélectionner une région AWS",
+  "accessKey": "Clé d'accès",
+  "applicationKeyId": "ID de clé d'application",
+  "secretKey": "Clé secrète",
+  "applicationKey": "Clé d'application",
+  "sessionToken": "Token de session",
+  "viewHiddenCharactersTitle": "Afficher les caractères masqués",
+  "hideCharactersTitle": "Masquer les caractères",
+  "validation": {
+    "bucketNameLength": "Le nom du bucket doit comporter entre 3 et 63 caractères",
+    "allowedCharacters": "Les caractères autorisés sont les lettres minuscules, les chiffres, les points et les tirets",
+    "bucketNameStart": "Le nom du bucket doit commencer par un chiffre ou une lettre",
+    "bucketNameEnd": "Le nom du bucket doit se terminer par un chiffre ou une lettre",
+    "consecutivePeriods": "Le nom du bucket ne peut pas contenir de points consécutifs",
+    "dashesNextToPeriods": "Le nom du bucket ne peut pas contenir de tiret à côté d'un point (p. ex. « -. » et/ou « .- »)",
+    "ipAddress": "Le nom du bucket ne doit pas avoir le format d'une adresse IP (p. ex. 192.168.5.4)"
+  }
+}

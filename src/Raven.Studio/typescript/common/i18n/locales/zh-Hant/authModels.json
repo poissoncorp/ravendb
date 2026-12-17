@@ -1,0 +1,31 @@
+{
+    "license": {
+        "type": {
+            "none": "無授權 - 適用 AGPLv3 限制",
+            "invalid": "授權無效",
+            "cloudFree": "Cloud Free",
+            "cloudDeveloper": "Cloud Developer",
+            "cloudProduction": "Cloud Production",
+            "cloud": "Cloud"
+        },
+        "expirationDate": "{{date}} UTC",
+        "expirationInfo_expired": "授權已於 {{date}} UTC 到期，即本機時間 {{localDate}}。",
+        "expirationInfo_active": "授權將於 {{date}} UTC 結束時到期，即本機時間 {{localDate}}。",
+        "shortDescription_limited_other": "{{count}} 核心，{{maxMemory}} GB 記憶體，叢集大小上限：{{maxClusterSize}}",
+        "shortDescription_unlimitedMemory_other": "{{count}} 核心，記憶體不限，叢集大小上限：{{maxClusterSize}}",
+        "shortDescription_unlimitedClusterSize_other": "{{count}} 核心，{{maxMemory}} GB 記憶體，叢集大小上限：不限",
+        "shortDescription_unlimited_other": "{{count}} 核心，記憶體不限，叢集大小上限：不限",
+        "support": {
+            "community": "Community",
+            "production": "Production",
+            "professional": "Professional",
+            "partial": "Partial"
+        },
+        "statusTooltip": {
+            "none": "無授權，適用 AGPLv3 限制",
+            "invalid": "授權無效",
+            "expired": "授權已到期",
+            "valid": "授權有效"
+        }
+    }
+}

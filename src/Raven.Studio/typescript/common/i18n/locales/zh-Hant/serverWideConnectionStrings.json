@@ -1,0 +1,20 @@
+{
+  "title": "伺服器層級連接字串",
+  "loadError": "無法載入伺服器層級連接字串",
+  "addButton": "新增伺服器層級連接字串",
+  "empty": "尚未定義伺服器層級連接字串",
+  "about": {
+    "heading": "關於此檢視",
+    "description": "取得有關此功能的更多資訊",
+    "manageItem": "使用此檢視在叢集層級管理伺服器層級連接字串。",
+    "propagationItem": "<strong>伺服器層級連接字串</strong>會自動傳播到叢集中的所有資料庫，除非明確排除了某些資料庫。",
+    "ongoingTasksItem": "資料庫上定義的持續性工作可以使用該資料庫可用的伺服器層級連接字串。",
+    "deleteItem": "持續性工作正在使用的連接字串無法刪除。",
+    "exportItem": "匯出資料庫或從備份還原資料庫時，不包含伺服器層級連接字串。",
+    "overviewDocsLink": "說明文件 - 連接字串概觀",
+    "serverWideDocsLink": "說明文件 - 伺服器層級連接字串"
+  },
+  "featureAvailability": {
+    "serverWide": "伺服器層級連接字串"
+  }
+}

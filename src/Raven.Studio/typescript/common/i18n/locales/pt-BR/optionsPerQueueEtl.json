@@ -1,0 +1,16 @@
+{
+    "topic": {
+        "title": "Opções por tópico",
+        "addOptions": "Adicionar opções de tópico",
+        "namePlaceholder": "Nome do tópico",
+        "removeTitle": "Remover esta opção de tópico"
+    },
+    "queue": {
+        "title": "Opções por fila",
+        "addOptions": "Adicionar opções de fila",
+        "namePlaceholder": "Nome da fila",
+        "removeTitle": "Remover esta opção de fila"
+    },
+    "noOptions": "Nenhuma opção de fila foi definida",
+    "deleteProcessedDocuments": "Excluir os documentos processados"
+}

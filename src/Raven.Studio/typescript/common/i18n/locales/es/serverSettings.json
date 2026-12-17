@@ -1,0 +1,26 @@
+{
+  "title": "Configuración del servidor",
+  "noAccess": {
+    "badge": "Acceso insuficiente",
+    "message": "No tienes autorización para ver esta página"
+  },
+  "loadError": "Error al cargar la configuración del servidor",
+  "columns": {
+    "configurationKey": "Clave de configuración",
+    "effectiveValue": "Valor efectivo",
+    "origin": "Origen"
+  },
+  "origin": {
+    "serverDescription": "El valor se personalizó y reemplaza la configuración predeterminada",
+    "defaultDescription": "No se estableció ningún valor personalizado"
+  },
+  "about": {
+    "intro": "La vista de <strong>configuración del servidor</strong> muestra todas las claves de configuración del servidor.",
+    "configurationKeyItem": "<strong>Clave de configuración</strong>:<br/> La clave aparece en “naranja” si se personalizó su valor.<br/> La clave aparece en “verde” si se usa el valor predeterminado.",
+    "effectiveValueItem": "<strong>Valor efectivo</strong>:<br/> El valor activo que se aplica actualmente a la clave de configuración.",
+    "originItem": "<strong>Origen</strong>:<br/> “Server” indica que se personalizó la clave de configuración.<br/> “Default” indica que no se estableció ningún valor personalizado.",
+    "readOnly": "Esta vista es de solo lectura.<br/> Los valores de ámbito de servidor se pueden personalizar mediante variables de entorno, el archivo <i>settings.json</i> o argumentos de la línea de comandos, como se explica en la <a>descripción general de la configuración</a>.",
+    "databaseOverride": "Algunas claves de configuración pueden reemplazarse por un valor específico de una base de datos,<br/> que tendrá prioridad sobre la clave de configuración del servidor para esa base de datos.<br/> Para modificar las claves de configuración de una base de datos concreta, ve a la vista de <strong>configuración de la base de datos</strong>.",
+    "docsLink": "Documentación - Descripción general de la configuración"
+  }
+}

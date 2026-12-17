@@ -1,0 +1,39 @@
+{
+    "license": {
+        "type": {
+            "none": "Aucune licence - restrictions AGPLv3 appliquées",
+            "invalid": "Licence non valide",
+            "cloudFree": "Cloud Free",
+            "cloudDeveloper": "Cloud Developer",
+            "cloudProduction": "Cloud Production",
+            "cloud": "Cloud"
+        },
+        "expirationDate": "{{date}} UTC",
+        "expirationInfo_expired": "Votre licence a expiré le {{date}} UTC, soit le {{localDate}} en heure locale.",
+        "expirationInfo_active": "Votre licence expirera à la fin du {{date}} UTC, soit le {{localDate}} en heure locale.",
+        "shortDescription_limited_one": "{{count}} cœur, {{maxMemory}} Go de RAM, taille maximale du cluster : {{maxClusterSize}}",
+        "shortDescription_limited_many": "{{count}} cœurs, {{maxMemory}} Go de RAM, taille maximale du cluster : {{maxClusterSize}}",
+        "shortDescription_limited_other": "{{count}} cœurs, {{maxMemory}} Go de RAM, taille maximale du cluster : {{maxClusterSize}}",
+        "shortDescription_unlimitedMemory_one": "{{count}} cœur, RAM illimitée, taille maximale du cluster : {{maxClusterSize}}",
+        "shortDescription_unlimitedMemory_many": "{{count}} cœurs, RAM illimitée, taille maximale du cluster : {{maxClusterSize}}",
+        "shortDescription_unlimitedMemory_other": "{{count}} cœurs, RAM illimitée, taille maximale du cluster : {{maxClusterSize}}",
+        "shortDescription_unlimitedClusterSize_one": "{{count}} cœur, {{maxMemory}} Go de RAM, taille maximale du cluster : illimitée",
+        "shortDescription_unlimitedClusterSize_many": "{{count}} cœurs, {{maxMemory}} Go de RAM, taille maximale du cluster : illimitée",
+        "shortDescription_unlimitedClusterSize_other": "{{count}} cœurs, {{maxMemory}} Go de RAM, taille maximale du cluster : illimitée",
+        "shortDescription_unlimited_one": "{{count}} cœur, RAM illimitée, taille maximale du cluster : illimitée",
+        "shortDescription_unlimited_many": "{{count}} cœurs, RAM illimitée, taille maximale du cluster : illimitée",
+        "shortDescription_unlimited_other": "{{count}} cœurs, RAM illimitée, taille maximale du cluster : illimitée",
+        "support": {
+            "community": "Community",
+            "production": "Production",
+            "professional": "Professional",
+            "partial": "Partial"
+        },
+        "statusTooltip": {
+            "none": "Aucune licence - restrictions AGPLv3 appliquées",
+            "invalid": "Licence non valide",
+            "expired": "La licence a expiré",
+            "valid": "Licence valide"
+        }
+    }
+}

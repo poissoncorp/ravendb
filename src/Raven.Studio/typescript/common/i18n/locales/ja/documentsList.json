@@ -1,0 +1,82 @@
+{
+ "loadError": "コレクションを読み込めませんでした",
+ "collectionRemoved": "{{collectionName}} を削除しました",
+ "toolbar": {
+  "newDocument": "新しいドキュメント",
+  "moreOptions": "その他のオプション",
+  "newDocumentInCollection": "現在のコレクションに新しいドキュメントを作成",
+  "dataChanged": "データが変更されました。結果に重複や最新でない項目が含まれている可能性があります。",
+  "queryTitle": "現在のコレクションをクエリ",
+  "query": "クエリ",
+  "recentQueryName": "最近のクエリ ({{collectionName}})",
+  "displayTitle": "表示設定",
+  "displayTitle_custom": "カスタム列とその順序を使用中",
+  "display": "表示",
+  "columnLayoutSettings": "列レイアウトの設定",
+  "paginationNotAvailable": "シャーディングされたデータベースではページネーションを利用できません",
+  "paginationTitle": "スクロールではなくページごとにドキュメントを表示します",
+  "pagination": "ページネーション"
+ },
+ "export": {
+  "title": "ドキュメントを CSV または JSON でエクスポート",
+  "button": "ファイルにエクスポート",
+  "formatLabel": "形式",
+  "columnsLabel": "列",
+  "columns": {
+   "all": "すべて",
+   "visible": "表示中"
+  },
+  "exportButton": "エクスポート"
+ },
+ "columns": {
+  "selectAll": "すべてのドキュメントを選択",
+  "selectDocument": "ドキュメントを選択",
+  "id": "ID",
+  "lastModified": "最終更新日時",
+  "collection": "コレクション",
+  "documentNoLongerExists": "ドキュメントは存在しなくなりました"
+ },
+ "itemsName": "ドキュメント",
+ "emptyMessage_allDocuments": "データベースにドキュメントがありません",
+ "emptyMessage_collection": "コレクションは空です",
+ "selection": {
+  "selectedCount_other": "<strong>{{formattedCount}}</strong> 件を選択中",
+  "selectAll_other": "{{formattedCount}} 件すべてを選択",
+  "copyLimit_other": "コピーできるのは最大 {{count}} 件のドキュメントまでです",
+  "copy": "コピー",
+  "moreCopyOptions": "その他のコピーオプション",
+  "copyIds": "ID をコピー",
+  "clearSelection": "選択を解除",
+  "deleteConfirmTitle_other": "{{formattedCount}} 件のドキュメントを削除しますか？",
+  "deleteSuccess": {
+   "single": "{{id}} を削除しました",
+   "many_other": "{{count}} 件のドキュメントを削除しました"
+  },
+  "deleteFailed": {
+   "single": "{{id}} を削除できませんでした",
+   "many_other": "{{count}} 件のドキュメントを削除できませんでした"
+  },
+  "copyFailed": "ドキュメントをコピーできませんでした",
+  "documentsNoLongerExist": "次のドキュメントは存在しなくなりました: {{ids}}",
+  "copyDocumentsTitle": "ドキュメント",
+  "copyIdsTitle": "ドキュメント ID"
+ },
+ "copyModal": {
+  "close": "閉じる",
+  "copied": "クリップボードにコピーしました",
+  "copyToClipboard": "クリップボードにコピー"
+ },
+ "deleteModal": {
+  "title_all": "すべてのドキュメントを削除しますか？",
+  "title_selected": "選択したドキュメントを削除しますか？",
+  "info_allFromAllCollections_other": "<b>すべての</b>コレクションのすべてのドキュメント ({{formattedCount}} 件) が削除されます。",
+  "info_selectedFromAllCollections_other": "<b>すべての</b>コレクションから選択したドキュメント ({{formattedCount}} 件) が削除されます。",
+  "info_allFromCollection_other": "コレクション <b>{{collectionName}}</b> のすべてのドキュメント ({{formattedCount}} 件) が削除されます。",
+  "info_selectedFromCollection_other": "コレクション <b>{{collectionName}}</b> から選択したドキュメント ({{formattedCount}} 件) が削除されます。",
+  "typeToConfirm": "確認のため DELETE と入力してください",
+  "requireTypedConfirmation": "入力による確認を必須にする",
+  "loadSettingsFailed": "Studio のグローバル設定を読み込めませんでした",
+  "collectionDeleted": "コレクション {{collectionName}} を削除しました",
+  "documentsDeleted_other": "{{collectionName}} から {{formattedCount}} 件のドキュメントを削除しました"
+ }
+}

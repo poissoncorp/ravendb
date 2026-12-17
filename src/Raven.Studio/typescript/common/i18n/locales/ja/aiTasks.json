@@ -1,0 +1,19 @@
+{
+  "about": {
+    "intro": "この画面では、AI タスクを管理できます。<br/>新しいタスクの作成、既存のタスクの編集、不要なタスクの削除ができます。",
+    "genAi": {
+      "heading": "<strong>GenAI タスク</strong>:",
+      "enrichDocuments": "大規模言語モデル (LLM) を使って、ドキュメントを分析し、情報を補強します。",
+      "updateDocuments": "AI が生成したコンテンツに基づいて、ドキュメントを自動的に更新したり、新しいドキュメントを作成したりします。"
+    },
+    "embeddings": {
+      "heading": "<strong>埋め込み生成タスク</strong>:",
+      "extractText": "ドキュメントからテキストを抽出します。",
+      "generateEmbeddings": "AI サービスに接続して、そのテキストから埋め込みを生成します。",
+      "saveEmbeddings": "生成した埋め込みを、データベース内の専用コレクションに保存します。",
+      "vectorSearch": "埋め込みを使ってベクトル検索クエリを実行します。"
+    },
+    "genAiDocsLink": "ヘルプ - GenAI タスクの概要",
+    "embeddingsDocsLink": "ヘルプ - 埋め込み生成の概要"
+  }
+}

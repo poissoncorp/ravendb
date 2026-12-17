@@ -1,0 +1,29 @@
+{
+  "accessLevel": {
+    "clusterAdminOrNode": "Cluster-Admin/Knoten",
+    "operator": "Operator",
+    "admin": "Admin",
+    "readWrite": "Lesen/Schreiben",
+    "readOnly": "Nur Lesen"
+  },
+  "disableReason": {
+    "insufficientSecurityClearance": "Unzureichende Sicherheitsfreigabe",
+    "insufficientDatabaseAccess": "Unzureichender Datenbankzugriff",
+    "required": "Erforderlich: <strong>{{accessLevel}}</strong>"
+  },
+  "activeDatabase": {
+    "disabled": "Die Datenbank {{databaseName}} wurde deaktiviert.",
+    "notRelevant": "Die Datenbank {{databaseName}} ist auf diesem Knoten nicht mehr relevant."
+  },
+  "activation": {
+    "disabledTitle": "Die Datenbank „{{databaseName}}“ ist deaktiviert!",
+    "disabledDetails": "Solange die Datenbank deaktiviert ist, können Sie auf keinen ihrer Bereiche zugreifen.",
+    "notRelevantTitle": "Die Datenbank „{{databaseName}}“ ist auf diesem Knoten nicht relevant!",
+    "notRelevantDetails": "Solange die Datenbank nicht relevant ist, können Sie auf keinen ihrer Bereiche zugreifen.",
+    "notFound": "Die Datenbank {{databaseName}} existiert nicht!"
+  },
+  "logout": {
+    "title": "Abmelden",
+    "confirmation": "Möchten Sie sich abmelden?"
+  }
+}

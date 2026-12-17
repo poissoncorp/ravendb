@@ -1,0 +1,15 @@
+{
+  "title": "选择强制操作",
+  "allNodes": {
+    "heading": "并行索引 - 所有节点",
+    "description": "所有节点上的索引部署将继续以并行模式进行。",
+    "forceButton": "强制并行 - 全部"
+  },
+  "currentNode": {
+    "heading": "并行索引 - 仅当前节点",
+    "description": "仅此节点上的索引部署将与其他所有节点并行继续。",
+    "otherNodesDescription": "所有其他节点上的索引部署将继续以滚动模式进行。",
+    "forceButton": "强制并行 - 当前"
+  },
+  "close": "关闭"
+}

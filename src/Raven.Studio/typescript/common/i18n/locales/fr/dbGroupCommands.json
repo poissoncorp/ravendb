@@ -1,0 +1,17 @@
+{
+    "addNodeSucceeded": "Le nœud {{nodeTag}} a été ajouté",
+    "addNodeFailed": "Impossible d'ajouter le nœud au groupe de bases de données",
+    "addNodeToShardSucceeded": "Le nœud {{nodeTag}} a été ajouté au shard {{databaseName}}",
+    "addNodeToShardFailed": "Impossible d'ajouter le nœud au shard",
+    "addOrchestratorSucceeded": "Le nœud {{nodeTag}} a été ajouté comme orchestrateur à {{databaseName}}",
+    "addOrchestratorFailed": "Impossible d'ajouter l'orchestrateur au groupe de bases de données",
+    "addShardSucceeded": "Le nouveau shard a été créé",
+    "addShardFailed": "Impossible de créer le nouveau shard",
+    "promoteNodeFailed": "Impossible de promouvoir le nœud {{nodeTag}}",
+    "reorderNodesSucceeded": "L'ordre des nœuds a été enregistré.",
+    "reorderNodesFailed": "Impossible de modifier l'ordre des nœuds",
+    "startReshardingFailed": "Impossible de démarrer l'opération de resharding",
+    "dynamicDistributionToggled_on": "La distribution dynamique de la base de données a été activée",
+    "dynamicDistributionToggled_off": "La distribution dynamique de la base de données a été désactivée",
+    "dynamicDistributionToggleFailed": "Impossible de changer le mode de distribution de la base de données"
+}

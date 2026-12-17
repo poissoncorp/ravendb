@@ -1,0 +1,21 @@
+{
+  "title": "Archivado de datos",
+  "loadError": "No se pudo cargar el archivado de datos",
+  "saveSuccess": "Se guardó la configuración del archivado de datos",
+  "enableSwitch": "Habilitar el archivado de datos",
+  "customFrequencySwitch": "Definir una frecuencia de archivado personalizada",
+  "frequencyPlaceholder": "Predeterminado ({{seconds}})",
+  "secondsAddon": "segundos",
+  "maxItemsSwitch": "Definir el número máximo de documentos que se procesan en una sola ejecución",
+  "itemsAddon": "elementos",
+  "about": {
+    "intro": "Cuando el <strong>archivado de datos</strong> está habilitado:",
+    "scanItem": "El servidor analiza la base de datos con la <strong>frecuencia</strong> indicada en busca de documentos que deban archivarse.",
+    "metadataItem": "Se archiva cualquier documento cuya propiedad de metadatos <code>@archive-at</code> tenga una fecha ya vencida en el momento del análisis:",
+    "compressedItem": "El documento archivado se comprime",
+    "replacedItem": "La propiedad de metadatos <code>@archive-at</code> se reemplaza por <code>@archived: true</code>",
+    "indexingItem": "En cada índice o suscripción puedes configurar si los documentos archivados se incluyen en los procesos de indexación y suscripción",
+    "exampleLabel": "Ejemplo de un documento programado para archivarse:",
+    "docsLink": "Documentación - Archivado de datos - Descripción general"
+  }
+}

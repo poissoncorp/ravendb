@@ -1,0 +1,193 @@
+{
+    "copyToClipboard": "Copier dans le presse-papiers",
+    "showLess": "Afficher moins",
+    "optional": "(facultatif)",
+    "activeDatabaseGuard": {
+        "noLongerAvailable": "La base de données <strong>{{databaseName}}</strong> n'est plus disponible"
+    },
+    "aiTokensUsage": {
+        "prompt": "Tokens du prompt",
+        "completion": "Tokens de complétion",
+        "reasoning": "Tokens de raisonnement",
+        "cached": "Tokens en cache",
+        "total": "Total des tokens utilisés"
+    },
+    "selection": {
+        "title": "Tout sélectionner ou ne rien sélectionner",
+        "selectAll": "Tout sélectionner",
+        "deselectAll": "Tout désélectionner",
+        "resetSelection": "Réinitialiser la sélection"
+    },
+    "code": {
+        "language": {
+            "plaintext": "Texte brut",
+            "markup": "Balisage",
+            "clike": "C-like"
+        },
+        "disableWrapping": "Désactiver le retour automatique à la ligne",
+        "enableWrapping": "Activer le retour automatique à la ligne",
+        "wrap": "Retour à la ligne",
+        "copied": "Copié dans le presse-papiers",
+        "copy": "Copier",
+        "runQuery": "Exécuter la requête",
+        "changeDatabase": {
+            "title": "Changer la base de données active",
+            "message": "Cette requête est destinée à la base de données <strong>{{databaseName}}</strong>.<br/><br/>Le clic sur « Changer et exécuter » fera de <strong>{{databaseName}}</strong> la base de données active et exécutera la requête.",
+            "confirm": "Changer et exécuter"
+        }
+    },
+    "confirmDialog": {
+        "yes": "Oui"
+    },
+    "counterBadge": {
+        "licenseLimit": "Limite de la licence : <strong>{{limit}}</strong>"
+    },
+    "databaseGroup": {
+        "status": {
+            "active": "Actif",
+            "error": "Erreur",
+            "catchingUp": "Rattrapage"
+        },
+        "responsibleNodeTitle": "Nœud du groupe de bases de données chargé du rattrapage de ce nœud",
+        "error": "Erreur",
+        "errorDetailsTitle": "Cliquez pour voir les détails de l'erreur",
+        "errorDetails": "Détails de l'erreur",
+        "errorDialogTitle": "Détails de l'erreur pour le nœud {{nodeTag}}"
+    },
+    "dialog": {
+        "close": "Fermer"
+    },
+    "durationPicker": {
+        "days": "Jours",
+        "hours": "Heures",
+        "minutes": "Minutes",
+        "seconds": "Secondes"
+    },
+    "expandableList": {
+        "showMore_one": "Afficher {{count}} autre",
+        "showMore_many": "Afficher {{count}} autres",
+        "showMore_other": "Afficher {{count}} autres"
+    },
+    "featureNotAvailable": {
+        "badge": "Fonctionnalité non disponible",
+        "inYourLicense": "Votre licence ne prend pas en charge cette fonctionnalité.<br/><a>Mettez à niveau votre offre</a> pour y accéder."
+    },
+    "fileDropzone": {
+        "dropHere_single": "Déposez un fichier ici",
+        "dropHere_multiple": "Déposez des fichiers ici",
+        "tooManyFiles_one": "Téléversement limité à {{count}} fichier",
+        "tooManyFiles_many": "Téléversement limité à {{count}} fichiers",
+        "tooManyFiles_other": "Téléversement limité à {{count}} fichiers",
+        "unsupportedFiles": "Seuls les fichiers {{extensions}} sont pris en charge",
+        "tryAgain": "Réessayer",
+        "dropOrBrowse_single": "Déposez un fichier ici ou <link>cliquez pour parcourir</link>",
+        "dropOrBrowse_multiple": "Déposez des fichiers ici ou <link>cliquez pour parcourir</link>",
+        "andMore_one": "et {{count}} autre",
+        "andMore_many": "et {{count}} autres",
+        "andMore_other": "et {{count}} autres",
+        "changeFile": "Changer de fichier"
+    },
+    "fileUpload": {
+        "heading": "Pièces jointes",
+        "uploading": "Téléversement de {{position}} sur {{total}}",
+        "bytesProgress": "{{loaded}} sur {{total}}",
+        "uploadedCount_one": "{{count}} téléversé",
+        "uploadedCount_many": "{{count}} téléversés",
+        "uploadedCount_other": "{{count}} téléversés",
+        "failedCount_one": "{{count}} en échec",
+        "failedCount_many": "{{count}} en échec",
+        "failedCount_other": "{{count}} en échec",
+        "skippedCount_one": "{{count}} ignoré",
+        "skippedCount_many": "{{count}} ignorés",
+        "skippedCount_other": "{{count}} ignorés",
+        "cancelledCount_one": "{{count}} annulé",
+        "cancelledCount_many": "{{count}} annulés",
+        "cancelledCount_other": "{{count}} annulés",
+        "filesSummary_one": "{{formattedCount}} fichier • {{size}}",
+        "filesSummary_many": "{{formattedCount}} fichiers • {{size}}",
+        "filesSummary_other": "{{formattedCount}} fichiers • {{size}}",
+        "clearAll": "Tout effacer",
+        "remove": "Retirer {{name}}",
+        "cancelUpload": "Annuler le téléversement de {{name}}",
+        "uploadProgress": "Progression du téléversement de {{name}}",
+        "status": {
+            "uploaded": "Téléversé",
+            "failed": "Échec",
+            "cancelled": "Annulé",
+            "skipped": "Ignoré : la pièce jointe existe déjà"
+        },
+        "showAll_one": "Afficher {{count}} fichier",
+        "showAll_many": "Afficher tous les {{count}} fichiers",
+        "showAll_other": "Afficher tous les {{count}} fichiers"
+    },
+    "form": {
+        "hidePassword": "Masquer le mot de passe",
+        "showPassword": "Afficher le mot de passe",
+        "enterPath": "Saisissez un chemin"
+    },
+    "formCollectionsSelect": {
+        "selectedCollections": "Collections sélectionnées",
+        "allCollections": "Toutes les collections",
+        "placeholder_creatable": "Sélectionnez une collection (ou saisissez-en une nouvelle)",
+        "placeholder_existing": "Sélectionnez une collection",
+        "addAll": "Tout ajouter",
+        "removeAll": "Tout retirer",
+        "empty": "Aucune collection sélectionnée"
+    },
+    "formEncryption": {
+        "imageAlt": "Chiffrement",
+        "title": "Chiffrement au repos",
+        "keyLabel": "Clé (encodage Base64)",
+        "regenerateKey": "Régénérer la clé",
+        "copied": "Les données de la clé de chiffrement ont été copiées dans le presse-papiers",
+        "download": "Télécharger la clé de chiffrement",
+        "print": "Imprimer la clé de chiffrement",
+        "saveWarning": "Enregistrez la clé dans un endroit sûr. Elle ne sera plus disponible par la suite. Si vous perdez cette clé, vous risquez de perdre l'accès à vos données",
+        "qrCodeInfo": "Voici la clé de chiffrement au format QR Code, pour la copier facilement sur un appareil mobile.",
+        "whatsThis": "qu'est-ce que c'est ?",
+        "savedConfirmation": "J'ai enregistré la clé de chiffrement",
+        "invalidKey": "La clé de chiffrement n'est pas valide"
+    },
+    "licenseRestrictedBadge": {
+        "productionPlan": "Disponible dans l'offre Production",
+        "professionalOrAbove": "Disponible à partir de la licence Professional",
+        "enterprise": "Disponible dans la licence Enterprise",
+        "enterpriseAi": "Disponible dans la licence RavenDB AI"
+    },
+    "licenseRestrictedMessage": {
+        "licensingOptions": "Options de licence"
+    },
+    "loadError": {
+        "title": "Erreur de chargement des données"
+    },
+    "loadingView": {
+        "loading": "Chargement"
+    },
+    "locationDistribution": {
+        "seeDetails": "Voir les détails"
+    },
+    "locationSpecificDetails": {
+        "shard": "SHARD",
+        "shardAlt": "Numéro du shard",
+        "node": "NŒUD",
+        "nodeAlt": "Tag du nœud"
+    },
+    "location": {
+        "node": "Nœud {{nodeTag}}",
+        "orchestrator": "Orchestrateur",
+        "shard": "Shard {{shardNumber}}"
+    },
+    "namedProgress": {
+        "title_completed": "Tous les éléments ont été traités ({{processed}})",
+        "title_inProgress": "{{processed}} sur {{total}} traités ({{remaining}} restants)"
+    },
+    "runScriptButton": {
+        "keys": {
+            "ctrl": "ctrl",
+            "enter": "entrée"
+        }
+    },
+    "splashScreen": {
+        "loading": "Chargement..."
+    }
+}

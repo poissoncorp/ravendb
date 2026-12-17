@@ -1,0 +1,50 @@
+{
+  "connectionString": {
+    "nameAlreadyUsed": "この接続文字列の名前はすでに使われています"
+  },
+  "authenticationType": {
+    "basic": "Basic",
+    "connectionString": "接続文字列",
+    "passwordless": "パスワードレス"
+  },
+  "azureQueueStorage": {
+    "requiredFields": "必須項目をすべて定義してください: DefaultEndpointsProtocol、AccountName、AccountKey"
+  },
+  "elasticSearch": {
+    "auth": {
+      "none": "認証なし",
+      "basic": "Basic",
+      "apiKey": "API キー",
+      "encodedApiKey": "エンコード済み API キー",
+      "certificate": "証明書"
+    },
+    "certificateNotUploaded": "証明書がアップロードされていません",
+    "uploadCertificateFailed": "証明書をアップロードできませんでした",
+    "nodeUrlRequired": "Elasticsearch ノードの URL が少なくとも 1 つ必要です。URL を入力して「追加」をクリックしてください。"
+  },
+  "kafka": {
+    "keyAndValueRequired": "キーと値の両方が必要です",
+    "bootstrapServerNoProtocol": "ブートストラップサーバーを http/https で始めることはできません",
+    "bootstrapServersFormat": "形式は 'hostA:portNumber,hostB:portNumber,...' にしてください",
+    "serverCertificateInfo": "RavenDB サーバー証明書を使用する場合、次の<strong>構成オプション</strong>が自動的に設定されます。"
+  },
+  "olap": {
+    "destinationRequired": "宛先を少なくとも 1 つ選択してください"
+  },
+  "raven": {
+    "discoveryUrlRequired": "検出 URL が少なくとも 1 つ必要です"
+  },
+  "sql": {
+    "deprecatedProvider": "非推奨: {{provider}}",
+    "connectionStringPlaceholder": "接続文字列を入力",
+    "connectionStringForProviderPlaceholder": "{{provider}} の完全な接続文字列を入力"
+  },
+  "databaseSettings": {
+    "noDescription": "説明はありません",
+    "databaseValueDeleted": "<データベースの値は削除されました>",
+    "minValue": "{{min}} 以上の値を入力してください"
+  },
+  "discoveryUrl": {
+    "httpsNotSupported": "セキュリティで保護されていないサーバー (http) からセキュリティで保護されたサーバー (https) への接続はサポートされていません。"
+  }
+}

@@ -1,0 +1,37 @@
+{
+    "addNewItem": "Ajouter un élément",
+    "deleteButton": "Supprimer",
+    "deleteButton_all": "Supprimer (tous)",
+    "deleteButton_selected": "Supprimer ({{selectedCount}})",
+    "deleteAllConfirm": {
+        "title": "Supprimer TOUS les éléments Compare Exchange ?",
+        "message": "Vous êtes sur le point de supprimer <strong>TOUS</strong> les éléments Compare Exchange.",
+        "message_filtered": "Vous êtes sur le point de supprimer <strong>TOUS</strong> les éléments Compare Exchange correspondant au filtre actuel.",
+        "confirmButton": "Oui, tout supprimer"
+    },
+    "deleteConfirm": {
+        "title_one": "Supprimer {{formattedCount}} élément Compare Exchange ?",
+        "title_many": "Supprimer {{formattedCount}} éléments Compare Exchange ?",
+        "title_other": "Supprimer {{formattedCount}} éléments Compare Exchange ?"
+    },
+    "columns": {
+        "key": "Clé Compare Exchange",
+        "keyFilterPlaceholder": "La clé commence par...",
+        "value": "Valeur",
+        "metadata": "Métadonnées",
+        "raftIndex": "Index Raft"
+    },
+    "about": {
+        "heading": "À propos de cette vue",
+        "description": "Obtenir plus d'informations sur cette fonctionnalité",
+        "intro": "Les éléments <strong>Compare Exchange</strong> sont des paires clé/valeur à l'échelle du cluster qui offrent des opérations atomiques de comparaison et d'échange (compare-exchange) au sein du groupe de bases de données.",
+        "consistency": "Leurs valeurs restent cohérentes dans toute la base de données grâce à l'algorithme de consensus Raft.",
+        "inThisView": "Cette vue affiche tous les éléments Compare Exchange.",
+        "keyColumn": "Colonne <strong>« Clé Compare Exchange »</strong> :<br/>la clé unique de l'élément. Cliquez sur la clé pour modifier l'élément.",
+        "valueColumn": "Colonne <strong>« Valeur »</strong> :<br/>la valeur stockée pour cette clé.",
+        "metadataColumn": "Colonne <strong>« Métadonnées »</strong> :<br/>les métadonnées facultatives associées à l'élément.",
+        "raftIndexColumn": "Colonne <strong>« Index Raft »</strong> :<br/>la version de l'élément, définie par le consensus du cluster. Elle sert au contrôle de concurrence.",
+        "actions": "Vous pouvez ajouter un élément, filtrer les éléments par préfixe de clé et trier les lignes chargées.<br/>Sélectionnez et supprimez des éléments : tout sélectionner supprime tous les éléments correspondant au filtre actuel.",
+        "docsLink": "Documentation - Compare Exchange"
+    }
+}

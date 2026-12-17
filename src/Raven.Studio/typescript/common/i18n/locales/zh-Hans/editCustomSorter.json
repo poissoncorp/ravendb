@@ -1,0 +1,10 @@
+{
+  "heading_new": "新建自定义排序器",
+  "heading_edit": "编辑自定义排序器",
+  "cancelTitle": "返回自定义排序器视图",
+  "loadFromFileTitle": "从文件上传自定义排序器",
+  "nameLabel": "排序器名称",
+  "namePlaceholder": "输入排序器名称",
+  "codeLabel": "代码：",
+  "notFound": "未找到名为 {{name}} 的自定义排序器"
+}

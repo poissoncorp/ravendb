@@ -1,0 +1,48 @@
+{
+  "title": "クライアント構成",
+  "loadError": "クライアント構成を読み込めませんでした",
+  "serverWideLinkTitle": "サーバー全体のクライアント構成画面を開く",
+  "serverWideLink": "サーバー全体のクライアント構成画面へ",
+  "useServerConfig": "サーバーの構成を使用する",
+  "useDatabaseConfig": "データベースの構成を使用する",
+  "serverConfigHeading": "サーバーの構成",
+  "serverSettingsTitle": "サーバーの設定",
+  "databaseConfigHeading": "データベースの構成",
+  "identityPartsSeparator": {
+    "label": "アイデンティティの区切り文字",
+    "info": "自動生成されるドキュメント ID（<i>アイデンティティ</i>、<i>HiLo</i>、<i>サーバー側</i>）の既定の区切り文字を設定します。<br/><code>'|'</code>（パイプ）以外の任意の文字を使用できます。",
+    "placeholder": "'/'（既定）"
+  },
+  "maxRequests": {
+    "label": "セッションあたりの最大リクエスト数",
+    "serverInfo": "クライアント API でのセッションあたりのリクエスト（<code>読み取り</code>と<code>書き込み</code>）の数を制限するには、この値を設定します。",
+    "databaseInfo": "クライアント API でのセッションあたりのリクエスト<br/>（<code>読み取り</code>と<code>書き込み</code>）の数を制限するには、この値を設定します。",
+    "placeholder": "30（既定）"
+  },
+  "loadBalancing": {
+    "heading": "クライアントリクエストの負荷分散",
+    "tutorialLinkTitle": "ドキュメントを開く",
+    "tutorialLink": "負荷分散のチュートリアル",
+    "behaviorLabel": "負荷分散の動作",
+    "behaviorInfo": "<strong>読み取り</strong>と<strong>書き込み</strong>のリクエストに対する負荷分散の方法を設定します。",
+    "behaviorInfoNone": "<code>なし</code><br/><strong>読み取り</strong>リクエスト: クライアントが対象とするノードは、読み取りの負荷分散の動作の設定に基づいて決まります。<br/><strong>書き込み</strong>リクエスト: 優先ノードに送信されます。",
+    "behaviorInfoSessionContext": "<code>セッションコンテキストを使用</code><br/>同じコンテキストが割り当てられたセッションの<strong>読み取りと書き込み</strong>のリクエストは、すべて同じノードに振り分けられます。<br/>セッションコンテキストは、クライアントが指定するコンテキスト文字列と、任意のシードからハッシュ化されます。",
+    "nonePlaceholder": "なし",
+    "seedLabel": "シード",
+    "seedInfo": "任意のシード値です。<br/>セッションコンテキストのハッシュ化に使用されます。",
+    "seedPlaceholder": "0（既定）",
+    "readBehaviorLabel": "読み取りの負荷分散の動作",
+    "readBehaviorInfo": "クライアントが<code>読み取り</code>リクエストでノードにアクセスするときの負荷分散の方法を設定します。<br/><code>書き込み</code>リクエストは優先ノードに送信されます。"
+  },
+  "about": {
+    "viewItem": "ここは<strong>データベースのクライアント構成</strong>画面です。<br/>この画面で設定した値は、このデータベースと通信するすべてのクライアントに適用されます。",
+    "overrideServerWideItem": "<strong>サーバー全体のクライアント構成</strong>画面に値が設定されている場合、<br/>この画面でサーバー全体のクライアント構成を上書きし、<br/>このデータベース用に特定の値をカスタマイズできます。",
+    "overrideClientItem": "この画面でサーバーにクライアント構成を設定すると、クライアントのコードで最初に設定された既存の設定が<strong>上書き</strong>されます。",
+    "updateItem": "サーバーのクライアント構成が変更されると、実行中のクライアントは、次にサーバーへリクエストを送信するときに更新後の設定を受け取ります。",
+    "dynamicControlItem": "これにより、管理者はクライアントの起動後でも<strong>クライアントの動作を動的に制御</strong>できます。たとえば、システムの負荷の変化に応じて、クライアントリクエストの負荷分散をその場で調整できます。",
+    "docsLink": "ヘルプ - クライアント構成"
+  },
+  "featureAvailability": {
+    "clientConfiguration": "クライアント構成"
+  }
+}

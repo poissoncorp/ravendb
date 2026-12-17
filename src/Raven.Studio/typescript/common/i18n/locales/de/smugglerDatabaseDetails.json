@@ -1,0 +1,57 @@
+{
+  "timeElapsed": "Verstrichene Zeit:",
+  "shardProgressOnly": "Der Bericht enthält nur den Fortschritt für Shard #{{shard}}. Der vollständige Bericht ist verfügbar, sobald der Vorgang für alle Shards abgeschlossen ist.",
+  "operationFailed": "Vorgang fehlgeschlagen!",
+  "legend": {
+    "status": "Status",
+    "read": "gelesen",
+    "skipped": "übersprungen",
+    "errors": "Fehler"
+  },
+  "items": {
+    "backedUpFiles": "Gesicherte Dateien",
+    "preparingRestore": "Wiederherstellung wird vorbereitet",
+    "databaseRecord": "Database Record",
+    "documents": "Dokumente",
+    "attachments": "Anhänge",
+    "counters": "Zähler",
+    "timeSeries": "Zeitreihen",
+    "revisions": "Revisionen",
+    "conflicts": "Konflikte",
+    "indexes": "Indizes",
+    "identities": "Identities",
+    "compareExchange": "Compare Exchange",
+    "subscriptions": "Subscriptions",
+    "timeSeriesDeletedRanges": "Gelöschte Zeitreihenbereiche"
+  },
+  "stage": {
+    "processed": "Verarbeitet",
+    "processedWithErrors": "Mit Fehlern verarbeitet",
+    "error": "Fehler",
+    "skipped": "Übersprungen",
+    "processing": "In Verarbeitung",
+    "pending": "Ausstehend"
+  },
+  "itemsPerSecond": "{{speed}} Elemente/s",
+  "currentFile": "Aktuelle Datei",
+  "uploadTo": "Hochladen nach {{destination}}",
+  "hideDetails": "Details ausblenden",
+  "showDetails": "Details anzeigen",
+  "monitoring": "Monitoring (tail -f)",
+  "copyDetails": "Details in die Zwischenablage kopieren",
+  "detailsCopied": "Die Details wurden in die Zwischenablage kopiert.",
+  "delayBackup": {
+    "button": "Backup verzögern",
+    "hours_one": "{{count}} Stunde",
+    "hours_other": "{{count}} Stunden",
+    "days_one": "{{count}} Tag",
+    "days_other": "{{count}} Tage",
+    "confirmTitle": "Backup verzögern?",
+    "confirmMessage": "Möchten Sie das Backup um {{duration}} verzögern?",
+    "confirm": "Ja, verzögern"
+  },
+  "closeTitle": "Dialog schließen",
+  "close": "Schließen",
+  "abortTitle": "Vorgang abbrechen",
+  "abort": "Abbrechen"
+}

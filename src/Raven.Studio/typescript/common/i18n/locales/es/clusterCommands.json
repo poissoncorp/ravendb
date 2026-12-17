@@ -1,0 +1,32 @@
+{
+  "addNodeSucceeded": "Se agregó el nodo al clúster",
+  "addNodeFailed": "No se pudo agregar el nodo al clúster",
+  "bootstrapSucceeded": "Se completó la inicialización del clúster. ",
+  "bootstrapFailed": "No se pudo inicializar el clúster",
+  "demoteNodeFailed": "No se pudo degradar el nodo",
+  "forceTimeoutSucceeded": "Se forzó el tiempo de espera",
+  "forceTimeoutFailed": "No se pudo forzar el tiempo de espera",
+  "getLogEntryFailed": "No se pudo obtener la entrada del log del clúster",
+  "getObserverDecisionsFailed": "No se pudieron obtener las entradas del log del observador del clúster",
+  "leaderStepDownFailed": "No se pudo hacer que el Leader actual ceda el liderazgo",
+  "promoteNodeFailed": "No se pudo promover el nodo",
+  "removeLogEntrySucceeded": "Se eliminó la entrada del log del clúster",
+  "removeLogEntryFailed": "No se pudo eliminar la entrada del log del clúster",
+  "setLicenseLimitsFailed": "No se pudieron establecer los nuevos límites de la licencia",
+  "setLicenseLimitsSucceeded": "Se establecieron los nuevos límites de la licencia",
+  "testFailed": {
+    "ai": "No se pudo probar la conexión de IA",
+    "amazonSqs": "No se pudo probar la conexión con el servidor de Amazon SQS",
+    "azureQueueStorage": "No se pudo probar la conexión con el servidor de Azure Queue Storage",
+    "azureServiceBus": "No se pudo probar la conexión con el servidor de Azure Service Bus",
+    "clusterNode": "No se pudo probar la conexión",
+    "elasticSearch": "No se pudo probar la conexión con Elasticsearch",
+    "kafka": "No se pudo probar la conexión con el servidor de Kafka",
+    "rabbitMq": "No se pudo probar la conexión con el servidor de RabbitMQ",
+    "snowflake": "No se pudo probar la conexión con Snowflake",
+    "sql": "No se pudo probar la conexión con SQL"
+  },
+  "observerToggled_suspended": "Se suspendió el observador del clúster",
+  "observerToggled_resumed": "Se reanudó el observador del clúster",
+  "toggleObserverFailed": "No se pudo cambiar el estado del observador del clúster"
+}

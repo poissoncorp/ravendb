@@ -1,0 +1,33 @@
+{
+  "title": "将文档回退到修订",
+  "revertButton": "回退",
+  "revertTooltip_all": "将所有集合的文档回退到指定时间点",
+  "revertTooltip_selected": "将所选集合的文档回退到指定时间点",
+  "confirmTitle": "确定要将文档状态回退到 {{pointInTime}} 吗？",
+  "backLink": "返回修订视图",
+  "backLinkTitle": "转到文档修订视图",
+  "pointInTime": {
+    "label": "时间点",
+    "placeholder": "选择时间点",
+    "localAddon": "本地"
+  },
+  "timeWindow": {
+    "label": "时间窗口",
+    "placeholder": "默认（{{value}}）",
+    "units": {
+      "minutes": "分钟",
+      "hours": "小时",
+      "days": "天"
+    }
+  },
+  "about": {
+    "intro": "在此视图中，可将文档回退到其在指定<strong>时间点</strong>时的修订。<br/>可以回退所有集合的文档，也可以只回退所选集合的文档。",
+    "timeWindow": "<strong>时间窗口</strong>参数用于性能优化：由于修订不按日期排序，遇到窗口之外的版本化文档时，回退过程会停止。",
+    "effects": "根据指定的<strong>时间点</strong>，<br/>执行回退时将应用以下规则：",
+    "modifiedItem": "在时间点 <code>{{pointInTime}}</code> 之后<strong><em>修改</em></strong>的文档，将通过创建新修订回退到 <code>{{pointInTime}}</code> 之前的最新版本。",
+    "limitItem": "如果集合设置了最大修订数限制，且所有修订都是在时间点 <code>{{pointInTime}}</code> 之后<strong><em>创建</em></strong>的，则使用最旧的修订。",
+    "createdItem": "在时间点 <code>{{pointInTime}}</code> 之后<strong><em>创建</em></strong>的文档，将移至<strong><em>修订回收站</em></strong>。",
+    "remainingItem": "其余文档不会被修改。",
+    "docsLink": "帮助文档 - 将文档回退到修订"
+  }
+}

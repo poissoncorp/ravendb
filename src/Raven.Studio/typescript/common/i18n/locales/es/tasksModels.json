@@ -1,0 +1,245 @@
+{
+  "taskTypes": {
+    "externalReplication": "Replicación externa",
+    "replicationHub": "Replication Hub",
+    "replicationSink": "Replication Sink",
+    "azureQueueStorageEtl": "ETL de Azure Queue Storage",
+    "amazonSqsEtl": "ETL de Amazon SQS"
+  },
+  "connectionStatus": {
+    "active": "Activo",
+    "reconnect": "Reconectar",
+    "notActive": "Inactivo",
+    "notOnNode": "No está en el nodo",
+    "none": "Ninguno"
+  },
+  "state": {
+    "enabled": "Habilitada",
+    "disabled": "Deshabilitada",
+    "partial": "Partial"
+  },
+  "delayDescription": "Los documentos se replicarán tras un retraso de <strong>{{delayTimeHumane}}</strong>",
+  "applyToAllCollections": "Aplicar a todas las colecciones",
+  "validation": {
+    "includeOptionRequired": "Nota: debe marcarse al menos una opción de inclusión...",
+    "transformationScriptNotDefined": "No se ha definido el script de transformación",
+    "collectionRequired": "Se requiere al menos una colección",
+    "valueGreaterThanZero": "Introduce un valor mayor que 0",
+    "replicationModeRequired": "Selecciona al menos un modo de replicación"
+  },
+  "exportDatabase": {
+    "itemsToWarnAbout": {
+      "counters": "Contadores",
+      "timeSeries": "Series temporales",
+      "revisions": "Revisiones"
+    }
+  },
+  "migrateRavenDb": {
+    "versionNotAvailable": "N/D",
+    "versionUnknown": "Desconocida",
+    "serverVersion": "{{majorVersion}} (compilación: {{buildVersion}})",
+    "resourceType_fileSystem": "Sistema de archivos",
+    "resourceType_database": "Base de datos",
+    "unauthorized": "Acceso no autorizado al servidor. Introduce tus credenciales",
+    "fieldRequired": "Este campo es obligatorio.",
+    "configurationOptionRequired": "Nota: debe marcarse al menos una opción de configuración..."
+  },
+  "elasticSearchEtl": {
+    "indexNotDefined": "No se ha definido el índice de Elasticsearch"
+  },
+  "snowflakeEtl": {
+    "tableNotDefined": "No se ha definido la tabla de Snowflake"
+  },
+  "sqlEtl": {
+    "tableNotDefined": "No se ha definido la tabla de SQL"
+  },
+  "queueEtl": {
+    "duplicateQueueNames": "Nombres de cola duplicados"
+  },
+  "queueSink": {
+    "scriptNotDefined": "No se ha definido el script",
+    "queueRequired": "Se requiere al menos una cola"
+  },
+  "embeddingsGeneration": {
+    "chunkingMethods": {
+      "plainTextSplit": "Texto sin formato: dividir",
+      "plainTextSplitLines": "Texto sin formato: dividir por líneas",
+      "plainTextSplitParagraphs": "Texto sin formato: dividir por párrafos",
+      "markdownSplitLines": "Markdown: dividir por líneas",
+      "markdownSplitParagraphs": "Markdown: dividir por párrafos",
+      "htmlStrip": "HTML: quitar etiquetas"
+    },
+    "quantizationTypes": {
+      "single": "Single (sin cuantización)",
+      "int8": "Int8",
+      "binary": "Binaria"
+    },
+    "selectQuantizationType": "Selecciona el tipo de cuantización",
+    "selectChunkingMethod": "Selecciona el método de chunking",
+    "embeddingsSource": {
+      "script": "Script",
+      "paths": "Rutas"
+    },
+    "identifierFormat": "Solo se permiten letras minúsculas (a-z), números (0-9) y guiones (-).",
+    "pathRequired": "Se requiere al menos una ruta",
+    "overlapTokensTooLarge": "Los tokens de solapamiento deben ser menores o iguales que el máximo de tokens por chunk",
+    "pathExists": "La ruta ya existe"
+  },
+  "subscription": {
+    "changeVectorRequired": "Introduce el Change Vector"
+  },
+  "replicationAccess": {
+    "filteringPathRequired": "Agrega al menos una ruta de filtrado",
+    "filteringPathOrHubToSinkRequired": "Agrega al menos una ruta de filtrado o usa las rutas de Hub a Sink",
+    "singleDocumentPatternWarning": "Los patrones de ruta que no terminan en * (asterisco) coincidirán con un solo documento",
+    "hubToSinkPaths_one": "Hub a Sink ({{count}} ruta)",
+    "hubToSinkPaths_many": "Hub a Sink ({{count}} rutas)",
+    "hubToSinkPaths_other": "Hub a Sink ({{count}} rutas)",
+    "sinkToHubPaths_one": "Sink a Hub ({{count}} ruta)",
+    "sinkToHubPaths_many": "Sink a Hub ({{count}} rutas)",
+    "sinkToHubPaths_other": "Sink a Hub ({{count}} rutas)",
+    "bothDirectionsPaths": "{{hubToSink}}, {{sinkToHub}}",
+    "exportBeforeSaving": "Exporta la configuración de acceso o descarga el certificado antes de guardar.",
+    "certificateSource_server": "Usar el certificado del servidor",
+    "certificateSource_own": "Proporcionar tu propio certificado",
+    "certificateNotExtracted": "No se pudo extraer el certificado de este archivo",
+    "privateKeyRequired": "Se requiere un certificado con clave privada",
+    "extractCertificateFailed": "No se pudo extraer el certificado del archivo. Comprueba que sea un archivo .pfx con una única clave privada y revisa la contraseña proporcionada.",
+    "prefixPathWildcard": "Si '*' es el último carácter, el anterior debe ser '/' o '-'",
+    "certificateExpired": "Expiró el {{date}}"
+  },
+  "serverWide": {
+    "noDatabasesAdded": "No se agregó ninguna base de datos"
+  },
+  "smugglerDatabaseRecord": {
+    "connectionStringsNotSelected": {
+      "ravenDb": "No se seleccionaron las cadenas de conexión de RavenDB.",
+      "sql": "No se seleccionaron las cadenas de conexión de SQL.",
+      "snowflake": "No se seleccionaron las cadenas de conexión de Snowflake.",
+      "olap": "No se seleccionaron las cadenas de conexión de OLAP.",
+      "elasticsearch": "No se seleccionaron las cadenas de conexión de Elasticsearch.",
+      "queue": "No se seleccionaron las cadenas de conexión de colas.",
+      "ai": "No se seleccionaron las cadenas de conexión de IA."
+    }
+  },
+  "sqlMigration": {
+    "attachment": "Archivo adjunto",
+    "mySqlDataProvider": "OBSOLETO: MySQL Server (MySql.Data.MySqlClient)"
+  },
+  "backup": {
+    "title_manual": "Crear una copia de seguridad",
+    "title_new": "Nueva copia de seguridad periódica",
+    "title_edit": "Editar copia de seguridad periódica",
+    "uploadModes": {
+      "default": "Predeterminado",
+      "directUpload": "Carga directa"
+    },
+    "noDestination": "No se ha definido ningún destino",
+    "fullOrIncrementalRequired": "Selecciona copia de seguridad completa o incremental",
+    "compressionLevels": {
+      "optimal": "Óptima",
+      "fastest": "Más rápida",
+      "noCompression": "Sin compresión",
+      "smallestSize": "Tamaño mínimo"
+    },
+    "compressionAlgorithms": {
+      "default": "Predeterminado"
+    },
+    "retention": {
+      "noBackupsRemoved": "No se eliminará ninguna copia de seguridad.",
+      "backupsRemoved": "Las copias de seguridad con más de <strong>{{retentionTimeHumane}}</strong> de antigüedad se eliminarán en la próxima tarea de copia de seguridad programada",
+      "minimumPeriod": "El período de retención debe ser mayor que 1 día"
+    },
+    "encryption": {
+      "modes": {
+        "useDatabaseKey": "Cifrar con la clave de cifrado de la base de datos",
+        "useProvidedKey": "Proporcionar tu propia clave de cifrado"
+      },
+      "keySourceTitle": {
+        "select": "Selecciona el modo de la clave de cifrado",
+        "snapshotUsesDatabaseKey": "Al elegir el tipo instantánea se usará la clave de cifrado de la base de datos",
+        "databaseNotEncrypted": "La base de datos no está cifrada. Proporciona tu propia clave de cifrado para la tarea de copia de seguridad."
+      },
+      "confirmUnencryptedBackup": "Confirma que quieres hacer una copia de seguridad sin cifrar de una base de datos cifrada",
+      "backupTypeNotSelected": "No se seleccionó el tipo de copia de seguridad. Selecciónalo para continuar.",
+      "snapshotUnencryptedNotAllowed": "Se seleccionó el tipo 'Instantánea'. Una copia de seguridad sin cifrar de una base de datos cifrada solo se puede definir con el tipo 'Copia de seguridad'.",
+      "snapshotEncryptedNotSupported": "Se seleccionó el tipo 'Instantánea'. Crear una copia de seguridad cifrada de una base de datos sin cifrar solo se admite con el tipo 'Copia de seguridad'."
+    },
+    "awsRegions": {
+      "afSouth1": "Africa (Cape Town)",
+      "apEast1": "Asia Pacific (Hong Kong)",
+      "apSouth2": "Asia Pacific (Hyderabad)",
+      "apSoutheast3": "Asia Pacific (Jakarta)",
+      "apSoutheast4": "Asia Pacific (Melbourne)",
+      "apSouth1": "Asia Pacific (Mumbai)",
+      "apNortheast3": "Asia Pacific (Osaka)",
+      "apNortheast2": "Asia Pacific (Seoul)",
+      "apSoutheast1": "Asia Pacific (Singapore)",
+      "apSoutheast2": "Asia Pacific (Sydney)",
+      "apNortheast1": "Asia Pacific (Tokyo)",
+      "caCentral1": "Canada (Central)",
+      "cnNorth1": "China (Beijing)",
+      "cnNorthwest1": "China (Ningxia)",
+      "euCentral1": "Europe (Frankfurt)",
+      "euWest1": "Europe (Ireland)",
+      "euWest2": "Europe (London)",
+      "euSouth1": "Europe (Milan)",
+      "euWest3": "Europe (Paris)",
+      "euNorth1": "Europe (Stockholm)",
+      "euSouth2": "Europe (Spain)",
+      "euCentral2": "Europe (Zurich)",
+      "ilCentral1": "Israel (Tel Aviv)",
+      "meSouth1": "Middle East (Bahrain)",
+      "meCentral1": "Middle East (UAE)",
+      "saEast1": "South America (São Paulo)",
+      "usEast1": "US East (N. Virginia)",
+      "usEast2": "US East (Ohio)",
+      "usWest1": "US West (N. California)",
+      "usWest2": "US West (Oregon)",
+      "usGovEast1": "AWS GovCloud (US-East)",
+      "usGovWest1": "AWS GovCloud (US-West)"
+    },
+    "invalidRegion": "Región no válida",
+    "regionFormat": "La región de AWS debe incluir un '-' y no puede empezar ni terminar con él",
+    "info": {
+      "differences": "Diferencias entre copia de seguridad e instantánea:",
+      "data": "Datos",
+      "dataBackup": "La <strong>copia de seguridad</strong> incluye documentos, identidades y definiciones de índices.<br />No incluye los datos de los índices: al restaurar la base de datos, los índices se reconstruyen a partir de las definiciones guardadas.",
+      "dataSnapshot": "La <strong>instantánea</strong> contiene los datos sin procesar, incluidos los índices (definiciones y datos, o solo definiciones).",
+      "indexDataDifferences": "Diferencias cuando la instantánea guarda tanto las definiciones como los datos de los índices:",
+      "speed": "Velocidad",
+      "speedDetails": "La <strong>copia de seguridad</strong> suele ser mucho más rápida que una <strong>instantánea</strong>",
+      "size": "Tamaño",
+      "sizeDetails": "La <strong>copia de seguridad</strong> suele ser mucho más pequeña que una <strong>instantánea</strong>",
+      "restore": "Restauración",
+      "restoreDetails": "Restaurar una <strong>instantánea</strong> suele ser más rápido que restaurar una <strong>copia de seguridad</strong>",
+      "notes": "Notas:",
+      "incrementalSnapshot": "Una instantánea incremental equivale a una copia de seguridad incremental",
+      "incrementalSnapshotSharded": "Las instantáneas incrementales no se admiten en bases de datos con sharding"
+    },
+    "ageInfo": {
+      "minimumTime": "Define el tiempo mínimo que se conservan en el sistema las copias de seguridad (e instantáneas).",
+      "fullBackupDeleted": "El servidor de RavenDB eliminará una <strong>copia de seguridad completa</strong> con más antigüedad que el tiempo de retención indicado.",
+      "incrementalBackups": "Si existen <strong>copias de seguridad incrementales</strong>, la copia completa y sus incrementales solo se eliminan si la <em>última incremental</em> es más antigua que el tiempo de retención definido.",
+      "deletionSchedule": "La eliminación se produce cuando la tarea de copia de seguridad se activa según su programación."
+    },
+    "ftpHostInfo": {
+      "protocol": "Para indicar el protocolo del servidor, antepón al host el identificador del protocolo (se admiten ftp y ftps).",
+      "defaultProtocol": "Si no se indica ningún protocolo, se usará el predeterminado (ftp://).",
+      "completeUrl": "También puedes introducir una URL completa",
+      "example": "p. ej. <strong>{{url}}</strong>"
+    },
+    "serverWideSnapshotEncryption": {
+      "intro": "Al elegir el tipo <strong>'Instantánea'</strong>, el cifrado depende de la base de datos sobre la que opera la tarea.",
+      "encrypted": "Si la base de datos de la que se hace la copia está <strong>cifrada</strong>, la instantánea también se cifrará (con la clave de la base de datos).",
+      "notEncrypted": "Si la base de datos de la que se hace la copia <strong>no está cifrada</strong>, la instantánea tampoco se cifrará."
+    },
+    "targetOperation": "copia de seguridad",
+    "storageCreatedManually": "{{storageName}} debe crearse manualmente para que esta {{targetOperation}} funcione.",
+    "testCredentials": "Puedes usar el botón “Probar credenciales” para comprobar que existe.",
+    "bucketNamingGuidelines": "Pautas para nombrar buckets"
+  },
+  "externalScriptNotAllowedForNonClusterAdmins": "Configurar mediante un script externo no está permitido para quienes no son Cluster Admins.",
+  "etlTaskNameLocked": "El nombre de la tarea de ETL no se puede cambiar después de crearla. Elimina la tarea y vuelve a crearla para usar otro nombre.",
+  "taskNameLocked": "El nombre de la tarea no se puede cambiar después de crearla. Elimina la tarea y vuelve a crearla para usar otro nombre."
+}

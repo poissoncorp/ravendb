@@ -1,0 +1,9 @@
+{
+    "title": "削除しますか？",
+    "deletingDocument": "<strong>{{documentId}}</strong> を削除します",
+    "deletingDocuments_other": "<strong>{{count}}</strong> 件のドキュメントを削除します:",
+    "deletedDocument": "{{documentId}} を削除しました",
+    "deletedDocuments_other": "{{count}} 件のドキュメントを削除しました",
+    "deleteDocumentFailed": "{{documentId}} を削除できませんでした",
+    "deleteDocumentsFailed_other": "{{count}} 件のドキュメントを削除できませんでした"
+}

@@ -1,0 +1,10 @@
+{
+    "timeElapsed": "已用时间：",
+    "itemsProcessed": "已处理项数：",
+    "processingSpeed": "处理速度：",
+    "docsPerSecond": "{{speed}} 个文档/秒",
+    "batchCount": "批次数：",
+    "lastProcessedId": "最后处理的文档 ID",
+    "operationFailed": "操作失败！",
+    "copyErrorMessage": "复制错误消息"
+}

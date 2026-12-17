@@ -1,0 +1,59 @@
+{
+  "unknownRoute": {
+    "title": "Route inconnue",
+    "message": "La route {{route}} n'existe pas, redirection..."
+  },
+  "copyToClipboardFailed": "Impossible de copier dans le presse-papiers",
+  "downloadFailed": "Impossible de télécharger le fichier",
+  "imageDownloadFailed": "Impossible de télécharger l'image !",
+  "showDetails": "afficher les détails",
+  "certificate": {
+    "noPrivateKey": "Le fichier de certificat fourni ne contient pas de clé privée. Fournissez un fichier PFX avec une clé privée.",
+    "multipleCertificates": "Le fichier contient plusieurs certificats. Extrayez et téléversez un seul certificat."
+  },
+  "validation": {
+    "invalidUrl": "Format d'URL attendu : « http(s)://hostName »",
+    "invalidAddress": "Saisissez une adresse valide",
+    "invalidAddress_ipv4": "Saisissez une adresse IPv4 valide",
+    "invalidAddress_ipv6": "Saisissez une adresse IPv6 valide",
+    "invalidAddress_ip": "Saisissez une adresse IP valide",
+    "addressWithPort": "Saisissez une adresse sans numéro de port",
+    "addressWithPort_ipv4": "Saisissez une adresse IPv4 sans numéro de port",
+    "addressWithPort_ipv6": "Saisissez une adresse IPv6 sans numéro de port",
+    "addressWithPort_ip": "Saisissez une adresse IP sans numéro de port",
+    "numberOrNaN": "Saisissez un nombre ou NaN",
+    "base64": "Chaîne base64 non valide.",
+    "license": "Format de licence non valide"
+  },
+  "duration": {
+    "years_one": "{{formattedCount}} an",
+    "years_many": "{{formattedCount}} ans",
+    "years_other": "{{formattedCount}} ans",
+    "months_one": "{{formattedCount}} mois",
+    "months_many": "{{formattedCount}} mois",
+    "months_other": "{{formattedCount}} mois",
+    "days_one": "{{formattedCount}} jour",
+    "days_many": "{{formattedCount}} jours",
+    "days_other": "{{formattedCount}} jours",
+    "hours_one": "{{formattedCount}} heure",
+    "hours_many": "{{formattedCount}} heures",
+    "hours_other": "{{formattedCount}} heures",
+    "minutes_one": "{{formattedCount}} minute",
+    "minutes_many": "{{formattedCount}} minutes",
+    "minutes_other": "{{formattedCount}} minutes",
+    "seconds_one": "{{formattedCount}} seconde",
+    "seconds_many": "{{formattedCount}} secondes",
+    "seconds_other": "{{formattedCount}} secondes",
+    "lessThanMinute": "moins d'une minute",
+    "relative_future": "dans {{duration}}",
+    "relative_past": "il y a {{duration}}"
+  },
+  "location": {
+    "shardOnNode": "Shard n° {{shardNumber}} sur le nœud {{nodeTag}}",
+    "node": "Nœud {{nodeTag}}"
+  },
+  "timings": {
+    "total": "Total",
+    "duration": "{{duration}} ms"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "addNewItem": "Adicionar item",
+  "deleteButton": "Excluir",
+  "deleteButton_all": "Excluir (todos)",
+  "deleteButton_selected": "Excluir ({{selectedCount}})",
+  "deleteAllConfirm": {
+    "title": "Excluir TODOS os itens de Compare Exchange?",
+    "message": "Você está prestes a excluir <strong>TODOS</strong> os itens de Compare Exchange.",
+    "message_filtered": "Você está prestes a excluir <strong>TODOS</strong> os itens de Compare Exchange que correspondem ao filtro atual.",
+    "confirmButton": "Sim, excluir todos"
+  },
+  "deleteConfirm": {
+    "title_one": "Excluir {{formattedCount}} item de Compare Exchange?",
+    "title_other": "Excluir {{formattedCount}} itens de Compare Exchange?",
+    "title_many": "Excluir {{formattedCount}} itens de Compare Exchange?"
+  },
+  "columns": {
+    "key": "Chave de Compare Exchange",
+    "keyFilterPlaceholder": "A chave começa com...",
+    "value": "Valor",
+    "metadata": "Metadados",
+    "raftIndex": "Índice do Raft"
+  },
+  "about": {
+    "heading": "Sobre esta tela",
+    "description": "Veja mais informações sobre este recurso",
+    "intro": "Os itens de <strong>Compare Exchange</strong> são pares de chave/valor de todo o cluster que oferecem operações atômicas e interligadas de compare-exchange em todo o grupo de bancos de dados.",
+    "consistency": "Seus valores são mantidos consistentes em todo o banco de dados pelo algoritmo de consenso Raft.",
+    "inThisView": "Esta tela mostra todos os itens de Compare Exchange.",
+    "keyColumn": "Coluna <strong>“Chave de Compare Exchange”</strong>:<br/>A chave exclusiva do item. Clique na chave para editar o item.",
+    "valueColumn": "Coluna <strong>“Valor”</strong>:<br/>O valor armazenado para esta chave.",
+    "metadataColumn": "Coluna <strong>“Metadados”</strong>:<br/>Metadados opcionais associados ao item.",
+    "raftIndexColumn": "Coluna <strong>“Índice do Raft”</strong>:<br/>A versão do item, definida pelo consenso do cluster. É usada para o controle de concorrência.",
+    "actions": "Você pode adicionar um item, filtrar os itens pelo prefixo da chave e classificar as linhas carregadas.<br/>Selecione e exclua itens: ao selecionar todos, serão excluídos todos os itens que correspondem ao filtro atual.",
+    "docsLink": "Documentação - Compare Exchange"
+  }
+}

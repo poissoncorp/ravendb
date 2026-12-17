@@ -1,0 +1,31 @@
+{
+  "title": "Registro do banco de dados",
+  "loadError": "Não foi possível carregar o registro do banco de dados",
+  "fetchError": "Erro ao obter o registro do banco de dados!",
+  "editButton": "Editar registro",
+  "hideEmptyValuesSwitch": "Ocultar valores vazios",
+  "expandButton": "Expandir registro",
+  "collapseButton": "Recolher registro",
+  "editConfirm": {
+    "title": "Entrar no modo de edição?",
+    "confirmButton": "Entendo o risco e quero continuar",
+    "riskWarning": "Alterar o registro do banco de dados pode causar comportamentos indesejados, inclusive a perda do banco de dados e de todos os seus dados."
+  },
+  "saveConfirm": {
+    "title": "Salvar as alterações?",
+    "confirmButton": "Sim, salvar"
+  },
+  "discardConfirm": {
+    "title": "Descartar as alterações?",
+    "confirmButton": "Sim, descartar"
+  },
+  "noAccess": {
+    "badge": "Acesso insuficiente",
+    "message": "Você não tem autorização para ver esta página"
+  },
+  "about": {
+    "storesItem": "O registro do banco de dados guarda todas as configurações do banco de dados e é atualizado continuamente. Cada nó do cluster mantém uma cópia atualizada desse documento.",
+    "editingItem": "Não é recomendável editar o registro do banco de dados.<br/>As alterações podem ter consequências inesperadas, inclusive a perda de todo o banco de dados e dos seus dados.",
+    "docsLink": "Documentação - Registro do banco de dados"
+  }
+}

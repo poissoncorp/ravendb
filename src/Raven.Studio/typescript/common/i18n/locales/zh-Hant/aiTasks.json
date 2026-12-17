@@ -1,0 +1,19 @@
+{
+    "about": {
+        "intro": "在此檢視中，可管理 AI 工作：<br/>建立新工作、編輯現有工作，或視需要刪除。",
+        "genAi": {
+            "heading": "<strong>GenAI 工作</strong>：",
+            "enrichDocuments": "使用大型語言模型（LLM）分析並充實文件。",
+            "updateDocuments": "根據 AI 產生的內容自動更新文件或建立新文件。"
+        },
+        "embeddings": {
+            "heading": "<strong>嵌入生成工作</strong>：",
+            "extractText": "從文件中擷取文字，",
+            "generateEmbeddings": "連線到 AI 服務，根據該文字產生嵌入，",
+            "saveEmbeddings": "將產生的嵌入儲存到資料庫中的專用集合。",
+            "vectorSearch": "使用嵌入執行向量搜尋查詢。"
+        },
+        "genAiDocsLink": "說明文件 - GenAI 工作概觀",
+        "embeddingsDocsLink": "說明文件 - 產生嵌入概觀"
+    }
+}

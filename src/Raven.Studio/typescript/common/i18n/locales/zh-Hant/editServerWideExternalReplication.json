@@ -1,0 +1,61 @@
+{
+  "licenseRestricted": "目前授權不支援此功能。<br /><a href='{{upgradeUrl}}' target='_blank'>升級方案</a>即可使用。",
+  "heading_new": "新增伺服器層級外部複寫",
+  "heading_edit": "編輯伺服器層級外部複寫",
+  "cancelTitle": "返回伺服器層級工作檢視",
+  "taskName": "工作名稱",
+  "taskNamePlaceholder": "輸入伺服器層級複寫工作的名稱（可選）",
+  "taskState": "工作狀態",
+  "stateEnabled": "已啟用",
+  "stateDisabled": "已停用",
+  "delayTimeTitle": "為工作設定延遲時間",
+  "setDelayTime": "設定複寫延遲時間",
+  "delayTime": "延遲時間",
+  "responsibleNodeTitle": "啟用後可為工作指定負責節點",
+  "setResponsibleNode": "指定負責節點",
+  "excludeDatabases": {
+    "title": "選取要從伺服器層級外部複寫中排除的資料庫",
+    "label": "排除資料庫",
+    "placeholder": "選取（或輸入）要排除的資料庫",
+    "add": "新增資料庫",
+    "excludedHeading": "已排除的資料庫：",
+    "removeTitle": "移除資料庫"
+  },
+  "connectionString": {
+    "label": "連接字串",
+    "createdPerDatabase": "將為每個資料庫自動建立連接字串。",
+    "sourceNameAsDestination": "源資料庫名稱將用作目標資料庫名稱。",
+    "discoveryUrls": "探索 URL",
+    "discoveryUrlPlaceholder": "輸入要新增的探索 URL",
+    "addUrl": "新增 URL",
+    "removeUrlTitle": "移除 URL",
+    "testUrlTitle": "測試 URL 連線"
+  },
+  "testConnection": {
+    "success": "已成功連線到節點",
+    "failed": "連線測試失敗！",
+    "details_hide": "隱藏詳細資訊",
+    "details_show": "顯示詳細資訊",
+    "aboutError": "關於此錯誤",
+    "endpoints": "每個 RavenDB 伺服器都有 HTTP 和 TCP 兩個端點。HTTP 端點用於系統管理和用戶端與伺服器之間的 REST 請求，TCP 端點用於伺服器之間以及進階的用戶端與伺服器通訊。",
+    "tcpAfterHttp": "只有 HTTP 連線成功後，連線測試才會測試 TCP 端點。",
+    "httpSucceeded": "目前伺服器似乎能夠透過 HTTP 連線到目標伺服器，但透過 TCP 連線失敗。",
+    "httpFailed": "目前伺服器似乎無法透過 HTTP 連線到目標節點。",
+    "pleaseVerify": "請確認：",
+    "urlCorrect": "URL 正確",
+    "machinesRunning": "RavenDB 和目標機器都已啟動並正在執行",
+    "noFirewall": "兩台機器上都沒有防火牆設定阻止使用該 URL",
+    "noNetworkConfig": "沒有任何網路組態阻止通訊"
+  },
+  "about": {
+    "serverWideTask": "定義<strong>伺服器層級外部複寫工作</strong>後，會為叢集中的每個資料庫建立一個持續的外部複寫工作。",
+    "excludeItem": "可以選取要從工作中排除的資料庫。",
+    "configurationsItem": "伺服器層級工作中的組態將套用於為每個資料庫建立的對應持續性工作。",
+    "connectionString": "每個對應資料庫工作所用的<strong>連接字串</strong>由以下內容組成：",
+    "discoveryUrlsItem": "此處提供的探索 URL。",
+    "databaseNameItem": "目標資料庫名稱與各個源資料庫的名稱相同。"
+  },
+  "featureAvailability": {
+    "serverWideExternalReplication": "伺服器層級外部複寫"
+  }
+}

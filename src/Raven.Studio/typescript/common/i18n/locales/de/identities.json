@@ -1,0 +1,33 @@
+{
+  "title": "Identities",
+  "addButton": "Neue Identity hinzufügen",
+  "loadError": "Beim Laden der Identities ist ein Fehler aufgetreten.",
+  "columns": {
+    "prefix": "Präfix der Dokument-ID",
+    "latestValue": "Letzter Wert",
+    "edit": "Bearbeiten",
+    "editTitle": "Identity-Einstellungen bearbeiten"
+  },
+  "modal": {
+    "title_new": "Neue Identity hinzufügen",
+    "title_edit": "Identity bearbeiten",
+    "prefixLabel": "Präfix",
+    "prefixPlaceholder": "Präfix der Dokument-ID eingeben",
+    "valueLabel": "Wert",
+    "valuePlaceholder": "Identity-Wert eingeben",
+    "separatorInfo": "Das in der Konfiguration wirksame Identity-Trennzeichen ist:",
+    "nextDocumentInfo": "Das nächste Dokument, das mit dem Präfix „<strong>{{prefix}}|</strong>“ erstellt wird, erhält die ID: „<code>{{prefix}}{{separator}}{{nextValue}}</code>“",
+    "prefixExample": "<Prefix>",
+    "nextValueExample": "<Wert + 1>",
+    "close": "Schließen",
+    "saveButton": "Identity speichern"
+  },
+  "about": {
+    "identity": "Eine <strong>Identity</strong> ist eine eindeutige Dokument-ID in der Datenbank. Der Server erzeugt sie, wenn beim Erstellen eines Dokuments ein senkrechter Strich an die angeforderte Dokument-ID angehängt wird.",
+    "composition": "Die Identity-ID setzt sich aus dem Collection-Namen und einer Zahl zusammen, die bei jedem erstellten Dokument fortlaufend erhöht wird.",
+    "inThisView": "Diese Ansicht zeigt die <strong>letzten Identity-Werte</strong> aller Collections der Datenbank.<br/> Sie können für eine Collection einen neuen Wert festlegen oder einen vorhandenen ändern.",
+    "prefixColumn": "Spalte <strong>„Präfix der Dokument-ID“</strong>:<br/>Diese Spalte zeigt den Namen der Collection, für die auf dem Server ein Identity-Wert festgelegt wurde.",
+    "latestValueColumn": "Spalte <strong>„Letzter Wert“</strong>:<br/>Diese Spalte zeigt die letzte auf dem Server festgelegte Identity-Nummer je Collection.<br/>Die nächste für eine Collection erstellte Identity-ID verwendet diese Nummer, um 1 erhöht, als Wert in der erzeugten Dokument-ID.",
+    "docsLink": "Dokumentation - Identities"
+  }
+}

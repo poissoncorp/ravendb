@@ -1,0 +1,11 @@
+{
+    "changeScopeTitle": "選取要檢視的分片",
+    "selector": {
+        "close": "關閉",
+        "imageAlt": "分片",
+        "title": "選取分片",
+        "singleShardOnly": "此檢視只能顯示單一分片的資料。",
+        "selectShard": "選取要檢視的分片：",
+        "view": "檢視"
+    }
+}

@@ -1,0 +1,74 @@
+{
+  "title": "Limpeza de índices",
+  "loadError": "Não foi possível carregar os dados da limpeza de índices",
+  "about": {
+    "performance": "Manter vários índices pode reduzir o desempenho. Toda vez que dados são inseridos, atualizados ou excluídos, os índices correspondentes também precisam ser atualizados, o que pode aumentar a latência de gravação.",
+    "recommendations": "Para contornar esses problemas de desempenho, o RavenDB recomenda um conjunto de ações para otimizar a quantidade de índices. Ao mesclar ou remover índices, é preciso atualizar a referência ao índice no aplicativo.",
+    "docsLink": "Documentação - Limpeza de índices"
+  },
+  "featureAvailability": {
+    "indexCleanup": "Limpeza de índices"
+  },
+  "nav": {
+    "mergeIndexesAlt": "Mesclar índices",
+    "mergeIndexes": "Mesclar<br/>índices",
+    "removeSubindexesAlt": "Remover subíndices",
+    "removeSubindexes": "Remover<br/>subíndices",
+    "removeUnusedAlt": "Remover índices não usados ",
+    "removeUnused": "Remover <br/>índices não usados",
+    "unmergeableAlt": "Índices não mescláveis",
+    "unmergeable": "Índices<br/>não mescláveis",
+    "mergeSuggestionsErrorsAlt": "Erros das sugestões de mesclagem",
+    "mergeSuggestionsErrors": "Erros das sugestões<br/>de mesclagem"
+  },
+  "columns": {
+    "indexName": "Nome do índice",
+    "lastQueryTime": "Hora da última consulta",
+    "lastIndexingTime": "Hora da última indexação"
+  },
+  "mergeIndexes": {
+    "title": "Mesclar índices",
+    "description": "Combinar vários índices com finalidades semelhantes em um único índice pode reduzir o número de vezes que os dados precisam ser verificados.<br/>Depois que uma definição de índice mesclado <strong>NOVA</strong> for criada, os índices originais poderão ser removidos.",
+    "empty": "Nenhum índice para mesclar",
+    "reviewButton": "Revisar mesclagem sugerida"
+  },
+  "removeSubindexes": {
+    "title": "Remover subíndices",
+    "description": "Se um índice é totalmente coberto por outro (ou seja, todos os seus campos estão presentes no índice maior), mantê-lo não traz nenhum benefício e só adiciona sobrecarga desnecessária. Você pode remover o índice subconjunto sem perder nenhum ganho de otimização das consultas.",
+    "empty": "Nenhum índice subconjunto",
+    "deleteButton": "Excluir os subíndices selecionados",
+    "subindex": "Subíndice",
+    "containingIndex": "Índice que o contém",
+    "lastQueryTime": "Hora da última consulta (subíndice)",
+    "lastIndexingTime": "Hora da última indexação (subíndice)"
+  },
+  "removeUnused": {
+    "title": "Remover índices não usados",
+    "description": "Índices não usados continuam consumindo recursos. Os índices que não são consultados há mais de uma semana estão listados abaixo. Revise a lista e considere excluir os índices desnecessários.",
+    "empty": "Nenhum índice não usado",
+    "deleteButton": "Excluir os índices selecionados",
+    "unusedIndex": "Índice não usado"
+  },
+  "unmergeable": {
+    "title": "Índices não mescláveis",
+    "description": "Os índices a seguir não podem ser mesclados. Veja o motivo específico informado para cada índice.",
+    "empty": "Nenhum índice não mesclável",
+    "reason": "Motivo de não ser mesclável"
+  },
+  "mergeSuggestionsErrors": {
+    "title": "Erros das sugestões de mesclagem",
+    "description": "Os erros a seguir ocorreram ao tentar criar sugestões de mesclagem de índices.",
+    "error": "Erro",
+    "hideDetails": "Ocultar detalhes",
+    "showDetails": "Mostrar detalhes",
+    "copied": "O erro foi copiado para a área de transferência"
+  },
+  "deleteConfirm": {
+    "title_one": "Excluir índice?",
+    "title_other": "Excluir índices?",
+    "title_many": "Excluir índices?",
+    "success_one": "{{count}} índice excluído",
+    "success_other": "{{count}} índices excluídos",
+    "success_many": "{{count}} índices excluídos"
+  }
+}

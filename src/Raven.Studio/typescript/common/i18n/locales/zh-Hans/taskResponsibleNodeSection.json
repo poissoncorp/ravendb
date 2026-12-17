@@ -1,0 +1,8 @@
+{
+    "noNodesAvailable": "当前没有可用节点，无法选择负责节点。",
+    "responsibleNode": "负责节点",
+    "selectNode": "选择负责节点",
+    "node": "节点 {{nodeTag}}",
+    "pinNodeTitle": "开启以固定所选节点",
+    "pinNode": "固定节点"
+}

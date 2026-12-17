@@ -1,0 +1,11 @@
+{
+    "changeScopeTitle": "选择要查看的分片",
+    "selector": {
+        "close": "关闭",
+        "imageAlt": "分片",
+        "title": "选择分片",
+        "singleShardOnly": "此视图只能显示单个分片的数据。",
+        "selectShard": "选择要查看的分片：",
+        "view": "查看"
+    }
+}

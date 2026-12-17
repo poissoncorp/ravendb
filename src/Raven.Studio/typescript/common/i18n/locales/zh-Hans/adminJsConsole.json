@@ -1,0 +1,20 @@
+{
+  "title": "管理员 JS 控制台",
+  "warning": {
+    "title": "警告",
+    "message": "除非确定自己在做什么，否则请勿使用控制台。在管理员控制台中运行脚本可能导致服务器崩溃、数据丢失或其他不可逆的损害。"
+  },
+  "scriptTarget": "脚本目标",
+  "targets": {
+    "server": "服务器",
+    "orchestrator": "{{name}}（协调器）"
+  },
+  "accessibleVariable": "在脚本中可通过 <code>{{variable}}</code> 变量访问",
+  "script": "脚本",
+  "scriptResult": "脚本结果",
+  "about": {
+    "intro": "<strong>管理员 JS 控制台</strong>是一项专用功能，主要用于排查和解决服务器错误。它提供了与底层系统交互的直接接口，可执行脚本来完成复杂的服务器操作。",
+    "usage": "它主要供系统管理员或 RavenDB 技术支持人员进行高级故障排除和修复。",
+    "docsLink": "帮助文档 - 管理员 JS 控制台"
+  }
+}

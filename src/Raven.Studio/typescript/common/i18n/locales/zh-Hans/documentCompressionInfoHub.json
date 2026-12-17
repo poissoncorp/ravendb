@@ -1,0 +1,14 @@
+{
+  "about": {
+    "intro": "在此视图中启用文档压缩，可减少数据库占用的存储空间。",
+    "canBeSetFor": "可为以下内容设置文档压缩：",
+    "documentsItem": "所有集合或所选集合中的文档。",
+    "revisionsItem": "所有集合中的修订。",
+    "notApplied": "压缩不适用于附件、计数器和时间序列数据，仅适用于文档和修订的内容。",
+    "triggeredWhen": "启用后，对已配置的集合，在发生以下任一情况时，服务器会触发压缩：",
+    "storingItem": "存储新文档。",
+    "modifyingItem": "修改并保存现有文档。",
+    "compactItem": "通过客户端 API 发起压实操作时，现有文档会被压缩。",
+    "docsLink": "帮助文档 - 文档压缩"
+  }
+}

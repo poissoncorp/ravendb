@@ -1,0 +1,32 @@
+{
+    "addNodeSucceeded": "Der Knoten wurde zum Cluster hinzugefügt.",
+    "addNodeFailed": "Der Knoten konnte nicht zum Cluster hinzugefügt werden.",
+    "bootstrapSucceeded": "Der Cluster-Bootstrap wurde abgeschlossen. ",
+    "bootstrapFailed": "Der Cluster-Bootstrap ist fehlgeschlagen.",
+    "demoteNodeFailed": "Der Knoten konnte nicht herabgestuft werden.",
+    "forceTimeoutSucceeded": "Der Timeout wurde erzwungen.",
+    "forceTimeoutFailed": "Der Timeout konnte nicht erzwungen werden.",
+    "getLogEntryFailed": "Der Cluster-Logeintrag konnte nicht abgerufen werden.",
+    "getObserverDecisionsFailed": "Die Einträge des Cluster-Observer-Logs konnten nicht abgerufen werden.",
+    "leaderStepDownFailed": "Der aktuelle Leader konnte nicht abgelöst werden.",
+    "promoteNodeFailed": "Der Knoten konnte nicht heraufgestuft werden.",
+    "removeLogEntrySucceeded": "Der Cluster-Logeintrag wurde entfernt.",
+    "removeLogEntryFailed": "Der Logeintrag konnte nicht aus dem Cluster entfernt werden.",
+    "setLicenseLimitsFailed": "Die neuen Lizenzlimits konnten nicht festgelegt werden.",
+    "setLicenseLimitsSucceeded": "Das neue Lizenzlimit wurde festgelegt.",
+    "testFailed": {
+        "ai": "Die KI-Verbindung konnte nicht getestet werden.",
+        "amazonSqs": "Die Verbindung zum Amazon-SQS-Server konnte nicht getestet werden.",
+        "azureQueueStorage": "Die Verbindung zum Azure-Queue-Storage-Server konnte nicht getestet werden.",
+        "azureServiceBus": "Die Verbindung zum Azure-Service-Bus-Server konnte nicht getestet werden.",
+        "clusterNode": "Die Verbindung konnte nicht getestet werden.",
+        "elasticSearch": "Die Elasticsearch-Verbindung konnte nicht getestet werden.",
+        "kafka": "Die Verbindung zum Kafka-Server konnte nicht getestet werden.",
+        "rabbitMq": "Die Verbindung zum RabbitMQ-Server konnte nicht getestet werden.",
+        "snowflake": "Die Snowflake-Verbindung konnte nicht getestet werden.",
+        "sql": "Die SQL-Verbindung konnte nicht getestet werden."
+    },
+    "observerToggled_suspended": "Der Cluster-Observer wurde angehalten.",
+    "observerToggled_resumed": "Der Cluster-Observer wurde fortgesetzt.",
+    "toggleObserverFailed": "Der Status des Cluster-Observers konnte nicht umgeschaltet werden."
+}

@@ -1,0 +1,84 @@
+{
+  "title": "Depuración del clúster",
+  "about": {
+    "intro": "Esta vista muestra el estado del log de comandos de Raft y sus entradas para cada nodo del clúster.",
+    "summary": "<strong>Resumen</strong>:<br/>Muestra estadísticas del log de comandos de Raft de cada nodo, así como el estado de conexión del nodo con los demás nodos del clúster.",
+    "logEntries": "<strong>Entradas del log</strong>:<br/>Enumera todas las entradas del log de cada nodo. Cada entrada representa un comando de Raft que se anexó al log, junto con su estado. Un tamaño de 0 indica que el comando se confirmó en el nodo."
+  },
+  "globalInfo": {
+    "term": "Término",
+    "clusterVersion": "Versión del clúster"
+  },
+  "node": "Nodo {{nodeTag}}",
+  "currentNode": "Actual",
+  "summary": {
+    "heading": "Resumen",
+    "rawJsonTitle": "Ver la información y las entradas sin procesar del log de Raft (JSON)",
+    "rolePhase": "Rol / Fase",
+    "rolePhaseInfo": {
+      "role": "El rol del nodo:<br/>(<i>Leader, Follower, Candidate o Passive</i>).",
+      "phase": "Los Follower también indican su fase actual:<br/>(<i>Initial, Negotiation, Snapshot o Steady</i>)."
+    },
+    "unableToConnect": "No se puede conectar",
+    "connectionIssue": "Hubo un problema de conexión con <icon/> {{nodeTag}}",
+    "installingSnapshot": "{{role}} / Instalando instantánea",
+    "viewDetails": "Ver detalles",
+    "snapshotDialogTitle": "Progreso de la instalación de la instantánea del clúster en el nodo: {{nodeTag}}",
+    "progress": "Progreso",
+    "progressInfo": "Porcentaje de comandos de Raft confirmados en el nodo respecto al total del log.",
+    "firstEntryIndex": "Índice de la primera entrada: <strong>{{index}}</strong>",
+    "lastCommitIndexDetail": "Índice del último commit: <strong>{{index}}</strong>",
+    "lastLogEntryIndex": "Índice de la última entrada del log: <strong>{{index}}</strong>",
+    "queueSize": "Tamaño de la cola",
+    "queueSizeInfo": "Número de comandos de Raft que faltan por confirmar en el nodo.",
+    "lastCommitIndex": "Índice del último commit",
+    "lastCommitIndexInfo": "El índice del último comando de Raft que se confirmó en el nodo.",
+    "warning": "Advertencia:",
+    "noCommits": "Sin commits desde hace más de 2 minutos",
+    "lastCommittedDate": "Fecha del último commit",
+    "lastCommittedDateInfo": "La hora en que se confirmó el último comando de Raft en el nodo.",
+    "notAvailable": "n/d",
+    "lastAppendDate": "Fecha de la última anexión",
+    "lastAppendDateInfo": "La hora en que se anexó el último comando al log de Raft.",
+    "localVersion": "Versión local",
+    "localVersionInfo": {
+      "commandId": "Cada comando de Raft tiene asociado un número de ID (no es el índice del log). Las versiones más recientes de RavenDB pueden incluir comandos con números de versión superiores que los nodos con versiones anteriores desconocen.",
+      "highestVersion": "Este valor muestra el número de versión de comando de Raft más alto que conoce el nodo."
+    },
+    "connection": "Conexión",
+    "connectionInfo": "El estado de conexión del nodo con los demás nodos del clúster.",
+    "connectionDetailsTitle": "Haz clic para ver los detalles de la conexión",
+    "connectionDialogTitle": "Detalles de la conexión",
+    "criticalError": "Error crítico del clúster",
+    "viewError": "Ver error",
+    "goToNode": "Ve al nodo {{nodeTag}} para ver los detalles del error",
+    "criticalErrorNotFound": "No se encontró la alerta de error crítico"
+  },
+  "snapshotInstallation": {
+    "time": "Hora",
+    "message": "Mensaje"
+  },
+  "entries": {
+    "heading": "Entradas del log",
+    "columns": {
+      "preview": "Vista previa",
+      "previewTitle": "Mostrar vista previa del elemento",
+      "index": "Índice",
+      "commandType": "Tipo de comando",
+      "created": "Creación",
+      "size": "Tamaño",
+      "term": "Término",
+      "status": "Estado",
+      "statusCommitted": "Confirmada",
+      "statusAppended": "Anexada",
+      "deleteTitle": "Eliminar entrada del log"
+    },
+    "previewDialogTitle": "Entrada del log del clúster",
+    "deleteConfirm": {
+      "title": "¿Eliminar la entrada del log?",
+      "confirmText": "Entiendo el riesgo, eliminar",
+      "message": "Vas a eliminar la entrada del log con índice <code>{{index}}</code>.",
+      "warning": "Eliminar una entrada del log de comandos de Raft puede provocar incoherencias en los datos e inestabilidad del clúster. Si todos los nodos están conectados y no hay errores de red, este comando de Raft se eliminará de TODOS los nodos del clúster. Procede con precaución."
+    }
+  }
+}

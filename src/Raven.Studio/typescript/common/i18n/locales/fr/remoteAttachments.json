@@ -1,0 +1,95 @@
+{
+  "title": "Pièces jointes distantes",
+  "loadError": "Impossible de charger les pièces jointes distantes",
+  "settings": {
+    "enable": "Activer les pièces jointes distantes",
+    "checkFrequency": "Définir l'intervalle entre les exécutions de la tâche des pièces jointes distantes",
+    "checkFrequencyUnit": "secondes",
+    "checkFrequencyPlaceholder": "Par défaut (60)",
+    "maxItemsToProcess": "Définir le nombre maximal de pièces jointes à traiter par exécution",
+    "maxItemsToProcessPlaceholder": "Par défaut (illimité)",
+    "attachmentsUnit": "pièces jointes",
+    "concurrentUploads": "Définir le nombre maximal de téléversements simultanés",
+    "concurrentUploadsPlaceholder": "Par défaut (8)"
+  },
+  "destinations": {
+    "heading": "Destinations",
+    "addButton": "Ajouter",
+    "addButtonTitle": "Cliquez pour définir une nouvelle destination",
+    "empty": "Aucune destination définie.",
+    "deleteConfirmTitle": "Vous êtes sur le point de supprimer la destination distante : '{{identifier}}'",
+    "deleteConfirmMessage": "Cette action est irréversible."
+  },
+  "destination": {
+    "statusEnabled": "Activée",
+    "statusDisabled": "Désactivée",
+    "enable": "Activer",
+    "disable": "Désactiver",
+    "toggleNoAccess": "Vous n'avez pas les droits nécessaires pour modifier les destinations (accès Database Admin requis)",
+    "editNoAccess": "Vous n'avez pas les droits nécessaires pour modifier les destinations (accès Database Admin requis)",
+    "deleteNoAccess": "Vous n'avez pas les droits nécessaires pour supprimer les destinations (accès Database Admin requis)",
+    "provider": "Destination"
+  },
+  "editor": {
+    "heading_edit": "Modifier la destination",
+    "heading_new": "Définir une nouvelle destination",
+    "provider": "Fournisseur",
+    "testCredentials": "Tester les identifiants",
+    "applyConfiguration": "Appliquer la configuration"
+  },
+  "fields": {
+    "identifier": "Identifiant de la destination",
+    "identifierPlaceholder": "Saisissez un identifiant unique pour cette destination distante",
+    "remoteFolderName": "Nom du dossier distant <small>(facultatif)</small>",
+    "remoteFolderNamePlaceholder": "Saisissez le nom d'un dossier distant"
+  },
+  "s3": {
+    "useCustomHost": "Utiliser un hôte S3 personnalisé",
+    "forcePathStyle": "Forcer le style de chemin",
+    "forcePathStyleInfo": "Indique s'il faut forcer les URL de style chemin pour les objets S3<br/>Par exemple : <code>{{pathStyleUrl}}</code><br/>au lieu de : <code>{{virtualHostedUrl}}</code>",
+    "customServerUrl": "URL du serveur personnalisé",
+    "customServerUrlPlaceholder": "Saisissez l'URL d'un serveur personnalisé",
+    "bucketName": "Nom du bucket",
+    "bucketNamePlaceholder": "Saisissez le nom d'un bucket",
+    "region": "Région",
+    "region_optional": "Région <small>(facultatif)</small>",
+    "regionInputPlaceholder": "Saisissez une région AWS",
+    "regionSelectPlaceholder": "Sélectionnez une région AWS (ou saisissez-en une nouvelle)",
+    "accessKey": "Clé d'accès",
+    "accessKeyPlaceholder": "Saisissez une clé d'accès",
+    "secretKey": "Clé secrète",
+    "secretKeyPlaceholder": "Saisissez une clé secrète",
+    "storageClass": "Classe de stockage S3"
+  },
+  "azure": {
+    "storageContainer": "Conteneur de stockage",
+    "storageContainerPlaceholder": "Saisissez un conteneur de stockage",
+    "accountName": "Nom du compte",
+    "accountNamePlaceholder": "Saisissez un nom de compte",
+    "sasTokenPlaceholder": "Saisissez un token SAS",
+    "accountKeyPlaceholder": "Saisissez une clé de compte"
+  },
+  "connection": {
+    "success": "Connexion réussie",
+    "failure": "Échec de la connexion"
+  },
+  "validation": {
+    "identifierUnique": "L'identifiant doit être unique"
+  },
+  "about": {
+    "intro": "Pour réduire l'utilisation du stockage local, les pièces jointes peuvent être <strong>stockées à distance</strong> au lieu d'être conservées sur votre serveur RavenDB. La destination de stockage cible et le moment du téléversement souhaité doivent être indiqués lors de l'ajout de la pièce jointe à un document.",
+    "whenEnabled": "Lorsque la fonctionnalité <strong>Pièces jointes distantes</strong> est activée :",
+    "backgroundTaskItem": "RavenDB exécute une tâche en arrière-plan qui analyse périodiquement la base de données à la recherche des pièces jointes marquées pour un téléversement distant et les envoie vers les destinations de stockage distantes configurées.",
+    "nonBlockingItem": "Les téléversements sont traités en arrière-plan et ne bloquent pas les opérations des clients.",
+    "inThisView": "Dans cette vue :",
+    "enableItem": "Activez ou désactivez la fonctionnalité Pièces jointes distantes.",
+    "destinationsItem": "Configurez les destinations distantes, avec les informations de connexion et les identifiants. Les destinations prises en charge sont <strong>Azure Blob Storage</strong>, <strong>Amazon S3</strong> et tout autre service de stockage <strong>compatible S3</strong>.",
+    "fineTuneItem": "Ajustez le traitement en arrière-plan en définissant :",
+    "intervalItem": "L'intervalle entre les exécutions de la tâche en arrière-plan",
+    "maxItemsItem": "Le nombre maximal de pièces jointes traitées par exécution",
+    "concurrentUploadsItem": "Le nombre de pièces jointes téléversées simultanément"
+  },
+  "featureAvailability": {
+    "remoteAttachments": "Pièces jointes distantes"
+  }
+}

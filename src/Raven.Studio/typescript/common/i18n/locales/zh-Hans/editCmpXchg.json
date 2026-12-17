@@ -1,0 +1,54 @@
+{
+  "clone": "克隆",
+  "atomicGuardWarning": "此 Compare Exchange 项用作 <strong>Atomic Guard</strong>，以 <code>rvn-atomic/</code> 前缀标识。<br />手动编辑可能会破坏文档的并发保证。<br />详见 <a href='{{url}}' target='_blank'>Atomic Guard 帮助文档</a>。",
+  "externalChange": "值已在 Studio 之外被修改。",
+  "clickToRefresh": "点击此处刷新。",
+  "reloadConfirm": "确定要重新加载 Compare Exchange 项吗？",
+  "key": {
+    "label": "键",
+    "info": "数据库中的唯一标识符",
+    "placeholder": "输入 Compare Exchange 键",
+    "backslashNotAllowed": "键不能包含反斜杠",
+    "atomicGuardPrefixReserved": "前缀 'rvn-atomic/' 已被 RavenDB 保留给 Atomic Guard 使用"
+  },
+  "value": {
+    "label": "值",
+    "info": "与键关联的值。"
+  },
+  "anyJsonInfo": "可以是数字、字符串、数组或任何有效的 JSON 对象。",
+  "metadata": {
+    "label": "元数据",
+    "info": "元数据与键关联，类似于文档的元数据。",
+    "expirationInfo": "可用于设置 <strong>Compare Exchange 项的过期时间。</strong>",
+    "expiresFieldInfo": "设置 <i>@expires</i> 字段可安排过期。",
+    "expiresExample": "例如 <code>{{example}}</code>",
+    "add": "添加元数据",
+    "removeTitle": "从 Compare Exchange 项中移除元数据"
+  },
+  "raftIndex": {
+    "label": "Raft 索引",
+    "versionInfo": "Raft 索引表示 <strong>Compare Exchange 项的版本</strong>。",
+    "concurrencyInfo": "用于并发控制。"
+  },
+  "editor": {
+    "copyTitle": "将元数据复制到剪贴板",
+    "copy": "复制",
+    "format": "格式化",
+    "expand": "展开",
+    "collapse": "折叠",
+    "toggleNewLines": "切换换行",
+    "copied_Value": "值已复制到剪贴板",
+    "copied_Metadata": "元数据已复制到剪贴板",
+    "formatFailed": "无法格式化 JSON",
+    "invalidJson_Value": "值的内容不是合法的 JSON 表达式",
+    "invalidJson_Metadata": "元数据的内容不是合法的 JSON 表达式"
+  },
+  "saveSucceeded": "键为 {{key}} 的 Compare Exchange 项已保存",
+  "saveFailed": "无法保存 Compare Exchange 项。保存时使用的索引为 {{index}}，但键 {{key}} 的索引为 {{currentIndex}}。",
+  "deleteConfirm": {
+    "title_single": "确定要删除 Compare Exchange 项吗？",
+    "title_multiple": "确定要删除这些 Compare Exchange 项吗？",
+    "subTitle": "即将删除键为以下值的 Compare Exchange 项：",
+    "subTitleMultiple_other": "即将删除 <strong>{{count}}</strong> 个 Compare Exchange 项，键为："
+  }
+}

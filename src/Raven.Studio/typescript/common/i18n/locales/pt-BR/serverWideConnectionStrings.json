@@ -1,0 +1,20 @@
+{
+  "title": "Strings de conexão em todo o servidor",
+  "loadError": "Não foi possível carregar as strings de conexão em todo o servidor.",
+  "addButton": "Adicionar string de conexão em todo o servidor",
+  "empty": "Nenhuma string de conexão em todo o servidor foi definida",
+  "about": {
+    "heading": "Sobre esta tela",
+    "description": "Veja mais informações sobre este recurso",
+    "manageItem": "Use esta tela para gerenciar as strings de conexão em todo o servidor no nível do cluster.",
+    "propagationItem": "As <strong>strings de conexão em todo o servidor</strong> são propagadas automaticamente para TODOS os bancos de dados do cluster, a menos que bancos de dados específicos sejam excluídos.",
+    "ongoingTasksItem": "As tarefas em andamento definidas em um banco de dados podem usar as strings de conexão em todo o servidor disponíveis para esse banco de dados.",
+    "deleteItem": "As strings de conexão usadas por tarefas em andamento não podem ser excluídas.",
+    "exportItem": "As strings de conexão em todo o servidor não são incluídas ao exportar um banco de dados nem ao restaurá-lo de um backup.",
+    "overviewDocsLink": "Documentação - Visão geral das strings de conexão",
+    "serverWideDocsLink": "Documentação - Strings de conexão em todo o servidor"
+  },
+  "featureAvailability": {
+    "serverWide": "Strings de conexão em todo o servidor"
+  }
+}

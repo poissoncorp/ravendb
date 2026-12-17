@@ -1,0 +1,22 @@
+{
+  "tombstonesCleanup": {
+    "nothingToCleanup": "クリーンアップするトゥームストーンはありません",
+    "success_other": "{{formattedCount}} 件のトゥームストーンをクリーンアップしました",
+    "failed": "トゥームストーンをクリーンアップできませんでした"
+  },
+  "loadBucketFailed": "バケットを読み込めませんでした",
+  "loadBucketsReportFailed": "バケットのレポートを読み込めませんでした",
+  "loadMemoryStatsFailed": "メモリ統計を読み込めませんでした",
+  "loadThreadsRuntimeInfoFailed": "スレッドのランタイム情報を読み込めませんでした",
+  "loadDetailedStorageReportFailed": "ストレージの詳細レポートを読み込めませんでした",
+  "loadStorageReportFailed": "ストレージレポートを読み込めませんでした",
+  "loadTombstonesStateFailed": "トゥームストーンの状態を取得できませんでした",
+  "promoteNodeFailed": "ノード {{nodeTag}} を昇格できませんでした",
+  "transactionsRecording": {
+    "started": "データベースのトランザクションコマンドの記録を開始しました: {{databaseName}}",
+    "startFailed": "トランザクションコマンドの記録を開始できませんでした",
+    "stopped": "トランザクションコマンドの記録を停止しました",
+    "stopFailed": "トランザクションコマンドの記録を停止できませんでした"
+  },
+  "replayTransactionsFailed": "トランザクションコマンドをリプレイできませんでした"
+}

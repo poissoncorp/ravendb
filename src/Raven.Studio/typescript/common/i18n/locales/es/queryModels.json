@@ -1,0 +1,8 @@
+{
+  "sort": {
+    "ascending": "{{field}} ascendente",
+    "descending": "{{field}} descendente",
+    "rangeAscending": "{{field}}: rango",
+    "rangeDescending": "{{field}}: rango descendente"
+  }
+}

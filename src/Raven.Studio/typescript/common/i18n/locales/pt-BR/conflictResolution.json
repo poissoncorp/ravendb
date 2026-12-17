@@ -1,0 +1,45 @@
+{
+  "title": "Resolução de conflitos",
+  "loadError": "Não foi possível carregar a resolução de conflitos",
+  "finishEditingHint": "Conclua a edição de todos os scripts antes de salvar",
+  "addScriptButton": "Adicionar",
+  "addScriptTitle": "Adicionar um script de resolução de conflitos",
+  "scriptsHeading": "Scripts por coleção",
+  "noScripts": "Nenhum script definido",
+  "resolveToLatestSwitch": "Se nenhum script estiver definido para uma coleção, resolver o conflito com a versão mais recente",
+  "script": {
+    "collectionNameFallback": "Nome da coleção",
+    "notSaved": "O script ainda não foi salvo",
+    "lastModified": "Última modificação",
+    "newMark": "(novo)",
+    "collectionLabel": "Coleção",
+    "collectionPlaceholder": "Selecione uma coleção (ou informe uma nova)",
+    "scriptLabel": "Script",
+    "syntaxButton": "Sintaxe",
+    "submit_add": "Adicionar",
+    "submit_update": "Atualizar",
+    "submitTitle_add": "Adicionar script",
+    "submitTitle_update": "Atualizar script",
+    "discard": "Descartar",
+    "discardTitle": "Descartar alterações",
+    "editTitle": "Editar este script",
+    "deleteTitle": "Excluir este script",
+    "hideTitle": "Ocultar este script",
+    "showTitle": "Mostrar este script",
+    "nameUsed": "Este nome de coleção já está em uso"
+  },
+  "syntax": {
+    "conflictedDocuments": "Documentos em conflito",
+    "script": "Script",
+    "result": "Resultado da resolução do conflito"
+  },
+  "about": {
+    "intro": "Como o RavenDB aceita gravações em qualquer nó do cluster,<br/> pode ocorrer um conflito quando o mesmo documento é atualizado ao mesmo tempo em dois nós diferentes.",
+    "behavior": "Nesta tela, você pode <strong>definir o comportamento do servidor</strong> diante de um conflito entre documentos.<br/>Quando um conflito é detectado, o servidor tenta resolvê-lo da seguinte forma:",
+    "scriptItem": "Se houver um script de resolução (uma função JavaScript) definido para a coleção,<br/> ele será usado para resolver o conflito.<br/> Veja as variáveis de script disponíveis e exemplos no link da documentação.",
+    "noScriptItem": "Caso contrário, quando não houver script definido:",
+    "latestOnItem": "Se a opção \"<strong>Resolver com a versão mais recente</strong>\" estiver ativada:<br/>O servidor resolverá o conflito com a versão mais recente do documento.",
+    "latestOffItem": "Se a opção estiver desativada:<br/> O conflito não é resolvido automaticamente.<br/> Você pode resolvê-lo manualmente na <a>tela de conflitos</a> do Studio.",
+    "docsLink": "Documentação - Resolução de conflitos"
+  }
+}

@@ -1,0 +1,9 @@
+{
+    "cancelTitle": "Zurück zur Ansicht „Serverweite benutzerdefinierte Analyzer“",
+    "loadFromFileTitle": "Benutzerdefinierten Analyzer aus Datei hochladen",
+    "heading_new": "Neuer serverweiter benutzerdefinierter Analyzer",
+    "heading_edit": "Serverweiten benutzerdefinierten Analyzer bearbeiten",
+    "nameLabel": "Name des Analyzers",
+    "namePlaceholder": "Name für den serverweiten Analyzer eingeben",
+    "codeLabel": "Code:"
+}

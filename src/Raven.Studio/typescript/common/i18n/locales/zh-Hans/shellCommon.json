@@ -1,0 +1,29 @@
+{
+    "accessLevel": {
+        "clusterAdminOrNode": "集群管理员/节点",
+        "operator": "操作员",
+        "admin": "管理员",
+        "readWrite": "读写",
+        "readOnly": "只读"
+    },
+    "disableReason": {
+        "insufficientSecurityClearance": "安全级别不足",
+        "insufficientDatabaseAccess": "数据库访问权限不足",
+        "required": "需要：<strong>{{accessLevel}}</strong>"
+    },
+    "activeDatabase": {
+        "disabled": "数据库 {{databaseName}} 已被禁用",
+        "notRelevant": "数据库 {{databaseName}} 已不再属于此节点"
+    },
+    "activation": {
+        "disabledTitle": "数据库“{{databaseName}}”已禁用！",
+        "disabledDetails": "数据库禁用期间，无法访问其任何部分。",
+        "notRelevantTitle": "数据库“{{databaseName}}”不属于此节点！",
+        "notRelevantDetails": "数据库不属于此节点时，无法访问其任何部分。",
+        "notFound": "数据库 {{databaseName}} 不存在！"
+    },
+    "logout": {
+        "title": "退出登录",
+        "confirmation": "确定要退出登录吗？"
+    }
+}

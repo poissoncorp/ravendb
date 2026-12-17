@@ -1,0 +1,15 @@
+{
+  "title": "Elige la acción de forzado",
+  "allNodes": {
+    "heading": "Indexación en paralelo - todos los nodos",
+    "description": "El despliegue de la indexación continuará en modo paralelo en todos los nodos.",
+    "forceButton": "Forzar paralelo - todos"
+  },
+  "currentNode": {
+    "heading": "Indexación en paralelo - solo el nodo actual",
+    "description": "El despliegue de la indexación solo en este nodo continuará en paralelo con todos los demás nodos.",
+    "otherNodesDescription": "El despliegue de la indexación en todos los demás nodos continuará en modo progresivo.",
+    "forceButton": "Forzar paralelo - actual"
+  },
+  "close": "Cerrar"
+}

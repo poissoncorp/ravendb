@@ -1,0 +1,1 @@
+{"timeElapsed":"経過時間:","scannedDocuments":"スキャンしたドキュメント:","errorsCount":"エラー数:","operationFailed":"操作に失敗しました。","copyErrorMessage":"エラーメッセージをコピー","columns":{"documentId":"ドキュメント ID","error":"エラー"},"noErrors":{"found":"エラーは見つかりませんでした。","matches":"データは指定したスキーマに一致しています。","rerun":"エラーが想定される場合は、別のスキーマまたはデータセットで検証をやり直してください。"}}

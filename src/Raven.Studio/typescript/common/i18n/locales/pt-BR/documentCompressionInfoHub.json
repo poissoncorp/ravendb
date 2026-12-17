@@ -1,0 +1,14 @@
+{
+  "about": {
+    "intro": "Reduza o espaço de armazenamento do banco de dados ativando a compressão de documentos nesta tela.",
+    "canBeSetFor": "A compressão de documentos pode ser definida para:",
+    "documentsItem": "Documentos de todas as coleções ou de coleções selecionadas.",
+    "revisionsItem": "Revisões de todas as coleções.",
+    "notApplied": "A compressão não é aplicada a anexos, contadores e séries temporais, somente ao conteúdo de documentos e revisões.",
+    "triggeredWhen": "Quando ativada, a compressão é disparada pelo servidor em qualquer uma destas situações, nas coleções configuradas:",
+    "storingItem": "Armazenamento de novos documentos.",
+    "modifyingItem": "Modificação e salvamento de documentos existentes.",
+    "compactItem": "Quando uma operação de compactação é iniciada pela API do cliente, os documentos existentes são comprimidos.",
+    "docsLink": "Documentação - Compressão de documentos"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Studio 配置",
+  "loadError": "无法加载 Studio 配置",
+  "environment": {
+    "label": "服务器环境",
+    "tagInfo": "为 Studio 应用<strong>标签</strong>，以标明服务器环境。",
+    "noEffectInfo": "这不会影响任何设置或功能。"
+  },
+  "replicationFactor": {
+    "label": "默认复制因子",
+    "defaultInfo": "设置创建新数据库时的默认<strong>复制因子</strong>。",
+    "clusterSizeInfo": "如果未设置，将使用集群中的节点数。",
+    "addNodesInfo": "数据库创建后，随时可以为其添加更多节点。",
+    "placeholder": "集群大小（默认）"
+  },
+  "tableFont": {
+    "label": "表格字体",
+    "info": "选择 Studio 中<strong>表格</strong>显示数据所用的字体，包括文档 ID、列值和其他表格内容。"
+  },
+  "codeFont": {
+    "label": "代码字体",
+    "info": "选择 Studio 中显示<strong>代码</strong>所用的字体，包括代码编辑器和示例。"
+  },
+  "fontPreview": "预览",
+  "fontPreviewColumns": {
+    "name": "名称",
+    "active": "活动",
+    "city": "城市"
+  },
+  "collapseDocsSwitch": "打开时折叠文档",
+  "usageStatsSwitch": "收集匿名使用统计信息，帮助改进 Studio",
+  "about": {
+    "scope": "这是<strong>服务器级 Studio 配置</strong>视图。",
+    "scopeDetails": "此处可用的 Studio 配置选项适用于服务器上的所有数据库。",
+    "environmentPerDatabase": "环境标签可以在数据库 Studio 配置视图中按数据库自定义。",
+    "docsLink": "帮助文档 - Studio 配置"
+  }
+}

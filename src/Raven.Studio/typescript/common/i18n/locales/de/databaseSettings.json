@@ -1,0 +1,73 @@
+{
+  "notAuthorized": "Sie sind nicht berechtigt, diese Seite anzuzeigen!",
+  "filterPlaceholder": "Schlüssel filtern",
+  "refreshTitle": "Einstellungen neu laden",
+  "edit": "Bearbeiten",
+  "pendingValuesNote": "Hinweis: Ausstehende Werte werden erst wirksam, wenn die Datenbank neu geladen wird",
+  "reload": {
+    "title": "Die Datenbank lässt sich auf mehreren Wegen neu laden:",
+    "restartDatabase": "Starten Sie die Datenbank in der Datenbankansicht des Studios neu.",
+    "disableAndEnable": "Deaktivieren und aktivieren Sie die Datenbank in der Datenbankansicht des Studios.<br/>Dadurch wird die Datenbank sofort auf ALLEN Cluster-Knoten neu geladen.",
+    "restartNodes": "Starten Sie RavenDB auf allen Knoten neu.<br/>Die Konfiguration der Datenbankeinstellungen wird auf jedem neu gestarteten Knoten wirksam."
+  },
+  "columns": {
+    "category": "Kategorie",
+    "configurationKey": "Konfigurationsschlüssel",
+    "value": "Wert",
+    "effectiveValueInUse": "Verwendeter effektiver Wert",
+    "pendingValue": "Ausstehender Wert",
+    "effectiveValue": "Effektiver Wert",
+    "origin": "Herkunft"
+  },
+  "origin": {
+    "database": "Datenbank",
+    "server": "Server",
+    "default": "Standard"
+  },
+  "originTitle": {
+    "database": "Der Wert wurde für die Datenbank angepasst und überschreibt die Server- und Standardeinstellungen",
+    "server": "Der Wert wurde für den Server angepasst und überschreibt die Standardeinstellungen",
+    "default": "Es wurde kein angepasster Wert festgelegt"
+  },
+  "customizedEntriesCountTitle": "Anzahl der angepassten Einträge in der Kategorie",
+  "noMatchingCategory": "Keine passende Kategorie",
+  "noMatchingEntries": "Keine passenden Einträge.",
+  "entry": {
+    "unauthorized": "Kein Zugriff auf den Wert!",
+    "sourceTitle_server": "Dies ist eine serverweite Konfiguration",
+    "sourceTitle_default": "Dies ist die Standardkonfiguration",
+    "serverWideOnlyTitle": "Dies ist ein serverweiter Eintrag.<br/>Er kann in der Datei <strong>settings.json</strong> im Ordner der RavenDB-Programmdatei bearbeitet werden.",
+    "overrideTitle": "Den Datenbankwert anpassen",
+    "override": "Überschreiben",
+    "pendingTitle": "Diese Konfiguration wird erst nach dem Neuladen der Datenbank wirksam",
+    "pending": "Diese Konfiguration steht aus",
+    "valuePlaceholder": "Neuen Wert eingeben (oder leer lassen für null)",
+    "numberPlaceholder_nullable": "Neue Zahl eingeben (oder leer lassen für null)",
+    "numberPlaceholder_notNullable": "Neue Zahl eingeben",
+    "pathPlaceholder": "Neuen Pfad eingeben",
+    "timePlaceholder_nullable": "Neue Zeit eingeben (oder leer lassen für null)",
+    "timePlaceholder_notNullable": "Neue Zeit eingeben",
+    "sizePlaceholder_nullable": "Neue Größe eingeben (oder leer lassen für null)",
+    "sizePlaceholder_notNullable": "Neue Größe eingeben",
+    "setDefaultTitle": "Den Standardwert verwenden",
+    "setDefault": "Standard festlegen"
+  },
+  "refreshed": "Die Datenbankeinstellungen wurden aktualisiert.",
+  "unsavedChanges": {
+    "title": "Nicht gespeicherte Änderungen",
+    "message": "Es gibt nicht gespeicherte Änderungen. Wie möchten Sie fortfahren?",
+    "stayButton": "Im Bearbeitungsmodus bleiben",
+    "discardButton": "Änderungen verwerfen"
+  },
+  "editModeConfirm": {
+    "title": "Sind Sie Experte?",
+    "message": "Ändern Sie die Datenbankeinstellungen nur, wenn Sie wissen, was Sie tun.",
+    "okButton": "OK"
+  },
+  "saveConfirm": {
+    "note": "Hinweis:",
+    "reloadRequired": "Nach dem Speichern muss die Datenbank neu geladen werden, damit diese Konfigurationsänderungen wirksam werden.",
+    "notAppliedWithoutReload": "Ohne Neuladen der Datenbank werden die Änderungen NICHT übernommen (obwohl sie in den Database Record geschrieben wurden).",
+    "settingsToSave": "Die folgenden Datenbankeinstellungen werden gespeichert:"
+  }
+}

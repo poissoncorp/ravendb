@@ -1,0 +1,11 @@
+{
+    "navigation": {
+        "previous": "Précédent",
+        "next": "Suivant"
+    },
+    "unsavedChanges": {
+        "title": "Modifications non enregistrées",
+        "message": "Vous avez des modifications non enregistrées. Les abandonner ?",
+        "confirm": "Abandonner"
+    }
+}

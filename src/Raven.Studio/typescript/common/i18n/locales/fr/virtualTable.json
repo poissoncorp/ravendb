@@ -1,0 +1,96 @@
+{
+    "table": {
+        "defaultItemsName": "éléments",
+        "loadError": "Impossible de charger les {{itemsName}}.",
+        "retry": "Réessayer",
+        "fetchRowsError": "Impossible de récupérer les lignes",
+        "noResults": "Aucun résultat",
+        "scrollToTop": "Remonter en haut",
+        "domLimit": "Vous avez atteint la fin du DOM. Utilisez une requête pour trouver d'autres {{itemsName}}",
+        "domLimit_canPaginate": "Vous avez atteint la fin du DOM. <button>Activez la pagination</button> pour récupérer d'autres {{itemsName}}"
+    },
+    "head": {
+        "pinnedColumn": "Colonne épinglée"
+    },
+    "columnSettings": {
+        "sortAscending": "Trier de A à Z",
+        "sortDescending": "Trier de Z à A",
+        "title": "Paramètres de la colonne",
+        "filterLabel": "Filtrer la colonne",
+        "filterPlaceholder": "Rechercher...",
+        "filterPlaceholder_number": "p. ex. > 100 ou 10..20",
+        "clearFilter": "Effacer le filtre"
+    },
+    "pagination": {
+        "noRows": "Aucune ligne",
+        "noRows_withTotal": "Aucune ligne sur {{total}}",
+        "rowsRange": "{{first}}-{{last}}",
+        "rowsRange_withTotal": "{{first}}-{{last}} sur {{total}}",
+        "rowsPerPage": "Lignes par page",
+        "firstPage": "Première page",
+        "previousPage": "Page précédente",
+        "pageOfTotal": "<prefix>Page</prefix><input/><suffix>sur {{total}}</suffix>",
+        "pageInput": "Page",
+        "nextPage": "Page suivante",
+        "lastPage": "Dernière page"
+    },
+    "columns": {
+        "preview": "Aperçu",
+        "flags": "Flags"
+    },
+    "flags": {
+        "attachments": "Pièces jointes",
+        "revisions": "Révisions",
+        "counters": "Compteurs",
+        "timeSeries": "Séries temporelles",
+        "archived": "Archivé",
+        "shard": "Shard {{shardNumber}}"
+    },
+    "cells": {
+        "utcLabel": "UTC :",
+        "relativeLabel": "Relatif :",
+        "actions": "Actions",
+        "copyToClipboard": "Copier dans le presse-papiers",
+        "dateCopied": "La date a été copiée dans le presse-papiers",
+        "itemCopied": "L'élément a été copié dans le presse-papiers",
+        "valueLoadError": "Impossible de charger la valeur : {{message}}",
+        "valueMissing": "La valeur n'existe plus",
+        "showPreview": "Afficher l'aperçu",
+        "documentTitle": "Document : <strong>{{id}}</strong>",
+        "documentTitle_sharded": "Document : <strong>{{id}} (shard #{{shardNumber}})</strong>",
+        "documentPreview": "Aperçu du document",
+        "jsonPreview": "Aperçu",
+        "close": "Fermer"
+    },
+    "customColumns": {
+        "parseError": "Impossible d'analyser l'expression : {{message}}",
+        "evaluateError": "Impossible d'évaluer l'expression : {{message}}"
+    },
+    "displaySettings": {
+        "title": "Paramètres de disposition des colonnes",
+        "addCustomColumn": "Ajouter une colonne personnalisée",
+        "selectAll": "Tout sélectionner",
+        "pinned": "Épinglées",
+        "resetToDefault": "Rétablir par défaut",
+        "applyTitle": "Appliquer les modifications",
+        "apply": "Appliquer",
+        "customColumnForm": {
+            "expressionLabel": "Expression de liaison",
+            "expressionPlaceholder": "p. ex. this.ShipTo.City",
+            "aliasLabel": "Alias",
+            "aliasPlaceholder": "Nom de la colonne",
+            "save": "Enregistrer la colonne",
+            "expressionRequired": "L'expression de liaison est obligatoire",
+            "aliasRequired": "L'alias est obligatoire"
+        },
+        "column": {
+            "dragToReorder": "Glisser pour réorganiser",
+            "alwaysVisible": "Cette colonne est toujours visible et ne peut pas être masquée",
+            "edit": "Modifier la colonne personnalisée",
+            "remove": "Supprimer la colonne personnalisée",
+            "cannotPin": "Cette colonne ne peut pas être épinglée",
+            "unpin": "Désépingler la colonne",
+            "pinToLeft": "Épingler la colonne à gauche"
+        }
+    }
+}

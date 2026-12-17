@@ -1,0 +1,1 @@
+{"restrictionsApplied":"次の制限が適用されています:","licensedUnder":"このサーバーは <a>AGPLv3</a> でライセンスされています","cpuLimit":"CPU コア数の上限: 3","ramLimit":"RAM の上限: 6 GB","availableUntil":"Studio は <strong>{{date}} UTC <icon/></strong> まで使用できます","availableUntilTooltip":"Studio は {{utcDate}} UTC (現地時間 {{localDate}}) まで使用できます。","getLicense":"ライセンスを取得","register":"登録"}

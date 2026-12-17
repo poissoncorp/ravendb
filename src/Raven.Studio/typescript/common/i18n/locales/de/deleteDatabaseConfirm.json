@@ -1,0 +1,35 @@
+{
+    "title_one": "{{count}} Datenbank wird gelöscht",
+    "title_other": "{{count}} Datenbanken werden gelöscht",
+    "encrypted": "Diese Datenbank ist verschlüsselt.",
+    "notEncrypted": "Diese Datenbank ist nicht verschlüsselt.",
+    "selectOption": "Wählen Sie unten eine Löschoption aus.",
+    "appliesToAll": "Die gewählte Option gilt für alle zu löschenden Datenbanken.",
+    "deletedFromAllNodes": "Die Datenbank wird von allen Knoten im Cluster gelöscht.",
+    "keepFiles": {
+        "title": "Löschen und Dateien behalten",
+        "filesUntouched": "Die physischen Dateien bleiben unverändert auf dem Datenträger.",
+        "exportAdvice": "Exportieren Sie diese Daten bei Bedarf vor dem Löschen.",
+        "dataNotRecovered": "<i>Datenbankkonfiguration, Identities &amp; Compare-Exchange-Daten</i> werden nicht wiederhergestellt, wenn die Datenbank später erneut hinzugefügt wird. {{exportAdvice}}",
+        "secretKeyDeleted_one": "<i>Der geheime Schlüssel</i> der verschlüsselten Datenbank wird gelöscht.<br/>{{exportKey}}<br/><code>./rvn offline-operation get-key &lt;path-to-database-dir&gt;</code>",
+        "secretKeyDeleted_other": "<i>Die geheimen Schlüssel</i> der verschlüsselten Datenbanken werden gelöscht.<br/>{{exportKey}}<br/><code>./rvn offline-operation get-key &lt;path-to-database-dir&gt;</code>",
+        "exportKeyWithRvn": "Zum Exportieren verwenden Sie das Tool rvn:",
+        "exportButton": "Daten exportieren",
+        "exportButtonTitle": "Zur Ansicht „Datenbank exportieren“ wechseln",
+        "keepFilesButton": "Löschen und Dateien behalten",
+        "keepFilesButtonTitle": "Datenbank löschen und die physischen Datenbankdateien auf dem Datenträger behalten"
+    },
+    "deleteAll": {
+        "title": "Alle Daten löschen",
+        "filesDeleted": "Alle Dateien auf dem Datenträger werden gelöscht.",
+        "cannotBeUndone": "Dieser Vorgang kann nicht rückgängig gemacht werden.",
+        "button": "Alle Daten löschen",
+        "buttonTitle": "Alle Dateien auf dem Datenträger löschen"
+    },
+    "manageGroup": {
+        "singleNodeHint": "Um die Datenbank nur von einem einzelnen Knoten (oder mehreren Knoten) zu löschen, wechseln Sie zu",
+        "link": "Datenbankgruppe verwalten",
+        "linkTitle": "Zur Ansicht „Datenbankgruppe verwalten“ wechseln"
+    },
+    "cancelTitle": "Löschvorgang abbrechen"
+}

@@ -1,0 +1,84 @@
+{
+  "title": "クラスターのデバッグ",
+  "about": {
+    "intro": "クラスター内の各ノードについて、Raft コマンドログの状態とエントリを表示します。",
+    "summary": "<strong>概要</strong>:<br/>各ノードの Raft コマンドログに関する統計と、クラスター内の他のノードへの接続状態を表示します。",
+    "logEntries": "<strong>ログエントリ</strong>:<br/>各ノードのすべてのログエントリを一覧表示します。各エントリは、ログに追加された Raft コマンドとその状態を表します。サイズが 0 の場合、そのコマンドはノードでコミット済みです。"
+  },
+  "globalInfo": {
+    "term": "任期",
+    "clusterVersion": "クラスターのバージョン"
+  },
+  "node": "ノード {{nodeTag}}",
+  "currentNode": "現在",
+  "summary": {
+    "heading": "概要",
+    "rawJsonTitle": "Raft ログ情報とエントリの生データ (JSON) を表示",
+    "rolePhase": "ロール / フェーズ",
+    "rolePhaseInfo": {
+      "role": "ノードのロール:<br/>(<i>Leader、Follower、Candidate、Passive</i>)",
+      "phase": "Follower は現在のフェーズも表示します:<br/>(<i>Initial、Negotiation、Snapshot、Steady</i>)"
+    },
+    "unableToConnect": "接続できません",
+    "connectionIssue": "<icon/> {{nodeTag}} への接続に問題がありました",
+    "installingSnapshot": "{{role}} / スナップショットをインストール中",
+    "viewDetails": "詳細を表示",
+    "snapshotDialogTitle": "ノード {{nodeTag}} のクラスタースナップショットのインストール進行状況",
+    "progress": "進行状況",
+    "progressInfo": "ログ内の全コマンドのうち、ノードでコミットされた Raft コマンドの割合です。",
+    "firstEntryIndex": "最初のエントリのインデックス: <strong>{{index}}</strong>",
+    "lastCommitIndexDetail": "最後のコミットのインデックス: <strong>{{index}}</strong>",
+    "lastLogEntryIndex": "最後のログエントリのインデックス: <strong>{{index}}</strong>",
+    "queueSize": "キューのサイズ",
+    "queueSizeInfo": "ノードでコミット待ちの Raft コマンドの数です。",
+    "lastCommitIndex": "最後のコミットのインデックス",
+    "lastCommitIndexInfo": "ノードで最後にコミットされた Raft コマンドのインデックスです。",
+    "warning": "警告:",
+    "noCommits": "2 分以上コミットがありません",
+    "lastCommittedDate": "最終コミット日時",
+    "lastCommittedDateInfo": "ノードで最後の Raft コマンドがコミットされた時刻です。",
+    "notAvailable": "なし",
+    "lastAppendDate": "最終追加日時",
+    "lastAppendDateInfo": "最後のコマンドが Raft ログに追加された時刻です。",
+    "localVersion": "ローカルバージョン",
+    "localVersionInfo": {
+      "commandId": "各 Raft コマンドには ID 番号が割り当てられています (ログのインデックスとは別のものです)。新しい RavenDB バージョンでは、より大きなバージョン番号のコマンドが導入されることがあり、古いバージョンのノードはそれを認識できません。",
+      "highestVersion": "この値は、ノードが認識している Raft コマンドの最大バージョン番号です。"
+    },
+    "connection": "接続",
+    "connectionInfo": "クラスター内の他のノードへのノードの接続状態です。",
+    "connectionDetailsTitle": "クリックして接続の詳細を表示",
+    "connectionDialogTitle": "接続の詳細",
+    "criticalError": "クラスターの重大なエラー",
+    "viewError": "エラーを表示",
+    "goToNode": "エラーの詳細を表示するには、ノード {{nodeTag}} に移動してください。",
+    "criticalErrorNotFound": "重大なエラーのアラートが見つかりませんでした"
+  },
+  "snapshotInstallation": {
+    "time": "時刻",
+    "message": "メッセージ"
+  },
+  "entries": {
+    "heading": "ログエントリ",
+    "columns": {
+      "preview": "プレビュー",
+      "previewTitle": "項目のプレビューを表示",
+      "index": "インデックス",
+      "commandType": "コマンドの種類",
+      "created": "作成日時",
+      "size": "サイズ",
+      "term": "任期",
+      "status": "状態",
+      "statusCommitted": "コミット済み",
+      "statusAppended": "追加済み",
+      "deleteTitle": "ログエントリを削除"
+    },
+    "previewDialogTitle": "クラスターのログエントリ",
+    "deleteConfirm": {
+      "title": "ログエントリを削除しますか？",
+      "confirmText": "リスクを理解した上で削除",
+      "message": "インデックス <code>{{index}}</code> のログエントリを削除します。",
+      "warning": "Raft コマンドログからログエントリを削除すると、データの不整合やクラスターの不安定化を招くおそれがあります。すべてのノードが接続されていてネットワークエラーがない場合、この Raft コマンドはクラスター内のすべてのノードから削除されます。慎重に操作してください。"
+    }
+  }
+}

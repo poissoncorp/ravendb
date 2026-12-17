@@ -1,0 +1,212 @@
+{
+  "zone_local": "Lokal",
+  "zone_utc": "UTC",
+  "dateWithZone_local": "{{date}} (lokal)",
+  "dateWithZone_utc": "{{date}}Z (UTC)",
+  "valueNumber": "Wert Nr. {{index}}",
+  "aggregation": {
+    "first": "Erster",
+    "last": "Letzter",
+    "min": "Min",
+    "max": "Max",
+    "sum": "Summe",
+    "count": "Anzahl"
+  },
+  "header": {
+    "goToDocument": "Zum Dokument wechseln: {{documentId}}",
+    "timeSeriesLabel": "Zeitreihe",
+    "rawData": "Dies sind Rohdaten",
+    "rawDataInfo": {
+      "rawData": "Die folgenden Daten sind <strong>Zeitreihen-Rohdaten</strong>. Die Einträge können bei Bedarf bearbeitet werden.",
+      "aggregation": "Die Rohdaten können pro Zeitraum aggregiert werden, der in der Ansicht <a>Zeitreihen-Einstellungen</a> konfiguriert ist."
+    },
+    "rollupData": "Daten, die von <a>Zeitreihenrichtlinien</a> erzeugt wurden",
+    "rollupInfo": {
+      "notRawData": "Die folgenden Daten sind keine Rohdaten.",
+      "rolledUp": "Jeder Eintrag enthält <strong>Rollup-Daten</strong>, die für einen <strong>bestimmten Zeitraum</strong> aggregiert wurden, der durch eine <a>Zeitreihenrichtlinie</a> festgelegt ist.",
+      "availability": "Die Rollup-Daten sind erst verfügbar, wenn der in der Richtlinie festgelegte Aggregationszeitraum abgelaufen ist."
+    },
+    "moreThanFiveValues": "Die Einträge dieser Zeitreihe haben mehr als 5 Werte. Die <a>Rollup-Richtlinien</a> erzeugen keine Daten."
+  },
+  "toolbar": {
+    "creatingNew": "<wird neu erstellt>",
+    "newEntryTitle": "Neuen Eintrag zur Zeitreihe {{name}} hinzufügen",
+    "newEntry": "Neuer Eintrag",
+    "toggleDropdown": "Dropdown-Menü umschalten",
+    "addTimeSeries": "Neue Zeitreihe hinzufügen",
+    "deleteButton_all": "Alle löschen",
+    "deleteButton_range": "Bereich löschen",
+    "deleteButton_selection": "Auswahl löschen",
+    "timezoneTitle": "Zeitzone, in der die folgenden Zeitstempel angezeigt werden",
+    "timezone": "Zeitzone:",
+    "utcTitle": "Zeitstempel in UTC anzeigen (so werden die Daten gespeichert)",
+    "localTitle": "Zeitstempel in der lokalen Zeitzone Ihres Browsers anzeigen",
+    "filter": "Filtern",
+    "plot": "Diagramm",
+    "plotRawTitle": "Zeitreihe als Rohdaten darstellen (ohne Gruppierung)",
+    "plotRaw": "Rohdaten",
+    "plotGrouped": {
+      "secondsTitle": "Zeitreihe nach Sekunden gruppiert darstellen",
+      "seconds": "Nach Sekunden gruppiert",
+      "minutesTitle": "Zeitreihe nach Minuten gruppiert darstellen",
+      "minutes": "Nach Minuten gruppiert",
+      "hoursTitle": "Zeitreihe nach Stunden gruppiert darstellen",
+      "hours": "Nach Stunden gruppiert",
+      "daysTitle": "Zeitreihe nach Tagen gruppiert darstellen",
+      "days": "Nach Tagen gruppiert",
+      "monthsTitle": "Zeitreihe nach Monaten gruppiert darstellen",
+      "months": "Nach Monaten gruppiert",
+      "quartersTitle": "Zeitreihe nach Quartalen gruppiert darstellen",
+      "quarters": "Nach Quartalen gruppiert",
+      "yearsTitle": "Zeitreihe nach Jahren gruppiert darstellen",
+      "years": "Nach Jahren gruppiert"
+    },
+    "plotQueryName": "Zeitreihe: {{name}} (Dokument-ID: {{documentId}})"
+  },
+  "grid": {
+    "edit": "Bearbeiten",
+    "editTitle": "Element bearbeiten",
+    "date_local": "Datum (lokal)",
+    "date_utc": "Datum (UTC)",
+    "aggregatedValueNumber": "{{aggregation}} (Wert Nr. {{index}})",
+    "notAvailable": "n. v.",
+    "tag": "Tag",
+    "empty": "Noch keine Einträge."
+  },
+  "notFound": "Die Zeitreihe wurde nicht gefunden: {{name}}",
+  "unableToFind": "Die Zeitreihe mit dem Namen {{name}} wurde nicht gefunden.",
+  "deletedValues": "Die Zeitreihenwerte wurden gelöscht.",
+  "filterBadge": {
+    "between_local": "Zwischen {{start}} und {{end}} (lokal)",
+    "between_utc": "Zwischen {{start}} und {{end}} (UTC)",
+    "before_local": "Vor {{end}} (lokal)",
+    "before_utc": "Vor {{end}} (UTC)",
+    "after_local": "Nach {{start}} (lokal)",
+    "after_utc": "Nach {{start}} (UTC)",
+    "editTitle": "Filter bearbeiten",
+    "clearTitle": "Filter zurücksetzen"
+  },
+  "filterModal": {
+    "title": "Zeitreihe filtern",
+    "description": "Datenpunkte filtern, die zwischen dem angegebenen Start- und Endzeitstempel liegen.",
+    "completeRange": "Vervollständigen Sie den Bereich, um den Filter anzuwenden.",
+    "apply": "Filter anwenden"
+  },
+  "rangePicker": {
+    "presets": {
+      "today": "Heute",
+      "last3Days": "Letzte 3 Tage",
+      "last7Days": "Letzte 7 Tage",
+      "thisWeek": "Diese Woche",
+      "thisMonth": "Dieser Monat",
+      "lastYear": "Letztes Jahr",
+      "untilToday": "Bis heute",
+      "until3DaysAgo": "Bis vor 3 Tagen",
+      "until7DaysAgo": "Bis vor 7 Tagen",
+      "until30DaysAgo": "Bis vor 30 Tagen",
+      "untilStartOfWeek": "Bis Wochenbeginn",
+      "untilStartOfMonth": "Bis Monatsbeginn",
+      "untilStartOfYear": "Bis Jahresbeginn",
+      "sinceToday": "Seit heute",
+      "since3DaysAgo": "Seit 3 Tagen",
+      "since7DaysAgo": "Seit 7 Tagen",
+      "since30DaysAgo": "Seit 30 Tagen",
+      "sinceStartOfWeek": "Seit Wochenbeginn",
+      "sinceStartOfMonth": "Seit Monatsbeginn",
+      "sinceStartOfYear": "Seit Jahresbeginn"
+    },
+    "timezone": "Zeitzone",
+    "mode": {
+      "between": "Zwischen",
+      "before": "Vor",
+      "after": "Nach"
+    },
+    "startDate": "Startdatum",
+    "endDate": "Enddatum",
+    "date": "Datum",
+    "time": "Uhrzeit",
+    "endBeforeStart": "Das Enddatum darf nicht vor dem Startdatum liegen.",
+    "summary": {
+      "between_local": "Umfasst alle Einträge zwischen <strong>{{start}}</strong> und <strong>{{end}}</strong> (lokal).",
+      "between_utc": "Umfasst alle Einträge zwischen <strong>{{start}}</strong> und <strong>{{end}}</strong> (UTC).",
+      "before_local": "Umfasst alle Einträge vor <strong>{{end}}</strong> (lokal).",
+      "before_utc": "Umfasst alle Einträge vor <strong>{{end}}</strong> (UTC).",
+      "after_local": "Umfasst alle Einträge nach <strong>{{start}}</strong> (lokal).",
+      "after_utc": "Umfasst alle Einträge nach <strong>{{start}}</strong> (UTC)."
+    }
+  },
+  "datePicker": {
+    "previousMonth": "Vorheriger Monat",
+    "month": "Monat",
+    "year": "Jahr",
+    "nextMonth": "Nächster Monat"
+  },
+  "timePicker": {
+    "hour": "Stunde",
+    "minute": "Min",
+    "second": "Sek",
+    "now": "Jetzt",
+    "apply": "Übernehmen"
+  },
+  "deleteRangeModal": {
+    "title": "Bereich löschen",
+    "description": "Alle Datenpunkte im angegebenen Bereich werden dauerhaft aus <strong>{{name}}</strong> gelöscht. Dieser Vorgang kann nicht rückgängig gemacht werden.",
+    "checkingCount": "Es wird geprüft, wie viele Einträge in diesem Bereich liegen…",
+    "countFailed": "Die Anzahl der Einträge in diesem Bereich konnte nicht ermittelt werden. Sie können trotzdem löschen, die Anzahl ist jedoch unbekannt.",
+    "emptyRange": "In diesem Bereich liegen keine Einträge, es gibt also nichts zu löschen.",
+    "willBeDeleted_one": "<strong>{{formattedCount}} Eintrag</strong> wird gelöscht.",
+    "willBeDeleted_other": "<strong>{{formattedCount}} Einträge</strong> werden gelöscht.",
+    "tooManyToCount": "Dieser Bereich enthält mehr Einträge, als hier gezählt werden können.",
+    "deleting": {
+      "between_local": "Sie löschen die Einträge von {{start}} bis {{end}} (lokal), einschließlich beider Grenzen.",
+      "between_utc": "Sie löschen die Einträge von {{start}} bis {{end}} (UTC), einschließlich beider Grenzen.",
+      "upTo_local": "Sie löschen alle Einträge bis einschließlich {{end}} (lokal).",
+      "upTo_utc": "Sie löschen alle Einträge bis einschließlich {{end}} (UTC).",
+      "from_local": "Sie löschen alle Einträge ab {{start}} (lokal).",
+      "from_utc": "Sie löschen alle Einträge ab {{start}} (UTC).",
+      "all": "Sie löschen alle Einträge."
+    },
+    "narrowRange": "Grenzen Sie den Bereich ein, um die genaue Anzahl zu sehen.",
+    "cannotBeUndone": "Dieser Vorgang kann nicht rückgängig gemacht werden.",
+    "completeRange": "Vervollständigen Sie den Bereich, um zu löschen.",
+    "noEntries": "In diesem Bereich liegen keine Einträge.",
+    "deletingProgress": "Wird gelöscht…",
+    "deleteButton": "Bereich löschen",
+    "deleteCount_one": "{{formattedCount}} Eintrag löschen",
+    "deleteCount_other": "{{formattedCount}} Einträge löschen"
+  },
+  "deleteDialog": {
+    "title": "Zeitreiheneinträge löschen",
+    "deletingAll": "Sie löschen <strong>alle</strong> Einträge der Zeitreihe <strong>{{name}}</strong>.",
+    "deletingSelection_one": "Sie löschen <strong>{{formattedCount}}</strong> Eintrag der Zeitreihe <strong>{{name}}</strong>.",
+    "deletingSelection_other": "Sie löschen <strong>{{formattedCount}}</strong> Einträge der Zeitreihe <strong>{{name}}</strong>."
+  },
+  "entry": {
+    "documentId": "Dokument-ID",
+    "createIncremental": "Inkrementelle Zeitreihe erstellen",
+    "incrementalInfo": {
+      "incremental": "Eine <strong>inkrementelle Zeitreihe</strong> erlaubt es, Werte um ein Delta zu erhöhen oder zu verringern.<br/>Der Gesamtwert ist der zusammengeführte Inhalt aller Knoten.",
+      "regular": "Bei einer <strong>regulären Zeitreihe</strong> überschreiben geänderte Werte den aktuellen Wert."
+    },
+    "seriesName": "Reihenname",
+    "seriesNamePlaceholder_incremental": "INC:Zeitreihenname",
+    "seriesNamePlaceholder_regular": "Zeitreihenname",
+    "timestamp": "Zeitstempel",
+    "timestampPlaceholder": "Zeitstempel eingeben",
+    "localAddon": "(lokal)",
+    "invalidDate": "Ungültiges Datum",
+    "tag": "Tag",
+    "tagPlaceholder": "Tag eingeben (optional)",
+    "showValuesPerNode": "Werte pro Knoten anzeigen",
+    "values": "Werte",
+    "removeValue": "Wert entfernen",
+    "totalValue": "Gesamtwert",
+    "incrementBy": "Erhöhen um",
+    "node": "Knoten {{nodeTag}}",
+    "databaseId": "Datenbank-ID: {{databaseId}}",
+    "addValue": "Wert hinzufügen",
+    "rollupNote": "Hinweis: Die Werte dieser Zeitreihe sind das Ergebnis einer vordefinierten Rollup-Richtlinie.",
+    "rollupImpact": "Das Bearbeiten oder Löschen eines Werts kann sich auf andere Aggregationen und Abfragen auswirken.",
+    "tooManyValues": "Warnung: Für eine Zeitreihe werden keine aggregierten Rollup-Daten erstellt, wenn ein Eintrag mehr als 5 Werte hat."
+  }
+}

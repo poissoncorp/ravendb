@@ -1,0 +1,12 @@
+{
+  "title": "シャードへのノードの追加",
+  "nodeTag": "ノードタグ",
+  "node": "ノード {{nodeTag}}",
+  "selectClusterNode": "クラスターノードを選択",
+  "mentorTooltip": "メンターノードは、新しく追加されたノードへのデータのレプリケーションを担当します",
+  "setPreferredMentor": "優先メンターノードを設定する",
+  "preferredMentor": "優先メンター",
+  "selectPreferredMentor": "優先メンターを選択",
+  "encryptionConfiguration": "暗号化の構成",
+  "addNode": "ノードを追加"
+}

@@ -1,0 +1,117 @@
+{
+  "heading_new": "新增 Replication Sink",
+  "heading_edit": "編輯 Replication Sink",
+  "licenseRestricted": "目前的授權不支援此功能。<br /><a href='{{upgradeUrl}}' target='_blank'>升級方案</a>後即可使用。",
+  "cancelTitle": "返回持續性工作檢視",
+  "importConfigurationTitle": "從在 Hub 上建立的組態檔匯入組態",
+  "importConfiguration": "從 Hub 匯入組態",
+  "importConfigurationInvalid": "組態格式無效",
+  "importConfigurationParseFailed": "無法剖析組態",
+  "task": {
+    "nameLabel": "Sink 工作名稱",
+    "namePlaceholder": "輸入 Sink 工作的描述性名稱（選填）",
+    "hubNameLabel": "Hub 工作名稱",
+    "hubNamePlaceholder": "輸入 Replication Hub 工作名稱",
+    "stateLabel": "工作狀態",
+    "stateEnabled": "已啟用",
+    "stateDisabled": "已停用",
+    "responsibleNodeShardedTitle": "分片資料庫不支援",
+    "responsibleNodeTitle": "開啟後可為工作指定負責節點",
+    "responsibleNodeToggle": "指定負責節點",
+    "allowHubToSink": "允許從 Hub 複寫到 Sink",
+    "allowSinkToHub": "允許從 Sink 複寫到 Hub"
+  },
+  "connectionString": {
+    "createNew": "新增 RavenDB 連接字串",
+    "label": "連接字串",
+    "noneDefinedTitle": "尚未定義連接字串",
+    "select": "選取連接字串",
+    "destinationDb": "目的地資料庫：",
+    "noneDefinedYet": "尚未定義連接字串"
+  },
+  "testConnection": {
+    "success": "已成功連線到節點",
+    "failed": "連線測試失敗！",
+    "hideDetails": "隱藏詳細資料",
+    "showDetails": "顯示詳細資料",
+    "aboutError": "關於此錯誤",
+    "endpoints": "每部 RavenDB 伺服器都有 HTTP 和 TCP 兩個端點。HTTP 端點用於系統管理和用戶端與伺服器之間的 REST 請求，TCP 端點用於伺服器之間的通訊和用戶端與伺服器之間的進階通訊。",
+    "tcpAfterHttp": "只有 HTTP 連線成功後，才會測試 TCP 端點的連線。",
+    "tcpFailed": "目前的伺服器似乎可以透過 HTTP 連線到目的地伺服器，但無法透過 TCP 連線。",
+    "httpFailed": "目前的伺服器似乎無法透過 HTTP 連線到目的地節點。",
+    "verify": "請確認：",
+    "urlCorrect": "URL 正確無誤",
+    "serversRunning": "RavenDB 和目的地機器均已啟動並正常運作",
+    "noFirewall": "兩部機器上的防火牆設定均未封鎖該 URL 的存取",
+    "noNetworkIssues": "沒有網路組態封鎖通訊"
+  },
+  "access": {
+    "heading": "複寫存取",
+    "nameLabel": "存取名稱",
+    "namePlaceholder": "輸入複寫存取的名稱"
+  },
+  "certificate": {
+    "sourceLabel": "憑證來源",
+    "sourceTitle": "選取憑證來源",
+    "provideOwn": "使用自己的憑證",
+    "useServer": "使用伺服器憑證",
+    "info": {
+      "authenticate": "此憑證用於在連線到 Hub 時驗證 Sink 的身分。",
+      "keys": "Sink 同時保存<strong>公開金鑰和私密金鑰</strong>。",
+      "matchingKey": "Hub 工作必須包含與之相符的公開金鑰。"
+    },
+    "download": "下載",
+    "downloadInfo": {
+      "serverCertificates": "將叢集的伺服器憑證下載為 *.pfx 檔案。",
+      "publicKeysOnly": "僅下載公開金鑰。"
+    },
+    "fileLabel": "憑證檔案",
+    "filePlaceholder": "上傳 *.pfx 檔案，或從 Hub 匯入組態",
+    "browse": "瀏覽",
+    "passphraseLabel": "憑證密碼片語",
+    "label": "憑證",
+    "thumbprintTitle": "憑證指紋",
+    "removeTitle": "移除憑證",
+    "validFrom": "生效時間",
+    "expiration": "到期時間"
+  },
+  "paths": {
+    "heading": "依 ID 路徑篩選要複寫的文件",
+    "hubToSinkLabel": "從 Hub 到 Sink",
+    "hubToSinkInfo": {
+      "allowed": "這些 ID 路徑決定了 <strong>Sink 允許 Hub 傳送哪些文件</strong>。",
+      "hubDefinition": "只有這些路徑在 Hub 工作定義中也被允許時，文件才會從 Hub 傳送。"
+    },
+    "placeholder": "輸入文件 ID 路徑。使用 <path>/* 表示所有子路徑。",
+    "addPath": "新增路徑",
+    "removeTitle": "移除前綴路徑",
+    "useForBothDirections": "雙向使用上述路徑（<i>Hub 到 Sink</i>）",
+    "sinkToHubLabel": "從 Sink 到 Hub",
+    "sinkToHubInfo": {
+      "allowed": "這些 ID 路徑決定了<strong>允許從此 Sink 向 Hub 傳送哪些文件</strong>。",
+      "hubDefinition": "只有這些路徑在 Hub 工作定義中也被允許時，文件才會傳送到 Hub。"
+    },
+    "allChildPathsInfo": "若要傳送某路徑下的所有文件，請使用 <code>&lt;path&gt;/*</code> 或 <code>&lt;path&gt;-*</code>",
+    "sameAsHubToSink": "與 <i>Hub 到 Sink</i> 相同"
+  },
+  "about": {
+    "definition": "定義 <strong>Replication Sink</strong> 工作，在此資料庫與位於另一個 RavenDB 叢集中的中央 Replication Hub 之間建立通訊通道。",
+    "initiatedBySink": "與 Hub 的連線一律由 Sink 發起。",
+    "multipleSinks": "多個 Sink 可以連線到同一個 Replication Hub。",
+    "bidirectional": "資料複寫可以是雙向的。",
+    "replicatedData": "僅複寫文件及其相關資料（附件、修訂、計數器和時間序列）。",
+    "secureServer": "在安全的伺服器上執行時：",
+    "replicationAccess": "<strong>複寫存取</strong>：<br/>在 Sink 工作上設定複寫存取定義，其中的憑證供 Sink 工作驗證身分並與 Replication Hub 建立連線。",
+    "filteredReplication": "<strong>篩選複寫</strong>：<br/>在存取定義中，可以依 ID 路徑篩選要複寫的文件。",
+    "sinkToHub": "<strong>從 Sink 到 Hub 的複寫</strong>僅在安全的伺服器上可用。",
+    "taskDefinition": "工作定義包括：",
+    "connectionString": "指向 Replication Hub 的連接字串。",
+    "direction": "複寫方向設定。",
+    "accessDefinition": "複寫存取定義。",
+    "responsibleNode": "可以指定負責處理此工作的節點。",
+    "docsLink": "說明文件 - Replication Sink"
+  },
+  "featureAvailability": {
+    "replicationSink": "Replication Sink"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "accessForbidden": "Acesso negado. Redirecionando para a tela de bancos de dados.",
+  "unsavedChanges": {
+    "title": "Alterações não salvas",
+    "message": "Há alterações não salvas. Como deseja continuar?",
+    "discard": "Descartar as alterações",
+    "stay": "Permanecer nesta página"
+  },
+  "unsavedData": "Há dados não salvos."
+}

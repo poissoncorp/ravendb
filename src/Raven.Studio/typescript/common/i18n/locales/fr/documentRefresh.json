@@ -1,0 +1,15 @@
+{
+    "title": "Actualisation des documents",
+    "loadError": "Impossible de charger l'actualisation des documents",
+    "saveSuccess": "La configuration de l'actualisation a été enregistrée.",
+    "enableSwitch": "Activer l'actualisation des documents",
+    "about": {
+        "intro": "Lorsque l'<strong>actualisation des documents</strong> est activée :",
+        "scanItem": "Le serveur analyse la base de données selon la <strong>fréquence</strong> indiquée, à la recherche des documents à actualiser.",
+        "metadataItem": "Tout document dont la propriété de métadonnées <code>@refresh</code> est échue au moment de l'analyse est modifié : cette propriété est supprimée.",
+        "triggerItem": "Cette modification déclenche tous les traitements liés au document, comme la réindexation ou la participation à une tâche en cours (p. ex. réplication, ETL, abonnements), selon votre configuration.",
+        "exampleLabel": "Exemple de document planifié pour l'actualisation :",
+        "docsLink": "Documentation - Actualisation des documents"
+    },
+    "minCheckFrequency": "Fréquence minimale de vérification (h)"
+}

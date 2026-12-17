@@ -1,0 +1,209 @@
+{
+ "zone_local": "ローカル",
+ "zone_utc": "UTC",
+ "dateWithZone_local": "{{date}} (ローカル)",
+ "dateWithZone_utc": "{{date}}Z (UTC)",
+ "valueNumber": "値 #{{index}}",
+ "aggregation": {
+  "first": "最初",
+  "last": "最後",
+  "min": "最小",
+  "max": "最大",
+  "sum": "合計",
+  "count": "件数"
+ },
+ "header": {
+  "goToDocument": "ドキュメントに移動: {{documentId}}",
+  "timeSeriesLabel": "時系列",
+  "rawData": "これは生データです",
+  "rawDataInfo": {
+   "rawData": "以下のデータは<strong>時系列の生データ</strong>です。エントリは必要に応じて編集できます。",
+   "aggregation": "生データは、<a>時系列の設定</a>画面で構成した期間ごとに集計できます。"
+  },
+  "rollupData": "<a>時系列ポリシー</a>によって生成されたデータ",
+  "rollupInfo": {
+   "notRawData": "以下のデータは生データではありません。",
+   "rolledUp": "各エントリは、<a>時系列ポリシー</a>で定義された<strong>特定の期間</strong>について集計された<strong>ロールアップデータ</strong>です。",
+   "availability": "ロールアップデータは、ポリシーで定義された集計期間が終了してから利用できます。"
+  },
+  "moreThanFiveValues": "この時系列のエントリには 6 個以上の値があります。<a>ロールアップポリシー</a>ではデータが生成されません。"
+ },
+ "toolbar": {
+  "creatingNew": "<新規作成中>",
+  "newEntryTitle": "時系列 {{name}} に新しいエントリを追加します",
+  "newEntry": "新しいエントリ",
+  "toggleDropdown": "ドロップダウンを切り替え",
+  "addTimeSeries": "新しい時系列を追加",
+  "deleteButton_all": "すべて削除",
+  "deleteButton_range": "範囲を削除",
+  "deleteButton_selection": "選択を削除",
+  "timezoneTitle": "以下のタイムスタンプの表示に使用するタイムゾーン",
+  "timezone": "タイムゾーン:",
+  "utcTitle": "タイムスタンプを UTC で表示します (データの保存形式)",
+  "localTitle": "タイムスタンプをブラウザーのローカルタイムゾーンで表示します",
+  "filter": "フィルター",
+  "plot": "グラフ",
+  "plotRawTitle": "時系列を生データとしてグラフ化します (グループ化なし)",
+  "plotRaw": "生データ",
+  "plotGrouped": {
+   "secondsTitle": "時系列を秒単位でグループ化してグラフ化します",
+   "seconds": "秒単位でグループ化",
+   "minutesTitle": "時系列を分単位でグループ化してグラフ化します",
+   "minutes": "分単位でグループ化",
+   "hoursTitle": "時系列を時間単位でグループ化してグラフ化します",
+   "hours": "時間単位でグループ化",
+   "daysTitle": "時系列を日単位でグループ化してグラフ化します",
+   "days": "日単位でグループ化",
+   "monthsTitle": "時系列を月単位でグループ化してグラフ化します",
+   "months": "月単位でグループ化",
+   "quartersTitle": "時系列を四半期単位でグループ化してグラフ化します",
+   "quarters": "四半期単位でグループ化",
+   "yearsTitle": "時系列を年単位でグループ化してグラフ化します",
+   "years": "年単位でグループ化"
+  },
+  "plotQueryName": "時系列: {{name}} (ドキュメント ID: {{documentId}})"
+ },
+ "grid": {
+  "edit": "編集",
+  "editTitle": "項目を編集",
+  "date_local": "日付 (ローカル)",
+  "date_utc": "日付 (UTC)",
+  "aggregatedValueNumber": "{{aggregation}} (値 #{{index}})",
+  "notAvailable": "なし",
+  "tag": "タグ",
+  "empty": "エントリはまだありません。"
+ },
+ "notFound": "時系列が見つかりませんでした: {{name}}",
+ "unableToFind": "名前 {{name}} の時系列が見つかりませんでした",
+ "deletedValues": "時系列の値を削除しました",
+ "filterBadge": {
+  "between_local": "{{start}} から {{end}} まで (ローカル)",
+  "between_utc": "{{start}} から {{end}} まで (UTC)",
+  "before_local": "{{end}} より前 (ローカル)",
+  "before_utc": "{{end}} より前 (UTC)",
+  "after_local": "{{start}} より後 (ローカル)",
+  "after_utc": "{{start}} より後 (UTC)",
+  "editTitle": "フィルターを編集",
+  "clearTitle": "フィルターを解除"
+ },
+ "filterModal": {
+  "title": "時系列をフィルター",
+  "description": "指定した開始と終了のタイムスタンプの範囲内にあるデータポイントを絞り込みます。",
+  "completeRange": "範囲を指定すると適用できます。",
+  "apply": "フィルターを適用"
+ },
+ "rangePicker": {
+  "presets": {
+   "today": "今日",
+   "last3Days": "過去 3 日間",
+   "last7Days": "過去 7 日間",
+   "thisWeek": "今週",
+   "thisMonth": "今月",
+   "lastYear": "過去 1 年",
+   "untilToday": "今日まで",
+   "until3DaysAgo": "3 日前まで",
+   "until7DaysAgo": "7 日前まで",
+   "until30DaysAgo": "30 日前まで",
+   "untilStartOfWeek": "週の初めまで",
+   "untilStartOfMonth": "月の初めまで",
+   "untilStartOfYear": "年の初めまで",
+   "sinceToday": "今日から",
+   "since3DaysAgo": "3 日前から",
+   "since7DaysAgo": "7 日前から",
+   "since30DaysAgo": "30 日前から",
+   "sinceStartOfWeek": "週の初めから",
+   "sinceStartOfMonth": "月の初めから",
+   "sinceStartOfYear": "年の初めから"
+  },
+  "timezone": "タイムゾーン",
+  "mode": {
+   "between": "期間を指定",
+   "before": "より前",
+   "after": "より後"
+  },
+  "startDate": "開始日",
+  "endDate": "終了日",
+  "date": "日付",
+  "time": "時刻",
+  "endBeforeStart": "終了日は開始日以降にしてください。",
+  "summary": {
+   "between_local": "<strong>{{start}}</strong> から <strong>{{end}}</strong> までのすべてのエントリが対象です (ローカル)。",
+   "between_utc": "<strong>{{start}}</strong> から <strong>{{end}}</strong> までのすべてのエントリが対象です (UTC)。",
+   "before_local": "<strong>{{end}}</strong> より前のすべてのエントリが対象です (ローカル)。",
+   "before_utc": "<strong>{{end}}</strong> より前のすべてのエントリが対象です (UTC)。",
+   "after_local": "<strong>{{start}}</strong> より後のすべてのエントリが対象です (ローカル)。",
+   "after_utc": "<strong>{{start}}</strong> より後のすべてのエントリが対象です (UTC)。"
+  }
+ },
+ "datePicker": {
+  "previousMonth": "前の月",
+  "month": "月",
+  "year": "年",
+  "nextMonth": "次の月"
+ },
+ "timePicker": {
+  "hour": "時",
+  "minute": "分",
+  "second": "秒",
+  "now": "現在",
+  "apply": "適用"
+ },
+ "deleteRangeModal": {
+  "title": "範囲を削除",
+  "description": "<strong>{{name}}</strong> から、指定した範囲内のすべてのデータポイントを完全に削除します。この操作は元に戻せません。",
+  "checkingCount": "この範囲に一致するエントリ数を確認しています…",
+  "countFailed": "この範囲に一致するエントリ数を確認できませんでした。削除は可能ですが、件数は不明です。",
+  "emptyRange": "この範囲に一致するエントリがないため、削除するものはありません。",
+  "willBeDeleted_other": "<strong>{{formattedCount}} 件のエントリ</strong>が削除されます。",
+  "tooManyToCount": "この範囲にはここで数えられる件数を超えるエントリがあります。",
+  "deleting": {
+   "between_local": "{{start}} から {{end}} まで (ローカル) のエントリを、両端を含めて削除します。",
+   "between_utc": "{{start}} から {{end}} まで (UTC) のエントリを、両端を含めて削除します。",
+   "upTo_local": "{{end}} (ローカル) までのすべてのエントリを、その時点を含めて削除します。",
+   "upTo_utc": "{{end}} (UTC) までのすべてのエントリを、その時点を含めて削除します。",
+   "from_local": "{{start}} (ローカル) 以降のすべてのエントリを削除します。",
+   "from_utc": "{{start}} (UTC) 以降のすべてのエントリを削除します。",
+   "all": "すべてのエントリを削除します。"
+  },
+  "narrowRange": "範囲を絞ると正確な件数を確認できます。",
+  "cannotBeUndone": "この操作は元に戻せません。",
+  "completeRange": "範囲を指定すると削除できます。",
+  "noEntries": "この範囲に一致するエントリはありません。",
+  "deletingProgress": "削除中…",
+  "deleteButton": "範囲を削除",
+  "deleteCount_other": "{{formattedCount}} 件のエントリを削除"
+ },
+ "deleteDialog": {
+  "title": "時系列エントリを削除",
+  "deletingAll": "時系列 <strong>{{name}}</strong> の<strong>すべての</strong>エントリを削除します。",
+  "deletingSelection_other": "時系列 <strong>{{name}}</strong> の <strong>{{formattedCount}}</strong> 件のエントリを削除します。"
+ },
+ "entry": {
+  "documentId": "ドキュメント ID",
+  "createIncremental": "インクリメンタル時系列を作成",
+  "incrementalInfo": {
+   "incremental": "<strong>インクリメンタル時系列</strong>では、値を差分で増減できます。<br/>値の合計は、すべてのノードの内容をマージしたものです。",
+   "regular": "<strong>通常の時系列</strong>では、変更した値が現在の値を上書きします。"
+  },
+  "seriesName": "時系列名",
+  "seriesNamePlaceholder_incremental": "INC:時系列名",
+  "seriesNamePlaceholder_regular": "時系列名",
+  "timestamp": "タイムスタンプ",
+  "timestampPlaceholder": "タイムスタンプを入力",
+  "localAddon": "(ローカル)",
+  "invalidDate": "無効な日付です",
+  "tag": "タグ",
+  "tagPlaceholder": "タグを入力 (任意)",
+  "showValuesPerNode": "ノードごとの値を表示",
+  "values": "値",
+  "removeValue": "値を削除",
+  "totalValue": "合計値",
+  "incrementBy": "増分",
+  "node": "ノード {{nodeTag}}",
+  "databaseId": "データベース ID: {{databaseId}}",
+  "addValue": "値を追加",
+  "rollupNote": "注意: この時系列の値は、定義済みのロールアップポリシーによる結果です。",
+  "rollupImpact": "値を編集または削除すると、他の集計やクエリに影響する可能性があります。",
+  "tooManyValues": "警告: エントリに 6 個以上の値がある場合、その時系列では集計されたロールアップデータは作成されません。"
+ }
+}

@@ -1,0 +1,97 @@
+{
+  "heading_new": "新增嵌入生成",
+  "heading_edit": "編輯嵌入生成",
+  "about": {
+    "intro": "在此檢視中，可設定一個持續性工作，使用 AI 服務依文件內容生成嵌入。<br/>生成的嵌入儲存在專用集合中，可用於向量搜尋。",
+    "configurationIncludes": "組態包括：",
+    "destination": "<strong>目標 AI 服務：</strong><br/>選取<a>連接字串</a>，指定要使用的 AI 服務和模型。",
+    "sourceData": "<strong>來源資料：</strong><br/>選取來源集合。可直接從文件屬性中擷取文字，也可透過指令碼轉換文字。定義分割內容所用的分塊方法。",
+    "quantization": "<strong>量化方法：</strong><br/>選取儲存生成的嵌入所用的格式。",
+    "expiration": "<strong>嵌入到期：</strong><br/>設定生成的嵌入在資料庫中保留的時間長度。",
+    "queryTime": "<strong>查詢時設定：</strong><br/>向量搜尋查詢中使用的搜尋詞也會生成嵌入。可為這些嵌入設定分塊和快取到期。",
+    "ongoingProcessing": "<strong>持續處理：</strong><br/>所選集合中的文件每次被修改時，工作都會觸發，擷取更新後的文字並重新生成其嵌入。",
+    "overviewDocsLink": "說明文件 - 嵌入生成概觀",
+    "taskDocsLink": "說明文件 - 嵌入生成工作",
+    "chunkingDocsLink": "說明文件 - 分塊方法和 Token",
+    "quantizationDocsLink": "說明文件 - 量化選項"
+  },
+  "featureAvailability": {
+    "embeddedModel": "內嵌模型",
+    "externalModels": "外部模型"
+  },
+  "task": {
+    "nameLabel": "工作名稱",
+    "namePlaceholder": "輸入 AI 工作的描述性名稱",
+    "identifierLabel": "ID",
+    "identifierInfo": "用於文件路徑的唯一 ID。<br/>如未指定，將依工作名稱自動產生。",
+    "identifierPlaceholder": "輸入 ID（選填）",
+    "regenerateIdentifierTitle": "按一下以依工作名稱產生 ID",
+    "regenerateIdentifier": "重新產生",
+    "stateLabel": "工作狀態",
+    "stateEnabled": "已啟用",
+    "stateDisabled": "已停用",
+    "encryptedDatabase": "注意：資料庫 <strong>{{databaseName}}</strong> 已加密",
+    "allowNonEncryptedChannel": "允許工作使用未加密的通訊通道",
+    "responsibleNodeShardedTitle": "分片資料庫不支援",
+    "responsibleNodeTitle": "開啟以為工作設定負責節點",
+    "responsibleNodeToggle": "設定負責節點",
+    "connectionStringLabel": "連接字串",
+    "selectConnectionString": "選取連接字串",
+    "createConnectionString": "建立新的 AI 連接字串"
+  },
+  "testConnection": {
+    "title": "測試與 AI 服務的連線",
+    "button": "測試連線",
+    "connectionStringNotFound": "找不到連接字串",
+    "connectionStringNotFoundTitle": "警告",
+    "success": "已成功連線到伺服器",
+    "failed": "連線測試失敗：{{error}}",
+    "hideDetails": "隱藏詳細資料",
+    "showDetails": "顯示詳細資料"
+  },
+  "documentExpiration": {
+    "enable": "啟用文件到期",
+    "info": "此工作建立的嵌入會被快取。<br/>如需讓它們在指定時間長度後到期並被刪除，請啟用「文件到期」。"
+  },
+  "source": {
+    "collectionLabel": "集合",
+    "collectionPlaceholder": "選取（或輸入）集合",
+    "embeddingsSourceLabel": "嵌入來源",
+    "selectEmbeddingsSource": "選取嵌入來源",
+    "script": "指令碼",
+    "paths": "路徑",
+    "pathConfigurations": "路徑組態",
+    "sourceTextPath": "來源文字路徑",
+    "sourceTextPathPlaceholder": "輸入來源文字路徑",
+    "addPathConfiguration": "新增路徑組態",
+    "pathColumn": "路徑",
+    "removePathTitle": "移除路徑",
+    "scriptLabel": "指令碼",
+    "syntax": "語法"
+  },
+  "chunking": {
+    "chunkingMethod": "分塊方法",
+    "chunkingMethodInfo": "指令碼中未指定方法時，將使用所選的分塊方法作為預設值。",
+    "maxTokensPerChunk": "每塊最大 Token 數",
+    "overlapTokens": "重疊 Token 數",
+    "defaultPlaceholder": "預設：{{value}}",
+    "defaultValueInfo": "指令碼中未設定具體值時，將使用此值作為預設值。",
+    "overlapTokensApplicability": "僅當分塊方法為<br/><em>「純文字：依段落分割」</em>或<em>「Markdown：依段落分割」</em>時適用。"
+  },
+  "quantization": {
+    "label": "量化",
+    "info": "選取儲存 AI 模型所生成嵌入向量的格式：",
+    "single": "<code>Single</code> - 不量化。<br/>每個維度一個 32 位元浮點值。<br/>向量表示最精確。",
+    "int8": "<code>Int8</code> - 每個維度一個 8 位元整數值。<br/>儲存大小減少約 4 倍。<br/>效能良好，精確度有一定損失。",
+    "binary": "<code>Binary</code> - 每個維度 1 位元。<br/>儲存占用最小，搜尋速度極快，但精確度損失很大。適用於可接受粗略相似度的情境。"
+  },
+  "cacheExpiration": {
+    "label": "嵌入快取到期",
+    "info": "設定生成的嵌入在資料庫中保留的時間長度。"
+  },
+  "regenerateEmbeddings": "為所有文件重新生成嵌入",
+  "querying": {
+    "title": "查詢",
+    "info": "執行向量搜尋查詢時，也會依提供的<strong>搜尋詞</strong>生成嵌入，以便與已儲存的向量比較。<br/>以下選項適用於查詢中使用的搜尋詞。"
+  }
+}

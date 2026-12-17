@@ -1,0 +1,23 @@
+{
+  "timeElapsed": "Verstrichene Zeit:",
+  "operationFailed": "Vorgang fehlgeschlagen!",
+  "legend": {
+    "status": "Status",
+    "processed": "verarbeitet",
+    "total": "gesamt"
+  },
+  "documents": "Dokumente",
+  "stage": {
+    "processed": "Verarbeitet",
+    "skipped": "Übersprungen",
+    "processing": "In Verarbeitung",
+    "pending": "Ausstehend"
+  },
+  "trees": "Bäume",
+  "currentTree": "Aktueller Baum: {{treeName}}",
+  "entries": "Einträge",
+  "hideDetails": "Details ausblenden",
+  "showDetails": "Details anzeigen",
+  "copyErrorMessage": "Fehlermeldung kopieren",
+  "monitoring": "Monitoring (tail -f)"
+}

@@ -1,0 +1,91 @@
+{
+    "destinations": "目标位置",
+    "types": {
+        "local": "本地"
+    },
+    "testCredentials": "测试凭据",
+    "overrideViaScript": "通过外部脚本覆盖配置",
+    "remoteFolderName": "远程文件夹名称",
+    "editor": {
+        "destination": "目标位置",
+        "apply": "应用配置"
+    },
+    "panel": {
+        "stateEnabled": "已启用",
+        "stateDisabled": "已禁用",
+        "enable": "启用",
+        "disable": "禁用"
+    },
+    "script": {
+        "arguments": "参数",
+        "timeoutPlaceholder": "10000（默认）"
+    },
+    "local": {
+        "folderPath": "文件夹路径",
+        "backupDirectory": "备份目录",
+        "nodeTag": "节点标签：<strong>{{nodeTag}}</strong>",
+        "path": "路径：<strong>{{path}}</strong>",
+        "freeSpace": "可用空间：<strong>{{freeSpace}}</strong>",
+        "unreachable": "（路径无法访问）"
+    },
+    "aws": {
+        "region": "区域",
+        "regionSelectPlaceholder": "选择 AWS 区域",
+        "accessKey": "Access Key",
+        "secretKey": "Secret Key",
+        "secretKeyPlaceholder": "输入 Secret Key",
+        "sessionToken": "会话令牌"
+    },
+    "s3": {
+        "provider": "提供商",
+        "customServerUrl": "自定义服务器 URL",
+        "forcePathStyle": "强制路径样式",
+        "forcePathStyleInfo": "是否对 S3 对象强制使用路径样式 URL（例如 <code>https://{Server-URL}/{Bucket-Name}</code>，而不是 <code>https://{Bucket-Name}.{Server-URL}</code>）",
+        "disableChecksumInfo": "上传时禁用 S3 校验和验证",
+        "bucketName": "存储桶名称",
+        "storageClass": "存储类别"
+    },
+    "glacier": {
+        "vaultName": "Vault 名称"
+    },
+    "azure": {
+        "accountName": "账户名称",
+        "authentication": "身份验证",
+        "accountKey": "账户密钥",
+        "accountKeyPlaceholder": "输入账户密钥",
+        "sasToken": "SAS 令牌",
+        "sasTokenPlaceholder": "输入 SAS 令牌",
+        "storageContainer": "存储容器"
+    },
+    "googleCloud": {
+        "showCredentials": "显示凭据",
+        "hideCredentials": "隐藏凭据",
+        "bucket": "存储桶",
+        "namingGuidelines": "存储桶命名准则"
+    },
+    "ftp": {
+        "host": "服务器 URL",
+        "username": "用户名",
+        "password": "密码",
+        "passwordPlaceholder": "输入密码",
+        "certificate": "客户端证书",
+        "selectFile": "选择文件...",
+        "browse": "浏览"
+    },
+    "validation": {
+        "atLeastOneDestination": "请至少选择一个目标位置",
+        "awsRegionDash": "AWS 区域必须包含“-”，且不能以“-”开头或结尾",
+        "s3BucketStart": "存储桶名称必须以字母或数字开头",
+        "s3BucketEnd": "存储桶名称必须以字母或数字结尾",
+        "s3BucketConsecutivePeriods": "存储桶名称不能包含连续的句点",
+        "s3BucketIpAddress": "存储桶名称不能采用 IP 地址格式（例如 192.168.5.4）",
+        "azureContainerStart": "容器名称必须以字母或数字开头",
+        "azureContainerEnd": "容器名称必须以字母或数字结尾",
+        "azureContainerConsecutiveDashes": "容器名称中不允许出现连续的短横线",
+        "googleBucketLength": "存储桶名称必须包含 3 到 63 个字符。包含点的名称最多可包含 222 个字符，但以点分隔的每个部分不能超过 63 个字符",
+        "googleBucketAllowedCharacters": "存储桶名称只能包含小写字母、数字、短横线（-）、下划线（_）和点（.）",
+        "googleBucketStart": "存储桶名称必须以字母或数字开头",
+        "googleBucketEnd": "存储桶名称必须以字母或数字结尾",
+        "glacierVaultAllowedCharacters": "允许的字符为 a-z、A-Z、0-9、“_”（下划线）、“-”（连字符）和“.”（句点）"
+    }
+}

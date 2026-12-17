@@ -1,0 +1,15 @@
+{
+  "title": "Escolha a ação de forçar",
+  "allNodes": {
+    "heading": "Indexação paralela - todos os nós",
+    "description": "A implantação da indexação continuará no modo paralelo em todos os nós.",
+    "forceButton": "Forçar paralelo - todos"
+  },
+  "currentNode": {
+    "heading": "Indexação paralela - somente o nó atual",
+    "description": "A implantação da indexação somente neste nó continuará em paralelo com todos os outros nós.",
+    "otherNodesDescription": "A implantação da indexação em todos os outros nós continuará no modo Rolling.",
+    "forceButton": "Forçar paralelo - atual"
+  },
+  "close": "Fechar"
+}

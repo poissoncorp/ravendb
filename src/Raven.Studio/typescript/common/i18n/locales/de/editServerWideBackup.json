@@ -1,0 +1,81 @@
+{
+    "heading_new": "Neuer serverweiter Backup-Task",
+    "heading_edit": "Serverweiten Backup-Task bearbeiten",
+    "licenseRestrictedTooltip": "Mit Ihrer Lizenz ist diese Funktion nicht möglich.<br /><a>Plan upgraden</a>, um sie zu nutzen.",
+    "cancelTitle": "Zurück zur Ansicht „Serverweite Tasks“",
+    "taskName": "Task-Name",
+    "taskNamePlaceholder": "Name für den serverweiten Backup-Task eingeben",
+    "taskState": "Task-Status",
+    "stateEnabled": "Aktiviert",
+    "stateDisabled": "Deaktiviert",
+    "backupUploadMode": "Upload-Modus des Backups",
+    "backupType": "Backup-Typ",
+    "backupTypePlaceholder": "Backup-Typ auswählen...",
+    "snapshotNotSupportedInSharded": "Snapshots werden bei <icon/> Datenbanken mit Sharding nicht unterstützt",
+    "compressionAlgorithm": "Komprimierungsalgorithmus",
+    "compressionLevel": "Komprimierungsstufe",
+    "responsibleNodeTitle": "Aktivieren, um einen verantwortlichen Knoten für den Task festzulegen",
+    "setResponsibleNode": "Verantwortlichen Knoten festlegen",
+    "excludeIndexesTitle": "Nur die Index-Definitionen sichern. Die Indizes werden bei der Wiederherstellung aus diesen Definitionen neu aufgebaut.",
+    "excludeIndexes": "Indexdaten ausschließen",
+    "excludeDatabases": {
+        "title": "Datenbanken auswählen, die vom serverweiten Backup ausgeschlossen werden",
+        "label": "Datenbanken ausschließen",
+        "placeholder": "Auszuschließende Datenbank auswählen (oder eingeben)",
+        "add": "Datenbank hinzufügen",
+        "excludedHeading": "Ausgeschlossene Datenbanken:",
+        "removeTitle": "Datenbank entfernen",
+        "shardedTitle": "Snapshots werden bei Datenbanken mit Sharding nicht unterstützt. Bestehende und neue Datenbanken mit Sharding werden von diesem Task ausgeschlossen.",
+        "shardedExcluded": "Alle unten aufgeführten Datenbanken mit Sharding sind <strong>automatisch ausgeschlossen</strong>, da Snapshots nicht unterstützt werden"
+    },
+    "schedule": {
+        "heading": "Zeitplan",
+        "full": "Vollständig",
+        "enableFull": "Vollbackup aktivieren",
+        "incremental": "Inkrementell",
+        "enableIncremental": "Inkrementelles Backup aktivieren"
+    },
+    "retention": {
+        "heading": "Aufbewahrungsrichtlinie",
+        "limitByAge": "Anzahl der Backups nach Alter begrenzen",
+        "minimumRetentionTime": "Mindestaufbewahrungsdauer"
+    },
+    "encryption": {
+        "heading": "Verschlüsselung",
+        "encryptBackup": "Backup verschlüsseln",
+        "allowUnencrypted": "Unverschlüsseltes Backup für verschlüsselte Datenbank zulassen",
+        "currentKey": "Aktueller Verschlüsselungsschlüssel",
+        "currentKeyTitle": "Dieser Schlüssel ist derzeit in Verwendung",
+        "changeKey": "Verschlüsselungsschlüssel ändern",
+        "keyConfigurationHeading": "Konfiguration des Verschlüsselungsschlüssels",
+        "selectNewKeyHeading": "Neuen Verschlüsselungsschlüssel auswählen",
+        "keyUsageNote": "Der in diesem Abschnitt festgelegte Verschlüsselungsschlüssel wird nur verwendet, wenn die gesicherte Datenbank <strong>nicht verschlüsselt</strong> ist.<br/>Ist die gesicherte Datenbank <strong>verschlüsselt</strong>, verwendet das Backup den Schlüssel der Datenbank selbst."
+    },
+    "destinationDisabled": "Das Ziel wurde vom Administrator deaktiviert",
+    "popovers": {
+        "bucketRequired": "Der Bucket muss manuell erstellt werden, damit dieses serverweite Backup funktioniert.",
+        "storageContainerRequired": "Der Speichercontainer muss manuell erstellt werden, damit dieses serverweite Backup funktioniert.",
+        "vaultRequired": "Der Vault muss manuell erstellt werden, damit dieses serverweite Backup funktioniert.",
+        "testCredentials": "Mit der Schaltfläche „Zugangsdaten testen“ können Sie prüfen, ob er vorhanden ist.",
+        "bucketNamingGuidelines": "Richtlinien für Bucket-Namen"
+    },
+    "about": {
+        "serverWideTask": "Ein <strong>serverweiter Backup-Task</strong> erstellt für jede Datenbank in Ihrem Cluster einen laufenden periodischen Backup-Task.",
+        "excludeItem": "Sie können bestimmte Datenbanken vom Task ausschließen.",
+        "configurationsItem": "Die Konfiguration des serverweiten Tasks wird auf den entsprechenden laufenden Backup-Task jeder Datenbank angewendet.",
+        "configurationOptions": "Verfügbare Konfigurationsoptionen:",
+        "backupTypeItem": "Backup-Typ anpassen (Backup oder Snapshot)",
+        "backupKindsItem": "Vollständige und/oder inkrementelle Backups auswählen",
+        "retentionItem": "Aufbewahrungsdauer der Backups festlegen",
+        "destinationsItem": "Ziele angeben, an denen die Backup-Dateien gespeichert werden",
+        "encryptionItem": "Backup-Daten verschlüsseln, um die Datensicherheit zu erhöhen",
+        "inAddition": "Außerdem:",
+        "responsibleNodeItem": "Sie können einen verantwortlichen Knoten für diesen Task festlegen.",
+        "disablingItem": "Wird dieser Task deaktiviert, werden auch die entsprechenden Tasks der einzelnen Datenbanken deaktiviert.",
+        "docsLink": "Dokumentation - Serverweiter Backup-Task"
+    },
+    "featureAvailability": {
+        "serverWideBackups": "Serverweite Backups",
+        "snapshotBackups": "Snapshot-Backups"
+    }
+}

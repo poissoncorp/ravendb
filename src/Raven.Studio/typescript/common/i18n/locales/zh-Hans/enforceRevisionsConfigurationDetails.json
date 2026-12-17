@@ -1,0 +1,13 @@
+{
+    "timeElapsed": "已用时间：",
+    "scannedRevisions": "已扫描修订：",
+    "scannedDocuments": "已扫描文档：",
+    "removedRevisions": "已移除修订：",
+    "operationFailed": "操作失败！",
+    "copyErrorMessage": "复制错误消息",
+    "columns": {
+        "documentId": "文档 ID",
+        "warning": "警告"
+    },
+    "noWarnings": "未发现警告。"
+}

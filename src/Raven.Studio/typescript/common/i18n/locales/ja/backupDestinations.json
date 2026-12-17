@@ -1,0 +1,20 @@
+{
+    "title": "保存先",
+    "local": "ローカル",
+    "overrideViaScript": "外部スクリプトで構成を上書きする",
+    "backupDirectory": "バックアップディレクトリ",
+    "folderPathPlaceholder_relative": "バックアップの相対パス",
+    "folderPathPlaceholder_full": "バックアップディレクトリの完全パス",
+    "location": {
+        "heading": "バックアップファイルの作成先:",
+        "nodeTag": "ノードタグ:",
+        "path": "パス:",
+        "error": "エラー:",
+        "freeDiskSpace": "ディスクの空き容量:",
+        "total": "合計:",
+        "pathUnreachable": "(パスにアクセスできません)"
+    },
+    "useCustomS3Host": "カスタム S3 ホストを使用する",
+    "testCredentials": "認証情報をテスト",
+    "createdInPath": "バックアップファイルの作成先パス:"
+}

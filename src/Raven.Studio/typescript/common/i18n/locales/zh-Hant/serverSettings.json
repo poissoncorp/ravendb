@@ -1,0 +1,26 @@
+{
+  "title": "伺服器設定",
+  "noAccess": {
+    "badge": "存取權限不足",
+    "message": "無權檢視此頁面"
+  },
+  "loadError": "載入伺服器設定時出錯",
+  "columns": {
+    "configurationKey": "組態鍵",
+    "effectiveValue": "有效值",
+    "origin": "來源"
+  },
+  "origin": {
+    "serverDescription": "值已自訂，覆寫了預設設定",
+    "defaultDescription": "未設定自訂值"
+  },
+  "about": {
+    "intro": "<strong>伺服器設定</strong>檢視顯示伺服器的所有組態鍵。",
+    "configurationKeyItem": "<strong>組態鍵</strong>：<br/> 如果值已自訂，鍵顯示為「橙色」。<br/> 如果使用預設值，鍵顯示為「綠色」。",
+    "effectiveValueItem": "<strong>有效值</strong>：<br/> 目前實際套用於組態鍵的值。",
+    "originItem": "<strong>來源</strong>：<br/> 「Server」表示組態鍵已自訂。<br/> 「Default」表示未設定自訂值。",
+    "readOnly": "此檢視為唯讀。<br/> 伺服器層級的值可以透過環境變數、<i>settings.json</i> 檔案或命令列參數自訂，詳見<a>組態概觀</a>。",
+    "databaseOverride": "某些組態鍵可以被資料庫專屬的值覆寫，<br/> 對該資料庫而言，資料庫專屬值優先於伺服器層級的組態鍵。<br/> 要修改特定資料庫的組態鍵，請前往<strong>資料庫設定</strong>檢視。",
+    "docsLink": "說明文件 - 組態概觀"
+  }
+}

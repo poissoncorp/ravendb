@@ -1,0 +1,60 @@
+{
+  "sharded": {
+    "featureNotAvailable": "功能不可用",
+    "notAvailable": "<icon/> 分片数据库不支持从其他 RavenDB 服务器迁移数据"
+  },
+  "title": "从其他 RavenDB 服务器迁移数据",
+  "overwriteWarning": "注意：迁移将覆盖所有现有文档和索引。",
+  "serverUrl": {
+    "label": "服务器 URL",
+    "placeholder": "源服务器 URL"
+  },
+  "skipServerCertificateValidation": "跳过服务器证书验证",
+  "serverVersion": "服务器版本",
+  "resourceType": {
+    "label": "资源类型",
+    "database": "数据库"
+  },
+  "resourceName": {
+    "label_database": "数据库名称",
+    "label_fileSystem": "文件系统名称",
+    "placeholder_database": "源数据库名称",
+    "placeholder_fileSystem": "源文件系统名称"
+  },
+  "authentication": {
+    "label": "身份验证方式",
+    "none": "无",
+    "apiKey": "API 密钥",
+    "windowsCredentials": "Windows 凭据",
+    "userName": "用户名",
+    "password": "密码",
+    "domain": "域",
+    "basicOverUnsecuredHttp": "允许通过不安全的 HTTP 使用基本身份验证"
+  },
+  "include": {
+    "documents": "包含文档",
+    "legacyAttachments": "包含旧版附件",
+    "attachments": "包含附件",
+    "counters": "包含计数器",
+    "timeSeries": "包含时间序列",
+    "revisions": "包含修订",
+    "conflicts": "包含冲突",
+    "indexes": "包含索引",
+    "indexHistory": "包含索引历史",
+    "removeAnalyzers": "移除分析器",
+    "identities": "包含标识",
+    "compareExchange": "包含 Compare Exchange",
+    "subscriptions": "包含订阅",
+    "configuration": "包含配置和持续任务",
+    "customize": "自定义",
+    "ongoingTasksDisabled": "导入的持续任务默认处于禁用状态。"
+  },
+  "advanced": {
+    "title": "高级",
+    "useTransformScript": "使用转换脚本",
+    "transformScriptInfo": "转换脚本使用 JavaScript 编写",
+    "disabledReason": "输入有效的 RavenDB 服务器 URL 后才能使用高级部分",
+    "button": "高级"
+  },
+  "migrate": "迁移数据库"
+}

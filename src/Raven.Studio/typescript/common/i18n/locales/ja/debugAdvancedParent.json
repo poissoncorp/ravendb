@@ -1,0 +1,10 @@
+{
+  "tabs": {
+    "threadsRuntime": "スレッドのランタイム情報",
+    "memoryMappedFiles": "メモリマップトファイル",
+    "observerLog": "クラスターオブザーバーのログ",
+    "clusterDebug": "クラスターのデバッグ",
+    "recordTransactionCommands": "トランザクションコマンドの記録",
+    "replayTransactionCommands": "トランザクションコマンドのリプレイ"
+  }
+}

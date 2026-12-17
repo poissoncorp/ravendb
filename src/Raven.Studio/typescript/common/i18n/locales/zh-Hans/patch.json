@@ -1,0 +1,199 @@
+{
+  "title": "Patch",
+  "about": {
+    "heading": "关于此视图",
+    "description": "了解此功能的更多信息",
+    "intro": "<strong>Patch</strong> 可以直接在服务器上运行脚本来修改现有文档，无需将文档拉取到客户端。<strong>在此视图中</strong>，可以通过一次操作对多个文档应用此类更新。",
+    "scriptParts": "<strong>Patch 脚本由两部分组成</strong>：",
+    "queryPart": "<strong>查询（QUERY）</strong>：<br/>用于定义要更新的文档集合的 RQL 查询，语法与查询数据库或索引以检索数据时相同。",
+    "updatePart": "<strong>更新（UPDATE）</strong>：<br/><code>update</code> 子句中的 JavaScript 代码块，用于定义对查询返回的文档所做的修改。",
+    "basicStructure": "<strong>基本结构</strong>：",
+    "testingHeading": "<strong>测试 Patch 脚本</strong>：",
+    "testingPreview": "应用任何更改之前，可以点击<strong>测试</strong>，在所选文档上预览 update 部分的效果。原始文档保持不变。",
+    "testingQueryIgnored": "测试期间会忽略查询，只执行 <strong>update</strong> 部分。",
+    "runningHeading": "<strong>运行 Patch 脚本</strong>：",
+    "runningExecutes": "Patch 运行时，服务器会执行查询，并对查询返回的每个文档应用 update 子句。",
+    "runningProgress": "Patch 运行期间，可以通过进度对话框跟踪操作或中止操作。中止前已修改的文档不会回退。<br/>操作将停止处理其余文档。",
+    "docsPatchView": "帮助文档 - Patch 视图",
+    "docsSetBasedPatchOperations": "帮助文档 - 基于集合的 Patch 操作"
+  },
+  "save": {
+    "namePlaceholder": "Patch 名称",
+    "buttonTitle": "以指定名称保存 Patch",
+    "buttonWithName": "保存...",
+    "overwriteTitle": "Patch {{name}} 已存在",
+    "overwriteMessage": "要覆盖现有 Patch 吗？",
+    "overwriteNo": "否",
+    "overwriteConfirm": "覆盖",
+    "success": "Patch 已保存"
+  },
+  "savedPatches": {
+    "loadTitle": "加载已保存的 Patch",
+    "loadButton": "加载 Patch",
+    "previewHeading": "Patch 预览",
+    "nameLabel": "名称：",
+    "load": "加载",
+    "selectHeading": "选择 Patch",
+    "filterPlaceholder": "筛选",
+    "filterTitle": "按名称筛选已保存的 Patch",
+    "deleteMessage": "确定要删除 Patch“{{name}}”吗？",
+    "recentName": "最近的 Patch",
+    "recentNameWithSource": "最近的 Patch（{{source}}）"
+  },
+  "settings": {
+    "button": "设置",
+    "staleIndexesHeading": "索引陈旧时的 Patch 行为：",
+    "patchImmediately": "立即执行 Patch",
+    "defineTimeout": "设置等待索引不再陈旧的超时时间",
+    "timeoutWarning": "超时后会抛出异常",
+    "disableAutoIndex": "不创建新的自动索引",
+    "ignoreMaxSteps": "忽略脚本的最大步数限制",
+    "limitOperations": "限制操作数量",
+    "maxOperationsPlaceholder": "最大操作数",
+    "perSecond": "每秒"
+  },
+  "samples": {
+    "filterArrayItem": "过滤掉数组项",
+    "denormalizeCompanyName": "反规范化公司名称",
+    "useJavaScript": "使用 JavaScript 执行 Patch",
+    "accessMetadata": "访问元数据",
+    "addTimeSeriesEntry": "添加时间序列条目",
+    "updateCollectionField": "更新整个集合的某个字段",
+    "renameField": "重命名字段",
+    "updateArrayItems": "更新数组中的每一项",
+    "incrementCounter": "递增计数器",
+    "createRelatedDocument": "创建关联文档",
+    "patchById": "按 ID 对文档执行 Patch",
+    "deleteByQuery": "按查询删除文档",
+    "changeCollection": "更改集合"
+  },
+  "methods": {
+    "documents": {
+      "category": "文档操作",
+      "id": "返回文档对象的 ID。对当前正在执行 Patch 的文档使用 <code>id(this)</code>；对脚本中可用的任何文档变量（例如查询别名或已加载的关联文档）使用 <code>id(documentVariable)</code>。",
+      "getMetadata": "返回文档的元数据，例如 <code>@id</code>、<code>@collection</code>、<code>@last-modified</code>。也可以使用 <code>metadataFor(document)</code>。",
+      "lastModified": "以自 Unix 纪元（UTC）起的 JavaScript 毫秒数返回文档的上次修改时间。",
+      "load": "返回具有指定 ID 的文档，未找到时返回 undefined。",
+      "loadPath": "返回在给定文档的 <code>pathString</code> 路径（例如 <code>Foo.Bar</code> 或 <code>Foo.Bars[].Buzz</code>）下找到的 ID 所引用的文档，未找到时返回 null。",
+      "put": "创建或更新文档并返回其 ID。使用 <code>null</code> 或 <code>undefined</code> 可自动生成 ID。",
+      "del": "删除指定 ID 的文档，删除成功时返回 <code>true</code>，否则返回 <code>false</code>。",
+      "archiveAt": "安排在指定的 UTC 时间归档文档。",
+      "unarchive": "取消归档指定的文档。"
+    },
+    "counters": {
+      "category": "计数器操作",
+      "counter": "获取计数器的值，计数器不存在时返回 null。",
+      "counterRaw": "按文档或文档 ID 获取各节点的计数器值。总值为所有节点值之和。",
+      "incrementCounter": "按文档或文档 ID 递增计数器并返回 <code>true</code>。计数器不存在时会隐式创建，值可以为负数。",
+      "deleteCounter": "按文档或文档 ID 删除计数器并返回 <code>true</code>。"
+    },
+    "timeSeries": {
+      "category": "时间序列",
+      "getEntries": "获取所有条目，或某个范围内的时间序列条目。",
+      "append": "向时间序列追加新条目。",
+      "increment": "递增增量时间序列的条目。省略 <code>timestamp</code> 则使用当前时间。",
+      "deleteEntries": "删除所有条目，或删除指定时间范围内的条目。",
+      "getStats": "返回时间序列的统计信息：<code>Start</code>、<code>End</code> 和 <code>Count</code>。"
+    },
+    "attachments": {
+      "category": "附件操作",
+      "deleteAttachment": "从文档中删除指定的附件。",
+      "copyFrom": "将附件从源文档复制到目标文档。未找到源附件时返回 <code>false</code>。",
+      "remote": "安排在指定的 UTC 时间将附件上传到远程存储。"
+    },
+    "compareExchange": {
+      "category": "Compare Exchange",
+      "cmpxchg": "返回指定键对应的 Compare Exchange 项中存储的值，不存在时返回 <code>null</code>。"
+    },
+    "strings": {
+      "category": "字符串处理",
+      "startsWith": "如果 <code>inputString</code> 以指定前缀开头，则返回 <code>true</code>。比较时不区分大小写。",
+      "endsWith": "如果 <code>inputString</code> 以指定后缀结尾，则返回 <code>true</code>。比较时不区分大小写。",
+      "regex": "如果 <code>inputString</code> 与指定的正则表达式匹配，则返回 <code>true</code>。",
+      "format": "格式化字符串，将每个 <code>{index}</code> 替换为对应的参数（索引从零开始）。"
+    },
+    "arrays": {
+      "category": "数组与对象",
+      "map": "返回由 <code>mapFunction(value, key)</code> 应用于 <code>input</code> 的每个属性（或项）所得结果组成的数组。"
+    },
+    "math": {
+      "category": "数学运算",
+      "min": "返回较小的值。支持数字、字符串、布尔值以及 null/undefined。",
+      "max": "返回较大的值。支持数字、字符串、布尔值以及 null/undefined。"
+    },
+    "spatial": {
+      "category": "空间",
+      "distance": "返回两点之间的距离。<code>units</code> 可以是 <code>'kilometers'</code>（默认）、<code>'miles'</code> 或 <code>'cartesian'</code>。"
+    },
+    "conversion": {
+      "category": "转换与日期",
+      "scalarToRawString": "返回字段值，同时保留原始字符串和数值。适用于超出 <code>double</code> 范围的数字或超长字符串。",
+      "convertJsTimeToTimeSpanString": "返回给定 JavaScript 毫秒值对应的 .NET <code>TimeSpan</code> 字符串。",
+      "convertToTimeSpanString": "返回由所提供的时间分量构建的 <code>TimeSpan</code>。",
+      "compareDates": "对两个日期做减法或比较。<code>operationType</code> 是 <code>ExpressionType</code>，例如 <code>GreaterThan</code> 或 <code>Equal</code>。",
+      "toStringWithFormat": "使用可选的 .NET 格式和区域性，格式化日期、数字、布尔值或日期字符串。"
+    },
+    "crypto": {
+      "category": "加密方法",
+      "randomUUID": "生成随机的 v4 UUID。",
+      "getRandomValues": "用加密安全的随机值填充所提供的类型化数组（<code>ArrayBufferView</code>）。",
+      "getRandomValuesBase64": "生成 <code>lenInBytes</code> 个加密安全的随机字节，并以 Base64 编码返回。",
+      "digest": "使用 <code>SHA-256</code>、<code>SHA-384</code> 或 <code>SHA-512</code> 计算 <code>data</code> 的哈希值，并以 Base64 编码返回。",
+      "sign": "计算 <code>data</code> 的 HMAC 签名，并以 Base64 编码返回。",
+      "verify": "验证 <code>data</code> 的 HMAC 签名。",
+      "encryptAesGcm": "使用 AES-GCM 加密 <code>data</code>，并以 Base64 编码返回。",
+      "decryptAesGcm": "解密 AES-GCM 的 <code>data</code>。<code>outputType</code>：<code>'string'</code>（默认）、<code>'raw'</code> 或 <code>'buffer'</code>。"
+    },
+    "debugging": {
+      "category": "调试",
+      "output": "测试时将消息输出到调试输出。也可以使用 <code>console.log(message)</code>。"
+    }
+  },
+  "run": {
+    "calculatingTitle": "正在计算执行 Patch 前匹配的文档",
+    "executeTitle": "执行 Patch",
+    "matchingDocuments": "与 Patch 查询匹配的文档数量：",
+    "filteredWarning": "如果文档被 update 脚本过滤，实际处理的文档数量可能更少",
+    "staleTimeout": "等待索引不再陈旧的超时时间：",
+    "noAutoIndex": "不会创建自动索引",
+    "maxStepsIgnored": "将忽略脚本的最大步数限制",
+    "operationsLimit": "操作数量上限：",
+    "question": "确定要对匹配的文档应用此 Patch 吗？",
+    "patchAll": "全部执行 Patch"
+  },
+  "test": {
+    "enterTitle": "Patch 试运行，不会修改任何数据。",
+    "button": "测试",
+    "runTitle": "在所选文档上测试 Patch 脚本",
+    "doneTitle": "退出测试模式",
+    "done": "完成",
+    "documentIdLabel": "文档 ID",
+    "documentIdPlaceholder": "输入用于 Patch 测试的文档 ID",
+    "previewTitle": "显示文档预览",
+    "loadDocumentTitle": "将文档加载到“之前”视图",
+    "loadDocument": "加载文档",
+    "tabs": {
+      "previewTitle": "显示执行 Patch 前后的文档",
+      "preview": "文档预览",
+      "loadedTitle": "显示测试执行期间加载的项的信息",
+      "loaded": "已加载",
+      "modifiedTitle": "显示测试执行期间创建或修改的项的信息",
+      "modified": "已修改",
+      "deletedTitle": "显示测试执行期间删除的项的信息",
+      "deleted": "已删除",
+      "outputTitle": "显示测试执行期间生成的输出",
+      "output": "输出"
+    },
+    "before": "之前",
+    "after": "之后",
+    "loadedData": "已加载的数据",
+    "modifiedData": "已修改的数据",
+    "deletedData": "已删除的数据",
+    "outputData": "输出数据",
+    "noOutput": "无可用数据。",
+    "mapReduceNotSupported": "Map-Reduce 索引不支持 Patch 操作",
+    "loadFailed": "无法加载文档。",
+    "completed": "测试已完成"
+  },
+  "documentNotFound": "文档不存在。"
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Analisadores personalizados",
+  "addButton": "Adicionar um analisador personalizado",
+  "addButtonLimitPopover_database": "O banco de dados atingiu o número máximo de analisadores personalizados permitido por banco de dados.<br/>Exclua os analisadores não utilizados ou <a>faça upgrade da sua licença</a>",
+  "addButtonLimitPopover_cluster": "O cluster atingiu o número máximo de analisadores personalizados permitido por cluster.<br/>Exclua os analisadores não utilizados ou <a>faça upgrade da sua licença</a>",
+  "databaseLimitAlert_limitReached": "O banco de dados atingiu o <strong>número máximo de analisadores personalizados</strong> permitido por banco de dados pela sua licença <strong>({{used}}/{{limit}})</strong><br/>Exclua os analisadores não utilizados ou <strong><a>faça upgrade da sua licença</a></strong>",
+  "databaseLimitAlert_closeToLimit": "O banco de dados está chegando ao <strong>número máximo de analisadores personalizados</strong> permitido por banco de dados pela sua licença <strong>({{used}}/{{limit}})</strong><br/>Exclua os analisadores não utilizados ou <strong><a>faça upgrade da sua licença</a></strong>",
+  "clusterLimitAlert_limitReached": "O cluster atingiu o <strong>número máximo de analisadores personalizados</strong> permitido por cluster pela sua licença <strong>({{used}}/{{limit}})</strong><br/>Exclua os analisadores não utilizados ou <strong><a>faça upgrade da sua licença</a></strong>",
+  "clusterLimitAlert_closeToLimit": "O cluster está chegando ao <strong>número máximo de analisadores personalizados</strong> permitido por cluster pela sua licença <strong>({{used}}/{{limit}})</strong><br/>Exclua os analisadores não utilizados ou <strong><a>faça upgrade da sua licença</a></strong>",
+  "databaseHeading": "Analisadores personalizados do banco de dados",
+  "serverWideHeading": "Analisadores personalizados em todo o servidor",
+  "serverWideLinkTitle": "Ir para a tela em todo o servidor para editar",
+  "loadError": "Não foi possível carregar os analisadores personalizados",
+  "empty": "Nenhum analisador personalizado definido",
+  "serverWideEmpty": "Nenhum analisador personalizado em todo o servidor definido",
+  "item": {
+    "newNameFallback": "Nome do novo analisador",
+    "overridesServerWide": "Substituir o analisador em todo o servidor",
+    "nameLabel": "Nome",
+    "namePlaceholder": "Informe o nome do analisador",
+    "loadFromFile": "Carregar de um arquivo",
+    "saveButton": "Salvar alterações",
+    "discardButton": "Descartar"
+  },
+  "featureAvailability": {
+    "limitPerDatabase": "Limite por banco de dados",
+    "limitPerCluster": "Limite por cluster",
+    "serverWide": "Analisadores personalizados em todo o servidor"
+  },
+  "about": {
+    "analyzers": "Os <strong>analisadores</strong> são usados pelos índices para dividir os campos do índice em tokens (termos).<br/>O analisador define como o campo é dividido em tokens.<br/>Ao consultar um índice, esses termos definem os critérios de busca e filtram os resultados da consulta.",
+    "inThisView": "<strong>Nesta tela</strong>, você pode adicionar seus próprios analisadores, além dos que já acompanham o RavenDB.",
+    "databaseScopeItem": "Os analisadores personalizados adicionados aqui só podem ser usados por índices deste banco de dados.",
+    "serverWideScopeItem": "Os analisadores personalizados em todo o servidor listados também podem ser usados neste banco de dados.",
+    "provideCode": "Informe código <code>C#</code> no editor ou carregue de um arquivo.",
+    "nameItem": "O nome do analisador deve ser igual ao nome da classe do analisador no seu código.",
+    "inheritItem": "Herde de <code>Lucene.Net.Analysis.Analyzer</code>",
+    "compilableItem": "O código deve compilar e incluir todas as instruções <code>using</code> necessárias.",
+    "docsLink": "Documentação - Analisadores personalizados"
+  }
+}

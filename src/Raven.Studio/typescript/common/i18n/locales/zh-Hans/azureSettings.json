@@ -1,0 +1,19 @@
+{
+  "storageContainer": "存储容器",
+  "storageContainerInfo": {
+    "storageName": "存储容器"
+  },
+  "remoteFolderName": "远程文件夹名称",
+  "accountName": "账户名称",
+  "authentication": "身份验证",
+  "accountKey": "账户密钥",
+  "sasToken": "SAS 令牌",
+  "viewHiddenCharactersTitle": "显示隐藏的字符",
+  "hideCharactersTitle": "隐藏字符",
+  "validation": {
+    "containerNameLength": "容器名称长度应为 3 到 63 个字符",
+    "allowedCharacters": "允许的字符：小写字母、数字和短横线",
+    "containerNameStartEnd": "容器名称必须以字母或数字开头和结尾",
+    "consecutiveDashes": "容器名称中不允许连续的短横线"
+  }
+}

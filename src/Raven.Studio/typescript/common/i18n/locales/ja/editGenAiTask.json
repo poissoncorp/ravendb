@@ -1,0 +1,363 @@
+{
+    "about": {
+        "intro": "<strong>GenAI タスク</strong>を設定すると、<strong>LLM</strong> を使用してドキュメントを分析し、内容を充実させることができます。<br/>このタスクは、AI が生成したコンテンツに基づいて、既存のドキュメントを自動的に更新したり、新しいドキュメントを作成したりできます。",
+        "configurationIncludes": "タスクの構成に含まれるもの:",
+        "aiServiceAndModel": "<strong>AI サービスとモデル:</strong><br/>接続先の AI プロバイダーとモデルを定義する<a>接続文字列</a>を選択します。",
+        "defineModelInput": "モデルの入力（MODEL INPUT）を定義します。",
+        "contextObjects": "<strong>コンテキストオブジェクト</strong><br/>ソースコレクションの各ドキュメントからコンテキストオブジェクトを作成するスクリプトを指定します。これらがモデルの入力オブジェクトになります。",
+        "prompt": "<strong>プロンプト</strong><br/>モデルに送信する指示を定義します。<br/>各コンテキストオブジェクトに適用されます。",
+        "jsonSchema": "<strong>JSON スキーマ</strong><br/>モデルが生成する出力オブジェクトの形式を指定します。<br/>入力のコンテキストオブジェクトごとに、出力オブジェクトが 1 つ返されます。",
+        "handleModelOutput": "<strong>モデルの出力（MODEL OUTPUT）の処理:</strong><br/>モデルが返した各出力オブジェクトを処理する「更新スクリプト」を指定します。<br/>生成された結果に基づいて、既存のドキュメントを変更したり、新しいドキュメントを作成したりできます。",
+        "testing": "<strong>テスト:</strong><br/>任意のソースドキュメントを使用して、いつでもタスクの定義をテストできます。<br/>プレイグラウンドでカスタムのコンテキストオブジェクトやモデルの出力を指定して、<br/>タスクを保存する前に全体の流れをプレビューできます。",
+        "ongoingProcessing": "<strong>継続的な処理:</strong><br/>タスクが有効になると、選択したコレクションのドキュメントが変更されるたびに、<br/>タスクがモデルからコンテンツを取得し、更新スクリプトを適用します。",
+        "overviewDocsLink": "ヘルプ - GenAI タスクの概要",
+        "createTaskDocsLink": "ヘルプ - GenAI タスクの作成"
+    },
+    "featureAvailability": {
+        "genAi": "GenAI"
+    },
+    "steps": {
+        "progress_other": "{{count}}/{{total}} ステップ完了",
+        "basic": "基本設定を行う",
+        "context": "コンテキストオブジェクトを生成する",
+        "modelInput": "プロンプトと JSON スキーマを定義する",
+        "updateScript": "更新スクリプトを指定する",
+        "summary": "タスクの構成を確認する"
+    },
+    "footer": {
+        "cancelTitle": "構成をキャンセルして、タスクの一覧に戻ります。",
+        "back": "戻る",
+        "next": "次へ"
+    },
+    "basic": {
+        "title": "GenAI タスクの基本設定",
+        "intro": "GenAI タスクを設定すると、LLM を使用してドキュメントを分析し、内容を充実させることができます。<br/>この手順で定義した接続文字列が、選択したモデルへの接続に使用されます。",
+        "taskName": "タスク名",
+        "taskNamePlaceholder": "マイタスク",
+        "identifier": "識別子",
+        "identifierInfo": "タスクの一意の識別子です。<br/>ソースドキュメントのメタデータで、モデルへの各リクエストを表す一意のハッシュの配列を保持するために使用されます。<br/><br/>指定しない場合は、タスク名から自動的に生成されます。",
+        "regenerateIdentifierTitle": "クリックすると、タスク名から識別子を生成します",
+        "regenerateIdentifier": "再生成",
+        "taskState": "タスクの状態",
+        "stateEnabled": "有効",
+        "stateDisabled": "無効",
+        "encryptedDatabase": "データベース <strong>{{databaseName}}</strong> は暗号化されています",
+        "allowNonEncryptedChannel": "暗号化されていない通信チャネルでのタスクの実行を許可する",
+        "maxConcurrency": "最大同時実行数",
+        "maxConcurrencyInfo": "モデルに同時に送信するリクエストの最大数です（既定: {{defaultMaxConcurrency}}）。<br/>各リクエストには、コンテキストオブジェクト、プロンプト、JSON スキーマが含まれます。",
+        "useStartingPoint": "開始位置を指定する",
+        "sendDocumentsFrom": "ドキュメントの送信開始位置",
+        "startingPointBeginningOfTime": "最初から",
+        "startingPointLatestDocument": "最新のドキュメント",
+        "changeVectorPlaceholder": "ドキュメントの送信を開始する Change Vector を入力",
+        "nextBatchStartingPoint": "次のバッチの開始位置 <small>（読み取り専用）</small>",
+        "testConnectionInfo": "指定した接続文字列への接続をテストします。",
+        "selectConnectionToTest": "テストする接続文字列を選択してください。",
+        "testConnection": "接続テスト"
+    },
+    "context": {
+        "title": "コンテキストオブジェクトの生成",
+        "intro": "この手順で生成するコンテキストオブジェクトが、モデルの入力として使用されます。<br/>各コンテキストオブジェクトは、次の手順で定義するプロンプトと JSON スキーマとともに、個別のリクエストとして送信されます。<br/>プレイグラウンドで、サンプルドキュメントを使ってコンテキスト生成スクリプトをテストできます。",
+        "sourceCollection": "ソースコレクション",
+        "sourceCollectionInfo": "タスクのソースとなるドキュメントのコレクションを選択します。",
+        "script": "コンテキスト生成スクリプト",
+        "scriptInfo": "このスクリプトで <code>ai.genContext</code> を使用すると、ソースドキュメントから<strong>コンテキストオブジェクト</strong>を生成できます。<br/>各コンテキストオブジェクトは、個別の入力としてモデルに渡されます。",
+        "testDisabledNoDocument": "コンテキスト生成スクリプトをテストするには、プレイグラウンドでサンプルドキュメントを選択または入力してください。",
+        "testInfo": "クリックすると、サンプルドキュメントでコンテキスト生成スクリプトをテストします。<br/>生成されたコンテキストオブジェクトは、結果ペインに表示されます。",
+        "test": "コンテキストをテスト",
+        "testFailed": "コンテキストオブジェクトを作成できませんでした"
+    },
+    "model": {
+        "title": "プロンプトと JSON スキーマの定義",
+        "intro": "この手順で定義するプロンプトとスキーマが、前の手順で生成した各コンテキストオブジェクトに対するモデルへの入力として使用されます。<br/>プレイグラウンドで、この入力に対するモデルの出力をテストできます。",
+        "prompt": "プロンプト",
+        "promptInfo": "モデルに送信する指示を定義します。<br/>前の手順で生成した各コンテキストオブジェクトに適用されます。",
+        "aiAssistSuccess": "入力内容と前の手順の情報に基づいて、AI がプロンプトを改善しました。",
+        "queryToolsTitle": "クエリツールの定義",
+        "queryToolsInfo": "LLM がデータベースからデータを取得するために使用できるクエリを定義します。<br/><br/>これらのクエリは、エージェントがバックグラウンドで実行します。LLM がデータベースに直接アクセスすることはありません。",
+        "queryTools": "クエリツール",
+        "addQueryTool": "クエリツールを追加",
+        "enableTracing": "会話ドキュメントを有効にする",
+        "enableTracingInfo": "オンにすると、GenAI タスク、LLM、バックグラウンドで動作するエージェントの間のやり取り（クエリの呼び出しと応答を含む）が、<code>@conversations</code> コレクションに会話ドキュメントとして保存されます。<br/><br/>ドキュメント ID には、GenAI タスクの ID がプレフィックスとして付きます。",
+        "setTracingExpiration": "会話ドキュメントの有効期限を設定する",
+        "setTracingExpirationInfo": "オンにすると、会話ドキュメントを保持する期間を設定できます。",
+        "testDisabledNoContexts": "モデルの出力をテストするには、前の手順でコンテキストオブジェクトを生成するか、編集モードでカスタムのコンテキストオブジェクトを入力してください。",
+        "testInfo": "クリックすると、コンテキストオブジェクト、プロンプト、スキーマを組み合わせた入力でモデルの出力をテストします。<br/>生成された出力オブジェクトは、結果ペインに表示されます。",
+        "test": "モデルをテスト"
+    },
+    "queryTool": {
+        "title": "クエリツールの構成",
+        "toolName": "ツール名",
+        "toolNamePlaceholder": "例: GetOrdersByCountryAndCompany",
+        "description": "説明",
+        "descriptionPlaceholder": "この説明には、LLM がどのような場合にこのクエリを実行すべきかを記述します。\n例 1: このクエリは、配送先の国と会社で絞り込んだ Order ドキュメントをデータベースから取得するときに使用します。\n例 2: このクエリは、顧客の注文に含まれる商品に似た商品をセマンティック検索するときに使用します。",
+        "query": "クエリ",
+        "queryInfo": "LLM がデータベースからデータを取得するために使用できるクエリを定義します。<br/><br/>前の手順で定義したコンテキストオブジェクトのプロパティとして公開されているパラメーターで、クエリを絞り込めます。コンテキストオブジェクトに定義されていないパラメーターをクエリで使用する場合は、下の「サンプルのパラメーターオブジェクト」で手動で宣言する必要があります。",
+        "testQueryTitle": "クリックすると、Studio のクエリ画面でこのクエリをテストします",
+        "testQuery": "クエリをテスト",
+        "queryPlaceholder": "// データベースに対して実行するクエリを入力します。\n// 既存の静的インデックスを対象にするか、動的クエリを実行できます。例:\n// 例 1: from \"Orders\" where ShipTo.Country == $country\" and Company == $company\"\n// 例 2: from \"Products\" where vector.search(embedding.text(Name), $searchTerm, $similarityLevel)\n\n// パラメーター（例: $country）を使用する場合、それが（前の手順の）コンテキストオブジェクトのプロパティとして定義されていれば、\n// その値は生成されたコンテキストから取得されます。\n// 定義されていない場合は、下の「サンプルのパラメーターオブジェクト」で手動で定義する必要があります。",
+        "sampleObjectLabel": "サンプルのパラメーターオブジェクト",
+        "sampleObjectInfo": "LLM がこのクエリツールの実行をエージェントに依頼するときに指定するパラメーターを定義する JSON オブジェクトを指定します。<br/><br/>このオブジェクトはモデルに直接送信されません。RavenDB がこれをもとに JSON スキーマを生成し、そのスキーマがモデルに送信されます。",
+        "sampleObjectPlaceholder": "{\n    // \"ParamName\": \"LLM への指示\",\n    // ... \n    // \"ParamName\" は、LLM が値を指定する必要があるクエリのパラメーター名です。\n    // 値（\"LLM への指示\"）は、このフィールドにどのような値を指定すべきかを LLM に伝える自然言語の指示です。\n}\n(?) アイコンを開くと、例を確認できます。",
+        "parametersSchemaLabel": "パラメーターの JSON スキーマ",
+        "advancedSettings": "詳細設定",
+        "allowModelQueries": "モデルによるクエリを許可する",
+        "allowModelQueriesInfo": "True の場合、モデルは自身の判断で、必要に応じてこのクエリを実行できます。<br/><br/>False の場合、モデルはこのクエリを呼び出せません（初期コンテキストの一部として実行される場合を除く）。<br/><br/>既定の場合は、サーバーの既定値が適用されます。",
+        "selectTrueOrFalse": "True または False を選択",
+        "defaultPlaceholder": "既定",
+        "trueOption": "True",
+        "falseOption": "False",
+        "override": "上書き",
+        "addToInitialContext": "初期コンテキストに追加する",
+        "addToInitialContextInfo": "True の場合、初期コンテキストの構築時にクエリが実行され、その結果がモデルに提供されます。<br/><br/>False の場合、初期コンテキストではクエリは実行されません。<br/><br/>既定の場合は、サーバーの既定値が適用されます。"
+    },
+    "update": {
+        "title": "更新スクリプトの指定",
+        "intro": "この手順で指定する「更新スクリプト」は、モデルの出力オブジェクトの内容に基づいて、ソースドキュメントを変更するために使用されます。<br/>プレイグラウンドで、サンプルのソースドキュメントに対するスクリプトの効果をテストできます。",
+        "updateScript": "更新スクリプト",
+        "updateScriptInfo": "モデルの応答を使用してソースドキュメントを更新するスクリプトを指定します。<br/>スクリプト内では、<code>$input</code>（コンテキストオブジェクト）と <code>$output</code>（モデルの応答オブジェクト）を参照できます。",
+        "testDisabledNoDocument": "更新スクリプトをテストするには、プレイグラウンドでサンプルドキュメントを選択または入力してください。",
+        "testDisabledNoContexts": "更新スクリプトをテストするには、「コンテキストオブジェクトを生成する」の手順でコンテキストオブジェクトを生成するか、編集モードでカスタムのコンテキストオブジェクトを入力してください。",
+        "testDisabledNoModelOutputs": "更新スクリプトをテストするには、前の手順でモデルの出力オブジェクトを生成するか、編集モードでカスタムの出力オブジェクトを入力してください。",
+        "testDisabledCountMismatch": "更新スクリプトをテストするには、コンテキストオブジェクトとモデルの出力オブジェクトの数が同じである必要があります。",
+        "testInfo": "クリックすると、更新スクリプトをテストします。<br/>更新後のサンプルのソースドキュメントが、結果ペインに表示されます。",
+        "test": "更新スクリプトをテスト"
+    },
+    "playground": {
+        "title": "プレイグラウンド",
+        "titleInfo": "プレイグラウンドでは、この構成手順の結果をテストするためのサンプルの内容を選択または入力できます。",
+        "expand": "展開",
+        "collapse": "折りたたむ",
+        "documentTab": "ドキュメント",
+        "documentTabInactiveInfo": "選択したドキュメントは、この手順のテストには影響しません。<br/><br/>テストでは、コンテキストオブジェクト（前のプレイグラウンドの手順で生成したもの、またはここでカスタマイズしたもの）と、プロンプトおよび JSON スキーマが使用されます。",
+        "contextTab": "コンテキストの入力",
+        "modelOutputTab": "モデルの出力",
+        "modelOutputTabInactiveInfo": "この構成は、現在の手順に追加のコンテキストを提供しません。",
+        "editMode": "編集モード",
+        "editModeInfo": "「編集モード」では、プレイグラウンドの内容を自由に変更できます。<br/>このモードで行った変更は、元の要素には保存されません。",
+        "editModeConfirm": {
+            "title": "プレイグラウンドの編集モードに切り替えますか？",
+            "message": "プレイグラウンドの編集モードでは、選択した内容を自由に変更できます。<br/>このモードで行った変更は、元の要素には保存されません。",
+            "confirm": "編集モードに切り替える"
+        },
+        "documentInfo": "このプレイグラウンド領域では、ドキュメントを選択して、コンテキスト生成スクリプトの結果を確認し、生成されたコンテキストオブジェクトを表示できます。<br/>既存のドキュメントを選択するか、新しいドキュメントを手動で入力します（編集モード）。",
+        "selectDocument": "ソースコレクションからドキュメントを選択",
+        "selectDocumentPlaceholder": "例: Posts/01",
+        "enterDocumentManually": "またはドキュメントを手動で入力",
+        "selectedDocument": "選択したドキュメント: <strong>{{documentId}}</strong>",
+        "resetSelection": "選択をリセット",
+        "contextInfo": "このプレイグラウンド領域には、前の手順で生成したコンテキストオブジェクトが表示されます。<br/>編集モードで、カスタムのコンテキストオブジェクトを手動で入力することもできます。<br/>その後、コンテキストオブジェクトと、この手順で定義したプロンプトおよびスキーマを組み合わせた入力に対する、モデルの応答をテストできます。",
+        "forceReprocess": "強制的に再処理する",
+        "forceReprocessInfo": "有効にすると、サンプルドキュメントとコンテキストオブジェクト（プレイグラウンド）、およびプロンプトと JSON スキーマ（タスクの定義）が変更されていなくても、「モデルをテスト」をクリックしたときにモデルへテストリクエストが送信されます。",
+        "addContextObject": "コンテキストオブジェクトを追加",
+        "modelOutputInfo": "このプレイグラウンド領域には、前の手順で生成したモデルの出力オブジェクトが表示されます。<br/>編集モードで、カスタムの出力オブジェクトを手動で入力することもできます。<br/>その後、最初のプレイグラウンドの手順で選択したドキュメントに「更新スクリプト」がどのように影響するかをテストできます。",
+        "addOutputObject": "出力オブジェクトを追加"
+    },
+    "testResults": {
+        "contextTitle": "コンテキストのテスト結果",
+        "rerun": "テストを再実行",
+        "close": "閉じる",
+        "noResults": "結果なし",
+        "modelTitle": "モデルのテスト結果",
+        "tokensUsed": "使用したトークン: {{tokens}}",
+        "updateScriptTitle": "更新スクリプトのテスト結果",
+        "testResult": "テスト結果",
+        "splitView": "分割表示",
+        "originalDocument": "元のドキュメント",
+        "modifiedDocument": "変更後のドキュメント"
+    },
+    "objectList": {
+        "empty": "リストが空です",
+        "contextObjectId": "コンテキストオブジェクト ID",
+        "modelOutputObjectId": "モデルの出力オブジェクト ID",
+        "modelOutputCached": "モデルの出力はキャッシュされています。<button>「強制的に再処理する」を有効にして</button>再度テストすると、結果を確認できます。"
+    },
+    "reasoning": {
+        "title": "推論",
+        "role_system": "ロール: system",
+        "role_user": "ロール: user",
+        "role_assistant": "ロール: assistant",
+        "toolCall": "ツール呼び出し: {{name}}",
+        "parametersFilledByLlm": "LLM が指定したパラメーター",
+        "results_other": "結果: {{count}} 件"
+    },
+    "attachments": {
+        "title": "添付ファイル",
+        "seeAttachments_other": "添付ファイルを表示（{{formattedCount}}）",
+        "someNotFound": "一部の添付ファイルが見つかりませんでした。",
+        "columns": {
+            "name": "名前",
+            "source": "ソース",
+            "type": "タイプ",
+            "data": "データ"
+        }
+    },
+    "summary": {
+        "title": "タスクの構成の確認",
+        "intro": "この手順では、タスクの構成の概要を確認できます。<br/>タスクを保存する前に、すべての設定を確認してください。",
+        "edit": "編集",
+        "basicSettings": "基本設定",
+        "taskName": "タスク名",
+        "taskState": "タスクの状態",
+        "responsibleNode": "担当ノード",
+        "connectionString": "接続文字列",
+        "maxConcurrency": "最大同時実行数",
+        "contextInput": "コンテキストの入力",
+        "sourceCollection": "ソースコレクション",
+        "contextGenerationScript": "コンテキスト生成スクリプト",
+        "promptAndSchema": "プロンプトとスキーマ",
+        "prompt": "プロンプト",
+        "sampleObject": "サンプルオブジェクト",
+        "jsonSchema": "JSON スキーマ",
+        "queryTools": "クエリツール",
+        "conversationDocuments": "会話ドキュメント",
+        "enabled": "有効",
+        "disabled": "無効",
+        "conversationDocumentsExpiration": "会話ドキュメントの有効期限",
+        "documentUpdate": "ドキュメントの更新",
+        "updateScript": "更新スクリプト",
+        "reprocessAll": "すべてのドキュメントを再処理する",
+        "reprocessAllInfo": "有効にすると、タスクはソースコレクションのすべてのドキュメントの再処理を試みます。<br/><br/>注: メタデータのハッシュが、現在のタスクの構成から生成されたハッシュと完全に一致するドキュメントは、再処理されません。",
+        "back": "戻る",
+        "show": "表示",
+        "collapse": "折りたたむ"
+    },
+    "samples": {
+        "samplePromptTab": "サンプルのプロンプト",
+        "sampleObjectTab": "サンプルオブジェクト",
+        "sampleSchemaTab": "サンプルのスキーマ",
+        "contextScript": {
+            "generateTitle": "コンテキストオブジェクトの生成",
+            "generateDescription": "ソースドキュメントを反復処理し、項目ごとにコンテキストオブジェクトを 1 つ生成します。",
+            "attachmentsTitle": "添付ファイルあり",
+            "attachmentsDescription": "ドキュメントの添付ファイル（画像、テキストファイル）を、生成するコンテキストオブジェクトに添付します。"
+        },
+        "prompt": {
+            "spamDetectionTitle": "スパム検出のプロンプト"
+        },
+        "sampleObject": {
+            "responseTitle": "サンプルの応答オブジェクト",
+            "responseDescription": "モデルが返すオブジェクトの形式です。"
+        },
+        "updateScript": {
+            "updateSourceTitle": "ソースドキュメントの更新",
+            "updateSourceDescription": "モデルの出力に応じて、スパムコメントを削除し、別のコレクションにアーカイブします。"
+        },
+        "jsonSchema": {
+            "title": "サンプルの JSON スキーマ",
+            "description": "モデルに送信される、期待する応答オブジェクトを記述したスキーマです。"
+        },
+        "queryParameters": {
+            "queryTitle": "クエリのパラメーター",
+            "queryDescription": "クエリの各パラメーターにどの値を指定するかを、LLM に指示します。",
+            "vectorSearchTitle": "ベクトル検索のパラメーター",
+            "vectorSearchDescription": "セマンティック検索クエリのパラメーターです。",
+            "noParametersTitle": "パラメーターなし",
+            "noParametersDescription": "クエリにパラメーターがない場合は、空のオブジェクトを使用します。"
+        },
+        "queryParametersSchema": {
+            "title": "パラメーターの JSON スキーマ",
+            "description": "サンプルのパラメーターオブジェクトから生成されたスキーマです。"
+        }
+    },
+    "methods": {
+        "contextObjects": {
+            "category": "コンテキストオブジェクト",
+            "genContext": "渡した <code>ctx</code> オブジェクトからコンテキストオブジェクトを 1 つ生成します。各コンテキストオブジェクトは個別のリクエストとしてモデルに送信されるため、モデルに処理させたい項目ごとに 1 回呼び出します。<code>ctx</code> は単純なオブジェクトである必要があり、<code>null</code> や配列は渡せません。コンテキスト項目を返すため、続けて添付ファイルをチェーンできます。<strong>コンテキスト生成スクリプトでのみ使用できます。</strong>",
+            "withText": "<code>data</code> を <code>text/plain</code> としてコンテキストオブジェクトに添付します。コンテキスト項目を返すため、呼び出しをチェーンできます。<code>data</code> は文字列または <code>null</code> である必要があります。<strong>コンテキスト生成スクリプトでのみ使用できます。</strong>",
+            "withPng": "<code>data</code> を <code>image/png</code> として添付します。<code>loadAttachment()</code> が返す添付ファイルの参照、Base64 エンコードされた文字列、または <code>null</code> を指定します。画像に対応したモデルに画像を送信するときに使用します。<strong>コンテキスト生成スクリプトでのみ使用できます。</strong>",
+            "withJpeg": "<code>data</code> を <code>image/jpeg</code> として添付します。文字列を直接指定する場合は、Base64 エンコードされている必要があります。<strong>コンテキスト生成スクリプトでのみ使用できます。</strong>",
+            "withWebp": "<code>data</code> を <code>image/webp</code> として添付します。文字列を直接指定する場合は、Base64 エンコードされている必要があります。<strong>コンテキスト生成スクリプトでのみ使用できます。</strong>",
+            "withGif": "<code>data</code> を <code>image/gif</code> として添付します。文字列を直接指定する場合は、Base64 エンコードされている必要があります。<strong>コンテキスト生成スクリプトでのみ使用できます。</strong>",
+            "withPdf": "<code>data</code> を <code>application/pdf</code> として添付します。文字列を直接指定する場合は、Base64 エンコードされている必要があります。テキストを先に抽出せずに、ドキュメント全体をモデルに送信するときに便利です。<strong>コンテキスト生成スクリプトでのみ使用できます。</strong>"
+        },
+        "scriptInput": {
+            "category": "スクリプトの入力",
+            "sourceDocument": "ソースドキュメントです。コンテキスト生成スクリプトでは、コンテキストオブジェクトの生成元のドキュメントです。更新スクリプトでは、変更対象のドキュメントで、加えた変更は保存されます。",
+            "input": "このモデルの応答の生成元となったコンテキストオブジェクトです。<code>ai.genContext()</code> に渡したものと同じです。応答を、ドキュメントのどの部分に対応するものかと関連付けるときに使用します。<strong>更新スクリプトでのみ使用できます。</strong>",
+            "output": "モデルの応答です。前の手順で定義した JSON スキーマに一致するオブジェクトとして、解析済みの状態で渡されます。<strong>更新スクリプトでのみ使用できます。</strong>"
+        },
+        "attachments": {
+            "category": "ソースドキュメントの添付ファイル",
+            "loadAttachment": "ソースドキュメントの添付ファイルを読み込み、<code>AIContextItem</code> の添付ファイル用メソッドに渡せるようにします。GenAI タスクでは、存在しない添付ファイルは例外をスローせず、空の添付ファイルとして扱われます。添付ファイルが省略可能な場合は、<code>hasAttachment()</code> で確認してください。<strong>コンテキスト生成スクリプトでのみ使用できます。</strong>",
+            "hasAttachment": "ソースドキュメントに、この名前の添付ファイルがあるかどうかを返します。大文字と小文字は区別されません。<strong>コンテキスト生成スクリプトでのみ使用できます。</strong>",
+            "getAttachments": "ソースドキュメントの添付ファイルのメタデータ（<code>Name</code>、<code>ContentType</code>、<code>Hash</code>、<code>Size</code>）を返します。添付ファイルがない場合は空の配列を返します。引数はありません。<strong>コンテキスト生成スクリプトでのみ使用できます。</strong>",
+            "getRevisionsCount": "ソースドキュメントのリビジョンの数を返します。引数はありません。<strong>コンテキスト生成スクリプトでのみ使用できます。</strong>"
+        },
+        "documents": {
+            "category": "ドキュメントの操作",
+            "id": "ドキュメントオブジェクトの ID を返します。ソースドキュメントには <code>id(this)</code> を使用します。<code>load()</code> が返したドキュメントなど、スクリプト内で使用できる任意のドキュメント変数も渡せます。",
+            "getMetadata": "ドキュメントのメタデータを返します。例: <code>@id</code>、<code>@collection</code>、<code>@last-modified</code>。",
+            "lastModified": "ドキュメントの最終更新日時を、Unix エポックからの経過ミリ秒（JavaScript 形式、UTC）で返します。",
+            "load": "関連するドキュメントを ID で読み込み、そのフィールドを利用できるようにします。ID の配列を渡すと、複数のドキュメントをまとめて読み込みます。ドキュメントが存在しない場合は <code>undefined</code> を返します。",
+            "loadPath": "別のドキュメント内のパスで参照されているドキュメントを読み込みます。例: <code>\"Comments[].AuthorId\"</code>。",
+            "cmpxchg": "Compare Exchange のキーに格納されている値を返します。存在しない場合は <code>null</code> を返します。",
+            "put": "ドキュメントを作成または上書きし、その ID を返します。<code>/</code> で終わる ID を渡すと、サーバーが生成した識別子になります。<strong>更新スクリプトでのみ使用できます。</strong>コンテキスト生成スクリプトは読み取り専用で実行されるため、使用すると <em>\"Cannot make modifications in readonly context\"</em> がスローされます。",
+            "del": "ドキュメントを削除し、そのドキュメントが存在したかどうかを返します。<strong>更新スクリプトでのみ使用できます。</strong>コンテキスト生成スクリプトは読み取り専用で実行されるため、使用すると <em>\"Cannot make modifications in readonly context\"</em> がスローされます。",
+            "archiveAt": "指定した UTC 時刻にドキュメントをアーカイブするようスケジュールします。<strong>更新スクリプトでのみ使用できます。</strong>"
+        },
+        "counters": {
+            "category": "カウンターの操作（GenAI スクリプトでは読み取り専用）",
+            "getCounters": "ソースドキュメントのカウンターの名前を、メタデータから読み取って返します。カウンターがない場合は空の配列を返します。引数はありません。<strong>コンテキスト生成スクリプトでのみ使用できます。</strong>",
+            "hasCounter": "ソースドキュメントに、この名前のカウンターがあるかどうかを返します。<strong>コンテキスト生成スクリプトでのみ使用できます。</strong>",
+            "counter": "カウンターの値を返します。存在しない場合は <code>null</code> を返します。どちらのスクリプトでも使用できます。",
+            "counterRaw": "集計した合計ではなく、カウンターのノードごとの値を返します。どちらのスクリプトでも使用できます。"
+        },
+        "timeSeries": {
+            "category": "時系列（GenAI スクリプトでは読み取り専用）",
+            "getTimeSeries": "ソースドキュメントの時系列の名前を、メタデータから読み取って返します。ドキュメントに時系列がない場合は <code>false</code> を返します。引数はありません。<strong>コンテキスト生成スクリプトでのみ使用できます。</strong>",
+            "hasTimeSeries": "ソースドキュメントに、この名前の時系列があるかどうかを返します。<strong>コンテキスト生成スクリプトでのみ使用できます。</strong>",
+            "getEntries": "時系列のエントリを返します。範囲を指定して絞り込むこともできます。どちらのスクリプトでも使用できます。",
+            "getStats": "時系列の <code>Start</code>、<code>End</code>、<code>Count</code> の統計を返します。どちらのスクリプトでも使用できます。"
+        },
+        "strings": {
+            "category": "文字列の操作",
+            "startsWith": "文字列が指定したプレフィックスで始まるかどうかを、大文字と小文字を区別せずに返します。",
+            "endsWith": "文字列が指定したサフィックスで終わるかどうかを、大文字と小文字を区別せずに返します。",
+            "regex": "文字列が正規表現に一致するかどうかを返します。サーバー側で、設定可能なタイムアウトつきで評価されます。",
+            "format": "文字列内の <code>{0}</code>、<code>{1}</code>、... のプレースホルダーを、指定した引数に置き換えます。"
+        },
+        "arraysAndObjects": {
+            "category": "配列とオブジェクト",
+            "map": "オブジェクトまたは配列の各値を、配列に変換します。<code>mapFunction</code> は <code>(value, key)</code> を引数として呼び出され、省略可能な <code>context</code> がその <code>this</code> になります。"
+        },
+        "math": {
+            "category": "数学演算",
+            "min": "2 つの値のうち小さいほうを、RavenDB の比較規則で返します。",
+            "max": "2 つの値のうち大きいほうを、RavenDB の比較規則で返します。"
+        },
+        "spatial": {
+            "category": "空間",
+            "distance": "2 点間の大圏距離を返します。<code>units</code> には <code>\"kilometers\"</code>、<code>\"miles\"</code>、<code>\"cartesian\"</code> を指定できます。最後の値を指定すると、単純なデカルト距離を返します。"
+        },
+        "conversion": {
+            "category": "変換と日付",
+            "scalarToRawString": "RavenDB の自動型変換を行わずに、フィールドを保存されたとおりに読み取ります。モデルにそのまま渡したい日付文字列に便利です。",
+            "convertJsTimeToTimeSpanString": "ミリ秒単位の期間を、.NET の <code>TimeSpan</code> 文字列に変換します。例: <code>\"00:05:00\"</code>。",
+            "convertToTimeSpanString": "ティック数、または個別の時間要素から、.NET の <code>TimeSpan</code> 文字列を作成します。",
+            "compareDates": "2 つの日付を比較または減算します。<code>operationType</code> には <code>\"Subtract\"</code>、<code>\"GreaterThan\"</code>、<code>\"GreaterThanOrEqual\"</code>、<code>\"LessThan\"</code>、<code>\"LessThanOrEqual\"</code>、<code>\"Equal\"</code>、<code>\"NotEqual\"</code> を指定できます。",
+            "toStringWithFormat": "日付、数値、ブール値、または日付文字列を、省略可能な .NET の書式指定文字列とカルチャを使用して書式設定します。例: <code>\"yyyy-MM-dd\"</code>。2 番目の引数には、書式またはカルチャのどちらかを指定できます。"
+        },
+        "crypto": {
+            "category": "暗号化メソッド",
+            "randomUuid": "ランダムな RFC 4122 バージョン 4 の UUID を返します。",
+            "getRandomValues": "指定した型付き配列を、暗号論的に強力な乱数値で埋めて返します。",
+            "getRandomValuesBase64": "指定したバイト数のランダムなバイト列を、Base64 エンコードして返します。",
+            "digest": "<code>data</code> の Base64 ハッシュを返します。<code>algorithm</code> には <code>\"SHA-256\"</code>、<code>\"SHA-384\"</code>、<code>\"SHA-512\"</code> を指定できます。非同期の <code>crypto.subtle.digest</code> は使用できません。",
+            "sign": "<code>key</code> を使用して、<code>data</code> の Base64 HMAC 署名を返します。",
+            "verify": "<code>crypto.sign</code> が生成した Base64 HMAC 署名を検証します。",
+            "encryptAesGcm": "<code>data</code> を AES-GCM で暗号化し、Base64 の暗号文を返します。非同期の <code>crypto.subtle.encrypt</code> は使用できません。",
+            "decryptAesGcm": "AES-GCM の暗号文を復号します。<code>outputType</code> には <code>\"string\"</code>、<code>\"raw\"</code>、<code>\"buffer\"</code> を指定できます。"
+        },
+        "debugging": {
+            "category": "デバッグ",
+            "output": "テスト出力にメッセージを書き込みます。<strong>コンテキストをテスト</strong>やプレイグラウンドと併用して、スクリプトの動作を確認できます。"
+        }
+    },
+    "validation": {
+        "sampleObjectOrSchemaRequired": "「サンプルの応答オブジェクト」または「JSON スキーマ」のどちらかを指定する必要があります",
+        "schemaRegenerationRequired": "サンプルオブジェクトが変更されました。新しいサンプルオブジェクトの構造に合わせるため、JSON スキーマを再生成してください",
+        "toolNameFormat": "ツール名に使用できるのは、英字、数字、アンダースコア、ハイフンのみです",
+        "toolNameUnique": "ツール名は一意である必要があります"
+    }
+}

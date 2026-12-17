@@ -1,0 +1,34 @@
+{
+  "addTitle": "儲存新的叢集節點",
+  "add": "新增",
+  "form": {
+    "urlPlaceholder": "輸入伺服器 URL",
+    "tag": "標籤",
+    "tagPlaceholder": "手動指定節點標籤（選填）",
+    "addAsWatcher": "將節點新增為 Watcher",
+    "watcherInfo": "Watcher 是叢集中不參與投票的節點，仍由叢集完全管理。<br />可以為 Watcher 指派資料庫和待執行的工作。",
+    "useAvailableCores": "使用可用核心",
+    "maxCores": "最大使用核心數",
+    "maxCoresPlaceholder": "輸入新節點可使用的最大核心數"
+  },
+  "test": {
+    "title": "測試與新建節點的連線",
+    "button": "測試連線",
+    "success": "已成功連線到節點",
+    "failed": "連線測試失敗！",
+    "hideDetails": "隱藏詳細資料",
+    "showDetails": "顯示詳細資料"
+  },
+  "about": {
+    "title": "關於此錯誤",
+    "endpoints": "每個 RavenDB 伺服器都有 HTTP 和 TCP 兩種端點。HTTP 端點用於系統管理和用戶端與伺服器之間的 REST 請求，TCP 端點用於伺服器之間以及進階用戶端與伺服器之間的通訊。",
+    "tcpAfterHttp": "連線測試只會在 HTTP 連線成功後測試 TCP 端點。",
+    "tcpFailed": "目前的伺服器似乎可以透過 HTTP 連線到目標伺服器，但透過 TCP 連線失敗。",
+    "httpFailed": "目前的伺服器似乎無法透過 HTTP 連線到目標節點。",
+    "verify": "請確認：",
+    "urlCorrect": "URL 正確",
+    "upAndRunning": "RavenDB 和目標機器均已啟動並正在執行",
+    "noFirewall": "兩台機器上都沒有防火牆設定阻擋該 URL",
+    "noNetworkConfig": "沒有網路組態阻擋通訊"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "close": "閉じる",
+  "copySampleTitle": "コードサンプルをコピー",
+  "sampleCopied": "サンプルをクリップボードにコピーしました",
+  "raven": {
+    "title": "RavenDB ETL 変換スクリプトのサンプル",
+    "simple": "シンプルな変換スクリプト",
+    "counters": "カウンター用のカスタムロジックを含む変換スクリプト",
+    "deletions": "ドキュメントの削除用のカスタムロジックを含む変換スクリプト"
+  },
+  "sql": {
+    "title": "SQL ETL 変換スクリプトのサンプル"
+  },
+  "snowflake": {
+    "title": "Snowflake ETL 変換スクリプトのサンプル"
+  },
+  "elasticsearch": {
+    "title": "Elasticsearch ETL 変換スクリプトのサンプル"
+  },
+  "olap": {
+    "title": "OLAP ETL 変換スクリプトのサンプル",
+    "withPartitions": "パーティションありの変換",
+    "withoutPartitions": "パーティションなしの変換",
+    "partitionWithKey": "キーによるパーティション",
+    "customPartition": "カスタムパーティションによるパーティション"
+  },
+  "kafka": {
+    "title": "Kafka ETL 変換スクリプトのサンプル"
+  },
+  "rabbitMq": {
+    "title": "RabbitMQ ETL 変換スクリプトのサンプル",
+    "example": "例",
+    "loadToOption": "<em>loadTo</em> オプション",
+    "targetExchange": "ターゲットの Exchange",
+    "routingKey": "Routing Key",
+    "emptyDefault": "空（既定）"
+  },
+  "azureQueueStorage": {
+    "title": "Azure Queue Storage ETL 変換スクリプトのサンプル"
+  },
+  "amazonSqs": {
+    "title": "Amazon SQS ETL 変換スクリプトのサンプル"
+  },
+  "embeddings": {
+    "title": "埋め込み生成スクリプトのサンプル",
+    "text": "テキスト"
+  }
+}

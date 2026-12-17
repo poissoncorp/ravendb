@@ -1,0 +1,7 @@
+{
+  "heading_stale": "索引 {{indexName}} 处于陈旧状态。",
+  "heading_upToDate": "索引 {{indexName}} 是最新的。",
+  "location": "位置：",
+  "reasonsIntro": "以下原因导致索引未保持最新：",
+  "close": "关闭"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Limpeza da lixeira de revisões",
+  "loadError": "Não foi possível carregar a limpeza da lixeira de revisões",
+  "enableSwitch": "Ativar a limpeza da lixeira de revisões",
+  "minimumAgeSwitch": "Definir a idade mínima dos itens a manter",
+  "minimumAgeOffWarning": "Todos os itens da lixeira de revisões serão excluídos quando “Definir a idade mínima dos itens a manter” for desativado.",
+  "customFrequencySwitch": "Definir a frequência da limpeza",
+  "defaultPlaceholder": "Padrão ({{value}})",
+  "secondsAddon": "segundos",
+  "about": {
+    "automaticDeletion": "<strong>Exclusão automática</strong>:<br/>Esta tela permite configurar a exclusão automática das <strong><code>\"Delete Revisions\"</code></strong> armazenadas na <a>lixeira de revisões</a>. Você pode definir:",
+    "minimumAge": "<strong>Idade mínima</strong><br/>As revisões que estão na lixeira de revisões há mais tempo que essa duração são removidas quando a limpeza é executada.",
+    "cleanerFrequency": "<strong>Frequência da limpeza</strong><br/>Define com que frequência a limpeza é executada para remover revisões.",
+    "manualDeletion": "<strong>Exclusão manual</strong>:<br/>É possível excluir manualmente cada “Delete Revision” na <a>tela da lixeira de revisões</a>."
+  }
+}

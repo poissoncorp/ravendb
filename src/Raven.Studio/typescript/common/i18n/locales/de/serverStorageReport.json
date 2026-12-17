@@ -1,0 +1,42 @@
+{
+    "items": {
+        "datafile": "Datendatei",
+        "tables": "Tabellen",
+        "trees": "Bäume",
+        "free": "Frei",
+        "preAllocatedBuffers": "Vorab allokierte Puffer",
+        "preAllocatedBuffersSpace": "Platz der vorab allokierten Puffer",
+        "structure": "Struktur",
+        "tableData": "Tabellendaten",
+        "indexes": "Indizes",
+        "journals": "Journale",
+        "journal": "Journal #{{number}}",
+        "temporaryFiles": "Temporäre Dateien"
+    },
+    "size": {
+        "preAllocatedTitle": "{{allocatedSize}} verfügbar von {{originalSize}} reserviert",
+        "preAllocated": "{{allocatedSize}} (von {{originalSize}})",
+        "streamTitle": "Stream-Länge: {{length}} / Gesamtallokation: {{allocatedSize}}"
+    },
+    "tooltip": {
+        "name": "Name: {{name}}",
+        "type": "Typ: <strong>{{type}}</strong>",
+        "entries": "Einträge: <strong>{{entries}}</strong>",
+        "size": "Größe: <strong>{{size}}</strong>"
+    },
+    "table": {
+        "type": "Typ",
+        "name": "Name",
+        "pages": "Anz. Seiten",
+        "entries": "Einträge",
+        "dataAndJournals": "Daten + Journale",
+        "temporaryBuffers": "Temporäre Puffer",
+        "size": "Größe (∑ {{size}})",
+        "size_total": "Gesamtgröße (∑ {{size}})",
+        "percentOfTotal": "% gesamt",
+        "disabled": "Deaktiviert",
+        "loadError": "Ladefehler",
+        "storedInJournalsDirectory": "Im Journalverzeichnis gespeichert"
+    },
+    "loadDatabasesError": "Die Datenbanken konnten nicht geladen werden."
+}

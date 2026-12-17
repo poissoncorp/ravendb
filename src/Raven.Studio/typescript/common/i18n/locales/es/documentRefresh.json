@@ -1,0 +1,15 @@
+{
+    "title": "Actualización de documentos",
+    "loadError": "No se pudo cargar la actualización de documentos",
+    "saveSuccess": "Se guardó la configuración de la actualización",
+    "enableSwitch": "Habilitar la actualización de documentos",
+    "about": {
+        "intro": "Cuando la <strong>actualización de documentos</strong> está habilitada:",
+        "scanItem": "El servidor analiza la base de datos con la <strong>frecuencia</strong> indicada en busca de documentos que deban actualizarse.",
+        "metadataItem": "Cualquier documento cuya propiedad de metadatos <code>@refresh</code> tenga una fecha ya vencida en el momento del análisis se modifica quitando esa propiedad.",
+        "triggerItem": "Esta modificación activa los procesos relacionados con el documento, como la reindexación o la participación en una tarea en curso (p. ej. replicación, ETL, suscripciones, etc.), según tu configuración.",
+        "exampleLabel": "Ejemplo de un documento programado para actualizarse:",
+        "docsLink": "Documentación - Actualización de documentos"
+    },
+    "minCheckFrequency": "Frecuencia mínima de comprobación (h)"
+}

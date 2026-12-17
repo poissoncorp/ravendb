@@ -1,0 +1,294 @@
+{
+  "title": "使用者存取管理",
+  "about": {
+    "intro": "在此檢視中管理伺服器憑證和用戶端憑證。",
+    "serverHeading": "<strong>伺服器憑證</strong>：",
+    "serverExportItem": "可以匯出伺服器憑證，並在另一台 RavenDB 伺服器上註冊，藉此在兩台伺服器之間建立單向信任。",
+    "serverReplaceItem": "可以視需要取代伺服器憑證，取代會套用至所有叢集節點。",
+    "clientHeading": "用戶端憑證：",
+    "clientGenerateItem": "管理員可以產生用戶端憑證，並可設定密碼片語和有效期限，同時指定安全層級（Cluster Admin / Operator / User）。",
+    "clientPermissionsItem": "安全層級為 User 時，可以依資料庫授與不同的存取權限<br/>（Admin / Read-Write / Read-Only）。",
+    "clientUploadItem": "可以上傳從另一台伺服器匯出的用戶端憑證，讓持有現有憑證的使用者取得存取權限。",
+    "privateKeyItem": "RavenDB 不會保存用戶端憑證的私密金鑰。",
+    "docsLink": "說明文件 - 管理憑證"
+  },
+  "featureAvailability": {
+    "readOnlyCertificates": "唯讀憑證"
+  },
+  "authDisabled": {
+    "heading": "驗證已停用",
+    "lead": "RavenDB 使用憑證驗證用戶端，但尚未設定伺服器憑證資訊。",
+    "stepsIntro": "若要為伺服器設定驗證，請執行下列步驟：",
+    "locateStep": "在伺服器目錄中找到 <code>settings.json</code> 檔案。",
+    "pathStep": "在 <code>Security.Certificate.Path</code> 下填入 .pfx 憑證路徑；如果使用可執行檔或會傳回 .pfx 檔案的命令，請填入 <code>Security.Certificate.Load.Exec</code> 下。",
+    "httpsStep": "請確定所有 <code>ServerUrl</code> 組態都使用 HTTPS 通訊協定，而非 HTTP。",
+    "restartStep": "儲存並重新啟動伺服器以套用變更。",
+    "httpsInfo": "只要指定了其中任一選項，RavenDB 的所有網路活動都將使用 <i>HTTPS/SSL</i>。<br/>憑證路徑設定的優先順序高於可執行檔組態選項。",
+    "moreInfo": "詳細資訊請參閱 <a>RavenDB 文件 <icon/></a>"
+  },
+  "loadError": "無法載入憑證",
+  "noFilterMatch": "沒有符合目前篩選條件的憑證",
+  "manage": {
+    "toggle": "管理使用者存取",
+    "registerSsoServer": "註冊 SSO 伺服器憑證",
+    "addSsoUser": "新增 SSO 使用者",
+    "exportNoServerCert": "需要有伺服器憑證才能匯出",
+    "exportInfo": "將伺服器憑證（不含私密金鑰）匯出為 .pfx 檔案。手動設定叢集時，如需在其他節點上註冊受信任的伺服器憑證，可使用這些憑證。",
+    "exportServerCerts": "匯出伺服器憑證",
+    "replaceNoServerCert": "需要有伺服器憑證才能取代",
+    "replaceServerCerts": "取代伺服器憑證",
+    "generateClientCert": "產生用戶端憑證",
+    "uploadClientCert": "上傳用戶端憑證"
+  },
+  "filters": {
+    "nameOrThumbprint": "依名稱/指紋篩選",
+    "nameOrThumbprintPlaceholder": "例如 johndoe.certificate",
+    "database": "依資料庫篩選",
+    "databasePlaceholder": "選取資料庫",
+    "clearance": "依安全層級篩選",
+    "state": "依狀態篩選",
+    "managementType": "依管理類型篩選",
+    "sort": "排序"
+  },
+  "sort": {
+    "nameAsc": "依名稱 - 遞增",
+    "nameDesc": "依名稱 - 遞減",
+    "expirationDateAsc": "依到期日期 - 遞增",
+    "expirationDateDesc": "依到期日期 - 遞減",
+    "validFromDateAsc": "依生效日期 - 遞增",
+    "validFromDateDesc": "依生效日期 - 遞減",
+    "lastUsedDateAsc": "依上次使用日期 - 遞增",
+    "lastUsedDateDesc": "依上次使用日期 - 遞減"
+  },
+  "managementType": {
+    "sso": "SSO",
+    "client": "用戶端",
+    "server": "伺服器"
+  },
+  "state": {
+    "valid": "有效",
+    "aboutToExpire": "即將到期",
+    "expired": "已到期",
+    "disabled": "已停用"
+  },
+  "clearance": {
+    "admin": "Admin",
+    "clusterAdmin": "叢集管理員",
+    "clusterNode": "ClusterNode",
+    "operator": "操作員",
+    "user": "使用者",
+    "unknown": "未知"
+  },
+  "access": {
+    "admin": "Admin",
+    "readWrite": "讀取/寫入",
+    "read": "讀取",
+    "readOnlyRestricted": "目前的授權不包含<br/><strong><icon/> 唯讀憑證</strong>"
+  },
+  "wellKnown": {
+    "adminTitle": "系統管理員定義的已知管理員憑證",
+    "issuerTitle": "系統管理員定義的已知簽發者憑證",
+    "status": "已知"
+  },
+  "sso": {
+    "certificatesBadge_other": "憑證：{{count}}",
+    "usersBadge_other": "使用者：{{count}}"
+  },
+  "noCertificates": "沒有憑證",
+  "item": {
+    "emptyName": "<空白名稱>",
+    "aboutToExpireTitle": "此憑證即將到期",
+    "currentBrowserTitle": "這是瀏覽器目前使用的用戶端憑證",
+    "currentBrowser": "目前的瀏覽器",
+    "twoFactorTitle": "此憑證需要雙因素驗證",
+    "twoFactor": "2FA",
+    "ssoServerTitle": "此憑證用作 SSO 伺服器",
+    "ssoServer": "SSO 伺服器",
+    "ssoUser": "SSO 使用者",
+    "thumbprintsCopied": "已將指紋複製到剪貼簿",
+    "clone": "複製憑證",
+    "edit": "編輯憑證",
+    "toggle_enable": "啟用憑證",
+    "toggle_disable": "停用憑證",
+    "delete": "刪除憑證",
+    "securityClearance": "安全層級",
+    "validFrom": "生效時間",
+    "expiration": "到期時間",
+    "expiration_expired": "到期時間",
+    "lastUsed": "上次使用",
+    "notUsed": "（未使用）",
+    "entriesAuthorized": "已授權項目",
+    "identifiers": "ID",
+    "authorizingSso": "授權的 SSO",
+    "allowAnySso": "允許任何 SSO 授權",
+    "none": "無",
+    "autoRenewalDate": "自動更新日期",
+    "renewTitle": "更新此伺服器憑證",
+    "renewNow": "立即更新",
+    "databasePermissions": "資料庫權限",
+    "clusterAdminAccess": "叢集管理員存取權限",
+    "allDatabases": "全部",
+    "accessTitle_admin": "Admin 存取權限",
+    "accessTitle_read": "讀取權限",
+    "accessTitle_readWrite": "讀取/寫入權限",
+    "renewConfirmTitle": "確定要更新伺服器憑證嗎？",
+    "renewConfirm": "更新憑證",
+    "toggleConfirmTitle_enable": "確定要啟用此憑證嗎？",
+    "toggleConfirmTitle_disable": "確定要停用此憑證嗎？",
+    "toggleConfirmMessage": "憑證：<strong>{{name}}</strong><br/>指紋：<code>{{thumbprint}}</code>",
+    "deleteConfirmTitle": "確定要刪除憑證嗎？",
+    "deleteConfirmMessage": "指紋：<code>{{thumbprint}}</code>"
+  },
+  "generate": {
+    "title": "產生用戶端憑證",
+    "submit": "產生憑證"
+  },
+  "upload": {
+    "title": "上傳用戶端憑證",
+    "fileInfo": "請選取包含一個或多個憑證的 <strong>.pfx 檔案</strong>。所有憑證將以同一個憑證項目匯入。",
+    "submit": "上傳憑證"
+  },
+  "clone": {
+    "title": "複製用戶端憑證",
+    "submit": "複製憑證"
+  },
+  "edit": {
+    "title": "編輯用戶端憑證",
+    "submit": "儲存變更"
+  },
+  "form": {
+    "name": "名稱",
+    "passphrase": "憑證密碼片語"
+  },
+  "clearanceField": {
+    "label": "安全層級"
+  },
+  "expire": {
+    "label": "有效期限",
+    "placeholder": "有效期限（預設：60 個月）",
+    "days": "天",
+    "months": "個月"
+  },
+  "file": {
+    "label": "憑證檔案",
+    "selectPlaceholder": "選取檔案...",
+    "browse": "瀏覽"
+  },
+  "permissions": {
+    "label": "資料庫權限",
+    "databasePlaceholder": "選取或輸入資料庫",
+    "accessLevelFor": "{{database}} 的存取層級",
+    "remove": "移除 {{database}}",
+    "allDatabasesInfo_clusterAdmin": "安全層級為<strong>叢集管理員</strong>時，此憑證的使用者可以存取所有資料庫。",
+    "allDatabasesInfo_operator": "安全層級為<strong>操作員</strong>時，此憑證的使用者可以存取所有資料庫。"
+  },
+  "twoFactor": {
+    "pending_disabled": "儲存時停用",
+    "pending_newKey": "儲存時使用新金鑰",
+    "pending_enabled": "儲存時啟用",
+    "title": "雙因素驗證",
+    "description": "除憑證外，還需要驗證器應用程式提供的驗證碼。",
+    "switchLabel": "要求雙因素驗證",
+    "keyLabel": "驗證金鑰",
+    "currentKeyInUse": "將繼續使用目前的金鑰。",
+    "generateNewKey": "產生新金鑰",
+    "scan": "使用驗證器應用程式掃描",
+    "enterManually": "或手動輸入此金鑰。",
+    "generatingKey": "正在產生金鑰...",
+    "keyCopied": "已將驗證金鑰複製到剪貼簿",
+    "copyKeyTitle": "將驗證金鑰複製到剪貼簿",
+    "currentKeyStops": "儲存後，目前的金鑰將失效。",
+    "keepCurrentKey": "保留目前的金鑰"
+  },
+  "permissionsConfirm": {
+    "title": "忘了指派資料庫權限嗎？",
+    "message": "資料庫權限區段留空會導致使用者無法存取資料庫。",
+    "confirm": "仍要儲存"
+  },
+  "replace": {
+    "title": "取代伺服器憑證（整個叢集）",
+    "info": "在不關閉伺服器的情況下，取代叢集中的所有伺服器憑證。更新將在叢集所有節點確認取代後執行，或在距離到期不足 3 天時執行。",
+    "domainsInfo": "請確認新憑證的「主體別名」（SAN）欄位包含以下所有網域名稱：",
+    "fileInfo": "憑證檔案不能設定密碼保護。",
+    "immediately": "立即取代",
+    "immediatelyWarning": "指定「立即取代」後，即使部分節點沒有回應，RavenDB 也會強制取代憑證。此時需要手動取代這些節點上的憑證。<strong>請謹慎使用。</strong>",
+    "submit": "取代憑證"
+  },
+  "ssoServer": {
+    "title": "註冊 SSO 伺服器憑證",
+    "namePlaceholder": "例如 My SSO Server",
+    "urlLabel": "SSO 伺服器 URL",
+    "urlInfo": "輸入 SSO 伺服器的 URL（例如 <code>https://sso.example.com</code>）。RavenDB 將從該伺服器的 <code>/api/certificate</code> 取得公開憑證，URL 中的其他路徑會被忽略。若無法連線，請使用下方的檔案上傳。",
+    "fetch": "取得",
+    "fetchError": "無法從 URL 取得憑證。請使用下方的檔案上傳。",
+    "loadedFrom": "已從 {{url}} 載入",
+    "uploadLabel": "或上傳憑證檔案",
+    "uploadInfo": "請選取 SSO 伺服器的公開憑證檔案（<code>.pfx</code> 或 <code>.cer</code>）。只需要公開金鑰，不需要私密金鑰或密碼片語。",
+    "certificateRequired": "必須提供憑證：請透過 URL 匯入或瀏覽選取檔案",
+    "submit": "註冊憑證"
+  },
+  "ssoUser": {
+    "title_add": "新增 SSO 使用者",
+    "title_clone": "複製 SSO 使用者",
+    "title_edit": "編輯 SSO 使用者",
+    "displayName": "顯示名稱",
+    "displayNamePlaceholder": "例如 Alice Smith",
+    "displayNameRequired": "必須填寫顯示名稱",
+    "identifiers": "ID",
+    "identifiersInfo": "將此使用者對應到一個或多個身分識別提供者。<br/>傳入的 SSO 憑證擴充功能將與這些項目比對。<br/>對於 Windows，還需指定網域。",
+    "addIdentifier": "新增",
+    "identifiersRequired": "至少需要一個 ID",
+    "providerPlaceholder": "提供者",
+    "providerRequired": "必須填寫提供者",
+    "domainPlaceholder": "網域（例如 CORP）",
+    "domainRequired": "Windows 必須填寫網域",
+    "usernamePlaceholder": "使用者名稱",
+    "usernameOrEmailPlaceholder": "使用者名稱或電子郵件",
+    "identifierRequired": "必須填寫 ID",
+    "securityClearance": "安全層級",
+    "mfaWarning_clusterAdmin": "SSO 登入會略過 RavenDB 的雙因素驗證，RavenDB 無法在身分識別提供者端強制要求第二個驗證因素。請確保 SSO 提供者對被授與<strong>叢集管理員</strong>層級的身分要求多重要素驗證。",
+    "mfaWarning_operator": "SSO 登入會略過 RavenDB 的雙因素驗證，RavenDB 無法在身分識別提供者端強制要求第二個驗證因素。請確保 SSO 提供者對被授與<strong>操作員</strong>層級的身分要求多重要素驗證。",
+    "authorizingSso": "授權的 SSO",
+    "allowAnySso": "允許任何 SSO 授權",
+    "ssoServersPlaceholder": "選取一個或多個 SSO 伺服器...",
+    "ssoServersRequired": "請至少選取一個授權的 SSO 伺服器，或啟用「允許任何 SSO 授權」",
+    "databasePermissions": "資料庫權限",
+    "allDatabasesInfo_clusterAdmin": "安全層級為<strong>叢集管理員</strong>時，該使用者可以存取所有資料庫。",
+    "allDatabasesInfo_operator": "安全層級為<strong>操作員</strong>時，該使用者可以存取所有資料庫。",
+    "databasePlaceholder": "選取或輸入資料庫",
+    "submit_add": "新增使用者",
+    "submit_edit": "儲存變更"
+  },
+  "ready": {
+    "title": "新憑證已就緒",
+    "intro": "新憑證已建立並下載到電腦。若要開始使用，需要安裝它，或將它移到應用程式可存取的安全位置。請依連線到 RavenDB 的方式，選擇下方對應的選項。",
+    "browserTab": "瀏覽器存取",
+    "apiTab": "應用程式存取（API）",
+    "docsLink": "查看說明文件",
+    "close": "關閉"
+  },
+  "browserAccess": {
+    "locateHeading": "找到憑證檔案",
+    "locateText": "在電腦的「下載」資料夾中找到已下載的 <code>.pfx</code> 檔案。該檔案是受密碼保護的安全套件，包含新的數位身分識別。",
+    "installHeading": "在瀏覽器中安裝憑證",
+    "otherTab": "其他",
+    "chromeInfo": "Chrome（或任何以 Chromium 為基礎的瀏覽器）可以自動選取此憑證。可能需要重新啟動所有 Chrome 執行個體，以確保沒有快取。",
+    "firefoxInfo": "Firefox 使用自己的內部憑證存放區。透過 Firefox 設定匯入憑證後，即可自動使用。可能需要重新啟動 Firefox，以確保正確辨識新憑證。",
+    "safariInfo": "Safari 使用 macOS 鑰匙圈管理憑證。在「鑰匙圈存取」中匯入憑證並標示為信任後，Safari 會在需要時自動選取它。如果憑證沒有立即出現，可以嘗試重新啟動 Safari 或系統。",
+    "otherInfo": "不以 Chromium 為基礎且不使用系統憑證存放區的瀏覽器，通常需要透過各自的設定或偏好設定手動匯入憑證。實際行為可能不同，通常建議重新啟動瀏覽器以確保憑證生效。",
+    "reconnectHeading": "重新連線到 Studio",
+    "reconnectText": "若要啟用新憑證，可能需要重新啟動瀏覽器。",
+    "closeWindowsItem": "完全關閉所有瀏覽器視窗。",
+    "reopenItem": "重新開啟 Studio URL。瀏覽器此時應會提示選取剛剛安裝的新憑證。",
+    "incognitoHint": "如果沒有提示選取憑證，請嘗試使用無痕/私密視窗。"
+  },
+  "apiAccess": {
+    "locateHeading": "找到憑證檔案並妥善保管",
+    "locateText": "在電腦的「下載」資料夾中找到自動下載的 <code>.pfx</code> 檔案，並將它移到應用程式可存取的安全位置（例如伺服器上的受保護資料夾或雲端金鑰保管庫）。",
+    "configureHeading": "設定 RavenDB 用戶端程式碼",
+    "configureText": "更新應用程式的程式碼，讓 <code>DocumentStore</code> 初始化指向新憑證的檔案路徑和密碼。",
+    "docsText": "詳細的程式碼範例和更多資訊，請參閱官方<a>文件 <icon/></a>。",
+    "restartHeading": "重新啟動應用程式",
+    "restartText": "必須重新啟動應用程式，才能將新憑證檔案載入記憶體中。"
+  }
+}

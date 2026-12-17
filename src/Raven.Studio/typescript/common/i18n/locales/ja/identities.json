@@ -1,0 +1,33 @@
+{
+ "title": "アイデンティティ",
+ "addButton": "新しいアイデンティティを追加",
+ "loadError": "アイデンティティを読み込めませんでした",
+ "columns": {
+  "prefix": "ドキュメント ID のプレフィックス",
+  "latestValue": "最新の値",
+  "edit": "編集",
+  "editTitle": "アイデンティティの設定を編集します"
+ },
+ "modal": {
+  "title_new": "新しいアイデンティティを追加",
+  "title_edit": "アイデンティティを編集",
+  "prefixLabel": "プレフィックス",
+  "prefixPlaceholder": "ドキュメント ID のプレフィックスを入力",
+  "valueLabel": "値",
+  "valuePlaceholder": "アイデンティティの値を入力",
+  "separatorInfo": "構成で有効なアイデンティティの区切り文字:",
+  "nextDocumentInfo": "プレフィックス「<strong>{{prefix}}|</strong>」で次に作成されるドキュメントの ID は「<code>{{prefix}}{{separator}}{{nextValue}}</code>」になります",
+  "prefixExample": "<Prefix>",
+  "nextValueExample": "<値 + 1>",
+  "close": "閉じる",
+  "saveButton": "アイデンティティを保存"
+ },
+ "about": {
+  "identity": "<strong>アイデンティティ</strong>は、データベース内で一意のドキュメント ID です。ドキュメントの作成時に、要求したドキュメント ID の末尾にパイプを付けると、サーバーが生成します。",
+  "composition": "アイデンティティの ID は、コレクション名と、ドキュメントの作成ごとに増え続ける番号で構成されます。",
+  "inThisView": "この画面には、データベース内のすべてのコレクションの<strong>アイデンティティの最新の値</strong>が表示されます。<br/>コレクションに新しい値を設定したり、既存の値を更新したりできます。",
+  "prefixColumn": "<strong>「ドキュメント ID のプレフィックス」</strong>列:<br/>サーバーにアイデンティティの値が設定されているコレクション名を表示します。",
+  "latestValueColumn": "<strong>「最新の値」</strong>列:<br/>各コレクションについて、サーバーに設定されている最新のアイデンティティ番号を表示します。<br/>コレクションで次に作成されるアイデンティティ ID では、生成されるドキュメント ID の値として、この最新の番号に 1 を加えた値が使われます。",
+  "docsLink": "ヘルプ - アイデンティティ"
+ }
+}

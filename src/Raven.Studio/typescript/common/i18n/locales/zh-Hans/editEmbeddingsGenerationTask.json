@@ -1,0 +1,97 @@
+{
+  "heading_new": "新建嵌入生成",
+  "heading_edit": "编辑嵌入生成",
+  "about": {
+    "intro": "在此视图中，可配置一个持续任务，使用 AI 服务根据文档内容生成嵌入。<br/>生成的嵌入保存在专用集合中，可用于向量搜索。",
+    "configurationIncludes": "配置包括：",
+    "destination": "<strong>目标 AI 服务：</strong><br/>选择<a>连接字符串</a>，指定要使用的 AI 服务和模型。",
+    "sourceData": "<strong>源数据：</strong><br/>选择源集合。可直接从文档属性中提取文本，也可通过脚本转换文本。定义拆分内容所用的分块方法。",
+    "quantization": "<strong>量化方法：</strong><br/>选择保存生成的嵌入所用的格式。",
+    "expiration": "<strong>嵌入过期：</strong><br/>设置生成的嵌入在数据库中保留的时长。",
+    "queryTime": "<strong>查询时设置：</strong><br/>向量搜索查询中使用的搜索词也会生成嵌入。可为这些嵌入配置分块和缓存过期。",
+    "ongoingProcessing": "<strong>持续处理：</strong><br/>所选集合中的文档每次被修改时，任务都会触发，提取更新后的文本并重新生成其嵌入。",
+    "overviewDocsLink": "帮助文档 - 生成嵌入概述",
+    "taskDocsLink": "帮助文档 - 嵌入生成任务",
+    "chunkingDocsLink": "帮助文档 - 分块方法和 Token",
+    "quantizationDocsLink": "帮助文档 - 量化选项"
+  },
+  "featureAvailability": {
+    "embeddedModel": "内嵌模型",
+    "externalModels": "外部模型"
+  },
+  "task": {
+    "nameLabel": "任务名称",
+    "namePlaceholder": "输入 AI 任务的描述性名称",
+    "identifierLabel": "标识符",
+    "identifierInfo": "用于文档路径的唯一标识符。<br/>如未指定，将根据任务名称自动生成。",
+    "identifierPlaceholder": "输入标识符（可选）",
+    "regenerateIdentifierTitle": "点击根据任务名称生成标识符",
+    "regenerateIdentifier": "重新生成",
+    "stateLabel": "任务状态",
+    "stateEnabled": "已启用",
+    "stateDisabled": "已禁用",
+    "encryptedDatabase": "注意：数据库 <strong>{{databaseName}}</strong> 已加密",
+    "allowNonEncryptedChannel": "允许任务使用未加密的通信通道",
+    "responsibleNodeShardedTitle": "分片数据库不支持",
+    "responsibleNodeTitle": "开启以为任务设置负责节点",
+    "responsibleNodeToggle": "设置负责节点",
+    "connectionStringLabel": "连接字符串",
+    "selectConnectionString": "选择连接字符串",
+    "createConnectionString": "创建新的 AI 连接字符串"
+  },
+  "testConnection": {
+    "title": "测试与 AI 服务的连接",
+    "button": "测试连接",
+    "connectionStringNotFound": "未找到连接字符串",
+    "connectionStringNotFoundTitle": "警告",
+    "success": "已成功连接到服务器",
+    "failed": "连接测试失败：{{error}}",
+    "hideDetails": "隐藏详细信息",
+    "showDetails": "显示详细信息"
+  },
+  "documentExpiration": {
+    "enable": "启用文档过期",
+    "info": "此任务创建的嵌入会被缓存。<br/>如需让它们在指定时长后过期并被删除，请启用“文档过期”。"
+  },
+  "source": {
+    "collectionLabel": "集合",
+    "collectionPlaceholder": "选择（或输入）集合",
+    "embeddingsSourceLabel": "嵌入来源",
+    "selectEmbeddingsSource": "选择嵌入来源",
+    "script": "脚本",
+    "paths": "路径",
+    "pathConfigurations": "路径配置",
+    "sourceTextPath": "源文本路径",
+    "sourceTextPathPlaceholder": "输入源文本路径",
+    "addPathConfiguration": "添加路径配置",
+    "pathColumn": "路径",
+    "removePathTitle": "移除路径",
+    "scriptLabel": "脚本",
+    "syntax": "语法"
+  },
+  "chunking": {
+    "chunkingMethod": "分块方法",
+    "chunkingMethodInfo": "脚本中未指定方法时，将使用所选的分块方法作为默认值。",
+    "maxTokensPerChunk": "每块最大 Token 数",
+    "overlapTokens": "重叠 Token 数",
+    "defaultPlaceholder": "默认：{{value}}",
+    "defaultValueInfo": "脚本中未设置具体值时，将使用此值作为默认值。",
+    "overlapTokensApplicability": "仅当分块方法为<br/><em>“纯文本：按段落拆分”</em>或<em>“Markdown：按段落拆分”</em>时适用。"
+  },
+  "quantization": {
+    "label": "量化",
+    "info": "选择存储 AI 模型所生成嵌入向量的格式：",
+    "single": "<code>Single</code> - 不量化。<br/>每个维度一个 32 位浮点值。<br/>向量表示最精确。",
+    "int8": "<code>Int8</code> - 每个维度一个 8 位整数值。<br/>存储大小减少约 4 倍。<br/>性能良好，精度有一定损失。",
+    "binary": "<code>Binary</code> - 每个维度 1 位。<br/>存储占用最小，搜索速度极快，但精度损失很大。适用于可接受粗略相似度的场景。"
+  },
+  "cacheExpiration": {
+    "label": "嵌入缓存过期",
+    "info": "设置生成的嵌入在数据库中保留的时长。"
+  },
+  "regenerateEmbeddings": "为所有文档重新生成嵌入",
+  "querying": {
+    "title": "查询",
+    "info": "执行向量搜索查询时，也会根据提供的<strong>搜索词</strong>生成嵌入，以便与已存储的向量比较。<br/>以下选项适用于查询中使用的搜索词。"
+  }
+}

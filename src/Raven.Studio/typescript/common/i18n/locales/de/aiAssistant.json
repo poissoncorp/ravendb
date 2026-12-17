@@ -1,0 +1,29 @@
+{
+    "button": "KI-Assistent",
+    "disabledInSettings": "Der KI-Assistent ist deaktiviert (Ai.Assistant.Disable).<br/>Er kann in der Datei settings.json bearbeitet werden.",
+    "window": {
+        "title": "KI-Assistent",
+        "refining": "Text wird überarbeitet... Bitte warten.",
+        "failed": "Die Unterstützung ist fehlgeschlagen. Bitte versuchen Sie es erneut.",
+        "discard": "Verwerfen",
+        "accept": "Übernehmen"
+    },
+    "consent": {
+        "checking": "Einwilligung wird geprüft... Bitte warten.",
+        "checkFailed": "Die Einwilligung konnte nicht geprüft werden. <button>Bitte versuchen Sie es erneut</button>",
+        "required": "Um die integrierten KI-Funktionen wie den <em>KI-Assistenten</em> zu nutzen, ist Ihre Einwilligung erforderlich. Bis zur Zustimmung steht die Funktion nicht zur Verfügung.",
+        "review": "Einwilligung prüfen"
+    },
+    "eula": {
+        "title": "Erste Schritte mit dem KI-Assistenten",
+        "description": "Der integrierte KI-Assistent beschleunigt Ihren Arbeitsablauf. Um die Funktion zu aktivieren, lesen und akzeptieren Sie bitte die Nutzungsbedingungen.",
+        "accept": "Ich akzeptiere die <a>Nutzungsbedingungen für den RavenDB-KI-Assistenten</a>",
+        "agree": "Zustimmen und aktivieren"
+    },
+    "errors": {
+        "failedToCheckConsent": "Die Einwilligung konnte nicht geprüft werden. Bitte versuchen Sie es erneut.",
+        "invalidCredentials": "Ungültige Lizenz. Bitte verwenden Sie eine andere Lizenz.",
+        "invalidData": "Ungültige Daten. Bitte prüfen Sie Ihre Daten und versuchen Sie es erneut.",
+        "outOfTokens": "Sie haben alle KI-Assistent-Tokens für diesen Monat verbraucht. Ihr Token-Kontingent wird zu Beginn des nächsten Monats zurückgesetzt."
+    }
+}

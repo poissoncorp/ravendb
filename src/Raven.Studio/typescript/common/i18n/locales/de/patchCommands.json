@@ -1,0 +1,6 @@
+{
+  "scheduled": "Der Patch wurde anhand der Abfrage geplant.",
+  "failed_test": "Der Patch konnte nicht getestet werden.",
+  "failed_schedule": "Der Patch konnte nicht geplant werden.",
+  "incorrectSyntax": "Die Syntax des Patch-Befehls ist falsch."
+}

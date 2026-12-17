@@ -1,0 +1,28 @@
+{
+    "aiAssistant": {
+        "giveConsentFailed": "无法向 AI 助手授予同意。{{reason}}"
+    },
+    "validation": {
+        "required": "必填",
+        "invalidNumber": "请输入有效的数字",
+        "invalidText": "请输入有效的文本",
+        "invalidValue": "请输入有效的值",
+        "invalidUrl": "请输入有效的 URL",
+        "invalidEmail": "请输入有效的电子邮件地址",
+        "exactLength_other": "请输入 {{count}} 个字符",
+        "minLength_other": "请至少输入 {{count}} 个字符",
+        "maxLength_other": "文本不能超过 {{count}} 个字符",
+        "trim": "请删除空白字符",
+        "integer": "请输入整数",
+        "positive": "请输入正数",
+        "minNumber": "值必须大于或等于 {{min}}",
+        "maxNumber": "值必须小于或等于 {{max}}",
+        "minDate": "值不能早于 {{min}}",
+        "maxDate": "值不能晚于 {{max}}",
+        "minItems_other": "列表至少包含 {{count}} 项",
+        "maxItems_other": "列表最多包含 {{count}} 项",
+        "invalidBase64": "请输入有效的 base64 字符串",
+        "invalidIpv4": "请输入有效的 IPv4 地址",
+        "invalidPhone": "请输入有效的电话号码"
+    }
+}

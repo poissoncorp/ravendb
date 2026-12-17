@@ -1,0 +1,21 @@
+{
+  "title": "Datenarchivierung",
+  "loadError": "Die Datenarchivierung konnte nicht geladen werden.",
+  "saveSuccess": "Die Konfiguration der Datenarchivierung wurde gespeichert.",
+  "enableSwitch": "Datenarchivierung aktivieren",
+  "customFrequencySwitch": "Benutzerdefinierte Archivierungshäufigkeit festlegen",
+  "frequencyPlaceholder": "Standard ({{seconds}})",
+  "secondsAddon": "Sekunden",
+  "maxItemsSwitch": "Maximale Anzahl der Dokumente pro Durchlauf festlegen",
+  "itemsAddon": "Elemente",
+  "about": {
+    "intro": "Wenn die <strong>Datenarchivierung</strong> aktiviert ist:",
+    "scanItem": "Der Server durchsucht die Datenbank in der festgelegten <strong>Häufigkeit</strong> nach Dokumenten, die archiviert werden sollen.",
+    "metadataItem": "Jedes Dokument mit einer Metadaten-Eigenschaft <code>@archive-at</code>, deren Zeitpunkt zum Zeitpunkt der Suche verstrichen ist, wird archiviert:",
+    "compressedItem": "Das archivierte Dokument wird komprimiert",
+    "replacedItem": "Die Metadaten-Eigenschaft <code>@archive-at</code> wird ersetzt durch: <code>@archived: true</code>",
+    "indexingItem": "Pro Index/Subscription können Sie festlegen, ob archivierte Dokumente in die Indizierung und in die Subscription-Verarbeitung einbezogen werden",
+    "exampleLabel": "Beispiel für ein zur Archivierung vorgemerktes Dokument:",
+    "docsLink": "Dokumentation - Datenarchivierung - Übersicht"
+  }
+}

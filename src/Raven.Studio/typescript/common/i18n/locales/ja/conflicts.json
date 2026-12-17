@@ -1,0 +1,24 @@
+{
+ "pickDocument": "解決する競合ドキュメントを選択してください",
+ "resolvingConflictFor": "競合を解決中: {{documentId}}",
+ "showDetails": "詳細を表示",
+ "hideDetails": "詳細を非表示",
+ "useThis": "これを使用",
+ "useThisTitle": "クリックしてこのドキュメントで解決します",
+ "copyDocumentTitle": "ドキュメントをコピー",
+ "documentSize": "ドキュメントのサイズ",
+ "documentSizeUnknown": "計算できません",
+ "changeVector": "Change Vector:",
+ "documentRemoved": "ドキュメントは削除されました。",
+ "resolveAndSave": "解決して保存",
+ "noConflicts": "競合は見つかりませんでした。",
+ "documentCopied": "ドキュメントをクリップボードにコピーしました",
+ "conflictMarkersPresent": "ドキュメントに競合マーカーが含まれています",
+ "documentNotFound": "競合ドキュメント {{documentId}} が見つかりませんでした。すでに解決済みの可能性があります。",
+ "loadFailed": "競合を読み込めませんでした。",
+ "columns": {
+  "document": "ドキュメント",
+  "conflictsPerDocument": "ドキュメントごとの競合数",
+  "lastModified": "最終更新日時"
+ }
+}

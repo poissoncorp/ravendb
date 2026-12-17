@@ -1,0 +1,19 @@
+{
+    "stringValueList": {
+        "empty": "未定义值。"
+    },
+    "taskConnectionString": {
+        "label": "连接字符串",
+        "createNew": "创建新的 {{type}} 连接字符串"
+    },
+    "taskResponsibleNode": {
+        "shardedNotRespected": "对分片数据库，此选项不生效。",
+        "noNodesAvailable": "当前没有可用节点，无法选择负责节点。",
+        "setResponsibleNode": "设置负责节点",
+        "nodeOption": "节点 {{nodeTag}}",
+        "pinNodeTitle": "开启以固定所选节点",
+        "pinNode": "固定节点",
+        "info_pinned": "所选节点现已固定，负责处理此任务。<br/>该节点停机时，任务将不会执行，因为不会选择其他节点处理任务。<br/>如果该节点从数据库组中移除，将发生故障转移，集群会选择另一个节点处理任务。",
+        "info_preferred": "所选节点将作为处理任务的首选节点。<br/>该节点停机时，集群会从数据库组中选择另一个节点处理任务。"
+    }
+}

@@ -1,0 +1,50 @@
+{
+  "connectionString": {
+    "nameAlreadyUsed": "El nombre de la cadena de conexión ya está en uso"
+  },
+  "authenticationType": {
+    "basic": "Básica",
+    "connectionString": "Cadena de conexión",
+    "passwordless": "Sin contraseña"
+  },
+  "azureQueueStorage": {
+    "requiredFields": "Define todos los campos obligatorios: DefaultEndpointsProtocol, AccountName y AccountKey"
+  },
+  "elasticSearch": {
+    "auth": {
+      "none": "Sin autenticación",
+      "basic": "Básica",
+      "apiKey": "Clave de API",
+      "encodedApiKey": "Clave de API codificada",
+      "certificate": "Certificado"
+    },
+    "certificateNotUploaded": "No se cargó el certificado",
+    "uploadCertificateFailed": "No se pudo cargar el certificado",
+    "nodeUrlRequired": "Se necesita la URL de al menos un nodo de Elasticsearch. Escribe la URL y haz clic en Agregar."
+  },
+  "kafka": {
+    "keyAndValueRequired": "La clave y el valor son obligatorios",
+    "bootstrapServerNoProtocol": "Un bootstrap server no puede empezar por http/https",
+    "bootstrapServersFormat": "El formato debe ser: 'hostA:númeroDePuerto,hostB:númeroDePuerto,...'",
+    "serverCertificateInfo": "Al usar el certificado del servidor de RavenDB se establecerán automáticamente las siguientes <strong>opciones de configuración</strong>:"
+  },
+  "olap": {
+    "destinationRequired": "Selecciona al menos un destino"
+  },
+  "raven": {
+    "discoveryUrlRequired": "Se necesita al menos una URL de descubrimiento"
+  },
+  "sql": {
+    "deprecatedProvider": "OBSOLETO: {{provider}}",
+    "connectionStringPlaceholder": "Escribe la cadena de conexión",
+    "connectionStringForProviderPlaceholder": "Escribe la cadena de conexión completa de {{provider}}"
+  },
+  "databaseSettings": {
+    "noDescription": "No hay descripción disponible",
+    "databaseValueDeleted": "<Valor de la base de datos eliminado>",
+    "minValue": "Escribe un valor mayor o igual que {{min}}"
+  },
+  "discoveryUrl": {
+    "httpsNotSupported": "No se admite la conexión de un servidor no seguro (http) a uno seguro (https)."
+  }
+}

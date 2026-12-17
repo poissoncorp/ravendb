@@ -1,0 +1,78 @@
+{
+  "heading_new": "Novo Kafka Sink",
+  "heading_edit": "Editar Kafka Sink",
+  "licenseRestricted": "Sua licença atual não oferece suporte a este recurso.<br /><a href='{{upgradeUrl}}' target='_blank'>Faça upgrade do plano</a> para ter acesso.",
+  "cancelTitle": "Voltar para a tela de tarefas em andamento",
+  "taskName": "Nome da tarefa",
+  "taskNamePlaceholder": "Informe um nome descritivo para a tarefa de Kafka Sink (opcional)",
+  "taskState": "Estado da tarefa",
+  "stateEnabled": "Ativada",
+  "stateDisabled": "Desativada",
+  "responsibleNodeTitle": "Ative para definir um nó responsável pela tarefa",
+  "responsibleNodeNotSupportedSharded": "Sem suporte em bancos de dados com sharding",
+  "setResponsibleNode": "Definir nó responsável",
+  "createNewConnectionString": "Criar uma nova string de conexão do Kafka",
+  "connectionString": {
+    "label": "String de conexão",
+    "noneDefinedTitle": "Nenhuma string de conexão foi definida",
+    "select": "Selecione uma string de conexão",
+    "bootstrapServers": "Bootstrap Servers:",
+    "noneDefinedYet": "Nenhuma string de conexão foi definida ainda"
+  },
+  "testConnection": {
+    "title": "Testar a conexão da nova string de conexão",
+    "button": "Testar conexão",
+    "success": "Conexão com o servidor Kafka estabelecida",
+    "failed": "O teste de conexão falhou.",
+    "details_hide": "ocultar detalhes",
+    "details_show": "mostrar detalhes"
+  },
+  "scripts": {
+    "heading": "Scripts",
+    "add": "Adicionar script",
+    "empty": "Nenhum script foi definido.",
+    "nameTitle": "Nome do script",
+    "topics": "Tópicos:",
+    "topicsTitle": "Tópicos de origem",
+    "editTitle": "Editar script",
+    "deleteTitle": "Excluir script"
+  },
+  "editScript": {
+    "name": "Nome:",
+    "namePlaceholder": "Informe o nome do script",
+    "script": "Script:",
+    "syntax": "Sintaxe",
+    "topicPlaceholder": "Informe o nome do tópico",
+    "addTopic": "Adicionar tópico",
+    "topicsSelected": "Nomes dos tópicos de origem:",
+    "removeTopicTitle": "Remover tópico",
+    "saveTitle_add": "Adicionar este script",
+    "saveTitle_update": "Atualizar este script",
+    "add": "Adicionar",
+    "update": "Atualizar",
+    "openTestAreaTitle": "Clique para abrir a área de teste",
+    "testScript": "Testar script"
+  },
+  "test": {
+    "message": "Mensagem:",
+    "jsonFormat": "(formato JSON)",
+    "test": "Testar",
+    "closeTestArea": "Fechar área de teste",
+    "hint": "Informe a <strong>mensagem</strong> usada no teste e clique em <strong>Testar</strong>",
+    "put": "Gravados",
+    "loaded": "Carregados",
+    "deleted": "Excluídos",
+    "debugOutput": "Saída de depuração"
+  },
+  "about": {
+    "task": "Defina uma tarefa em andamento de <strong>Kafka Sink</strong> para consumir e processar as mensagens recebidas de tópicos do Kafka.",
+    "scripts": "Adicione um ou mais <strong>scripts</strong> que carregam, gravam (Put) ou excluem documentos no RavenDB com base nas mensagens recebidas:",
+    "taskDefinitionItem": "Na definição da tarefa:<br/>defina a string de conexão (bootstrap servers e eventuais opções adicionais de conexão).",
+    "scriptDefinitionItem": "Na definição do script:<br/>defina o tópico do Kafka em que o script se inscreverá.<br/>É possível testar o script para ver os documentos resultantes.",
+    "jsonItem": "As mensagens recebidas devem estar somente em JSON.",
+    "notIdle": "Um banco de dados com uma tarefa de Kafka Sink definida NÃO ficará inativo,<br/>o que garante o processamento contínuo das mensagens recebidas."
+  },
+  "featureAvailability": {
+    "kafkaSink": "Kafka Sink"
+  }
+}

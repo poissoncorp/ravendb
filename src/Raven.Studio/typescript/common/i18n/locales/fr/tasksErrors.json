@@ -1,0 +1,143 @@
+{
+    "title": "Erreurs des tâches",
+    "description": "Analysez les erreurs de vos tâches et obtenez-en plus de détails.",
+    "empty": "Vos tâches en cours s'exécutent sans problème. Dans cette vue, vous pourrez suivre et résoudre les futures erreurs de tâches.",
+    "tasksWithErrors_one": "<b>{{count}}</b> tâche avec erreurs",
+    "tasksWithErrors_many": "<b>{{count}}</b> tâches avec erreurs",
+    "tasksWithErrors_other": "<b>{{count}}</b> tâches avec erreurs",
+    "pillGroup": {
+        "tasks_one": "<b>{{count}}</b> tâche",
+        "tasks_many": "<b>{{count}}</b> tâches",
+        "tasks_other": "<b>{{count}}</b> tâches",
+        "errors_one": "<b> {{count}}</b> erreur",
+        "errors_many": "<b> {{count}}</b> erreurs",
+        "errors_other": "<b> {{count}}</b> erreurs"
+    },
+    "filters": {
+        "searchLabel": "Filtrer par nom de tâche ou de script",
+        "searchPlaceholder": "p. ex. MyPeriodicBackupTask",
+        "searchTitle": "Filtrer les tâches en cours",
+        "nodeLabel": "Filtrer par nœud",
+        "nodeOption": "Nœud {{tag}}",
+        "shardLabel": "Filtrer par shard",
+        "shardOption": "Shard n° {{number}}",
+        "taskTypeLabel": "Filtrer par type de tâche",
+        "taskTypes": {
+            "azureQueueStorageEtl": "Azure Queue Storage ETL",
+            "elasticSearchEtl": "Elasticsearch ETL",
+            "amazonSqsEtl": "Amazon SQS ETL",
+            "embeddingsGeneration": "Génération d'embeddings",
+            "genAi": "GenAI",
+            "cdcSink": "CDC Sink"
+        },
+        "healthLabel": "Filtrer par état de santé de la tâche",
+        "groupByLabel": "Regrouper par",
+        "groupByTask": "Tâche",
+        "groupByNone": "Aucun"
+    },
+    "columns": {
+        "show": "Afficher",
+        "taskType": "Type de tâche",
+        "task": "Tâche",
+        "errorType": "Type d'erreur",
+        "errorStep": "Étape de l'erreur",
+        "date": "Date",
+        "node": "Nœud",
+        "shard": "Shard",
+        "document": "Document",
+        "affectedDocuments": "Documents concernés",
+        "currentTaskHealth": "Santé actuelle de la tâche",
+        "content": "Contenu",
+        "error": "Erreur"
+    },
+    "table": {
+        "noMatch": "Aucune tâche ne correspond aux filtres actuels.",
+        "deleteAllErrors": "Supprimer toutes les erreurs"
+    },
+    "panel": {
+        "deleteErrors": "Supprimer les erreurs",
+        "toggleDetailsTitle": "Cliquer pour afficher les détails",
+        "errors": "Erreurs",
+        "scripts": "Scripts",
+        "nodePopover": "Le nœud sur lequel cette tâche s'exécute actuellement",
+        "shardPopover": "Le shard sur lequel cette tâche s'exécute actuellement"
+    },
+    "details": {
+        "title": "Détails de l'erreur de la tâche",
+        "taskName": "Nom de la tâche ou du script",
+        "taskType": "Type de tâche",
+        "errorType": "Type d'erreur",
+        "errorStep": "Étape de l'erreur",
+        "documentId": "ID du document",
+        "affectedDocuments": "Documents concernés",
+        "date": "Date",
+        "currentTaskHealth": "Santé actuelle de la tâche",
+        "localization": "Emplacement"
+    },
+    "errorType": {
+        "item": "Erreur d'élément",
+        "process": "Erreur de traitement"
+    },
+    "errorTypePopover": {
+        "item": "Erreur survenue pendant le traitement d'un seul document. Le document a été ignoré et la tâche continue de traiter les autres documents.",
+        "process": "Erreur survenue au niveau du lot, pouvant affecter plusieurs documents du lot."
+    },
+    "errorStep": {
+        "transformation": "Transformation",
+        "load": "Chargement",
+        "configuration": "Configuration",
+        "extraction": "Extraction",
+        "modelInference": "Inférence du modèle",
+        "persistence": "Persistance",
+        "unknown": "Inconnue"
+    },
+    "health": {
+        "healthy": "Saine",
+        "impaired": "Dégradée",
+        "failed": "En échec",
+        "unknown": "Inconnue"
+    },
+    "healthPopover": {
+        "healthy": "Cette tâche est en bonne santé, sans erreur ou avec un faible taux d'erreurs.",
+        "impaired": "Cette tâche demande votre attention : son taux d'erreurs a augmenté.",
+        "failed": "Cette tâche demande votre attention : son taux d'erreurs est élevé."
+    },
+    "deleteModal": {
+        "taskTitle": "Supprimer toutes les erreurs de la tâche {{taskName}} ?",
+        "allTitle": "Supprimer toutes les erreurs ?",
+        "taskDescription_one": "Vous êtes sur le point de supprimer toutes les <b>{{count}} erreurs</b> de la tâche <b>{{taskName}}</b>.",
+        "taskDescription_many": "Vous êtes sur le point de supprimer toutes les <b>{{count}} erreurs</b> de la tâche <b>{{taskName}}</b>.",
+        "taskDescription_other": "Vous êtes sur le point de supprimer toutes les <b>{{count}} erreurs</b> de la tâche <b>{{taskName}}</b>.",
+        "errorStateInfo": "Les erreurs actuelles de la tâche seront supprimées, mais une tâche à l'état <b>Erreur</b> ne repassera pas à l'état <b>Normal</b>.",
+        "allDescription_one": "Vous êtes sur le point de supprimer les erreurs de <b>{{count}}</b> tâche.",
+        "allDescription_many": "Vous êtes sur le point de supprimer les erreurs de <b>{{count}}</b> tâches.",
+        "allDescription_other": "Vous êtes sur le point de supprimer les erreurs de <b>{{count}}</b> tâches.",
+        "typeToConfirm": "Saisissez DELETE pour confirmer",
+        "requireTypedConfirmation": "Exiger une confirmation saisie",
+        "deleted": "Les erreurs de la tâche ont été supprimées.",
+        "deleteFailed": "Impossible de supprimer les erreurs de la tâche.",
+        "loadSettingsFailed": "Impossible de charger les paramètres globaux de Studio"
+    },
+    "about": {
+        "intro": "Cette vue affiche les erreurs récentes de vos tâches en cours, notamment les <strong>tâches ETL</strong> (RavenDB, SQL, OLAP, Elasticsearch, Kafka, RabbitMQ, Azure Queue Storage, Amazon SQS, Snowflake), les <strong>tâches IA</strong> (génération d'embeddings, GenAI) et les <strong>CDC Sink</strong>.",
+        "errorTypesHeading": "Types d'erreurs",
+        "itemError": "<strong>Erreur d'élément</strong> : erreur survenue pendant le traitement d'un seul document. Le document a été ignoré et la tâche a continué de traiter les autres documents.",
+        "processError": "<strong>Erreur de traitement</strong> : erreur survenue pendant le traitement d'un lot, pouvant affecter plusieurs documents.",
+        "errorStepsHeading": "Étapes de l'erreur",
+        "transformationStep": "<strong>Transformation</strong> : erreur pendant l'exécution du script de transformation.",
+        "loadStep": "<strong>Chargement</strong> : erreur pendant le chargement des données vers la destination.",
+        "modelInferenceStep": "<strong>Inférence du modèle</strong> : erreur pendant la communication avec le modèle d'IA (tâches IA uniquement).",
+        "persistenceStep": "<strong>Persistance</strong> : erreur pendant l'enregistrement des résultats dans la base de données (tâches IA uniquement).",
+        "configurationStep": "<strong>Configuration</strong> : erreur liée à la configuration de la tâche.",
+        "taskHealthHeading": "Santé de la tâche",
+        "healthStatus": "Chaque tâche a un état de santé fondé sur son taux d'erreurs récent<br/>(calculé avec une moyenne mobile pondérée exponentiellement) :",
+        "healthy": "<strong>Saine</strong> : aucune erreur, ou un faible taux d'erreurs.",
+        "impaired": "<strong>Dégradée</strong> : taux d'erreurs en hausse, qui demande de l'attention.",
+        "failed": "<strong>En échec</strong> : taux d'erreurs élevé, qui demande une attention immédiate.",
+        "healthRecovery": "L'état de santé se rétablit automatiquement à mesure que de nouveaux lots se terminent avec succès.",
+        "errorStorageHeading": "Stockage des erreurs",
+        "storageLimit": "Les erreurs sont conservées sur disque. Au maximum 500 erreurs d'élément et 500 erreurs de traitement sont stockées par tâche. Les erreurs les plus anciennes sont supprimées automatiquement lorsque cette limite est atteinte.",
+        "manualDelete": "Vous pouvez supprimer manuellement les erreurs actuelles de la tâche.<br/>Toutefois, leur suppression ne fait pas repasser à l'état Normal une tâche à l'état Erreur. La santé de la tâche se rétablira progressivement à mesure que de nouveaux lots se terminent avec succès.",
+        "docsLink": "Documentation - Vue d'ensemble des erreurs de tâches"
+    }
+}

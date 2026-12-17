@@ -1,0 +1,10 @@
+{
+    "overwrite": {
+        "title_one": "Remplacer la pièce jointe existante ?",
+        "title_many": "Remplacer les pièces jointes existantes ?",
+        "title_other": "Remplacer les pièces jointes existantes ?",
+        "message": "Le document contient déjà : {{names}}. Le remplacement écrase le contenu actuel ; en ignorant les existantes, seuls les nouveaux fichiers sont téléversés.",
+        "skip": "Non, ignorer les existantes",
+        "confirm": "Oui, remplacer"
+    }
+}

@@ -1,0 +1,45 @@
+{
+  "title": "衝突解決",
+  "loadError": "無法載入衝突解決設定",
+  "finishEditingHint": "儲存前請先完成所有指令碼的編輯",
+  "addScriptButton": "新增",
+  "addScriptTitle": "新增衝突解決指令碼",
+  "scriptsHeading": "依集合設定的指令碼",
+  "noScripts": "未定義任何指令碼",
+  "resolveToLatestSwitch": "如果集合未定義指令碼，則使用最新版本解決衝突",
+  "script": {
+    "collectionNameFallback": "集合名稱",
+    "notSaved": "指令碼尚未儲存",
+    "lastModified": "上次修改時間",
+    "newMark": "（新）",
+    "collectionLabel": "集合",
+    "collectionPlaceholder": "選取集合（或輸入新集合）",
+    "scriptLabel": "指令碼",
+    "syntaxButton": "語法",
+    "submit_add": "新增",
+    "submit_update": "更新",
+    "submitTitle_add": "新增指令碼",
+    "submitTitle_update": "更新指令碼",
+    "discard": "捨棄",
+    "discardTitle": "捨棄變更",
+    "editTitle": "編輯此指令碼",
+    "deleteTitle": "刪除此指令碼",
+    "hideTitle": "隱藏此指令碼",
+    "showTitle": "顯示此指令碼",
+    "nameUsed": "此集合名稱已被使用"
+  },
+  "syntax": {
+    "conflictedDocuments": "發生衝突的文件",
+    "script": "指令碼",
+    "result": "衝突解決結果"
+  },
+  "about": {
+    "intro": "由於 RavenDB 允許在叢集中的任何節點寫入，<br/>同一份文件在兩個不同節點上被同時更新時，可能會產生衝突。",
+    "behavior": "在此檢視中，您可以<strong>定義伺服器在文件發生衝突時的行為</strong>。<br/>偵測到衝突時，伺服器會依下列流程嘗試解決：",
+    "scriptItem": "如果為該集合定義了解決指令碼（JavaScript 函式），<br/>將使用該指令碼解決衝突。<br/>可用的指令碼變數和範例請參閱所提供的說明文件連結。",
+    "noScriptItem": "否則，未定義指令碼時：",
+    "latestOnItem": "如果「<strong>解決為最新版本</strong>」開關已開啟：<br/>伺服器會將衝突解決為最新的文件版本。",
+    "latestOffItem": "如果開關已關閉：<br/>衝突不會自動解決。<br/>您可在 Studio 的<a>衝突檢視</a>中手動解決衝突。",
+    "docsLink": "說明文件 - 衝突解決"
+  }
+}

@@ -1,0 +1,15 @@
+{
+    "title": "Dokumentaktualisierung",
+    "loadError": "Die Dokumentaktualisierung konnte nicht geladen werden.",
+    "saveSuccess": "Die Konfiguration der Dokumentaktualisierung wurde gespeichert.",
+    "enableSwitch": "Dokumentaktualisierung aktivieren",
+    "about": {
+        "intro": "Wenn die <strong>Dokumentaktualisierung</strong> aktiviert ist:",
+        "scanItem": "Der Server durchsucht die Datenbank in der festgelegten <strong>Häufigkeit</strong> nach Dokumenten, die aktualisiert werden sollen.",
+        "metadataItem": "Jedes Dokument mit einer Metadaten-Eigenschaft <code>@refresh</code>, deren Zeitpunkt zum Zeitpunkt der Suche verstrichen ist, wird geändert, indem diese Eigenschaft entfernt wird.",
+        "triggerItem": "Diese Änderung löst alle mit dem Dokument verbundenen Prozesse aus, etwa die erneute Indizierung oder die Teilnahme an einem laufenden Task (z. B. Replikation, ETL, Subscriptions usw.), wie in Ihrer Konfiguration festgelegt.",
+        "exampleLabel": "Beispiel für ein zur Aktualisierung vorgemerktes Dokument:",
+        "docsLink": "Dokumentation - Dokumentaktualisierung"
+    },
+    "minCheckFrequency": "Min. Prüfhäufigkeit (Std.)"
+}

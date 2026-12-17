@@ -1,0 +1,80 @@
+{
+    "title": "時間序列",
+    "about": {
+        "intro": "在此檢視中，可<strong>為每個集合新增時間序列組態</strong>，以協助管理不斷累積的大量時間序列資料。",
+        "configurablePerCollection": "可為每個集合設定以下內容：",
+        "rollupPolicies": "<strong>降採樣原則</strong>：<br/>=> 定義降採樣原則，將時間序列資料彙總為更小的摘要資料集，稱為<strong>降採樣</strong>。降採樣時間序列中的每個項目，都是原始時間序列中某個指定間隔內資料的摘要。<br/>=> 可以定義多個降採樣原則，每個原則彙總上一層的降採樣時間序列。這會降低原始資料的粒度，並可能簡化分析。<br/>=> 如果時間序列的項目包含超過 5 個值，則不會建立降採樣項目（即使已定義原則）。",
+        "retentionPeriods": "<strong>保留期限</strong>：<br/>可為原始資料項目和每個降採樣原則分別定義保留期限。超出該時間範圍的時間序列項目將被移除。",
+        "namedValues": "<strong>具名值</strong>：<br/>每個時間序列項目都有特定的時間戳記和最多 32 個資料值。可為時間序列項目中的每個值指定有意義的名稱。",
+        "applying": "套用組態：",
+        "policyCheckFrequency": "請務必設定<strong>原則檢查頻率</strong>，因為伺服器僅在該排程時間執行已定義的降採樣和保留原則。",
+        "enableOrDisable": "每個集合的組態都可以啟用或停用。",
+        "appliesToCollection": "組態適用於指定集合內所有文件的全部時間序列資料。降採樣內容可在文件檢視中查看。",
+        "docsLink": "說明文件 - 時間序列"
+    },
+    "featureAvailability": {
+        "rollupsAndRetention": "降採樣與保留"
+    },
+    "toolbar": {
+        "selectAllTitle": "全選或取消全選",
+        "selectionLabel": "選取",
+        "setStatus": "設定狀態",
+        "toggleDropdown": "展開或收合下拉式功能表",
+        "enableTitle": "為此集合啟用時間序列組態",
+        "disableTitle": "為此集合停用時間序列組態",
+        "saveTitle": "儲存變更"
+    },
+    "enable": "啟用",
+    "disable": "停用",
+    "policyCheckFrequency": "原則檢查頻率",
+    "empty": "尚未建立集合專屬的組態。",
+    "addConfiguration": "新增集合專屬的組態",
+    "pickItemToEdit": "新增組態<br/>或編輯現有組態",
+    "rawData": "原始資料",
+    "edit": {
+        "collectionLabel": "集合",
+        "collectionPlaceholder": "選取集合",
+        "enableRetention": "啟用保留",
+        "rollupPolicies": "降採樣原則",
+        "policyNameLabel": "原則名稱",
+        "policyNamePlaceholder": "輸入原則名稱",
+        "deletePolicyTitle": "刪除此原則",
+        "aggregationTimeLabel": "彙總時間",
+        "groupEvery": "分組間隔：",
+        "addPolicy": "新增原則",
+        "namedValues": "具名值",
+        "timeSeriesNameLabel": "時間序列名稱",
+        "valuesNamesLabel": "值名稱",
+        "timeSeriesNamePlaceholder": "輸入時間序列名稱",
+        "deleteEntryTitle": "刪除此項目",
+        "valueNamePlaceholder": "輸入名稱",
+        "addName": "新增名稱",
+        "addNamedValues": "新增具名值",
+        "applyButton_add": "新增",
+        "applyButton_update": "更新",
+        "retentionTimeLabel": "保留時間",
+        "keepDataFor": "資料保留時長："
+    },
+    "rollupPoliciesInfo": {
+        "newTimeSeries": "每個已定義的降採樣原則都會建立<strong>一個新的時間序列</strong>。<br/>其名稱為 <code>&lt;Raw-data-time-series-name&gt;@&lt;Rollup-policy-name&gt;</code>",
+        "entryValues": "此類自動產生的時間序列中，每個項目包含以下值：<br/><i>First、Last、Min、Max、Sum、Count</i>（針對每個原始值）<br/>這些是降採樣資料，<strong>僅依據原則定義的彙總時間範圍！</strong>",
+        "inputData": "第一個降採樣原則產生的資料以原始時間序列資料為基礎。<br/>此後，每個降採樣原則的輸入資料是上一個原則產生的資料。",
+        "important": "<strong>重要</strong>：<br/>如果時間序列的項目包含超過 5 個值，則不會建立降採樣項目！<br/>（即使已定義原則）"
+    },
+    "namedValuesInfo": {
+        "associate": "<strong>為時間序列的值關聯名稱</strong>。",
+        "defaultName": "每個值的預設名稱是其位置（例如 <code>Value #0</code>）<br/>也可以自訂值的名稱。",
+        "example": "<strong>例如</strong>：如果時間序列記錄股票交易資料，<br/>可以指定以下名稱：Open、Close、High、Low、Volume。"
+    },
+    "item": {
+        "state_enabled": "已啟用",
+        "state_disabled": "已停用",
+        "editTitle": "編輯組態",
+        "deleteTitle": "刪除組態",
+        "retention": "保留：",
+        "keepForever": "永久保留",
+        "aggregation": "彙總：",
+        "namedValues": "具名值："
+    },
+    "saved": "已儲存時間序列組態"
+}

@@ -1,0 +1,68 @@
+{
+    "type": {
+        "listLabel": "バックアップの種類",
+        "backup": {
+            "title": "バックアップ"
+        },
+        "snapshot": {
+            "title": "スナップショット"
+        }
+    },
+    "settings": {
+        "additionalHeading": "追加設定",
+        "encryptionHeading": "暗号化",
+        "taskName": "タスク名",
+        "taskState": "タスクの状態",
+        "stateEnabled": "有効",
+        "stateDisabled": "無効",
+        "uploadModeDefault": "既定",
+        "compressionAlgorithmDefault": "既定",
+        "compressionLevelOptimal": "最適",
+        "compressionLevelFastest": "最速",
+        "maxReadOpsSwitch": "1秒あたりの最大読み取り操作数を設定する",
+        "maxReadOps": "1 秒あたりの最大読み取り操作数"
+    },
+    "encryption": {
+        "key": "キー",
+        "keySavedCheckbox": "暗号化キーを保存しました",
+        "keyFileWarning": "第三者の手に渡らない安全な場所に必ず保管してください。"
+    },
+    "schedule": {
+        "fullEnableLabel": "フルバックアップを有効にする",
+        "incrementalEnableLabel": "増分バックアップを有効にする"
+    },
+    "summary": {
+        "backupType": "バックアップの種類",
+        "configurationSettings": "構成設定",
+        "responsibleNode": "担当ノード",
+        "nodeValue": "ノード {{nodeTag}}",
+        "destinations": "保存先",
+        "destinationState": "状態",
+        "destinationLocation": "ロケーション",
+        "testCredentials": "認証情報をテスト",
+        "enabledValue": "有効",
+        "disabledValue": "無効"
+    },
+    "validation": {
+        "confirmKeySaved": "暗号化キーを保存したことを確認してください"
+    },
+    "requiredFields": {
+        "responsibleNode": "担当ノード"
+    },
+    "infoHub": {
+        "optionsIntro": "利用できる設定オプション:",
+        "typeItem": "バックアップの種類（バックアップまたはスナップショット）を選択",
+        "encryptionItem": "バックアップデータを暗号化して、セキュリティを強化",
+        "docsLink": "ヘルプ - バックアップ",
+        "manualIntro": "このデータベースの 1 回限りのバックアップを作成します。",
+        "manualAdHocItem": "アップグレード前や、スケジュール外のバックアップが必要なときは、アドホックバックアップの作成が重要になる場合があります。",
+        "periodicScheduleItem": "フルバックアップと増分バックアップのどちらか、または両方を選択",
+        "periodicInAddition": "そのほかに:",
+        "periodicNodeItem": "このタスクを処理する担当ノードを設定できます",
+        "features": {
+            "periodicBackups": "定期バックアップ",
+            "encryptedBackups": "暗号化バックアップ",
+            "snapshotBackups": "スナップショットバックアップ"
+        }
+    }
+}

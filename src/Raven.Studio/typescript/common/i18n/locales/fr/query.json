@@ -1,0 +1,239 @@
+{
+    "title": "Requête",
+    "syntax": "Syntaxe",
+    "asteriskWarning": "La requête contient <strong>*.*</strong>. Vouliez-vous utiliser <strong>*:*</strong> ?",
+    "runFailed": "Impossible d'exécuter la requête",
+    "durationMs": "{{duration}} ms",
+    "durationBelowOneMs": "<1 ms",
+    "save": {
+        "namePlaceholder": "Nom de la requête",
+        "buttonTitle": "Enregistrer la requête sous le nom indiqué",
+        "saveEllipsis": "Enregistrer...",
+        "alreadyExists": "La requête {{name}} existe déjà",
+        "overwriteQuestion": "Remplacer la requête existante ?",
+        "no": "Non",
+        "overwrite": "Remplacer",
+        "saved": "La requête a été enregistrée"
+    },
+    "savedQueries": {
+        "loadTitle": "Charger une requête enregistrée",
+        "button": "Charger la requête",
+        "preview": "Aperçu de la requête",
+        "name": "Nom :",
+        "load": "Charger",
+        "select": "Sélectionner une requête",
+        "filterPlaceholder": "filtrer",
+        "filterTitle": "Filtrer les requêtes enregistrées par nom",
+        "deleteTitle": "Supprimer la requête",
+        "deleteConfirm": "Supprimer la requête « {{name}} » ?",
+        "recentQuery": "Requête récente",
+        "recentQueryFor": "Requête récente ({{name}})"
+    },
+    "settings": {
+        "title": "Paramètres",
+        "cacheEnabled": "Cache activé",
+        "disableAutoIndex": "Ne pas créer de nouvel index automatique",
+        "storedFieldsOnly": "Afficher uniquement les champs stockés de l'index",
+        "rawEntries_documents": "Afficher les entrées brutes de l'index au lieu des documents correspondants",
+        "rawEntries_results": "Afficher les entrées brutes de l'index au lieu des résultats de l'index",
+        "ignoreLimit": "Ignorer la limite de taille des requêtes d'index",
+        "projectionBehavior": "Comportement des projections"
+    },
+    "abort": {
+        "button": "Abandonner la requête",
+        "confirmTitle": "Abandonner la requête ?",
+        "confirmMessage": "Abandonner la requête en cours d'exécution ?"
+    },
+    "results": {
+        "title": "Résultats",
+        "rawOutputTitle": "Afficher la sortie brute",
+        "noResults": "Aucun résultat trouvé.",
+        "noStoredFields": "L'index <strong>{{name}}</strong> ne contient aucun champ stocké.",
+        "indexEntryPreview": "Aperçu de l'entrée d'index",
+        "staleIndex": "Votre index est obsolète. Il est possible que tous les résultats ne soient pas affichés.",
+        "dataChanged": "Vos données ont changé. Les résultats peuvent contenir des doublons ou des entrées obsolètes.",
+        "refresh": "Actualiser.",
+        "fanOutWarning": "L'utilisation de <code>LIMIT</code> ou <code>OFFSET</code> en RQL avec <code>DISTINCT</code> ou des index Fanout peut produire une pagination imprévisible. <a href=\"{{url}}\" target=\"_blank\">Voir les détails.</a>"
+    },
+    "spatial": {
+        "showingFirst_one": "Affichage de {{formattedCount}} résultat sur la carte.",
+        "showingFirst_many": "Affichage des {{formattedCount}} premiers résultats sur la carte.",
+        "showingFirst_other": "Affichage des {{formattedCount}} premiers résultats sur la carte.",
+        "loadMore": "Charger plus.",
+        "loadFailed": "Impossible d'obtenir les résultats spatiaux.",
+        "reload": "Recharger.",
+        "streetsMap": "Plan des rues",
+        "topographyMap": "Carte topographique",
+        "popupDocument": "Document : {{id}}",
+        "pointFields": "Champs de points :",
+        "polygons": "Polygones",
+        "circles": "Cercles",
+        "attribution": "© Contributeurs de {{link}}"
+    },
+    "index": {
+        "dropdown": "Index « {{name}} »",
+        "allDocuments": "Tous les documents",
+        "view": "Afficher l'index",
+        "edit": "Modifier l'index",
+        "explainTitle": "Indique pourquoi cet index a été utilisé pour traiter la requête",
+        "explain": "Expliquer pourquoi cet index a été utilisé",
+        "explainUnavailable": "Disponible uniquement pour les index dynamiques",
+        "termsTitle": "Accéder aux termes de l'index",
+        "terms": "Afficher les termes de l'index",
+        "performanceTitle": "Accéder aux performances de l'index",
+        "performance": "Performances de l'index",
+        "visualizer": "Visualiseur Map-Reduce",
+        "visualizerUnavailable": "Disponible uniquement pour les index Map-Reduce",
+        "notFound": "Index introuvable",
+        "notFoundOrRecentQuery": "Index ou requête récente introuvable : {{name}}"
+    },
+    "summary": {
+        "collection": "collection",
+        "usedToGetResults_cached": "a servi à obtenir les résultats mis en cache en <strong>{{duration}}</strong>",
+        "usedToGetResults_fresh": "a servi à obtenir les résultats en <strong>{{duration}}</strong>",
+        "storedFieldsOnly": ". Seuls les <strong>champs stockés de l'index</strong> sont affichés.",
+        "rawIndexEntries": ". Les <strong>entrées brutes de l'index</strong> sont affichées.",
+        "timingsInfo": "Pour voir le détail des temps d'exécution, ajoutez <a target=\"_blank\" href=\"{{url}}\">Query Timings</a>"
+    },
+    "deleteDocuments": {
+        "buttonTitle": "Supprimer tous les documents correspondant à la requête",
+        "button": "Supprimer les documents",
+        "unselectItems": "Désélectionnez tous les éléments avant de supprimer des documents",
+        "mapIndexesOnly": "Disponible uniquement pour les index Map (non définis sur des compteurs ou des séries temporelles)",
+        "dialogTitle": "Supprimer les documents correspondant à votre requête ?",
+        "noDocumentsTitle": "Aucun document à supprimer",
+        "deleting": "Vous supprimez",
+        "documentsFrom_one": "document de",
+        "documentsFrom_many": "documents de",
+        "documentsFrom_other": "documents de",
+        "matchingQuery": "Ces documents correspondent à la requête suivante :",
+        "noMatchingDocuments": "Aucun document ne correspond à votre requête :",
+        "success": "Les documents ont été supprimés",
+        "failed": "Impossible de supprimer les documents : {{message}}"
+    },
+    "stats": {
+        "buttonTitle": "Afficher les statistiques de la requête",
+        "button": "Statistiques",
+        "title": "Statistiques de la requête",
+        "totalResults": "Total des résultats :",
+        "status": "État",
+        "stale": "Obsolète",
+        "upToDate": "À jour",
+        "duration": "Durée :",
+        "index": "Index :",
+        "etag": "ETag :",
+        "close": "Fermer"
+    },
+    "export": {
+        "buttonTitle": "Exporter les résultats de la requête au format CSV/JSON",
+        "button": "Exporter vers un fichier",
+        "format": "Format",
+        "columns": "Colonnes",
+        "allColumns": "Toutes",
+        "visibleColumns": "Visibles",
+        "export": "Exporter"
+    },
+    "display": {
+        "buttonTitle": "Sélectionner les champs de document à afficher dans les résultats",
+        "button": "Affichage",
+        "collapseResults": "Réduire les résultats",
+        "expandResults": "Développer les résultats"
+    },
+    "plot": {
+        "selectionLabel": "Sélection",
+        "buttonTitle": "Tracer les données de série temporelle",
+        "button": "Tracer la série temporelle"
+    },
+    "tabs": {
+        "results": "Résultats",
+        "spatialMap": "Carte spatiale",
+        "includesRevisions": "Includes (révisions)",
+        "includes": "Includes ({{name}})",
+        "explanations": "Explications",
+        "queryPlan": "Plan de requête",
+        "highlight": "Highlight ({{fieldName}})",
+        "timings": "Temps d'exécution"
+    },
+    "explanations": {
+        "columns": {
+            "show": "Afficher",
+            "showTitle": "Afficher l'explication détaillée",
+            "id": "ID",
+            "explanation": "Explication"
+        },
+        "detailsTitle": "Explication pour : {{id}}"
+    },
+    "revisions": {
+        "columns": {
+            "show": "Afficher",
+            "showTitle": "Afficher l'aperçu de la révision",
+            "revision": "Révision",
+            "sourceDocument": "Document source",
+            "lastModified": "Dernière modification",
+            "changeVector": "Change Vector"
+        },
+        "detailsTitle": "Élément de révision"
+    },
+    "plan": {
+        "range": "Plage : {{low}} ; {{high}}",
+        "boosting": "Boosting :",
+        "boostFactor": "(facteur : {{factor}})",
+        "boostingTitle_true": "Boosting : oui",
+        "boostingTitle_false": "Boosting : non",
+        "boostingTitleWithFactor_true": "Boosting : oui (facteur : {{factor}})",
+        "boostingTitleWithFactor_false": "Boosting : non (facteur : {{factor}})",
+        "count": "Nombre : {{value}}",
+        "countApproximate": "Nombre : ~{{value}}",
+        "countUnknown": "Nombre : <unknown>",
+        "field": "Champ :",
+        "comparer": "Comparateur n°{{index}} :",
+        "comparerOrder_ascending": "Ordre : croissant",
+        "comparerOrder_descending": "Ordre : décroissant",
+        "fieldType": "Type de champ : {{fieldType}}",
+        "iteratorDirection_backward": "Sens de l'itérateur : arrière",
+        "iteratorDirection_forward": "Sens de l'itérateur : avant",
+        "order_ascending": "Ordre : croissant",
+        "order_descending": "Ordre : décroissant",
+        "operationType": "Type d'opération : {{operationName}}"
+    },
+    "timings": {
+        "useLogScale": "Utiliser l'échelle logarithmique",
+        "cached": "Utilisation des temps mis en cache"
+    },
+    "timeSeries": {
+        "tab": "TS - {{documentId}}",
+        "tabDocuments_one": "TS - {{count}} document",
+        "tabDocuments_many": "TS - {{count}} documents",
+        "tabDocuments_other": "TS - {{count}} documents",
+        "graphFor": "Graphique de série temporelle pour :",
+        "tableFor": "Tableau de série temporelle pour :",
+        "connectPoints": "Relier les points",
+        "legend": "LÉGENDE",
+        "valueName": "Valeur n°{{number}}",
+        "localTimeZone": "Toutes les dates sont dans le fuseau horaire local"
+    },
+    "explain": {
+        "title": "Explication de la requête dynamique",
+        "indexUsed": "Index utilisé :",
+        "otherCandidates": "Autres candidats :",
+        "indexName": "Nom de l'index",
+        "rejectionReason": "Raison du rejet",
+        "noOtherCandidates": "Aucun autre candidat n'était disponible pour traiter cette requête.",
+        "ok": "OK"
+    },
+    "syntaxDialog": {
+        "close": "Fermer",
+        "title": "Exemples de requêtes",
+        "documentationTitle": "Accéder à la documentation RQL",
+        "tutorial": "Tutoriel RQL",
+        "copyTitle": "Copier l'exemple de code",
+        "copied": "L'exemple a été copié dans le presse-papiers",
+        "samples": {
+            "simpleCollectionQuery": "Requête de collection simple",
+            "javaScriptSelect": "Utilisation de select en JavaScript",
+            "groupBy": "Group by",
+            "queryingIndex": "Interrogation d'un index",
+            "vectorSearch": "Recherche vectorielle"
+        }
+    }
+}

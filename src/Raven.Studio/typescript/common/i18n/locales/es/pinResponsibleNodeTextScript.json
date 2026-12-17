@@ -1,0 +1,12 @@
+{
+    "preferred": {
+        "selected": "El nodo seleccionado será el nodo preferido para encargarse de la tarea.",
+        "nodeDown": "Si este nodo deja de estar disponible, el clúster elige otro nodo del grupo de bases de datos para encargarse de la tarea."
+    },
+    "pinned": {
+        "selected": "El nodo seleccionado queda fijado para encargarse de esta tarea.",
+        "nodeDown": "Si este nodo deja de estar disponible, la tarea no se ejecutará, porque no se elegirá otro nodo para encargarse de ella.",
+        "nodeRemoved": "Si el nodo se quita del grupo de bases de datos, se producirá un failover y el clúster elegirá otro nodo para encargarse de la tarea."
+    },
+    "shardedNotRespected": "Esta opción no se tiene en cuenta en las bases de datos con sharding."
+}

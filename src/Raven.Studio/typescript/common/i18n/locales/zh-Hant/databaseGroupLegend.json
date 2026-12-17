@@ -1,0 +1,28 @@
+{
+    "taskType": {
+        "title": "工作類型",
+        "externalReplication": "外部複寫",
+        "replicationHub": "Replication Hub",
+        "replicationSink": "Replication Sink",
+        "azureQueueStorageEtl": "Azure Queue Storage ETL",
+        "amazonSqsEtl": "Amazon SQS ETL",
+        "ai": "AI",
+        "periodicBackup": "定期備份",
+        "subscription": "訂閱",
+        "viewAllTitle": "前往持續性工作檢視，查看資料庫的所有工作",
+        "viewAll": "查看所有持續性工作"
+    },
+    "nodeType": {
+        "title": "節點類型",
+        "member": "Member",
+        "promotable": "Promotable",
+        "rehab": "Rehab"
+    },
+    "connectionStatus": {
+        "title": "連線狀態",
+        "connection": "連線",
+        "partial": "部分連線（ETL）",
+        "disabled": "已停用的連線",
+        "broken": "中斷的連線"
+    }
+}

@@ -1,0 +1,37 @@
+{
+  "title_one": "Você vai excluir {{count}} banco de dados",
+  "title_many": "Você vai excluir {{count}} bancos de dados",
+  "title_other": "Você vai excluir {{count}} bancos de dados",
+  "encrypted": "Este banco de dados é criptografado",
+  "notEncrypted": "Este banco de dados não é criptografado",
+  "selectOption": "Selecione uma opção de exclusão abaixo",
+  "appliesToAll": "A opção selecionada será aplicada a todos os bancos de dados excluídos",
+  "deletedFromAllNodes": "O banco de dados será excluído de todos os nós do cluster.",
+  "keepFiles": {
+    "title": "Excluir e manter os arquivos",
+    "filesUntouched": "Os arquivos físicos permanecerão intactos no disco.",
+    "exportAdvice": "Se necessário, exporte esses dados antes de excluir.",
+    "dataNotRecovered": "Os dados de <i>configuração do banco de dados, identidades e Compare Exchange</i> não serão recuperados se o banco de dados for adicionado novamente no futuro. {{exportAdvice}}",
+    "secretKeyDeleted_one": "<i>A chave secreta</i> do banco de dados criptografado será excluída.<br/>{{exportKey}}<br/><code>./rvn offline-operation get-key &lt;path-to-database-dir&gt;</code>",
+    "secretKeyDeleted_many": "<i>As chaves secretas</i> dos bancos de dados criptografados serão excluídas.<br/>{{exportKey}}<br/><code>./rvn offline-operation get-key &lt;path-to-database-dir&gt;</code>",
+    "secretKeyDeleted_other": "<i>As chaves secretas</i> dos bancos de dados criptografados serão excluídas.<br/>{{exportKey}}<br/><code>./rvn offline-operation get-key &lt;path-to-database-dir&gt;</code>",
+    "exportKeyWithRvn": "Para exportá-la, use a ferramenta rvn:",
+    "exportButton": "Exportar dados",
+    "exportButtonTitle": "Ir para a tela de exportação do banco de dados",
+    "keepFilesButton": "Excluir e manter os arquivos",
+    "keepFilesButtonTitle": "Excluir e manter os arquivos físicos do banco de dados no disco"
+  },
+  "deleteAll": {
+    "title": "Excluir todos os dados",
+    "filesDeleted": "Todos os arquivos no disco serão excluídos.",
+    "cannotBeUndone": "Esta ação não pode ser desfeita.",
+    "button": "Excluir todos os dados",
+    "buttonTitle": "Excluir todos os arquivos no disco"
+  },
+  "manageGroup": {
+    "singleNodeHint": "Para excluir o banco de dados de apenas um nó (ou de vários nós), vá para",
+    "link": "Gerenciar grupo de bancos de dados",
+    "linkTitle": "Ir para a tela de gerenciamento do grupo de bancos de dados"
+  },
+  "cancelTitle": "Cancelar a exclusão"
+}

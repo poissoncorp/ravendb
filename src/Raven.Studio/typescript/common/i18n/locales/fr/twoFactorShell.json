@@ -1,0 +1,12 @@
+{
+    "title": "Authentification à deux facteurs",
+    "certificateName": "Nom du certificat  :",
+    "enterCode": "Saisissez le code d'authentification à 6 chiffres généré par votre application",
+    "additionalSettings": "Paramètres supplémentaires de la session",
+    "sessionDuration": "Durée de la session",
+    "minutes": "minutes",
+    "accessClearance": "Niveau d'accès",
+    "trustBrowser": "Faire confiance uniquement à ce navigateur",
+    "trustAllClients": "Faire confiance à tous les clients",
+    "proceed": "Continuer"
+}

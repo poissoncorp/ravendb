@@ -1,0 +1,13 @@
+{
+    "checkDomainAvailabilityFailed": "Impossible de vérifier la disponibilité du domaine",
+    "claimDomainFailed": "Impossible d'obtenir les informations du domaine",
+    "configureClusterNodeFailed": "Impossible de configurer le nœud du cluster",
+    "extractNodesInfoFailed": "Impossible de récupérer les paramètres de configuration",
+    "finishSetupFailed": "Impossible d'enregistrer la configuration",
+    "getIpsInfoFailed": "Impossible d'obtenir les informations sur les adresses IP",
+    "getSetupLocalNodeIpsFailed": "Impossible d'obtenir les adresses IP des nœuds de l'installation",
+    "getSetupParametersFailed": "Impossible d'obtenir les paramètres d'installation",
+    "listHostsForCertificateFailed": "Impossible de récupérer les CN du certificat",
+    "loadAgreementFailed": "Impossible de charger l'accord Let's Encrypt",
+    "registrationInfoFailed": "Impossible de terminer l'enregistrement du domaine"
+}

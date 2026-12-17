@@ -1,0 +1,16 @@
+{
+    "timeElapsed": "已用時間：",
+    "scannedDocuments": "已掃描文件：",
+    "errorsCount": "錯誤數：",
+    "operationFailed": "作業失敗！",
+    "copyErrorMessage": "複製錯誤訊息",
+    "columns": {
+        "documentId": "文件 ID",
+        "error": "錯誤"
+    },
+    "noErrors": {
+        "found": "未發現錯誤。",
+        "matches": "資料符合所提供的 Schema。",
+        "rerun": "如果預期會有錯誤，請使用其他 Schema 或資料集重新執行驗證。"
+    }
+}

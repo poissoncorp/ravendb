@@ -1,0 +1,48 @@
+{
+  "close": "關閉",
+  "copySampleTitle": "複製程式碼範例",
+  "sampleCopied": "範例已複製到剪貼簿",
+  "raven": {
+    "title": "RavenDB ETL 轉換指令碼範例",
+    "simple": "簡單轉換指令碼",
+    "counters": "含計數器自訂邏輯的轉換指令碼",
+    "deletions": "含文件刪除自訂邏輯的轉換指令碼"
+  },
+  "sql": {
+    "title": "SQL ETL 轉換指令碼範例"
+  },
+  "snowflake": {
+    "title": "Snowflake ETL 轉換指令碼範例"
+  },
+  "elasticsearch": {
+    "title": "Elasticsearch ETL 轉換指令碼範例"
+  },
+  "olap": {
+    "title": "OLAP ETL 轉換指令碼範例",
+    "withPartitions": "含分割區的轉換",
+    "withoutPartitions": "不含分割區的轉換",
+    "partitionWithKey": "含鍵的分割區",
+    "customPartition": "自訂分割區"
+  },
+  "kafka": {
+    "title": "Kafka ETL 轉換指令碼範例"
+  },
+  "rabbitMq": {
+    "title": "RabbitMQ ETL 轉換指令碼範例",
+    "example": "範例",
+    "loadToOption": "<em>loadTo</em> 選項",
+    "targetExchange": "目標 Exchange",
+    "routingKey": "路由鍵",
+    "emptyDefault": "空白（預設）"
+  },
+  "azureQueueStorage": {
+    "title": "Azure Queue Storage ETL 轉換指令碼範例"
+  },
+  "amazonSqs": {
+    "title": "Amazon SQS ETL 轉換指令碼範例"
+  },
+  "embeddings": {
+    "title": "嵌入生成指令碼範例",
+    "text": "文字"
+  }
+}

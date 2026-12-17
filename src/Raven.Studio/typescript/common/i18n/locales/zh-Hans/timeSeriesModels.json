@@ -1,0 +1,22 @@
+{
+  "entry": {
+    "title_new": "新建时间序列条目",
+    "title_edit": "编辑时间序列条目",
+    "title_newIncremental": "新建时间序列条目 - 增量",
+    "title_editIncremental": "编辑时间序列条目 - 增量",
+    "title_newRollup": "新建时间序列条目 - 降采样",
+    "title_editRollup": "编辑时间序列条目 - 降采样",
+    "title_newIncrementalRollup": "新建时间序列条目 - 增量 - 降采样",
+    "title_editIncrementalRollup": "编辑时间序列条目 - 增量 - 降采样",
+    "maxRollupValuesReached": "已达到降采样值的数量上限（{{limit}}）。",
+    "maxValuesReached": "已达到值的数量上限（{{limit}}）。"
+  },
+  "validation": {
+    "nameContainsAt": "时间序列名称不能包含“@”，该字符保留给时间序列降采样使用。",
+    "incrementalPrefixRequired": "增量时间序列的名称必须以“{{prefix}}”为前缀",
+    "regularPrefixNotAllowed": "常规时间序列的名称不能以“{{prefix}}”为前缀",
+    "invalidDate": "请输入有效的日期",
+    "valueRequired": "至少需要一个值",
+    "rollupValueRequired": "至少需要一个降采样值"
+  }
+}

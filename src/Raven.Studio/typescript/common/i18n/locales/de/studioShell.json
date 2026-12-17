@@ -1,0 +1,122 @@
+{
+  "browserAlert": {
+    "notSupported": "Dieser Browser wird nicht unterstützt, und einige Funktionen arbeiten möglicherweise nicht korrekt.",
+    "pleaseUse": "Für die beste Nutzung verwenden Sie bitte:",
+    "or": "Oder",
+    "continue": "Mit dem aktuellen Browser fortfahren",
+    "dontShowAgain": "Nicht mehr anzeigen"
+  },
+  "topAlert": {
+    "developerLicense": "Developer-Lizenz - nicht für den Produktivbetrieb",
+    "singleShard": "Die angezeigten Daten stammen nur aus einem einzelnen Shard",
+    "goToAllShards": "Zum Modus für alle Shards wechseln",
+    "cloudClusterAdmin": "!!! Ausführung als Cloud-Cluster-Admin !!!",
+    "disableColorCustomization": "Farbanpassung deaktivieren"
+  },
+  "logoAlt": "RavenDB-Logo",
+  "serverEnvironment": {
+    "title": "Serverumgebung",
+    "production": "Produktion",
+    "testing": "Test",
+    "development": "Entwicklung",
+    "productionShort": "PROD",
+    "testingShort": "TEST",
+    "developmentShort": "DEV"
+  },
+  "navbar": {
+    "changeTheme": "Design ändern",
+    "help": "Hilfe",
+    "notificationCenter": "Benachrichtigungen"
+  },
+  "collections": {
+    "allDocuments": "Alle Dokumente",
+    "allRevisions": "Alle Revisionen",
+    "revisionsBin": "Revisionspapierkorb",
+    "title_one": "{{formattedCount}} Collection",
+    "title_other": "{{formattedCount}} Collections",
+    "heading": "Collections ({{formattedCount}})"
+  },
+  "menu": {
+    "title": "Menü",
+    "collapseTitle": "Seitenmenü einklappen",
+    "collapse": "Menü einklappen",
+    "expandTitle": "Seitenmenü ausklappen"
+  },
+  "footer": {
+    "documents": "Dokumente",
+    "indexes": "Indizes",
+    "staleIndexes": "Veraltete Indizes",
+    "indexingErrors": "Indizierungsfehler",
+    "loading": "Wird geladen, bitte warten",
+    "backToSsoApp": "Zurück zur SSO-App",
+    "votingInProgress": "Abstimmung läuft",
+    "continueTestTitle": "Test fortsetzen",
+    "continueTest": "Test fortsetzen",
+    "endSessionTitle": "Aktuelle 2FA-Sitzung beenden",
+    "endSession": "Sitzung beenden",
+    "localNodeTag": "Tag des lokalen Knotens",
+    "localNodeTagSwitch": "Tag des lokalen Knotens. Klicken, um zu einem anderen Cluster-Knoten zu wechseln",
+    "node": "Knoten {{tag}}",
+    "toggleDropdown": "Dropdown umschalten",
+    "goToNode": "Zu einem anderen Cluster-Knoten wechseln",
+    "studioVersion": "Studio-Version",
+    "serverVersion": "Server-Version",
+    "licenseInformation": "Lizenzinformationen",
+    "supportInformation": "Support-Informationen"
+  },
+  "clientCertificate": {
+    "name": "Client-Zertifikat",
+    "expirationDate": "Ablaufdatum",
+    "notAvailable": "k. A.",
+    "thumbprint": "Fingerabdruck",
+    "securityClearance": "Sicherheitsfreigabe",
+    "clearance": {
+      "clusterNode": "Cluster-Knoten",
+      "clusterAdmin": "Cluster-Admin",
+      "operator": "Operator",
+      "validUser": "Gültiger Benutzer",
+      "unknown": "Unbekannt"
+    },
+    "databasesAccess": "Zugriff auf Datenbanken:",
+    "allDatabases": "Alle",
+    "noAccessGranted": "Kein Zugriff gewährt",
+    "twoFactorSessionExpiration": "Ablauf der 2FA-Sitzung:",
+    "noAuthentication": "Es ist keine Authentifizierung eingerichtet. Der Betrieb erfolgt im ungesicherten Modus."
+  },
+  "connectionLost": {
+    "title": "Verbindung unterbrochen",
+    "description": "Das Studio funktioniert möglicherweise erst nach dem Neuladen wieder korrekt.",
+    "ignore": "Ignorieren",
+    "reload": "Neu laden"
+  },
+  "notificationCenter": {
+    "all": "Alle",
+    "showAll": "Alle Benachrichtigungen anzeigen",
+    "filterBySeverity": {
+      "success": "Nach Schweregrad filtern: Erfolg",
+      "info": "Nach Schweregrad filtern: Info",
+      "warning": "Nach Schweregrad filtern: Warnung",
+      "error": "Nach Schweregrad filtern: Fehler"
+    },
+    "dismissAll": "Alle verwerfen",
+    "noNewNotifications": "Keine neuen Benachrichtigungen",
+    "operationCancelled": "Der Vorgang wurde abgebrochen.",
+    "details": "Details",
+    "abort": "Abbrechen",
+    "postpone": "Verschieben",
+    "dontShowAgain": "Nicht mehr anzeigen"
+  },
+  "upgradeModal": {
+    "imageAlt": "Lizenz upgraden",
+    "title": "Zeit für ein Upgrade!",
+    "versionInfo": "Auf Ihrem Server läuft Version <strong>{{productVersion}}</strong>, die neueste Version ist jedoch <strong>{{latestVersion}}</strong>.<br/>Um RavenDB weiterhin nutzen zu können, aktualisieren Sie Ihren Server auf die neueste verfügbare Version.",
+    "dismissUntil": "Sie können diese Meldung bis {{date}} UTC ausblenden",
+    "localTime": "{{date}} in Ihrer Ortszeit",
+    "blockedWarning": "Danach wird das <strong>RavenDB Studio</strong> <danger>gesperrt</danger>.",
+    "replaceAction": "Aktuelle Lizenz durch eine andere ersetzen",
+    "replaceTitle": "Lizenz ersetzen",
+    "replace": "Ersetzen",
+    "downloadNow": "Jetzt herunterladen"
+  },
+  "failedToLoadModule": "Das Modul der Route konnte nicht geladen werden!"
+}

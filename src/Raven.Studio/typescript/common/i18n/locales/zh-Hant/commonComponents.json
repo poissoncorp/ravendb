@@ -1,0 +1,175 @@
+{
+    "copyToClipboard": "複製到剪貼簿",
+    "showLess": "收合",
+    "optional": "（選填）",
+    "activeDatabaseGuard": {
+        "noLongerAvailable": "資料庫 <strong>{{databaseName}}</strong> 已無法使用"
+    },
+    "aiTokensUsage": {
+        "prompt": "提示詞 Token",
+        "completion": "補全 Token",
+        "reasoning": "推理 Token",
+        "cached": "快取 Token",
+        "total": "已使用 Token 總數"
+    },
+    "selection": {
+        "title": "全選或全不選",
+        "selectAll": "全選",
+        "deselectAll": "取消全選",
+        "resetSelection": "重設選取"
+    },
+    "code": {
+        "language": {
+            "plaintext": "純文字",
+            "markup": "標記",
+            "clike": "類 C"
+        },
+        "disableWrapping": "停用自動換行",
+        "enableWrapping": "啟用自動換行",
+        "wrap": "換行",
+        "copied": "已複製到剪貼簿",
+        "copy": "複製",
+        "runQuery": "執行查詢",
+        "changeDatabase": {
+            "title": "切換使用中的資料庫",
+            "message": "此查詢適用於 <strong>{{databaseName}}</strong> 資料庫。<br/><br/>按一下「變更並執行」會將使用中的資料庫切換為 <strong>{{databaseName}}</strong> 並執行查詢。",
+            "confirm": "變更並執行"
+        }
+    },
+    "confirmDialog": {
+        "yes": "是"
+    },
+    "counterBadge": {
+        "licenseLimit": "授權上限：<strong>{{limit}}</strong>"
+    },
+    "databaseGroup": {
+        "status": {
+            "active": "作用中",
+            "error": "錯誤",
+            "catchingUp": "追趕中"
+        },
+        "responsibleNodeTitle": "負責此節點追趕進度的資料庫群組節點",
+        "error": "錯誤",
+        "errorDetailsTitle": "按一下以檢視錯誤詳細資料",
+        "errorDetails": "錯誤詳細資料",
+        "errorDialogTitle": "節點 {{nodeTag}} 的錯誤詳細資料"
+    },
+    "dialog": {
+        "close": "關閉"
+    },
+    "durationPicker": {
+        "days": "天",
+        "hours": "小時",
+        "minutes": "分鐘",
+        "seconds": "秒"
+    },
+    "expandableList": {
+        "showMore_other": "再顯示 {{count}} 項"
+    },
+    "featureNotAvailable": {
+        "badge": "功能無法使用",
+        "inYourLicense": "目前的授權不支援此功能。<br/><a>升級方案</a>後即可使用。"
+    },
+    "fileDropzone": {
+        "dropHere_single": "將檔案拖放到此處",
+        "dropHere_multiple": "將檔案拖放到此處",
+        "tooManyFiles_other": "最多可上傳 {{count}} 個檔案",
+        "unsupportedFiles": "僅支援 {{extensions}} 檔案",
+        "tryAgain": "重試",
+        "dropOrBrowse_single": "將檔案拖放到此處，或<link>按一下瀏覽</link>",
+        "dropOrBrowse_multiple": "將檔案拖放到此處，或<link>按一下瀏覽</link>",
+        "andMore_other": "另有 {{count}} 項",
+        "changeFile": "更換檔案"
+    },
+    "fileUpload": {
+        "heading": "附件",
+        "uploading": "正在上傳第 {{position}} 個，共 {{total}} 個",
+        "bytesProgress": "{{loaded}} / {{total}}",
+        "uploadedCount_other": "{{count}} 個已上傳",
+        "failedCount_other": "{{count}} 個失敗",
+        "skippedCount_other": "{{count}} 個已略過",
+        "cancelledCount_other": "{{count}} 個已取消",
+        "filesSummary_other": "{{formattedCount}} 個檔案 • {{size}}",
+        "clearAll": "全部清除",
+        "remove": "移除 {{name}}",
+        "cancelUpload": "取消上傳 {{name}}",
+        "uploadProgress": "{{name}} 的上傳進度",
+        "status": {
+            "uploaded": "已上傳",
+            "failed": "失敗",
+            "cancelled": "已取消",
+            "skipped": "已略過：附件已存在"
+        },
+        "showAll_other": "顯示全部 {{count}} 個檔案"
+    },
+    "form": {
+        "hidePassword": "隱藏密碼",
+        "showPassword": "顯示密碼",
+        "enterPath": "輸入路徑"
+    },
+    "formCollectionsSelect": {
+        "selectedCollections": "已選集合",
+        "allCollections": "所有集合",
+        "placeholder_creatable": "選取集合（或輸入新集合）",
+        "placeholder_existing": "選取集合",
+        "addAll": "全部新增",
+        "removeAll": "全部移除",
+        "empty": "未選取集合"
+    },
+    "formEncryption": {
+        "imageAlt": "加密",
+        "title": "待用加密",
+        "keyLabel": "金鑰（Base64 編碼）",
+        "regenerateKey": "重新產生金鑰",
+        "copied": "加密金鑰資料已複製到剪貼簿",
+        "download": "下載加密金鑰",
+        "print": "列印加密金鑰",
+        "saveWarning": "請將金鑰儲存在安全的地方。金鑰不會再次顯示。遺失此金鑰可能導致無法存取資料",
+        "qrCodeInfo": "這是 QR Code 格式的加密金鑰，方便複製到行動裝置。",
+        "whatsThis": "這是什麼？",
+        "savedConfirmation": "我已儲存加密金鑰",
+        "invalidKey": "加密金鑰無效"
+    },
+    "licenseRestrictedBadge": {
+        "productionPlan": "Production 方案可用",
+        "professionalOrAbove": "Professional 以上授權可用",
+        "enterprise": "Enterprise 授權可用",
+        "enterpriseAi": "RavenDB AI 授權可用"
+    },
+    "licenseRestrictedMessage": {
+        "licensingOptions": "授權選項"
+    },
+    "loadError": {
+        "title": "載入資料時發生錯誤"
+    },
+    "loadingView": {
+        "loading": "正在載入"
+    },
+    "locationDistribution": {
+        "seeDetails": "檢視詳細資料"
+    },
+    "locationSpecificDetails": {
+        "shard": "分片",
+        "shardAlt": "分片編號",
+        "node": "節點",
+        "nodeAlt": "節點標籤"
+    },
+    "location": {
+        "node": "節點 {{nodeTag}}",
+        "orchestrator": "協調器",
+        "shard": "分片 {{shardNumber}}"
+    },
+    "namedProgress": {
+        "title_completed": "已處理全部項目（{{processed}}）",
+        "title_inProgress": "已處理 {{processed}} 項，共 {{total}} 項（剩餘 {{remaining}} 項）"
+    },
+    "runScriptButton": {
+        "keys": {
+            "ctrl": "ctrl",
+            "enter": "enter"
+        }
+    },
+    "splashScreen": {
+        "loading": "正在載入..."
+    }
+}

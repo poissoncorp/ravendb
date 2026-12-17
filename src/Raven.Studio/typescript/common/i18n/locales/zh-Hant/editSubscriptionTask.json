@@ -1,0 +1,104 @@
+{
+  "heading_new": "新增訂閱",
+  "heading_edit": "編輯訂閱",
+  "clone": "複製",
+  "cloneTitle": "複製此訂閱",
+  "cloneTitle_databaseLimitReached": "資料庫已達到授權允許的每個資料庫訂閱數量上限。",
+  "cloneTitle_clusterLimitReached": "叢集已達到授權允許的每個叢集訂閱數量上限。",
+  "cancelTitle": "返回持續性工作檢視",
+  "testTitle": "測試此訂閱定義",
+  "testSubscription": "測試訂閱",
+  "closeTestAreaTitle": "關閉測試區域",
+  "closeTestArea": "關閉測試區域",
+  "close": "關閉",
+  "syntax": "語法",
+  "task": {
+    "liveConnectionTitle": "注意：儲存時將中斷用戶端連線！",
+    "liveConnectionWarning": "警告：正在編輯處於作用中連線狀態的訂閱...",
+    "nameLabel": "工作名稱",
+    "namePlaceholder": "輸入訂閱工作的描述性名稱（選填）",
+    "nameTitle": "注意：如果未提供名稱，伺服器會自動產生一個",
+    "stateLabel": "工作狀態",
+    "stateEnabled": "已啟用",
+    "stateDisabled": "已停用",
+    "queryLabel": "訂閱 RQL：",
+    "queryPlaceholder": "輸入轉換指令碼",
+    "revisionsLicense": "<strong>目前的授權不支援此訂閱工作處理文件修訂</strong>。<br/><a href='{{upgradeUrl}}' target='_blank'>升級</a>方案，充分發揮 <subscriptionIcon/> 訂閱的全部潛力。"
+  },
+  "archived": {
+    "label": "已封存資料的處理方式",
+    "default": "預設",
+    "excludeArchived": "排除已封存",
+    "includeArchived": "包含已封存",
+    "archivedOnly": "僅已封存",
+    "availableOptions": "可用選項：",
+    "archivedOnlyInfo": "<strong>僅已封存</strong><br />僅處理已封存的文件。",
+    "excludeArchivedInfo": "<strong>排除已封存</strong>（預設行為）<br />僅處理未封存的文件。",
+    "includeArchivedInfo": "<strong>包含已封存</strong><br />已封存和未封存的文件都會被處理。"
+  },
+  "startingPoint": {
+    "toggleTitle": "開啟後可設定傳送文件的起點",
+    "toggle": "使用指定的起點",
+    "label": "傳送文件的起點：",
+    "title": "設定訂閱工作的起點",
+    "beginningOfTimeTitle": "從集合中的第一份文件開始傳送",
+    "beginningOfTime": "最初",
+    "latestDocumentTitle": "從集合中的最新文件開始傳送",
+    "latestDocument": "最新文件",
+    "changeVectorTitle": "從指定 Change Vector 對應的文件開始傳送",
+    "changeVector": "Change Vector",
+    "notAvailableSharded": "（分片資料庫不可用）",
+    "changeVectorLabel": "Change Vector：",
+    "changeVectorPlaceholder": "輸入開始傳送文件所用的 Change Vector"
+  },
+  "responsibleNode": {
+    "shardedTitle": "分片資料庫不支援",
+    "title": "開啟後可為工作指定負責節點",
+    "toggle": "指定負責節點"
+  },
+  "nextBatch": {
+    "title": "此 Change Vector 是下一批的起點",
+    "label": "下一批的起點："
+  },
+  "test": {
+    "heading": "測試訂閱",
+    "resultsLimit": "結果數量上限",
+    "resultsLimitHint": "設定要擷取的文件數量",
+    "runTitle": "使用目前的設定執行測試",
+    "run": "執行測試",
+    "timeLimit": "時間限制",
+    "timeLimitPlaceholder": "設定作業逾時（預設：15）",
+    "timeLimitTitle": "設定作業逾時",
+    "seconds": "秒",
+    "display": "顯示",
+    "results": "結果",
+    "includes": "Includes（{{name}}）",
+    "noResults": "所定義的訂閱沒有結果。"
+  },
+  "rqlSyntax": {
+    "heading": "訂閱 RQL 範例",
+    "allDocuments": "訂閱集合中的所有文件：",
+    "projection": "訂閱投影（部分）文件資料：",
+    "filter": "訂閱並篩選文件：",
+    "revisions": "訂閱文件修訂：",
+    "copyTitle": "複製程式碼範例",
+    "copied": "範例已複製到剪貼簿",
+    "note": "<strong>注意</strong>：<code>select</code> 子句只能使用物件常值標記法。",
+    "moreExamples": "更多範例請參閱以下文件：",
+    "creationExamplesLink": "訂閱建立範例",
+    "revisionsSupportLink": "訂閱對修訂的支援"
+  },
+  "about": {
+    "defineQuery": "在此檢視中定義<strong>訂閱查詢</strong>，即可在 RavenDB 伺服器上建立供用戶端訂閱的訂閱工作。",
+    "matchingDocuments": "用戶端開啟到此工作的連線後，伺服器會將<strong>所有符合所定義查詢</strong>的文件傳送給用戶端處理。",
+    "ongoingProcess": "這是一個<strong>持續進行的程序</strong>：每當有新增或更新的文件符合訂閱查詢，也會傳送給用戶端。",
+    "batches": "文件以<strong>批次</strong>傳送給用戶端。<br/>用戶端處理完一批並確認後，才會收到下一批。",
+    "startingPoint": "可以設定從何處開始傳送相符文件的<strong>起點</strong>。",
+    "testQuery": "可以在此檢視中<strong>測試訂閱查詢</strong>，預覽將傳送給用戶端的文件結果範例。",
+    "docsLink": "說明文件 - 訂閱工作"
+  },
+  "featureAvailability": {
+    "concurrentDataSubscriptions": "並行資料訂閱",
+    "subscriptionsRevisions": "訂閱修訂"
+  }
+}

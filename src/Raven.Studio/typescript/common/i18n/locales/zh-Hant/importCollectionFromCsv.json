@@ -1,0 +1,46 @@
+{
+  "sharded": {
+    "featureNotAvailable": "功能不可用",
+    "notAvailable": "<icon/> 分片資料庫不支援將 CSV 檔案中的文件匯入到集合"
+  },
+  "title": "將 CSV 檔案中的文件匯入到集合",
+  "source": {
+    "title": "定義來源和目的地",
+    "importFromFile": "從檔案匯入",
+    "selectFile": "選取檔案...",
+    "browse": "瀏覽",
+    "headersRequired": "CSV 檔案必須包含標題列。",
+    "columnsAsProperties": "每一欄都將作為一個屬性。",
+    "importToCollection": "匯入到集合",
+    "collectionPlaceholder": "輸入集合名稱（僅在檔案中不存在時）",
+    "collectionFromColumn": "如果 CSV 檔案中存在 <strong>@metadata.@collection</strong> 欄，將使用該欄的值作為集合名稱。",
+    "collectionFromInput": "否則，可以在此處輸入集合名稱。",
+    "collectionFromFileName": "如果未指定，將使用 CSV 檔案名稱作為集合名稱。"
+  },
+  "csvOptions": {
+    "title": "CSV 選項",
+    "fieldsDelimiter": "欄位分隔符號",
+    "delimiters": {
+      "comma": "逗號",
+      "semicolon": "分號",
+      "tab": "定位字元",
+      "space": "空格"
+    },
+    "textQualifier": "文字限定符號",
+    "quoteChars": {
+      "doubleQuote": "雙引號",
+      "singleQuote": "單引號"
+    },
+    "whitespace": "空白字元",
+    "trimOptions": {
+      "noTrimming": "不去除",
+      "trimAroundFields": "去除欄位兩側的空白字元",
+      "trimInsideStrings": "去除字串內部的空白字元"
+    },
+    "allowComments": "允許註解",
+    "commentCharacterPlaceholder": "輸入註解字元",
+    "commentCharacterInvalid": "註解字元只能輸入一個字元"
+  },
+  "importCollection": "匯入集合",
+  "nextOperationIdFailed": "無法取得下一個作業 ID。"
+}

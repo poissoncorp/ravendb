@@ -1,0 +1,16 @@
+{
+    "selectAll": "全选",
+    "atLeastOneColumn": "请至少选择一列",
+    "customColumn": {
+        "parseError": "绑定解析错误：",
+        "bindingTitle": "输入绑定表达式，例如 this.ShipTo.City",
+        "bindingPlaceholder": "绑定",
+        "aliasPlaceholder": "别名",
+        "unableToParse": "无法解析绑定表达式。"
+    },
+    "addCustomColumn": "添加自定义列",
+    "resetTitle": "将可见列及其顺序重置为默认",
+    "reset": "重置为默认",
+    "close": "关闭",
+    "apply": "应用"
+}

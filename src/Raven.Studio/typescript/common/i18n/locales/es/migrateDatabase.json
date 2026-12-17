@@ -1,0 +1,32 @@
+{
+    "sharded": {
+        "featureNotAvailable": "Función no disponible",
+        "notAvailable": "La migración de datos desde otra base de datos no está disponible en las bases de datos con sharding <icon/>"
+    },
+    "title": "Migrar datos desde otra base de datos",
+    "overwriteWarning": "Nota: la migración sobrescribirá los documentos existentes.",
+    "migratorPath": {
+        "label": "Ruta del migrador",
+        "info": "Desde la versión 4.x de RavenDB, el ejecutable <strong>Raven.Migrator</strong> se encuentra en el paquete <strong>Tools</strong>.<br/>El paquete Tools se puede descargar desde el sitio web <a>ravendb.net</a>.",
+        "definedByAdministrator": "El administrador definió la ruta del ejecutable Raven.Migrator",
+        "deployTools": "Despliega RavenDB Tools desde el <a>portal de RavenDB Cloud</a>",
+        "placeholder": "Escribe la ruta completa del directorio que contiene el ejecutable Raven.Migrator",
+        "foundTitle": "Se encontró Raven.Migrator en la ruta especificada"
+    },
+    "databaseSource": "Origen de la base de datos",
+    "azureEndpointUrl": "URL del endpoint de Azure",
+    "primaryKey": "Clave primaria",
+    "databaseName": "Nombre de la base de datos",
+    "migrateAllCollections": "Migrar todas las colecciones",
+    "collections": "Colecciones",
+    "transformScript": {
+        "toggle": "Usar script de transformación",
+        "info": "Los scripts de transformación se escriben en JavaScript"
+    },
+    "submit": {
+        "all": "Migrar todas las colecciones",
+        "selected_one": "Migrar {{formattedCount}} colección",
+        "selected_many": "Migrar {{formattedCount}} colecciones",
+        "selected_other": "Migrar {{formattedCount}} colecciones"
+    }
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Sind Sie sicher?",
+  "deleting": "Zu löschen:",
+  "documentsCount_one": "({{formattedCount}} Dokument)",
+  "documentsCount_other": "({{formattedCount}} Dokumente)",
+  "hiloNote": "Hinweis: @hilo-Dokumente werden nicht gelöscht.",
+  "hiloHint": "Um @hilo-Dokumente zu löschen, öffnen Sie die Collection @hilo."
+}

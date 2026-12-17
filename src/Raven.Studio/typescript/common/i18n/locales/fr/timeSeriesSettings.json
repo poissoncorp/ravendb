@@ -1,0 +1,80 @@
+{
+  "title": "Séries temporelles",
+  "about": {
+    "intro": "Cette vue permet d'ajouter une <strong>configuration de séries temporelles par collection</strong> pour gérer le gros volume de données de séries temporelles qui s'accumule.",
+    "configurablePerCollection": "Les éléments suivants sont configurables par collection :",
+    "rollupPolicies": "<strong>Politiques de rollup</strong> :<br/>=> Définissez une politique de rollup pour regrouper les données d'une série temporelle en jeux de données plus petits et synthétiques, appelés <strong>rollups</strong>. Chaque entrée de la série temporelle de rollups résume les données d'un intervalle défini de la série temporelle d'origine.<br/>=> Vous pouvez définir plusieurs politiques de rollup, chacune agrégeant la série temporelle de rollups précédente. Cela réduit la granularité des données brutes et peut simplifier l'analyse.<br/>=> Aucune entrée de rollup n'est créée pour les séries temporelles dont les entrées comportent plus de 5 valeurs (même si une politique est définie).",
+    "retentionPeriods": "<strong>Périodes de rétention</strong> :<br/>Une période de rétention peut être définie pour les entrées de données brutes et pour chaque politique de rollup. Les entrées de série temporelle qui dépassent cette période sont supprimées.",
+    "namedValues": "<strong>Valeurs nommées</strong> :<br/>Chaque entrée de série temporelle a un timestamp précis et jusqu'à 32 valeurs. Vous pouvez donner un nom explicite à chaque valeur de l'entrée.",
+    "applying": "Application des configurations :",
+    "policyCheckFrequency": "Pensez à définir la <strong>fréquence de vérification des politiques</strong> : le serveur n'exécute les politiques de rollup et de rétention définies qu'à ce moment planifié.",
+    "enableOrDisable": "Chaque configuration par collection peut être activée ou désactivée.",
+    "appliesToCollection": "Une configuration s'applique à toutes les données de séries temporelles de tous les documents de la collection indiquée. Le contenu des rollups est consultable dans la vue Documents.",
+    "docsLink": "Documentation - Séries temporelles"
+  },
+  "featureAvailability": {
+    "rollupsAndRetention": "Rollups et rétention"
+  },
+  "toolbar": {
+    "selectAllTitle": "Tout sélectionner ou ne rien sélectionner",
+    "selectionLabel": "Sélection",
+    "setStatus": "Définir l'état",
+    "toggleDropdown": "Afficher ou masquer la liste déroulante",
+    "enableTitle": "Activer la configuration des séries temporelles pour cette collection",
+    "disableTitle": "Désactiver la configuration des séries temporelles pour cette collection",
+    "saveTitle": "Enregistrer les modifications"
+  },
+  "enable": "Activer",
+  "disable": "Désactiver",
+  "policyCheckFrequency": "Fréquence de vérification des politiques",
+  "empty": "Aucune configuration par collection n'a été créée.",
+  "addConfiguration": "Ajouter une configuration pour une collection",
+  "pickItemToEdit": "Ajoutez-en une<br/>ou modifiez une existante",
+  "rawData": "Données brutes",
+  "edit": {
+    "collectionLabel": "Collection",
+    "collectionPlaceholder": "Sélectionnez une collection",
+    "enableRetention": "Activer la rétention",
+    "rollupPolicies": "Politiques de rollup",
+    "policyNameLabel": "Nom de la politique",
+    "policyNamePlaceholder": "Saisissez le nom de la politique",
+    "deletePolicyTitle": "Supprimer cette politique",
+    "aggregationTimeLabel": "Durée d'agrégation",
+    "groupEvery": "Regrouper par :",
+    "addPolicy": "Ajouter une politique",
+    "namedValues": "Valeurs nommées",
+    "timeSeriesNameLabel": "Nom de la série temporelle",
+    "valuesNamesLabel": "Noms des valeurs",
+    "timeSeriesNamePlaceholder": "Saisissez le nom de la série temporelle",
+    "deleteEntryTitle": "Supprimer cette entrée",
+    "valueNamePlaceholder": "Saisissez un nom",
+    "addName": "Ajouter un nom",
+    "addNamedValues": "Ajouter des valeurs nommées",
+    "applyButton_add": "Ajouter",
+    "applyButton_update": "Mettre à jour",
+    "retentionTimeLabel": "Durée de rétention",
+    "keepDataFor": "conserver les données pendant :"
+  },
+  "rollupPoliciesInfo": {
+    "newTimeSeries": "<strong>Une nouvelle série temporelle</strong> est créée pour chaque politique de rollup définie.<br/>Son nom sera <code>&lt;Raw-data-time-series-name&gt;@&lt;Rollup-policy-name&gt;</code>",
+    "entryValues": "Chaque entrée d'une telle série temporelle générée automatiquement contient les valeurs suivantes :<br/><i>First, Last, Min, Max, Sum, Count</i> (pour chaque valeur brute d'origine)<br/>qui sont des données de rollup calculées <strong>uniquement selon la période d'agrégation définie par la politique !</strong>",
+    "inputData": "Les données générées par la première politique de rollup reposent sur les données brutes de la série temporelle.<br/>Ensuite, les données d'entrée de chaque politique sont celles générées par la politique précédente.",
+    "important": "<strong>Important</strong> :<br/>aucune entrée de rollup n'est créée pour les séries temporelles dont les entrées comportent plus de 5 valeurs !<br/>(même si une politique est définie)"
+  },
+  "namedValuesInfo": {
+    "associate": "<strong>Associez des noms aux valeurs de vos séries temporelles</strong>.",
+    "defaultName": "Le nom par défaut d'une valeur est sa position (p. ex. <code>Value #0</code>)<br/>Vous pouvez toutefois personnaliser les noms des valeurs.",
+    "example": "<strong>Par exemple</strong> : si la série temporelle suit des données boursières,<br/>vous pouvez attribuer les noms suivants : Open, Close, High, Low, Volume."
+  },
+  "item": {
+    "state_enabled": "activée",
+    "state_disabled": "désactivée",
+    "editTitle": "Modifier la configuration",
+    "deleteTitle": "Supprimer la configuration",
+    "retention": "Rétention :",
+    "keepForever": "Conserver indéfiniment",
+    "aggregation": "Agrégation :",
+    "namedValues": "Valeurs nommées :"
+  },
+  "saved": "La configuration des séries temporelles a été enregistrée."
+}

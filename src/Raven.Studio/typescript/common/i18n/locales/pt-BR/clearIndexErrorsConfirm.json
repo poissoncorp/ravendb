@@ -1,0 +1,14 @@
+{
+  "title_all": "Limpar os erros de TODOS os índices?",
+  "title_single": "Limpar os erros do índice?",
+  "title_multiple": "Limpar os erros dos índices?",
+  "subTitle_all": "Os erros serão limpos de TODOS os índices",
+  "subTitle_single": "Você está limpando os erros deste índice:",
+  "subTitleMultiple_one": "Você está limpando os erros de <strong>{{count}}</strong> índice:",
+  "subTitleMultiple_other": "Você está limpando os erros de <strong>{{count}}</strong> índices:",
+  "subTitleMultiple_many": "Você está limpando os erros de <strong>{{count}}</strong> índices:",
+  "errorStateInfo": "Os erros de indexação atuais serão limpos,<br />mas um índice no estado “Com erro” não voltará ao estado “Normal”.",
+  "clearButton": "Sim, limpar os erros",
+  "clearSucceeded": "Os erros de indexação foram limpos.",
+  "clearFailed": "Não foi possível limpar os erros dos índices ({{failed}} de {{total}} com falha)"
+}

@@ -1,0 +1,311 @@
+{
+  "title": "接続文字列",
+  "loadError": "接続文字列を読み込めませんでした",
+  "addNewTitle": "接続文字列を追加",
+  "addNew": "新規追加",
+  "serverWideLinkTitle": "サーバー全体の接続文字列画面を開く",
+  "serverWideLink": "サーバー全体の接続文字列画面へ",
+  "empty": "接続文字列がありません",
+  "panel": {
+    "editTitle": "接続文字列を編集",
+    "deleteTitle": "接続文字列を削除",
+    "managedServerWide": "この接続文字列はサーバー全体で管理されています。編集または削除するには、<a>サーバー全体の接続文字列</a>を開いてください。",
+    "usedByTask": "この接続文字列は継続タスクで使用されています",
+    "deleteConfirm": "接続文字列 <strong>{{name}}</strong> を削除しますか？",
+    "identifierLabel": "識別子",
+    "identifierCopied": "識別子をクリップボードにコピーしました"
+  },
+  "about": {
+    "dataStorage": "RavenDB は、レプリケーション、ETL、受信データの処理を通じて、さまざまなデータストレージと連携するよう設計されています。",
+    "manage": "この画面では、データストレージごとに継続タスクを定義するときに使用できる接続文字列をすべて管理できます。",
+    "createdInTask": "継続タスクの画面内で新しく作成した接続文字列も、ここに一覧表示されます。",
+    "inUse": "継続タスクで使用されている接続文字列は、タスクの動作とデータへのアクセスに不可欠なため、削除できません。",
+    "serverWide": "接続文字列は、<a>サーバー全体の接続文字列画面</a>でクラスターレベルでも定義できます。その接続文字列は、特定のデータベースを除外しない限り、クラスター内のすべてのデータベースに適用されます。",
+    "docsOverview": "ヘルプ - 接続文字列の概要",
+    "docsPerDatabase": "ヘルプ - データベースごとの接続文字列"
+  },
+  "featureAvailability": {
+    "ai": "AI",
+    "azureQueueStorageEtl": "Azure Queue Storage ETL",
+    "amazonSqsEtl": "Amazon SQS ETL",
+    "azureServiceBusEtl": "Azure Service Bus ETL",
+    "availableConnectors": "利用可能なコネクタ"
+  },
+  "edit": {
+    "title_new": "接続文字列を作成",
+    "title_edit": "接続文字列を編集",
+    "typeLabel": "種類",
+    "typePlaceholder": "接続文字列の種類を選択",
+    "typeAi": "AI",
+    "typeAzureQueueStorage": "Azure Queue Storage",
+    "typeAmazonSqs": "Amazon SQS",
+    "typeAzureServiceBus": "Azure Service Bus",
+    "saveTitle": "認証情報を保存",
+    "saveButton": "接続文字列を保存"
+  },
+  "form": {
+    "nameLabel": "名前",
+    "namePlaceholder": "接続文字列の名前を入力",
+    "nameNoServerWidePrefix": "名前の先頭に「{{prefix}}」は使用できません",
+    "nameNotUnique": "名前は一意にしてください",
+    "authenticationLabel": "認証",
+    "authenticationPlaceholder": "認証方法を選択",
+    "successfullyConnected": "接続しました",
+    "failedConnection": "接続に失敗しました",
+    "testConnection": "接続をテスト",
+    "connectionStringLabel": "接続文字列",
+    "connectionStringPlaceholder": "接続文字列を入力",
+    "syntax": "構文",
+    "example": "例: <code>{{example}}</code>",
+    "urlNumber": "URL #{{number}}",
+    "deleteUrl": "URL を削除",
+    "usedInTasks": "使用しているタスク",
+    "excludedDatabasesLabel": "除外するデータベース",
+    "excludedDatabasesPlaceholder": "除外するデータベースを選択（任意）"
+  },
+  "ai": {
+    "identifierLabel": "識別子",
+    "identifierInfo": "ドキュメントのパスで使用される一意の識別子です。指定しない場合は、接続文字列の名前から自動生成されます。",
+    "identifierPlaceholder": "接続文字列の識別子を入力",
+    "regenerateTitle": "クリックすると、接続文字列の名前から識別子を生成します",
+    "regenerate": "再生成",
+    "identifierFormat": "使用できるのは、英小文字（a-z）、数字（0-9）、ハイフン（-）のみです。",
+    "modelType": {
+      "label": "モデルの種類",
+      "info": "この接続が対象とするモデルの種類を選択します",
+      "chat": "チャット",
+      "chatDescription": "対話とコンテンツ生成のための AI モデル",
+      "textEmbeddings": "テキスト埋め込み",
+      "textEmbeddingsDescription": "ベクトル検索や類似度の比較に使う埋め込み生成モデル"
+    },
+    "connectorLabel": "コネクタ",
+    "connectorPlaceholder": "コネクタを選択",
+    "connectorPlaceholder_noModelType": "コネクタを選択（先にモデルの種類を選択してください）",
+    "embeddedConnector": "組み込み（bge-micro-v2）",
+    "usedByTaskInfo": "この接続文字列はタスクで使用されているため、一部のオプションは編集できません。<br/>変更するには、新しい接続文字列を作成してください。",
+    "apiKeyLabel": "API キー",
+    "endpointLabel": "エンドポイント",
+    "endpointPlaceholder": "エンドポイントを選択（または新規に入力）",
+    "modelLabel": "モデル",
+    "modelPlaceholder": "モデルを選択、または新規に入力（API キーを指定すると利用可能なモデルを表示）",
+    "reasoningEffortLabel": "Reasoning effort",
+    "reasoningEffortPlaceholder": "Reasoning effort を選択、または新規に入力（空欄の場合はモデルの既定値）",
+    "dimensionsLabel": "次元数",
+    "dimensionsInfo": "出力される埋め込みの次元数です。",
+    "defaultPlaceholder": "既定: {{value}}",
+    "modelSelectPlaceholder": "モデルを選択（または新規に入力）",
+    "aiVersionLabel": "AI のバージョン",
+    "embeddingsMaxConcurrentBatchesLabel": "クエリバッチの最大同時実行数",
+    "embeddingsMaxConcurrentBatchesInfo": "同時に処理できるクエリ埋め込みバッチの最大数です。",
+    "promptCacheKey": {
+      "label": "プロンプトキャッシュキー",
+      "info": "AI プロバイダーに送信するチャット補完リクエストに、RavenDB が <code>prompt_cache_key</code> フィールドを含めるかどうかを制御します。",
+      "reuse": "これにより、プロバイダーは同じ会話のターンごとに会話履歴全体を再処理する代わりに、キャッシュされたプロンプトの先頭部分を再利用でき、遅延とコストを抑えられます。",
+      "defaultItem_sent": "<strong>既定:</strong> AI エージェントには送信され、GenAI タスクにはクエリツールがある場合のみ送信されます。クエリツールのない GenAI タスクは各ドキュメントを 1 回だけ送信するため、キーは役に立ちません。",
+      "defaultItem_notSent": "<strong>既定:</strong> <code>False</code><br/>サーバーは既定ではキャッシュキーを送信しません。",
+      "alwaysSend": "<strong>True:</strong> 常にキャッシュキーを送信します。",
+      "neverSend": "<strong>False:</strong> キャッシュキーを送信しません。",
+      "optionDefault": "既定",
+      "optionTrue": "True",
+      "optionFalse": "False"
+    },
+    "temperature": {
+      "label": "温度",
+      "info": "モデルの出力のランダム性と創造性を制御します。有効な値は通常 <code>0.0</code> から <code>2.0</code> です。",
+      "higher": "値が大きい（例: <code>1.0</code> 以上）ほど、多様で創造的な応答になります。",
+      "lower": "値が小さい（例: <code>0.2</code>）ほど、焦点が絞られ、一貫性のある決定的な出力になります。",
+      "ollamaDefault": "明示的に設定しない場合、<br/>Ollama の温度の既定値は <code>0.8</code> です。",
+      "placeholder": "例: 0.4"
+    },
+    "anthropic": {
+      "apiKeyInfo": "Anthropic の Claude API へのリクエストの認証に使う API キーです。",
+      "endpointInfo": "Claude API のエンドポイントです。設定しない場合は {{url}} が使用されます。",
+      "modelInfo": "使用する Claude モデルです。",
+      "maxOutputTokensLabel": "最大出力トークン数",
+      "maxOutputTokensInfo": "Claude が 1 回の応答で生成できるトークンの最大数で、<code>max_tokens</code> として送信されます。思考トークンもこの上限に含まれます。設定しない場合は <code>{{value}}</code> が使用されます。",
+      "reasoningEffortInfo": "適応的思考を有効にし、Claude が回答前に行う推論の量を設定します。値を小さくすると、遅延とコストが減ります。",
+      "reasoningEffortValues": "一般的な値は <code>low</code>、<code>medium</code>、<code>high</code>、<code>xhigh</code>、<code>max</code> です。Reasoning effort の指定には Claude 4.6 以降が必要で、すべてのモデルがすべてのレベルに対応しているわけではありません。",
+      "reasoningEffortNotValidated": "値は小文字で送信され、RavenDB では検証されません。設定しない場合は推論の構成は送信されず、モデルが独自の既定値を適用します。",
+      "promptCacheLabel": "プロンプトキャッシュ",
+      "promptCacheInfo": "AI エージェントと GenAI タスクについて、Anthropic に送信するプロンプトをキャッシュします。Anthropic では、キャッシュの書き込みは通常の入力価格より高く、読み取りは大幅に安く課金されます。そのため、キャッシュの有効期間内に同じプロンプトが再度送信される場合にのみ効果があります。たとえば、AI エージェントの会話の各ターンや、モデルがクエリツールを呼び出す GenAI タスクです。クエリツールのない GenAI タスクは各ドキュメントを 1 回だけ送信するため、キャッシュでは書き込みコストが増えるだけです。",
+      "promptCacheDefault": "<strong>既定:</strong> AI エージェントと、クエリツールのある GenAI タスクをキャッシュします。",
+      "promptCacheTrue": "<strong>True:</strong> プロンプトをキャッシュします。",
+      "promptCacheFalse": "<strong>False:</strong> キャッシュしません。",
+      "apiVersionLabel": "API のバージョン",
+      "apiVersionInfo": "Anthropic API のバージョンで、<code>anthropic-version</code> ヘッダーとして送信されます。設定しない場合は <code>{{value}}</code> が使用されます。"
+    },
+    "openAi": {
+      "apiKeyInfo": "OpenAI または OpenAI 互換のプロバイダーへのリクエストの認証に使う API キーです。",
+      "endpointInfo": "OpenAI または OpenAI 互換のプロバイダーで応答を生成するためのエンドポイントです。",
+      "modelInfo": "OpenAI または OpenAI 互換のプロバイダーで使用するモデルです。",
+      "organizationIdLabel": "組織 ID",
+      "organizationIdHeader": "<code>OpenAI-Organization</code> リクエストヘッダーに使用する組織 ID です。",
+      "organizationIdUsage": "複数の組織に所属しているユーザーは、この値で API リクエストに使用する組織を指定できます。これらの API リクエストの使用量は、指定した組織の割り当てに計上されます。",
+      "organizationIdNotSet": "設定しない場合はヘッダーが省略され、既定の組織に課金されます。既定の組織は、ユーザー設定で変更できます。<br/><a>詳細情報</a>",
+      "projectIdLabel": "プロジェクト ID",
+      "projectIdHeader": "<code>OpenAI-Project</code> リクエストヘッダーに使用するプロジェクト ID です。",
+      "projectIdUsage": "従来のユーザー API キーでプロジェクトにアクセスしているユーザーは、この値で API リクエストに使用するプロジェクトを指定できます。これらの API リクエストの使用量は、指定したプロジェクトの使用量として計上されます。",
+      "projectIdNotSet": "設定しない場合はヘッダーが省略され、既定のプロジェクトにアクセスします。",
+      "reasoningEffortInfo": "プロバイダーに送信する <code>reasoning_effort</code> で、対応するモデル（GPT-5 ファミリーなど）の推論の深さを制御します。値を小さくすると内部の推論が減り、遅延が改善して、応答のばらつきが減る場合があります。",
+      "reasoningEffortValues": "一般的な値は <code>none</code>、<code>minimal</code>、<code>low</code>、<code>medium</code>、<code>high</code>、<code>xhigh</code>、<code>max</code> です。モデルファミリーによって受け付ける値は異なります。たとえば <code>minimal</code> は <code>gpt-5.1</code> 以降では拒否され、代わりに <code>none</code> を指定します。",
+      "reasoningEffortNotValidated": "値は指定されたとおりに送信され、RavenDB では検証されません。プロバイダーは完全一致で判定します（たとえば OpenAI は小文字の値のみ受け付けます）。設定しない場合はフィールドが省略され、モデルが独自の既定値を適用します。"
+    },
+    "azureOpenAi": {
+      "apiKeyInfo": "Azure OpenAI サービスへのリクエストの認証に使う API キーです。",
+      "endpointInfo": "応答を生成するための Azure OpenAI のエンドポイントです。",
+      "modelInfo": "使用する Azure OpenAI のモデルです。",
+      "modelPlaceholder": "モデルを選択、または新規に入力（API キーとエンドポイントを指定すると利用可能なモデルを表示）",
+      "deploymentNameLabel": "デプロイ名",
+      "deploymentNameInfo": "使用する、デプロイ済みの Azure OpenAI モデルの名前です。<br/><a>詳細情報</a>",
+      "dimensionsInfo": "出力される埋め込みの次元数です。<br/>「text-embedding-3」以降のモデルでのみサポートされます。"
+    },
+    "google": {
+      "compatibility": "この構成は Google AI のみに対応しています。Vertex AI とは互換性がありません。",
+      "aiVersionInfo": "使用する Google AI のバージョンです。",
+      "apiKeyInfo": "Google の AI サービスへのリクエストの認証に使う API キーです。",
+      "endpointInfo": "Google の AI サービスで応答を生成するためのエンドポイントです。",
+      "modelInfo": "使用する Google AI のテキスト埋め込みモデルです。"
+    },
+    "huggingFace": {
+      "apiKeyInfo": "Hugging Face のテキスト埋め込みサービスへのリクエストの認証に使う API キーです。",
+      "endpointInfo": "テキストから埋め込みを生成するための Hugging Face のエンドポイントです。指定しない場合は既定のエンドポイントが使用されます。",
+      "modelInfo": "使用する Hugging Face のテキスト埋め込みモデルです。"
+    },
+    "mistralAi": {
+      "apiKeyInfo": "Mistral AI の API へのリクエストの認証に使う API キーです。",
+      "endpointInfo": "テキストから埋め込みを生成するための Mistral AI のエンドポイントです。",
+      "modelInfo": "使用する Mistral AI のテキスト埋め込みモデルの ID です。"
+    },
+    "ollama": {
+      "uriLabel": "URI",
+      "uriInfo": "使用する Ollama API の URI です。",
+      "modelInfo": "使用する Ollama のモデルです。",
+      "modelPlaceholder": "モデルを選択、または新規に入力（URI を指定すると利用可能なモデルを表示）",
+      "thinkingModeLabel": "思考モード",
+      "thinkingModeInfo": "最終的な回答を返す前に、モデルが内部の推論ステップを出力するかどうかを制御します。",
+      "thinkingModeEnabled": "<strong>「有効」の場合:</strong><br/>モデルは最終的な回答の前に、一連の推論ステップを出力します。複雑なタスクで出力の品質が向上することがありますが、応答時間とトークンの使用量が増えます。",
+      "thinkingModeDisabled": "<strong>「無効」の場合:</strong><br/>モデルは途中のステップを出力せず、最終的な回答のみを返します。通常は高速でコストも低く（トークンの使用量が少なく）なりますが、複雑な推論では品質が下がることがあります。",
+      "thinkingModeDefault": "<strong>「既定」にした場合:</strong><br/>モデル組み込みの既定値が使用されます。この値は選択したモデルによって異なる場合があります。",
+      "thinkingModeTradeOff": "タスクの複雑さと、速度やコストの要件とのバランスに応じて設定してください。",
+      "thinkDefault": "既定",
+      "thinkEnabled": "有効",
+      "thinkDisabled": "無効"
+    },
+    "vertex": {
+      "compatibility": "この構成は Vertex AI の埋め込みのみに対応しています。Google AI とは互換性がありません。",
+      "aiVersionInfo": "使用する Vertex AI のバージョンです。",
+      "credentialsLabel": "Google の認証情報 (JSON)",
+      "credentialsInfo": "Vertex AI サービスへのリクエストの認証に使う Google の認証情報です。",
+      "credentialsPlaceholder": "例:\n{{example}}",
+      "credentialsToggle_hide": "認証情報を非表示",
+      "credentialsToggle_show": "認証情報を表示",
+      "modelInfo": "使用する Vertex AI のテキスト埋め込みモデルです。",
+      "locationLabel": "ロケーション",
+      "locationInfo": "Vertex AI リソースがデプロイされている Google Cloud のロケーション（リージョン）です（例: us-central1）。"
+    }
+  },
+  "azure": {
+    "authConnectionString": "接続文字列",
+    "authPasswordless": "パスワードレス",
+    "clientIdLabel": "クライアント ID",
+    "clientIdPlaceholder": "クライアント ID を入力",
+    "clientSecretLabel": "クライアントシークレット",
+    "clientSecretPlaceholder": "クライアントシークレットを入力",
+    "tenantIdLabel": "テナント ID",
+    "tenantIdPlaceholder": "テナント ID を入力"
+  },
+  "azureQueueStorage": {
+    "storageAccountNameLabel": "ストレージアカウント名",
+    "storageAccountNamePlaceholder": "ストレージアカウント名を入力",
+    "connectionStringRequiredFields": "必須の項目をすべて定義してください: DefaultEndpointsProtocol、AccountName、AccountKey"
+  },
+  "azureServiceBus": {
+    "namespaceLabel": "Service Bus の名前空間",
+    "namespaceFormat": "形式",
+    "namespacePlaceholder": "Service Bus の名前空間を入力（例: mynamespace.servicebus.windows.net）"
+  },
+  "elasticSearch": {
+    "uploadCertificateError": "証明書をアップロードできませんでした",
+    "nodesUrlsLabel": "ノードの URL",
+    "addUrl": "URL を追加",
+    "auth": {
+      "none": "認証なし",
+      "basic": "Basic",
+      "apiKey": "API キー",
+      "encodedApiKey": "エンコード済みの API キー",
+      "certificate": "証明書"
+    },
+    "usernameLabel": "ユーザー名",
+    "usernamePlaceholder": "ユーザー名を入力",
+    "passwordLabel": "パスワード",
+    "passwordPlaceholder": "パスワードを入力",
+    "apiKeyIdLabel": "API キー ID",
+    "apiKeyIdPlaceholder": "API キー ID を入力",
+    "apiKeyLabel": "API キー",
+    "apiKeyPlaceholder": "API キーを入力",
+    "encodedApiKeyLabel": "エンコード済みの API キー",
+    "encodedApiKeyPlaceholder": "エンコード済みの API キーを入力",
+    "certificateFileLabel": "証明書ファイル",
+    "uploadCertificate": "既存の証明書をアップロード",
+    "certificateValidFrom": "有効期間の開始",
+    "certificateExpiration": "有効期限",
+    "certificateExpired": "{{date}} に期限切れ"
+  },
+  "kafka": {
+    "bootstrapServersLabel": "ブートストラップサーバー",
+    "bootstrapServersPlaceholder": "ブートストラップサーバーをカンマ区切りで入力",
+    "useRavenCertificate": "RavenDB の証明書を使用する",
+    "connectionOptionsLabel": "接続オプション <small>（任意）</small>",
+    "connectionOptionNumber": "接続オプション #{{number}}",
+    "optionKeyPlaceholder": "オプションのキーを入力",
+    "optionValuePlaceholder": "オプションの値を入力",
+    "addConnectionOption": "接続オプションを追加",
+    "bootstrapServersFormat": "形式: 'hostA:portNumber,hostB:portNumber,...'",
+    "bootstrapServersNoProtocol": "ブートストラップサーバーを http/https で始めることはできません",
+    "certificateInfo": "RavenDB サーバーの証明書を使用すると、次の<strong>構成オプション</strong>が自動的に設定されます。"
+  },
+  "raven": {
+    "databaseLabel": "データベース",
+    "databasePlaceholder": "接続先のデータベース名を入力",
+    "discoveryUrlsLabel": "ディスカバリー URL",
+    "addDiscoveryUrl": "次のディスカバリー URL を追加",
+    "aboutError": {
+      "title": "このエラーについて",
+      "endpoints": "RavenDB サーバーには HTTP エンドポイントと TCP エンドポイントがあります。HTTP はシステム管理とクライアントとサーバー間の REST リクエストに、TCP はサーバー間の通信とクライアントとサーバー間の高度な通信に使用されます。",
+      "tcpAfterHttp": "接続テストでは、HTTP 接続が成功した後にのみ TCP エンドポイントをテストします。",
+      "tcpFailed": "現在のサーバーは目的のサーバーに HTTP で接続できましたが、TCP での接続に失敗したようです。",
+      "httpFailed": "現在のサーバーは目的のノードに HTTP で接続できなかったようです。",
+      "verify": "次の点を確認してください。",
+      "verifyUrl": "URL が正しいこと",
+      "verifyMachines": "RavenDB と接続先のマシンの両方が稼働していること",
+      "verifyFirewall": "どちらのマシンにも、その URL の使用をブロックするファイアウォールの設定がないこと",
+      "verifyNetwork": "通信を妨げるネットワークの構成がないこと"
+    }
+  },
+  "sql": {
+    "factoryLabel": "ファクトリ",
+    "factoryPlaceholder": "ファクトリ名を選択",
+    "deprecatedFactory": "非推奨: {{factory}}",
+    "mySqlDeprecated": "このコネクタは非推奨です。代わりに MySqlConnector が使用されます。ファクトリを MySqlConnector.MySqlConnectorFactory に更新してください。",
+    "sqlClientDeprecated": "このコネクタは非推奨です。代わりに Microsoft SqlClient が使用されます。ファクトリを Microsoft.Data.SqlClient に更新してください。",
+    "connectionStringPlaceholder": "接続文字列を入力",
+    "connectionStringForFactoryPlaceholder": "{{factory}} の完全な接続文字列を入力",
+    "moreExamples": "その他の例は<a>構文リファレンス全文<icon/></a>を参照してください"
+  },
+  "snowflake": {
+    "connectionStringPlaceholder": "接続文字列を入力"
+  },
+  "rabbitMq": {
+    "connectionStringPlaceholder": "RabbitMQ の接続文字列を入力"
+  },
+  "amazonSqs": {
+    "authBasic": "Basic",
+    "authPasswordless": "パスワードレス",
+    "accessKeyLabel": "アクセスキー",
+    "accessKeyPlaceholder": "アクセスキーを入力",
+    "secretKeyLabel": "シークレットキー",
+    "secretKeyPlaceholder": "シークレットキーを入力",
+    "regionNameLabel": "リージョン名",
+    "regionNamePlaceholder": "リージョン名を入力"
+  }
+}

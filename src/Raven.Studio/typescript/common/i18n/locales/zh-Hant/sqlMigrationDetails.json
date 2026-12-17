@@ -1,0 +1,20 @@
+{
+    "timeElapsed": "已用時間：",
+    "operationFailed": "作業失敗！",
+    "legend": {
+        "status": "狀態",
+        "read": "已讀取",
+        "skipped": "已略過",
+        "errors": "錯誤"
+    },
+    "stage": {
+        "processed": "已處理",
+        "error": "錯誤",
+        "processing": "處理中",
+        "pending": "等待中"
+    },
+    "monitoring": "監視（tail -f）",
+    "hideDetails": "隱藏詳細資料",
+    "showDetails": "顯示詳細資料",
+    "copyErrorMessage": "複製錯誤訊息"
+}

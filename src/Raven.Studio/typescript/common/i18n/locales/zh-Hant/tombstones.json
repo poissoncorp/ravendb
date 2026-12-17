@@ -1,0 +1,46 @@
+{
+    "title": "墓碑",
+    "loadFailed": "無法載入墓碑",
+    "forceCleanup": "強制清理",
+    "forceCleanupConfirmTitle": "確定要強制清理墓碑嗎？",
+    "alert": {
+        "schedule": "依預設，伺服器每 5 分鐘排程執行一次墓碑清理，除非另行設定。",
+        "forceCleanup": "按一下<strong>強制清理</strong>後，將立即執行該操作：所有可以移除的墓碑都會被刪除。"
+    },
+    "minimumEtags": {
+        "documents": "所有文件 Etag 的最小值",
+        "timeSeries": "所有時間序列 Etag 的最小值",
+        "counters": "所有計數器 Etag 的最小值"
+    },
+    "loadingPlaceholder": "正在載入...",
+    "perCollection": {
+        "title": "依集合：可刪除的最大 Etag",
+        "collection": "集合",
+        "documentTask": "文件工作",
+        "documentEtag": "文件 Etag",
+        "timeSeriesTask": "時間序列工作",
+        "timeSeriesEtag": "時間序列 Etag",
+        "counterTask": "計數器工作",
+        "counterEtag": "計數器 Etag"
+    },
+    "perTask": {
+        "title": "依工作：可刪除的最大 Etag",
+        "process": "處理序",
+        "name": "名稱",
+        "numberOfTombstonesLeft": "剩餘墓碑數",
+        "tombstoneTypes": "墓碑類型",
+        "tombstoneTypesDocuments": "文件：{{documents}}",
+        "tombstoneTypesAll": "文件：{{documents}}，時間序列：{{timeSeries}}，計數器：{{counters}}",
+        "collection": "集合",
+        "etag": "Etag",
+        "cleanupStatus": "清理狀態",
+        "blocking": "阻擋中",
+        "notBlocking": "未阻擋"
+    },
+    "etag": {
+        "maxValue": "（最大值）",
+        "noneRemovableTitle": "沒有可移除的墓碑",
+        "removableUpToTitle": "可移除 Etag <= {{etag}} 的墓碑",
+        "anyRemovableTitle": "可移除任何墓碑"
+    }
+}

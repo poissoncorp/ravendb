@@ -1,0 +1,18 @@
+{
+    "confirm": {
+        "no": "否",
+        "yes": "是"
+    },
+    "documentFetchFailed": "無法擷取文件：{{id}}",
+    "progress": {
+        "overall": "整體進度",
+        "timeLeft": "預計剩餘時間：{{duration}}",
+        "timeLeft_withRate": "預計剩餘時間：{{duration}}（{{rate}} / 秒）",
+        "processedAll": "已處理全部項目（{{total}}）",
+        "processed": "已處理 {{processed}} 項，共 {{total}} 項（剩餘 {{left}} 項）"
+    },
+    "sqlSyntax": {
+        "example": "範例：<code>{{connectionString}}</code>",
+        "moreExamples": "更多範例請見<a>完整語法參考</a>"
+    }
+}

@@ -1,0 +1,46 @@
+{
+    "customize": "Personalizar la configuración y las tareas en curso",
+    "ongoingTasks": {
+        "title": "Tareas en curso",
+        "periodicBackups": "Copias de seguridad periódicas",
+        "externalReplications": "Replicaciones externas",
+        "ravenEtls": "ETL de RavenDB",
+        "sqlEtls": "ETL de SQL",
+        "snowflakeEtls": "ETL de Snowflake",
+        "olapEtls": "ETL de OLAP",
+        "elasticsearchEtls": "ETL de Elasticsearch",
+        "queueEtls": "ETL de colas (Kafka, RabbitMQ, Azure Queue Storage)",
+        "replicationHubs": "Replication Hubs",
+        "replicationSinks": "Replication Sinks",
+        "embeddingsGeneration": "Generación de embeddings",
+        "genAi": "IA generativa",
+        "cdcSinks": "CDC Sinks",
+        "disabledByDefault": "Las tareas en curso importadas estarán deshabilitadas de forma predeterminada."
+    },
+    "other": {
+        "title": "Otros",
+        "settings": "Configuración",
+        "conflictSolver": "Configuración del solucionador de conflictos",
+        "clientConfiguration": "Configuración del cliente",
+        "revisions": "Configuración de revisiones",
+        "documentRefresh": "Actualización de documentos",
+        "documentExpiration": "Expiración de documentos",
+        "documentsCompression": "Compresión de documentos",
+        "timeSeries": "Configuración de series temporales",
+        "customSorters": "Sorters personalizados",
+        "customAnalyzers": "Analizadores personalizados",
+        "postgreSqlIntegration": "Integración con PostgreSQL",
+        "aiAgents": "Agentes de IA",
+        "remoteAttachments": "Archivos adjuntos remotos"
+    },
+    "connectionStrings": {
+        "title": "Cadenas de conexión",
+        "ravenDb": "Cadenas de conexión de RavenDB",
+        "sql": "Cadenas de conexión de SQL",
+        "snowflake": "Cadenas de conexión de Snowflake",
+        "olap": "Cadenas de conexión de OLAP",
+        "elasticsearch": "Cadenas de conexión de Elasticsearch",
+        "queue": "Cadenas de conexión de colas (Kafka, RabbitMQ, Azure Queue Storage)",
+        "ai": "Cadenas de conexión de IA"
+    }
+}

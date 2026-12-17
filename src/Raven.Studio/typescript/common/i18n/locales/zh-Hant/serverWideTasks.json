@@ -1,0 +1,71 @@
+{
+  "title": "伺服器層級工作",
+  "loadError": "無法載入伺服器層級工作",
+  "addButton": "新增伺服器層級工作",
+  "empty": "尚未建立伺服器層級工作",
+  "perDatabaseLink": {
+    "label": "各資料庫的持續性工作",
+    "title": "前往所選資料庫的持續性工作檢視",
+    "noDatabase": "請選取資料庫，以前往其持續性工作檢視"
+  },
+  "filter": {
+    "nameLabel": "依名稱篩選",
+    "namePlaceholder": "例如 BackupTask",
+    "nameTitle": "篩選伺服器層級工作",
+    "typeLabel": "依類型篩選",
+    "noMatch": "沒有符合篩選條件的工作"
+  },
+  "taskType": {
+    "replication": "外部複寫",
+    "backup": "備份"
+  },
+  "task": {
+    "nameTitle": "工作名稱：{{name}}",
+    "responsibleNodeTitle": "負責此工作的叢集節點",
+    "stateTitle": "設定工作狀態",
+    "state_Enabled": "已啟用",
+    "state_Disabled": "已停用",
+    "state_PartiallyEnabled": "部分啟用",
+    "state_None": "無",
+    "enable": "啟用",
+    "disable": "停用",
+    "detailsTitle": "按一下檢視詳細資訊",
+    "editTitle": "編輯工作",
+    "deleteTitle": "刪除工作",
+    "excludedDatabases": "已排除的資料庫"
+  },
+  "replication": {
+    "discoveryUrls": "拓撲探索 URL",
+    "noUrls": "未定義 URL",
+    "delay": "複寫延遲"
+  },
+  "backup": {
+    "backupType": "備份類型",
+    "destinations": "目標",
+    "noDestinations": "未定義目標",
+    "encrypted": "已加密",
+    "yes": "是",
+    "no": "否",
+    "retention": "保留"
+  },
+  "operations": {
+    "toggleSuccess_enabled_other": "工作已啟用。",
+    "toggleSuccess_disabled_other": "工作已停用。",
+    "deleteSuccess_other": "工作已刪除。"
+  },
+  "add": {
+    "title": "新增伺服器層級工作",
+    "replicationTitle": "伺服器層級外部複寫",
+    "replicationDescription": "為叢集中的所有資料庫建立即時副本，將每個資料庫複寫到另一個叢集中同名的 RavenDB 資料庫。",
+    "backupTitle": "伺服器層級備份",
+    "backupDescription": "為叢集中的所有資料庫建立定期備份或快照，透過一個工作統一管理排程、保留原則和目標。"
+  },
+  "about": {
+    "heading": "關於此檢視",
+    "description": "取得有關此功能的更多資訊",
+    "intro": "<strong>伺服器層級工作</strong>是在叢集層級定義一次、並套用於叢集中所有資料庫的持續性工作。",
+    "backupItem": "<strong>伺服器層級備份</strong>為叢集中的所有資料庫建立定期備份或快照。",
+    "replicationItem": "<strong>伺服器層級外部複寫</strong>為另一個叢集中的所有資料庫建立即時副本。",
+    "exclusion": "可以從每個工作中排除特定資料庫。"
+  }
+}

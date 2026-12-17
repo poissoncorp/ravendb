@@ -1,0 +1,49 @@
+{
+  "basePathTitle": "基础路径",
+  "documentCompression": {
+    "title": "设置要压缩的集合 - 转到文档压缩视图",
+    "link": "文档压缩"
+  },
+  "compactDatabase": {
+    "title": "点击压实此数据库",
+    "button": "压实数据库"
+  },
+  "table": {
+    "type": "类型",
+    "name": "名称",
+    "pages": "页数",
+    "entries": "条目",
+    "dataAndJournals": "数据 + Journal",
+    "temporaryBuffers": "临时缓冲区",
+    "size": "大小（∑ {{size}}）",
+    "size_total": "总大小（∑ {{size}}）",
+    "percentOfTotal": "占总量百分比",
+    "storedInJournalsDirectory": "存储在 Journal 目录中"
+  },
+  "items": {
+    "datafile": "数据文件",
+    "journals": "Journal",
+    "journal": "Journal #{{number}}",
+    "temporaryFiles": "临时文件",
+    "tables": "表",
+    "trees": "树",
+    "free": "空闲",
+    "preAllocatedBuffers": "预分配缓冲区",
+    "preAllocatedBuffersSpace": "预分配缓冲区空间",
+    "structure": "结构",
+    "tableData": "表数据",
+    "indexes": "索引",
+    "groupedData": "分组数据"
+  },
+  "size": {
+    "preAllocatedTitle": "已预留 {{originalSize}}，其中 {{allocatedSize}} 可用",
+    "preAllocated": "{{allocatedSize}}（共 {{originalSize}}）",
+    "streamTitle": "流长度：{{length}} / 总分配：{{allocatedSize}}"
+  },
+  "tooltip": {
+    "name": "名称：",
+    "type": "类型：",
+    "entries": "条目：",
+    "size": "大小："
+  }
+}

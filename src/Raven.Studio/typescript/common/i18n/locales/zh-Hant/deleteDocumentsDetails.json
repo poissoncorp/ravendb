@@ -1,0 +1,13 @@
+{
+    "timeElapsed": "已用時間：",
+    "typeLabel": "不適用：",
+    "typeLabel_collection": "集合：",
+    "typeLabel_index": "索引：",
+    "processed": "已處理：",
+    "processingSpeed": "處理速度：",
+    "docsPerSecond": "{{speed}} 個文件/秒",
+    "estimatedTimeLeft": "預計剩餘時間：",
+    "query": "查詢：",
+    "operationFailed": "作業失敗！",
+    "copyErrorMessage": "複製錯誤訊息"
+}

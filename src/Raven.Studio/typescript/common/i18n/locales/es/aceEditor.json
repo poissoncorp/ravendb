@@ -1,0 +1,20 @@
+{
+    "errorMessage": "{{row}},{{column}}: error: {{text}}",
+    "loadSampleConfirm": {
+        "title": "¿Cargar el ejemplo en el editor?",
+        "message": "Se reemplazará el contenido actual del editor.",
+        "confirm": "Cargar"
+    },
+    "fullScreenHint": "Pulsa Shift+F11 para pasar a pantalla completa",
+    "samplesPlaceholder": "// Empieza a escribir o <button>explora los ejemplos</button>",
+    "actions": {
+        "browseSamples": "Explorar ejemplos",
+        "resizeToContent": "Ajustar al contenido",
+        "format": "Formatear",
+        "fullScreen": "Pantalla completa",
+        "syntaxHelp": "Ayuda de sintaxis",
+        "loadFromFile": "Cargar desde archivo",
+        "toggleNewLines": "Mostrar u ocultar saltos de línea",
+        "invalidJson": "Los datos del documento no son una expresión JSON válida."
+    }
+}

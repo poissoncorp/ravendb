@@ -1,0 +1,95 @@
+{
+  "title": "Archivos adjuntos remotos",
+  "loadError": "No se pudieron cargar los archivos adjuntos remotos",
+  "settings": {
+    "enable": "Habilitar archivos adjuntos remotos",
+    "checkFrequency": "Establecer el intervalo entre ejecuciones de la tarea de archivos adjuntos remotos",
+    "checkFrequencyUnit": "segundos",
+    "checkFrequencyPlaceholder": "Predeterminado (60)",
+    "maxItemsToProcess": "Establecer el máximo de archivos adjuntos que procesar en cada ejecución",
+    "maxItemsToProcessPlaceholder": "Predeterminado (sin límite)",
+    "attachmentsUnit": "archivos adjuntos",
+    "concurrentUploads": "Establecer el máximo de cargas simultáneas",
+    "concurrentUploadsPlaceholder": "Predeterminado (8)"
+  },
+  "destinations": {
+    "heading": "Destinos",
+    "addButton": "Agregar",
+    "addButtonTitle": "Haz clic para definir un destino nuevo",
+    "empty": "No se ha definido ningún destino.",
+    "deleteConfirmTitle": "Vas a eliminar el destino remoto: '{{identifier}}'",
+    "deleteConfirmMessage": "Esta acción no se puede deshacer."
+  },
+  "destination": {
+    "statusEnabled": "Habilitado",
+    "statusDisabled": "Deshabilitado",
+    "enable": "Habilitar",
+    "disable": "Deshabilitar",
+    "toggleNoAccess": "No tienes los permisos necesarios para modificar destinos (se requiere acceso de administrador de la base de datos)",
+    "editNoAccess": "No tienes los permisos necesarios para editar destinos (se requiere acceso de administrador de la base de datos)",
+    "deleteNoAccess": "No tienes los permisos necesarios para eliminar destinos (se requiere acceso de administrador de la base de datos)",
+    "provider": "Destino"
+  },
+  "editor": {
+    "heading_edit": "Editar destino",
+    "heading_new": "Definir destino nuevo",
+    "provider": "Proveedor",
+    "testCredentials": "Probar credenciales",
+    "applyConfiguration": "Aplicar configuración"
+  },
+  "fields": {
+    "identifier": "Identificador del destino",
+    "identifierPlaceholder": "Escribe un identificador único para este destino remoto",
+    "remoteFolderName": "Nombre de la carpeta remota <small>(opcional)</small>",
+    "remoteFolderNamePlaceholder": "Escribe el nombre de una carpeta remota"
+  },
+  "s3": {
+    "useCustomHost": "Usar un host de S3 personalizado",
+    "forcePathStyle": "Forzar estilo de ruta",
+    "forcePathStyleInfo": "Indica si se fuerzan las URL de estilo de ruta para los objetos de S3<br/>Por ejemplo: <code>{{pathStyleUrl}}</code><br/>en lugar de: <code>{{virtualHostedUrl}}</code>",
+    "customServerUrl": "URL del servidor personalizado",
+    "customServerUrlPlaceholder": "Escribe la URL de un servidor personalizado",
+    "bucketName": "Nombre del bucket",
+    "bucketNamePlaceholder": "Escribe el nombre de un bucket",
+    "region": "Región",
+    "region_optional": "Región <small>(opcional)</small>",
+    "regionInputPlaceholder": "Escribe una región de AWS",
+    "regionSelectPlaceholder": "Selecciona una región de AWS (o escribe una nueva)",
+    "accessKey": "Clave de acceso",
+    "accessKeyPlaceholder": "Escribe una clave de acceso",
+    "secretKey": "Clave secreta",
+    "secretKeyPlaceholder": "Escribe una clave secreta",
+    "storageClass": "Clase de almacenamiento de S3"
+  },
+  "azure": {
+    "storageContainer": "Contenedor de almacenamiento",
+    "storageContainerPlaceholder": "Escribe un contenedor de almacenamiento",
+    "accountName": "Nombre de la cuenta",
+    "accountNamePlaceholder": "Escribe el nombre de una cuenta",
+    "sasTokenPlaceholder": "Escribe un token SAS",
+    "accountKeyPlaceholder": "Escribe una clave de cuenta"
+  },
+  "connection": {
+    "success": "Conexión correcta",
+    "failure": "Error de conexión"
+  },
+  "validation": {
+    "identifierUnique": "El identificador debe ser único"
+  },
+  "about": {
+    "intro": "Para reducir el uso del almacenamiento local, los archivos adjuntos pueden <strong>almacenarse de forma remota</strong> en lugar de conservarse en tu servidor de RavenDB. Al agregar el archivo adjunto a un documento hay que indicar el destino de almacenamiento y el momento de carga deseado.",
+    "whenEnabled": "Cuando la función de <strong>archivos adjuntos remotos</strong> está habilitada:",
+    "backgroundTaskItem": "RavenDB ejecuta una tarea en segundo plano que analiza periódicamente la base de datos en busca de archivos adjuntos marcados para carga remota y los envía a los destinos de almacenamiento remoto configurados.",
+    "nonBlockingItem": "Las cargas se gestionan en segundo plano y no bloquean las operaciones de los clientes.",
+    "inThisView": "En esta vista puedes:",
+    "enableItem": "Habilitar o deshabilitar la función de archivos adjuntos remotos.",
+    "destinationsItem": "Configurar los destinos remotos, con los datos de conexión y las credenciales. Los destinos admitidos son <strong>Azure Blob Storage</strong>, <strong>Amazon S3</strong> o cualquier otro servicio de almacenamiento <strong>compatible con S3</strong>.",
+    "fineTuneItem": "Ajustar el procesamiento en segundo plano estableciendo:",
+    "intervalItem": "El intervalo entre ejecuciones de la tarea en segundo plano",
+    "maxItemsItem": "El máximo de archivos adjuntos procesados en cada ejecución",
+    "concurrentUploadsItem": "El número de archivos adjuntos que se cargan simultáneamente"
+  },
+  "featureAvailability": {
+    "remoteAttachments": "Archivos adjuntos remotos"
+  }
+}

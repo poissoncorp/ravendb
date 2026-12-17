@@ -1,0 +1,30 @@
+{
+  "keyLabel": "キー <small class=\"text-muted\">(Base64 エンコード)</small>",
+  "keyPlaceholder": "キー",
+  "generateKeyTitle": "別のキーを生成します",
+  "qrCode": "QR コード:",
+  "validateFirst": "先にデータベース名とキーを検証してください",
+  "download": "暗号化キーをダウンロード",
+  "copyToClipboard": "クリップボードにコピー",
+  "copied": "暗号化キーのデータをクリップボードにコピーしました",
+  "print": "暗号化キーを印刷",
+  "savedConfirmation": "暗号化キーを保存しました。",
+  "savedConfirmationRequired": "暗号化キーを保存したことを確認してください",
+  "warning": {
+    "saveSafely_availableAgain": "このキーは安全な場所に保管してください。",
+    "saveSafely_notAvailableAgain": "このキーは安全な場所に保管してください。再度表示することはできません。",
+    "loseAccess": "このキーを紛失すると、データにアクセスできなくなるおそれがあります。"
+  },
+  "keyFile": {
+    "databaseKey": "データベース '{{databaseName}}' の暗号化キー: {{encryptionKey}}",
+    "databaseUsage": "このキーは RavenDB データベースの暗号化に使用されます。データベースの復元に必要です。",
+    "databaseKeepSafe": "このキーは再度表示できません。第三者の手に渡らない安全な場所に必ず保管してください。",
+    "backupKey": "データベース '{{databaseName}}' のバックアップの暗号化キー: {{encryptionKey}}",
+    "backupUsage": "このキーはバックアップの暗号化に使用されます。データベースの復元に必要です。",
+    "serverWideBackupKey": "サーバー全体のバックアップの暗号化キー: {{encryptionKey}}",
+    "serverWideBackupUsage": "このキーはサーバー全体のバックアップの暗号化に使用されます。データの復元に必要です。",
+    "exportKey": "エクスポートしたデータベース '{{databaseName}}' の暗号化キー: {{encryptionKey}}",
+    "exportUsage": "このキーはエクスポートの暗号化に使用されます。データベースのインポートに必要です。",
+    "keepSafe": "第三者の手に渡らない安全な場所に必ず保管してください。"
+  }
+}

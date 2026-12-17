@@ -1,0 +1,342 @@
+{
+  "licenseLimits": {
+    "staticCluster_limitReached": "集群已达到当前许可证允许的<strong>静态索引数量上限</strong> <strong>（{{used}}/{{limit}}）</strong>。请删除未使用的索引，或<strong><a>升级许可证</a></strong>",
+    "staticCluster_closeToLimit": "集群即将达到当前许可证允许的<strong>静态索引数量上限</strong> <strong>（{{used}}/{{limit}}）</strong>。请删除未使用的索引，或<strong><a>升级许可证</a></strong>",
+    "autoCluster_limitReached": "集群已达到当前许可证允许的<strong>自动索引数量上限</strong> <strong>（{{used}}/{{limit}}）</strong>。请删除未使用的索引，或<strong><a>升级许可证</a></strong>",
+    "autoCluster_closeToLimit": "集群即将达到当前许可证允许的<strong>自动索引数量上限</strong> <strong>（{{used}}/{{limit}}）</strong>。请删除未使用的索引，或<strong><a>升级许可证</a></strong>",
+    "staticDatabase_limitReached": "数据库已达到当前许可证允许的<strong>静态索引数量上限</strong> <strong>（{{used}}/{{limit}}）</strong>。请删除未使用的索引，或<strong><a>升级许可证</a></strong>",
+    "staticDatabase_closeToLimit": "数据库即将达到当前许可证允许的<strong>静态索引数量上限</strong> <strong>（{{used}}/{{limit}}）</strong>。请删除未使用的索引，或<strong><a>升级许可证</a></strong>",
+    "autoDatabase_limitReached": "数据库已达到当前许可证允许的<strong>自动索引数量上限</strong> <strong>（{{used}}/{{limit}}）</strong>。请删除未使用的索引，或<strong><a>升级许可证</a></strong>",
+    "autoDatabase_closeToLimit": "数据库即将达到当前许可证允许的<strong>自动索引数量上限</strong> <strong>（{{used}}/{{limit}}）</strong>。请删除未使用的索引，或<strong><a>升级许可证</a></strong>"
+  },
+  "page": {
+    "newIndexLimit_cluster": "集群已达到当前许可证允许的静态索引数量上限。<br/>请删除未使用的索引，或<strong><a>升级许可证</a></strong>",
+    "newIndexLimit_database": "数据库已达到当前许可证允许的静态索引数量上限。<br/>请删除未使用的索引，或<strong><a>升级许可证</a></strong>",
+    "newIndex": "新建索引",
+    "importIndexesTitle": "从文件导入索引",
+    "importIndexes": "导入索引",
+    "resumeIndexing": "恢复索引",
+    "pauseIndexing": "暂停索引",
+    "collectionTitle": "集合：{{name}}"
+  },
+  "about": {
+    "intro": "在此视图中管理数据库中的所有索引。<br/>索引按其关联的集合分组。",
+    "detailedInfo": "每个索引都提供<strong>详细信息</strong>，例如：<br/>索引类型和数据源、当前状态、陈旧状态、索引条目数等。",
+    "variousActions": "可执行<strong>多种操作</strong>，例如：<br/>新建索引、修改现有索引、删除、重启、禁用或暂停索引、设置索引优先级等。",
+    "overviewDocsLink": "帮助文档 - 索引概述",
+    "listDocsLink": "帮助文档 - 索引列表视图"
+  },
+  "featureAvailability": {
+    "autoPerCluster": "每个集群的自动索引数量上限",
+    "staticPerCluster": "每个集群的静态索引数量上限",
+    "autoPerDatabase": "每个数据库的自动索引数量上限",
+    "staticPerDatabase": "每个数据库的静态索引数量上限"
+  },
+  "empty": {
+    "title": "此数据库尚未创建任何索引。",
+    "createNewIndex": "创建索引",
+    "importIndexes": "导入索引"
+  },
+  "filter": {
+    "nameLabel": "按名称筛选",
+    "namePlaceholder": "例如 Orders/ByCompany/*",
+    "nameTitle": "筛选索引",
+    "stateLabel": "按状态筛选",
+    "stateAll": "全部",
+    "state": {
+      "normal": "正常",
+      "errorOrFaulty": "错误或故障",
+      "stale": "陈旧",
+      "paused": "已暂停",
+      "disabled": "已禁用",
+      "idle": "空闲"
+    },
+    "typeLabel": "按类型筛选",
+    "type": {
+      "static": "静态",
+      "auto": "自动"
+    },
+    "staticLicenseLimit_other": "当前许可证允许 {{count}} 个静态索引",
+    "autoLicenseLimit_other": "当前许可证允许 {{count}} 个自动索引",
+    "engineLabel": "按引擎筛选",
+    "sortAndGroupLabel": "排序和分组",
+    "sortByLabel": "排序依据",
+    "sortBy": {
+      "name": "名称",
+      "creationTime": "创建时间",
+      "lastIndexingTime": "上次索引时间",
+      "lastQueryingTime": "上次查询时间"
+    },
+    "sortDirectionLabel": "排序方向",
+    "sortDirection": {
+      "ascending": "升序",
+      "descending": "降序"
+    },
+    "groupByLabel": "分组依据",
+    "groupBy": {
+      "collection": "集合",
+      "none": "无"
+    },
+    "autoRefreshInfo": "自动刷新索引列表。<br/>列表可能出现闪烁。",
+    "autoRefresh_on": "自动刷新已开启",
+    "autoRefresh_off": "自动刷新已关闭"
+  },
+  "selection": {
+    "selectAllTitle": "全选或全不选",
+    "selectAll": "全选",
+    "selected_other": "已选择 <strong>{{count}}</strong> 项",
+    "export_other": "导出索引",
+    "setStateTitle": "设置所选索引的索引状态",
+    "setState": "设置索引状态",
+    "setLockModeTitle": "设置所选索引的锁定模式",
+    "setLockMode": "设置锁定模式",
+    "unlockTitle": "解锁所选索引",
+    "lockTitle": "锁定所选索引",
+    "lockErrorTitle": "锁定（报错）所选索引"
+  },
+  "actions": {
+    "startIndexing": "启动索引",
+    "disableIndexing": "禁用索引",
+    "pauseIndexing": "暂停索引直到重启",
+    "unlock": "解锁",
+    "lock": "锁定",
+    "lockError": "锁定（报错）",
+    "openFaulty": "打开故障索引"
+  },
+  "resetButton": {
+    "inPlaceTitle": "原地重置索引",
+    "inPlace": "原地重置",
+    "sideBySideTitle": "Side by side 重置索引",
+    "sideBySide": "Side by side 重置"
+  },
+  "panel": {
+    "priority": {
+      "normal": "普通优先级",
+      "low": "低优先级",
+      "high": "高优先级",
+      "lowTitle": "低",
+      "normalTitle": "普通",
+      "highTitle": "高"
+    },
+    "lockMode": {
+      "unlocked": "已解锁",
+      "locked": "已锁定",
+      "lockedError": "已锁定（报错）",
+      "unlockTitle": "已解锁：索引可被更改，应用可以修改它，例如通过 IndexCreation.CreateIndexes()。",
+      "lockTitle": "已锁定：索引不可被更改，应用无法修改它。通过程序修改索引的尝试将被忽略。",
+      "lockErrorTitle": "已锁定 + 报错：索引不可被更改，应用无法修改它。应用尝试修改时将抛出错误。"
+    },
+    "setState": "设置状态",
+    "pauseIndexingTitle": "暂停直到重启",
+    "query": "查询",
+    "terms": "词项",
+    "editTitle": "编辑索引",
+    "viewTitle": "查看索引",
+    "exportTitle": "导出索引",
+    "deleteTitle": "删除索引",
+    "resetDisabledReason": {
+      "replacement": "替换索引不支持 Side by side 重置",
+      "autoIndex": "自动索引不支持 Side by side 重置",
+      "mapReduceOutput": "输出 Reduce 结果到集合的 Map-Reduce 索引不支持 Side by side 重置"
+    },
+    "expandDetailsTitle": "展开分布详细信息",
+    "collapseDetailsTitle": "折叠分布详细信息",
+    "reduceResultsCollection": "Reduce 结果保存在集合：<br/><strong>{{collection}}</strong>",
+    "referencingDocumentsCollection": "引用文档保存在集合：<br/><strong>{{collection}}</strong>",
+    "oldBadge": "旧",
+    "newBadge": "新",
+    "source": {
+      "countersTitle": "索引源：计数器",
+      "counters": "计数器",
+      "timeSeriesTitle": "索引源：时间序列",
+      "timeSeries": "时间序列",
+      "documentsTitle": "索引源：文档",
+      "documents": "文档"
+    },
+    "entries": "条目",
+    "errorsTitle": "查看索引错误",
+    "errors": "错误",
+    "referencedCollectionsTitle": "被引用的集合"
+  },
+  "sideBySide": {
+    "title": "Side by side",
+    "swapNowTitle": "点击以用替换索引替换当前索引定义",
+    "swapNow": "立即替换"
+  },
+  "distribution": {
+    "legend": {
+      "node": "节点",
+      "entries": "条目",
+      "errors": "错误",
+      "indexed": "已索引",
+      "queried": "已查询",
+      "state": "状态"
+    },
+    "total": "合计",
+    "notAvailable": "不适用",
+    "timeAgo": "{{duration}}前",
+    "created": "创建时间：",
+    "state": {
+      "loadErrors": "加载错误",
+      "someLoadErrors": "部分加载错误",
+      "faulty": "故障",
+      "someFaulty": "部分故障",
+      "errors": "错误",
+      "someErrored": "部分出错",
+      "disabled": "已禁用",
+      "someDisabled": "部分已禁用",
+      "paused": "已暂停",
+      "somePaused": "部分已暂停",
+      "pending": "待处理",
+      "somePending": "部分待处理",
+      "running": "运行中",
+      "idle": "空闲",
+      "upToDate": "最新"
+    },
+    "progress": {
+      "loadError": "加载错误",
+      "faulty": "故障",
+      "error": "错误",
+      "idle": "空闲",
+      "upToDate": "最新"
+    },
+    "idleInfo": "当自动索引的上次查询时间与数据库最近一次被查询（使用任何其他索引）的时间之差超过可配置的阈值（默认 30 分钟）时，该索引进入空闲状态。<br/><br/>空闲期间，索引不视为已禁用，会继续为相关数据编制索引。如果持续空闲，将在可配置的时长后被删除（默认 72 小时）。",
+    "idleDocsLink": "帮助文档 - 索引状态"
+  },
+  "indexStatus": {
+    "disabled": "已禁用",
+    "paused": "已暂停",
+    "running": "运行中",
+    "pending": "待处理"
+  },
+  "tooltip": {
+    "loadError": "无法加载索引状态",
+    "copyToClipboard": "复制到剪贴板",
+    "errorCopied": "错误消息已复制到剪贴板",
+    "pill": {
+      "faulty": "故障",
+      "error": "错误",
+      "paused": "已暂停",
+      "disabled": "已禁用",
+      "idle": "空闲",
+      "normal": "正常"
+    },
+    "entries_other": "{{entries}} 个条目",
+    "errors_other": "{{errors}} 个错误",
+    "timeLeft": {
+      "updating": "正在更新...",
+      "overallProgress": "总体进度",
+      "completed": "索引已完成",
+      "estimated": "预计剩余时间：{{duration}}",
+      "estimatedWithRate": "预计剩余时间：{{duration}}（{{rate}} / 秒）",
+      "finalizing": "已处理所有文档和墓碑，正在收尾",
+      "indexIs_disabled": "索引已禁用",
+      "indexIs_paused": "索引已暂停"
+    },
+    "showStalenessReason": "显示陈旧原因",
+    "upToDate": "最新",
+    "progress": {
+      "documents": "文档",
+      "tombstones": "墓碑",
+      "deletedTimeSeries": "已删除的时间序列"
+    }
+  },
+  "bulkConfirm": {
+    "title_pause": "确认暂停操作",
+    "title_disable": "确认禁用操作",
+    "title_start": "确认启动操作",
+    "toDisable": "要<strong>禁用</strong>的索引",
+    "skippingDisabled": "跳过已禁用的索引",
+    "toPause": "要<strong>暂停</strong>的索引",
+    "skippingPausedOrDisabled": "跳过已暂停或已禁用的索引",
+    "toEnable": "要<strong>启用</strong>的索引",
+    "toResume": "要<strong>恢复</strong>的索引",
+    "selectContext": "选择范围",
+    "confirm_pause": "暂停",
+    "confirm_disable": "禁用",
+    "confirm_start": "启动"
+  },
+  "lockModeConfirm": {
+    "title_unlock": "确定要<strong>解锁</strong>所选索引吗？",
+    "title_lockedIgnore": "确定要<strong>锁定（忽略）</strong>所选索引吗？",
+    "title_lockedError": "确定要<strong>锁定（报错）</strong>所选索引吗？",
+    "indexesTo_unlock": "要<strong>解锁</strong>的索引",
+    "indexesTo_lockedIgnore": "要<strong>锁定（忽略）</strong>的索引",
+    "indexesTo_lockedError": "要<strong>锁定（报错）</strong>的索引",
+    "staticOnly": "仅对静态索引生效，“锁定模式”不适用于自动索引。"
+  },
+  "deleteConfirm": {
+    "title_other": "确定要删除索引吗？"
+  },
+  "openFaultyConfirm": {
+    "title": "确定要打开故障索引 <strong>{{name}}</strong> 吗？",
+    "confirm": "打开"
+  },
+  "resetConfirm": {
+    "title": "确认重置操作",
+    "indexesToReset": "要<strong>重置</strong>的索引",
+    "sideBySideWarning_autoIndexes": "自动索引不支持 Side by side 重置，将被跳过。",
+    "sideBySideWarning_replacements": "替换索引不支持 Side by side 重置，将被跳过。",
+    "sideBySideWarning_autoIndexesAndReplacements": "自动索引和替换索引不支持 Side by side 重置，将被跳过。",
+    "removeData_selectedContext": "<strong>重置</strong>将移除所选范围内所有已有的索引数据。",
+    "removeData_node": "<strong>重置</strong>将移除节点 {{nodeTag}} 上所有已有的索引数据。",
+    "reindexInfo": "索引定义匹配的所有项都将重新编制索引。",
+    "mode_inPlace": "<strong>重置模式：</strong>原地",
+    "mode_sideBySide": "<strong>重置模式：</strong>Side by side",
+    "selectContext": "选择范围",
+    "confirm": "重置"
+  },
+  "swapConfirm": {
+    "title": "即将<span>替换</span>以下索引",
+    "info": "点击<strong>立即替换</strong>将立即用替换索引替换当前索引定义。",
+    "selectContext": "选择范围",
+    "confirm": "立即替换"
+  },
+  "migration": {
+    "csharpRequiresAdmin": "创建 C# 索引需要数据库管理员权限",
+    "indexLanguage_csharp": "C# 索引",
+    "indexLanguage_javaScript": "JavaScript 索引"
+  },
+  "export": {
+    "title_other": "即将<span>导出</span>所选的 <span>{{count}}</span> 个索引",
+    "toDatabase": "到数据库",
+    "toFile": "到文件",
+    "destinationPlaceholder": "选择目标数据库",
+    "autoIndexesSkipped": "所选的自动索引将全部跳过",
+    "overwriteInfo": "导出完成后，目标数据库中所有冲突的索引都将被覆盖",
+    "submitTitle": "导出索引",
+    "submit_database": "导出索引到数据库",
+    "submit_file": "导出索引到文件"
+  },
+  "import": {
+    "title": "即将<span>导入</span>索引",
+    "fromDatabase": "从数据库",
+    "fromFile": "从文件",
+    "originPlaceholder": "选择源数据库",
+    "loadFileError": "无法加载文件",
+    "empty": "未找到索引。<br/>可选择数据库或包含索引的文件。",
+    "autoIndexesSkipped": "所有自动索引都将跳过",
+    "overwriteInfo": "导入完成后，所有冲突的索引都将被覆盖",
+    "submitTitle": "导入索引",
+    "submit_database": "从数据库导入索引",
+    "submit_file": "从文件导入索引"
+  },
+  "globalIndexing": {
+    "pauseTitle": "暂停所有索引直到重启 - 本地节点",
+    "pause": "暂停索引直到重启 - 本地节点",
+    "resumeTitle": "恢复索引过程",
+    "resume": "恢复索引"
+  },
+  "messages": {
+    "globalStatusLoadError": "无法加载节点 {{nodeTag}} 的全局索引状态",
+    "disabled_other": "索引已禁用",
+    "paused_other": "索引已暂停",
+    "started_other": "索引已启动",
+    "lockModeSet_unlock": "锁定模式已设为：解锁",
+    "lockModeSet_lockedIgnore": "锁定模式已设为：已锁定（忽略）",
+    "lockModeSet_lockedError": "锁定模式已设为：已锁定（报错）",
+    "deleted_other": "已删除 {{count}} 个索引",
+    "restarted": "索引 {{name}} 已重启",
+    "replaced": "索引 {{name}} 已替换"
+  }
+}

@@ -1,0 +1,19 @@
+{
+    "stringValueList": {
+        "empty": "No hay valores definidos."
+    },
+    "taskConnectionString": {
+        "label": "Cadena de conexión",
+        "createNew": "Crear una cadena de conexión de {{type}}"
+    },
+    "taskResponsibleNode": {
+        "shardedNotRespected": "Esta opción no se tiene en cuenta en las bases de datos con sharding.",
+        "noNodesAvailable": "Ahora mismo no se puede seleccionar el nodo responsable porque no hay nodos disponibles.",
+        "setResponsibleNode": "Establecer nodo responsable",
+        "nodeOption": "Nodo {{nodeTag}}",
+        "pinNodeTitle": "Actívalo para fijar el nodo seleccionado",
+        "pinNode": "Fijar nodo",
+        "info_pinned": "El nodo seleccionado queda fijado para encargarse de esta tarea.<br/>Si este nodo deja de estar disponible, la tarea no se ejecutará, porque no se elegirá otro nodo para encargarse de ella.<br/>Si el nodo se quita del grupo de bases de datos, se producirá un failover y el clúster elegirá otro nodo para encargarse de la tarea.",
+        "info_preferred": "El nodo seleccionado será el nodo preferido para encargarse de la tarea.<br/>Si este nodo deja de estar disponible, el clúster elige otro nodo del grupo de bases de datos para encargarse de la tarea."
+    }
+}

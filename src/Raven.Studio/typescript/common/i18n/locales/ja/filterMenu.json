@@ -1,0 +1,9 @@
+{
+    "toggleLabel_other": "{{title}} ({{count}} 件有効)",
+    "title": "フィルター",
+    "clear": "クリア",
+    "categoryActive": "(有効)",
+    "changeFilter": "「{{category}}」フィルターを変更",
+    "clearFilter": "「{{category}}」フィルターをクリア",
+    "backToFilters": "フィルターに戻る"
+}

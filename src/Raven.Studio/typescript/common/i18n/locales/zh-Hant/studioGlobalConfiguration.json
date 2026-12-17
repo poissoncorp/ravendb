@@ -1,0 +1,38 @@
+{
+  "title": "Studio 組態",
+  "loadError": "無法載入 Studio 組態",
+  "environment": {
+    "label": "伺服器環境",
+    "tagInfo": "為 Studio 套用<strong>標籤</strong>，以標明伺服器環境。",
+    "noEffectInfo": "這不會影響任何設定或功能。"
+  },
+  "replicationFactor": {
+    "label": "預設複寫因數",
+    "defaultInfo": "設定建立新資料庫時的預設<strong>複寫因數</strong>。",
+    "clusterSizeInfo": "如果未設定，將使用叢集中的節點數。",
+    "addNodesInfo": "資料庫建立後，隨時可以為其新增更多節點。",
+    "placeholder": "叢集大小（預設）"
+  },
+  "tableFont": {
+    "label": "表格字型",
+    "info": "選取 Studio 中<strong>表格</strong>顯示資料所用的字型，包括文件 ID、資料行值和其他表格內容。"
+  },
+  "codeFont": {
+    "label": "程式碼字型",
+    "info": "選取 Studio 中顯示<strong>程式碼</strong>所用的字型，包括程式碼編輯器和範例。"
+  },
+  "fontPreview": "預覽",
+  "fontPreviewColumns": {
+    "name": "名稱",
+    "active": "使用中",
+    "city": "城市"
+  },
+  "collapseDocsSwitch": "開啟時摺疊文件",
+  "usageStatsSwitch": "收集匿名使用統計資訊，協助改進 Studio",
+  "about": {
+    "scope": "這是<strong>伺服器層級 Studio 組態</strong>檢視。",
+    "scopeDetails": "此處可用的 Studio 組態選項適用於伺服器上的所有資料庫。",
+    "environmentPerDatabase": "環境標籤可以在資料庫 Studio 組態檢視中依資料庫自訂。",
+    "docsLink": "說明文件 - Studio 組態"
+  }
+}

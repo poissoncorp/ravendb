@@ -1,0 +1,239 @@
+{
+  "title": "Consulta",
+  "syntax": "Sintaxis",
+  "asteriskWarning": "La consulta contiene <strong>*.*</strong>. ¿Querías usar <strong>*:*</strong>?",
+  "runFailed": "No se pudo ejecutar la consulta",
+  "durationMs": "{{duration}} ms",
+  "durationBelowOneMs": "<1 ms",
+  "save": {
+    "namePlaceholder": "Nombre de la consulta",
+    "buttonTitle": "Guardar la consulta con el nombre indicado",
+    "saveEllipsis": "Guardar...",
+    "alreadyExists": "Ya existe la consulta {{name}}",
+    "overwriteQuestion": "¿Sobrescribir la consulta existente?",
+    "no": "No",
+    "overwrite": "Sobrescribir",
+    "saved": "Se guardó la consulta"
+  },
+  "savedQueries": {
+    "loadTitle": "Cargar consulta guardada",
+    "button": "Cargar consulta",
+    "preview": "Vista previa de la consulta",
+    "name": "Nombre:",
+    "load": "Cargar",
+    "select": "Seleccionar consulta",
+    "filterPlaceholder": "filtrar",
+    "filterTitle": "Filtrar las consultas guardadas por nombre",
+    "deleteTitle": "Consulta",
+    "deleteConfirm": "¿Eliminar la consulta “{{name}}”?",
+    "recentQuery": "Consulta reciente",
+    "recentQueryFor": "Consulta reciente ({{name}})"
+  },
+  "settings": {
+    "title": "Configuración",
+    "cacheEnabled": "Caché habilitada",
+    "disableAutoIndex": "No crear un índice automático nuevo",
+    "storedFieldsOnly": "Mostrar solo los campos almacenados del índice",
+    "rawEntries_documents": "Mostrar las entradas sin procesar del índice en lugar de los documentos coincidentes",
+    "rawEntries_results": "Mostrar las entradas sin procesar del índice en lugar de los resultados del índice",
+    "ignoreLimit": "Ignorar el límite de tamaño de consulta del índice",
+    "projectionBehavior": "Comportamiento de las proyecciones"
+  },
+  "abort": {
+    "button": "Detener consulta",
+    "confirmTitle": "Detener la consulta",
+    "confirmMessage": "¿Detener la consulta que se está ejecutando?"
+  },
+  "results": {
+    "title": "Resultados",
+    "rawOutputTitle": "Mostrar salida sin procesar",
+    "noResults": "No se encontraron resultados.",
+    "noStoredFields": "El índice <strong>{{name}}</strong> no contiene campos almacenados.",
+    "indexEntryPreview": "Vista previa de la entrada del índice",
+    "staleIndex": "El índice está desactualizado. Es posible que no se muestren todos los resultados.",
+    "dataChanged": "Los datos han cambiado. Los resultados pueden contener duplicados o entradas desactualizadas.",
+    "refresh": "Actualizar.",
+    "fanOutWarning": "Usar <code>LIMIT</code> u <code>OFFSET</code> en RQL con <code>DISTINCT</code> o con índices Fanout puede producir una paginación impredecible. <a href=\"{{url}}\" target=\"_blank\">Ver detalles.</a>"
+  },
+  "spatial": {
+    "showingFirst_one": "Se muestra {{formattedCount}} resultado en el mapa.",
+    "showingFirst_many": "Se muestran los primeros {{formattedCount}} resultados en el mapa.",
+    "showingFirst_other": "Se muestran los primeros {{formattedCount}} resultados en el mapa.",
+    "loadMore": "Cargar más.",
+    "loadFailed": "No se pudieron obtener los resultados espaciales.",
+    "reload": "Volver a cargar.",
+    "streetsMap": "Mapa de calles",
+    "topographyMap": "Mapa topográfico",
+    "popupDocument": "Documento: {{id}}",
+    "pointFields": "Campos de punto:",
+    "polygons": "Polígonos",
+    "circles": "Círculos",
+    "attribution": "© colaboradores de {{link}}"
+  },
+  "index": {
+    "dropdown": "Índice “{{name}}”",
+    "allDocuments": "Todos los documentos",
+    "view": "Ver índice",
+    "edit": "Editar índice",
+    "explainTitle": "Muestra por qué se usó el índice indicado para atender la consulta",
+    "explain": "Explicar por qué se usó este índice",
+    "explainUnavailable": "Disponible solo para índices dinámicos",
+    "termsTitle": "Ir a los términos del índice",
+    "terms": "Ver términos del índice",
+    "performanceTitle": "Ir al rendimiento del índice",
+    "performance": "Rendimiento del índice",
+    "visualizer": "Visualizador de Map-Reduce",
+    "visualizerUnavailable": "Disponible solo para índices Map-Reduce",
+    "notFound": "No se encontró el índice",
+    "notFoundOrRecentQuery": "No se encontró el índice ni la consulta reciente: {{name}}"
+  },
+  "summary": {
+    "collection": "colección",
+    "usedToGetResults_cached": "se usó para obtener los resultados en caché en <strong>{{duration}}</strong>",
+    "usedToGetResults_fresh": "se usó para obtener los resultados en <strong>{{duration}}</strong>",
+    "storedFieldsOnly": ". Se muestran solo los <strong>campos almacenados del índice</strong>.",
+    "rawIndexEntries": ". Se muestran las <strong>entradas sin procesar del índice</strong>.",
+    "timingsInfo": "Para ver el detalle de los tiempos, incluye <a target=\"_blank\" href=\"{{url}}\">Query Timings</a>"
+  },
+  "deleteDocuments": {
+    "buttonTitle": "Eliminar todos los documentos que coinciden con la consulta",
+    "button": "Eliminar documentos",
+    "unselectItems": "Anula la selección de todos los elementos antes de eliminar documentos",
+    "mapIndexesOnly": "Disponible solo para índices Map (que no estén definidos sobre contadores ni series temporales)",
+    "dialogTitle": "¿Eliminar los documentos que coinciden con la consulta?",
+    "noDocumentsTitle": "No hay documentos que eliminar",
+    "deleting": "Vas a eliminar",
+    "documentsFrom_one": "documento de",
+    "documentsFrom_many": "documentos de",
+    "documentsFrom_other": "documentos de",
+    "matchingQuery": "Estos documentos coinciden con la siguiente consulta:",
+    "noMatchingDocuments": "No hay documentos que coincidan con la consulta:",
+    "success": "Se eliminaron los documentos",
+    "failed": "No se pudieron eliminar los documentos: {{message}}"
+  },
+  "stats": {
+    "buttonTitle": "Ver estadísticas de la consulta",
+    "button": "Estadísticas",
+    "title": "Estadísticas de la consulta",
+    "totalResults": "Resultados totales:",
+    "status": "Estado",
+    "stale": "Desactualizado",
+    "upToDate": "Al día",
+    "duration": "Duración:",
+    "index": "Índice:",
+    "etag": "Etag:",
+    "close": "Cerrar"
+  },
+  "export": {
+    "buttonTitle": "Exportar los resultados de la consulta como CSV/JSON",
+    "button": "Exportar a archivo",
+    "format": "Formato",
+    "columns": "Columnas",
+    "allColumns": "Todas",
+    "visibleColumns": "Visibles",
+    "export": "Exportar"
+  },
+  "display": {
+    "buttonTitle": "Selecciona los campos del documento que se mostrarán en los resultados",
+    "button": "Mostrar",
+    "collapseResults": "Contraer resultados",
+    "expandResults": "Expandir resultados"
+  },
+  "plot": {
+    "selectionLabel": "Selección",
+    "buttonTitle": "Representar datos de series temporales en un gráfico",
+    "button": "Graficar series temporales"
+  },
+  "tabs": {
+    "results": "Resultados",
+    "spatialMap": "Mapa espacial",
+    "includesRevisions": "Includes (revisiones)",
+    "includes": "Includes ({{name}})",
+    "explanations": "Explicaciones",
+    "queryPlan": "Plan de consulta",
+    "highlight": "Highlight ({{fieldName}})",
+    "timings": "Tiempos"
+  },
+  "explanations": {
+    "columns": {
+      "show": "Mostrar",
+      "showTitle": "Mostrar la explicación detallada",
+      "id": "ID",
+      "explanation": "Explicación"
+    },
+    "detailsTitle": "Explicación de: {{id}}"
+  },
+  "revisions": {
+    "columns": {
+      "show": "Mostrar",
+      "showTitle": "Mostrar vista previa de la revisión",
+      "revision": "Revisión",
+      "sourceDocument": "Documento de origen",
+      "lastModified": "Última modificación",
+      "changeVector": "Change Vector"
+    },
+    "detailsTitle": "Elemento de revisión"
+  },
+  "plan": {
+    "range": "Rango: {{low}} ; {{high}}",
+    "boosting": "Boosting:",
+    "boostFactor": "(factor: {{factor}})",
+    "boostingTitle_true": "Boosting: sí",
+    "boostingTitle_false": "Boosting: no",
+    "boostingTitleWithFactor_true": "Boosting: sí (factor: {{factor}})",
+    "boostingTitleWithFactor_false": "Boosting: no (factor: {{factor}})",
+    "count": "Recuento: {{value}}",
+    "countApproximate": "Recuento: ~{{value}}",
+    "countUnknown": "Recuento: <unknown>",
+    "field": "Campo:",
+    "comparer": "Comparador #{{index}}:",
+    "comparerOrder_ascending": "Orden: ascendente",
+    "comparerOrder_descending": "Orden: descendente",
+    "fieldType": "Tipo de campo: {{fieldType}}",
+    "iteratorDirection_backward": "Dirección del iterador: hacia atrás",
+    "iteratorDirection_forward": "Dirección del iterador: hacia delante",
+    "order_ascending": "Orden: ascendente",
+    "order_descending": "Orden: descendente",
+    "operationType": "Tipo de operación: {{operationName}}"
+  },
+  "timings": {
+    "useLogScale": "Usar escala logarítmica",
+    "cached": "Se usan tiempos en caché"
+  },
+  "timeSeries": {
+    "tab": "TS - {{documentId}}",
+    "tabDocuments_one": "TS - {{count}} documento",
+    "tabDocuments_many": "TS - {{count}} documentos",
+    "tabDocuments_other": "TS - {{count}} documentos",
+    "graphFor": "Gráfico de serie temporal de:",
+    "tableFor": "Tabla de serie temporal de:",
+    "connectPoints": "Conectar puntos",
+    "legend": "LEYENDA",
+    "valueName": "Valor #{{number}}",
+    "localTimeZone": "Todas las fechas están en la zona horaria local"
+  },
+  "explain": {
+    "title": "Explicación de la consulta dinámica",
+    "indexUsed": "Índice usado:",
+    "otherCandidates": "Otros candidatos:",
+    "indexName": "Nombre del índice",
+    "rejectionReason": "Motivo del rechazo",
+    "noOtherCandidates": "No había otros candidatos para atender esta consulta.",
+    "ok": "OK"
+  },
+  "syntaxDialog": {
+    "close": "Cerrar",
+    "title": "Consultas de ejemplo",
+    "documentationTitle": "Ir a la documentación de RQL",
+    "tutorial": "Tutorial de RQL",
+    "copyTitle": "Copiar ejemplo de código",
+    "copied": "Se copió el ejemplo al portapapeles",
+    "samples": {
+      "simpleCollectionQuery": "Consulta simple de una colección",
+      "javaScriptSelect": "Uso de select con JavaScript",
+      "groupBy": "Group by",
+      "queryingIndex": "Consulta de un índice",
+      "vectorSearch": "Búsqueda vectorial"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "refresh": "Actualizar",
+    "loadFromFile": "Cargar desde archivo",
+    "usefulLinks": "enlaces útiles",
+    "defaultPlaceholder": "Predeterminado ({{value}})",
+    "abort": "Anular",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "edit": "Editar",
+    "close": "Cerrar",
+    "copy": "Copiar",
+    "test": "Probar",
+    "whenToUse": "¿Cuándo usarlo?",
+    "responsibleNode": {
+        "setLabel": "Establecer nodo responsable",
+        "nodeOption": "Nodo {{nodeTag}}",
+        "pinLabel": "Fijar nodo"
+    }
+}

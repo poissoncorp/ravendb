@@ -1,0 +1,82 @@
+{
+  "loadError": "无法加载集合",
+  "collectionRemoved": "{{collectionName}} 已移除",
+  "toolbar": {
+    "newDocument": "新建文档",
+    "moreOptions": "更多选项",
+    "newDocumentInCollection": "在当前集合中新建文档",
+    "dataChanged": "数据已更改。结果可能包含重复项或已过时的条目。",
+    "queryTitle": "查询当前集合",
+    "query": "查询",
+    "recentQueryName": "最近的查询（{{collectionName}}）",
+    "displayTitle": "显示设置",
+    "displayTitle_custom": "正在使用自定义列及其顺序",
+    "display": "显示",
+    "columnLayoutSettings": "列布局设置",
+    "paginationNotAvailable": "分片数据库不支持分页",
+    "paginationTitle": "分页显示文档，而不是滚动浏览",
+    "pagination": "分页"
+  },
+  "export": {
+    "title": "将文档导出为 CSV/JSON",
+    "button": "导出到文件",
+    "formatLabel": "格式",
+    "columnsLabel": "列",
+    "columns": {
+      "all": "全部",
+      "visible": "可见"
+    },
+    "exportButton": "导出"
+  },
+  "columns": {
+    "selectAll": "选择所有文档",
+    "selectDocument": "选择文档",
+    "id": "Id",
+    "lastModified": "上次修改时间",
+    "collection": "集合",
+    "documentNoLongerExists": "文档已不存在"
+  },
+  "itemsName": "文档",
+  "emptyMessage_allDocuments": "数据库中没有文档",
+  "emptyMessage_collection": "集合为空",
+  "selection": {
+    "selectedCount_other": "已选择 <strong>{{formattedCount}}</strong> 项",
+    "selectAll_other": "选择全部 {{formattedCount}} 项",
+    "copyLimit_other": "最多只能复制 {{count}} 个文档",
+    "copy": "复制",
+    "moreCopyOptions": "更多复制选项",
+    "copyIds": "复制 ID",
+    "clearSelection": "清除选择",
+    "deleteConfirmTitle_other": "确定要删除 {{formattedCount}} 个文档吗？",
+    "deleteSuccess": {
+      "single": "已删除 {{id}}",
+      "many_other": "已删除 {{count}} 个文档"
+    },
+    "deleteFailed": {
+      "single": "无法删除 {{id}}",
+      "many_other": "无法删除 {{count}} 个文档"
+    },
+    "copyFailed": "无法复制文档",
+    "documentsNoLongerExist": "以下文档已不存在：{{ids}}",
+    "copyDocumentsTitle": "文档",
+    "copyIdsTitle": "文档 ID"
+  },
+  "copyModal": {
+    "close": "关闭",
+    "copied": "已复制到剪贴板",
+    "copyToClipboard": "复制到剪贴板"
+  },
+  "deleteModal": {
+    "title_all": "确定要删除所有文档吗？",
+    "title_selected": "确定要删除所选文档吗？",
+    "info_allFromAllCollections_other": "将删除<b>所有</b>集合中的所有文档（{{formattedCount}} 个文档）。",
+    "info_selectedFromAllCollections_other": "将删除<b>所有</b>集合中的所选文档（{{formattedCount}} 个文档）。",
+    "info_allFromCollection_other": "将删除集合 <b>{{collectionName}}</b> 中的所有文档（{{formattedCount}} 个文档）。",
+    "info_selectedFromCollection_other": "将删除集合 <b>{{collectionName}}</b> 中的所选文档（{{formattedCount}} 个文档）。",
+    "typeToConfirm": "输入 DELETE 以确认",
+    "requireTypedConfirmation": "需要输入确认",
+    "loadSettingsFailed": "无法加载 Studio 全局设置",
+    "collectionDeleted": "已删除集合 {{collectionName}}",
+    "documentsDeleted_other": "已从 {{collectionName}} 删除 {{formattedCount}} 个文档"
+  }
+}

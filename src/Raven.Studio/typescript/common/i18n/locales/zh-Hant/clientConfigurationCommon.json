@@ -1,0 +1,14 @@
+{
+    "readBalanceBehavior": {
+        "none": "無",
+        "roundRobin": "輪詢",
+        "fastestNode": "最快節點"
+    },
+    "loadBalanceBehavior": {
+        "none": "無",
+        "useSessionContext": "使用 Session 上下文"
+    },
+    "validation": {
+        "identityPartsSeparatorPipe": "識別值部分分隔符號不能設為「|」"
+    }
+}

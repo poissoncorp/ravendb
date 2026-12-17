@@ -1,0 +1,662 @@
+{
+  "title": "Analizador de paquetes de depuración",
+  "description": "Examina el paquete para identificar el problema de tu servidor",
+  "packageSummary": {
+    "created": "Creado {{created}}",
+    "reset": "Restablecer"
+  },
+  "analysisInProgress": "Análisis en curso",
+  "notAvailable": "n/d",
+  "yes": "Sí",
+  "no": "No",
+  "nodeName": "Nodo {{nodeTag}}",
+  "taskTypes": {
+    "externalReplication": "Replicación externa",
+    "replicationHub": "Replication Hub",
+    "replicationSink": "Replication Sink",
+    "queueEtl": "ETL de colas",
+    "queueSink": "Queue Sink",
+    "azureQueueStorageEtl": "ETL de Azure Queue Storage",
+    "amazonSqsEtl": "ETL de Amazon SQS",
+    "kafkaSink": "Kafka Sink",
+    "rabbitMqSink": "RabbitMQ Sink",
+    "azureServiceBusSink": "Azure Service Bus Sink",
+    "cdcSink": "CDC Sink",
+    "backup": "Copia de seguridad",
+    "subscription": "Suscripción",
+    "embeddingsGeneration": "Generación de embeddings",
+    "genAi": "IA generativa"
+  },
+  "analysisError": {
+    "title": "No se pudo analizar el paquete de depuración",
+    "unknownError": "Se produjo un error desconocido al analizar el paquete de depuración.",
+    "notAnalyzable": "No se pudo analizar el paquete. Puede estar dañado o no ser compatible.",
+    "tryAnotherPackage": "Probar con otro paquete",
+    "exceptionDetails_show": "Mostrar detalles de la excepción",
+    "exceptionDetails_hide": "Ocultar detalles de la excepción"
+  },
+  "analysisView": {
+    "navigation": "Navegación del análisis",
+    "expandAllNodeRows": "Expandir todas las filas de nodos",
+    "scopes": {
+      "cluster": "Clúster",
+      "node": "Nodo",
+      "database": "Base de datos"
+    },
+    "selectNode": "Selecciona un nodo",
+    "nodeIssuesTitle": "Problemas del nodo seleccionado",
+    "selectDatabase": "Selecciona una base de datos",
+    "databaseIssuesTitle": "Problemas de la base de datos seleccionada",
+    "singleNodeDatabase": "Esta base de datos tiene datos en un solo nodo",
+    "sections": {
+      "analysisErrors": "Errores del análisis",
+      "analysisResults": "Resultados del análisis",
+      "clusterOverview": "Resumen del clúster",
+      "resourceUsage": "Uso de recursos",
+      "databasesOverview": "Resumen de las bases de datos",
+      "storagePerDatabase": "Almacenamiento por base de datos",
+      "indexingPerNode": "Indexación por nodo",
+      "ongoingTasks": "Tareas en curso",
+      "clusterDebug": "Depuración del clúster",
+      "clusterObserverDecisions": "Decisiones del observador del clúster",
+      "nodeOverview": "Resumen del nodo",
+      "performanceMetrics": "Métricas de rendimiento"
+    },
+    "noDatabases": "No se encontraron bases de datos en el paquete"
+  },
+  "analysisErrors": {
+    "title": "El analizador no pudo procesar una parte del paquete",
+    "failed_one": "No se pudo analizar {{count}} componente: puede que algunos resultados estén incompletos.",
+    "failed_many": "No se pudieron analizar {{count}} componentes: puede que algunos resultados estén incompletos.",
+    "failed_other": "No se pudieron analizar {{count}} componentes: puede que algunos resultados estén incompletos.",
+    "details_show": "Mostrar detalles",
+    "details_hide": "Ocultar detalles",
+    "columns": {
+      "node": "Nodo",
+      "component": "Componente",
+      "severity": "Gravedad",
+      "message": "Mensaje"
+    },
+    "severity_Error": "Error",
+    "severity_Warning": "Advertencia",
+    "severity_Info": "Información",
+    "severity_None": "Ninguna",
+    "viewException": "Ver excepción",
+    "exceptionTitle": "{{component}} en el nodo {{nodeTag}}"
+  },
+  "analysisVerdict": {
+    "needsAttention": "Requiere atención",
+    "reviewRecommended": "Se recomienda revisar",
+    "informational": "Informativo",
+    "healthy": "Correcto",
+    "noIssues": "No se encontraron problemas en este paquete",
+    "errors_one": "{{count}} error",
+    "errors_many": "{{count}} errores",
+    "errors_other": "{{count}} errores",
+    "warnings_one": "{{count}} advertencia",
+    "warnings_many": "{{count}} advertencias",
+    "warnings_other": "{{count}} advertencias",
+    "info_one": "{{count}} informativo",
+    "info_many": "{{count}} informativos",
+    "info_other": "{{count}} informativos",
+    "findings_one": "{{count}} hallazgo: {{details}}",
+    "findings_many": "{{count}} hallazgos: {{details}}",
+    "findings_other": "{{count}} hallazgos: {{details}}"
+  },
+  "analysisResults": {
+    "title": "Resultados del análisis",
+    "filterByCategory": "Filtrar por categoría de problema",
+    "filterByScope": "Filtrar por ámbito",
+    "all": "Todos",
+    "category_General": "General",
+    "category_Cluster": "Clúster",
+    "category_Server": "Servidor",
+    "category_Database": "Base de datos",
+    "category_Indexes": "Índices",
+    "category_None": "Ninguna",
+    "scopes": {
+      "clusterWide": "A nivel de clúster",
+      "node": "Nodo",
+      "database": "Base de datos"
+    },
+    "empty": "Ningún resultado del análisis coincide con los filtros seleccionados",
+    "group_error": "Errores",
+    "group_warning": "Advertencias",
+    "group_info": "Alertas informativas",
+    "group_misc": "Otros",
+    "showAll_error_one": "Mostrar {{count}} error",
+    "showAll_error_many": "Mostrar los {{count}} errores",
+    "showAll_error_other": "Mostrar los {{count}} errores",
+    "showAll_warning_one": "Mostrar {{count}} advertencia",
+    "showAll_warning_many": "Mostrar las {{count}} advertencias",
+    "showAll_warning_other": "Mostrar las {{count}} advertencias",
+    "showAll_info_one": "Mostrar {{count}} alerta informativa",
+    "showAll_info_many": "Mostrar las {{count}} alertas informativas",
+    "showAll_info_other": "Mostrar las {{count}} alertas informativas",
+    "showAll_misc_one": "Mostrar {{count}} elemento de Otros",
+    "showAll_misc_many": "Mostrar los {{count}} elementos de Otros",
+    "showAll_misc_other": "Mostrar los {{count}} elementos de Otros",
+    "showLess": "Mostrar menos",
+    "recommendedAction": "Acción recomendada:",
+    "showMore": "Mostrar más",
+    "clusterWide": "A nivel de clúster"
+  },
+  "clusterOverview": {
+    "title": "Resumen del clúster",
+    "empty": "No hay datos del resumen del clúster en el paquete",
+    "stats": {
+      "nodesStatus": "Estado de los nodos",
+      "nodesStatusValue": "{{online}}/{{total}} en línea",
+      "leaderNode": "Nodo Leader",
+      "clusterUptime": "Tiempo de actividad del clúster",
+      "totalDatabases": "Total de bases de datos",
+      "licenseTier": "Nivel de licencia"
+    },
+    "columns": {
+      "nodeTag": "Etiqueta del nodo",
+      "role": "Rol",
+      "type": "Tipo",
+      "os": "SO",
+      "serverVersion": "Versión del servidor",
+      "uptime": "Tiempo de actividad"
+    },
+    "roles": {
+      "offline": "Sin conexión",
+      "leader": "Leader",
+      "follower": "Follower",
+      "candidate": "Candidate",
+      "passive": "Passive"
+    }
+  },
+  "resourceUsage": {
+    "title": "Uso de recursos",
+    "empty": "No hay datos de recursos en el paquete",
+    "columns": {
+      "node": "Nodo",
+      "processCpu": "CPU del proceso",
+      "machineCpu": "CPU del equipo",
+      "cores": "Núcleos",
+      "workingSet": "Working set",
+      "availableMemory": "Memoria disponible",
+      "dirtyMemory": "Memoria sucia",
+      "lastGc": "Último GC",
+      "gcPause": "Pausa del GC"
+    },
+    "gcGeneration": "Gen {{generation}}"
+  },
+  "nodeTable": {
+    "collapse": "Contraer",
+    "expand": "Expandir",
+    "valuesDiffer": "Los datos difieren entre nodos: expande para ver los detalles"
+  },
+  "databasesOverview": {
+    "title": "Resumen de las bases de datos",
+    "summary": {
+      "total_one": "en total",
+      "total_many": "en total",
+      "total_other": "en total",
+      "online_one": "en línea",
+      "online_many": "en línea",
+      "online_other": "en línea",
+      "disabled_one": "deshabilitada",
+      "disabled_many": "deshabilitadas",
+      "disabled_other": "deshabilitadas"
+    },
+    "empty": "No se encontraron bases de datos en el paquete",
+    "columns": {
+      "database": "Base de datos",
+      "node": "Nodo",
+      "documents": "Documentos",
+      "indexes": "Índices",
+      "indexingErrors": "Errores de indexación",
+      "ongoingTasks": "Tareas en curso",
+      "replicationFactor": "Factor de replicación",
+      "state": "Estado"
+    },
+    "partiallyOnline": "{{online}}/{{total}} en línea",
+    "disabled": "Deshabilitada",
+    "online": "En línea"
+  },
+  "storagePerDatabase": {
+    "title": "Almacenamiento por base de datos",
+    "empty": "No hay datos de almacenamiento en el paquete",
+    "columns": {
+      "database": "Base de datos",
+      "node": "Nodo",
+      "data": "Datos",
+      "temp": "Temporal",
+      "total": "Total"
+    }
+  },
+  "indexingPerNode": {
+    "title": "Indexación por nodo",
+    "empty": "No hay datos de indexación en el paquete",
+    "columns": {
+      "node": "Nodo",
+      "indexed": "Indexados/s",
+      "mapped": "Mapeados/s",
+      "reduced": "Reducidos/s"
+    }
+  },
+  "ongoingTasks": {
+    "title": "Tareas en curso",
+    "empty": "No hay tareas en curso en el paquete",
+    "columns": {
+      "task": "Tarea",
+      "node": "Nodo",
+      "count": "Cantidad"
+    }
+  },
+  "clusterRaftDebug": {
+    "loading": "Cargando el log de Raft del clúster...",
+    "empty": "No hay log de Raft del clúster en el paquete",
+    "title": "Depuración del clúster",
+    "nodeName": "Nodo {{nodeTag}}",
+    "summary": {
+      "title": "Resumen",
+      "rolePhase": "Rol / Fase",
+      "rolePhaseInfoRole": "El rol del nodo:<br/>(<i>Leader, Follower, Candidate o Passive</i>).",
+      "rolePhaseInfoPhase": "Los Follower también indican su fase actual:<br/>(<i>Initial, Negotiation, Snapshot o Steady</i>).",
+      "progress": "Progreso",
+      "progressInfo": "Porcentaje de comandos de Raft confirmados en el nodo respecto al total del log.",
+      "progressDetails": "Índice de la primera entrada: <strong>{{firstEntryIndex}}</strong><br/>Índice del último commit: <strong>{{commitIndex}}</strong><br/>Índice de la última entrada del log: <strong>{{lastLogEntryIndex}}</strong>",
+      "queueSize": "Tamaño de la cola",
+      "queueSizeInfo": "Número de comandos de Raft que faltan por confirmar en el nodo.",
+      "lastCommitIndex": "Índice del último commit",
+      "lastCommitIndexInfo": "El índice del último comando de Raft que se confirmó en el nodo.",
+      "noCommitsWarning": "<prefix><icon/>Advertencia:</prefix><span> Sin commits desde hace más de 2 minutos</span>",
+      "lastCommittedDate": "Fecha del último commit",
+      "lastCommittedDateInfo": "La hora en que se confirmó el último comando de Raft en el nodo.",
+      "lastAppendDate": "Fecha de la última anexión",
+      "lastAppendDateInfo": "La hora en que se anexó el último comando al log de Raft.",
+      "localVersion": "Versión local",
+      "localVersionInfoCommands": "Cada comando de Raft tiene asociado un número de ID (no es el índice del log). Las versiones más recientes de RavenDB pueden incluir comandos con números de versión superiores que los nodos con versiones anteriores desconocen.",
+      "localVersionInfoValue": "Este valor muestra el número de versión de comando de Raft más alto que conoce el nodo.",
+      "connection": "Conexión",
+      "connectionInfo": "El estado de conexión del nodo con los demás nodos del clúster.",
+      "criticalError": "Error crítico del clúster",
+      "criticalErrorPill": "Error crítico"
+    },
+    "logEntries": {
+      "title": "Entradas del log",
+      "empty": "No se capturaron entradas del log de este nodo",
+      "captured_all": "{{captured}} capturadas / {{total}} en total",
+      "captured_truncated": "{{captured}} capturadas / {{total}} en total (se muestran las últimas {{limit}})",
+      "columns": {
+        "index": "Índice",
+        "commandType": "Tipo de comando",
+        "created": "Creación",
+        "size": "Tamaño",
+        "term": "Término",
+        "status": "Estado"
+      },
+      "statusCommitted": "Confirmada",
+      "statusAppended": "Anexada"
+    }
+  },
+  "clusterObserverDecisions": {
+    "title": "Decisiones del observador del clúster",
+    "loading": "Cargando las decisiones del observador del clúster...",
+    "empty": "No hay decisiones del observador del clúster en el paquete",
+    "stats": {
+      "leaderNode": "Nodo Leader",
+      "term": "Término",
+      "iteration": "Iteración",
+      "observer": "Observador",
+      "suspended": "Suspendido",
+      "running": "En ejecución"
+    },
+    "log": {
+      "title": "Log de decisiones",
+      "latestShown": "se muestran las últimas {{limit}}",
+      "empty": "No se capturaron decisiones del observador de este nodo",
+      "columns": {
+        "date": "Fecha",
+        "database": "Base de datos",
+        "message": "Mensaje"
+      }
+    }
+  },
+  "databaseContext": {
+    "empty": "No hay datos de {{database}} en el paquete",
+    "nodeHeading": "Nodo <pill/>",
+    "groups": {
+      "global": "Global",
+      "nodeScoped": "Por nodo"
+    },
+    "overview": {
+      "title": "Resumen de la base de datos",
+      "empty": "No hay datos del resumen de la base de datos en el paquete",
+      "nodeStatus": "Estado del nodo",
+      "nodeStatusDisabled": "Deshabilitado",
+      "nodeStatusOnline": "En línea",
+      "nodeStatusOffline": "Sin conexión",
+      "documents": "Documentos",
+      "indexes": "Índices",
+      "indexingErrors": "Errores de indexación",
+      "ongoingTasks": "Tareas en curso",
+      "alerts": "Alertas",
+      "performanceHints": "Sugerencias de rendimiento",
+      "lastBackup": "Última copia de seguridad",
+      "lastBackupNever": "Nunca"
+    },
+    "storage": {
+      "title": "Resumen del almacenamiento",
+      "dataSize": "Tamaño de los datos",
+      "tempSize": "Tamaño temporal",
+      "totalSize": "Tamaño total",
+      "empty": "No hay datos de almacenamiento en el paquete"
+    },
+    "sections": {
+      "statistics": "Estadísticas",
+      "indexStats": "Estadísticas de índices",
+      "indexingPerformance": "Rendimiento de indexación",
+      "indexDefinitions": "Definiciones de índices",
+      "indexErrors": "Errores de índices",
+      "ongoingTasks": "Tareas en curso",
+      "settings": "Configuración"
+    }
+  },
+  "databaseStats": {
+    "title": "Estadísticas",
+    "loading": "Cargando las estadísticas del nodo {{node}}...",
+    "loadError": "No se pudieron cargar las estadísticas del nodo {{node}}. Puede que el paquete no contenga estadísticas de esta base de datos o que el informe haya caducado.",
+    "empty": "No hay estadísticas de {{database}} en el nodo {{node}}",
+    "documents": "Documentos",
+    "indexes": "Índices",
+    "attachments": "Archivos adjuntos",
+    "revisions": "Revisiones",
+    "conflicts": "Conflictos",
+    "tombstones": "Tombstones",
+    "counters": "Contadores",
+    "timeSeriesSegments": "Segmentos de series temporales",
+    "sizeOnDisk": "Tamaño en disco",
+    "tempBuffers": "Búferes temporales",
+    "databaseId": "ID de la base de datos",
+    "lastIndexingTime": "Última indexación",
+    "never": "Nunca",
+    "architecture": "Arquitectura",
+    "architecture64Bit": "64 bits",
+    "architecture32Bit": "32 bits",
+    "changeVector": "Change Vector",
+    "staleIndexes_one": "Índice desactualizado ({{count}})",
+    "staleIndexes_many": "Índices desactualizados ({{count}})",
+    "staleIndexes_other": "Índices desactualizados ({{count}})"
+  },
+  "indexStats": {
+    "title": "Estadísticas de índices",
+    "loading": "Cargando los índices del nodo {{node}}...",
+    "loadError": "No se pudieron cargar las estadísticas de índices del nodo {{node}}. Puede que el paquete no contenga datos de índices de esta base de datos o que el informe haya caducado.",
+    "empty": "No hay índices de {{database}} en el nodo {{node}}",
+    "columns": {
+      "index": "Índice",
+      "state": "Estado",
+      "priority": "Prioridad",
+      "type": "Tipo",
+      "entries": "Entradas",
+      "errors": "Errores",
+      "stale": "Desactualizado",
+      "lockMode": "Modo de bloqueo"
+    },
+    "stale": "Desactualizado",
+    "upToDate": "Actualizado",
+    "states": {
+      "error": "Error",
+      "disabled": "Deshabilitado",
+      "idle": "Inactivo",
+      "normal": "Normal"
+    }
+  },
+  "indexingPerformance": {
+    "title": "Rendimiento de indexación",
+    "description": "Abre en el visor de rendimiento de indexación la línea de tiempo interactiva del paquete.",
+    "open": "Abrir en el visor de rendimiento de indexación",
+    "databaseMissing": "La base de datos “{{database}}” no existe en este servidor. Crea una base de datos vacía llamada “{{database}}” para abrir su línea de tiempo de rendimiento de indexación."
+  },
+  "indexDefinitions": {
+    "title": "Definiciones de índices",
+    "collapseAll": "Contraer todo",
+    "expandAll": "Expandir todo",
+    "loading": "Cargando las definiciones de índices del nodo {{node}}...",
+    "loadError": "No se pudieron cargar las definiciones de índices del nodo {{node}}. Puede que el paquete no contenga definiciones de índices de esta base de datos o que el informe haya caducado.",
+    "empty": "No hay definiciones de índices de {{database}} en el nodo {{node}}",
+    "indexType": {
+      "map": "Tipo de índice: Map",
+      "mapReduce": "Tipo de índice: Map-Reduce",
+      "autoMap": "Tipo de índice: Auto Map (creado automáticamente por RavenDB)",
+      "autoMapReduce": "Tipo de índice: Auto Map-Reduce (creado automáticamente por RavenDB)",
+      "javaScriptMap": "Tipo de índice: Map (JavaScript)",
+      "javaScriptMapReduce": "Tipo de índice: Map-Reduce (JavaScript)",
+      "faulty": "Tipo de índice: defectuoso (el índice está en estado de error)"
+    },
+    "sourceType": {
+      "documentsTitle": "Tipo de origen: documentos",
+      "documents": "Documentos",
+      "timeSeriesTitle": "Tipo de origen: series temporales",
+      "timeSeries": "Series temporales",
+      "countersTitle": "Tipo de origen: contadores",
+      "counters": "Contadores"
+    },
+    "outputTo": "Salida a {{collection}}",
+    "priorityTitle": "Prioridad de programación del índice",
+    "priority": {
+      "low": "Baja",
+      "normal": "Normal",
+      "high": "Alta"
+    },
+    "lockModeTitle": "Modo de bloqueo del índice",
+    "lockMode": {
+      "lockedIgnore": "Bloqueado (ignorar)",
+      "lockedError": "Bloqueado (error)",
+      "unlocked": "Desbloqueado"
+    },
+    "collapse": "Contraer",
+    "expand": "Expandir",
+    "details": {
+      "referencesCollection": "Colección de referencias",
+      "outputReferencePattern": "Patrón de referencia de salida",
+      "reduceOutputIndex": "Índice de salida de reduce",
+      "deploymentMode": "Modo de despliegue",
+      "archivedData": "Datos archivados",
+      "compoundFields": "Campos compuestos",
+      "additionalAssemblies": "Ensamblados adicionales"
+    },
+    "map_single": "Map",
+    "map_numbered": "Map {{number}}",
+    "reduce": "Reduce",
+    "fields": {
+      "title_one": "Campo ({{count}})",
+      "title_many": "Campos ({{count}})",
+      "title_other": "Campos ({{count}})",
+      "field": "Campo",
+      "indexing": "Indexación",
+      "storage": "Almacenamiento",
+      "analyzer": "Analizador",
+      "suggestions": "Sugerencias",
+      "termVector": "Vector de términos"
+    },
+    "additionalSources": "Orígenes adicionales",
+    "configuration": "Configuración"
+  },
+  "indexErrors": {
+    "title": "Errores de índices",
+    "loadError": "No se pudieron cargar los errores de índices de {{database}} en el nodo {{node}}. Puede que el informe del análisis haya caducado en el servidor (vuelve a cargar el paquete para inspeccionarlo) o que no se capturaran los datos de índices de esta base de datos.",
+    "empty": "No hay errores de índices de {{database}} en el nodo {{node}}"
+  },
+  "databaseOngoingTasks": {
+    "title": "Tareas en curso",
+    "loading": "Cargando las tareas en curso...",
+    "empty": "No hay tareas en curso de {{database}} en el paquete",
+    "emptyOnNode": "No hay tareas en curso de {{database}} en el nodo {{nodeTag}}",
+    "summary": {
+      "onNode_one": "en el nodo {{nodeTag}}",
+      "onNode_many": "en el nodo {{nodeTag}}",
+      "onNode_other": "en el nodo {{nodeTag}}",
+      "total_one": "en total",
+      "total_many": "en total",
+      "total_other": "en total",
+      "active_one": "activa",
+      "active_many": "activas",
+      "active_other": "activas",
+      "disabled_one": "deshabilitada",
+      "disabled_many": "deshabilitadas",
+      "disabled_other": "deshabilitadas"
+    },
+    "columns": {
+      "task": "Tarea",
+      "name": "Nombre",
+      "responsibleNode": "Nodo responsable",
+      "state": "Estado"
+    },
+    "pinned": "(fijada)",
+    "notAssigned": "Sin asignar",
+    "states": {
+      "error": "Error",
+      "active": "Activa",
+      "disabled": "Deshabilitada",
+      "partiallyEnabled": "Habilitada parcialmente"
+    }
+  },
+  "databaseSettings": {
+    "title": "Configuración",
+    "showDefaults": "Mostrar valores predeterminados",
+    "shownOfTotal": "{{shown}} de {{total}}",
+    "loading": "Cargando la configuración del nodo {{node}}...",
+    "loadError": "No se pudo cargar la configuración del nodo {{node}}. Puede que el paquete no contenga la configuración de esta base de datos o que el informe haya caducado.",
+    "empty": "No hay valores de configuración de {{database}} en el nodo {{node}}",
+    "noCustomized": "No hay valores personalizados: todos tienen su valor predeterminado",
+    "columns": {
+      "key": "Clave",
+      "category": "Categoría",
+      "origin": "Origen",
+      "effectiveValue": "Valor efectivo"
+    },
+    "origins": {
+      "database": "Base de datos",
+      "server": "Servidor",
+      "default": "Predeterminado"
+    },
+    "securedValue": "[protegido]"
+  },
+  "nodeOverview": {
+    "title": "Resumen del nodo",
+    "nodeHeading": "Nodo <pill/>",
+    "nodeStatus": "Estado del nodo",
+    "online": "En línea",
+    "state": "Estado",
+    "type": "Tipo",
+    "os": "SO",
+    "serverVersion": "Versión del servidor",
+    "uptime": "Tiempo de actividad"
+  },
+  "performanceMetrics": {
+    "title": "Métricas de rendimiento",
+    "tabs": {
+      "cpu": "CPU",
+      "memory": "Memoria",
+      "gc": "GC",
+      "network": "Red",
+      "threads": "Hilos"
+    },
+    "openStackTraces": "Abrir en el visor de stack traces",
+    "durationMs": "{{duration}} ms",
+    "cpu": {
+      "empty": "No hay datos de CPU en el paquete",
+      "processCpu": "CPU del proceso",
+      "machineCpu": "CPU del equipo",
+      "averageCpu": "CPU media",
+      "kernelTime": "Tiempo del kernel",
+      "cores": "Núcleos",
+      "utilizedCores": "Núcleos en uso",
+      "topCurrentThreads": "Hilos con mayor uso actual de CPU",
+      "topOverallThreads": "Hilos con mayor uso total de CPU",
+      "threadColumn": "Hilo"
+    },
+    "memory": {
+      "empty": "No hay datos de memoria en el paquete",
+      "workingSet": "Working set",
+      "physicalMemory": "Memoria física",
+      "availableMemory": "Memoria disponible",
+      "availableForProcessing": "Disponible para procesamiento",
+      "dirtyMemory": "Memoria sucia",
+      "memoryMapped": "Memoria mapeada",
+      "columns": {
+        "metric": "Métrica",
+        "value": "Valor"
+      },
+      "metrics": {
+        "managedAllocations": "Asignaciones administradas",
+        "luceneManagedTermCache": "Asignaciones administradas de Lucene (caché de términos)",
+        "unmanagedAllocations": "Asignaciones no administradas",
+        "encryptionBuffersInUse": "Búferes de cifrado en uso",
+        "encryptionBuffersPool": "Pool de búferes de cifrado",
+        "encryptionLockedMemory": "Memoria bloqueada de cifrado",
+        "luceneUnmanagedSorting": "Asignaciones no administradas de Lucene (ordenación)",
+        "luceneUnmanagedTermCache": "Asignaciones no administradas de Lucene (caché de términos)"
+      }
+    },
+    "gc": {
+      "empty": "No hay datos de GC en el paquete",
+      "lastGeneration": "Generación del último GC",
+      "generation": "Gen {{generation}}",
+      "gcIndex": "Índice de GC",
+      "pauseTime": "Tiempo de pausa",
+      "totalHeapAfter": "Heap total después",
+      "concurrent": "Concurrente",
+      "compacted": "Compactado",
+      "heapByGeneration": "Heap por generación",
+      "columns": {
+        "generation": "Generación",
+        "sizeBefore": "Tamaño antes",
+        "sizeAfter": "Tamaño después",
+        "fragmentationBefore": "Fragmentación antes",
+        "fragmentationAfter": "Fragmentación después"
+      },
+      "largeObjectHeap": "Large Object Heap",
+      "pinnedObjectHeap": "Pinned Object Heap",
+      "pauseDurations": "Duración de las pausas: {{durations}}"
+    },
+    "network": {
+      "loading": "Cargando la información de red del nodo {{nodeTag}}...",
+      "loadError": "No se pudo cargar la información de red del nodo {{nodeTag}}. Puede que el informe del análisis haya caducado en el servidor (vuelve a cargar el paquete para inspeccionarlo) o que no se capturaran estos datos.",
+      "empty": "No hay datos de red en el paquete",
+      "activeTcpConnections": "Conexiones TCP activas",
+      "connectionStates": "Estados de las conexiones",
+      "tcpEmpty": "No hay datos de conexiones TCP en el paquete",
+      "tcpColumns": {
+        "tcpState": "Estado de TCP",
+        "connections": "Conexiones",
+        "topRemoteEndpoints": "Principales endpoints remotos"
+      },
+      "pingTitle": "Ping entre nodos (desde el nodo {{nodeTag}})",
+      "pingEmpty": "No hay datos de pruebas de ping en el paquete",
+      "pingColumns": {
+        "targetNode": "Nodo de destino",
+        "setupAlive": "Setup-alive",
+        "tcpPing": "Ping TCP",
+        "status": "Estado"
+      },
+      "pingError": "Error",
+      "pingOk": "Correcto"
+    },
+    "threads": {
+      "loading": "Cargando los hilos del nodo {{nodeTag}}...",
+      "loadError": "No se pudieron cargar los hilos del nodo {{nodeTag}}. Puede que el informe del análisis haya caducado en el servidor (vuelve a cargar el paquete para inspeccionarlo) o que no se capturaran estos datos.",
+      "empty": "No hay datos de hilos en el paquete",
+      "processCpu": "CPU del proceso",
+      "threadsCount": "Hilos",
+      "dedicatedThreads": "Hilos dedicados",
+      "activeCores": "Núcleos activos",
+      "noThreads": "No hay hilos en el paquete",
+      "columns": {
+        "thread": "Hilo",
+        "cpu": "CPU",
+        "state": "Estado",
+        "processorTime": "Tiempo de procesador",
+        "unmanagedAlloc": "Asignación no administrada",
+        "ioRead": "Lectura de E/S",
+        "ioWrite": "Escritura de E/S"
+      }
+    }
+  }
+}

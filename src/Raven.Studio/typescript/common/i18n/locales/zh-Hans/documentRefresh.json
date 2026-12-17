@@ -1,0 +1,15 @@
+{
+    "title": "文档刷新",
+    "loadError": "无法加载文档刷新设置",
+    "saveSuccess": "刷新配置已保存",
+    "enableSwitch": "启用文档刷新",
+    "about": {
+        "intro": "启用<strong>文档刷新</strong>后：",
+        "scanItem": "服务器会按指定的<strong>频率</strong>扫描数据库，查找应刷新的文档。",
+        "metadataItem": "扫描时，任何 <code>@refresh</code> 元数据属性所指时间已过的文档，都会通过移除该属性而被修改。",
+        "triggerItem": "此修改会触发与该文档相关的所有处理，例如重新索引，或参与持续任务（如复制、ETL、订阅等），具体取决于配置。",
+        "exampleLabel": "计划刷新的文档示例：",
+        "docsLink": "帮助文档 - 文档刷新"
+    },
+    "minCheckFrequency": "最短检查频率（小时）"
+}

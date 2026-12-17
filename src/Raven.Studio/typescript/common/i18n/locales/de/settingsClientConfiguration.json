@@ -1,0 +1,18 @@
+{
+    "serverWideLinkTitle": "Zur serverweiten Ansicht der Client-Konfiguration wechseln",
+    "serverWideLink": "Zur serverweiten Ansicht der Client-Konfiguration",
+    "overrideServer": "Server-Konfiguration überschreiben",
+    "columns": {
+        "database": "Datenbankkonfiguration",
+        "serverLinkTitle": "Zur serverweiten Client-Konfiguration wechseln",
+        "server": "Server-Konfiguration",
+        "effective": "Wirksame Konfiguration"
+    },
+    "identityPartsSeparator": "Trennzeichen der Identity-Teile",
+    "maxRequestsPerSession": "Maximale Anzahl von Anfragen pro Session",
+    "maxRequestsPerSessionPlaceholder": "Anzahl der Anfragen eingeben",
+    "useSessionContext": "Session-Kontext für die Lastverteilung verwenden",
+    "seed": "Seed",
+    "seedPlaceholder": "Zahl eingeben",
+    "readBalanceBehavior": "Verhalten beim Lastverteilung für Lesevorgänge"
+}

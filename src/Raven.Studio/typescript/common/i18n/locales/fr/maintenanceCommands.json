@@ -1,0 +1,19 @@
+{
+    "adminJsScriptSucceeded": "Le script a été exécuté",
+    "adminJsScriptFailed": "Échec du script",
+    "fetchStackTracesFailed": "Impossible de récupérer les stack traces",
+    "nodeStackTracesNotFound": "Stack traces introuvables pour ce nœud.",
+    "getAdminLogsConfigurationFailed": "Impossible d'obtenir la configuration des logs d'administration",
+    "getEventListenerConfigurationFailed": "Impossible d'obtenir la configuration de l'écouteur d'événements",
+    "getServerSettingsFailed": "Impossible de charger les paramètres du serveur",
+    "fetchThreadStackTraceFailed": "Impossible de récupérer la stack trace du thread : {{threadId}}",
+    "getTrafficWatchConfigurationFailed": "Impossible d'obtenir la configuration des logs de Traffic Watch",
+    "removeDebugPackageAnalysisFailed": "Impossible de supprimer l'analyse du package de débogage",
+    "saveAdminLogsConfigurationSucceeded": "La configuration des logs d'administration a été définie",
+    "saveAdminLogsConfigurationFailed": "Impossible de définir la configuration des logs d'administration",
+    "saveEventListenerConfigurationSucceeded": "La configuration de l'écouteur d'événements a été définie",
+    "saveEventListenerConfigurationFailed": "Impossible de définir la configuration de l'écouteur d'événements",
+    "saveTrafficWatchConfigurationSucceeded": "La configuration des logs de Traffic Watch a été définie",
+    "saveTrafficWatchConfigurationFailed": "Impossible de définir la configuration des logs de Traffic Watch",
+    "analyzeDebugPackageFailed": "Impossible d'analyser le package de débogage"
+}

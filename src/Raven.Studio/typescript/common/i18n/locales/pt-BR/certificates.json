@@ -1,0 +1,298 @@
+{
+  "title": "Gerenciamento de acesso de usuários",
+  "about": {
+    "intro": "Gerencie os certificados do servidor e dos clientes nesta tela.",
+    "serverHeading": "<strong>Certificados do servidor</strong>:",
+    "serverExportItem": "O certificado do servidor pode ser exportado para ser registrado em outro servidor RavenDB, estabelecendo uma relação de confiança unilateral entre os servidores.",
+    "serverReplaceItem": "O certificado do servidor pode ser substituído quando necessário. A substituição vale para todos os nós do cluster.",
+    "clientHeading": "Certificados de cliente:",
+    "clientGenerateItem": "Um administrador pode gerar certificados de cliente com uma senha opcional e um prazo de expiração, definindo a autorização de segurança (Administrador do cluster / Operador / Usuário)",
+    "clientPermissionsItem": "Com a autorização de segurança de Usuário, é possível conceder permissões de acesso diferentes<br/>(Administrador / Leitura e gravação / Somente leitura) por banco de dados.",
+    "clientUploadItem": "Você pode enviar um certificado de cliente exportado de outro servidor, dando acesso a usuários que já têm certificados.",
+    "privateKeyItem": "O RavenDB não guarda a chave privada do certificado de cliente.",
+    "docsLink": "Docs - Gerenciar certificados"
+  },
+  "featureAvailability": {
+    "readOnlyCertificates": "Certificados somente leitura"
+  },
+  "authDisabled": {
+    "heading": "A autenticação está desativada",
+    "lead": "O RavenDB usa certificados para autenticar clientes, mas as informações do certificado do servidor não foram configuradas.",
+    "stepsIntro": "Para configurar a autenticação do servidor, siga estes passos:",
+    "locateStep": "Localize o arquivo <code>settings.json</code> no diretório do servidor.",
+    "pathStep": "Informe o caminho do certificado .pfx em <code>Security.Certificate.Path</code> ou, se você usa um executável ou um comando que retorna um arquivo .pfx, informe-o em <code>Security.Certificate.Load.Exec</code>.",
+    "httpsStep": "Verifique se todas as configurações de <code>ServerUrl</code> usam o protocolo HTTPS em vez de HTTP.",
+    "restartStep": "Salve e reinicie o servidor para aplicar as alterações.",
+    "httpsInfo": "Se qualquer uma das opções for definida, o RavenDB usará <i>HTTPS/SSL</i> em toda a atividade de rede.<br/>A configuração do caminho do certificado tem precedência sobre as opções de configuração do executável.",
+    "moreInfo": "Para mais informações, consulte a <a>documentação do RavenDB <icon/></a>"
+  },
+  "loadError": "Não foi possível carregar os certificados",
+  "noFilterMatch": "Nenhum certificado corresponde aos filtros atuais",
+  "manage": {
+    "toggle": "Gerenciar o acesso de usuários",
+    "registerSsoServer": "Registrar o certificado do servidor SSO",
+    "addSsoUser": "Adicionar usuário SSO",
+    "exportNoServerCert": "É preciso ter um certificado do servidor para exportá-lo",
+    "exportInfo": "Exporta os certificados do servidor, sem a chave privada, para um arquivo .pfx. Esses certificados podem ser usados na configuração manual do cluster, quando é preciso registrar certificados do servidor como confiáveis em outros nós.",
+    "exportServerCerts": "Exportar certificados do servidor",
+    "replaceNoServerCert": "É preciso ter um certificado do servidor para substituí-lo",
+    "replaceServerCerts": "Substituir certificados do servidor",
+    "generateClientCert": "Gerar certificado de cliente",
+    "uploadClientCert": "Enviar certificado de cliente"
+  },
+  "filters": {
+    "nameOrThumbprint": "Filtrar por nome/thumbprint",
+    "nameOrThumbprintPlaceholder": "por ex.: johndoe.certificate",
+    "database": "Filtrar por banco de dados",
+    "databasePlaceholder": "Selecione um banco de dados",
+    "clearance": "Filtrar por autorização de segurança",
+    "state": "Filtrar por estado",
+    "managementType": "Filtrar por tipo de gerenciamento",
+    "sort": "Ordenar"
+  },
+  "sort": {
+    "nameAsc": "Por nome - crescente",
+    "nameDesc": "Por nome - decrescente",
+    "expirationDateAsc": "Por data de expiração - crescente",
+    "expirationDateDesc": "Por data de expiração - decrescente",
+    "validFromDateAsc": "Por início da validade - crescente",
+    "validFromDateDesc": "Por início da validade - decrescente",
+    "lastUsedDateAsc": "Por data do último uso - crescente",
+    "lastUsedDateDesc": "Por data do último uso - decrescente"
+  },
+  "managementType": {
+    "sso": "SSO",
+    "client": "Cliente",
+    "server": "Servidor"
+  },
+  "state": {
+    "valid": "Válido",
+    "aboutToExpire": "Prestes a expirar",
+    "expired": "Expirado",
+    "disabled": "Desativado"
+  },
+  "clearance": {
+    "admin": "Administrador",
+    "clusterAdmin": "Administrador do cluster",
+    "clusterNode": "ClusterNode",
+    "operator": "Operador",
+    "user": "Usuário",
+    "unknown": "Desconhecida"
+  },
+  "access": {
+    "admin": "Administrador",
+    "readWrite": "Leitura e gravação",
+    "read": "Leitura",
+    "readOnlyRestricted": "A licença atual não inclui<br/><strong><icon/> certificados somente leitura</strong>"
+  },
+  "wellKnown": {
+    "adminTitle": "Certificados de administrador conhecidos, definidos pelo administrador do sistema",
+    "issuerTitle": "Certificados de emissor conhecidos, definidos pelo administrador do sistema",
+    "status": "Conhecido"
+  },
+  "sso": {
+    "certificatesBadge_one": "Certificados: {{count}}",
+    "certificatesBadge_many": "Certificados: {{count}}",
+    "certificatesBadge_other": "Certificados: {{count}}",
+    "usersBadge_one": "Usuários: {{count}}",
+    "usersBadge_many": "Usuários: {{count}}",
+    "usersBadge_other": "Usuários: {{count}}"
+  },
+  "noCertificates": "Nenhum certificado",
+  "item": {
+    "emptyName": "<nome vazio>",
+    "aboutToExpireTitle": "Este certificado está prestes a expirar",
+    "currentBrowserTitle": "Este é o certificado de cliente usado atualmente pelo navegador",
+    "currentBrowser": "Navegador atual",
+    "twoFactorTitle": "Este é o certificado que exige autenticação em dois fatores",
+    "twoFactor": "2FA",
+    "ssoServerTitle": "Este certificado funciona como um servidor SSO",
+    "ssoServer": "Servidor SSO",
+    "ssoUser": "Usuário SSO",
+    "thumbprintsCopied": "Os thumbprints foram copiados para a área de transferência",
+    "clone": "Clonar certificado",
+    "edit": "Editar certificado",
+    "toggle_enable": "Ativar certificado",
+    "toggle_disable": "Desativar certificado",
+    "delete": "Excluir certificado",
+    "securityClearance": "Autorização de segurança",
+    "validFrom": "Válido a partir de",
+    "expiration": "Expiração",
+    "expiration_expired": "Expirou em",
+    "lastUsed": "Último uso",
+    "notUsed": "(não usado)",
+    "entriesAuthorized": "Entradas autorizadas",
+    "identifiers": "Identificadores",
+    "authorizingSso": "SSO autorizador",
+    "allowAnySso": "Permitir que qualquer SSO autorize",
+    "none": "Nenhum",
+    "autoRenewalDate": "Data da renovação automática",
+    "renewTitle": "Renovar este certificado do servidor",
+    "renewNow": "Renovar agora",
+    "databasePermissions": "Permissões de banco de dados",
+    "clusterAdminAccess": "Acesso de administrador do cluster",
+    "allDatabases": "Todos",
+    "accessTitle_admin": "Acesso de administrador",
+    "accessTitle_read": "Acesso de leitura",
+    "accessTitle_readWrite": "Acesso de leitura e gravação",
+    "renewConfirmTitle": "Renovar o certificado do servidor?",
+    "renewConfirm": "Renovar certificado",
+    "toggleConfirmTitle_enable": "Ativar este certificado?",
+    "toggleConfirmTitle_disable": "Desativar este certificado?",
+    "toggleConfirmMessage": "Certificado: <strong>{{name}}</strong><br/>Thumbprint: <code>{{thumbprint}}</code>",
+    "deleteConfirmTitle": "Excluir o certificado?",
+    "deleteConfirmMessage": "Thumbprint: <code>{{thumbprint}}</code>"
+  },
+  "generate": {
+    "title": "Gerar certificado de cliente",
+    "submit": "Gerar certificado"
+  },
+  "upload": {
+    "title": "Enviar certificado de cliente",
+    "fileInfo": "Selecione um <strong>arquivo .pfx</strong> com um ou vários certificados. Todos os certificados serão importados em uma única entrada de certificado.",
+    "submit": "Enviar certificado"
+  },
+  "clone": {
+    "title": "Clonar certificado de cliente",
+    "submit": "Clonar certificado"
+  },
+  "edit": {
+    "title": "Editar certificado de cliente",
+    "submit": "Salvar alterações"
+  },
+  "form": {
+    "name": "Nome",
+    "passphrase": "Senha do certificado"
+  },
+  "clearanceField": {
+    "label": "Autorização de segurança"
+  },
+  "expire": {
+    "label": "Expira em",
+    "placeholder": "Período de validade (padrão: 60 meses)",
+    "days": "Dias",
+    "months": "Meses"
+  },
+  "file": {
+    "label": "Arquivo do certificado",
+    "selectPlaceholder": "Selecione um arquivo...",
+    "browse": "Procurar"
+  },
+  "permissions": {
+    "label": "Permissões de banco de dados",
+    "databasePlaceholder": "Selecione (ou informe) um banco de dados",
+    "accessLevelFor": "Nível de acesso para {{database}}",
+    "remove": "Remover {{database}}",
+    "allDatabasesInfo_clusterAdmin": "Com a autorização de segurança <strong>Administrador do cluster</strong>, o usuário deste certificado terá acesso a todos os bancos de dados.",
+    "allDatabasesInfo_operator": "Com a autorização de segurança <strong>Operador</strong>, o usuário deste certificado terá acesso a todos os bancos de dados."
+  },
+  "twoFactor": {
+    "pending_disabled": "Desativada ao salvar",
+    "pending_newKey": "Nova chave ao salvar",
+    "pending_enabled": "Ativada ao salvar",
+    "title": "Autenticação em dois fatores",
+    "description": "Exige um código de um aplicativo autenticador, além do certificado.",
+    "switchLabel": "Exigir autenticação em dois fatores",
+    "keyLabel": "Chave de autenticação",
+    "currentKeyInUse": "A chave atual continua em uso.",
+    "generateNewKey": "Gerar nova chave",
+    "scan": "Leia com um aplicativo autenticador",
+    "enterManually": "Ou informe esta chave manualmente.",
+    "generatingKey": "Gerando a chave...",
+    "keyCopied": "A chave de autenticação foi copiada para a área de transferência",
+    "copyKeyTitle": "Copiar a chave de autenticação para a área de transferência",
+    "currentKeyStops": "A chave atual deixa de funcionar quando você salva.",
+    "keepCurrentKey": "Manter a chave atual"
+  },
+  "permissionsConfirm": {
+    "title": "Esqueceu de atribuir as permissões de banco de dados?",
+    "message": "Se a seção de privilégios de banco de dados ficar vazia, os usuários não poderão acessar o banco de dados.",
+    "confirm": "Salvar mesmo assim"
+  },
+  "replace": {
+    "title": "Substituir os certificados do servidor (em todo o cluster)",
+    "info": "Substitui todos os certificados do servidor no cluster sem desligar os servidores. A atualização ocorre quando todos os nós do cluster confirmam a substituição ou quando restarem 3 dias ou menos para a expiração.",
+    "domainsInfo": "Verifique se o novo certificado contém todos os nomes de domínio a seguir no campo Subject Alternative Names (SAN) do certificado:",
+    "fileInfo": "O arquivo do certificado não pode ser protegido por senha.",
+    "immediately": "Substituir imediatamente",
+    "immediatelyWarning": "Se “Substituir imediatamente” for marcado, o RavenDB substituirá o certificado à força, mesmo que alguns nós não respondam. Nesse caso, você terá de substituir o certificado manualmente nesses nós. <strong>Use com cuidado.</strong>",
+    "submit": "Substituir certificado"
+  },
+  "ssoServer": {
+    "title": "Registrar o certificado do servidor SSO",
+    "namePlaceholder": "por ex.: My SSO Server",
+    "urlLabel": "URL do servidor SSO",
+    "urlInfo": "Informe a URL do servidor SSO (por ex.: <code>https://sso.example.com</code>). O RavenDB obtém o certificado público em <code>/api/certificate</code> nesse servidor, e qualquer caminho informado é ignorado. Se ele estiver inacessível, use o envio de arquivo abaixo.",
+    "fetch": "Obter",
+    "fetchError": "Não foi possível obter o certificado da URL. Use o envio de arquivo abaixo.",
+    "loadedFrom": "Carregado de {{url}}",
+    "uploadLabel": "Ou envie o arquivo do certificado",
+    "uploadInfo": "Selecione o arquivo do certificado público do servidor SSO (<code>.pfx</code> ou <code>.cer</code>). Só a chave pública é necessária, sem chave privada nem senha.",
+    "certificateRequired": "O certificado é obrigatório: importe por URL ou procure um arquivo",
+    "submit": "Registrar certificado"
+  },
+  "ssoUser": {
+    "title_add": "Adicionar usuário SSO",
+    "title_clone": "Clonar usuário SSO",
+    "title_edit": "Editar usuário SSO",
+    "displayName": "Nome de exibição",
+    "displayNamePlaceholder": "por ex.: Alice Smith",
+    "displayNameRequired": "O nome de exibição é obrigatório",
+    "identifiers": "Identificadores",
+    "identifiersInfo": "Associe este usuário a um ou mais provedores de identidade.<br/>A extensão do certificado SSO recebido será comparada com essas entradas.<br/>No Windows, informe também o domínio.",
+    "addIdentifier": "Adicionar",
+    "identifiersRequired": "É necessário pelo menos um identificador",
+    "providerPlaceholder": "Provedor",
+    "providerRequired": "O provedor é obrigatório",
+    "domainPlaceholder": "Domínio (por ex.: CORP)",
+    "domainRequired": "O domínio é obrigatório no Windows",
+    "usernamePlaceholder": "Nome de usuário",
+    "usernameOrEmailPlaceholder": "Nome de usuário ou e-mail",
+    "identifierRequired": "O identificador é obrigatório",
+    "securityClearance": "Autorização de segurança",
+    "mfaWarning_clusterAdmin": "Os logins por SSO ignoram a autenticação em dois fatores do RavenDB: o RavenDB não consegue exigir um segundo fator no provedor de identidade. Verifique se o seu provedor de SSO exige MFA para identidades com a autorização <strong>Administrador do cluster</strong>.",
+    "mfaWarning_operator": "Os logins por SSO ignoram a autenticação em dois fatores do RavenDB: o RavenDB não consegue exigir um segundo fator no provedor de identidade. Verifique se o seu provedor de SSO exige MFA para identidades com a autorização <strong>Operador</strong>.",
+    "authorizingSso": "SSO autorizador",
+    "allowAnySso": "Permitir que qualquer SSO autorize",
+    "ssoServersPlaceholder": "Selecione um ou mais servidores SSO...",
+    "ssoServersRequired": "Selecione pelo menos um servidor SSO autorizador ou ative “Permitir que qualquer SSO autorize”",
+    "databasePermissions": "Permissões de banco de dados",
+    "allDatabasesInfo_clusterAdmin": "Com a autorização de segurança <strong>Administrador do cluster</strong>, o usuário terá acesso a todos os bancos de dados.",
+    "allDatabasesInfo_operator": "Com a autorização de segurança <strong>Operador</strong>, o usuário terá acesso a todos os bancos de dados.",
+    "databasePlaceholder": "Selecione (ou informe) um banco de dados",
+    "submit_add": "Adicionar usuário",
+    "submit_edit": "Salvar alterações"
+  },
+  "ready": {
+    "title": "Seu novo certificado está pronto",
+    "intro": "O novo certificado foi criado e baixado para o seu computador. Para começar a usá-lo, instale-o ou mova-o para um local seguro acessível ao seu aplicativo. Escolha abaixo a opção que corresponde à forma como você vai se conectar ao RavenDB.",
+    "browserTab": "Acesso pelo navegador",
+    "apiTab": "Acesso por aplicativo (API)",
+    "docsLink": "Ver a documentação",
+    "close": "Fechar"
+  },
+  "browserAccess": {
+    "locateHeading": "Localize o arquivo do certificado",
+    "locateText": "Procure o arquivo <code>.pfx</code> baixado na pasta “Downloads” do computador. Esse arquivo é um pacote seguro, protegido por senha, que contém a sua nova identidade digital.",
+    "installHeading": "Instale o certificado no navegador",
+    "otherTab": "Outros",
+    "chromeInfo": "O Chrome (ou qualquer navegador baseado em Chromium) permite selecionar este certificado automaticamente. Talvez seja necessário reiniciar todas as instâncias do Chrome para garantir que nada esteja em cache.",
+    "firefoxInfo": "O Firefox usa o próprio repositório de certificados. Depois que você importa o certificado pelas configurações do Firefox, ele fica disponível automaticamente. Talvez seja necessário reiniciar o Firefox para que o novo certificado seja reconhecido corretamente.",
+    "safariInfo": "O Safari usa o Acesso às Chaves do macOS para gerenciar certificados. Depois que o certificado é importado e marcado como confiável no Acesso às Chaves, o Safari o seleciona automaticamente quando necessário. Reiniciar o Safari ou o sistema pode ajudar se ele não aparecer de imediato.",
+    "otherInfo": "Navegadores que não são baseados em Chromium e não usam o repositório de certificados do sistema costumam exigir a importação manual do certificado pelas próprias configurações ou preferências. O comportamento pode variar, e é comum recomendar reiniciar o navegador para garantir que o certificado seja aplicado.",
+    "reconnectHeading": "Reconecte-se ao Studio",
+    "reconnectText": "Para ativar o novo certificado, talvez seja necessário reiniciar o navegador.",
+    "closeWindowsItem": "Feche completamente todas as janelas do navegador.",
+    "reopenItem": "Abra novamente a URL do Studio. O navegador deve pedir que você selecione o novo certificado que acabou de instalar.",
+    "incognitoHint": "Se o navegador não pedir que você escolha um certificado, tente uma janela anônima/privativa."
+  },
+  "apiAccess": {
+    "locateHeading": "Localize e proteja o arquivo do certificado",
+    "locateText": "Procure o arquivo <code>.pfx</code> baixado automaticamente na pasta “Downloads” do computador e mova-o para um local seguro acessível ao seu aplicativo (por ex., uma pasta protegida no servidor ou um cofre de segredos na nuvem).",
+    "configureHeading": "Configure o código do cliente RavenDB",
+    "configureText": "Atualize o código do aplicativo para que a inicialização do <code>DocumentStore</code> aponte para o caminho do arquivo e para a senha do novo certificado.",
+    "docsText": "Para exemplos de código detalhados e mais informações, consulte a <a>documentação <icon/></a> oficial.",
+    "restartHeading": "Reinicie o aplicativo",
+    "restartText": "O aplicativo precisa ser reiniciado para carregar o novo arquivo de certificado na memória."
+  }
+}

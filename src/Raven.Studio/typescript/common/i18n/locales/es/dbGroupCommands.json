@@ -1,0 +1,17 @@
+{
+  "addNodeSucceeded": "Se agregó el nodo {{nodeTag}}",
+  "addNodeFailed": "No se pudo agregar el nodo al grupo de bases de datos",
+  "addNodeToShardSucceeded": "Se agregó el nodo {{nodeTag}} al shard {{databaseName}}",
+  "addNodeToShardFailed": "No se pudo agregar el nodo al shard",
+  "addOrchestratorSucceeded": "Se agregó el nodo {{nodeTag}} como orquestador de {{databaseName}}",
+  "addOrchestratorFailed": "No se pudo agregar el orquestador al grupo de bases de datos",
+  "addShardSucceeded": "Se creó el nuevo shard",
+  "addShardFailed": "No se pudo crear el nuevo shard",
+  "promoteNodeFailed": "No se pudo promover el nodo {{nodeTag}}",
+  "reorderNodesSucceeded": "Se guardó el orden de los nodos",
+  "reorderNodesFailed": "No se pudo cambiar el orden de los nodos",
+  "startReshardingFailed": "No se pudo iniciar la operación de resharding",
+  "dynamicDistributionToggled_on": "Se activó la distribución dinámica de la base de datos",
+  "dynamicDistributionToggled_off": "Se desactivó la distribución dinámica de la base de datos",
+  "dynamicDistributionToggleFailed": "No se pudo cambiar el modo de distribución de la base de datos"
+}

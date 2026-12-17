@@ -1,0 +1,20 @@
+{
+    "errorMessage": "{{row}},{{column}}：错误：{{text}}",
+    "loadSampleConfirm": {
+        "title": "要将示例加载到编辑器吗？",
+        "message": "将替换编辑器的当前内容。",
+        "confirm": "加载"
+    },
+    "fullScreenHint": "按 Shift+F11 进入全屏模式",
+    "samplesPlaceholder": "// 开始编写，或<button>浏览示例</button>",
+    "actions": {
+        "browseSamples": "浏览示例",
+        "resizeToContent": "调整为内容大小",
+        "format": "格式化",
+        "fullScreen": "全屏",
+        "syntaxHelp": "语法帮助",
+        "loadFromFile": "从文件加载",
+        "toggleNewLines": "切换换行符显示",
+        "invalidJson": "文档数据不是合法的 JSON 表达式！"
+    }
+}

@@ -1,0 +1,18 @@
+{
+  "saveLicenseSettingsFailed": "ライセンス設定を保存できませんでした",
+  "licenseUpdated": "ライセンスを更新しました",
+  "activationDisabled": "このサーバーではライセンスのアクティベーションが無効になっています",
+  "activateFailed": "ライセンスをアクティベートできませんでした",
+  "licenseFetched_expired": "ライセンスを取得しましたが、まだ期限切れです",
+  "licenseFetched_same": "ライセンスを取得しましたが、現在のものと同じです",
+  "getChangeLogFailed": "変更ログを取得できませんでした",
+  "getLimitsUsageFailed": "ライセンス制限の使用状況を取得できませんでした",
+  "noLicenseServerConnection": "RavenDB ライセンスサーバーに接続できません",
+  "getConfigurationSettingsFailed": "ライセンスの構成設定を取得できませんでした",
+  "getStatusFailed": "ライセンスの状態を取得できませんでした",
+  "tooManyRequests_other": "リクエストが多すぎます。数分後にもう一度お試しください。({{count}} 分)",
+  "generateLicenseFailed": "ライセンスを生成できませんでした。",
+  "getSupportInfoFailed": "ライセンスのサポート情報を取得できませんでした",
+  "verificationFailed": "ライセンスを検証できませんでした",
+  "renewFailed": "ライセンスを更新できませんでした"
+}

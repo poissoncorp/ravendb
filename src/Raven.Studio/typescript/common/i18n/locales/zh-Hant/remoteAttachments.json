@@ -1,0 +1,95 @@
+{
+    "title": "遠端附件",
+    "loadError": "無法載入遠端附件",
+    "settings": {
+        "enable": "啟用遠端附件",
+        "checkFrequency": "設定遠端附件工作的執行間隔",
+        "checkFrequencyUnit": "秒",
+        "checkFrequencyPlaceholder": "預設（60）",
+        "maxItemsToProcess": "設定單次執行處理的最大附件數",
+        "maxItemsToProcessPlaceholder": "預設（不限制）",
+        "attachmentsUnit": "個附件",
+        "concurrentUploads": "設定最大並行上傳數",
+        "concurrentUploadsPlaceholder": "預設（8）"
+    },
+    "destinations": {
+        "heading": "目的地",
+        "addButton": "新增",
+        "addButtonTitle": "按一下定義新目的地",
+        "empty": "尚未定義目的地。",
+        "deleteConfirmTitle": "即將刪除遠端目的地：'{{identifier}}'",
+        "deleteConfirmMessage": "此操作無法復原。"
+    },
+    "destination": {
+        "statusEnabled": "已啟用",
+        "statusDisabled": "已停用",
+        "enable": "啟用",
+        "disable": "停用",
+        "toggleNoAccess": "沒有修改目的地所需的權限（需要資料庫管理員存取權）",
+        "editNoAccess": "沒有編輯目的地所需的權限（需要資料庫管理員存取權）",
+        "deleteNoAccess": "沒有刪除目的地所需的權限（需要資料庫管理員存取權）",
+        "provider": "目的地"
+    },
+    "editor": {
+        "heading_edit": "編輯目的地",
+        "heading_new": "定義新目的地",
+        "provider": "提供者",
+        "testCredentials": "測試認證資訊",
+        "applyConfiguration": "套用組態"
+    },
+    "fields": {
+        "identifier": "目的地 ID",
+        "identifierPlaceholder": "輸入此遠端目的地的唯一 ID",
+        "remoteFolderName": "遠端資料夾名稱 <small>（選填）</small>",
+        "remoteFolderNamePlaceholder": "輸入遠端資料夾名稱"
+    },
+    "s3": {
+        "useCustomHost": "使用自訂 S3 主機",
+        "forcePathStyle": "強制路徑樣式",
+        "forcePathStyleInfo": "是否對 S3 物件強制使用路徑樣式 URL<br/>例如：<code>{{pathStyleUrl}}</code><br/>而不是：<code>{{virtualHostedUrl}}</code>",
+        "customServerUrl": "自訂伺服器 URL",
+        "customServerUrlPlaceholder": "輸入自訂伺服器 URL",
+        "bucketName": "Bucket 名稱",
+        "bucketNamePlaceholder": "輸入 Bucket 名稱",
+        "region": "區域",
+        "region_optional": "區域 <small>（選填）</small>",
+        "regionInputPlaceholder": "輸入 AWS 區域",
+        "regionSelectPlaceholder": "選取 AWS 區域（或輸入新區域）",
+        "accessKey": "Access Key",
+        "accessKeyPlaceholder": "輸入 Access Key",
+        "secretKey": "Secret Key",
+        "secretKeyPlaceholder": "輸入 Secret Key",
+        "storageClass": "S3 儲存類別"
+    },
+    "azure": {
+        "storageContainer": "儲存體容器",
+        "storageContainerPlaceholder": "輸入儲存體容器",
+        "accountName": "帳戶名稱",
+        "accountNamePlaceholder": "輸入帳戶名稱",
+        "sasTokenPlaceholder": "輸入 SAS 權杖",
+        "accountKeyPlaceholder": "輸入帳戶金鑰"
+    },
+    "connection": {
+        "success": "連線成功",
+        "failure": "連線失敗"
+    },
+    "validation": {
+        "identifierUnique": "ID 必須是唯一的"
+    },
+    "about": {
+        "intro": "為減少本機儲存空間的使用量，附件可以<strong>儲存在遠端</strong>，而不是保存在 RavenDB 伺服器上。新增附件到文件時，必須指定目標儲存位置和期望的上傳時間。",
+        "whenEnabled": "啟用<strong>遠端附件</strong>功能後：",
+        "backgroundTaskItem": "RavenDB 會執行背景工作，定期掃描資料庫中標記為遠端上傳的附件，並將其傳送到已設定的遠端儲存目的地。",
+        "nonBlockingItem": "上傳在背景處理，不會封鎖用戶端操作。",
+        "inThisView": "在此檢視中：",
+        "enableItem": "啟用或停用遠端附件功能。",
+        "destinationsItem": "設定遠端目的地，包括連線詳細資料和認證資訊。支援的目的地包括 <strong>Azure Blob Storage</strong>、<strong>Amazon S3</strong> 或任何其他<strong>相容 S3</strong> 的儲存服務。",
+        "fineTuneItem": "透過設定以下項目微調背景處理行為：",
+        "intervalItem": "背景工作的執行間隔",
+        "maxItemsItem": "每次執行處理的最大附件數",
+        "concurrentUploadsItem": "並行上傳的附件數"
+    },
+    "featureAvailability": {
+        "remoteAttachments": "遠端附件"
+    }
+}

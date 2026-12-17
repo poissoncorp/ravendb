@@ -1,0 +1,16 @@
+{
+  "nameLabel": "Nome",
+  "nameTitle": "Informe o nome que preferir para esta string de conexão",
+  "namePlaceholder": "Informe um nome para a string de conexão",
+  "bootstrapServersLabel": "Bootstrap Servers",
+  "bootstrapServersPlaceholder": "Informe os Bootstrap Servers, separados por vírgula",
+  "useRavenCertificate": "Usar o certificado do RavenDB",
+  "connectionOptions": {
+    "label": "Opções de conexão",
+    "keyPlaceholder": "Chave da opção",
+    "valuePlaceholder": "Valor da opção",
+    "removeTitle": "Remover esta opção de conexão",
+    "addButton": "Adicionar opção de conexão",
+    "empty": "Nenhuma opção de conexão adicionada"
+  }
+}

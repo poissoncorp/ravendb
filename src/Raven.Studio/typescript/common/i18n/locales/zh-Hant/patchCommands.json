@@ -1,0 +1,6 @@
+{
+  "scheduled": "已根據查詢排定 Patch",
+  "failed_test": "無法測試 Patch",
+  "failed_schedule": "無法排定 Patch",
+  "incorrectSyntax": "Patch 命令語法不正確"
+}

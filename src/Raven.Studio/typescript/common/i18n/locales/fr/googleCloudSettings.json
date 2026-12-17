@@ -1,0 +1,21 @@
+{
+  "bucket": "Bucket",
+  "bucketInfo": {
+    "storageName": "Bucket"
+  },
+  "remoteFolderName": "Nom du dossier distant",
+  "credentialsJson": "Identifiants Google (JSON)",
+  "credentialsPlaceholder": "p. ex.\n{{example}}",
+  "viewCredentialsTitle": "Afficher les identifiants",
+  "showCredentials": "Afficher les identifiants",
+  "hideCredentials": "Masquer les identifiants",
+  "validation": {
+    "bucketNameLength": "Le nom du bucket doit contenir entre 3 et 63 caractères. Les noms contenant des points peuvent comporter jusqu'à 222 caractères, mais chaque composant séparé par des points ne peut pas dépasser 63 caractères",
+    "allowedCharacters": "Le nom du bucket ne doit contenir que des lettres minuscules, des chiffres, des tirets (-), des traits de soulignement (_) et des points (.)",
+    "bucketNameStartEnd": "Le nom du bucket doit commencer et se terminer par un chiffre ou une lettre",
+    "adjacentSpecialCharacters": "Les tirets, points et traits de soulignement ne peuvent pas être adjacents les uns aux autres",
+    "missingType": "Le JSON des identifiants Google ne contient pas le champ « type »",
+    "missingPrivateKey": "Le JSON des identifiants Google ne contient pas le champ « private_key »",
+    "missingClientEmail": "Le JSON des identifiants Google ne contient pas le champ « client_email »"
+  }
+}

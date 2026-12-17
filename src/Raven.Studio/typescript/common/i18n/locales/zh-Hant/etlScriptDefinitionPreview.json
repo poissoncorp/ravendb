@@ -1,0 +1,13 @@
+{
+    "title": "ETL 指令碼定義預覽",
+    "taskType": "工作類型：",
+    "taskName": "工作名稱：",
+    "transformationName": "轉換名稱：",
+    "collections": "集合：",
+    "collectionsTitle": "被轉換的集合",
+    "allCollections": "所有集合",
+    "transformationScript": "轉換指令碼：",
+    "noTransformScript": "尚未定義轉換指令碼，文件將不經修改直接傳送。",
+    "transformScript": "轉換指令碼：",
+    "close": "關閉"
+}

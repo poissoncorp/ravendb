@@ -1,0 +1,32 @@
+{
+    "addNodeSucceeded": "Le nœud a été ajouté au cluster",
+    "addNodeFailed": "Impossible d'ajouter le nœud au cluster",
+    "bootstrapSucceeded": "L'amorçage du cluster est terminé. ",
+    "bootstrapFailed": "Impossible d'amorcer le cluster",
+    "demoteNodeFailed": "Impossible de rétrograder le nœud",
+    "forceTimeoutSucceeded": "Le timeout a été forcé",
+    "forceTimeoutFailed": "Impossible de forcer le timeout",
+    "getLogEntryFailed": "Impossible d'obtenir l'entrée du log du cluster",
+    "getObserverDecisionsFailed": "Impossible d'obtenir les entrées du log de l'observateur du cluster",
+    "leaderStepDownFailed": "Impossible de démettre le Leader actuel",
+    "promoteNodeFailed": "Impossible de promouvoir le nœud",
+    "removeLogEntrySucceeded": "L'entrée du log du cluster a été supprimée",
+    "removeLogEntryFailed": "Impossible de supprimer l'entrée du log du cluster",
+    "setLicenseLimitsFailed": "Impossible de définir les nouvelles limites de la licence",
+    "setLicenseLimitsSucceeded": "Les nouvelles limites de la licence ont été définies",
+    "testFailed": {
+        "ai": "Impossible de tester la connexion à l'IA",
+        "amazonSqs": "Impossible de tester la connexion au serveur Amazon SQS",
+        "azureQueueStorage": "Impossible de tester la connexion au serveur Azure Queue Storage",
+        "azureServiceBus": "Impossible de tester la connexion au serveur Azure Service Bus",
+        "clusterNode": "Impossible de tester la connexion",
+        "elasticSearch": "Impossible de tester la connexion à Elasticsearch",
+        "kafka": "Impossible de tester la connexion au serveur Kafka",
+        "rabbitMq": "Impossible de tester la connexion au serveur RabbitMQ",
+        "snowflake": "Impossible de tester la connexion à Snowflake",
+        "sql": "Impossible de tester la connexion SQL"
+    },
+    "observerToggled_suspended": "L'observateur du cluster a été suspendu",
+    "observerToggled_resumed": "L'observateur du cluster a été repris",
+    "toggleObserverFailed": "Impossible de changer l'état de l'observateur du cluster"
+}

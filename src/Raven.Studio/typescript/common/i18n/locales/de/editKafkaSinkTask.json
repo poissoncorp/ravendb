@@ -1,0 +1,78 @@
+{
+  "heading_new": "Neue Kafka Sink",
+  "heading_edit": "Kafka Sink bearbeiten",
+  "licenseRestricted": "Mit Ihrer aktuellen Lizenz ist diese Funktion nicht verfügbar.<br /><a href='{{upgradeUrl}}' target='_blank'>Wechseln Sie auf einen höheren Plan</a>, um sie zu nutzen.",
+  "cancelTitle": "Zur Ansicht „Laufende Tasks“ zurückkehren",
+  "taskName": "Task-Name",
+  "taskNamePlaceholder": "Aussagekräftigen Namen für den Kafka-Sink-Task eingeben (optional)",
+  "taskState": "Task-Status",
+  "stateEnabled": "Aktiviert",
+  "stateDisabled": "Deaktiviert",
+  "responsibleNodeTitle": "Aktivieren, um einen verantwortlichen Knoten für den Task festzulegen",
+  "responsibleNodeNotSupportedSharded": "In Datenbanken mit Sharding nicht unterstützt",
+  "setResponsibleNode": "Verantwortlichen Knoten festlegen",
+  "createNewConnectionString": "Neuen Kafka-Connection-String erstellen",
+  "connectionString": {
+    "label": "Connection-String",
+    "noneDefinedTitle": "Keine Connection-Strings definiert",
+    "select": "Connection-String auswählen",
+    "bootstrapServers": "Bootstrap-Server:",
+    "noneDefinedYet": "Es wurden noch keine Connection-Strings definiert"
+  },
+  "testConnection": {
+    "title": "Verbindung des neuen Connection-Strings testen",
+    "button": "Verbindung testen",
+    "success": "Verbindung zum Kafka-Server hergestellt",
+    "failed": "Der Verbindungstest ist fehlgeschlagen.",
+    "details_hide": "Details ausblenden",
+    "details_show": "Details anzeigen"
+  },
+  "scripts": {
+    "heading": "Skripte",
+    "add": "Skript hinzufügen",
+    "empty": "Es wurden keine Skripte definiert.",
+    "nameTitle": "Skriptname",
+    "topics": "Topics:",
+    "topicsTitle": "Quell-Topics",
+    "editTitle": "Skript bearbeiten",
+    "deleteTitle": "Skript löschen"
+  },
+  "editScript": {
+    "name": "Name:",
+    "namePlaceholder": "Skriptnamen eingeben",
+    "script": "Skript:",
+    "syntax": "Syntax",
+    "topicPlaceholder": "Topic-Namen eingeben",
+    "addTopic": "Topic hinzufügen",
+    "topicsSelected": "Namen der Quell-Topics:",
+    "removeTopicTitle": "Topic entfernen",
+    "saveTitle_add": "Dieses Skript hinzufügen",
+    "saveTitle_update": "Dieses Skript aktualisieren",
+    "add": "Hinzufügen",
+    "update": "Aktualisieren",
+    "openTestAreaTitle": "Testbereich öffnen",
+    "testScript": "Skript testen"
+  },
+  "test": {
+    "message": "Nachricht:",
+    "jsonFormat": "(JSON-Format)",
+    "test": "Testen",
+    "closeTestArea": "Testbereich schließen",
+    "hint": "Geben Sie die <strong>Nachricht</strong> für den Test ein und klicken Sie auf <strong>Testen</strong>.",
+    "put": "Put",
+    "loaded": "Geladen",
+    "deleted": "Gelöscht",
+    "debugOutput": "Debug-Ausgabe"
+  },
+  "about": {
+    "task": "Definieren Sie einen laufenden Task <strong>Kafka Sink</strong>, um eingehende Nachrichten aus Kafka-Topics zu empfangen und zu verarbeiten.",
+    "scripts": "Fügen Sie ein oder mehrere <strong>Skripte</strong> hinzu, die anhand der eingehenden Nachrichten Dokumente in RavenDB laden, per Put speichern oder löschen:",
+    "taskDefinitionItem": "In der Task-Definition:<br/>Definieren Sie den Connection-String (Bootstrap-Server und weitere Verbindungsoptionen).",
+    "scriptDefinitionItem": "In der Skriptdefinition:<br/>Definieren Sie das Kafka-Topic, das das Skript abonniert.<br/>Das Skript kann getestet werden, um eine Vorschau der entstehenden Dokumente zu erhalten.",
+    "jsonItem": "Eingehende Nachrichten werden ausschließlich als JSON erwartet.",
+    "notIdle": "Eine Datenbank mit einem definierten Kafka-Sink-Task wird nicht inaktiv,<br/>damit eingehende Nachrichten fortlaufend verarbeitet werden."
+  },
+  "featureAvailability": {
+    "kafkaSink": "Kafka Sink"
+  }
+}

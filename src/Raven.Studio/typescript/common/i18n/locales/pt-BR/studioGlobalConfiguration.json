@@ -1,0 +1,38 @@
+{
+  "title": "Configuração do Studio",
+  "loadError": "Não foi possível carregar a configuração do Studio",
+  "environment": {
+    "label": "Ambiente do servidor",
+    "tagInfo": "Aplique uma <strong>tag</strong> ao Studio para indicar o ambiente do servidor.",
+    "noEffectInfo": "Isso não afeta nenhuma configuração nem recurso."
+  },
+  "replicationFactor": {
+    "label": "Fator de replicação padrão",
+    "defaultInfo": "Define o <strong>fator de replicação</strong> padrão ao criar um novo banco de dados.",
+    "clusterSizeInfo": "Se não for definido, será usado o número de nós do cluster.",
+    "addNodesInfo": "É sempre possível adicionar mais nós ao banco de dados depois de criado.",
+    "placeholder": "Tamanho do cluster (padrão)"
+  },
+  "tableFont": {
+    "label": "Fonte das tabelas",
+    "info": "Escolha a fonte usada para exibir dados em <strong>tabelas</strong> do Studio, incluindo IDs de documentos, valores de colunas e outros conteúdos tabulares."
+  },
+  "codeFont": {
+    "label": "Fonte do código",
+    "info": "Escolha a fonte usada para exibir <strong>código</strong> no Studio, incluindo editores de código e exemplos."
+  },
+  "fontPreview": "Visualização",
+  "fontPreviewColumns": {
+    "name": "Nome",
+    "active": "Ativo",
+    "city": "Cidade"
+  },
+  "collapseDocsSwitch": "Recolher os documentos ao abrir",
+  "usageStatsSwitch": "Ajudar a melhorar o Studio com a coleta de estatísticas de uso anônimas",
+  "about": {
+    "scope": "Esta é a tela de <strong>configuração do Studio em todo o servidor</strong>.",
+    "scopeDetails": "As opções de configuração do Studio disponíveis se aplicam a todos os bancos de dados do servidor.",
+    "environmentPerDatabase": "A tag de ambiente pode ser personalizada para cada banco de dados na tela de configuração do Studio do banco de dados.",
+    "docsLink": "Documentação - Configuração do cliente"
+  }
+}

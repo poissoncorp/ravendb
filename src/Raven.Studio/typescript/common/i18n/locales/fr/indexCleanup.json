@@ -1,0 +1,74 @@
+{
+    "title": "Nettoyage des index",
+    "loadError": "Impossible de charger les données de nettoyage des index",
+    "about": {
+        "performance": "La maintenance de nombreux index peut réduire les performances. À chaque insertion, mise à jour ou suppression de données, les index correspondants doivent également être mis à jour, ce qui peut augmenter la latence d'écriture.",
+        "recommendations": "Pour remédier à ces problèmes de performances, RavenDB recommande une série d'actions afin d'optimiser le nombre d'index. Notez que lorsque vous fusionnez ou supprimez des index, vous devez mettre à jour la référence à l'index dans votre application.",
+        "docsLink": "Documentation - Nettoyage des index"
+    },
+    "featureAvailability": {
+        "indexCleanup": "Nettoyage des index"
+    },
+    "nav": {
+        "mergeIndexesAlt": "Fusionner les index",
+        "mergeIndexes": "Fusionner<br/>les index",
+        "removeSubindexesAlt": "Supprimer les sous-index",
+        "removeSubindexes": "Supprimer<br/>les sous-index",
+        "removeUnusedAlt": "Supprimer les index inutilisés",
+        "removeUnused": "Supprimer <br/>les index inutilisés",
+        "unmergeableAlt": "Index non fusionnables",
+        "unmergeable": "Index non<br/>fusionnables",
+        "mergeSuggestionsErrorsAlt": "Erreurs des suggestions de fusion",
+        "mergeSuggestionsErrors": "Erreurs des suggestions<br/>de fusion"
+    },
+    "columns": {
+        "indexName": "Nom de l'index",
+        "lastQueryTime": "Dernière requête",
+        "lastIndexingTime": "Dernière indexation"
+    },
+    "mergeIndexes": {
+        "title": "Fusionner les index",
+        "description": "Regrouper plusieurs index aux objectifs similaires en un seul index peut réduire le nombre de parcours des données.<br/>Une fois la définition d'index fusionné <strong>NOUVELLE</strong> créée, les index d'origine peuvent être supprimés.",
+        "empty": "Aucun index à fusionner",
+        "reviewButton": "Examiner la fusion suggérée"
+    },
+    "removeSubindexes": {
+        "title": "Supprimer les sous-index",
+        "description": "Si un index est entièrement couvert par un autre index (c.-à-d. que tous ses champs figurent dans l'index plus large), le conserver n'apporte aucun avantage et ajoute une charge inutile. Vous pouvez supprimer l'index inclus sans perdre aucun bénéfice d'optimisation des requêtes.",
+        "empty": "Aucun sous-index",
+        "deleteButton": "Supprimer les sous-index sélectionnés",
+        "subindex": "Sous-index",
+        "containingIndex": "Index englobant",
+        "lastQueryTime": "Dernière requête (sous-index)",
+        "lastIndexingTime": "Dernière indexation (sous-index)"
+    },
+    "removeUnused": {
+        "title": "Supprimer les index inutilisés",
+        "description": "Les index inutilisés consomment tout de même des ressources. Les index qui n'ont pas été interrogés depuis plus d'une semaine sont listés ci-dessous. Examinez la liste et envisagez de supprimer les index inutiles.",
+        "empty": "Aucun index inutilisé",
+        "deleteButton": "Supprimer les index sélectionnés",
+        "unusedIndex": "Index inutilisé"
+    },
+    "unmergeable": {
+        "title": "Index non fusionnables",
+        "description": "Les index suivants ne peuvent pas être fusionnés. Consultez la raison précise indiquée pour chaque index.",
+        "empty": "Aucun index non fusionnable",
+        "reason": "Raison de la non-fusion"
+    },
+    "mergeSuggestionsErrors": {
+        "title": "Erreurs des suggestions de fusion",
+        "description": "Les erreurs suivantes sont survenues lors de la création des suggestions de fusion d'index.",
+        "error": "Erreur",
+        "hideDetails": "Masquer les détails",
+        "showDetails": "Afficher les détails",
+        "copied": "L'erreur a été copiée dans le presse-papiers"
+    },
+    "deleteConfirm": {
+        "title_one": "Supprimer l'index ?",
+        "title_many": "Supprimer les index ?",
+        "title_other": "Supprimer les index ?",
+        "success_one": "{{count}} index supprimé",
+        "success_many": "{{count}} index supprimés",
+        "success_other": "{{count}} index supprimés"
+    }
+}

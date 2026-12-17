@@ -1,0 +1,16 @@
+{
+    "selectAll": "Alle auswählen",
+    "atLeastOneColumn": "Wählen Sie mindestens eine Spalte aus.",
+    "customColumn": {
+        "parseError": "Fehler beim Parsen der Bindung:",
+        "bindingTitle": "Bindungsausdruck eingeben, z. B. this.ShipTo.City",
+        "bindingPlaceholder": "Bindung",
+        "aliasPlaceholder": "Alias",
+        "unableToParse": "Der Bindungsausdruck konnte nicht geparst werden."
+    },
+    "addCustomColumn": "Benutzerdefinierte Spalte hinzufügen",
+    "resetTitle": "Sichtbare Spalten und ihre Reihenfolge auf den Standard zurücksetzen",
+    "reset": "Auf Standard zurücksetzen",
+    "close": "Schließen",
+    "apply": "Übernehmen"
+}

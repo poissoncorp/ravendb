@@ -1,0 +1,33 @@
+{
+    "title": "將文件還原到修訂",
+    "revertButton": "還原",
+    "revertTooltip_all": "將所有集合的文件還原到指定時間點",
+    "revertTooltip_selected": "將所選集合的文件還原到指定時間點",
+    "confirmTitle": "確定要將文件狀態還原到 {{pointInTime}} 嗎？",
+    "backLink": "返回修訂檢視",
+    "backLinkTitle": "前往文件修訂檢視",
+    "pointInTime": {
+        "label": "時間點",
+        "placeholder": "選取時間點",
+        "localAddon": "本機"
+    },
+    "timeWindow": {
+        "label": "時間範圍",
+        "placeholder": "預設（{{value}}）",
+        "units": {
+            "minutes": "分鐘",
+            "hours": "小時",
+            "days": "天"
+        }
+    },
+    "about": {
+        "intro": "在此檢視中，可將文件還原到其在指定<strong>時間點</strong>時的修訂。<br/>可以還原所有集合的文件，也可以只還原所選集合的文件。",
+        "timeWindow": "<strong>時間範圍</strong>參數用於效能最佳化：由於修訂不依日期排序，遇到範圍之外的已版本化文件時，還原程序會停止。",
+        "effects": "根據指定的<strong>時間點</strong>，<br/>執行還原時將套用以下規則：",
+        "modifiedItem": "在時間點 <code>{{pointInTime}}</code> 之後<strong><em>修改</em></strong>的文件，將透過建立新修訂還原到 <code>{{pointInTime}}</code> 之前的最新版本。",
+        "limitItem": "如果集合設有最大修訂數上限，且所有修訂都是在時間點 <code>{{pointInTime}}</code> 之後<strong><em>建立</em></strong>的，則使用最舊的修訂。",
+        "createdItem": "在時間點 <code>{{pointInTime}}</code> 之後<strong><em>建立</em></strong>的文件，將移至<strong><em>修訂資源回收筒</em></strong>。",
+        "remainingItem": "其餘文件不會被修改。",
+        "docsLink": "說明文件 - 將文件還原到修訂"
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "license": {
+        "type": {
+            "none": "ライセンスなし - AGPLv3 の制限が適用されます",
+            "invalid": "無効なライセンス",
+            "cloudFree": "Cloud Free",
+            "cloudDeveloper": "Cloud Developer",
+            "cloudProduction": "Cloud Production",
+            "cloud": "Cloud"
+        },
+        "expirationDate": "{{date}} UTC",
+        "expirationInfo_expired": "ライセンスは {{date}} UTC (現地時間 {{localDate}}) に期限切れになりました。",
+        "expirationInfo_active": "ライセンスは {{date}} UTC (現地時間 {{localDate}}) の終了時に期限切れになります。",
+        "shortDescription_limited_other": "{{count}} コア、{{maxMemory}} GB RAM、最大クラスターサイズ: {{maxClusterSize}}",
+        "shortDescription_unlimitedMemory_other": "{{count}} コア、メモリ無制限、最大クラスターサイズ: {{maxClusterSize}}",
+        "shortDescription_unlimitedClusterSize_other": "{{count}} コア、{{maxMemory}} GB RAM、最大クラスターサイズ: 無制限",
+        "shortDescription_unlimited_other": "{{count}} コア、メモリ無制限、最大クラスターサイズ: 無制限",
+        "support": {
+            "community": "Community",
+            "production": "Production",
+            "professional": "Professional",
+            "partial": "Partial"
+        },
+        "statusTooltip": {
+            "none": "ライセンスなし - AGPLv3 の制限が適用されます",
+            "invalid": "無効なライセンス",
+            "expired": "ライセンスの期限が切れています",
+            "valid": "有効なライセンス"
+        }
+    }
+}

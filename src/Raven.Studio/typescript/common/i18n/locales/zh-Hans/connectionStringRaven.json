@@ -1,0 +1,16 @@
+{
+  "nameLabel": "名称",
+  "nameTitle": "为此连接字符串输入任意名称",
+  "namePlaceholder": "输入连接字符串的名称",
+  "databaseLabel": "数据库",
+  "databasePlaceholder": "输入连接字符串使用的数据库",
+  "databaseTitle": "目标数据库",
+  "discoveryUrls": {
+    "label": "发现 URL",
+    "placeholder": "输入要添加的发现 URL",
+    "addButton": "添加 URL",
+    "testFailedTitle": "连接测试失败！",
+    "removeTitle": "移除 URL",
+    "testTitle": "测试 URL 连接"
+  }
+}

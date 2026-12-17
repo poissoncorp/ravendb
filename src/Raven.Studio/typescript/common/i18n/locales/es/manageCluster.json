@@ -1,0 +1,95 @@
+{
+  "addNode": "Agregar nodo al clúster",
+  "bootstrapTitle": "Haz clic para inicializar el clúster",
+  "bootstrap": "Inicializar clúster",
+  "cores": {
+    "available": "Núcleos disponibles:",
+    "assigned": "Asignados:",
+    "assignedTitle": "Total de núcleos de CPU asignados",
+    "licensed": "Con licencia:",
+    "licensedTitle": "Total de núcleos con licencia",
+    "cluster": "Clúster",
+    "clusterTitle": "Total de núcleos del clúster"
+  },
+  "term": "Término:",
+  "passive": {
+    "state": "El servidor en ejecución está en <strong>estado Passive</strong> y aún no forma parte de un clúster.",
+    "bootstrapOptions": "Para <strong>inicializar un clúster</strong> puedes hacer una de estas cosas:",
+    "createDatabase": "Crear una base de datos",
+    "bootstrapCluster": "Inicializar el clúster (consulta el botón de arriba)",
+    "addNode": "Agregar otro nodo (consulta el botón de arriba), de modo que ambos nodos formen parte del clúster",
+    "registerLicense": "Registrar una licencia (si aún no está registrada) en la <a target='_blank' href='{{aboutViewUrl}}'>vista Acerca de</a>"
+  },
+  "node": {
+    "tag": "ETIQUETA",
+    "name": "Nodo {{nodeTag}}",
+    "type": "TIPO",
+    "promoteTitle": "Promover el Watcher para que sea Member o Promotable",
+    "promote": "Promover",
+    "demoteTitle": "Degradar el nodo del clúster a Watcher",
+    "demote": "Degradar",
+    "operations": "Operaciones",
+    "toggleDropdown": "Mostrar u ocultar el menú",
+    "reassignCores": "Reasignar núcleos",
+    "stepDown": "Ceder liderazgo",
+    "forceTimeout": "Forzar tiempo de espera",
+    "removeTitle": "Quitar nodo del clúster",
+    "address": "DIRECCIÓN",
+    "cores": "NÚCLEOS",
+    "assignedCoresLimitTitle": "Límite de núcleos de CPU asignados",
+    "totalCoresTitle": "Número total de núcleos de CPU",
+    "memory": "MEMORIA",
+    "memoryInGb": "{{value}} GB",
+    "installedMemoryTitle": "Memoria total instalada en el equipo",
+    "version": "VERSIÓN",
+    "versionTitle": "Versión del servidor instalada en este nodo: {{version}}",
+    "os": "SO",
+    "error": "Error: {{error}}",
+    "showDetails": "Mostrar detalles",
+    "errorDetailsTitle": "Detalles del error. Nodo: {{nodeTag}}"
+  },
+  "confirm": {
+    "title": "¿Seguro?",
+    "promote": "¿Promover el nodo actual para que sea Member o Promotable?",
+    "promoteButton": "Sí, promover",
+    "demote": "¿Degradar el nodo actual a Watcher?",
+    "demoteButton": "Sí, degradar",
+    "stepDown": "¿Hacer que el Leader actual ceda el liderazgo?",
+    "stepDownButton": "Ceder liderazgo",
+    "remove": "¿Quitar {{serverUrl}} del clúster?",
+    "removeButton": "Quitar",
+    "forceTimeout": "¿Forzar el tiempo de espera del Leader?",
+    "forceTimeoutButton": "Sí, forzar"
+  },
+  "topology": {
+    "title": "Topología del clúster",
+    "clusterDebugTitle": "Ir a la vista de depuración del clúster",
+    "clusterDebug": "Depuración del clúster",
+    "guideTitle": "Ir a la documentación de la vista del clúster",
+    "guide": "Guía del clúster"
+  },
+  "legend": {
+    "title": "LEYENDA:",
+    "nodeType": "TIPO DE NODO",
+    "connectionStatus": "ESTADO DE LA CONEXIÓN",
+    "activeConnection": "Conexión activa",
+    "brokenConnection": "Conexión interrumpida"
+  },
+  "nodeTypes": {
+    "leader": "Leader",
+    "watcher": "Watcher",
+    "member": "Member",
+    "promotable": "Promotable"
+  },
+  "assignCores": {
+    "close": "Cerrar",
+    "title": "Escribe el número de núcleos que usará el nodo {{nodeTag}}",
+    "maxCores": "Máximo de núcleos que se usarán:",
+    "maxCoresPlaceholder": "Máximo de núcleos que se usarán",
+    "utilizedCores": "Núcleos en uso:",
+    "availableCores": "Núcleos disponibles en el nodo:",
+    "warning_one": "Se cederá hasta {{count}} núcleo del límite de la licencia del clúster",
+    "warning_many": "Se cederán hasta {{count}} núcleos del límite de la licencia del clúster",
+    "warning_other": "Se cederán hasta {{count}} núcleos del límite de la licencia del clúster"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "cancelTitle": "Volver a la vista de analizadores personalizados a nivel de servidor",
+  "loadFromFileTitle": "Cargar analizador personalizado desde un archivo",
+  "heading_new": "Nuevo analizador personalizado a nivel de servidor",
+  "heading_edit": "Editar analizador personalizado a nivel de servidor",
+  "nameLabel": "Nombre del analizador",
+  "namePlaceholder": "Escribe un nombre para el analizador a nivel de servidor",
+  "codeLabel": "Código:"
+}

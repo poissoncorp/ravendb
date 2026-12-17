@@ -1,0 +1,16 @@
+{
+  "intro": "此操作会向数据库填充多个集合、.json 文档、索引，以及时间序列、计数器、附件和修订等文档扩展数据。",
+  "docsInfo": "<a>RavenDB 帮助文档</a>中的大量示例都基于这些示例数据。这是熟悉 RavenDB 功能并用数据进行试验的简单有效的方式。",
+  "createButton_idle": "创建示例数据",
+  "createButton_success": "示例数据已创建",
+  "requiresEmptyDatabase": "需要空数据库",
+  "goToDocuments": "转到文档",
+  "codeSample": {
+    "toggle_show": "显示 C# 类",
+    "toggle_hide": "隐藏 C# 类",
+    "title": "示例数据 C# 代码",
+    "copy": "复制 C# 类",
+    "copied": "C# 类已复制到剪贴板。",
+    "loadError": "无法加载示例数据类"
+  }
+}

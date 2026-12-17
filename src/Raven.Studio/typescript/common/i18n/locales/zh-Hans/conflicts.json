@@ -1,0 +1,24 @@
+{
+  "pickDocument": "选择要解决的冲突文档",
+  "resolvingConflictFor": "正在解决冲突：{{documentId}}",
+  "showDetails": "显示详细信息",
+  "hideDetails": "隐藏详细信息",
+  "useThis": "使用此项",
+  "useThisTitle": "点击以使用此文档解决冲突",
+  "copyDocumentTitle": "复制文档",
+  "documentSize": "文档大小",
+  "documentSizeUnknown": "无法计算",
+  "changeVector": "Change Vector：",
+  "documentRemoved": "文档已被移除。",
+  "resolveAndSave": "解决并保存",
+  "noConflicts": "未找到冲突。",
+  "documentCopied": "文档已复制到剪贴板",
+  "conflictMarkersPresent": "文档包含冲突标记",
+  "documentNotFound": "无法找到冲突文档：{{documentId}}。冲突可能已解决。",
+  "loadFailed": "无法加载冲突",
+  "columns": {
+    "document": "文档",
+    "conflictsPerDocument": "每个文档的冲突数",
+    "lastModified": "上次修改时间"
+  }
+}

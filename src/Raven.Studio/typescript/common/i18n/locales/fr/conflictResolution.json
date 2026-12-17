@@ -1,0 +1,45 @@
+{
+    "title": "Résolution des conflits",
+    "loadError": "Impossible de charger la résolution des conflits",
+    "finishEditingHint": "Terminez la modification de tous les scripts avant d'enregistrer",
+    "addScriptButton": "Ajouter",
+    "addScriptTitle": "Ajouter un script de résolution de conflits",
+    "scriptsHeading": "Scripts par collection",
+    "noScripts": "Aucun script n'a été défini",
+    "resolveToLatestSwitch": "Si aucun script n'est défini pour une collection, résoudre le conflit avec la dernière version",
+    "script": {
+        "collectionNameFallback": "Nom de la collection",
+        "notSaved": "Le script n'a pas encore été enregistré",
+        "lastModified": "Dernière modification",
+        "newMark": "(nouveau)",
+        "collectionLabel": "Collection",
+        "collectionPlaceholder": "Sélectionnez une collection (ou saisissez-en une nouvelle)",
+        "scriptLabel": "Script",
+        "syntaxButton": "Syntaxe",
+        "submit_add": "Ajouter",
+        "submit_update": "Mettre à jour",
+        "submitTitle_add": "Ajouter le script",
+        "submitTitle_update": "Mettre à jour le script",
+        "discard": "Abandonner",
+        "discardTitle": "Abandonner les modifications",
+        "editTitle": "Modifier ce script",
+        "deleteTitle": "Supprimer ce script",
+        "hideTitle": "Masquer ce script",
+        "showTitle": "Afficher ce script",
+        "nameUsed": "Ce nom de collection est déjà utilisé"
+    },
+    "syntax": {
+        "conflictedDocuments": "Documents en conflit",
+        "script": "Script",
+        "result": "Résultat de la résolution du conflit"
+    },
+    "about": {
+        "intro": "RavenDB accepte les écritures sur n'importe quel nœud du cluster :<br/> un conflit peut donc survenir lorsque le même document est modifié simultanément sur deux nœuds différents.",
+        "behavior": "Dans cette vue, vous pouvez <strong>définir le comportement du serveur</strong> en cas de conflit entre documents.<br/>Lorsqu'un conflit est détecté, le serveur tente de le résoudre selon le déroulement suivant :",
+        "scriptItem": "Si un script de résolution (une fonction JavaScript) est défini pour la collection,<br/> il est utilisé pour résoudre le conflit.<br/> Consultez les variables de script disponibles et des exemples dans le lien de documentation.",
+        "noScriptItem": "Sinon, lorsqu'aucun script n'est défini :",
+        "latestOnItem": "Si l'option « <strong>Résoudre avec la dernière version</strong> » est activée :<br/>le serveur résout le conflit avec la dernière version du document.",
+        "latestOffItem": "Si l'option est désactivée :<br/> le conflit n'est pas résolu automatiquement.<br/> Vous pouvez le résoudre manuellement depuis la <a>vue Conflits</a> de Studio.",
+        "docsLink": "Documentation - Résolution des conflits"
+    }
+}

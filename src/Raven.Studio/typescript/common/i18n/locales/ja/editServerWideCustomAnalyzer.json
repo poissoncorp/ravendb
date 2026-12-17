@@ -1,0 +1,9 @@
+{
+  "cancelTitle": "サーバー全体のカスタムアナライザーの画面に戻る",
+  "loadFromFileTitle": "ファイルからカスタムアナライザーを読み込む",
+  "heading_new": "新しいサーバー全体のカスタムアナライザー",
+  "heading_edit": "サーバー全体のカスタムアナライザーを編集",
+  "nameLabel": "アナライザー名",
+  "namePlaceholder": "サーバー全体のアナライザーの名前を入力",
+  "codeLabel": "コード:"
+}

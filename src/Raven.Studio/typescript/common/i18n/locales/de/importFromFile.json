@@ -1,0 +1,234 @@
+{
+    "title": "Daten aus einer .ravendbdump-Datei importieren",
+    "overwriteWarning": "Hinweis: Der Import überschreibt vorhandene Dokumente und Indizes.",
+    "importButton": "Datenbank importieren",
+    "commandButton": "Importbefehl verwenden",
+    "noIncludeWarning": "Hinweis: Mindestens eine Option zum Einschließen muss aktiviert sein.",
+    "selectAll": "Alle auswählen",
+    "deselectAll": "Alle abwählen",
+    "customize": "Anpassen",
+    "close": "Schließen",
+    "uploadInProgress": {
+        "title": "Upload läuft",
+        "message": "Bitte warten Sie, bis der Upload abgeschlossen ist.",
+        "okButton": "OK"
+    },
+    "importErrors": {
+        "invalidOptions": "Ungültige Importoptionen",
+        "nextOperationId": "Die nächste Task-ID konnte nicht abgerufen werden."
+    },
+    "sections": {
+        "selectFile": "Zu importierende Datei auswählen",
+        "dataToImport": "Zu importierende Daten",
+        "collectionsToImport": "Zu importierende Collections",
+        "documentsAndExtensions": "Dokumente und Erweiterungen",
+        "configurationToImport": "Zu importierende Konfiguration",
+        "databaseEntities": "Datenbankentitäten",
+        "databaseSettings": "Datenbankeinstellungen",
+        "importProcessing": "Importverarbeitung und Sicherheit"
+    },
+    "selectFile": {
+        "backupFile": "Die ausgewählte Datei ist eine <strong>RavenDB-Backup-Datei</strong>. Um Daten aus einer RavenDB-Backup-Datei wiederherzustellen, verwenden Sie die Option <strong>Wiederherstellen</strong> (unter „Neue Datenbank erstellen“).",
+        "licenseRestrictions": {
+            "title": "Einige Daten werden möglicherweise nicht importiert",
+            "description": "Ihre Lizenz enthält die folgenden Funktionen nicht. Zugehörige Daten in dieser Datei werden automatisch übersprungen.",
+            "upgrade": "Wechseln Sie auf einen höheren Plan, um diese Daten mit zu importieren. <a>Lizenzvergleich ansehen <icon/></a>"
+        },
+        "minPeriod": {
+            "title": "Häufigkeit durch Ihre Lizenz begrenzt",
+            "description": "Ihre Lizenz begrenzt die Häufigkeit der folgenden Einstellungen. Enthält diese Datei eine kürzere Häufigkeit, schlägt der gesamte Import fehl. Deaktivieren Sie eine Einstellung, um sie vom Import auszunehmen.",
+            "setting_one": "{{label}} (mind. {{count}} Stunde)",
+            "setting_other": "{{label}} (mind. {{count}} Stunden)"
+        },
+        "otherRestrictions": {
+            "title": "Einige Daten können nicht importiert werden",
+            "description": "Die folgenden Funktionen sind für diese Datenbank oder für Ihr Zertifikat nicht verfügbar. Zugehörige Daten in dieser Datei werden automatisch übersprungen."
+        }
+    },
+    "data": {
+        "chooseCollections": "Zu importierende Collections auswählen",
+        "importAllCollections": "Alle Collections importieren",
+        "customizeCollections": "Importierte Collections anpassen",
+        "selectDocuments": "Dokumente und Erweiterungen auswählen",
+        "includeDocuments": "Dokumente einschließen",
+        "includeAttachments": "Anhänge einschließen",
+        "includeCounters": "Zähler einschließen",
+        "includeRevisions": "Revisionen einschließen",
+        "includeTimeSeries": "Zeitreihen einschließen",
+        "includeTimeSeriesDeletedRanges": "Gelöschte Bereiche von Zeitreihen einschließen",
+        "includeLegacyAttachments": "Ältere Anhänge einschließen",
+        "includeDocumentsTombstones": "Tombstones von Dokumenten einschließen",
+        "includeArtificialDocuments": "Künstliche Dokumente einschließen",
+        "artificialDocumentsInfo": "Der Import künstlicher Dokumente kann bei Map-Reduce-Indizes mit OutputReduceToCollection zu Importfehlern führen.",
+        "includeArchivedDocuments": "Archivierte Dokumente einschließen",
+        "includeExpiredDocuments": "Abgelaufene Dokumente einschließen",
+        "includeConflicts": "Konflikte einschließen",
+        "includeCompareExchange": "Compare Exchange einschließen",
+        "includeCompareExchangeTombstones": "Tombstones von Compare Exchange einschließen",
+        "includeSubscriptions": "Subscriptions einschließen",
+        "withoutDocumentsWarning": "Sie importieren folgende Daten, ohne die Dokumente einzuschließen: {{items}}. Die Dokumente werden benötigt, wenn Sie diese Exportdatei in eine andere Datenbank importieren.",
+        "withoutDocumentsItems": {
+            "counters": "Zähler",
+            "timeSeries": "Zeitreihen",
+            "revisions": "Revisionen"
+        }
+    },
+    "collections": {
+        "namePlaceholder": "Collection-Namen aus der importierten Datei eingeben",
+        "addButton": "Hinzufügen",
+        "nameHeader": "Collection-Name",
+        "empty": "Keine Collections hinzugefügt. Geben Sie oben einen Collection-Namen aus der importierten Datei ein und klicken Sie auf „Hinzufügen“.",
+        "removeTitle": "Collection entfernen",
+        "nameRequired": "Geben Sie einen Collection-Namen ein",
+        "nameDuplicate": "Diese Collection steht bereits in der Liste"
+    },
+    "configuration": {
+        "selectEntities": "Datenbankentitäten auswählen",
+        "includeIndexes": "Indizes einschließen",
+        "includeIndexHistory": "Indexverlauf einschließen",
+        "removeAnalyzers": "Analyzer entfernen",
+        "includeIdentities": "Identities einschließen",
+        "includeTasks": "Connection-Strings und laufende Tasks einschließen",
+        "resetToDefault": "Auf Standard zurücksetzen",
+        "ongoingTasks": "Laufende Tasks",
+        "selectAllOngoingTasks": "Alle laufenden Tasks auswählen",
+        "missingConnectionString": "Dieser Task ist ohne seinen Connection-String ausgewählt. Er wird importiert, läuft aber erst, wenn in dieser Datenbank ein passender Connection-String vorhanden ist.",
+        "connectionStrings": "Connection-Strings",
+        "selectAllConnectionStrings": "Alle Connection-Strings auswählen",
+        "tasksDisabledInfo": "Importierte laufende Tasks sind standardmäßig deaktiviert.",
+        "selectSettings": "Datenbankeinstellungen auswählen",
+        "importAllSettings": "Alle Einstellungen importieren",
+        "settingName": "Name der Einstellung",
+        "selectAllSettings": "Alle Datenbankeinstellungen auswählen"
+    },
+    "processing": {
+        "transformation": "Datentransformation und Integrität",
+        "useTransformScript": "Transformationsskript verwenden",
+        "transformScriptInfo": "Transformationsskripte werden in JavaScript geschrieben",
+        "optimization": "Importoptimierung und Sicherheit",
+        "setMaxReadOps": "Maximale Leseoperationen pro Sekunde festlegen",
+        "maxReadOpsPlaceholder": "Maximale Leseoperationen pro Sekunde",
+        "isEncrypted": "Importierte Datei ist verschlüsselt",
+        "keyPlaceholder": "Schlüssel",
+        "keyHint": "Verschlüsselungsschlüssel (Base64-codiert)"
+    },
+    "validation": {
+        "fileRequired": "Wählen Sie eine Datei zum Importieren aus",
+        "snapshotFile": "Die ausgewählte Datei ist ein RavenDB-Snapshot und kann nicht importiert werden. Um Daten aus einem RavenDB-Snapshot wiederherzustellen, verwenden Sie die Option „Wiederherstellen“ (unter „Neue Datenbank erstellen“).",
+        "transformScriptRequired": "Wenn das Transformationsskript aktiviert ist, ist es erforderlich",
+        "invalidJavaScript": "Ungültiges JavaScript: {{message}}",
+        "minValue": "Der Wert muss mindestens 1 sein",
+        "valueRequired": "Ein Wert ist erforderlich",
+        "encryptionKeyRequired": "Ein Verschlüsselungsschlüssel ist erforderlich"
+    },
+    "labels": {
+        "archivedDocuments": "Archivierte Dokumente",
+        "databaseSettings": {
+            "settings": "Einstellungen",
+            "conflictSolverConfig": "Konfiguration der Konfliktlösung",
+            "client": "Client-Konfiguration",
+            "revisions": "Revisionskonfiguration",
+            "refresh": "Dokumentaktualisierung",
+            "expiration": "Dokumentablauf",
+            "documentsCompression": "Dokumentkomprimierung",
+            "schemaValidation": "Dokumentschema",
+            "dataArchival": "Datenarchivierung",
+            "timeSeries": "Zeitreihenkonfiguration",
+            "sorters": "Benutzerdefinierte Sorter",
+            "analyzers": "Benutzerdefinierte Analyzer",
+            "postgreSqlIntegration": "PostgreSQL-Integration"
+        },
+        "ongoingTasks": {
+            "periodicBackups": "Periodische Backups",
+            "externalReplications": "Externe Replikationen",
+            "ravenEtls": "RavenDB-ETL-Tasks",
+            "sqlEtls": "SQL-ETL-Tasks",
+            "snowflakeEtls": "Snowflake-ETL-Tasks",
+            "olapEtls": "OLAP-ETL-Tasks",
+            "elasticSearchEtls": "Elasticsearch-ETL-Tasks",
+            "queueEtls": "Queue-ETL-Tasks (Kafka, RabbitMQ, Azure Queue Storage, Amazon SQS)",
+            "hubReplications": "Replication Hubs",
+            "sinkReplications": "Replication Sinks",
+            "embeddingsGeneration": "Embeddings-Generierung",
+            "genAi": "GenAI",
+            "cdcSinks": "CDC Sinks",
+            "aiAgents": "KI-Agenten",
+            "remoteAttachments": "Remote-Anhänge"
+        },
+        "connectionStrings": {
+            "ravenConnectionStrings": "RavenDB-Connection-Strings",
+            "sqlConnectionStrings": "SQL-Connection-Strings",
+            "snowflakeConnectionStrings": "Snowflake-Connection-Strings",
+            "olapConnectionStrings": "OLAP-Connection-Strings",
+            "elasticSearchConnectionStrings": "Elasticsearch-Connection-Strings",
+            "queueConnectionStrings": "Queue-Connection-Strings (Kafka, RabbitMQ, Azure Queue Storage, Amazon SQS)",
+            "aiConnectionStrings": "KI-Connection-Strings"
+        }
+    },
+    "restrictionTooltips": {
+        "license": "Diese Daten werden nicht importiert, da die Funktion nicht in Ihrer Lizenz enthalten ist: {{label}}",
+        "sharding": "Bei Datenbanken mit Sharding nicht unterstützt, daher nicht importiert: {{label}}",
+        "access": "Die Berechtigungen Ihres Zertifikats reichen für den Import nicht aus: {{label}}"
+    },
+    "licenseLimitWarnings": {
+        "subscriptions_database": "Ihre Lizenz erlaubt höchstens {{perDatabase}} Subscriptions pro Datenbank. Der Import weiterer Subscriptions schlägt fehl.",
+        "subscriptions_cluster": "Ihre Lizenz erlaubt höchstens {{perCluster}} Subscriptions pro Cluster. Der Import weiterer Subscriptions schlägt fehl.",
+        "subscriptions_databaseAndCluster": "Ihre Lizenz erlaubt höchstens {{perDatabase}} Subscriptions pro Datenbank und {{perCluster}} pro Cluster. Der Import weiterer Subscriptions schlägt fehl.",
+        "customSorters_database": "Ihre Lizenz erlaubt höchstens {{perDatabase}} benutzerdefinierte Sorter pro Datenbank. Der Import weiterer Sorter schlägt fehl.",
+        "customSorters_cluster": "Ihre Lizenz erlaubt höchstens {{perCluster}} benutzerdefinierte Sorter pro Cluster. Der Import weiterer Sorter schlägt fehl.",
+        "customSorters_databaseAndCluster": "Ihre Lizenz erlaubt höchstens {{perDatabase}} benutzerdefinierte Sorter pro Datenbank und {{perCluster}} pro Cluster. Der Import weiterer Sorter schlägt fehl.",
+        "customAnalyzers_database": "Ihre Lizenz erlaubt höchstens {{perDatabase}} benutzerdefinierte Analyzer pro Datenbank. Der Import weiterer Analyzer schlägt fehl.",
+        "customAnalyzers_cluster": "Ihre Lizenz erlaubt höchstens {{perCluster}} benutzerdefinierte Analyzer pro Cluster. Der Import weiterer Analyzer schlägt fehl.",
+        "customAnalyzers_databaseAndCluster": "Ihre Lizenz erlaubt höchstens {{perDatabase}} benutzerdefinierte Analyzer pro Datenbank und {{perCluster}} pro Cluster. Der Import weiterer Analyzer schlägt fehl."
+    },
+    "command": {
+        "title": "Importbefehl",
+        "description": "Wählen Sie Ihre Shell aus und kopieren Sie den Befehl zum Importieren des Datenbank-Dumps."
+    },
+    "result": {
+        "title": "Datenbankimport",
+        "date": "Datum",
+        "duration": "Dauer",
+        "status": "Status",
+        "shardProgressInfo": "Der Bericht enthält nur den Fortschritt von Shard #{{shardNumber}}. Der vollständige Bericht ist verfügbar, sobald der Vorgang für alle Shards abgeschlossen ist.",
+        "operationStatus": {
+            "completed": "Abgeschlossen",
+            "failed": "Fehlgeschlagen",
+            "canceled": "Abgebrochen",
+            "inProgress": "In Bearbeitung"
+        },
+        "columns": {
+            "status": "Status",
+            "read": "Gelesen",
+            "skipped": "Übersprungen",
+            "errors": "Fehler"
+        },
+        "rows": {
+            "databaseRecord": "Database Record",
+            "documents": "Dokumente",
+            "attachments": "Anhänge",
+            "counters": "Zähler",
+            "timeSeries": "Zeitreihen",
+            "tombstones": "Tombstones",
+            "revisions": "Revisionen",
+            "conflicts": "Konflikte",
+            "indexes": "Indizes",
+            "identities": "Identities",
+            "compareExchange": "Compare Exchange",
+            "compareExchangeTombstones": "Compare-Exchange-Tombstones",
+            "subscriptions": "Subscriptions",
+            "timeSeriesDeletedRanges": "Gelöschte Bereiche von Zeitreihen"
+        },
+        "rowStatus": {
+            "skipped": "Übersprungen",
+            "processedWithErrors": "Mit Fehlern verarbeitet",
+            "processed": "Verarbeitet",
+            "processing": "Wird verarbeitet",
+            "pending": "Ausstehend",
+            "notProcessed": "Nicht verarbeitet"
+        },
+        "utcBadge": "Alle Datumsangaben in UTC",
+        "showDetails": "Details anzeigen",
+        "hideDetails": "Details ausblenden"
+    }
+}

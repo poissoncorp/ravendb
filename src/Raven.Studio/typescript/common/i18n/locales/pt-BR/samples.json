@@ -1,0 +1,21 @@
+{
+  "tabs": {
+    "sampleScripts": "Scripts de exemplo",
+    "methods": "Métodos",
+    "close": "Fechar",
+    "searchPlaceholder": "Pesquisar",
+    "searchBySignature": "Pesquisar por assinatura"
+  },
+  "methods": {
+    "noMatches": "Nenhum método disponível corresponde à pesquisa.",
+    "empty": "Nenhum método disponível.",
+    "signature": "Assinatura do método",
+    "description": "Descrição",
+    "returnType": "Tipo de retorno",
+    "exampleUsage": "Exemplo de uso"
+  },
+  "loadButton": {
+    "title": "Carregar no editor",
+    "label": "Carregar"
+  }
+}

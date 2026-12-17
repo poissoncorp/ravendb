@@ -1,0 +1,13 @@
+{
+    "checkDomainAvailabilityFailed": "无法检查域名可用性",
+    "claimDomainFailed": "无法获取域名信息",
+    "configureClusterNodeFailed": "无法配置集群节点",
+    "extractNodesInfoFailed": "无法获取配置参数",
+    "finishSetupFailed": "无法保存配置",
+    "getIpsInfoFailed": "无法获取 IP 信息",
+    "getSetupLocalNodeIpsFailed": "无法获取安装节点的 IP",
+    "getSetupParametersFailed": "无法获取安装参数",
+    "listHostsForCertificateFailed": "无法从证书获取 CN",
+    "loadAgreementFailed": "无法加载 Let's Encrypt 协议",
+    "registrationInfoFailed": "无法完成域名注册"
+}

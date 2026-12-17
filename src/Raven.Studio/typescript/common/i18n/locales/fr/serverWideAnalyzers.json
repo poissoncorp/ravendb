@@ -1,0 +1,27 @@
+{
+    "title": "Analyseurs à l'échelle du serveur",
+    "addButton": "Ajouter un analyseur personnalisé à l'échelle du serveur",
+    "heading": "Analyseurs personnalisés à l'échelle du serveur",
+    "loadError": "Impossible de charger les analyseurs personnalisés",
+    "empty": "Aucun analyseur personnalisé à l'échelle du serveur n'a été défini",
+    "item": {
+        "newNameFallback": "Nom du nouvel analyseur",
+        "saveButton": "Enregistrer les modifications",
+        "discardButton": "Abandonner",
+        "nameLabel": "Nom",
+        "namePlaceholder": "Saisissez le nom de l'analyseur",
+        "loadFromFile": "Charger depuis un fichier"
+    },
+    "about": {
+        "analyzers": "Les <strong>analyseurs</strong> sont utilisés par les index pour découper les champs d'index en tokens (termes).<br/>L'analyseur définit la façon dont le champ est découpé.<br/>Lors de l'interrogation d'un index, ces termes servent à définir les critères de recherche et à filtrer les résultats de la requête.",
+        "inThisView": "<strong>Dans cette vue</strong>, vous pouvez ajouter vos propres analyseurs en plus de ceux fournis avec RavenDB. Les analyseurs personnalisés ajoutés ici peuvent être utilisés par les index de TOUTES les bases de données de votre cluster.",
+        "provideCode": "Fournissez du code <code>C#</code> dans l'éditeur, ou téléversez-le depuis un fichier.",
+        "nameItem": "Le nom de l'analyseur doit être identique au nom de la classe de l'analyseur dans votre code.",
+        "inheritItem": "Hériter de <code>Lucene.Net.Analysis.Analyzer</code>",
+        "compilableItem": "Le code doit être compilable et inclure toutes les instructions <code>using</code> nécessaires.",
+        "docsLink": "Documentation - Analyseurs personnalisés"
+    },
+    "featureAvailability": {
+        "serverWide": "Analyseurs personnalisés à l'échelle du serveur"
+    }
+}

@@ -1,0 +1,22 @@
+{
+  "tombstonesCleanup": {
+    "nothingToCleanup": "没有需要清理的墓碑",
+    "success_other": "已清理 {{formattedCount}} 个墓碑",
+    "failed": "无法清理墓碑"
+  },
+  "loadBucketFailed": "无法加载分桶",
+  "loadBucketsReportFailed": "无法加载分桶报告",
+  "loadMemoryStatsFailed": "无法加载内存统计信息",
+  "loadThreadsRuntimeInfoFailed": "无法加载线程运行时信息",
+  "loadDetailedStorageReportFailed": "无法加载详细存储报告",
+  "loadStorageReportFailed": "无法加载存储报告",
+  "loadTombstonesStateFailed": "无法获取墓碑状态",
+  "promoteNodeFailed": "无法提升节点 {{nodeTag}}",
+  "transactionsRecording": {
+    "started": "已开始为数据库录制事务命令：{{databaseName}}",
+    "startFailed": "无法开始录制事务命令",
+    "stopped": "已停止录制事务命令",
+    "stopFailed": "无法停止录制事务命令"
+  },
+  "replayTransactionsFailed": "无法重放事务命令"
+}

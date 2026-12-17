@@ -1,0 +1,16 @@
+{
+  "intro": "此操作會向資料庫填入多個集合、.json 文件、索引，以及時間序列、計數器、附件和修訂等文件擴充資料。",
+  "docsInfo": "<a>RavenDB 說明文件</a>中的大量範例都基於這些範例資料。這是熟悉 RavenDB 功能並用資料進行實驗的簡單有效方式。",
+  "createButton_idle": "建立範例資料",
+  "createButton_success": "範例資料已建立",
+  "requiresEmptyDatabase": "需要空的資料庫",
+  "goToDocuments": "前往文件",
+  "codeSample": {
+    "toggle_show": "顯示 C# 類別",
+    "toggle_hide": "隱藏 C# 類別",
+    "title": "範例資料 C# 程式碼",
+    "copy": "複製 C# 類別",
+    "copied": "C# 類別已複製到剪貼簿。",
+    "loadError": "無法載入範例資料類別"
+  }
+}

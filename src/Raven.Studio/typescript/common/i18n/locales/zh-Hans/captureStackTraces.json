@@ -1,0 +1,22 @@
+{
+  "captureFor": "捕获堆栈跟踪范围：",
+  "scope": {
+    "server": "仅当前服务器",
+    "cluster": "整个集群"
+  },
+  "capture": "捕获",
+  "exportTitle": "将当前堆栈跟踪导出到文件",
+  "export": "导出",
+  "import": "导入",
+  "importTitle": "从文件导入堆栈跟踪",
+  "showFor": "显示堆栈跟踪：",
+  "node": "节点 {{nodeTag}}（{{nodeUrl}}）",
+  "unknownUrl": "<未知 URL>",
+  "loadFromPackageFailed": "无法从调试包加载堆栈跟踪：{{error}}",
+  "threads_other": "线程",
+  "cpu": "CPU",
+  "copyStackTitle": "将堆栈复制到剪贴板",
+  "stackTraceNotAvailable": "堆栈跟踪不可用",
+  "threadIdsAndMore_other": "[{{firstId}}、{{secondId}} 及另外 {{count}} 个] {{threadName}}",
+  "stackCopied": "堆栈跟踪已复制到剪贴板"
+}

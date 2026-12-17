@@ -1,0 +1,156 @@
+{
+  "minLevel": "Niveau min. :",
+  "settings": "Paramètres",
+  "download": "Télécharger",
+  "close": "Fermer",
+  "viewLogs": {
+    "title": "Logs de cette vue",
+    "paused": "En pause",
+    "bufferFullPopover": "Le buffer de logs est plein. Augmentez sa taille dans « Paramètres d'affichage » ou supprimez toutes les entrées.",
+    "resumeTitle": "Cliquer pour reprendre l'écriture dans les logs",
+    "pauseTitle": "Cliquer pour mettre les logs en pause",
+    "resume": "Reprendre",
+    "pause": "Pause",
+    "clear": "Effacer",
+    "monitorTitle": "Activer ou désactiver le suivi (tail -f)",
+    "monitor": "Suivi (tail -f)",
+    "export": "Exporter"
+  },
+  "diskLogs": {
+    "title": "Logs sur le disque"
+  },
+  "filterState": {
+    "active": "Des filtres sont actifs",
+    "notActive": "Aucun filtre actif"
+  },
+  "list": {
+    "searchPlaceholder": "Rechercher...",
+    "collapseAll": "Tout réduire",
+    "expandAll": "Tout développer",
+    "displaySettings": "Paramètres d'affichage",
+    "bufferFullAlert": "Le buffer de logs est plein. Augmentez sa taille dans « Paramètres d'affichage » ou <button>supprimez toutes les entrées</button>.",
+    "fieldNames": {
+      "threadId": "ID du thread",
+      "nodeTag": "Tag du nœud"
+    }
+  },
+  "tableValue": {
+    "null": "null",
+    "false": "false",
+    "true": "true"
+  },
+  "persistInfo": "S'il n'est pas enregistré, le niveau minimal sera réinitialisé après un redémarrage du serveur.",
+  "persistMinLevel": "Enregistrer le niveau minimal dans <code>settings.json</code>",
+  "persistConfiguration": "Enregistrer cette configuration dans <code>settings.json</code>",
+  "defaultFilterAction": {
+    "label": "Action de filtre par défaut",
+    "info": "Cette action <strong>ne s'applique pas</strong> lorsqu'aucun filtre n'est défini.<br/>Cette action <strong>s'applique</strong> dans les cas suivants :",
+    "noMatchItem": "Lorsqu'une entrée de log ne correspond à aucun filtre défini.",
+    "neutralItem": "Lorsqu'une entrée de log correspond à un filtre dont l'action est <code>Neutral</code>, à condition qu'aucun filtre suivant ne s'applique."
+  },
+  "filters": {
+    "label": "Filtres",
+    "addButton": "Ajouter un filtre"
+  },
+  "filterField": {
+    "minLevel": "Niveau minimal",
+    "maxLevel": "Niveau maximal",
+    "action": "Action",
+    "actionInfo": {
+      "intro": "L'action sélectionnée s'appliquera à toutes les entrées de log qui correspondent aux règles d'écriture des logs du filtre (condition + niveaux min. et max.) :",
+      "ignore": "<code>Ignore</code> : l'entrée de log ne sera pas écrite dans les logs.",
+      "ignoreFinal": "<code>IgnoreFinal</code> : l'entrée de log ne sera pas écrite dans les logs.<br/>Les filtres suivants qui ont les mêmes règles d'écriture des logs que ce filtre seront ignorés.",
+      "log": "<code>Log</code> : l'entrée de log sera écrite dans les logs.",
+      "logFinal": "<code>LogFinal</code> : l'entrée de log sera écrite dans les logs.<br/>Les filtres suivants qui ont les mêmes règles d'écriture des logs que ce filtre seront ignorés.",
+      "neutral": "<code>Neutral</code> : la décision revient au prochain filtre qui correspond à l'entrée de log. Si aucun autre filtre ne correspond, l'« Action de filtre par défaut » est appliquée."
+    },
+    "condition": "Condition",
+    "conditionInfo": {
+      "intro": "Cette expression sera évaluée pour chaque entrée de log.<br/>Quelques exemples :",
+      "database": "Entrées de log liées à la <strong>base de données « DB1 »</strong> :",
+      "databaseWithException": "Entrées de log de la <strong>base de données « DB2 »</strong> avec une <strong>exception</strong> :",
+      "index": "Entrées de log associées à l'<strong>index « MyIndex »</strong> :",
+      "logger": "Entrées de log d'un <strong>logger</strong> donné :",
+      "length": "Entrées de log qui dépassent une certaine longueur :",
+      "learnMore": "En savoir plus sur les conditions dans :"
+    },
+    "minLevelDisabled": "Le niveau minimal ne peut pas être supérieur au niveau maximal",
+    "maxLevelDisabled": "Le niveau maximal ne peut pas être inférieur au niveau minimal"
+  },
+  "diskDownload": {
+    "title": "Téléchargement - logs sur le disque",
+    "startDatePlaceholder": "Sélectionner la date de début",
+    "localAddon": "local",
+    "minimumDateTitle": "La date de fin minimale sera utilisée",
+    "useMinimumDate": "Utiliser la date de début minimale",
+    "endDatePlaceholder": "Sélectionner la date de fin",
+    "maximumDateTitle": "La date de fin maximale sera utilisée",
+    "useMaximumDate": "Utiliser la date de fin maximale",
+    "downloadStarted": "Votre téléchargement va commencer dans un instant..."
+  },
+  "diskSettings": {
+    "title": "Paramètres - logs sur le disque",
+    "enable": "Activer",
+    "selectAll": "Tout sélectionner",
+    "selectEventTypes": "Sélectionner les types d'événements",
+    "msAddon": "ms",
+    "bytesAddon": "octets",
+    "readOnly": "Lecture seule",
+    "readOnlyInfo": "Ces paramètres ne sont pas modifiables ici, mais peuvent être configurés dans la configuration du serveur.",
+    "readOnlyInfoSingle": "Ce paramètre n'est pas modifiable ici, mais peut être configuré dans la configuration du serveur.",
+    "currentMinLevel": "Niveau minimal actuel",
+    "table": {
+      "path": "Chemin",
+      "level": "Niveau",
+      "minLevel": "Niveau minimal",
+      "archiveAboveSize": "Archiver au-delà de la taille",
+      "maxArchivedDays": "Nombre maximal de jours d'archivage",
+      "maxArchivedFiles": "Nombre maximal de fichiers archivés",
+      "archiveFileCompression": "Compression des fichiers d'archive"
+    },
+    "logs": {
+      "title": "Logs",
+      "heading": "Définir les filtres et le niveau min.",
+      "minLevelInfo": "Seules les entrées de log de ce niveau ou d'un niveau supérieur seront écrites dans les logs, même si un filtre correspond à une entrée de niveau inférieur."
+    },
+    "auditLogs": {
+      "title": "Logs d'audit"
+    },
+    "microsoftLogs": {
+      "title": "Logs Microsoft",
+      "heading": "Définir le niveau min."
+    },
+    "trafficWatch": {
+      "title": "Traffic Watch",
+      "filterByChangeType": "Filtrer par type de modification",
+      "filterByStatusCode": "Filtrer par code d'état HTTP",
+      "selectStatusCodes": "Sélectionner les codes d'état",
+      "filterByDatabase": "Filtrer par base de données",
+      "selectDatabases": "Sélectionner les bases de données",
+      "filterByHttpMethod": "Filtrer par méthode HTTP",
+      "selectHttpMethods": "Sélectionner les méthodes HTTP",
+      "filterByCertificateThumbprint": "Filtrer par empreinte de certificat",
+      "certificateThumbprintPlaceholder": "Empreinte du certificat",
+      "addThumbprint": "Ajouter",
+      "minRequestSize": "Taille minimale de la requête",
+      "minRequestDuration": "Durée minimale de la requête",
+      "minDurationPlaceholder": "Durée minimale",
+      "minResponseSize": "Taille minimale de la réponse"
+    },
+    "eventListener": {
+      "title": "Écouteur d'événements",
+      "eventTypes": "Types d'événements",
+      "minDuration": "Durée minimale",
+      "minDurationPlaceholder": "Durée minimale en ms",
+      "allocationsLoggingInterval": "Intervalle d'écriture des allocations dans les logs",
+      "allocationsLoggingCount": "Nombre d'allocations à écrire dans les logs"
+    }
+  },
+  "displaySettings": {
+    "title": "Paramètres - affichage",
+    "maxLogsCount": "Nombre maximal de logs"
+  },
+  "viewSettings": {
+    "title": "Paramètres - logs de cette vue"
+  }
+}

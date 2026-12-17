@@ -1,0 +1,15 @@
+{
+    "instructions": "請執行下列操作，讓目的地伺服器信任來自此來源伺服器（工作的定義位置）的資料：",
+    "download": {
+        "start": "從此",
+        "source": "來源",
+        "beforeLink": "伺服器下載伺服器憑證（在",
+        "certificatesView": "憑證檢視",
+        "end": "中）。"
+    },
+    "upload": {
+        "start": "在",
+        "destination": "目的地",
+        "end": "伺服器的憑證檢視中上傳該憑證。"
+    }
+}

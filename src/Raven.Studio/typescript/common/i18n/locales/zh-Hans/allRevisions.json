@@ -1,0 +1,51 @@
+{
+  "revisionsItemsName": "修订",
+  "removeButton": "移除修订",
+  "removeSelectedButton_other": "移除 {{count}} 个修订",
+  "deleteConfirm": {
+    "title_other": "确定要删除所选的 <strong>({{count}})</strong> 个修订吗？",
+    "message": "此操作无法撤销。<br/>移除的修订将无法恢复。"
+  },
+  "removeSuccess_other": "已移除 {{count}} 个修订",
+  "filters": {
+    "collectionLabel": "按集合筛选",
+    "collectionPlaceholder": "选择集合",
+    "typeLabel": "按类型筛选",
+    "types": {
+      "all": "全部",
+      "regular": "常规",
+      "deleted": "已删除"
+    },
+    "typePopovers": {
+      "all": "显示所有修订。",
+      "regular": "仅显示创建或修改文档时生成的修订。",
+      "deleted": "仅显示删除文档时生成的“删除修订”。"
+    }
+  },
+  "pagination": {
+    "label": "分页",
+    "title": "分页显示修订，而不是滚动浏览"
+  },
+  "smallSampleWarning_other": "表格仅显示部分结果。同时选择了集合和“全部”以外的类型时，只能看到前 {{count}} 条结果。",
+  "columns": {
+    "id": "Id",
+    "collection": "集合",
+    "etag": "Etag",
+    "lastModified": "上次修改时间",
+    "flags": "标志",
+    "shardNumber": "分片编号",
+    "deleteRevisionPopover": "“删除修订”只能在<br/><a>修订回收站视图</a>中删除"
+  },
+  "about": {
+    "intro": "此视图显示数据库中每个文档的所有修订。<br/>可以按<strong>集合</strong>或<strong>类型</strong>筛选修订：",
+    "regularHeading": "<strong>常规修订</strong>：",
+    "regularCreated": "每次修改文档时，都会为其创建一个常规修订。",
+    "regularDeletable": "这些修订可以直接在此视图中删除。<br/>修订移除后，将不再保留在数据库中，也不会在此视图中列出。",
+    "deletedHeading": "<strong>已删除的修订</strong>：",
+    "deletedCreated": "删除文档时，会为其创建一个“删除修订”。这些修订也会在修订回收站视图中列出。",
+    "deletedDeletableFrom": "“删除修订”可以通过以下方式删除：",
+    "revisionsBinItem": "<a>修订回收站视图</a>",
+    "binCleanerItem": "或使用<a>修订回收站清理器</a>设置自动删除",
+    "caution": "删除修订时请谨慎，此操作无法撤销。"
+  }
+}

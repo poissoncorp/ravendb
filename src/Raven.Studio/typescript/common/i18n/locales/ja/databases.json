@@ -1,0 +1,387 @@
+{
+  "page": {
+    "newDatabase": "新しいデータベース",
+    "hideFilteringOptions": "絞り込みオプションを非表示",
+    "showFilteringOptions": "絞り込みオプションを表示"
+  },
+  "filter": {
+    "byName": "名前で絞り込み",
+    "namePlaceholder": "例: database1",
+    "nameTitle": "データベースを絞り込みます (Alt+/)",
+    "byState": "状態で絞り込み",
+    "all": "すべて",
+    "states": {
+      "online": "オンライン",
+      "offline": "オフライン",
+      "errored": "エラー",
+      "disabled": "無効",
+      "local": "ローカル (ノード {{nodeTag}})",
+      "remote": "リモート"
+    }
+  },
+  "noDatabases": {
+    "title": "データベースがまだ作成されていません",
+    "actions": "<createButton>新しいデータベースを作成</createButton> <separator>または</separator> <restoreButton>バックアップから復元</restoreButton>"
+  },
+  "state": {
+    "loading": "読み込み中...",
+    "partiallyOnline": "オンライン ({{online}}/{{total}})",
+    "error": "エラー",
+    "offline": "オフライン",
+    "disabled": "無効",
+    "online": "オンライン"
+  },
+  "encryptedTitle": "このデータベースは暗号化されています",
+  "notEncryptedTitle": "このデータベースは暗号化されていません",
+  "changeLockModeConfirm": "ロックモードを変更しますか？",
+  "actions": {
+    "enable": "有効にする",
+    "disable": "無効にする",
+    "resumeIndexing": "インデックス作成を再開",
+    "pauseIndexing": "再起動までインデックス作成を一時停止",
+    "disableIndexing": "インデックス作成を無効にする",
+    "enableIndexing": "インデックス作成を有効にする",
+    "restartDatabase": "データベースを再起動",
+    "compactDatabase": "データベースをコンパクション"
+  },
+  "accessLevel": {
+    "admin": "管理者アクセス",
+    "readWrite": "読み取り/書き込みアクセス",
+    "read": "読み取り専用アクセス"
+  },
+  "panel": {
+    "disabledTitle": "データベースは無効です",
+    "manageGroupTitle": "データベースグループを管理します",
+    "manageGroup": "グループを管理",
+    "deleteTitle": "データベースを削除します",
+    "deleteLockedTitle": "ロックモードが設定されているため、データベースを削除できません",
+    "allowDeleteTitle": "データベースの削除を許可します",
+    "allowDelete": "データベースの削除を許可",
+    "preventDeleteTitle": "データベースの削除を禁止します。アプリケーションが削除を試みても、エラーは発生しません。",
+    "preventDelete": "データベースの削除を禁止",
+    "preventDeleteWithErrorTitle": "データベースの削除を禁止します。アプリケーションが削除を試みると、エラーが発生します。",
+    "preventDeleteWithError": "データベースの削除を禁止 (エラー)"
+  },
+  "topology": {
+    "orchestrators": "オーケストレーター",
+    "nodes": "ノード",
+    "deletionInProgress": "削除中"
+  },
+  "selection": {
+    "selectAllTitle": "すべて選択または選択解除します",
+    "selectAll": "すべて選択",
+    "selectedCount_other": "<strong>{{count}}</strong> 件を選択中",
+    "setStateTitle": "選択したデータベースの状態 (有効/無効) を設定します",
+    "setState": "状態を設定",
+    "setLockModeTitle": "選択したデータベースの削除ロックモードを設定します",
+    "setLockMode": "削除ロックモードを設定",
+    "allowDeleteTitle": "選択したデータベースの削除を許可します",
+    "allowDelete": "データベースの削除を許可",
+    "preventDeleteTitle": "選択したデータベースの削除を禁止します。アプリケーションが削除を試みても、エラーは発生しません。",
+    "preventDelete": "データベースの削除を禁止",
+    "preventDeleteWithErrorTitle": "選択したデータベースの削除を禁止します。アプリケーションが削除を試みると、エラーが発生します。",
+    "preventDeleteWithError": "データベースの削除を禁止 (エラー)"
+  },
+  "properties": {
+    "expandDetailsTitle": "分散の詳細を展開します",
+    "collapseDetailsTitle": "分散の詳細を折りたたみます",
+    "backupsTitle": "クリックしてバックアップ画面へ移動します",
+    "tasksErrorsTitle": "タスクのエラー。クリックしてタスクのエラーを表示します。",
+    "tasksErrors_other": "タスクのエラー: {{count}} 件",
+    "indexingErrorsTitle": "インデックス作成のエラー。クリックしてインデックス作成のエラーを表示します。",
+    "indexingErrors_other": "インデックス作成のエラー: {{count}} 件",
+    "indexingPausedTitle": "インデックス作成は一時停止中です。クリックしてインデックス一覧を表示します。",
+    "indexingPaused": "インデックス作成を一時停止中",
+    "indexingDisabledTitle": "インデックス作成は無効です",
+    "indexingDisabled": "インデックス作成は無効",
+    "alertsTitle": "クリックして通知センターでアラートを表示します",
+    "alerts": "アラート",
+    "alertsCount_other": "アラート: {{count}} 件",
+    "performanceHintsTitle": "クリックして通知センターでパフォーマンスのヒントを表示します",
+    "performanceHints": "パフォーマンスのヒント",
+    "performanceHintsCount_other": "パフォーマンスのヒント: {{count}} 件",
+    "loadErrors": "データベースに読み込みエラーがあります。"
+  },
+  "distribution": {
+    "node": "ノード",
+    "documents": "ドキュメント",
+    "taskErrors": "タスクのエラー",
+    "indexingErrors": "インデックス作成のエラー",
+    "indexingStatus": "インデックス作成の状態",
+    "alerts": "アラート",
+    "performanceHints": "パフォーマンスのヒント",
+    "sizeOnDisk": "ディスク上のサイズ",
+    "uptime": "稼働時間",
+    "indexingStatusValue_Disabled": "無効",
+    "indexingStatusValue_Paused": "一時停止",
+    "indexingStatusValue_Pending": "保留中",
+    "indexingStatusValue_Running": "実行中"
+  },
+  "loadError": {
+    "message": "データベースを読み込めませんでした: {{error}}",
+    "label": "読み込みエラー"
+  },
+  "sizeOnDisk": {
+    "tooltip": "データ: <strong>{{data}}</strong><br/>一時: <strong>{{temp}}</strong><br/>合計: <strong>{{total}}</strong>"
+  },
+  "notificationsPopover": {
+    "local": "ローカル",
+    "remote": "リモート",
+    "alertsCount_other": "アラート: <strong>{{count}}</strong> 件",
+    "seeAlerts_other": "アラートを表示",
+    "hintsCount_other": "ヒント: <strong>{{count}}</strong> 件",
+    "seeHints_other": "ヒントを表示",
+    "openNode": "ノードを開く"
+  },
+  "createDatabase": {
+    "steps": {
+      "databaseName": "データベース名",
+      "encryption": "暗号化",
+      "replicationAndSharding": "レプリケーションとシャーディング",
+      "manualNodeSelection": "ノードの手動選択",
+      "shardingPrefixes": "シャーディングのプレフィックス",
+      "dataDirectory": "データディレクトリ"
+    },
+    "title": "新しいデータベースを作成",
+    "databaseNamePlaceholder": "データベース名",
+    "encryptAtRest": "保存データを暗号化する",
+    "encryptionInfo": "データは、ストレージエンジン層で認証付き暗号化アルゴリズム <code>XChaCha20-Poly1305</code> を使って暗号化されます。",
+    "encryptionUnavailable": "現在のライセンスには<strong><icon/> ストレージの暗号化</strong>が含まれていません。",
+    "authenticationOff": {
+      "title": "認証がオフです",
+      "encryptionRequirement": "<strong>保存データの暗号化</strong>は、認証が有効で、サーバー証明書が定義されている場合にのみ使用できます。",
+      "moreInfo": "詳細については、<a>証明書のページ</a>を参照してください。"
+    },
+    "encryptionKeyNotSaved": "暗号化キーを保存したことを確認してください",
+    "encryptionKeyText": "データベース '{{databaseName}}' の暗号化キー: {{encryptionKey}}\r\n\r\nこのキーは RavenDB データベースの暗号化に使用されます。データベースの復元に必要です。\r\nこのキーは再度表示できません。第三者の手に渡らない安全な場所に必ず保管してください。",
+    "restoreFromBackup": "バックアップから復元",
+    "back": "戻る",
+    "next": "次へ",
+    "finish": "完了",
+    "quickCreateDisabledReason": "ステップ <strong>{{step}}</strong> で<strong>「暗号化キーを保存しました」</strong>をオンにする必要があります",
+    "quickCreate": {
+      "title": "クイック作成 (Ctrl + Enter)",
+      "button": "クイック作成",
+      "encryption": "暗号化",
+      "replication": "レプリケーション",
+      "sharding": "シャーディング",
+      "manualNodeSelection": "ノードの手動選択",
+      "on": "オン",
+      "off": "オフ",
+      "path_default": "<strong>既定</strong>のパス",
+      "path_custom": "<strong>カスタム</strong>パス"
+    },
+    "replicationAndSharding": {
+      "imageAlt": "シャーディング",
+      "intro": "データベースをレプリケーションすると、データの可用性の向上、スケーラビリティの拡大、ディザスタリカバリ機能の強化といったメリットがあります。",
+      "shardingInfo": "<strong><shardingIcon/> シャーディング</strong>は、大規模なデータベースを<strong> <shardIcon/>シャード</strong>と呼ばれる管理しやすい小さな単位に分割するデータベースのパーティショニング手法です。",
+      "shardingBenefits": "各シャードはデータの一部を保持し、別々のサーバーに配置できるため、<strong>水平方向のスケーラビリティとパフォーマンスの向上</strong>が可能になります。",
+      "learnMore": "詳細情報",
+      "whatIsSharding": "シャーディングとは",
+      "addMoreNodes": "<strong><icon/> インスタンスノード</strong>は、<a>クラスターの管理</a>画面で追加できます",
+      "availableNodes": "利用可能なノード:",
+      "replicationFactorLicenseLimit": "現在のライセンスでは、シャーディングされたデータベースのレプリケーション係数を <strong>{{limit}}</strong> より大きくすることはできません。",
+      "enableSharding": "<strong><icon/> シャーディング</strong>を有効にする",
+      "singleNodeOnly": "利用可能なノードは1つだけです。レプリケーションを有効にするには、<a>クラスターの管理</a>画面でノードを追加してください。",
+      "replicationFactor": "レプリケーション係数",
+      "numberOfShards": "シャード数",
+      "prefixesForShards": "シャードの<strong>プレフィックス</strong>を追加する<br/><small>ドキュメント ID のプレフィックスを定義して、<br/>ドキュメントの分散を管理します</small>",
+      "shardsSummary_other": "データは <strong>{{count}}<icon/> 個のシャード</strong>に分割されます。",
+      "eachShardReplicationSummary_other": "各シャードは <strong>{{count}} <icon/> 個のノード</strong>にレプリケーションされます。",
+      "dataReplicationSummary_other": "データは <strong>{{count}} <icon/> 個のノード</strong>にレプリケーションされます。",
+      "noReplicationSummary": "データはレプリケーションされません。",
+      "dynamicDistributionLicense": "現在のライセンスには<strong>データベースの動的な分散機能</strong>が含まれていません。",
+      "dynamicDistribution": "データベースの動的な分散を許可する<br/><small>ノードの障害時にレプリケーション係数を維持します</small>",
+      "bootstrapCluster": "先に<a>クラスターをブートストラップ</a>してください。",
+      "manualReplicationRequiredForEncryption": "暗号化が有効で、クラスターに複数のノードがあるため、ノードを手動で選択する必要があります。",
+      "manualReplication": "レプリケーションのノードを手動で設定する<br/><small>次のステップで一覧からノードを選択します</small>"
+    },
+    "manualNodeSelection": {
+      "title": "ノードの手動選択",
+      "replica": "レプリカ <strong>{{number}}</strong>",
+      "nodesTitle_orchestrator": "オーケストレーターノード",
+      "nodesTitle_available": "利用可能なノード",
+      "minimum": "最低1つ",
+      "selectAllTitle": "すべて選択または選択解除します",
+      "nodeTitle": "ノード {{nodeTag}}",
+      "none": "なし"
+    },
+    "shardingPrefixes": {
+      "title": "シャーディングのプレフィックス",
+      "prefixPlaceholder": "プレフィックス",
+      "addPrefix": "プレフィックスを追加"
+    },
+    "dataDirectory": {
+      "useServerDirectory": "サーバーのディレクトリを使用する",
+      "selectorTitle": "データベースのディレクトリを選択",
+      "placeholder": "データベースのディレクトリを入力",
+      "nodeTag": "ノードタグ",
+      "path": "パス",
+      "freeSpace": "空き容量",
+      "totalSpace": "合計容量",
+      "pathUnreachable": "パスにアクセスできません"
+    },
+    "validation": {
+      "atLeastOneReplica": "各シャードには1つ以上のレプリカが必要です",
+      "invalidShardTopology": "シャードのトポロジが無効です。レプリカは異なるノードに配置する必要があります",
+      "prefixInvalidEnding": "プレフィックスは '/' または '-' で終わる必要があります",
+      "prefixNotUnique": "プレフィックスは一意である必要があります (大文字と小文字は区別されません)",
+      "selectAtLeastOneShard": "シャードを1つ以上選択してください",
+      "pathForbiddenCharacters": "パスには次の文字を使用できません: * ? \" < > |",
+      "nameForbidden": "この名前は使用できません。",
+      "pathIllegalPrefix": "このパスは無効です。RavenDB のパスは 'appdrive:'、'~'、'$home' で始めることはできません",
+      "encryptionKeyNotSaved": "暗号化キーを保存する必要があります",
+      "databaseExists": "データベースはすでに存在します"
+    }
+  },
+  "createFromBackup": {
+    "steps": {
+      "databaseType": "データベースの種類",
+      "backupSource": "バックアップのソース"
+    },
+    "createNewDatabase": "新しいデータベースを作成",
+    "basicInfo": {
+      "title": "バックアップから復元",
+      "regularDatabase": "通常のデータベース",
+      "shardedDatabase": "シャーディングされたデータベース"
+    },
+    "source": {
+      "imageAlt": "バックアップのソース",
+      "title": "バックアップのソース",
+      "localServerDirectory": "ローカルサーバーのディレクトリ",
+      "remoteFolderName": "リモートフォルダー名 <small>(省略可)</small>",
+      "remoteFolderNamePlaceholder": "リモートフォルダー名を入力",
+      "local": {
+        "directoryPath": "ディレクトリのパス",
+        "directorySelectorTitle": "バックアップのディレクトリパスを選択",
+        "directoryPlaceholder": "バックアップのディレクトリパスを入力"
+      },
+      "ravenCloud": {
+        "linkLabel": "バックアップのリンク",
+        "linkHelpLogin": "<code>RavenDB Cloud アカウント</code>にログインします",
+        "linkHelpBackups": "<code>バックアップ</code>画面を開きます",
+        "linkHelpSelect": "対象のインスタンスとバックアップファイルを選択します",
+        "linkHelpGenerate": "<code>バックアップリンクを生成</code>をクリックします",
+        "linkPlaceholder": "RavenDB Cloud で生成したバックアップのリンクを入力",
+        "linkExpiresIn": "リンクの有効期限まで",
+        "linkExpired": "リンクの有効期限が切れています"
+      },
+      "amazonS3": {
+        "useCustomHost": "カスタム S3 ホストを使用する",
+        "forcePathStyle": "パススタイルを強制する",
+        "forcePathStyleInfo": "S3 オブジェクトの URL にパススタイルを強制するかどうか (例: <code>https://{Bucket-Name}.{Server-URL}</code> ではなく <code>https://{Server-URL}/{Bucket-Name}</code>)",
+        "customServerUrl": "カスタムサーバーの URL",
+        "customServerUrlPlaceholder": "カスタムサーバーの URL を入力",
+        "accessKey": "アクセスキー",
+        "accessKeyPlaceholder": "アクセスキーを入力",
+        "secretKey": "シークレットキー",
+        "secretKeyPlaceholder": "シークレットキーを入力",
+        "sessionToken": "セッショントークン<br/><small>(省略可)</small>",
+        "sessionTokenPlaceholder": "セッショントークンを入力",
+        "awsRegion": "AWS リージョン",
+        "awsRegion_optional": "AWS リージョン<br/><small>(省略可)</small>",
+        "awsRegionPlaceholder": "AWS リージョンを入力",
+        "awsRegionSelectPlaceholder": "AWS リージョンを選択 (または新規に入力)",
+        "bucketName": "バケット名",
+        "bucketNamePlaceholder": "バケット名を入力",
+        "remoteFolderName": "リモートフォルダー名<br/><small>(省略可)</small>"
+      },
+      "azure": {
+        "accountName": "アカウント名",
+        "accountNamePlaceholder": "Azure Storage のアカウント名を入力",
+        "sasToken": "SAS トークン",
+        "sasTokenPlaceholder": "Azure Storage の SAS トークンを入力",
+        "accountKey": "アカウントキー",
+        "accountKeyPlaceholder": "Azure Storage のアカウントキーを入力",
+        "container": "コンテナー",
+        "containerPlaceholder": "Azure Storage のコンテナー名を入力"
+      },
+      "googleCloud": {
+        "bucketName": "バケット名",
+        "bucketNamePlaceholder": "Google Cloud Storage のバケット名を入力",
+        "credentials": "Google の認証情報",
+        "credentialsPlaceholder": "例:\n{{example}}",
+        "remoteFolderNamePlaceholder": "リモートフォルダー名を入力"
+      },
+      "restorePoint": {
+        "label": "復元ポイント",
+        "addShardRestorePoint": "シャードの復元ポイントを追加",
+        "placeholderLoading": "復元ポイントを選択",
+        "placeholder_other": "復元ポイントを選択 (選択肢: {{count}} 件)",
+        "backupTypeHeader": "バックアップの種類",
+        "encryptedHeader": "暗号化",
+        "nodeTagHeader": "ノードタグ",
+        "filesToRestoreHeader": "復元するファイル",
+        "unknownDatabase": "不明なデータベース",
+        "backupType_full": "フル",
+        "backupType_incremental": "増分",
+        "backupType_snapshot": "スナップショット",
+        "backupType_incrementalSnapshot": "増分スナップショット",
+        "optionLabel_full": "{{dateTime}}、フルバックアップ",
+        "optionLabel_incremental": "{{dateTime}}、増分バックアップ",
+        "optionLabel_snapshot": "{{dateTime}}、スナップショットバックアップ",
+        "optionLabel_incrementalSnapshot": "{{dateTime}}、増分スナップショットバックアップ",
+        "oneNodeMustBeLocal": "選択したノードのうち、少なくとも1つはローカルである必要があります"
+      },
+      "encryptionKey": "バックアップの暗号化キー <small>(Base64 エンコード)</small>",
+      "encryptionKeyPlaceholder": "バックアップの暗号化キーを入力",
+      "disableOngoingTasks": "復元後に継続タスクを無効にする",
+      "skipIndexes": "インデックスをスキップする",
+      "setMaxReadOpsPerSecond": "1秒あたりの最大読み取り操作数を設定する",
+      "maxReadOpsPerSecondInfo": "この設定は、復元操作がデータベースのパフォーマンスに与える影響を抑えるために使用されます。",
+      "maxReadOpsPerSecondPlaceholder": "1秒あたりの最大読み取り操作数を入力",
+      "encryptedSnapshotInfo": "暗号化されたスナップショットを復元するには、上の「バックアップの暗号化キー」欄にキーを入力するだけです",
+      "snapshotNotEncrypted": "スナップショットは暗号化されていません"
+    }
+  },
+  "compactDialog": {
+    "title": "データベース <strong>{{name}}</strong> のコンパクション",
+    "close": "閉じる",
+    "shard": "シャード",
+    "selectShard": "- シャードを選択 -",
+    "compactDocuments": "ドキュメントをコンパクションする",
+    "compactAllIndexesTitle": "オフにすると、特定のインデックスを選択できます",
+    "compactAllIndexes": "すべてのインデックスをコンパクションする",
+    "skipOptimizeIndexesTitle": "オンにすると、Lucene インデックスの最適化をスキップします",
+    "skipOptimizeIndexes": "インデックスの最適化をスキップする",
+    "noIndexes": "利用可能なインデックスがありません",
+    "selectIndexes": "インデックスを選択:",
+    "selectedIndexes_other": "({{formattedCount}} 件を選択中)",
+    "filterPlaceholder": "インデックスを絞り込み",
+    "selectAll": "すべて選択",
+    "offlineWarning": "<strong class=\"text-warning\">コンパクション</strong>中は、データベースがオフラインになります。",
+    "offlineOnNodeWarning": "コンパクション中は、このノード ({{nodeTag}}) でデータベースがオフラインになります",
+    "compressionWarning": "既存のドキュメントは、対象のコレクションに「ドキュメント圧縮」が設定されている場合にのみ<strong class=\"text-warning\">圧縮</strong>されます。",
+    "compact": "コンパクション"
+  },
+  "toggleDatabaseConfirm": {
+    "title": "データベースの状態の切り替えの確認",
+    "disablingSingle": "無効にするデータベース",
+    "enablingSingle": "有効にするデータベース",
+    "disablingMany_other": "<strong>{{count}}</strong> 件のデータベースを無効にしようとしています",
+    "enablingMany_other": "<strong>{{count}}</strong> 件のデータベースを有効にしようとしています"
+  },
+  "toggleIndexingConfirm": {
+    "title": "インデックス作成の状態の切り替えの確認",
+    "intro_disable": "このデータベースのすべてのインデックスを無効にしようとしています。",
+    "intro_enable": "このデータベースのすべてのインデックスを有効にしようとしています。",
+    "reloadWarning": "<strong class=\"text-warning\">無効にする</strong>をクリックした後、このインデックス作成の構成を反映するには、データベースを再読み込みする必要があります。<br/>再読み込みしない場合、変更はデータベースレコードに書き込まれていても適用されません。",
+    "reloadWaysHeading": "データベースを再読み込みする方法は2つあります:",
+    "reloadByToggling": "Studio のデータベース画面で、データベースを無効にしてから有効にします。<br/>クラスターのすべてのノードで、データベースがただちに再読み込みされます。",
+    "reloadByRestarting": "すべてのノードで RavenDB を再起動します。<br/>データベース設定の構成は、再起動したノードごとに有効になります。"
+  },
+  "restartConfirm": {
+    "title": "<db><icon/>{{dbName}}</db> を再起動しますか？",
+    "title_onNode": "ノード <node><nodeIcon/> <strong>{{nodeTag}}</strong></node> で <db><icon/>{{dbName}}</db> を再起動しますか？",
+    "selectContext": "再起動の対象を選択:",
+    "restart": "再起動"
+  },
+  "globalIndexingConfirm": {
+    "pauseTitle": "再起動までインデックス作成を一時停止しようとしています",
+    "pauseDescription": "サーバーが再起動するまでインデックス作成を一時停止しますか？ 既存のインデックスと、その間にこのデータベースで作成される新しいインデックスの両方に影響します。",
+    "resumeTitle": "インデックス作成を再開しようとしています",
+    "selectContext": "対象を選択",
+    "pause": "一時停止",
+    "resume": "再開"
+  }
+}

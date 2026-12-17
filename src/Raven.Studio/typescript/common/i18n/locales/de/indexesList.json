@@ -1,0 +1,354 @@
+{
+  "licenseLimits": {
+    "staticCluster_limitReached": "Der Cluster hat die von Ihrer Lizenz erlaubte <strong>maximale Anzahl statischer Indizes</strong> pro Cluster erreicht <strong>({{used}}/{{limit}})</strong>. Löschen Sie nicht benötigte Indizes oder <strong><a>wechseln Sie auf einen höheren Plan</a></strong>.",
+    "staticCluster_closeToLimit": "Der Cluster nähert sich der von Ihrer Lizenz erlaubten <strong>maximalen Anzahl statischer Indizes</strong> pro Cluster <strong>({{used}}/{{limit}})</strong>. Löschen Sie nicht benötigte Indizes oder <strong><a>wechseln Sie auf einen höheren Plan</a></strong>.",
+    "autoCluster_limitReached": "Der Cluster hat die von Ihrer Lizenz erlaubte <strong>maximale Anzahl von Auto-Indizes</strong> pro Cluster erreicht <strong>({{used}}/{{limit}})</strong>. Löschen Sie nicht benötigte Indizes oder <strong><a>wechseln Sie auf einen höheren Plan</a></strong>.",
+    "autoCluster_closeToLimit": "Der Cluster nähert sich der von Ihrer Lizenz erlaubten <strong>maximalen Anzahl von Auto-Indizes</strong> pro Cluster <strong>({{used}}/{{limit}})</strong>. Löschen Sie nicht benötigte Indizes oder <strong><a>wechseln Sie auf einen höheren Plan</a></strong>.",
+    "staticDatabase_limitReached": "Die Datenbank hat die von Ihrer Lizenz erlaubte <strong>maximale Anzahl statischer Indizes</strong> pro Datenbank erreicht <strong>({{used}}/{{limit}})</strong>. Löschen Sie nicht benötigte Indizes oder <strong><a>wechseln Sie auf einen höheren Plan</a></strong>.",
+    "staticDatabase_closeToLimit": "Die Datenbank nähert sich der von Ihrer Lizenz erlaubten <strong>maximalen Anzahl statischer Indizes</strong> pro Datenbank <strong>({{used}}/{{limit}})</strong>. Löschen Sie nicht benötigte Indizes oder <strong><a>wechseln Sie auf einen höheren Plan</a></strong>.",
+    "autoDatabase_limitReached": "Die Datenbank hat die von Ihrer Lizenz erlaubte <strong>maximale Anzahl von Auto-Indizes</strong> pro Datenbank erreicht <strong>({{used}}/{{limit}})</strong>. Löschen Sie nicht benötigte Indizes oder <strong><a>wechseln Sie auf einen höheren Plan</a></strong>.",
+    "autoDatabase_closeToLimit": "Die Datenbank nähert sich der von Ihrer Lizenz erlaubten <strong>maximalen Anzahl von Auto-Indizes</strong> pro Datenbank <strong>({{used}}/{{limit}})</strong>. Löschen Sie nicht benötigte Indizes oder <strong><a>wechseln Sie auf einen höheren Plan</a></strong>."
+  },
+  "page": {
+    "newIndexLimit_cluster": "Der Cluster hat die von Ihrer Lizenz erlaubte maximale Anzahl statischer Indizes pro Cluster erreicht.<br/>Löschen Sie nicht benötigte Indizes oder <strong><a>wechseln Sie auf einen höheren Plan</a></strong>.",
+    "newIndexLimit_database": "Die Datenbank hat die von Ihrer Lizenz erlaubte maximale Anzahl statischer Indizes pro Datenbank erreicht.<br/>Löschen Sie nicht benötigte Indizes oder <strong><a>wechseln Sie auf einen höheren Plan</a></strong>.",
+    "newIndex": "Neuer Index",
+    "importIndexesTitle": "Indizes aus einer Datei importieren",
+    "importIndexes": "Indizes importieren",
+    "resumeIndexing": "Indizierung fortsetzen",
+    "pauseIndexing": "Indizierung pausieren",
+    "collectionTitle": "Collection: {{name}}"
+  },
+  "about": {
+    "intro": "Verwalten Sie in dieser Ansicht alle Indizes der Datenbank.<br/>Die Indizes sind nach den zugehörigen Collections gruppiert.",
+    "detailedInfo": "Zu jedem Index gibt es <strong>detaillierte Informationen</strong>, etwa:<br/>Indextyp und Datenquelle, aktueller Zustand, Veraltungsstatus, Anzahl der Indexeinträge usw.",
+    "variousActions": "Es stehen <strong>verschiedene Aktionen</strong> zur Verfügung, zum Beispiel:<br/>neuen Index erstellen, vorhandenen ändern, löschen, neu starten, Indizierung deaktivieren oder pausieren, Indexpriorität festlegen und mehr.",
+    "overviewDocsLink": "Dokumentation - Indizes im Überblick",
+    "listDocsLink": "Dokumentation - Indexliste"
+  },
+  "featureAvailability": {
+    "autoPerCluster": "Limit für Auto-Indizes pro Cluster",
+    "staticPerCluster": "Limit für statische Indizes pro Cluster",
+    "autoPerDatabase": "Limit für Auto-Indizes pro Datenbank",
+    "staticPerDatabase": "Limit für statische Indizes pro Datenbank"
+  },
+  "empty": {
+    "title": "Für diese Datenbank wurden keine Indizes erstellt.",
+    "createNewIndex": "Neuen Index erstellen",
+    "importIndexes": "Indizes importieren"
+  },
+  "filter": {
+    "nameLabel": "Nach Namen filtern",
+    "namePlaceholder": "z. B. Orders/ByCompany/*",
+    "nameTitle": "Indizes filtern",
+    "stateLabel": "Nach Zustand filtern",
+    "stateAll": "Alle",
+    "state": {
+      "normal": "Normal",
+      "errorOrFaulty": "Fehler oder fehlerhaft",
+      "stale": "Veraltet",
+      "paused": "Pausiert",
+      "disabled": "Deaktiviert",
+      "idle": "Inaktiv"
+    },
+    "typeLabel": "Nach Typ filtern",
+    "type": {
+      "static": "Statisch",
+      "auto": "Auto"
+    },
+    "staticLicenseLimit_one": "Mit Ihrer Lizenz ist {{count}} statischer Index möglich",
+    "staticLicenseLimit_other": "Mit Ihrer Lizenz sind {{count}} statische Indizes möglich",
+    "autoLicenseLimit_one": "Mit Ihrer Lizenz ist {{count}} Auto-Index möglich",
+    "autoLicenseLimit_other": "Mit Ihrer Lizenz sind {{count}} Auto-Indizes möglich",
+    "engineLabel": "Nach Engines filtern",
+    "sortAndGroupLabel": "Sortieren und gruppieren",
+    "sortByLabel": "Sortieren nach",
+    "sortBy": {
+      "name": "Name",
+      "creationTime": "Erstellungszeit",
+      "lastIndexingTime": "Letzte Indizierung",
+      "lastQueryingTime": "Letzte Abfrage"
+    },
+    "sortDirectionLabel": "Sortierrichtung",
+    "sortDirection": {
+      "ascending": "Aufsteigend",
+      "descending": "Absteigend"
+    },
+    "groupByLabel": "Gruppieren nach",
+    "groupBy": {
+      "collection": "Collection",
+      "none": "Keine"
+    },
+    "autoRefreshInfo": "Aktualisiert die Indexliste automatisch.<br/>Die Liste kann dabei flackern.",
+    "autoRefresh_on": "Automatische Aktualisierung ist aktiv",
+    "autoRefresh_off": "Automatische Aktualisierung ist inaktiv"
+  },
+  "selection": {
+    "selectAllTitle": "Alle oder keine auswählen",
+    "selectAll": "Alle auswählen",
+    "selected_one": "<strong>{{count}}</strong> ausgewählt",
+    "selected_other": "<strong>{{count}}</strong> ausgewählt",
+    "export_one": "Index exportieren",
+    "export_other": "Indizes exportieren",
+    "setStateTitle": "Indizierungszustand der ausgewählten Indizes festlegen",
+    "setState": "Indizierungszustand festlegen",
+    "setLockModeTitle": "Sperrmodus der ausgewählten Indizes festlegen",
+    "setLockMode": "Sperrmodus festlegen",
+    "unlockTitle": "Ausgewählte Indizes entsperren",
+    "lockTitle": "Ausgewählte Indizes sperren",
+    "lockErrorTitle": "Ausgewählte Indizes sperren (Fehler)"
+  },
+  "actions": {
+    "startIndexing": "Indizierung starten",
+    "disableIndexing": "Indizierung deaktivieren",
+    "pauseIndexing": "Indizierung bis zum Neustart pausieren",
+    "unlock": "Entsperren",
+    "lock": "Sperren",
+    "lockError": "Sperren (Fehler)",
+    "openFaulty": "Fehlerhaften Index öffnen"
+  },
+  "resetButton": {
+    "inPlaceTitle": "Index direkt zurücksetzen",
+    "inPlace": "Direkt zurücksetzen",
+    "sideBySideTitle": "Index per Side-by-Side zurücksetzen",
+    "sideBySide": "Per Side-by-Side zurücksetzen"
+  },
+  "panel": {
+    "priority": {
+      "normal": "Normale Priorität",
+      "low": "Niedrige Priorität",
+      "high": "Hohe Priorität",
+      "lowTitle": "Niedrig",
+      "normalTitle": "Normal",
+      "highTitle": "Hoch"
+    },
+    "lockMode": {
+      "unlocked": "Entsperrt",
+      "locked": "Gesperrt",
+      "lockedError": "Gesperrt (Fehler)",
+      "unlockTitle": "Entsperrt: Der Index ist für Änderungen entsperrt; Anwendungen können ihn ändern, z. B. über IndexCreation.CreateIndexes().",
+      "lockTitle": "Gesperrt: Der Index ist für Änderungen gesperrt; Anwendungen können ihn nicht ändern. Programmgesteuerte Änderungsversuche werden ignoriert.",
+      "lockErrorTitle": "Gesperrt + Fehler: Der Index ist für Änderungen gesperrt; Anwendungen können ihn nicht ändern. Bei einem Änderungsversuch wird ein Fehler ausgelöst."
+    },
+    "setState": "Zustand festlegen",
+    "pauseIndexingTitle": "Bis zum Neustart pausieren",
+    "query": "Abfrage",
+    "terms": "Terme",
+    "editTitle": "Index bearbeiten",
+    "viewTitle": "Index anzeigen",
+    "exportTitle": "Index exportieren",
+    "deleteTitle": "Index löschen",
+    "resetDisabledReason": {
+      "replacement": "Ein Ersatzindex kann nicht per Side-by-Side zurückgesetzt werden",
+      "autoIndex": "Ein Auto-Index kann nicht per Side-by-Side zurückgesetzt werden",
+      "mapReduceOutput": "Das Zurücksetzen per Side-by-Side wird für Map-Reduce-Indizes mit Reduce-Ausgabe in eine Collection nicht unterstützt"
+    },
+    "expandDetailsTitle": "Details zur Verteilung einblenden",
+    "collapseDetailsTitle": "Details zur Verteilung ausblenden",
+    "reduceResultsCollection": "Die Reduce-Ergebnisse werden in dieser Collection gespeichert:<br/><strong>{{collection}}</strong>",
+    "referencingDocumentsCollection": "Die referenzierenden Dokumente werden in dieser Collection gespeichert:<br/><strong>{{collection}}</strong>",
+    "oldBadge": "ALT",
+    "newBadge": "NEU",
+    "source": {
+      "countersTitle": "Indexquelle: Zähler",
+      "counters": "Zähler",
+      "timeSeriesTitle": "Indexquelle: Zeitreihen",
+      "timeSeries": "Zeitreihen",
+      "documentsTitle": "Indexquelle: Dokumente",
+      "documents": "Dokumente"
+    },
+    "entries": "Einträge",
+    "errorsTitle": "Indizierungsfehler anzeigen",
+    "errors": "Fehler",
+    "referencedCollectionsTitle": "Referenzierte Collections"
+  },
+  "sideBySide": {
+    "title": "Side-by-Side",
+    "swapNowTitle": "Aktuelle Indexdefinition durch den Ersatzindex ersetzen",
+    "swapNow": "Jetzt austauschen"
+  },
+  "distribution": {
+    "legend": {
+      "node": "Knoten",
+      "entries": "Einträge",
+      "errors": "Fehler",
+      "indexed": "Indiziert",
+      "queried": "Abgefragt",
+      "state": "Zustand"
+    },
+    "total": "Gesamt",
+    "notAvailable": "k. A.",
+    "timeAgo": "vor {{duration}}",
+    "created": "Erstellt:",
+    "state": {
+      "loadErrors": "Ladefehler",
+      "someLoadErrors": "Einige Ladefehler",
+      "faulty": "Fehlerhaft",
+      "someFaulty": "Einige fehlerhaft",
+      "errors": "Fehler",
+      "someErrored": "Einige mit Fehlern",
+      "disabled": "Deaktiviert",
+      "someDisabled": "Einige deaktiviert",
+      "paused": "Pausiert",
+      "somePaused": "Einige pausiert",
+      "pending": "Ausstehend",
+      "somePending": "Einige ausstehend",
+      "running": "Läuft",
+      "idle": "Inaktiv",
+      "upToDate": "Aktuell"
+    },
+    "progress": {
+      "loadError": "Ladefehler",
+      "faulty": "Fehlerhaft",
+      "error": "Fehler",
+      "idle": "Inaktiv",
+      "upToDate": "aktuell"
+    },
+    "idleInfo": "Ein Auto-Index wird inaktiv, wenn der Abstand zwischen seiner letzten Abfragezeit und dem letzten Zeitpunkt, zu dem die Datenbank abgefragt wurde (mit einem beliebigen anderen Index), einen konfigurierbaren Schwellenwert überschreitet (Standard: 30 Min.).<br/><br/>Im inaktiven Zustand gilt er nicht als deaktiviert und indiziert weiterhin die relevanten Daten. Bleibt er inaktiv, wird er nach einer konfigurierbaren Dauer gelöscht (Standard: 72 Std.).",
+    "idleDocsLink": "Dokumentation - Indexzustände"
+  },
+  "indexStatus": {
+    "disabled": "Deaktiviert",
+    "paused": "Pausiert",
+    "running": "Läuft",
+    "pending": "Ausstehend"
+  },
+  "tooltip": {
+    "loadError": "Der Indexstatus konnte nicht geladen werden.",
+    "copyToClipboard": "In die Zwischenablage kopieren",
+    "errorCopied": "Die Fehlermeldung wurde in die Zwischenablage kopiert.",
+    "pill": {
+      "faulty": "Fehlerhaft",
+      "error": "Fehler",
+      "paused": "Pausiert",
+      "disabled": "Deaktiviert",
+      "idle": "Inaktiv",
+      "normal": "Normal"
+    },
+    "entries_one": "{{entries}} Eintrag",
+    "entries_other": "{{entries}} Einträge",
+    "errors_one": "{{errors}} Fehler",
+    "errors_other": "{{errors}} Fehler",
+    "timeLeft": {
+      "updating": "Wird aktualisiert ...",
+      "overallProgress": "Gesamtfortschritt",
+      "completed": "Indizierung abgeschlossen",
+      "estimated": "Geschätzte Restzeit: {{duration}}",
+      "estimatedWithRate": "Geschätzte Restzeit: {{duration}} ({{rate}} / s)",
+      "finalizing": "Alle Dokumente und Tombstones verarbeitet, Abschluss läuft",
+      "indexIs_disabled": "Der Index ist deaktiviert",
+      "indexIs_paused": "Der Index ist pausiert"
+    },
+    "showStalenessReason": "Grund für Veralten anzeigen",
+    "upToDate": "Aktuell",
+    "progress": {
+      "documents": "Dokumente",
+      "tombstones": "Tombstones",
+      "deletedTimeSeries": "gelöschte Zeitreihen"
+    }
+  },
+  "bulkConfirm": {
+    "title_pause": "Vorgang „Pausieren“ bestätigen",
+    "title_disable": "Vorgang „Deaktivieren“ bestätigen",
+    "title_start": "Vorgang „Starten“ bestätigen",
+    "toDisable": "Indizes, die <strong>deaktiviert</strong> werden",
+    "skippingDisabled": "Bereits deaktivierte Indizes werden übersprungen",
+    "toPause": "Indizes, die <strong>pausiert</strong> werden",
+    "skippingPausedOrDisabled": "Bereits pausierte oder deaktivierte Indizes werden übersprungen",
+    "toEnable": "Indizes, die <strong>aktiviert</strong> werden",
+    "toResume": "Indizes, die <strong>fortgesetzt</strong> werden",
+    "selectContext": "Kontext auswählen",
+    "confirm_pause": "Pausieren",
+    "confirm_disable": "Deaktivieren",
+    "confirm_start": "Starten"
+  },
+  "lockModeConfirm": {
+    "title_unlock": "Ausgewählte Indizes <strong>entsperren</strong>?",
+    "title_lockedIgnore": "Ausgewählte Indizes <strong>sperren (ignorieren)</strong>?",
+    "title_lockedError": "Ausgewählte Indizes <strong>sperren (Fehler)</strong>?",
+    "indexesTo_unlock": "Indizes, die <strong>entsperrt</strong> werden",
+    "indexesTo_lockedIgnore": "Indizes, die <strong>gesperrt (ignorieren)</strong> werden",
+    "indexesTo_lockedError": "Indizes, die <strong>gesperrt (Fehler)</strong> werden",
+    "staticOnly": "Der Sperrmodus wird nur bei statischen Indizes gesetzt; für Auto-Indizes ist er nicht relevant."
+  },
+  "deleteConfirm": {
+    "title_one": "Index löschen?",
+    "title_other": "Indizes löschen?"
+  },
+  "openFaultyConfirm": {
+    "title": "Fehlerhaften Index <strong>{{name}}</strong> öffnen?",
+    "confirm": "Öffnen"
+  },
+  "resetConfirm": {
+    "title": "Vorgang „Zurücksetzen“ bestätigen",
+    "indexesToReset": "Indizes, die <strong>zurückgesetzt</strong> werden",
+    "sideBySideWarning_autoIndexes": "Auto-Indizes können nicht per Side-by-Side zurückgesetzt werden und werden übersprungen.",
+    "sideBySideWarning_replacements": "Ersatzindizes können nicht per Side-by-Side zurückgesetzt werden und werden übersprungen.",
+    "sideBySideWarning_autoIndexesAndReplacements": "Auto-Indizes und Ersatzindizes können nicht per Side-by-Side zurückgesetzt werden und werden übersprungen.",
+    "removeData_selectedContext": "<strong>Zurücksetzen</strong> entfernt alle vorhandenen indizierten Daten aus dem ausgewählten Kontext.",
+    "removeData_node": "<strong>Zurücksetzen</strong> entfernt alle vorhandenen indizierten Daten vom Knoten {{nodeTag}}.",
+    "reindexInfo": "Alle Elemente, auf die die Indexdefinition zutrifft, werden neu indiziert.",
+    "mode_inPlace": "<strong>Zurücksetzungsmodus: </strong>Direkt",
+    "mode_sideBySide": "<strong>Zurücksetzungsmodus: </strong>Side-by-Side",
+    "selectContext": "Kontext auswählen",
+    "confirm": "Zurücksetzen"
+  },
+  "swapConfirm": {
+    "title": "Sie sind dabei, den folgenden Index <span>auszutauschen</span>",
+    "info": "<strong>Jetzt austauschen</strong> ersetzt die aktuelle Indexdefinition sofort durch den Ersatzindex.",
+    "selectContext": "Kontext auswählen",
+    "confirm": "Jetzt austauschen"
+  },
+  "migration": {
+    "csharpRequiresAdmin": "Zum Erstellen eines C#-Index sind Datenbank-Administratorrechte erforderlich",
+    "indexLanguage_csharp": "C#-Index",
+    "indexLanguage_javaScript": "JavaScript-Index"
+  },
+  "export": {
+    "title_one": "Ausgewählten Index <span>({{count}})</span> <span>exportieren</span>",
+    "title_other": "Ausgewählte Indizes <span>({{count}})</span> <span>exportieren</span>",
+    "toDatabase": "In eine Datenbank",
+    "toFile": "In eine Datei",
+    "destinationPlaceholder": "Zieldatenbank auswählen",
+    "autoIndexesSkipped": "Alle ausgewählten Auto-Indizes werden übersprungen",
+    "overwriteInfo": "Alle in Konflikt stehenden Indizes in der Zieldatenbank werden nach Abschluss des Exports überschrieben",
+    "submitTitle": "Indizes exportieren",
+    "submit_database": "Indizes in eine Datenbank exportieren",
+    "submit_file": "Indizes in eine Datei exportieren"
+  },
+  "import": {
+    "title": "Indizes <span>importieren</span>",
+    "fromDatabase": "Aus einer Datenbank",
+    "fromFile": "Aus einer Datei",
+    "originPlaceholder": "Quelldatenbank auswählen",
+    "loadFileError": "Die Datei konnte nicht geladen werden.",
+    "empty": "Keine Indizes gefunden.<br/>Wählen Sie eine Datenbank oder eine Datei mit Indizes aus.",
+    "autoIndexesSkipped": "Alle Auto-Indizes werden übersprungen",
+    "overwriteInfo": "Alle in Konflikt stehenden Indizes werden nach Abschluss des Imports überschrieben",
+    "submitTitle": "Indizes importieren",
+    "submit_database": "Indizes aus einer Datenbank importieren",
+    "submit_file": "Indizes aus einer Datei importieren"
+  },
+  "globalIndexing": {
+    "pauseTitle": "Indizierung für ALLE Indizes bis zum Neustart pausieren - lokaler Knoten",
+    "pause": "Indizierung bis zum Neustart pausieren - lokaler Knoten",
+    "resumeTitle": "Indizierung fortsetzen",
+    "resume": "Indizierung fortsetzen"
+  },
+  "messages": {
+    "globalStatusLoadError": "Der globale Indizierungsstatus für den Knoten {{nodeTag}} konnte nicht geladen werden.",
+    "disabled_one": "Der Index wurde deaktiviert.",
+    "disabled_other": "Die Indizes wurden deaktiviert.",
+    "paused_one": "Der Index wurde pausiert.",
+    "paused_other": "Die Indizes wurden pausiert.",
+    "started_one": "Der Index wurde gestartet.",
+    "started_other": "Die Indizes wurden gestartet.",
+    "lockModeSet_unlock": "Der Sperrmodus wurde auf Entsperrt gesetzt",
+    "lockModeSet_lockedIgnore": "Der Sperrmodus wurde auf Gesperrt (ignorieren) gesetzt",
+    "lockModeSet_lockedError": "Der Sperrmodus wurde auf Gesperrt (Fehler) gesetzt",
+    "deleted_one": "{{count}} Index wurde gelöscht.",
+    "deleted_other": "{{count}} Indizes wurden gelöscht.",
+    "restarted": "Der Index {{name}} wurde neu gestartet.",
+    "replaced": "Der Index {{name}} wurde ersetzt."
+  }
+}

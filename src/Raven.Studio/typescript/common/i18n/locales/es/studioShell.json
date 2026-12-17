@@ -1,0 +1,123 @@
+{
+  "browserAlert": {
+    "notSupported": "Este navegador no es compatible y es posible que algunas funciones no se comporten correctamente",
+    "pleaseUse": "Para una mejor experiencia, usa:",
+    "or": "O",
+    "continue": "Continuar con el navegador actual",
+    "dontShowAgain": "No volver a mostrar"
+  },
+  "topAlert": {
+    "developerLicense": "Licencia Developer - No apta para uso en producción",
+    "singleShard": "Los datos mostrados proceden de un solo shard",
+    "goToAllShards": "Ir al modo de todos los shards",
+    "cloudClusterAdmin": "¡¡¡ Ejecutando como Cloud Cluster Admin !!!",
+    "disableColorCustomization": "Deshabilitar la personalización del color"
+  },
+  "logoAlt": "Logotipo de RavenDB",
+  "serverEnvironment": {
+    "title": "Entorno del servidor",
+    "production": "Producción",
+    "testing": "Pruebas",
+    "development": "Desarrollo",
+    "productionShort": "PROD",
+    "testingShort": "PRUEBA",
+    "developmentShort": "DESA"
+  },
+  "navbar": {
+    "changeTheme": "Cambiar tema",
+    "help": "Ayuda",
+    "notificationCenter": "Centro de notificaciones"
+  },
+  "collections": {
+    "allDocuments": "Todos los documentos",
+    "allRevisions": "Todas las revisiones",
+    "revisionsBin": "Papelera de revisiones",
+    "title_one": "{{formattedCount}} colección",
+    "title_many": "{{formattedCount}} colecciones",
+    "title_other": "{{formattedCount}} colecciones",
+    "heading": "Colecciones ({{formattedCount}})"
+  },
+  "menu": {
+    "title": "Menú",
+    "collapseTitle": "Contraer el menú lateral",
+    "collapse": "Contraer menú",
+    "expandTitle": "Expandir el menú lateral"
+  },
+  "footer": {
+    "documents": "Documentos",
+    "indexes": "Índices",
+    "staleIndexes": "Índices desactualizados",
+    "indexingErrors": "Errores de indexación",
+    "loading": "Cargando, espera un momento",
+    "backToSsoApp": "Volver a la aplicación de SSO",
+    "votingInProgress": "Votación en curso",
+    "continueTestTitle": "Continuar la prueba",
+    "continueTest": "Continuar la prueba",
+    "endSessionTitle": "Finalizar la sesión de 2FA actual",
+    "endSession": "Finalizar sesión",
+    "localNodeTag": "Etiqueta del nodo local",
+    "localNodeTagSwitch": "Etiqueta del nodo local. Haz clic para ir a otro nodo del clúster",
+    "node": "Nodo {{tag}}",
+    "toggleDropdown": "Mostrar u ocultar la lista desplegable",
+    "goToNode": "Ir a otro nodo del clúster",
+    "studioVersion": "Versión de Studio",
+    "serverVersion": "Versión del servidor",
+    "licenseInformation": "Información de la licencia",
+    "supportInformation": "Información de soporte"
+  },
+  "clientCertificate": {
+    "name": "Certificado de cliente",
+    "expirationDate": "Fecha de expiración",
+    "notAvailable": "n/d",
+    "thumbprint": "Huella digital",
+    "securityClearance": "Nivel de seguridad",
+    "clearance": {
+      "clusterNode": "Nodo del clúster",
+      "clusterAdmin": "Cluster Admin",
+      "operator": "Operator",
+      "validUser": "Usuario válido",
+      "unknown": "Desconocido"
+    },
+    "databasesAccess": "Acceso a las bases de datos:",
+    "allDatabases": "Todas",
+    "noAccessGranted": "Sin acceso concedido",
+    "twoFactorSessionExpiration": "Expiración de la sesión de 2FA:",
+    "noAuthentication": "No hay autenticación configurada. Se está ejecutando en modo no seguro."
+  },
+  "connectionLost": {
+    "title": "Se perdió la conexión",
+    "description": "Es posible que Studio no funcione correctamente hasta que lo recargues",
+    "ignore": "Ignorar",
+    "reload": "Recargar"
+  },
+  "notificationCenter": {
+    "all": "Todas",
+    "showAll": "Mostrar todas las notificaciones",
+    "filterBySeverity": {
+      "success": "Filtrar por gravedad: Correcto",
+      "info": "Filtrar por gravedad: Información",
+      "warning": "Filtrar por gravedad: Advertencia",
+      "error": "Filtrar por gravedad: Error"
+    },
+    "dismissAll": "Descartar todas",
+    "noNewNotifications": "No hay notificaciones nuevas",
+    "operationCancelled": "Se canceló la operación.",
+    "details": "Detalles",
+    "abort": "Anular",
+    "postpone": "Posponer",
+    "dontShowAgain": "No volver a mostrar"
+  },
+  "upgradeModal": {
+    "imageAlt": "Actualizar licencia",
+    "title": "¡Es hora de actualizar!",
+    "versionInfo": "Tu servidor ejecuta la versión <strong>{{productVersion}}</strong>, mientras que la última versión es la <strong>{{latestVersion}}</strong>.<br/>Para seguir usando RavenDB, actualiza tu servidor a la última versión disponible.",
+    "dismissUntil": "Puedes descartar este mensaje hasta el {{date}} UTC",
+    "localTime": "{{date}} en tu hora local",
+    "blockedWarning": "Después, <strong>RavenDB Studio</strong> se <danger>bloqueará</danger>.",
+    "replaceAction": "Reemplazar la licencia actual por otra",
+    "replaceTitle": "Reemplazo de licencia",
+    "replace": "Reemplazar",
+    "downloadNow": "Descargar ahora"
+  },
+  "failedToLoadModule": "No se pudo cargar el módulo de la ruta."
+}

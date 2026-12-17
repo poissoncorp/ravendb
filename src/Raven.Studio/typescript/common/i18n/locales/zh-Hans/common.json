@@ -1,0 +1,22 @@
+{
+    "save": "保存",
+    "cancel": "取消",
+    "delete": "删除",
+    "refresh": "刷新",
+    "loadFromFile": "从文件加载",
+    "usefulLinks": "实用链接",
+    "defaultPlaceholder": "默认（{{value}}）",
+    "abort": "中止",
+    "back": "上一步",
+    "next": "下一步",
+    "edit": "编辑",
+    "close": "关闭",
+    "copy": "复制",
+    "test": "测试",
+    "whenToUse": "适用场景",
+    "responsibleNode": {
+        "setLabel": "设置负责节点",
+        "nodeOption": "节点 {{nodeTag}}",
+        "pinLabel": "固定节点"
+    }
+}

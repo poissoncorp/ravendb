@@ -1,0 +1,16 @@
+{
+  "title": "修订回收站清理器",
+  "loadError": "无法加载修订回收站清理器",
+  "enableSwitch": "启用修订回收站清理器",
+  "minimumAgeSwitch": "设置条目的最短保留时间",
+  "minimumAgeOffWarning": "关闭“设置条目的最短保留时间”后，修订回收站中的所有项目都将被删除。",
+  "customFrequencySwitch": "设置自定义清理频率",
+  "defaultPlaceholder": "默认（{{value}}）",
+  "secondsAddon": "秒",
+  "about": {
+    "automaticDeletion": "<strong>自动删除</strong>：<br/>在此视图中，可配置自动删除存储在<a>修订回收站</a>中的<strong><code>“删除修订”</code></strong>。可设置以下项：",
+    "minimumAge": "<strong>最短保留时间</strong><br/>在修订回收站中存放时间超过此时长的修订，将在清理器运行时被移除。",
+    "cleanerFrequency": "<strong>清理频率</strong><br/>定义清理器移除修订的运行频率。",
+    "manualDeletion": "<strong>手动删除</strong>：<br/>可在<a>修订回收站视图</a>中手动删除单个“删除修订”。"
+  }
+}

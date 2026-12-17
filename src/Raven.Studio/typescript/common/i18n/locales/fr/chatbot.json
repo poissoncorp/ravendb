@@ -1,0 +1,145 @@
+{
+    "knowledgeCenter": "Centre de connaissances",
+    "aiAssistant": "Assistant IA",
+    "resources": "Ressources",
+    "header": {
+        "preview": "Aperçu",
+        "startNewConversation": "Démarrer une nouvelle conversation",
+        "startNewConversationMessage": "La conversation en cours sera effacée.",
+        "startNewConversationConfirm": "Démarrer",
+        "conversationEmpty": "La conversation en cours est vide",
+        "chatSettings": "Paramètres du chat",
+        "alwaysAllowEndpointCalls": "Toujours autoriser les appels aux endpoints",
+        "alwaysAllowEndpointCallsInfo": "Activez cette option pour que l'assistant IA appelle <b>toujours</b> les endpoints.",
+        "allowDataSubmission": "Autoriser l'envoi de données",
+        "allowDataSubmissionInfo": "Activez cette option pour autoriser l'assistant IA à envoyer des données à traiter.",
+        "exportConversation": "Exporter la conversation",
+        "contactSupport": "Contacter le support",
+        "submitFeedback": "Envoyer un commentaire",
+        "unpinWindow": "Détacher la fenêtre",
+        "pinWindow": "Épingler la fenêtre"
+    },
+    "consent": {
+        "description": "L'assistant IA intégré est conçu pour accélérer votre travail. Pour activer cette fonctionnalité, lisez et acceptez les conditions d'utilisation.<br/>La fonctionnalité reste indisponible tant qu'elles ne sont pas acceptées.",
+        "reviewTermsOfUse": "Lire les conditions d'utilisation"
+    },
+    "welcome": {
+        "keywords": {
+            "learn": "Apprendre",
+            "query": "Interroger",
+            "analyze": "Analyser",
+            "troubleshoot": "Dépanner"
+        }
+    },
+    "messages": {
+        "copiedErrorId": "L'ID de l'erreur a été copié dans le presse-papiers",
+        "copyErrorId": "Copier l'ID de l'erreur",
+        "responseFailed": "Impossible d'obtenir une réponse de l'assistant IA.",
+        "tryAgain": "Réessayez",
+        "thoughtFor": "Réflexion pendant {{seconds}} s",
+        "thinking": "Réflexion en cours",
+        "sources": "Sources",
+        "followUpQuestions": "Questions de suivi"
+    },
+    "endpoints": {
+        "title": "Récupérer les endpoints",
+        "requestTooLarge": "Requête trop volumineuse pour être traitée",
+        "deny": "Refuser",
+        "skip": "Ignorer",
+        "allow": "Autoriser",
+        "alwaysAllow": "Toujours autoriser",
+        "alwaysAllowed": "Toujours autorisé",
+        "denied": "Refusé",
+        "skipped": "Ignoré",
+        "retrieveFailed": "Impossible de récupérer les endpoints"
+    },
+    "attachedContext": {
+        "removeContext": "Retirer le contexte",
+        "confidentialData": "Ce contenu peut contenir des données confidentielles.",
+        "types": {
+            "view": "Vue actuelle",
+            "databaseName": "Nom de la base de données",
+            "documentId": "ID du document",
+            "indexName": "Nom de l'index",
+            "collectionName": "Nom de la collection",
+            "queryResult": "Résultat de la requête",
+            "queryError": "Erreur de requête"
+        }
+    },
+    "newContext": {
+        "addContext": "Ajouter du contexte",
+        "databaseName": "Nom de la base de données",
+        "documentId": "ID du document",
+        "collectionName": "Nom de la collection",
+        "indexName": "Nom de l'index",
+        "addDatabaseNameFirst": "Ajoutez d'abord le nom de la base de données au contexte",
+        "includeDatabaseNameFirst": "Incluez d'abord le nom de la base de données en cliquant dessus dans le contexte joint",
+        "searchDatabaseName": "Rechercher un nom de base de données",
+        "noDatabases": "Aucune base de données",
+        "documentIdPrefix": "Saisissez un préfixe d'ID de document",
+        "noDocuments": "Aucun document trouvé",
+        "searchCollectionName": "Rechercher un nom de collection",
+        "noCollections": "Aucune collection trouvée",
+        "searchIndexName": "Rechercher un nom d'index",
+        "noIndexes": "Aucun index trouvé"
+    },
+    "prompt": {
+        "placeholder": "Posez n'importe quelle question",
+        "requestTooLarge": "Le corps de la requête est trop volumineux. Retirez une partie du contexte joint.",
+        "requestInProgress": "Votre requête est en cours de traitement. Attendez la réponse.",
+        "send": "Envoyer",
+        "disclaimer": "Les réponses sont générées par IA et peuvent nécessiter une vérification.",
+        "requestSize": "Taille du corps de la requête",
+        "requestSizeOverhead": "Inclut la surcharge des métadonnées du serveur.",
+        "usagePercentage": "{{usage}} % utilisés",
+        "usageResets": "Réinitialisation  : {{date}}",
+        "usageLimit": "Vous avez utilisé {{usage}} % de votre limite d'utilisation."
+    },
+    "helpAndResources": {
+        "intro": "Explorez notre documentation, échangez avec la communauté et contactez nos canaux de support dédiés pour tous vos besoins.",
+        "joinTheCommunity": "Rejoindre la communauté",
+        "contactSupport": "Contacter le support",
+        "seeDocumentation": "Consulter la documentation",
+        "githubProject": "Voir notre projet sur GitHub",
+        "starOnGithub": "Mettre une étoile à ravendb sur GitHub",
+        "star": "Mettre une étoile",
+        "goToGithubDiscussions": "Aller aux discussions GitHub",
+        "githubDiscussions": "GitHub Discussions",
+        "joinOurCommunity": "Rejoignez notre <a>communauté</a>"
+    },
+    "joinCommunity": {
+        "intro": "Obtenez des conseils et partagez des idées sur le Discord de la communauté des développeurs. Pour une aide technique propre à votre entreprise, rendez-vous sur GitHub Discussions.",
+        "goToDiscord": "Aller au Discord de la communauté des développeurs",
+        "discordCommunity": "Communauté Discord",
+        "submitFeedback": "Vous pouvez aussi envoyer vos commentaires <span>via le formulaire</span>"
+    },
+    "contactSupport": {
+        "licenseServerUnreachable": "Impossible de joindre le serveur de licences RavenDB à l'adresse <code>api.ravendb.net</code>",
+        "currentPlan": "Vous utilisez l'offre <strong>{{plan}}</strong>",
+        "cloudSupport": "Support Cloud",
+        "plans": {
+            "community": "Community",
+            "production": "Production",
+            "professional": "Professional",
+            "partial": "Partial"
+        },
+        "nextDaySla": "SLA au jour ouvré suivant",
+        "twoHourSla": "SLA de 2 heures",
+        "businessHours": "Dim.-ven., heures ouvrées",
+        "fullAvailability": "Disponibilité 24 h/24, 7 j/7",
+        "termsAndConditions": "Conditions générales",
+        "requestSupport": "Demander du support",
+        "communityHelp": "Obtenez une aide rapide et complète auprès d'autres utilisateurs et développeurs RavenDB sur le forum de notre communauté.",
+        "supportPlans": "Plus de détails sur nos <a>offres de support</a>"
+    },
+    "feedback": {
+        "namePlaceholder": "Votre nom",
+        "emailPlaceholder": "Votre adresse e-mail",
+        "messagePlaceholder": "Message",
+        "featureRelated": "Votre avis concerne-t-il la fonctionnalité <strong>{{feature}}</strong>  ?",
+        "positive": "Positif",
+        "negative": "Négatif",
+        "send": "Envoyer le commentaire",
+        "needHelp": "Besoin d'aide  ? <a>Contactez le support</a>"
+    }
+}

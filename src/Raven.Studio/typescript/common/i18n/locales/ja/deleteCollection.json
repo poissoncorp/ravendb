@@ -1,0 +1,7 @@
+{
+ "title": "削除しますか？",
+ "deleting": "削除中",
+ "documentsCount_other": "({{formattedCount}} 件のドキュメント)",
+ "hiloNote": "注意: @hilo ドキュメントは削除されません。",
+ "hiloHint": "@hilo ドキュメントを削除するには、@hilo コレクションを開いてください。"
+}

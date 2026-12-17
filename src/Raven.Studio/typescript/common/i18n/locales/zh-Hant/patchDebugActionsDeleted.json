@@ -1,0 +1,17 @@
+{
+  "documents": {
+    "title": "文件",
+    "id": "ID"
+  },
+  "counters": {
+    "title": "計數器",
+    "name": "名稱"
+  },
+  "timeSeries": {
+    "title": "時間序列",
+    "name": "名稱",
+    "entriesFrom": "項目起始",
+    "to": "截至"
+  },
+  "empty": "沒有可用的資料"
+}

@@ -1,0 +1,56 @@
+{
+  "licenseRestricted": "目前的授權不支援此功能。<br /><a href='{{upgradeUrl}}' target='_blank'>升級方案</a>後即可使用。",
+  "heading_new": "新增外部複寫",
+  "heading_edit": "編輯外部複寫",
+  "cancelTitle": "返回持續性工作檢視",
+  "taskName": "工作名稱",
+  "taskNamePlaceholder": "輸入複寫工作的描述性名稱（選填）",
+  "taskState": "工作狀態",
+  "stateEnabled": "已啟用",
+  "stateDisabled": "已停用",
+  "delayTimeTitle": "開啟後可為工作設定延遲時間",
+  "setDelayTime": "設定複寫延遲時間",
+  "delayTime": "延遲時間",
+  "responsibleNodeTitle": "開啟後可為工作指定負責節點",
+  "responsibleNodeNotSupportedSharded": "分片資料庫不支援",
+  "setResponsibleNode": "指定負責節點",
+  "createNewConnectionString": "建立新的 RavenDB 連接字串",
+  "connectionString": {
+    "label": "連接字串",
+    "noneDefinedTitle": "未定義連接字串",
+    "select": "選取連接字串",
+    "destinationDb": "目的地資料庫：",
+    "noneDefinedYet": "尚未定義連接字串"
+  },
+  "testConnection": {
+    "success": "已成功連線到節點",
+    "failed": "連線測試失敗！",
+    "details_hide": "隱藏詳細資料",
+    "details_show": "顯示詳細資料",
+    "aboutError": "關於此錯誤",
+    "endpoints": "每部 RavenDB 伺服器都有 HTTP 和 TCP 兩個端點。HTTP 端點用於系統管理和用戶端與伺服器之間的 REST 請求，TCP 端點則用於伺服器之間的通訊以及用戶端與伺服器之間的進階通訊。",
+    "tcpAfterHttp": "必須先透過 HTTP 連線成功，才會測試 TCP 端點的連線。",
+    "httpSucceeded": "目前的伺服器可透過 HTTP 連線到目標伺服器，但無法透過 TCP 連線。",
+    "httpFailed": "目前的伺服器無法透過 HTTP 連線到目標節點。",
+    "pleaseVerify": "請確認：",
+    "urlCorrect": "URL 正確",
+    "machinesRunning": "RavenDB 和目標機器都在執行中",
+    "noFirewall": "兩部機器上都沒有防火牆設定阻擋該 URL",
+    "noNetworkConfig": "沒有網路組態阻礙通訊"
+  },
+  "about": {
+    "task": "建立<strong>外部複寫</strong>持續性工作，即可在另一個叢集的 RavenDB 資料庫中保有資料的即時副本。",
+    "failoverItem": "來源叢集停止運作時，副本可作為容錯移轉方案。",
+    "whatIsReplicated": "複寫的內容：",
+    "documentsItem": "文件及其相關資料（附件、修訂、計數器、時間序列）會被複寫。",
+    "clusterItemsItem": "伺服器層級和叢集層級的項目（如索引、識別值、Compare Exchange 項目、持續性工作定義等）不會被複寫。",
+    "taskDefinition": "工作定義包括：",
+    "connectionStringItem": "指向目的地資料庫的連接字串，其中包含目標叢集各伺服器的 URL。",
+    "delayItem": "可選用的資料複寫延遲時間。",
+    "responsibleNodeItem": "可指定負責處理此工作的節點。",
+    "docsLink": "說明文件 - 外部複寫"
+  },
+  "featureAvailability": {
+    "externalReplication": "外部複寫"
+  }
+}

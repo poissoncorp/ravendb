@@ -1,0 +1,46 @@
+{
+    "customize": "構成と継続タスクのカスタマイズ",
+    "ongoingTasks": {
+        "title": "継続タスク",
+        "periodicBackups": "定期バックアップ",
+        "externalReplications": "外部レプリケーション",
+        "ravenEtls": "RavenDB ETL",
+        "sqlEtls": "SQL ETL",
+        "snowflakeEtls": "Snowflake ETL",
+        "olapEtls": "OLAP ETL",
+        "elasticsearchEtls": "Elasticsearch ETL",
+        "queueEtls": "Queue ETL（Kafka、RabbitMQ、Azure Queue Storage）",
+        "replicationHubs": "Replication Hub",
+        "replicationSinks": "Replication Sink",
+        "embeddingsGeneration": "埋め込み生成",
+        "genAi": "GenAI",
+        "cdcSinks": "CDC Sink",
+        "disabledByDefault": "インポートされた継続タスクは、既定で無効になります。"
+    },
+    "other": {
+        "title": "その他",
+        "settings": "設定",
+        "conflictSolver": "競合解決の構成",
+        "clientConfiguration": "クライアント構成",
+        "revisions": "リビジョンの構成",
+        "documentRefresh": "ドキュメントの更新",
+        "documentExpiration": "ドキュメントの有効期限",
+        "documentsCompression": "ドキュメント圧縮",
+        "timeSeries": "時系列の構成",
+        "customSorters": "カスタムソーター",
+        "customAnalyzers": "カスタムアナライザー",
+        "postgreSqlIntegration": "PostgreSQL 連携",
+        "aiAgents": "AI エージェント",
+        "remoteAttachments": "リモート添付ファイル"
+    },
+    "connectionStrings": {
+        "title": "接続文字列",
+        "ravenDb": "RavenDB 接続文字列",
+        "sql": "SQL 接続文字列",
+        "snowflake": "Snowflake 接続文字列",
+        "olap": "OLAP 接続文字列",
+        "elasticsearch": "Elasticsearch 接続文字列",
+        "queue": "キュー接続文字列（Kafka、RabbitMQ、Azure Queue Storage）",
+        "ai": "AI 接続文字列"
+    }
+}

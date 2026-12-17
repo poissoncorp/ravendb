@@ -1,0 +1,93 @@
+{
+  "addNode": "向集群添加节点",
+  "bootstrapTitle": "单击初始化集群",
+  "bootstrap": "引导集群",
+  "cores": {
+    "available": "可用核心：",
+    "assigned": "已分配：",
+    "assignedTitle": "已分配的 CPU 核心总数",
+    "licensed": "已授权：",
+    "licensedTitle": "已授权的核心总数",
+    "cluster": "集群",
+    "clusterTitle": "集群中的核心总数"
+  },
+  "term": "任期：",
+  "passive": {
+    "state": "正在运行的服务器处于<strong>Passive 状态</strong>，尚未加入集群。",
+    "bootstrapOptions": "可通过以下任一方式<strong>引导集群</strong>：",
+    "createDatabase": "创建新数据库",
+    "bootstrapCluster": "引导集群（见上方按钮）",
+    "addNode": "添加另一个节点（见上方按钮），使两个节点都加入集群",
+    "registerLicense": "在<a target='_blank' href='{{aboutViewUrl}}'>“关于”视图</a>中注册许可证（如果尚未注册）"
+  },
+  "node": {
+    "tag": "标签",
+    "name": "节点 {{nodeTag}}",
+    "type": "类型",
+    "promoteTitle": "将 Watcher 提升为 Member/Promotable",
+    "promote": "提升",
+    "demoteTitle": "将集群节点降级为 Watcher",
+    "demote": "降级",
+    "operations": "操作",
+    "toggleDropdown": "切换下拉菜单",
+    "reassignCores": "重新分配核心",
+    "stepDown": "退位",
+    "forceTimeout": "强制超时",
+    "removeTitle": "从集群中移除节点",
+    "address": "地址",
+    "cores": "核心",
+    "assignedCoresLimitTitle": "已分配的 CPU 核心数上限",
+    "totalCoresTitle": "CPU 核心总数",
+    "memory": "内存",
+    "memoryInGb": "{{value}} GB",
+    "installedMemoryTitle": "机器上安装的内存总量",
+    "version": "版本",
+    "versionTitle": "此节点上安装的服务器版本：{{version}}",
+    "os": "操作系统",
+    "error": "错误：{{error}}",
+    "showDetails": "显示详细信息",
+    "errorDetailsTitle": "错误详细信息，节点：{{nodeTag}}"
+  },
+  "confirm": {
+    "title": "确定吗？",
+    "promote": "确定要将当前节点提升为 Member/Promotable 吗？",
+    "promoteButton": "是，提升",
+    "demote": "确定要将当前节点降级为 Watcher 吗？",
+    "demoteButton": "是，降级",
+    "stepDown": "确定要让当前 Leader 退位吗？",
+    "stepDownButton": "退位",
+    "remove": "确定要从集群中移除 {{serverUrl}} 吗？",
+    "removeButton": "移除",
+    "forceTimeout": "确定要强制结束等待 Leader 的超时吗？",
+    "forceTimeoutButton": "是，强制"
+  },
+  "topology": {
+    "title": "集群拓扑",
+    "clusterDebugTitle": "转到集群调试视图",
+    "clusterDebug": "集群调试",
+    "guideTitle": "转到集群视图文档",
+    "guide": "集群指南"
+  },
+  "legend": {
+    "title": "图例：",
+    "nodeType": "节点类型",
+    "connectionStatus": "连接状态",
+    "activeConnection": "活动连接",
+    "brokenConnection": "已断开的连接"
+  },
+  "nodeTypes": {
+    "leader": "Leader",
+    "watcher": "Watcher",
+    "member": "Member",
+    "promotable": "Promotable"
+  },
+  "assignCores": {
+    "close": "关闭",
+    "title": "输入节点 {{nodeTag}} 使用的核心数",
+    "maxCores": "最多使用的核心数：",
+    "maxCoresPlaceholder": "将使用的最大核心数",
+    "utilizedCores": "已使用的核心数：",
+    "availableCores": "节点上的可用核心数：",
+    "warning_other": "最多将从集群许可证限额中租用 {{count}} 个核心"
+  }
+}

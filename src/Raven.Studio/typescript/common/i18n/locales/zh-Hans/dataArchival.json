@@ -1,0 +1,21 @@
+{
+  "title": "数据归档",
+  "loadError": "无法加载数据归档设置",
+  "saveSuccess": "数据归档配置已保存",
+  "enableSwitch": "启用数据归档",
+  "customFrequencySwitch": "设置自定义归档频率",
+  "frequencyPlaceholder": "默认（{{seconds}}）",
+  "secondsAddon": "秒",
+  "maxItemsSwitch": "设置单次运行处理的最大文档数",
+  "itemsAddon": "个文档",
+  "about": {
+    "intro": "启用<strong>数据归档</strong>后：",
+    "scanItem": "服务器会按指定的<strong>频率</strong>扫描数据库，查找应归档的文档。",
+    "metadataItem": "扫描时，任何 <code>@archive-at</code> 元数据属性所指时间已过的文档都会被归档：",
+    "compressedItem": "归档的文档会被压缩",
+    "replacedItem": "<code>@archive-at</code> 元数据属性会被替换为：<code>@archived: true</code>",
+    "indexingItem": "可针对每个索引/订阅，配置已归档的文档是否参与索引和订阅处理",
+    "exampleLabel": "计划归档的文档示例：",
+    "docsLink": "帮助文档 - 数据归档 - 概述"
+  }
+}

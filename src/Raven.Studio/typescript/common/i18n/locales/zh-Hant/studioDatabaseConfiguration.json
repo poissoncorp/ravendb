@@ -1,0 +1,20 @@
+{
+    "title": "Studio 組態",
+    "loadError": "無法載入 Studio 組態",
+    "serverWideLink": "前往伺服器層級 Studio 組態檢視",
+    "serverWideLinkTitle": "前往伺服器層級用戶端組態檢視",
+    "environment": {
+        "label": "資料庫環境",
+        "tagInfo": "為 Studio 套用<strong>標籤</strong>，標示資料庫環境。",
+        "noEffectInfo": "這不會影響任何設定或功能。"
+    },
+    "autoIndexes": {
+        "disableSwitch": "禁止建立新的自動索引",
+        "dynamicQueryInfo": "開啟後，執行<strong>動態查詢</strong>時不會建立新的自動索引。",
+        "existingIndexInfo": "僅當已存在相符的自動索引時，才會傳回查詢結果。"
+    },
+    "about": {
+        "scope": "這是<strong>資料庫 Studio 組態</strong>檢視。<br/>可用的組態選項僅適用於此資料庫。",
+        "docsLink": "說明文件 - Studio 組態"
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "stringValueList": {
+        "empty": "Aucune valeur définie."
+    },
+    "taskConnectionString": {
+        "label": "Chaîne de connexion",
+        "createNew": "Créer une chaîne de connexion {{type}}"
+    },
+    "taskResponsibleNode": {
+        "shardedNotRespected": "Cette option n'est pas prise en compte pour les bases de données avec sharding.",
+        "noNodesAvailable": "Le nœud responsable ne peut pas être sélectionné pour le moment : aucun nœud n'est disponible.",
+        "setResponsibleNode": "Définir le nœud responsable",
+        "nodeOption": "Nœud {{nodeTag}}",
+        "pinNodeTitle": "Activer pour épingler le nœud sélectionné",
+        "pinNode": "Épingler le nœud",
+        "info_pinned": "Le nœud sélectionné est désormais épinglé pour traiter cette tâche.<br/>Lorsque ce nœud est hors service, la tâche ne s'exécutera pas, car aucun autre nœud ne sera sélectionné pour la traiter.<br/>Si le nœud est retiré du groupe de bases de données, un basculement aura lieu : le cluster sélectionnera un autre nœud pour traiter la tâche.",
+        "info_preferred": "Le nœud sélectionné sera le nœud préféré pour traiter la tâche.<br/>Lorsque ce nœud est hors service, le cluster sélectionne un autre nœud du groupe de bases de données pour traiter la tâche."
+    }
+}

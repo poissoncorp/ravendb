@@ -1,0 +1,77 @@
+{
+  "heading_new": "新しい Azure Service Bus Sink",
+  "heading_edit": "Azure Service Bus Sink を編集",
+  "licenseRestricted": "現在のライセンスではこの機能を利用できません。<br /><a href='{{upgradeUrl}}' target='_blank'>プランをアップグレード</a>してください。",
+  "cancelTitle": "継続タスクの画面に戻る",
+  "taskName": "タスク名",
+  "taskNamePlaceholder": "Azure Service Bus Sink タスクのわかりやすい名前を入力 (省略可)",
+  "taskState": "タスクの状態",
+  "stateEnabled": "有効",
+  "stateDisabled": "無効",
+  "responsibleNodeTitle": "オンにすると、タスクの担当ノードを設定します",
+  "responsibleNodeNotSupportedSharded": "シャーディングされたデータベースではサポートされていません",
+  "setResponsibleNode": "担当ノードを設定",
+  "connectionString": {
+    "label": "接続文字列",
+    "noneDefinedTitle": "接続文字列が定義されていません",
+    "select": "接続文字列を選択",
+    "createNew": "新しい接続文字列を作成",
+    "noneDefinedYet": "接続文字列はまだ定義されていません"
+  },
+  "testConnection": {
+    "title": "接続文字列の接続をテスト",
+    "button": "接続をテスト",
+    "success": "Azure Service Bus に接続しました",
+    "failed": "接続テストに失敗しました。",
+    "details_hide": "詳細を非表示",
+    "details_show": "詳細を表示"
+  },
+  "scripts": {
+    "heading": "スクリプト",
+    "add": "スクリプトを追加",
+    "empty": "スクリプトが定義されていません。",
+    "nameTitle": "スクリプト名",
+    "queues": "キュー:",
+    "queuesTitle": "ソースキュー",
+    "editTitle": "スクリプトを編集",
+    "deleteTitle": "スクリプトを削除"
+  },
+  "editScript": {
+    "name": "名前:",
+    "namePlaceholder": "スクリプト名を入力",
+    "script": "スクリプト:",
+    "syntax": "構文",
+    "queuePlaceholder": "キュー名を入力",
+    "addQueue": "キューを追加",
+    "queuesSelected": "ソースキュー名:",
+    "removeQueueTitle": "キューを削除",
+    "saveTitle_add": "このスクリプトを追加",
+    "saveTitle_update": "このスクリプトを更新",
+    "add": "追加",
+    "update": "更新",
+    "openTestAreaTitle": "クリックしてテスト領域を開く",
+    "testScript": "スクリプトをテスト"
+  },
+  "test": {
+    "message": "メッセージ:",
+    "jsonFormat": "(JSON 形式)",
+    "test": "テスト",
+    "closeTestArea": "テスト領域を閉じる",
+    "hint": "テストに使用する<strong>メッセージ</strong>を入力し、<strong>テスト</strong>ボタンをクリックしてください",
+    "put": "Put",
+    "loaded": "読み込み済み",
+    "deleted": "削除済み",
+    "debugOutput": "デバッグ出力"
+  },
+  "about": {
+    "task": "<strong>Azure Service Bus Sink</strong> 継続タスクを定義すると、Azure Service Bus のキューから届くメッセージを受信して処理できます。",
+    "scripts": "届いたメッセージに応じて RavenDB のドキュメントを Load、Put、Delete する<strong>スクリプト</strong>を 1 つ以上追加します。",
+    "taskDefinitionItem": "タスクの定義:<br/>接続文字列とキュー名を定義します。",
+    "scriptDefinitionItem": "スクリプトの定義:<br/>スクリプトがサブスクライブする Azure Service Bus のキューを定義します。<br/>スクリプトをテストして、作成されるドキュメントをプレビューできます。",
+    "jsonItem": "受信するメッセージは JSON のみに対応しています。",
+    "notIdle": "Azure Service Bus Sink タスクが定義されているデータベースはアイドル状態にならず、<br/>受信メッセージの処理が継続されます。"
+  },
+  "featureAvailability": {
+    "azureServiceBusSink": "Azure Service Bus Sink"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "about": {
+    "intro": "En esta vista puedes administrar las tareas de IA: <br/>crear tareas nuevas, editar las existentes o eliminarlas cuando haga falta.",
+    "genAi": {
+      "heading": "<strong>Tareas de IA generativa</strong>:",
+      "enrichDocuments": "Usa modelos de lenguaje de gran tamaño (LLM) para analizar y enriquecer tus documentos.",
+      "updateDocuments": "Actualiza documentos o crea otros nuevos automáticamente a partir de contenido generado por IA."
+    },
+    "embeddings": {
+      "heading": "<strong>Tareas de generación de embeddings</strong>:",
+      "extractText": "Extraer texto de tus documentos,",
+      "generateEmbeddings": "conectarse a un servicio de IA para generar embeddings a partir de ese texto,",
+      "saveEmbeddings": "guardar los embeddings generados en colecciones específicas de la base de datos.",
+      "vectorSearch": "Usar los embeddings para hacer consultas de búsqueda vectorial."
+    },
+    "genAiDocsLink": "Documentación - Introducción a las tareas de IA generativa",
+    "embeddingsDocsLink": "Documentación - Introducción a la generación de embeddings"
+  }
+}

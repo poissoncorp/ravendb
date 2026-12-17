@@ -1,0 +1,18 @@
+{
+    "confirm": {
+        "no": "Non",
+        "yes": "Oui"
+    },
+    "documentFetchFailed": "Impossible de récupérer le document : {{id}}",
+    "progress": {
+        "overall": "Progression globale",
+        "timeLeft": "Temps restant estimé : {{duration}}",
+        "timeLeft_withRate": "Temps restant estimé : {{duration}} ({{rate}} / s)",
+        "processedAll": "Tous les éléments ont été traités ({{total}})",
+        "processed": "{{processed}} sur {{total}} ({{left}} restants)"
+    },
+    "sqlSyntax": {
+        "example": "Exemple : <code>{{connectionString}}</code>",
+        "moreExamples": "D'autres exemples figurent dans la <a>référence complète de la syntaxe</a>"
+    }
+}

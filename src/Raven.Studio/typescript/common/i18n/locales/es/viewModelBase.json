@@ -1,0 +1,10 @@
+{
+    "accessForbidden": "Acceso denegado. Redirigiendo a la vista de bases de datos.",
+    "unsavedChanges": {
+        "title": "Cambios sin guardar",
+        "message": "Hay cambios sin guardar. ¿Cómo quieres continuar?",
+        "discard": "Descartar cambios",
+        "stay": "Permanecer en esta página"
+    },
+    "unsavedData": "Hay datos sin guardar."
+}

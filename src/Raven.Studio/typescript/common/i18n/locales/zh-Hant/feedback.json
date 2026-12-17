@@ -1,0 +1,13 @@
+{
+    "concernsFeatureStart": "意見回饋是否與",
+    "concernsFeatureEnd": "功能有關？",
+    "yes": "是",
+    "no": "否，與其他內容有關",
+    "likeIt": "我喜歡",
+    "couldBeBetter": "有待改進",
+    "namePlaceholder": "姓名",
+    "emailPlaceholder": "電子郵件",
+    "messagePlaceholder": "訊息",
+    "bugTracker": "Bug 追蹤器",
+    "send": "傳送"
+}

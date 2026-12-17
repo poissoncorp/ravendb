@@ -1,0 +1,37 @@
+{
+  "title_one": "Vas a eliminar {{count}} base de datos",
+  "title_many": "Vas a eliminar {{count}} bases de datos",
+  "title_other": "Vas a eliminar {{count}} bases de datos",
+  "encrypted": "Esta base de datos está cifrada",
+  "notEncrypted": "Esta base de datos no está cifrada",
+  "selectOption": "Selecciona una opción de eliminación",
+  "appliesToAll": "La opción seleccionada se aplicará a todas las bases de datos que se eliminen",
+  "deletedFromAllNodes": "La base de datos se eliminará de todos los nodos del clúster.",
+  "keepFiles": {
+    "title": "Eliminar y conservar los archivos",
+    "filesUntouched": "Los archivos físicos no se tocarán en el disco.",
+    "exportAdvice": "Si lo necesitas, exporta estos datos antes de eliminar.",
+    "dataNotRecovered": "Los datos de <i>configuración de la base de datos, identidades y Compare Exchange</i> no se recuperarán si en el futuro se vuelve a agregar la base de datos. {{exportAdvice}}",
+    "secretKeyDeleted_one": "Se eliminará <i>la clave secreta</i> de la base de datos cifrada.<br/>{{exportKey}}<br/><code>./rvn offline-operation get-key &lt;path-to-database-dir&gt;</code>",
+    "secretKeyDeleted_many": "Se eliminarán <i>las claves secretas</i> de las bases de datos cifradas.<br/>{{exportKey}}<br/><code>./rvn offline-operation get-key &lt;path-to-database-dir&gt;</code>",
+    "secretKeyDeleted_other": "Se eliminarán <i>las claves secretas</i> de las bases de datos cifradas.<br/>{{exportKey}}<br/><code>./rvn offline-operation get-key &lt;path-to-database-dir&gt;</code>",
+    "exportKeyWithRvn": "Para exportarla, usa la herramienta rvn:",
+    "exportButton": "Exportar datos",
+    "exportButtonTitle": "Ir a la vista de exportación de la base de datos",
+    "keepFilesButton": "Eliminar y conservar archivos",
+    "keepFilesButtonTitle": "Eliminar la base de datos y conservar sus archivos físicos en el disco"
+  },
+  "deleteAll": {
+    "title": "Eliminar todos los datos",
+    "filesDeleted": "Se eliminarán todos los archivos del disco.",
+    "cannotBeUndone": "Esta acción no se puede deshacer.",
+    "button": "Eliminar todos los datos",
+    "buttonTitle": "Eliminar todos los archivos del disco"
+  },
+  "manageGroup": {
+    "singleNodeHint": "Para eliminar la base de datos solo de un nodo (o de varios), ve a",
+    "link": "Administrar grupo de bases de datos",
+    "linkTitle": "Ir a la vista Administrar grupo de bases de datos"
+  },
+  "cancelTitle": "Cancelar la eliminación"
+}

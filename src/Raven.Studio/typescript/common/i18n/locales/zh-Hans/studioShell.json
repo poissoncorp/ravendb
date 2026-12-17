@@ -1,0 +1,121 @@
+{
+    "browserAlert": {
+        "notSupported": "不支持当前浏览器，部分功能可能无法正常使用",
+        "pleaseUse": "为获得最佳体验，请使用：",
+        "or": "或",
+        "continue": "继续使用当前浏览器",
+        "dontShowAgain": "不再显示"
+    },
+    "topAlert": {
+        "developerLicense": "Developer 许可证，不可用于生产环境",
+        "singleShard": "显示的数据仅来自单个分片",
+        "goToAllShards": "切换到全部分片模式",
+        "cloudClusterAdmin": "!!! 当前以云集群管理员身份运行 !!!",
+        "disableColorCustomization": "禁用颜色自定义"
+    },
+    "logoAlt": "RavenDB 徽标",
+    "serverEnvironment": {
+        "title": "服务器环境",
+        "production": "生产",
+        "testing": "测试",
+        "development": "开发",
+        "productionShort": "生产",
+        "testingShort": "测试",
+        "developmentShort": "开发"
+    },
+    "navbar": {
+        "changeTheme": "更改主题",
+        "help": "帮助",
+        "notificationCenter": "通知中心"
+    },
+    "collections": {
+        "allDocuments": "所有文档",
+        "allRevisions": "所有修订",
+        "revisionsBin": "修订回收站",
+        "title_other": "{{formattedCount}} 个集合",
+        "heading": "集合（{{formattedCount}}）"
+    },
+    "menu": {
+        "title": "菜单",
+        "collapseTitle": "折叠侧边栏菜单",
+        "collapse": "折叠菜单",
+        "expandTitle": "展开侧边栏菜单"
+    },
+    "footer": {
+        "documents": "文档",
+        "indexes": "索引",
+        "staleIndexes": "陈旧索引",
+        "indexingErrors": "索引错误",
+        "loading": "正在加载，请稍候",
+        "backToSsoApp": "返回 SSO 应用",
+        "votingInProgress": "正在投票",
+        "continueTestTitle": "继续测试",
+        "continueTest": "继续测试",
+        "endSessionTitle": "结束当前双因素身份验证会话",
+        "endSession": "结束会话",
+        "localNodeTag": "本地节点标签",
+        "localNodeTagSwitch": "本地节点标签。点击可切换到其他集群节点",
+        "node": "节点 {{tag}}",
+        "toggleDropdown": "切换下拉菜单",
+        "goToNode": "切换到其他集群节点",
+        "studioVersion": "Studio 版本",
+        "serverVersion": "服务器版本",
+        "licenseInformation": "许可证信息",
+        "supportInformation": "支持信息"
+    },
+    "clientCertificate": {
+        "name": "客户端证书",
+        "expirationDate": "到期日期",
+        "notAvailable": "不适用",
+        "thumbprint": "指纹",
+        "securityClearance": "安全级别",
+        "clearance": {
+            "clusterNode": "集群节点",
+            "clusterAdmin": "集群管理员",
+            "operator": "操作员",
+            "validUser": "有效用户",
+            "unknown": "未知"
+        },
+        "databasesAccess": "可访问的数据库：",
+        "allDatabases": "全部",
+        "noAccessGranted": "未授予访问权限",
+        "twoFactorSessionExpiration": "双因素身份验证会话到期时间：",
+        "noAuthentication": "未设置身份验证，当前以非安全模式运行。"
+    },
+    "connectionLost": {
+        "title": "连接已断开",
+        "description": "重新加载之前，Studio 可能无法正常工作",
+        "ignore": "忽略",
+        "reload": "重新加载"
+    },
+    "notificationCenter": {
+        "all": "全部",
+        "showAll": "显示所有通知",
+        "filterBySeverity": {
+            "success": "按严重程度筛选：成功",
+            "info": "按严重程度筛选：信息",
+            "warning": "按严重程度筛选：警告",
+            "error": "按严重程度筛选：错误"
+        },
+        "dismissAll": "全部忽略",
+        "noNewNotifications": "没有新通知",
+        "operationCancelled": "操作已取消。",
+        "details": "详细信息",
+        "abort": "中止",
+        "postpone": "推迟",
+        "dontShowAgain": "不再显示"
+    },
+    "upgradeModal": {
+        "imageAlt": "升级许可证",
+        "title": "是时候升级了！",
+        "versionInfo": "服务器当前版本为 <strong>{{productVersion}}</strong>，最新版本为 <strong>{{latestVersion}}</strong>。<br/>要继续使用 RavenDB，请将服务器升级到最新版本。",
+        "dismissUntil": "可在 {{date}} UTC 之前忽略此消息",
+        "localTime": "本地时间 {{date}}",
+        "blockedWarning": "此后 <strong>RavenDB Studio</strong> 将被<danger>阻止使用</danger>。",
+        "replaceAction": "用另一个许可证替换当前许可证",
+        "replaceTitle": "替换许可证",
+        "replace": "替换",
+        "downloadNow": "立即下载"
+    },
+    "failedToLoadModule": "无法加载路由模块！"
+}

@@ -1,0 +1,156 @@
+{
+  "minLevel": "最低级别：",
+  "settings": "设置",
+  "download": "下载",
+  "close": "关闭",
+  "viewLogs": {
+    "title": "此视图中的日志",
+    "paused": "已暂停",
+    "bufferFullPopover": "日志缓冲区已满。请在“显示设置”中增大缓冲区，或清除所有条目。",
+    "resumeTitle": "点击继续记录日志",
+    "pauseTitle": "点击暂停记录日志",
+    "resume": "继续",
+    "pause": "暂停",
+    "clear": "清除",
+    "monitorTitle": "切换监视模式（tail -f）",
+    "monitor": "监视（tail -f）",
+    "export": "导出"
+  },
+  "diskLogs": {
+    "title": "磁盘日志"
+  },
+  "filterState": {
+    "active": "存在已启用的筛选器",
+    "notActive": "没有已启用的筛选器"
+  },
+  "list": {
+    "searchPlaceholder": "搜索...",
+    "collapseAll": "全部折叠",
+    "expandAll": "全部展开",
+    "displaySettings": "显示设置",
+    "bufferFullAlert": "日志缓冲区已满。请在“显示设置”中增大缓冲区，或<button>清除所有条目</button>。",
+    "fieldNames": {
+      "threadId": "线程 ID",
+      "nodeTag": "节点标签"
+    }
+  },
+  "tableValue": {
+    "null": "null",
+    "false": "false",
+    "true": "true"
+  },
+  "persistInfo": "若不保存，最低级别将在服务器重启后重置。",
+  "persistMinLevel": "将最低级别保存到 <code>settings.json</code>",
+  "persistConfiguration": "将此配置保存到 <code>settings.json</code>",
+  "defaultFilterAction": {
+    "label": "默认筛选操作",
+    "info": "未定义任何筛选器时，此操作<strong>不适用</strong>。<br/>在以下情况下，此操作<strong>适用</strong>：",
+    "noMatchItem": "日志条目不匹配任何已定义的筛选器时。",
+    "neutralItem": "日志条目匹配了操作为 <code>Neutral</code> 的筛选器，且之后没有其他适用的筛选器时。"
+  },
+  "filters": {
+    "label": "筛选器",
+    "addButton": "添加筛选器"
+  },
+  "filterField": {
+    "minLevel": "最低级别",
+    "maxLevel": "最高级别",
+    "action": "操作",
+    "actionInfo": {
+      "intro": "所选操作将应用于所有匹配该筛选器日志规则（条件 + 最低级别 + 最高级别）的日志条目：",
+      "ignore": "<code>Ignore</code> - 不记录该日志条目。",
+      "ignoreFinal": "<code>IgnoreFinal</code> - 不记录该日志条目。<br/>之后所有与此筛选器日志规则相同的筛选器都将被忽略。",
+      "log": "<code>Log</code> - 记录该日志条目。",
+      "logFinal": "<code>LogFinal</code> - 记录该日志条目。<br/>之后所有与此筛选器日志规则相同的筛选器都将被忽略。",
+      "neutral": "<code>Neutral</code> - 由下一个匹配该日志条目的筛选器决定操作。若没有其他筛选器匹配，则应用“默认筛选操作”。"
+    },
+    "condition": "条件",
+    "conditionInfo": {
+      "intro": "此表达式将针对日志条目求值。<br/>示例：",
+      "database": "与<strong>数据库“DB1”</strong>相关的日志条目：",
+      "databaseWithException": "<strong>数据库“DB2”</strong>中带有<strong>异常</strong>的日志条目：",
+      "index": "与<strong>索引“MyIndex”</strong>相关的日志条目：",
+      "logger": "来自特定<strong>记录器</strong>的日志条目：",
+      "length": "长度超过指定值的日志条目：",
+      "learnMore": "了解有关条件的更多信息："
+    },
+    "minLevelDisabled": "最低级别不能高于最高级别",
+    "maxLevelDisabled": "最高级别不能低于最低级别"
+  },
+  "diskDownload": {
+    "title": "下载 - 磁盘日志",
+    "startDatePlaceholder": "选择开始日期",
+    "localAddon": "本地",
+    "minimumDateTitle": "将使用最早日期",
+    "useMinimumDate": "使用最早开始日期",
+    "endDatePlaceholder": "选择结束日期",
+    "maximumDateTitle": "将使用最晚结束日期",
+    "useMaximumDate": "使用最晚结束日期",
+    "downloadStarted": "下载即将开始..."
+  },
+  "diskSettings": {
+    "title": "设置 - 磁盘日志",
+    "enable": "启用",
+    "selectAll": "全选",
+    "selectEventTypes": "选择事件类型",
+    "msAddon": "毫秒",
+    "bytesAddon": "字节",
+    "readOnly": "只读",
+    "readOnlyInfo": "这些设置无法在此处编辑，但可以通过服务器配置进行设置。",
+    "readOnlyInfoSingle": "此设置无法在此处编辑，但可以通过服务器配置进行设置。",
+    "currentMinLevel": "当前最低级别",
+    "table": {
+      "path": "路径",
+      "level": "级别",
+      "minLevel": "最低级别",
+      "archiveAboveSize": "超过此大小时归档",
+      "maxArchivedDays": "归档最长保留天数",
+      "maxArchivedFiles": "归档最大文件数",
+      "archiveFileCompression": "归档文件压缩"
+    },
+    "logs": {
+      "title": "日志",
+      "heading": "设置筛选器和最低级别",
+      "minLevelInfo": "只会记录此级别及更高级别的日志条目，即使有筛选器匹配了更低级别的条目也是如此。"
+    },
+    "auditLogs": {
+      "title": "审计日志"
+    },
+    "microsoftLogs": {
+      "title": "Microsoft 日志",
+      "heading": "设置最低级别"
+    },
+    "trafficWatch": {
+      "title": "Traffic Watch",
+      "filterByChangeType": "按变更类型筛选",
+      "filterByStatusCode": "按 HTTP 状态码筛选",
+      "selectStatusCodes": "选择状态码",
+      "filterByDatabase": "按数据库筛选",
+      "selectDatabases": "选择数据库",
+      "filterByHttpMethod": "按 HTTP 方法筛选",
+      "selectHttpMethods": "选择 HTTP 方法",
+      "filterByCertificateThumbprint": "按证书指纹筛选",
+      "certificateThumbprintPlaceholder": "证书指纹",
+      "addThumbprint": "添加",
+      "minRequestSize": "最小请求大小",
+      "minRequestDuration": "最短请求时长",
+      "minDurationPlaceholder": "最短时长",
+      "minResponseSize": "最小响应大小"
+    },
+    "eventListener": {
+      "title": "事件监听器",
+      "eventTypes": "事件类型",
+      "minDuration": "最短时长",
+      "minDurationPlaceholder": "最短时长（毫秒）",
+      "allocationsLoggingInterval": "内存分配记录间隔",
+      "allocationsLoggingCount": "内存分配记录数量"
+    }
+  },
+  "displaySettings": {
+    "title": "设置 - 显示",
+    "maxLogsCount": "最大日志数量"
+  },
+  "viewSettings": {
+    "title": "设置 - 此视图中的日志"
+  }
+}

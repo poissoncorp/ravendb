@@ -1,0 +1,8 @@
+{
+    "noNodesAvailable": "Der verantwortliche Knoten kann derzeit nicht ausgewählt werden, da keine Knoten verfügbar sind.",
+    "responsibleNode": "Verantwortlicher Knoten",
+    "selectNode": "Verantwortlichen Knoten auswählen",
+    "node": "Knoten {{nodeTag}}",
+    "pinNodeTitle": "Aktivieren, um den ausgewählten Knoten anzuheften",
+    "pinNode": "Knoten anheften"
+}

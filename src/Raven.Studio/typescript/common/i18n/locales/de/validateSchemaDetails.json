@@ -1,0 +1,16 @@
+{
+  "timeElapsed": "Verstrichene Zeit:",
+  "scannedDocuments": "Geprüfte Dokumente:",
+  "errorsCount": "Anzahl der Fehler:",
+  "operationFailed": "Vorgang fehlgeschlagen!",
+  "copyErrorMessage": "Fehlermeldung kopieren",
+  "columns": {
+    "documentId": "Dokument-ID",
+    "error": "Fehler"
+  },
+  "noErrors": {
+    "found": "Es wurden keine Fehler gefunden.",
+    "matches": "Ihre Daten entsprechen dem angegebenen Schema.",
+    "rerun": "Falls Sie Fehler erwartet haben, führen Sie die Validierung erneut mit einem anderen Schema oder Datensatz aus."
+  }
+}

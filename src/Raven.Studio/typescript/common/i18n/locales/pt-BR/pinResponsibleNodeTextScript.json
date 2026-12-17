@@ -1,0 +1,12 @@
+{
+  "preferred": {
+    "selected": "O nó selecionado será o nó preferencial para executar a tarefa.",
+    "nodeDown": "Se esse nó estiver inativo, o cluster escolherá outro nó do grupo de bancos de dados para executar a tarefa."
+  },
+  "pinned": {
+    "selected": "O nó selecionado agora está fixado para executar esta tarefa.",
+    "nodeDown": "Se esse nó estiver inativo, a tarefa não será executada, pois nenhum outro nó será escolhido para ela.",
+    "nodeRemoved": "Se o nó for removido do grupo de bancos de dados, ocorrerá um failover, pois o cluster escolherá outro nó para executar a tarefa."
+  },
+  "shardedNotRespected": "Esta opção não será respeitada em bancos de dados com sharding."
+}

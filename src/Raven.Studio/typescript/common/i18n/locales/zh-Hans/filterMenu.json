@@ -1,0 +1,9 @@
+{
+    "toggleLabel_other": "{{title}}（{{count}} 项已启用）",
+    "title": "筛选器",
+    "clear": "清除",
+    "categoryActive": "（已启用）",
+    "changeFilter": "更改“{{category}}”筛选器",
+    "clearFilter": "清除“{{category}}”筛选器",
+    "backToFilters": "返回筛选器"
+}

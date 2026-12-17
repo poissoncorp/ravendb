@@ -1,0 +1,16 @@
+{
+  "nameLabel": "名稱",
+  "nameTitle": "為此連接字串輸入任意名稱",
+  "namePlaceholder": "輸入連接字串的名稱",
+  "bootstrapServersLabel": "Bootstrap Servers",
+  "bootstrapServersPlaceholder": "輸入 Bootstrap Servers，以逗號分隔",
+  "useRavenCertificate": "使用 RavenDB 憑證",
+  "connectionOptions": {
+    "label": "連線選項",
+    "keyPlaceholder": "選項鍵",
+    "valuePlaceholder": "選項值",
+    "removeTitle": "移除此連線選項",
+    "addButton": "新增連線選項",
+    "empty": "尚未新增連線選項"
+  }
+}

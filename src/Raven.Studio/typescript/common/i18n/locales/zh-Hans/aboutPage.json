@@ -1,0 +1,316 @@
+{
+  "loadingPlaceholder": "加载占位符",
+  "licenseServerUnreachable": "无法连接到 <code>api.ravendb.net</code> 上的 RavenDB 许可证服务器",
+  "passiveState": {
+    "heading": "正在运行的服务器处于 <strong>Passive 状态</strong>，尚未加入集群。",
+    "licenseInfo": "服务器加入集群后才会显示许可证信息。",
+    "bootstrapIntro": "可通过以下任一方式引导集群：",
+    "createDatabase": "创建<a>新数据库</a>",
+    "registerLicense": "注册许可证",
+    "bootstrapCluster": "在<a>集群视图</a>中引导集群<br/>（或添加另一个节点，使两个节点都加入集群）"
+  },
+  "license": {
+    "title": "许可证",
+    "licenseType": "许可证类型",
+    "expires": "到期时间",
+    "updatesExpiration": "更新到期时间",
+    "expirationDate": "{{date}} UTC",
+    "expirationInfo_expired": "许可证已于 {{date}} UTC 到期，即本地时间 {{localDate}}。",
+    "expirationInfo_active": "许可证将于 {{date}} UTC 结束时到期，即本地时间 {{localDate}}。",
+    "cloudAutoRenewal": "云许可证会自动续订。",
+    "licenseServer": "许可证服务器",
+    "connected": "已连接",
+    "connectionException": "异常：{{exception}}",
+    "checkConnectionTitle": "单击检查连接",
+    "testAgain": "重新测试",
+    "renewAction": "续订当前许可证（将延长到期日期）",
+    "renewTitle": "续订",
+    "renew": "续订许可证",
+    "replaceAction": "用另一个许可证替换当前许可证",
+    "replaceTitle": "替换许可证",
+    "replace": "替换",
+    "forceUpdateAction": "将当前许可证与许可证服务器同步",
+    "forceUpdateTitle": "强制更新许可证",
+    "forceUpdate": "强制更新",
+    "registerAction": "注册新许可证",
+    "registerTitle": "注册新许可证",
+    "register": "注册许可证",
+    "forceUpdateConfirm": {
+      "title": "强制更新许可证？",
+      "message": "确定要强制更新许可证吗？",
+      "confirm": "更新"
+    },
+    "tooltip": {
+      "disabledInConfiguration": "服务器配置中已禁用{{operation}}。",
+      "disabledInConfiguration_noPrivileges": "服务器配置中已禁用{{operation}}。权限不足，只有 Cluster Admin 才能执行此操作。",
+      "noPrivileges": "权限不足，只有 Cluster Admin 才能执行此操作。"
+    }
+  },
+  "aiAssistant": {
+    "title": "AI 助手",
+    "tokensUsage": "Token 用量",
+    "tokensUsageInfo": "可用 Token 数量取决于许可证，用于支持 AI 助手。",
+    "resets": "重置于 {{date}}",
+    "checkingUsage": "正在检查用量...",
+    "checkUsageFailed": "无法检查用量，请重试。",
+    "remaining": "剩余 <strong>{{remaining}}%</strong>",
+    "consent": "同意",
+    "consentInfo": "使用 AI 助手需要接受使用条款。",
+    "withdrawConsentInfo": "如需撤回同意，请联系支持团队。",
+    "checkingConsent": "正在检查同意状态...",
+    "notAccepted": "未接受",
+    "accepted": "已接受",
+    "reviewConsent": "查看同意内容",
+    "retry": "重试"
+  },
+  "versions": {
+    "title": "软件版本",
+    "serverVersion": "服务器版本",
+    "notAvailable": "不适用",
+    "changelog": "更新日志",
+    "updates": "更新",
+    "checkForUpdates": "检查更新",
+    "loadError": "无法加载最新版本",
+    "updateAvailable": "有可用更新",
+    "whatsNew": "新增内容",
+    "usingLatest": "当前已是最新版本"
+  },
+  "supportSummary": {
+    "title": "支持与社区",
+    "supportType": "支持类型",
+    "supportPlan_community": "Community",
+    "supportPlan_professional": "Professional",
+    "supportPlan_production": "Production",
+    "supportPlan_partial": "Partial",
+    "cloudSupport": "云支持",
+    "requestSupport": "请求支持",
+    "solveTogether": "让我们一起解决",
+    "developersCommunity": "开发者社区",
+    "joinDiscord": "加入 Discord"
+  },
+  "tabs": {
+    "licenseDetails": "许可证详细信息",
+    "supportPlan": "支持方案"
+  },
+  "licenseDetails": {
+    "licenseId": "许可证 ID",
+    "licenseTo": "授权对象",
+    "noLicense": "无许可证 - 适用 AGPLv3 限制",
+    "getFreeLicense": "获取免费许可证",
+    "filterPlaceholder": "筛选：例如 ETL",
+    "filterTitle": "筛选许可证属性",
+    "licenseType": "许可证类型",
+    "current": "当前",
+    "cloudPricing": "云定价",
+    "upgradeLicense": "升级许可证",
+    "noMatches": "未找到匹配项",
+    "nodesValue_other": "{{count}} 个节点",
+    "memoryValue": "{{value}} GB 内存",
+    "features": {
+      "general": {
+        "eligibleForCommercialUse": "可用于商业用途",
+        "numberOfDatabases": "数据库数量",
+        "singleDatabaseSize": "单个数据库大小",
+        "managementStudio": "管理 Studio（GUI）"
+      },
+      "ai": {
+        "aiAgent": "AI 智能体",
+        "aiAssistant": "AI 助手"
+      },
+      "clustering": {
+        "title": "集群",
+        "maxClusterSize": "集群规模上限",
+        "maxCores": "集群核心数上限",
+        "maxMemory": "集群内存使用上限",
+        "clusterDashboard": "集群仪表盘",
+        "clusterTransactions": "集群事务",
+        "highlyAvailableTasks": "高可用任务",
+        "dynamicDatabaseDistribution": "动态数据库分布"
+      },
+      "indexes": {
+        "title": "索引",
+        "staticAndAuto": "静态和自动",
+        "staticPerDatabase": "每个数据库的静态索引数",
+        "staticPerCluster": "每个集群的静态索引数",
+        "autoPerDatabase": "每个数据库的自动索引数",
+        "autoPerCluster": "每个集群的自动索引数",
+        "javaScriptIndexes": "JavaScript 索引",
+        "countersIndexing": "计数器索引",
+        "compareExchangeIndexing": "Compare Exchange 索引",
+        "additionalAssemblies": "来自 NuGet 的附加程序集",
+        "attachmentsSupport": "附件支持",
+        "rollingDeployment": "滚动索引部署",
+        "indexCleanup": "索引清理"
+      },
+      "sharding": {
+        "title": "分片",
+        "singleNode": "单节点分片",
+        "multiNode": "多节点分片",
+        "maxReplicationFactor": "最大复制因子"
+      },
+      "timeSeries": {
+        "title": "时间序列",
+        "timeSeries": "时间序列",
+        "incremental": "增量时间序列",
+        "rollupsAndRetention": "降采样与保留"
+      },
+      "monitoring": {
+        "title": "监控",
+        "clusterDashboard": "集群仪表盘",
+        "monitoringEndpoints": "监控端点"
+      },
+      "extensions": {
+        "title": "扩展",
+        "counters": "计数器",
+        "countersBulkInsert": "计数器批量插入",
+        "documentRevisions": "文档修订",
+        "defaultRevisionsConfiguration": "默认修订配置",
+        "maxRevisionsToKeep": "保留修订的最大数量",
+        "maxRevisionsRetention": "修订最长保留时间（天）",
+        "expirationAndRefresh": "文档过期与刷新",
+        "minRefreshFrequency": "最低刷新频率（小时）",
+        "minExpirationFrequency": "最低过期检查频率（小时）",
+        "attachments": "附件",
+        "documentsCompression": "文档压缩",
+        "tcpCompression": "TCP 压缩"
+      },
+      "externalReplication": {
+        "title": "外部复制",
+        "immediate": "即时",
+        "delayed": "延迟",
+        "filtered": "过滤",
+        "replicationSink": "Replication Sink",
+        "replicationHub": "Replication Hub"
+      },
+      "backups": {
+        "title": "备份",
+        "local": "本地",
+        "cloudAndRemote": "云和远程",
+        "encrypted": "加密备份",
+        "snapshot": "快照备份",
+        "periodic": "定期备份"
+      },
+      "embeddingsGeneration": {
+        "title": "嵌入生成",
+        "embeddedModel": "内嵌模型",
+        "externalModels": "外部模型"
+      },
+      "integration": {
+        "title": "集成",
+        "postgreSqlProtocol": "PostgreSQL 协议支持",
+        "etlToKafka": "ETL 到 Kafka",
+        "etlToRabbitMq": "ETL 到 RabbitMQ",
+        "etlToAzureQueueStorage": "ETL 到 Azure Queue Storage",
+        "etlToAmazonSqs": "ETL 到 Amazon SQS",
+        "kafkaSink": "Kafka Sink",
+        "rabbitMqSink": "RabbitMQ Sink",
+        "cdcSink": "CDC Sink",
+        "grafanaPlugin": "Grafana 数据插件"
+      },
+      "security": {
+        "title": "安全",
+        "certificates": "证书",
+        "readOnlyCertificates": "只读证书",
+        "encryptionInTransit": "传输加密",
+        "storageEncryption": "存储加密"
+      },
+      "subscriptions": {
+        "title": "订阅",
+        "dataSubscriptions": "数据订阅",
+        "concurrent": "并发数据订阅",
+        "revisions": "订阅中的修订",
+        "perDatabase": "每个数据库的订阅数",
+        "perCluster": "每个集群的订阅数"
+      },
+      "serverWide": {
+        "title": "服务器级",
+        "backups": "备份",
+        "externalReplications": "外部复制",
+        "customSorters": "自定义排序器",
+        "customAnalyzers": "自定义分析器"
+      },
+      "settings": {
+        "title": "设置",
+        "dataArchival": "数据归档",
+        "customSorters": "自定义排序器",
+        "customSortersPerDatabase": "每个数据库的自定义排序器数",
+        "customSortersPerCluster": "每个集群的自定义排序器数",
+        "customAnalyzers": "自定义分析器",
+        "customAnalyzersPerDatabase": "每个数据库的自定义分析器数",
+        "customAnalyzersPerCluster": "每个集群的自定义分析器数",
+        "clientConfiguration": "客户端配置",
+        "studioConfiguration": "Studio 配置",
+        "documentSchema": "文档 Schema",
+        "remoteAttachments": "远程附件"
+      }
+    },
+    "showDifferences": "显示差异",
+    "showAll": "显示所有许可证属性",
+    "developerLicenseInfo": "我们为开发用途提供免费的 <a>Developer 许可证 <icon/></a>"
+  },
+  "supportDetails": {
+    "connectionError": "请检查与许可证服务器的连接。",
+    "supportCharacterAlt": "支持人员形象",
+    "supportAlt": "支持",
+    "youAreUsing": "当前使用",
+    "typeHeader_community": "免费 Community 支持",
+    "typeHeader_cloud": "云支持",
+    "typeHeader_extended": "Extended 支持",
+    "typeHeader_professional": "Professional 支持",
+    "typeHeader_production": "Production 支持",
+    "typeHeader_partial": "Partial 支持",
+    "communityForum": "通过社区论坛获取帮助，并与其他用户和 RavenDB 开发人员交流。",
+    "joinCommunity": "加入社区",
+    "elevateExperience": "提升使用体验",
+    "supportCoverage": "RavenDB 支持服务可为你提供保障。无论是简单的问题还是关键任务紧急情况，我们的核心开发人员都会全天候提供专业协助和建议。",
+    "whatYouGet": "你将获得：",
+    "phoneAndEmail": "电话和电子邮件支持",
+    "coreDevelopersAccess": "直接联系 RavenDB 核心开发人员",
+    "upToTwoHourSla": "最长 2 小时 SLA",
+    "availability": "全天候 24/7 服务",
+    "upgradeYourSupport": "升级支持服务",
+    "nextBusinessDaySla": "下一个工作日 SLA",
+    "twoHourSla": "2 小时 SLA",
+    "requestSupport": "请求支持",
+    "termsAndConditions": "条款和条件",
+    "joinOurCommunity": "加入社区",
+    "getTwoHourSla": "获取 2 小时 SLA",
+    "hereForYou": "我们全天候 24/7 为你服务",
+    "upgradeToProduction": "升级到 Production"
+  },
+  "footer": {
+    "copyright": "版权所有 © 2009 - {{year}} RavenDB。保留所有权利。"
+  },
+  "changeLog": {
+    "whatsNewTitle": "新增内容",
+    "changelogTitle": "更新日志",
+    "versionPlaceholder": "版本",
+    "buildTitle": "{{version}} - {{date}}",
+    "buildTitle_new": "<strong><icon/>新</strong> - {{version}} - {{date}}",
+    "downgradeAllowedTooltip": "此更新允许切换回当前版本",
+    "downgradeNotAllowedTooltip": "此更新不允许切换回当前版本",
+    "canDowngrade": "可降级",
+    "cannotDowngrade": "无法降级",
+    "upgradeAllowedTooltip": "当前许可证可升级到此版本",
+    "upgradeNotAllowedTooltip": "当前许可证无法用于目标版本。更新前请联系我们，并先更新许可证。",
+    "canUpgrade": "可升级",
+    "licenseUpgradeRequired": "需要先升级许可证才能更新",
+    "close": "关闭",
+    "updateInstructions": "更新说明"
+  },
+  "requestSupport": {
+    "title": "请求支持",
+    "contactEmail": "联系邮箱",
+    "emailPlaceholder": "电子邮件",
+    "supportId": "支持 ID",
+    "licenseId": "许可证 ID",
+    "message": "消息 <span>（可选）</span>",
+    "includeDebugPackage": "包含调试包",
+    "includeAllDatabases": "包含所有数据库",
+    "server": "服务器",
+    "databases": "数据库",
+    "logs": "日志",
+    "close": "关闭",
+    "submit": "请求支持"
+  }
+}

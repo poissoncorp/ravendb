@@ -1,0 +1,148 @@
+{
+  "heading_new": "Novo Replication Hub",
+  "heading_edit": "Editar Replication Hub",
+  "cancelTitle": "Voltar para a tela de tarefas em andamento",
+  "exportConfigurationTitle": "Exportar a configuração deste Hub para uso em uma tarefa de Sink",
+  "exportConfiguration": "Exportar configuração",
+  "licenseRestricted": "Sua licença atual não oferece suporte a este recurso.<br /><a href='{{upgradeUrl}}' target='_blank'>Faça upgrade do plano</a> para ter acesso.",
+  "saveTitle": "Salvar as configurações da tarefa de Replication Hub",
+  "task": {
+    "connectionInfo": "A conexão com o Hub é sempre iniciada pelo Replication Sink",
+    "nameLabel": "Nome da tarefa",
+    "namePlaceholder": "Informe um nome descritivo para a tarefa de Replication Hub",
+    "stateLabel": "Estado da tarefa",
+    "stateEnabled": "Ativada",
+    "stateDisabled": "Desativada",
+    "delayTimeTitle": "Definir um tempo de atraso para a tarefa",
+    "delayTimeToggle": "Definir tempo de atraso da replicação",
+    "delayTimeLabel": "Tempo de atraso",
+    "responsibleNodeShardedTitle": "Sem suporte em bancos de dados com sharding",
+    "responsibleNodeTitle": "Ative para definir um nó responsável pela tarefa",
+    "responsibleNodeToggle": "Definir nó responsável",
+    "allowHubToSink": "Permitir replicação do Hub para o Sink",
+    "allowSinkToHubTitle": "O servidor precisa estar protegido para usar o modo de Sink para Hub",
+    "allowSinkToHub": "Permitir replicação do Sink para o Hub",
+    "preventDeletionsTitle": "Controla se as operações de exclusão são replicadas do Sink para o Hub",
+    "preventDeletions": "Impedir exclusões no Hub",
+    "allowFiltering": "Permitir filtragem da replicação",
+    "filteringInfo": {
+      "toggle": "Marque esta opção para poder definir a filtragem nesta tarefa de Replication Hub.",
+      "editLater": "Você poderá definir a filtragem da replicação ao editar a tarefa, depois de salvar esta configuração.",
+      "note": "Observação: este parâmetro não pode ser alterado depois que esta configuração for salva."
+    }
+  },
+  "accessList": {
+    "heading": "Acesso de replicação",
+    "headingFiltered": "Acesso de replicação filtrado",
+    "filterTitle": "Filtrar os itens de acesso de replicação por nome ou thumbprint",
+    "filterPlaceholder": "Filtrar itens (total: {{total}})",
+    "viewDetails": "Ver detalhes",
+    "addAccess": "Adicionar acesso",
+    "empty": "Nenhum acesso de replicação foi definido ainda.",
+    "saveTaskFirst": "Salve a definição do Hub acima antes de adicionar um acesso de replicação.",
+    "nameLabel": "Nome:",
+    "expirationLabel": "Expiração:",
+    "filteringLabel": "Filtragem da replicação",
+    "hubToSinkFilteringLabel": "Filtragem do Hub para o Sink",
+    "sinkToHubFilteringLabel": "Filtragem do Sink para o Hub",
+    "loadMore": "Carregar mais itens",
+    "editTitle": "Editar este acesso de replicação",
+    "edit": "Editar",
+    "deleteTitle": "Excluir este acesso de replicação"
+  },
+  "access": {
+    "headingNew": "Novo acesso de replicação",
+    "headingEdit": "Editar acesso de replicação",
+    "nameLabel": "Nome do acesso",
+    "namePlaceholder": "Informe um nome para o acesso de replicação",
+    "cancelTitle": "Cancelar a edição deste acesso de replicação",
+    "cloneTitle": "Clonar este acesso de replicação",
+    "clone": "Clonar",
+    "saveTitle": "Salvar este acesso de replicação"
+  },
+  "certificate": {
+    "label": "Certificado",
+    "thumbprintTitle": "Thumbprint do certificado",
+    "validFrom": "Válido a partir de",
+    "expiration": "Expiração",
+    "removeTitle": "Remover este certificado",
+    "upload": "Carregar um certificado existente",
+    "uploadInfo": "Carregue seu próprio certificado (<strong>chave pública</strong>)",
+    "generate": "Gerar novo certificado",
+    "generateInfo": "O RavenDB gerará um certificado para você (<strong>chaves pública e privada</strong>)",
+    "uploadFailed": "Não foi possível carregar o certificado",
+    "multipleTitle": "Vários certificados",
+    "multipleMessage": "O arquivo .pfx carregado contém vários certificados. <br>Extraia cada certificado e carregue um único certificado por item de acesso de replicação.<br><br>Por exemplo, se a tarefa de Sink abrange vários nós do RavenDB, cada um com um certificado diferente, a tarefa de Hub deve ser definida com vários itens de acesso de replicação, um por certificado.",
+    "multipleOk": "OK"
+  },
+  "paths": {
+    "heading": "Filtrar os documentos replicados por caminhos de ID",
+    "hubToSinkLabel": "Do Hub para o Sink",
+    "hubToSinkInfo": {
+      "allowed": "Estes caminhos de ID definem <strong>quais documentos podem ser enviados pelo Hub.</strong>",
+      "restrict": "Você pode restringir ainda mais esta lista ao definir uma tarefa de Sink que recebe dados deste Hub."
+    },
+    "placeholder": "Informe o caminho de ID dos documentos. Use <path>/* para todos os caminhos filhos.",
+    "addPath": "Adicionar caminho",
+    "removeTitle": "Remover caminho de prefixo",
+    "useForBothDirections": "Usar os caminhos acima (<i>do Hub para o Sink</i>) nos dois sentidos",
+    "sinkToHubLabel": "Do Sink para o Hub",
+    "sinkToHubInfo": {
+      "allowed": "Estes caminhos de ID definem <strong>quais documentos podem ser enviados a este Hub.</strong>",
+      "restrict": "Você pode restringir ainda mais esta lista ao definir uma tarefa de Sink que envia dados a este Hub."
+    },
+    "allChildPathsInfo": "Para enviar todos os documentos de um caminho, use <code>&lt;caminho&gt;/*</code> ou <code>&lt;caminho&gt;-*</code>",
+    "sameAsHubToSink": "Igual ao <i>do Hub para o Sink</i>"
+  },
+  "sinkInfo": {
+    "heading": "Informações para o Sink",
+    "exportDisabledReason": "Informe os dados de configuração necessários antes de exportar.",
+    "exportTitle": "Exportar a configuração deste acesso para um arquivo .json",
+    "exportAccessConfiguration": "Exportar configuração do acesso",
+    "downloadExistingCertificateReason": "O download só está disponível para um certificado gerado pelo RavenDB.",
+    "downloadNoCertificateReason": "Adicione um certificado antes de baixar.",
+    "downloadTitle": "Baixar o certificado gerado em um arquivo .pfx (chaves pública e privada)",
+    "downloadCertificate": "Baixar certificado gerado"
+  },
+  "unsavedChanges": {
+    "title": "Alterações não salvas",
+    "message": "Você tem alterações não salvas. Como deseja continuar?",
+    "continue": "Continuar"
+  },
+  "deleteAccess": {
+    "title": "Excluir o acesso de replicação?",
+    "message": "O acesso de replicação <strong>{{name}}</strong> será excluído."
+  },
+  "generateCertificateDialog": {
+    "title": "Gerar novo certificado de replicação (chaves pública e privada)",
+    "description": "Esta opção gera um novo certificado para a comunicação entre as tarefas de Hub e de Sink.<br/>A tarefa de Hub guarda somente a <strong>chave pública</strong>.<br/>A <strong>chave privada</strong> fica apenas na tarefa de Sink.",
+    "saveKeyWarning": "Depois que o certificado for gerado, salve a chave privada para a definição da tarefa de Sink de uma das seguintes formas:",
+    "exportDescription": "Toda a configuração de acesso de replicação (incluindo o certificado) será baixada em um arquivo JSON.",
+    "downloadDescription": "Somente o certificado será baixado, em um arquivo PFX.",
+    "keepSafe": "Guarde estes arquivos em um local seguro. A chave privada não é salva na tarefa de Hub.",
+    "validityPrompt": "Informe o período de validade do certificado gerado:",
+    "validityLabel": "Período de validade",
+    "validityPlaceholder": "Informe o número de meses",
+    "months": "meses"
+  },
+  "about": {
+    "definition": "Defina um <strong>Replication Hub</strong> para replicar documentos de e/ou para várias tarefas de Replication Sink definidas em outros bancos de dados RavenDB, em outros clusters:",
+    "servesManySinks": "Um Replication Hub pode atender vários Sinks.",
+    "initiatedBySink": "A conexão com o Hub é sempre iniciada pelo Sink.",
+    "replicatedData": "Somente os documentos e os dados relacionados a eles (anexos, revisões, contadores e séries temporais) são replicados.",
+    "secureServer": "Ao executar com um servidor SEGURO:",
+    "replicationAccess": "<strong>Acesso de replicação</strong>:<br/>Você pode configurar várias definições de acesso de replicação na tarefa de Hub, cada uma com um certificado associado, que as tarefas de Sink usarão para se autenticar e estabelecer uma conexão com o Replication Hub.",
+    "filteredReplication": "<strong>Replicação filtrada</strong>:<br/>Em cada definição de acesso, você pode filtrar os documentos que serão replicados por seus caminhos de ID.",
+    "sinkToHub": "A <strong>replicação do Sink para o Hub</strong> só está disponível com um servidor seguro.",
+    "taskDefinition": "A definição da tarefa inclui:",
+    "direction": "A definição do sentido da replicação.",
+    "accessDefinitions": "As definições de acesso de replicação.",
+    "deletions": "O controle sobre se as exclusões feitas no Sink são executadas no Hub.",
+    "delay": "Um tempo de atraso opcional para a replicação dos dados.",
+    "responsibleNode": "É possível definir um nó responsável por esta tarefa.",
+    "docsLink": "Documentação - Replication Hub"
+  },
+  "featureAvailability": {
+    "replicationHub": "Replication Hub"
+  }
+}

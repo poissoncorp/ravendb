@@ -1,0 +1,73 @@
+{
+    "notAuthorized": "Vous n'êtes pas autorisé à afficher cette page.",
+    "filterPlaceholder": "Filtrer les clés",
+    "refreshTitle": "Recharger les paramètres",
+    "edit": "Modifier",
+    "pendingValuesNote": "Remarque : les valeurs en attente ne prendront effet qu'après le rechargement de la base de données",
+    "reload": {
+        "title": "Il existe plusieurs façons de recharger la base de données :",
+        "restartDatabase": "Redémarrez la base de données depuis la vue des bases de données de Studio.",
+        "disableAndEnable": "Désactivez puis réactivez la base de données depuis la vue des bases de données de Studio.<br/>La base de données est alors rechargée immédiatement sur TOUS les nœuds du cluster.",
+        "restartNodes": "Redémarrez RavenDB sur tous les nœuds.<br/>La configuration des paramètres de la base de données prend effet sur chaque nœud redémarré."
+    },
+    "columns": {
+        "category": "Catégorie",
+        "configurationKey": "Clé de configuration",
+        "value": "Valeur",
+        "effectiveValueInUse": "Valeur effective utilisée",
+        "pendingValue": "Valeur en attente",
+        "effectiveValue": "Valeur effective",
+        "origin": "Origine"
+    },
+    "origin": {
+        "database": "Base de données",
+        "server": "Serveur",
+        "default": "Par défaut"
+    },
+    "originTitle": {
+        "database": "La valeur a été personnalisée pour la base de données et remplace les paramètres du serveur et les valeurs par défaut",
+        "server": "La valeur a été personnalisée pour le serveur et remplace les valeurs par défaut",
+        "default": "Aucune valeur personnalisée n'a été définie"
+    },
+    "customizedEntriesCountTitle": "Nombre d'entrées personnalisées dans la catégorie",
+    "noMatchingCategory": "Aucune catégorie correspondante",
+    "noMatchingEntries": "Aucune entrée correspondante.",
+    "entry": {
+        "unauthorized": "Accès à la valeur non autorisé !",
+        "sourceTitle_server": "Il s'agit d'une configuration à l'échelle du serveur",
+        "sourceTitle_default": "Il s'agit de la configuration par défaut",
+        "serverWideOnlyTitle": "Cette entrée est à l'échelle du serveur.<br/>Vous pouvez la modifier dans le fichier <strong>settings.json</strong> situé dans le dossier de l'exécutable RavenDB.",
+        "overrideTitle": "Personnaliser la valeur de la base de données",
+        "override": "Remplacer",
+        "pendingTitle": "Cette configuration ne prendra effet qu'après le rechargement de la base de données",
+        "pending": "Cette configuration est en attente",
+        "valuePlaceholder": "Saisissez une nouvelle valeur (ou laissez vide pour null)",
+        "numberPlaceholder_nullable": "Saisissez un nouveau nombre (ou laissez vide pour null)",
+        "numberPlaceholder_notNullable": "Saisissez un nouveau nombre",
+        "pathPlaceholder": "Saisissez un nouveau chemin",
+        "timePlaceholder_nullable": "Saisissez une nouvelle durée (ou laissez vide pour null)",
+        "timePlaceholder_notNullable": "Saisissez une nouvelle durée",
+        "sizePlaceholder_nullable": "Saisissez une nouvelle taille (ou laissez vide pour null)",
+        "sizePlaceholder_notNullable": "Saisissez une nouvelle taille",
+        "setDefaultTitle": "Utiliser la valeur par défaut",
+        "setDefault": "Rétablir par défaut"
+    },
+    "refreshed": "Les paramètres de la base de données ont été actualisés.",
+    "unsavedChanges": {
+        "title": "Modifications non enregistrées",
+        "message": "Vous avez des modifications non enregistrées. Que voulez-vous faire ?",
+        "stayButton": "Rester en mode édition",
+        "discardButton": "Abandonner les modifications"
+    },
+    "editModeConfirm": {
+        "title": "Êtes-vous expert ?",
+        "message": "Ne modifiez les paramètres de la base de données que si vous savez ce que vous faites.",
+        "okButton": "OK"
+    },
+    "saveConfirm": {
+        "note": "Remarque :",
+        "reloadRequired": "Après l'enregistrement, la base de données doit être rechargée pour que ces modifications de configuration prennent effet.",
+        "notAppliedWithoutReload": "Sans rechargement de la base de données, les modifications ne seront PAS appliquées (bien qu'elles soient écrites dans le Database Record).",
+        "settingsToSave": "Les paramètres de base de données suivants seront enregistrés :"
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "certificate": {
+        "cnRequired": "憑證必須至少包含一個 CN 或使用者替代名稱。"
+    },
+    "continueSetup": {
+        "invalidNodesConfiguration": "zip 檔案中的節點組態無效"
+    },
+    "domain": {
+        "invalidCharacters": "網域名稱只能包含 A-Z、a-z、0-9 和 '-'",
+        "invalidHyphen": "網域名稱不能以 '-' 開頭或結尾",
+        "taken": "網域名稱已被使用。"
+    },
+    "ip": {
+        "localhostOnDocker": "在 Docker 中執行時不允許使用 localhost IP 位址",
+        "urlNotAllowed": "請輸入有效的 IP 位址或主機名稱，而不是 URL"
+    },
+    "node": {
+        "reservedTag": "該標籤為保留標籤。",
+        "upperCaseTag": "節點標籤只能包含大寫字母。",
+        "externalIpRequired": "位址包含主機名稱或 0.0.0.0 時，必須填寫此欄位",
+        "hostnameRequired": "必填",
+        "ipRequired": "請為此節點至少指定一個 IP"
+    },
+    "setup": {
+        "packageText_zipOnly": "安裝精靈只會為外部安裝建立安裝套件，不會修改目前伺服器。",
+        "packageText_unsecured": "安裝精靈將設定目前伺服器。僅在設定了多個節點時才會建立安裝套件。",
+        "packageText_secure": "安裝精靈將建立安裝套件，並設定目前伺服器。",
+        "nodeRequired": "至少需要一個節點"
+    }
+}

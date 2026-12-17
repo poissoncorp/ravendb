@@ -1,0 +1,33 @@
+{
+    "forcePathStyle": "Pfadstil erzwingen",
+    "forcePathStyleTitle": "Legt fest, ob URLs im Pfadstil für S3-Objekte erzwungen werden (z. B. https://{Server-URL}/{Bucket-Name} statt https://{Bucket-Name}.{Server-URL})",
+    "disableChecksumValidation": "Prüfsummenvalidierung deaktivieren",
+    "disableChecksumValidationTitle": "Deaktiviert die S3-Prüfsummenvalidierung bei Uploads",
+    "customServerUrl": "Benutzerdefinierte Server-URL",
+    "bucketName": "Bucket-Name",
+    "bucketInfo": {
+        "storageName": "Bucket",
+        "targetOperationBackup": "Backup"
+    },
+    "remoteFolderName": "Name des Remote-Ordners",
+    "storageClass": "Speicherklasse",
+    "storageClassTitle": "Speicherklasse auswählen",
+    "region": "Region",
+    "regionPlaceholder": "AWS-Region auswählen",
+    "accessKey": "Zugriffsschlüssel",
+    "applicationKeyId": "ID des Anwendungsschlüssels",
+    "secretKey": "Geheimer Schlüssel",
+    "applicationKey": "Anwendungsschlüssel",
+    "sessionToken": "Sitzungstoken",
+    "viewHiddenCharactersTitle": "Verborgene Zeichen anzeigen",
+    "hideCharactersTitle": "Zeichen ausblenden",
+    "validation": {
+        "bucketNameLength": "Der Bucket-Name muss 3 bis 63 Zeichen lang sein.",
+        "allowedCharacters": "Zulässig sind Kleinbuchstaben, Ziffern, Punkte und Bindestriche.",
+        "bucketNameStart": "Der Bucket-Name muss mit einer Ziffer oder einem Buchstaben beginnen.",
+        "bucketNameEnd": "Der Bucket-Name muss mit einer Ziffer oder einem Buchstaben enden.",
+        "consecutivePeriods": "Der Bucket-Name darf keine aufeinanderfolgenden Punkte enthalten.",
+        "dashesNextToPeriods": "Der Bucket-Name darf keine Bindestriche neben Punkten enthalten (z. B. „-.“ und/oder „.-“).",
+        "ipAddress": "Der Bucket-Name darf nicht wie eine IP-Adresse formatiert sein (z. B. 192.168.5.4)."
+    }
+}

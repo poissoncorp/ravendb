@@ -1,0 +1,8 @@
+{
+    "sort": {
+        "ascending": "{{field}} : ordre croissant",
+        "descending": "{{field}} : ordre décroissant",
+        "rangeAscending": "{{field}} : plage",
+        "rangeDescending": "{{field}} : plage, ordre décroissant"
+    }
+}

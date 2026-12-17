@@ -1,0 +1,68 @@
+{
+    "type": {
+        "listLabel": "Backup-Typ",
+        "backup": {
+            "title": "Backup"
+        },
+        "snapshot": {
+            "title": "Snapshot"
+        }
+    },
+    "settings": {
+        "additionalHeading": "Weitere Einstellungen",
+        "encryptionHeading": "Verschlüsselung",
+        "taskName": "Task-Name",
+        "taskState": "Task-Status",
+        "stateEnabled": "Aktiviert",
+        "stateDisabled": "Deaktiviert",
+        "uploadModeDefault": "Standard",
+        "compressionAlgorithmDefault": "Standard",
+        "compressionLevelOptimal": "Optimal",
+        "compressionLevelFastest": "Am schnellsten",
+        "maxReadOpsSwitch": "Maximale Leseoperationen pro Sekunde festlegen",
+        "maxReadOps": "Maximale Leseoperationen pro Sekunde"
+    },
+    "encryption": {
+        "key": "Schlüssel",
+        "keySavedCheckbox": "Ich habe den Verschlüsselungsschlüssel gespeichert",
+        "keyFileWarning": "Bewahren Sie ihn an einem privaten, sicheren Ort auf."
+    },
+    "schedule": {
+        "fullEnableLabel": "Vollständiges Backup aktivieren",
+        "incrementalEnableLabel": "Inkrementelles Backup aktivieren"
+    },
+    "summary": {
+        "backupType": "Backup-Typ",
+        "configurationSettings": "Konfigurationseinstellungen",
+        "responsibleNode": "Verantwortlicher Knoten",
+        "nodeValue": "Knoten {{nodeTag}}",
+        "destinations": "Ziele",
+        "destinationState": "Status",
+        "destinationLocation": "Standort",
+        "testCredentials": "Zugangsdaten testen",
+        "enabledValue": "Aktiviert",
+        "disabledValue": "Deaktiviert"
+    },
+    "validation": {
+        "confirmKeySaved": "Bestätigen Sie, dass Sie den Verschlüsselungsschlüssel gespeichert haben"
+    },
+    "requiredFields": {
+        "responsibleNode": "Verantwortlicher Knoten"
+    },
+    "infoHub": {
+        "optionsIntro": "Verfügbare Konfigurationsoptionen:",
+        "typeItem": "Backup-Typ anpassen (Backup oder Snapshot)",
+        "encryptionItem": "Verschlüsselung der Backup-Daten für höhere Datensicherheit wählen",
+        "docsLink": "Dokumentation - Backups",
+        "manualIntro": "Erstellt ein einmaliges Backup dieser Datenbank.",
+        "manualAdHocItem": "Ein Ad-hoc-Backup kann vor einem Upgrade oder immer dann wichtig sein, wenn ein außerplanmäßiges Backup nötig ist.",
+        "periodicScheduleItem": "Vollständige und/oder inkrementelle Backups auswählen",
+        "periodicInAddition": "Außerdem:",
+        "periodicNodeItem": "Sie können einen verantwortlichen Knoten für diesen Task festlegen",
+        "features": {
+            "periodicBackups": "Periodische Backups",
+            "encryptedBackups": "Verschlüsselte Backups",
+            "snapshotBackups": "Snapshot-Backups"
+        }
+    }
+}

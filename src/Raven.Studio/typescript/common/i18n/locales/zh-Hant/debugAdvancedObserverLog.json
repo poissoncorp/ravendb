@@ -1,0 +1,25 @@
+{
+  "filterPlaceholder": "篩選",
+  "term": "任期：{{term}}",
+  "export": "匯出",
+  "suspendTitle": "叢集觀察者將不再做出任何決策",
+  "suspend": "暫停叢集觀察者",
+  "resume": "恢復叢集觀察者",
+  "columns": {
+    "date": "日期",
+    "database": "資料庫",
+    "message": "訊息"
+  },
+  "termChanged": "任期已變更，結果已過時。",
+  "termChangedRefresh": "重新整理",
+  "leaderOnly": "叢集觀察者日誌項目僅在 <strong>Leader</strong> 節點上可用。",
+  "noEntries": "未找到項目。",
+  "confirm": {
+    "title": "確定嗎？",
+    "no": "否",
+    "suspend": "確定要暫停叢集觀察者嗎？",
+    "suspendButton": "是，暫停",
+    "resume": "確定要恢復叢集觀察者嗎？",
+    "resumeButton": "是，恢復"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "keyLabel": "Clave <small class=\"text-muted\">(codificación Base64)</small>",
+  "keyPlaceholder": "Clave",
+  "generateKeyTitle": "Generar otra clave",
+  "qrCode": "Código QR:",
+  "validateFirst": "Valida primero el nombre de la base de datos y la clave.",
+  "download": "Descargar la clave de cifrado",
+  "copyToClipboard": "Copiar al portapapeles",
+  "copied": "Se copió la clave de cifrado al portapapeles",
+  "print": "Imprimir la clave de cifrado",
+  "savedConfirmation": "He guardado la clave de cifrado.",
+  "savedConfirmationRequired": "Confirma que has guardado la clave de cifrado",
+  "warning": {
+    "saveSafely_availableAgain": "Guarda esta clave en un lugar seguro.",
+    "saveSafely_notAvailableAgain": "Guarda esta clave en un lugar seguro. No volverá a estar disponible.",
+    "loseAccess": "Si pierdes esta clave, podrías perder el acceso a tus datos."
+  },
+  "keyFile": {
+    "databaseKey": "Clave de cifrado de la base de datos '{{databaseName}}': {{encryptionKey}}",
+    "databaseUsage": "Esta clave se usa para cifrar la base de datos de RavenDB y es necesaria para restaurarla.",
+    "databaseKeepSafe": "Guárdala en un lugar privado y seguro, ya que no volverá a estar disponible.",
+    "backupKey": "Clave de cifrado de la copia de seguridad de la base de datos '{{databaseName}}': {{encryptionKey}}",
+    "backupUsage": "Esta clave se usa para cifrar la copia de seguridad y es necesaria para restaurar la base de datos.",
+    "serverWideBackupKey": "Clave de cifrado de la copia de seguridad a nivel de servidor: {{encryptionKey}}",
+    "serverWideBackupUsage": "Esta clave se usa para cifrar la copia de seguridad a nivel de servidor y es necesaria para restaurar los datos.",
+    "exportKey": "Clave de cifrado de la base de datos exportada '{{databaseName}}': {{encryptionKey}}",
+    "exportUsage": "Esta clave se usa para cifrar la exportación y es necesaria para importar la base de datos.",
+    "keepSafe": "Guárdala en un lugar privado y seguro."
+  }
+}

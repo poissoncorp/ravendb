@@ -1,0 +1,121 @@
+{
+    "browserAlert": {
+        "notSupported": "不支援目前瀏覽器，部分功能可能無法正常使用",
+        "pleaseUse": "為獲得最佳體驗，請使用：",
+        "or": "或",
+        "continue": "繼續使用目前瀏覽器",
+        "dontShowAgain": "不再顯示"
+    },
+    "topAlert": {
+        "developerLicense": "Developer 授權，不可用於生產環境",
+        "singleShard": "顯示的資料僅來自單個分片",
+        "goToAllShards": "切換到全部分片模式",
+        "cloudClusterAdmin": "!!! 目前以雲端叢集管理員身份執行 !!!",
+        "disableColorCustomization": "停用色彩自訂"
+    },
+    "logoAlt": "RavenDB 標誌",
+    "serverEnvironment": {
+        "title": "伺服器環境",
+        "production": "生產",
+        "testing": "測試",
+        "development": "開發",
+        "productionShort": "生產",
+        "testingShort": "測試",
+        "developmentShort": "開發"
+    },
+    "navbar": {
+        "changeTheme": "變更佈景主題",
+        "help": "說明",
+        "notificationCenter": "通知中心"
+    },
+    "collections": {
+        "allDocuments": "所有文件",
+        "allRevisions": "所有修訂",
+        "revisionsBin": "修訂資源回收筒",
+        "title_other": "{{formattedCount}} 個集合",
+        "heading": "集合（{{formattedCount}}）"
+    },
+    "menu": {
+        "title": "功能表",
+        "collapseTitle": "摺疊側邊欄功能表",
+        "collapse": "摺疊功能表",
+        "expandTitle": "展開側邊欄功能表"
+    },
+    "footer": {
+        "documents": "文件",
+        "indexes": "索引",
+        "staleIndexes": "過時索引",
+        "indexingErrors": "索引錯誤",
+        "loading": "正在載入，請稍候",
+        "backToSsoApp": "返回 SSO 應用程式",
+        "votingInProgress": "正在投票",
+        "continueTestTitle": "繼續測試",
+        "continueTest": "繼續測試",
+        "endSessionTitle": "結束目前雙因素驗證 Session",
+        "endSession": "結束 Session",
+        "localNodeTag": "本機節點標籤",
+        "localNodeTagSwitch": "本機節點標籤。按一下可切換到其他叢集節點",
+        "node": "節點 {{tag}}",
+        "toggleDropdown": "切換下拉功能表",
+        "goToNode": "切換到其他叢集節點",
+        "studioVersion": "Studio 版本",
+        "serverVersion": "伺服器版本",
+        "licenseInformation": "授權資訊",
+        "supportInformation": "支援資訊"
+    },
+    "clientCertificate": {
+        "name": "用戶端憑證",
+        "expirationDate": "到期日期",
+        "notAvailable": "不適用",
+        "thumbprint": "指紋",
+        "securityClearance": "安全層級",
+        "clearance": {
+            "clusterNode": "叢集節點",
+            "clusterAdmin": "叢集管理員",
+            "operator": "操作員",
+            "validUser": "有效使用者",
+            "unknown": "未知"
+        },
+        "databasesAccess": "可存取的資料庫：",
+        "allDatabases": "全部",
+        "noAccessGranted": "未授與存取權限",
+        "twoFactorSessionExpiration": "雙因素驗證 Session 到期時間：",
+        "noAuthentication": "未設定驗證，目前以非安全模式執行。"
+    },
+    "connectionLost": {
+        "title": "連線已中斷",
+        "description": "重新載入之前，Studio 可能無法正常工作",
+        "ignore": "忽略",
+        "reload": "重新載入"
+    },
+    "notificationCenter": {
+        "all": "全部",
+        "showAll": "顯示所有通知",
+        "filterBySeverity": {
+            "success": "依嚴重程度篩選：成功",
+            "info": "依嚴重程度篩選：資訊",
+            "warning": "依嚴重程度篩選：警告",
+            "error": "依嚴重程度篩選：錯誤"
+        },
+        "dismissAll": "全部忽略",
+        "noNewNotifications": "沒有新通知",
+        "operationCancelled": "作業已取消。",
+        "details": "詳細資料",
+        "abort": "中止",
+        "postpone": "延後",
+        "dontShowAgain": "不再顯示"
+    },
+    "upgradeModal": {
+        "imageAlt": "升級授權",
+        "title": "是時候升級了！",
+        "versionInfo": "伺服器目前版本為 <strong>{{productVersion}}</strong>，最新版本為 <strong>{{latestVersion}}</strong>。<br/>要繼續使用 RavenDB，請將伺服器升級到最新版本。",
+        "dismissUntil": "可在 {{date}} UTC 之前忽略此訊息",
+        "localTime": "本機時間 {{date}}",
+        "blockedWarning": "此後 <strong>RavenDB Studio</strong> 將被<danger>封鎖使用</danger>。",
+        "replaceAction": "用另一個授權取代目前授權",
+        "replaceTitle": "取代授權",
+        "replace": "取代",
+        "downloadNow": "立即下載"
+    },
+    "failedToLoadModule": "無法載入路由模組！"
+}

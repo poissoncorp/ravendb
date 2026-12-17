@@ -1,0 +1,13 @@
+{
+  "checkDomainAvailabilityFailed": "Não foi possível verificar a disponibilidade do domínio",
+  "claimDomainFailed": "Não foi possível obter as informações do domínio",
+  "configureClusterNodeFailed": "Não foi possível configurar o nó do cluster",
+  "extractNodesInfoFailed": "Não foi possível buscar os parâmetros de configuração",
+  "finishSetupFailed": "Não foi possível salvar a configuração",
+  "getIpsInfoFailed": "Não foi possível obter as informações de IPs",
+  "getSetupLocalNodeIpsFailed": "Não foi possível obter os IPs dos nós da configuração",
+  "getSetupParametersFailed": "Não foi possível obter os parâmetros da configuração",
+  "listHostsForCertificateFailed": "Não foi possível buscar os CNs do certificado",
+  "loadAgreementFailed": "Não foi possível carregar o contrato do Let's Encrypt",
+  "registrationInfoFailed": "Não foi possível concluir o registro do domínio"
+}

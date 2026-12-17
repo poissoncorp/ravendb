@@ -1,0 +1,18 @@
+{
+  "serverWideLinkTitle": "サーバー全体のクライアント構成画面に移動します",
+  "serverWideLink": "サーバー全体のクライアント構成画面へ",
+  "overrideServer": "サーバーの構成を上書きする",
+  "columns": {
+    "database": "データベースの構成",
+    "serverLinkTitle": "サーバー全体のクライアント構成に移動します",
+    "server": "サーバーの構成",
+    "effective": "有効な構成"
+  },
+  "identityPartsSeparator": "アイデンティティの区切り文字",
+  "maxRequestsPerSession": "セッションあたりのリクエスト数の上限",
+  "maxRequestsPerSessionPlaceholder": "リクエスト数を入力",
+  "useSessionContext": "負荷分散にセッションコンテキストを使用する",
+  "seed": "シード",
+  "seedPlaceholder": "数値を入力",
+  "readBalanceBehavior": "読み取りの負荷分散の動作"
+}

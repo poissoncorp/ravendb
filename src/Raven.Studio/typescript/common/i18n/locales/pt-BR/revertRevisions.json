@@ -1,0 +1,33 @@
+{
+  "title": "Reverter documentos para revisões",
+  "revertButton": "Reverter",
+  "revertTooltip_all": "Reverter os documentos de todas as coleções para o ponto no tempo especificado",
+  "revertTooltip_selected": "Reverter os documentos das coleções selecionadas para o ponto no tempo especificado",
+  "confirmTitle": "Reverter o estado dos documentos para a data: {{pointInTime}}?",
+  "backLink": "Voltar para Revisões",
+  "backLinkTitle": "Ir para a tela de revisões de documentos",
+  "pointInTime": {
+    "label": "Ponto no tempo",
+    "placeholder": "Selecione o ponto no tempo",
+    "localAddon": "local"
+  },
+  "timeWindow": {
+    "label": "Janela de tempo",
+    "placeholder": "padrão ({{value}})",
+    "units": {
+      "minutes": "minutos",
+      "hours": "horas",
+      "days": "dias"
+    }
+  },
+  "about": {
+    "intro": "Use esta tela para reverter documentos para as revisões que eles tinham no <strong>ponto no tempo</strong> especificado.<br/>Você pode reverter os documentos de todas as coleções ou apenas os das coleções selecionadas.",
+    "timeWindow": "O parâmetro <strong>janela de tempo</strong> serve para otimizar o desempenho: como as revisões não são ordenadas por data, o processo de reversão é interrompido ao encontrar um documento com revisões fora da janela.",
+    "effects": "Com base no <strong>ponto no tempo</strong> especificado,<br/>o seguinte vale quando o processo de reversão é executado:",
+    "modifiedItem": "Documentos<strong><em> modificados </em></strong>após o ponto no tempo:<code> {{pointInTime}} </code>serão revertidos (com a criação de uma nova revisão) para a versão mais recente anterior a<code> {{pointInTime}} </code>.",
+    "limitItem": "Se a coleção tiver um limite máximo de revisões e todas elas tiverem sido<strong><em> criadas </em></strong>após o ponto no tempo:<code> {{pointInTime}} </code>será usada a revisão mais antiga.",
+    "createdItem": "Documentos<strong><em> criados </em></strong>após o ponto no tempo:<code> {{pointInTime}} </code>serão movidos para a<strong><em> lixeira de revisões</em></strong>.",
+    "remainingItem": "Os demais documentos não serão modificados.",
+    "docsLink": "Documentação - Reverter documentos para revisões"
+  }
+}

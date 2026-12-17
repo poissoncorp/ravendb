@@ -1,0 +1,18 @@
+{
+    "heading": "授權",
+    "description_plans": "查看哪些方案包含此功能及其他功能",
+    "description_quill": "查看此授權包含哪些功能",
+    "modalTitle_plans": "授權比較",
+    "modalTitle_quill": "授權功能",
+    "developerLicenseInfo": "開發時，可使用免費的 <a>Developer 授權 <icon/></a>測試此功能及更多功能",
+    "noLicense": "未偵測到授權。<br/>目前以 <strong>AGPL v3 授權</strong>執行 RavenDB。<br/>適用 Community 授權的功能限制。",
+    "developerInfo": "Developer 授權可啟用 <strong>Enterprise 授權功能</strong>，但<strong>不可用於商業用途</strong>。",
+    "seeDetails": "檢視詳細資料",
+    "cloudOnDemand": "可在 RavenDB Cloud 入口網站中啟用此功能，或聯絡支援團隊。",
+    "defaultValue": "目前授權的預設值為 {{value}}。",
+    "current": "目前",
+    "getLicense": "取得授權",
+    "close": "關閉",
+    "cloudPricing": "Cloud 定價",
+    "seeFullComparison": "查看完整比較"
+}

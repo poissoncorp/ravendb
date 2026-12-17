@@ -1,0 +1,626 @@
+{
+  "title": "デバッグパッケージアナライザー",
+  "description": "パッケージを調べて、サーバーの問題を特定します",
+  "packageSummary": {
+    "created": "作成日時: {{created}}",
+    "reset": "リセット"
+  },
+  "analysisInProgress": "分析中",
+  "notAvailable": "なし",
+  "yes": "はい",
+  "no": "いいえ",
+  "nodeName": "ノード {{nodeTag}}",
+  "taskTypes": {
+    "externalReplication": "外部レプリケーション",
+    "replicationHub": "Replication Hub",
+    "replicationSink": "Replication Sink",
+    "queueEtl": "Queue ETL",
+    "queueSink": "Queue Sink",
+    "azureQueueStorageEtl": "Azure Queue Storage ETL",
+    "amazonSqsEtl": "Amazon SQS ETL",
+    "kafkaSink": "Kafka Sink",
+    "rabbitMqSink": "RabbitMQ Sink",
+    "azureServiceBusSink": "Azure Service Bus Sink",
+    "cdcSink": "CDC Sink",
+    "backup": "バックアップ",
+    "subscription": "サブスクリプション",
+    "embeddingsGeneration": "埋め込み生成",
+    "genAi": "GenAI"
+  },
+  "analysisError": {
+    "title": "デバッグパッケージを分析できませんでした",
+    "unknownError": "デバッグパッケージの分析中に不明なエラーが発生しました。",
+    "notAnalyzable": "パッケージを分析できませんでした。破損しているか、サポートされていない可能性があります。",
+    "tryAnotherPackage": "別のパッケージを試す",
+    "exceptionDetails_show": "例外の詳細を表示",
+    "exceptionDetails_hide": "例外の詳細を非表示"
+  },
+  "analysisView": {
+    "navigation": "分析のナビゲーション",
+    "expandAllNodeRows": "すべてのノード行を展開",
+    "scopes": {
+      "cluster": "クラスター",
+      "node": "ノード",
+      "database": "データベース"
+    },
+    "selectNode": "ノードを選択",
+    "nodeIssuesTitle": "選択したノードの問題",
+    "selectDatabase": "データベースを選択",
+    "databaseIssuesTitle": "選択したデータベースの問題",
+    "singleNodeDatabase": "このデータベースのデータは 1 つのノードにのみあります",
+    "sections": {
+      "analysisErrors": "分析エラー",
+      "analysisResults": "分析結果",
+      "clusterOverview": "クラスターの概要",
+      "resourceUsage": "リソース使用状況",
+      "databasesOverview": "データベースの概要",
+      "storagePerDatabase": "データベースごとのストレージ",
+      "indexingPerNode": "ノードごとのインデックス作成",
+      "ongoingTasks": "継続タスク",
+      "clusterDebug": "クラスターのデバッグ",
+      "clusterObserverDecisions": "クラスターオブザーバーの判断",
+      "nodeOverview": "ノードの概要",
+      "performanceMetrics": "パフォーマンスメトリクス"
+    },
+    "noDatabases": "パッケージにデータベースが見つかりませんでした"
+  },
+  "analysisErrors": {
+    "title": "アナライザーがパッケージの一部を処理できませんでした",
+    "failed_other": "{{count}} 個のコンポーネントを分析できませんでした。一部の結果が不完全な可能性があります。",
+    "details_show": "詳細を表示",
+    "details_hide": "詳細を非表示",
+    "columns": {
+      "node": "ノード",
+      "component": "コンポーネント",
+      "severity": "重大度",
+      "message": "メッセージ"
+    },
+    "severity_Error": "エラー",
+    "severity_Warning": "警告",
+    "severity_Info": "情報",
+    "severity_None": "なし",
+    "viewException": "例外を表示",
+    "exceptionTitle": "ノード {{nodeTag}} の {{component}}"
+  },
+  "analysisVerdict": {
+    "needsAttention": "要対応",
+    "reviewRecommended": "確認を推奨",
+    "informational": "情報",
+    "healthy": "正常",
+    "noIssues": "このパッケージに問題は見つかりませんでした",
+    "errors_other": "エラー {{count}} 件",
+    "warnings_other": "警告 {{count}} 件",
+    "info_other": "情報 {{count}} 件",
+    "findings_other": "検出事項 {{count}} 件: {{details}}"
+  },
+  "analysisResults": {
+    "title": "分析結果",
+    "filterByCategory": "問題のカテゴリでフィルター",
+    "filterByScope": "スコープでフィルター",
+    "all": "すべて",
+    "category_General": "全般",
+    "category_Cluster": "クラスター",
+    "category_Server": "サーバー",
+    "category_Database": "データベース",
+    "category_Indexes": "インデックス",
+    "category_None": "なし",
+    "scopes": {
+      "clusterWide": "クラスター全体",
+      "node": "ノード",
+      "database": "データベース"
+    },
+    "empty": "選択したフィルターに一致する分析結果はありません",
+    "group_error": "エラー",
+    "group_warning": "警告",
+    "group_info": "情報アラート",
+    "group_misc": "その他",
+    "showAll_error_other": "{{count}} 件のエラーをすべて表示",
+    "showAll_warning_other": "{{count}} 件の警告をすべて表示",
+    "showAll_info_other": "{{count}} 件の情報アラートをすべて表示",
+    "showAll_misc_other": "その他 {{count}} 件をすべて表示",
+    "showLess": "表示を減らす",
+    "recommendedAction": "推奨される対応:",
+    "showMore": "さらに表示",
+    "clusterWide": "クラスター全体"
+  },
+  "clusterOverview": {
+    "title": "クラスターの概要",
+    "empty": "パッケージにクラスターの概要データがありません",
+    "stats": {
+      "nodesStatus": "ノードの状態",
+      "nodesStatusValue": "{{online}}/{{total}} オンライン",
+      "leaderNode": "Leader ノード",
+      "clusterUptime": "クラスターの稼働時間",
+      "totalDatabases": "データベースの合計数",
+      "licenseTier": "ライセンスプラン"
+    },
+    "columns": {
+      "nodeTag": "ノードタグ",
+      "role": "ロール",
+      "type": "種類",
+      "os": "OS",
+      "serverVersion": "サーバーのバージョン",
+      "uptime": "稼働時間"
+    },
+    "roles": {
+      "offline": "オフライン",
+      "leader": "Leader",
+      "follower": "Follower",
+      "candidate": "Candidate",
+      "passive": "Passive"
+    }
+  },
+  "resourceUsage": {
+    "title": "リソース使用状況",
+    "empty": "パッケージにリソースのデータがありません",
+    "columns": {
+      "node": "ノード",
+      "processCpu": "プロセスの CPU",
+      "machineCpu": "マシンの CPU",
+      "cores": "コア",
+      "workingSet": "ワーキングセット",
+      "availableMemory": "利用可能なメモリ",
+      "dirtyMemory": "ダーティメモリ",
+      "lastGc": "最後の GC",
+      "gcPause": "GC の一時停止"
+    },
+    "gcGeneration": "Gen {{generation}}"
+  },
+  "nodeTable": {
+    "collapse": "折りたたむ",
+    "expand": "展開",
+    "valuesDiffer": "ノードによってデータが異なります。展開して詳細を表示してください"
+  },
+  "databasesOverview": {
+    "title": "データベースの概要",
+    "summary": {
+      "total_other": "合計",
+      "online_other": "オンライン",
+      "disabled_other": "無効"
+    },
+    "empty": "パッケージにデータベースが見つかりませんでした",
+    "columns": {
+      "database": "データベース",
+      "node": "ノード",
+      "documents": "ドキュメント",
+      "indexes": "インデックス",
+      "indexingErrors": "インデックス作成エラー",
+      "ongoingTasks": "継続タスク",
+      "replicationFactor": "レプリケーション係数",
+      "state": "状態"
+    },
+    "partiallyOnline": "{{online}}/{{total}} オンライン",
+    "disabled": "無効",
+    "online": "オンライン"
+  },
+  "storagePerDatabase": {
+    "title": "データベースごとのストレージ",
+    "empty": "パッケージにストレージのデータがありません",
+    "columns": {
+      "database": "データベース",
+      "node": "ノード",
+      "data": "データ",
+      "temp": "一時",
+      "total": "合計"
+    }
+  },
+  "indexingPerNode": {
+    "title": "ノードごとのインデックス作成",
+    "empty": "パッケージにインデックス作成のデータがありません",
+    "columns": {
+      "node": "ノード",
+      "indexed": "インデックス作成/秒",
+      "mapped": "Map/秒",
+      "reduced": "Reduce/秒"
+    }
+  },
+  "ongoingTasks": {
+    "title": "継続タスク",
+    "empty": "パッケージに継続タスクがありません",
+    "columns": {
+      "task": "タスク",
+      "node": "ノード",
+      "count": "数"
+    }
+  },
+  "clusterRaftDebug": {
+    "loading": "クラスターの Raft ログを読み込み中...",
+    "empty": "パッケージにクラスターの Raft ログがありません",
+    "title": "クラスターのデバッグ",
+    "nodeName": "ノード {{nodeTag}}",
+    "summary": {
+      "title": "概要",
+      "rolePhase": "ロール / フェーズ",
+      "rolePhaseInfoRole": "ノードのロール:<br/>(<i>Leader、Follower、Candidate、Passive</i>)",
+      "rolePhaseInfoPhase": "Follower は現在のフェーズも表示します:<br/>(<i>Initial、Negotiation、Snapshot、Steady</i>)",
+      "progress": "進行状況",
+      "progressInfo": "ログ内の全コマンドのうち、ノードでコミットされた Raft コマンドの割合です。",
+      "progressDetails": "最初のエントリのインデックス: <strong>{{firstEntryIndex}}</strong><br/>最後のコミットのインデックス: <strong>{{commitIndex}}</strong><br/>最後のログエントリのインデックス: <strong>{{lastLogEntryIndex}}</strong>",
+      "queueSize": "キューのサイズ",
+      "queueSizeInfo": "ノードでコミット待ちの Raft コマンドの数です。",
+      "lastCommitIndex": "最後のコミットのインデックス",
+      "lastCommitIndexInfo": "ノードで最後にコミットされた Raft コマンドのインデックスです。",
+      "noCommitsWarning": "<prefix><icon/>警告:</prefix><span> 2 分以上コミットがありません</span>",
+      "lastCommittedDate": "最終コミット日時",
+      "lastCommittedDateInfo": "ノードで最後の Raft コマンドがコミットされた時刻です。",
+      "lastAppendDate": "最終追加日時",
+      "lastAppendDateInfo": "最後のコマンドが Raft ログに追加された時刻です。",
+      "localVersion": "ローカルバージョン",
+      "localVersionInfoCommands": "各 Raft コマンドには ID 番号が割り当てられています (ログのインデックスとは別のものです)。新しい RavenDB バージョンでは、より大きなバージョン番号のコマンドが導入されることがあり、古いバージョンのノードはそれを認識できません。",
+      "localVersionInfoValue": "この値は、ノードが認識している Raft コマンドの最大バージョン番号です。",
+      "connection": "接続",
+      "connectionInfo": "クラスター内の他のノードへのノードの接続状態です。",
+      "criticalError": "クラスターの重大なエラー",
+      "criticalErrorPill": "重大なエラー"
+    },
+    "logEntries": {
+      "title": "ログエントリ",
+      "empty": "このノードで取得されたログエントリはありません",
+      "captured_all": "取得 {{captured}} 件 / 合計 {{total}} 件",
+      "captured_truncated": "取得 {{captured}} 件 / 合計 {{total}} 件 (最後の {{limit}} 件を表示)",
+      "columns": {
+        "index": "インデックス",
+        "commandType": "コマンドの種類",
+        "created": "作成日時",
+        "size": "サイズ",
+        "term": "任期",
+        "status": "状態"
+      },
+      "statusCommitted": "コミット済み",
+      "statusAppended": "追加済み"
+    }
+  },
+  "clusterObserverDecisions": {
+    "title": "クラスターオブザーバーの判断",
+    "loading": "クラスターオブザーバーの判断を読み込み中...",
+    "empty": "パッケージにクラスターオブザーバーの判断がありません",
+    "stats": {
+      "leaderNode": "Leader ノード",
+      "term": "任期",
+      "iteration": "反復回数",
+      "observer": "オブザーバー",
+      "suspended": "一時停止中",
+      "running": "実行中"
+    },
+    "log": {
+      "title": "判断ログ",
+      "latestShown": "最新の {{limit}} 件を表示",
+      "empty": "このノードで取得されたオブザーバーの判断はありません",
+      "columns": {
+        "date": "日時",
+        "database": "データベース",
+        "message": "メッセージ"
+      }
+    }
+  },
+  "databaseContext": {
+    "empty": "パッケージに {{database}} のデータがありません",
+    "nodeHeading": "ノード <pill/>",
+    "groups": {
+      "global": "グローバル",
+      "nodeScoped": "ノード単位"
+    },
+    "overview": {
+      "title": "データベースの概要",
+      "empty": "パッケージにデータベースの概要データがありません",
+      "nodeStatus": "ノードの状態",
+      "nodeStatusDisabled": "無効",
+      "nodeStatusOnline": "オンライン",
+      "nodeStatusOffline": "オフライン",
+      "documents": "ドキュメント",
+      "indexes": "インデックス",
+      "indexingErrors": "インデックス作成エラー",
+      "ongoingTasks": "継続タスク",
+      "alerts": "アラート",
+      "performanceHints": "パフォーマンスのヒント",
+      "lastBackup": "最後のバックアップ",
+      "lastBackupNever": "なし"
+    },
+    "storage": {
+      "title": "ストレージの概要",
+      "dataSize": "データのサイズ",
+      "tempSize": "一時データのサイズ",
+      "totalSize": "合計サイズ",
+      "empty": "パッケージにストレージのデータがありません"
+    },
+    "sections": {
+      "statistics": "統計",
+      "indexStats": "インデックスの統計",
+      "indexingPerformance": "インデックス作成のパフォーマンス",
+      "indexDefinitions": "インデックスの定義",
+      "indexErrors": "インデックスのエラー",
+      "ongoingTasks": "継続タスク",
+      "settings": "設定"
+    }
+  },
+  "databaseStats": {
+    "title": "統計",
+    "loading": "ノード {{node}} の統計を読み込み中...",
+    "loadError": "ノード {{node}} の統計を読み込めませんでした。パッケージにこのデータベースの統計が含まれていないか、レポートの有効期限が切れた可能性があります。",
+    "empty": "ノード {{node}} に {{database}} の統計がありません",
+    "documents": "ドキュメント",
+    "indexes": "インデックス",
+    "attachments": "添付ファイル",
+    "revisions": "リビジョン",
+    "conflicts": "競合",
+    "tombstones": "トゥームストーン",
+    "counters": "カウンター",
+    "timeSeriesSegments": "時系列セグメント",
+    "sizeOnDisk": "ディスク上のサイズ",
+    "tempBuffers": "一時バッファー",
+    "databaseId": "データベース ID",
+    "lastIndexingTime": "最終インデックス作成日時",
+    "never": "なし",
+    "architecture": "アーキテクチャ",
+    "architecture64Bit": "64 ビット",
+    "architecture32Bit": "32 ビット",
+    "changeVector": "Change Vector",
+    "staleIndexes_other": "ステイルなインデックス ({{count}})"
+  },
+  "indexStats": {
+    "title": "インデックスの統計",
+    "loading": "ノード {{node}} のインデックスを読み込み中...",
+    "loadError": "ノード {{node}} のインデックスの統計を読み込めませんでした。パッケージにこのデータベースのインデックスデータが含まれていないか、レポートの有効期限が切れた可能性があります。",
+    "empty": "ノード {{node}} に {{database}} のインデックスがありません",
+    "columns": {
+      "index": "インデックス",
+      "state": "状態",
+      "priority": "優先度",
+      "type": "種類",
+      "entries": "エントリ数",
+      "errors": "エラー数",
+      "stale": "ステイル",
+      "lockMode": "ロックモード"
+    },
+    "stale": "ステイル",
+    "upToDate": "最新",
+    "states": {
+      "error": "エラー",
+      "disabled": "無効",
+      "idle": "アイドル",
+      "normal": "通常"
+    }
+  },
+  "indexingPerformance": {
+    "title": "インデックス作成のパフォーマンス",
+    "description": "パッケージ内のインデックス作成パフォーマンスのインタラクティブなタイムラインを、インデックス作成パフォーマンスビューアーで開きます。",
+    "open": "インデックス作成パフォーマンスビューアーで開く",
+    "databaseMissing": "このサーバーに「{{database}}」データベースがありません。インデックス作成パフォーマンスのタイムラインを開くには、「{{database}}」という名前の空のデータベースを作成してください。"
+  },
+  "indexDefinitions": {
+    "title": "インデックスの定義",
+    "collapseAll": "すべて折りたたむ",
+    "expandAll": "すべて展開",
+    "loading": "ノード {{node}} のインデックスの定義を読み込み中...",
+    "loadError": "ノード {{node}} のインデックスの定義を読み込めませんでした。パッケージにこのデータベースのインデックスの定義が含まれていないか、レポートの有効期限が切れた可能性があります。",
+    "empty": "ノード {{node}} に {{database}} のインデックスの定義がありません",
+    "indexType": {
+      "map": "インデックスの種類: Map",
+      "mapReduce": "インデックスの種類: Map-Reduce",
+      "autoMap": "インデックスの種類: 自動 Map (RavenDB が自動的に作成)",
+      "autoMapReduce": "インデックスの種類: 自動 Map-Reduce (RavenDB が自動的に作成)",
+      "javaScriptMap": "インデックスの種類: Map (JavaScript)",
+      "javaScriptMapReduce": "インデックスの種類: Map-Reduce (JavaScript)",
+      "faulty": "インデックスの種類: 障害 (インデックスがエラー状態です)"
+    },
+    "sourceType": {
+      "documentsTitle": "ソースの種類: ドキュメント",
+      "documents": "ドキュメント",
+      "timeSeriesTitle": "ソースの種類: 時系列",
+      "timeSeries": "時系列",
+      "countersTitle": "ソースの種類: カウンター",
+      "counters": "カウンター"
+    },
+    "outputTo": "出力先: {{collection}}",
+    "priorityTitle": "インデックスのスケジュール優先度",
+    "priority": {
+      "low": "低",
+      "normal": "通常",
+      "high": "高"
+    },
+    "lockModeTitle": "インデックスのロックモード",
+    "lockMode": {
+      "lockedIgnore": "ロック済み (無視)",
+      "lockedError": "ロック済み (エラー)",
+      "unlocked": "ロックなし"
+    },
+    "collapse": "折りたたむ",
+    "expand": "展開",
+    "details": {
+      "referencesCollection": "参照コレクション",
+      "outputReferencePattern": "出力参照パターン",
+      "reduceOutputIndex": "Reduce 出力インデックス",
+      "deploymentMode": "デプロイモード",
+      "archivedData": "アーカイブ済みデータ",
+      "compoundFields": "複合フィールド",
+      "additionalAssemblies": "追加アセンブリ"
+    },
+    "map_single": "Map",
+    "map_numbered": "Map {{number}}",
+    "reduce": "Reduce",
+    "fields": {
+      "title_other": "フィールド ({{count}})",
+      "field": "フィールド",
+      "indexing": "インデックス作成",
+      "storage": "ストレージ",
+      "analyzer": "アナライザー",
+      "suggestions": "サジェスト",
+      "termVector": "タームベクトル"
+    },
+    "additionalSources": "追加ソース",
+    "configuration": "構成"
+  },
+  "indexErrors": {
+    "title": "インデックスのエラー",
+    "loadError": "ノード {{node}} の {{database}} のインデックスのエラーを読み込めませんでした。分析レポートがサーバー上で期限切れになったか (調べるにはパッケージを再アップロードしてください)、このデータベースのインデックスデータが取得されていません。",
+    "empty": "ノード {{node}} に {{database}} のインデックスのエラーはありません"
+  },
+  "databaseOngoingTasks": {
+    "title": "継続タスク",
+    "loading": "継続タスクを読み込み中...",
+    "empty": "パッケージに {{database}} の継続タスクがありません",
+    "emptyOnNode": "ノード {{nodeTag}} で {{database}} の継続タスクは実行されていません",
+    "summary": {
+      "onNode_other": "ノード {{nodeTag}}",
+      "total_other": "合計",
+      "active_other": "アクティブ",
+      "disabled_other": "無効"
+    },
+    "columns": {
+      "task": "タスク",
+      "name": "名前",
+      "responsibleNode": "担当ノード",
+      "state": "状態"
+    },
+    "pinned": "(固定)",
+    "notAssigned": "未割り当て",
+    "states": {
+      "error": "エラー",
+      "active": "アクティブ",
+      "disabled": "無効",
+      "partiallyEnabled": "一部有効"
+    }
+  },
+  "databaseSettings": {
+    "title": "設定",
+    "showDefaults": "既定値を表示",
+    "shownOfTotal": "{{shown}} / {{total}}",
+    "loading": "ノード {{node}} の構成を読み込み中...",
+    "loadError": "ノード {{node}} の構成を読み込めませんでした。パッケージにこのデータベースの設定が含まれていないか、レポートの有効期限が切れた可能性があります。",
+    "empty": "ノード {{node}} に {{database}} の構成設定がありません",
+    "noCustomized": "カスタマイズされた設定はありません。すべて既定値です",
+    "columns": {
+      "key": "キー",
+      "category": "カテゴリ",
+      "origin": "設定元",
+      "effectiveValue": "有効な値"
+    },
+    "origins": {
+      "database": "データベース",
+      "server": "サーバー",
+      "default": "既定"
+    },
+    "securedValue": "[保護済み]"
+  },
+  "nodeOverview": {
+    "title": "ノードの概要",
+    "nodeHeading": "ノード <pill/>",
+    "nodeStatus": "ノードの状態",
+    "online": "オンライン",
+    "state": "状態",
+    "type": "種類",
+    "os": "OS",
+    "serverVersion": "サーバーのバージョン",
+    "uptime": "稼働時間"
+  },
+  "performanceMetrics": {
+    "title": "パフォーマンスメトリクス",
+    "tabs": {
+      "cpu": "CPU",
+      "memory": "メモリ",
+      "gc": "GC",
+      "network": "ネットワーク",
+      "threads": "スレッド"
+    },
+    "openStackTraces": "スタックトレースビューアーで開く",
+    "durationMs": "{{duration}} ミリ秒",
+    "cpu": {
+      "empty": "パッケージに CPU のデータがありません",
+      "processCpu": "プロセスの CPU",
+      "machineCpu": "マシンの CPU",
+      "averageCpu": "CPU の平均",
+      "kernelTime": "カーネル時間",
+      "cores": "コア",
+      "utilizedCores": "使用中のコア",
+      "topCurrentThreads": "現在の CPU 使用率が高いスレッド",
+      "topOverallThreads": "全体の CPU 使用率が高いスレッド",
+      "threadColumn": "スレッド"
+    },
+    "memory": {
+      "empty": "パッケージにメモリのデータがありません",
+      "workingSet": "ワーキングセット",
+      "physicalMemory": "物理メモリ",
+      "availableMemory": "利用可能なメモリ",
+      "availableForProcessing": "処理に利用可能",
+      "dirtyMemory": "ダーティメモリ",
+      "memoryMapped": "メモリマップト",
+      "columns": {
+        "metric": "メトリクス",
+        "value": "値"
+      },
+      "metrics": {
+        "managedAllocations": "マネージド割り当て",
+        "luceneManagedTermCache": "Lucene のマネージド割り当て (タームキャッシュ)",
+        "unmanagedAllocations": "アンマネージド割り当て",
+        "encryptionBuffersInUse": "使用中の暗号化バッファー",
+        "encryptionBuffersPool": "暗号化バッファープール",
+        "encryptionLockedMemory": "暗号化でロックされたメモリ",
+        "luceneUnmanagedSorting": "Lucene のアンマネージド割り当て (並べ替え)",
+        "luceneUnmanagedTermCache": "Lucene のアンマネージド割り当て (タームキャッシュ)"
+      }
+    },
+    "gc": {
+      "empty": "パッケージに GC のデータがありません",
+      "lastGeneration": "最後の GC の世代",
+      "generation": "Gen {{generation}}",
+      "gcIndex": "GC インデックス",
+      "pauseTime": "一時停止時間",
+      "totalHeapAfter": "GC 後のヒープ合計",
+      "concurrent": "コンカレント",
+      "compacted": "コンパクション済み",
+      "heapByGeneration": "世代別のヒープ",
+      "columns": {
+        "generation": "世代",
+        "sizeBefore": "GC 前のサイズ",
+        "sizeAfter": "GC 後のサイズ",
+        "fragmentationBefore": "GC 前の断片化",
+        "fragmentationAfter": "GC 後の断片化"
+      },
+      "largeObjectHeap": "Large Object Heap",
+      "pinnedObjectHeap": "Pinned Object Heap",
+      "pauseDurations": "一時停止時間: {{durations}}"
+    },
+    "network": {
+      "loading": "ノード {{nodeTag}} のネットワーク情報を読み込み中...",
+      "loadError": "ノード {{nodeTag}} のネットワーク情報を読み込めませんでした。分析レポートがサーバー上で期限切れになったか (調べるにはパッケージを再アップロードしてください)、このデータが取得されていません。",
+      "empty": "パッケージにネットワークのデータがありません",
+      "activeTcpConnections": "アクティブな TCP 接続",
+      "connectionStates": "接続の状態",
+      "tcpEmpty": "パッケージに TCP 接続のデータがありません",
+      "tcpColumns": {
+        "tcpState": "TCP の状態",
+        "connections": "接続数",
+        "topRemoteEndpoints": "上位のリモートエンドポイント"
+      },
+      "pingTitle": "ノード間 ping (ノード {{nodeTag}} から)",
+      "pingEmpty": "パッケージに ping テストのデータがありません",
+      "pingColumns": {
+        "targetNode": "対象ノード",
+        "setupAlive": "Setup-alive",
+        "tcpPing": "TCP ping",
+        "status": "状態"
+      },
+      "pingError": "エラー",
+      "pingOk": "OK"
+    },
+    "threads": {
+      "loading": "ノード {{nodeTag}} のスレッドを読み込み中...",
+      "loadError": "ノード {{nodeTag}} のスレッドを読み込めませんでした。分析レポートがサーバー上で期限切れになったか (調べるにはパッケージを再アップロードしてください)、このデータが取得されていません。",
+      "empty": "パッケージにスレッドのデータがありません",
+      "processCpu": "プロセスの CPU",
+      "threadsCount": "スレッド",
+      "dedicatedThreads": "専用スレッド",
+      "activeCores": "アクティブなコア",
+      "noThreads": "パッケージにスレッドがありません",
+      "columns": {
+        "thread": "スレッド",
+        "cpu": "CPU",
+        "state": "状態",
+        "processorTime": "プロセッサ時間",
+        "unmanagedAlloc": "アンマネージド割り当て",
+        "ioRead": "IO 読み取り",
+        "ioWrite": "IO 書き込み"
+      }
+    }
+  }
+}

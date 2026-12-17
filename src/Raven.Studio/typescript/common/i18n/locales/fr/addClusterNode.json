@@ -1,0 +1,34 @@
+{
+  "addTitle": "Enregistre le nouveau nœud du cluster",
+  "add": "Ajouter",
+  "form": {
+    "urlPlaceholder": "Saisissez l'URL du serveur",
+    "tag": "Tag",
+    "tagPlaceholder": "Indiquez manuellement le tag du nœud (facultatif)",
+    "addAsWatcher": "Ajouter le nœud en tant que Watcher",
+    "watcherInfo": "Un Watcher est un nœud du cluster sans droit de vote, mais entièrement géré par le cluster. <br />Des bases de données et du travail à effectuer peuvent lui être attribués.",
+    "useAvailableCores": "Utiliser les cœurs disponibles",
+    "maxCores": "Nombre maximal de cœurs à utiliser",
+    "maxCoresPlaceholder": "Saisissez le nombre maximal de cœurs que le nouveau nœud peut utiliser"
+  },
+  "test": {
+    "title": "Tester la connexion au nœud nouvellement créé",
+    "button": "Tester la connexion",
+    "success": "Connexion au nœud réussie",
+    "failed": "Le test de connexion a échoué !",
+    "hideDetails": "masquer les détails",
+    "showDetails": "afficher les détails"
+  },
+  "about": {
+    "title": "À propos de cette erreur",
+    "endpoints": "Chaque serveur RavenDB expose un endpoint HTTP et un endpoint TCP. Le premier sert à l'administration du système et aux requêtes REST client-serveur ; le second, aux communications entre serveurs et aux communications client-serveur avancées.",
+    "tcpAfterHttp": "Le test ne vérifie l'endpoint TCP qu'après une connexion HTTP réussie.",
+    "tcpFailed": "Il semble que le serveur actuel ait pu se connecter au serveur souhaité via HTTP, mais pas via TCP.",
+    "httpFailed": "Il semble que le serveur actuel n'ait pas pu se connecter au nœud souhaité via HTTP.",
+    "verify": "Vérifiez que :",
+    "urlCorrect": "L'URL est correcte",
+    "upAndRunning": "RavenDB et la machine cible sont tous deux en cours d'exécution",
+    "noFirewall": "Aucun paramètre de pare-feu, sur l'une ou l'autre machine, ne bloque l'accès à cette URL",
+    "noNetworkConfig": "Aucune configuration réseau n'empêche la communication"
+  }
+}

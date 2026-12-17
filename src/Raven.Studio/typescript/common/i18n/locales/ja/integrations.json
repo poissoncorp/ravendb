@@ -1,0 +1,49 @@
+{
+  "notAvailableSharded": "<icon/> シャーディングされたデータベースでは統合機能を利用できません",
+  "title": "統合",
+  "postgreSqlHeading": "PostgreSQL プロトコルの認証情報",
+  "addNew": {
+    "licenseRestricted": "現在のライセンスでは、新しい認証情報を追加できません。",
+    "noPermissions": "新しい認証情報を追加する権限がありません。",
+    "title": "新しい認証情報を追加",
+    "button": "新規追加"
+  },
+  "list": {
+    "loadError": "認証情報を読み込めませんでした",
+    "empty": "認証情報が定義されていません"
+  },
+  "item": {
+    "deleteConfirmTitle": "認証情報を削除しますか？",
+    "deleteConfirmMessage": "ユーザーの PostgreSQL 認証情報を削除します: {{username}}",
+    "newName": "新しい認証情報",
+    "save": "認証情報を保存",
+    "discardTitle": "変更を破棄",
+    "discard": "破棄",
+    "deleteTitle": "認証情報を削除",
+    "usernameLabel": "ユーザー名",
+    "usernamePlaceholder": "ユーザー名を入力",
+    "passwordLabel": "パスワード",
+    "passwordPlaceholder": "パスワードを入力",
+    "generatePasswordTitle": "ランダムなパスワードを生成します",
+    "generatePassword": "パスワードを生成",
+    "copyTitle": "クリップボードにコピー",
+    "passwordCopied": "パスワードをクリップボードにコピーしました。"
+  },
+  "alerts": {
+    "licenseUpgradeRequired": "この機能を使用するには、ライセンスに PostgreSQL 統合または Power BI のいずれかの機能が含まれている必要があります。",
+    "licensingOptions": "ライセンスのオプション",
+    "postgreSqlNotEnabled": "PostgreSQL のサポートは、<code>settings.json</code> ファイルで明示的に有効にする必要があります。詳細は<a>こちら</a>をご覧ください。"
+  },
+  "about": {
+    "credentials": "この画面では、サードパーティのクライアントが RavenDB に接続する際に提示を求められる認証情報を定義できます。",
+    "secureServer": "認証情報の提示がクライアントに求められるのは、RavenDB がセキュアサーバーとしてインストールされている場合のみです。",
+    "postgreSqlSupport": "PostgreSQL のサポート:",
+    "postgreSqlProtocol": "RavenDB は PostgreSQL プロトコルを実装しており、PostgreSQL を使用するクライアント（Power BI など）が RavenDB データベースからデータを取得できます。",
+    "verifyLicense": "ライセンスが PostgreSQL プロトコルをサポートしていることを確認してください。<br/>RavenDB の設定で PostgreSQL プロトコルのサポートを明示的に有効にする必要もあります。",
+    "docsLink": "ヘルプ - 統合"
+  },
+  "featureAvailability": {
+    "postgreSql": "PostgreSQL",
+    "powerBi": "Power BI"
+  }
+}

@@ -1,0 +1,199 @@
+{
+    "title": "Patch",
+    "about": {
+        "heading": "À propos de cette vue",
+        "description": "Obtenir plus d'informations sur cette fonctionnalité",
+        "intro": "Le <strong>patch</strong> permet de modifier des documents existants en exécutant un script directement sur le serveur, sans rapatrier les documents côté client. <strong>Depuis cette vue</strong>, vous pouvez appliquer ces mises à jour à plusieurs documents en une seule opération.",
+        "scriptParts": "<strong>Un script de patch se compose de deux parties</strong> :",
+        "queryPart": "<strong>La REQUÊTE</strong> :<br/>une requête RQL qui définit l'ensemble des documents à mettre à jour, avec la même syntaxe que lorsque vous interrogez la base de données ou les index pour récupérer des données.",
+        "updatePart": "<strong>La MISE À JOUR</strong> :<br/>un bloc JavaScript dans la clause <code>update</code> qui définit les modifications à appliquer aux documents renvoyés par la requête.",
+        "basicStructure": "<strong>Structure de base</strong> :",
+        "testingHeading": "<strong>Tester le script de patch</strong> :",
+        "testingPreview": "Avant d'appliquer des modifications, vous pouvez cliquer sur <strong>Tester</strong> pour prévisualiser l'effet de la section de mise à jour sur un document sélectionné. Le document d'origine reste inchangé.",
+        "testingQueryIgnored": "Pendant le test, la requête est ignorée : seule la section <strong>update</strong> est exécutée.",
+        "runningHeading": "<strong>Exécuter le script de patch</strong> :",
+        "runningExecutes": "Lorsque le patch s'exécute, le serveur exécute la requête et applique la clause update à chaque document renvoyé par la requête.",
+        "runningProgress": "Pendant l'exécution du patch, une boîte de dialogue de progression permet de suivre l'opération ou de l'abandonner. Les documents déjà modifiés avant l'abandon ne sont pas rétablis.<br/>L'opération cesse de traiter d'autres documents.",
+        "docsPatchView": "Documentation - Vue Patch",
+        "docsSetBasedPatchOperations": "Documentation - Opérations de patch ensemblistes"
+    },
+    "save": {
+        "namePlaceholder": "Nom du patch",
+        "buttonTitle": "Enregistrer le patch sous le nom indiqué",
+        "buttonWithName": "Enregistrer...",
+        "overwriteTitle": "Le patch {{name}} existe déjà",
+        "overwriteMessage": "Remplacer le patch existant ?",
+        "overwriteNo": "Non",
+        "overwriteConfirm": "Remplacer",
+        "success": "Le patch a été enregistré."
+    },
+    "savedPatches": {
+        "loadTitle": "Charger un patch enregistré",
+        "loadButton": "Charger un patch",
+        "previewHeading": "Aperçu du patch",
+        "nameLabel": "Nom :",
+        "load": "Charger",
+        "selectHeading": "Sélectionner un patch",
+        "filterPlaceholder": "filtrer",
+        "filterTitle": "Filtrer les patchs enregistrés par nom",
+        "deleteMessage": "Supprimer le patch '{{name}}' ?",
+        "recentName": "Patch récent",
+        "recentNameWithSource": "Patch récent ({{source}})"
+    },
+    "settings": {
+        "button": "Paramètres",
+        "staleIndexesHeading": "Comportement du patch avec des index obsolètes :",
+        "patchImmediately": "Appliquer le patch immédiatement",
+        "defineTimeout": "Définir le timeout d'attente pour que l'index ne soit plus obsolète",
+        "timeoutWarning": "Une exception est levée lorsque le timeout est dépassé",
+        "disableAutoIndex": "Ne pas créer de nouvel index automatique",
+        "ignoreMaxSteps": "Ignorer le nombre maximal d'étapes du script",
+        "limitOperations": "Limiter le nombre d'opérations",
+        "maxOperationsPlaceholder": "Opérations max.",
+        "perSecond": "par seconde"
+    },
+    "samples": {
+        "filterArrayItem": "Exclure un élément d'un tableau",
+        "denormalizeCompanyName": "Dénormaliser le nom de la société",
+        "useJavaScript": "Utiliser JavaScript pour appliquer un patch",
+        "accessMetadata": "Accéder aux métadonnées",
+        "addTimeSeriesEntry": "Ajouter une entrée de série temporelle",
+        "updateCollectionField": "Mettre à jour un champ sur toute une collection",
+        "renameField": "Renommer un champ",
+        "updateArrayItems": "Mettre à jour chaque élément d'un tableau",
+        "incrementCounter": "Incrémenter un compteur",
+        "createRelatedDocument": "Créer un document lié",
+        "patchById": "Appliquer un patch à des documents par ID",
+        "deleteByQuery": "Supprimer des documents par requête",
+        "changeCollection": "Changer la collection"
+    },
+    "methods": {
+        "documents": {
+            "category": "Opérations sur les documents",
+            "id": "Renvoie l'ID d'un objet document. Utilisez <code>id(this)</code> pour le document en cours de patch et <code>id(documentVariable)</code> pour toute variable de document disponible dans le script, comme un alias de requête ou un document lié chargé.",
+            "getMetadata": "Renvoie les métadonnées du document, p. ex. <code>@id</code>, <code>@collection</code>, <code>@last-modified</code>. Également disponible via <code>metadataFor(document)</code>.",
+            "lastModified": "Renvoie la date de dernière modification du document, en millisecondes JavaScript depuis l'epoch Unix (UTC).",
+            "load": "Renvoie le ou les documents avec l'ID indiqué, ou undefined s'ils sont introuvables.",
+            "loadPath": "Renvoie le ou les documents référencés par les ID présents à <code>pathString</code> dans le document donné (p. ex. <code>Foo.Bar</code> ou <code>Foo.Bars[].Buzz</code>), ou null s'ils sont introuvables.",
+            "put": "Crée ou met à jour un document et renvoie son ID. Utilisez <code>null</code> ou <code>undefined</code> pour générer un ID.",
+            "del": "Supprime le document avec l'ID indiqué et renvoie <code>true</code> s'il a été supprimé, sinon <code>false</code>.",
+            "archiveAt": "Planifie l'archivage du document à l'heure UTC indiquée.",
+            "unarchive": "Désarchive le document indiqué."
+        },
+        "counters": {
+            "category": "Opérations sur les compteurs",
+            "counter": "Renvoie la valeur du compteur, ou null si le compteur n'existe pas.",
+            "counterRaw": "Renvoie les valeurs du compteur par nœud, par document ou ID de document. La valeur totale est la somme des valeurs de tous les nœuds.",
+            "incrementCounter": "Incrémente un compteur par document ou ID de document et renvoie <code>true</code>. Le compteur est créé implicitement s'il n'existe pas ; les valeurs peuvent être négatives.",
+            "deleteCounter": "Supprime un compteur par document ou ID de document et renvoie <code>true</code>."
+        },
+        "timeSeries": {
+            "category": "Séries temporelles",
+            "getEntries": "Récupère toutes les entrées d'une série temporelle, ou une plage d'entrées.",
+            "append": "Ajoute une nouvelle entrée à une série temporelle.",
+            "increment": "Incrémente une entrée de série temporelle incrémentielle. Omettez <code>timestamp</code> pour utiliser l'heure actuelle.",
+            "deleteEntries": "Supprime toutes les entrées, ou les entrées de la plage de temps indiquée.",
+            "getStats": "Renvoie les statistiques de la série temporelle : <code>Start</code>, <code>End</code> et <code>Count</code>."
+        },
+        "attachments": {
+            "category": "Opérations sur les pièces jointes",
+            "deleteAttachment": "Supprime la pièce jointe indiquée du document.",
+            "copyFrom": "Copie une pièce jointe d'un document source vers le document cible. Renvoie <code>false</code> si la pièce jointe source est introuvable.",
+            "remote": "Planifie le téléversement de la pièce jointe vers le stockage distant à l'heure UTC indiquée."
+        },
+        "compareExchange": {
+            "category": "Compare Exchange",
+            "cmpxchg": "Renvoie la valeur stockée dans l'élément Compare Exchange pour la clé donnée, ou <code>null</code> s'il n'existe pas."
+        },
+        "strings": {
+            "category": "Manipulation de chaînes",
+            "startsWith": "Renvoie <code>true</code> si <code>inputString</code> commence par le préfixe indiqué. La comparaison ne tient pas compte de la casse.",
+            "endsWith": "Renvoie <code>true</code> si <code>inputString</code> se termine par le suffixe indiqué. La comparaison ne tient pas compte de la casse.",
+            "regex": "Renvoie <code>true</code> si <code>inputString</code> correspond au motif d'expression régulière indiqué.",
+            "format": "Formate la chaîne en remplaçant chaque <code>{index}</code> par l'argument correspondant (index à partir de zéro)."
+        },
+        "arrays": {
+            "category": "Tableaux et objets",
+            "map": "Renvoie un tableau des résultats de <code>mapFunction(value, key)</code> appliquée à chaque propriété (ou élément) de <code>input</code>."
+        },
+        "math": {
+            "category": "Opérations mathématiques",
+            "min": "Renvoie la plus petite valeur. Prend en charge les nombres, les chaînes, les booléens et les valeurs null/undefined.",
+            "max": "Renvoie la plus grande valeur. Prend en charge les nombres, les chaînes, les booléens et les valeurs null/undefined."
+        },
+        "spatial": {
+            "category": "Spatial",
+            "distance": "Renvoie la distance entre deux points. <code>units</code> peut valoir <code>'kilometers'</code> (par défaut), <code>'miles'</code> ou <code>'cartesian'</code>."
+        },
+        "conversion": {
+            "category": "Conversion et dates",
+            "scalarToRawString": "Renvoie la valeur du champ en préservant les valeurs brutes de type chaîne et numérique. Utile pour les nombres dépassant la plage de <code>double</code> ou les chaînes volumineuses.",
+            "convertJsTimeToTimeSpanString": "Renvoie la chaîne .NET <code>TimeSpan</code> pour la valeur en millisecondes JavaScript donnée.",
+            "convertToTimeSpanString": "Renvoie un <code>TimeSpan</code> construit à partir des composantes de temps fournies.",
+            "compareDates": "Soustrait ou compare deux dates. <code>operationType</code> est un <code>ExpressionType</code> tel que <code>GreaterThan</code> ou <code>Equal</code>.",
+            "toStringWithFormat": "Formate une date, un nombre, un booléen ou une chaîne de date avec un format .NET et une culture facultatifs."
+        },
+        "crypto": {
+            "category": "Méthodes cryptographiques",
+            "randomUUID": "Génère un UUID v4 aléatoire.",
+            "getRandomValues": "Remplit le tableau typé fourni (<code>ArrayBufferView</code>) de valeurs aléatoires cryptographiquement sûres.",
+            "getRandomValuesBase64": "Génère <code>lenInBytes</code> octets aléatoires cryptographiquement sûrs et les renvoie encodés en Base64.",
+            "digest": "Calcule un hash de <code>data</code> encodé en Base64 avec <code>SHA-256</code>, <code>SHA-384</code> ou <code>SHA-512</code>.",
+            "sign": "Calcule une signature HMAC de <code>data</code> encodée en Base64.",
+            "verify": "Vérifie une signature HMAC de <code>data</code>.",
+            "encryptAesGcm": "Chiffre <code>data</code> avec AES-GCM et le renvoie encodé en Base64.",
+            "decryptAesGcm": "Déchiffre <code>data</code> chiffré avec AES-GCM. <code>outputType</code> : <code>'string'</code> (par défaut), <code>'raw'</code> ou <code>'buffer'</code>."
+        },
+        "debugging": {
+            "category": "Débogage",
+            "output": "Affiche un message dans la sortie de débogage pendant le test. Également disponible via <code>console.log(message)</code>."
+        }
+    },
+    "run": {
+        "calculatingTitle": "Calcul des documents correspondants avant le patch",
+        "executeTitle": "Exécuter le patch",
+        "matchingDocuments": "Nombre de documents correspondant à la requête du patch :",
+        "filteredWarning": "Le nombre réel de documents traités peut être inférieur si des documents sont filtrés par le script 'update'",
+        "staleTimeout": "Timeout d'attente pour que l'index ne soit plus obsolète :",
+        "noAutoIndex": "Aucun index automatique ne sera créé",
+        "maxStepsIgnored": "Le nombre maximal d'étapes du script sera ignoré",
+        "operationsLimit": "Limite du nombre d'opérations :",
+        "question": "Appliquer ce patch aux documents correspondants ?",
+        "patchAll": "Tout patcher"
+    },
+    "test": {
+        "enterTitle": "Exécution à blanc du patch. Aucune donnée n'est modifiée.",
+        "button": "Tester",
+        "runTitle": "Tester le script de patch sur le document sélectionné",
+        "doneTitle": "Quitter le mode test",
+        "done": "Terminé",
+        "documentIdLabel": "ID du document",
+        "documentIdPlaceholder": "Saisissez l'ID du document pour le test du patch",
+        "previewTitle": "Afficher l'aperçu du document",
+        "loadDocumentTitle": "Charger le document dans la vue « Avant »",
+        "loadDocument": "Charger le document",
+        "tabs": {
+            "previewTitle": "Afficher le document avant et après le patch",
+            "preview": "Aperçu du document",
+            "loadedTitle": "Afficher les informations sur les éléments chargés pendant l'exécution du test",
+            "loaded": "Chargés",
+            "modifiedTitle": "Afficher les informations sur les éléments créés ou modifiés pendant l'exécution du test",
+            "modified": "Modifiés",
+            "deletedTitle": "Afficher les informations sur les éléments supprimés pendant l'exécution du test",
+            "deleted": "Supprimés",
+            "outputTitle": "Afficher la sortie générée pendant l'exécution du test",
+            "output": "Sortie"
+        },
+        "before": "Avant",
+        "after": "Après",
+        "loadedData": "Données chargées",
+        "modifiedData": "Données modifiées",
+        "deletedData": "Données supprimées",
+        "outputData": "Données de sortie",
+        "noOutput": "Aucune donnée disponible.",
+        "mapReduceNotSupported": "L'opération de patch n'est pas prise en charge pour les index Map-Reduce",
+        "loadFailed": "Impossible de charger le document.",
+        "completed": "Test terminé"
+    },
+    "documentNotFound": "Le document n'existe pas."
+}

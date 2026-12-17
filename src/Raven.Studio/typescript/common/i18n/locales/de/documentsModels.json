@@ -1,0 +1,46 @@
+{
+  "preview": {
+    "title": "Dokument: {{id}}"
+  },
+  "timeSeriesConfiguration": {
+    "nothingDefined": "Es sind keine Rollup-Richtlinie, keine Aufbewahrungszeit und kein benannter Wert definiert.",
+    "namesNotUnique": "Die Namen der Zeitreihen müssen eindeutig sein."
+  },
+  "namedValues": {
+    "valueRequired": "Mindestens ein Wert ist erforderlich.",
+    "namesNotUnique": "Die Namen der Werte müssen eindeutig sein."
+  },
+  "policy": {
+    "timeUnits": {
+      "seconds": "Sekunden",
+      "minutes": "Minuten",
+      "hours": "Stunden",
+      "days": "Tage",
+      "months": "Monate",
+      "years": "Jahre",
+      "custom": "benutzerdefiniert"
+    },
+    "nameNotUnique": "Der Name der Richtlinie muss eindeutig sein.",
+    "minimumValue": "Der Mindestwert für die Zeiteinheiten „Sekunden“ und „Monate“ ist 1.",
+    "aggregationNotPositive": "Die Aggregationszeit muss größer als null sein.",
+    "wholeNumber": "Verwenden Sie für die Zeiteinheiten „Sekunden“ und „Monate“ eine ganze Zahl.",
+    "aggregationNotGreaterThanPrevious": "Der Zeitraum muss größer sein als die vorherige Aggregationszeit ({{time}}).",
+    "aggregationNotLessThanPreviousRetention": "Der Zeitraum muss kleiner sein als die vorherige Aufbewahrungszeit ({{time}}).",
+    "aggregationNotMultiple": "Der Zeitwert muss sich ohne Rest durch die Aggregationszeit der vorherigen Richtlinie teilen lassen.",
+    "retentionNotPositive": "Die Aufbewahrungszeit muss größer als null sein."
+  },
+  "timeValue": {
+    "seconds_one": "{{formattedCount}} Sekunde",
+    "seconds_other": "{{formattedCount}} Sekunden",
+    "minutes_one": "{{formattedCount}} Minute",
+    "minutes_other": "{{formattedCount}} Minuten",
+    "hours_one": "{{formattedCount}} Stunde",
+    "hours_other": "{{formattedCount}} Stunden",
+    "days_one": "{{formattedCount}} Tag",
+    "days_other": "{{formattedCount}} Tage",
+    "months_one": "{{formattedCount}} Monat",
+    "months_other": "{{formattedCount}} Monate",
+    "years_one": "{{formattedCount}} Jahr",
+    "years_other": "{{formattedCount}} Jahre"
+  }
+}

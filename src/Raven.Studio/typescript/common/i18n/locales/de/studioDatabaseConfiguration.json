@@ -1,0 +1,20 @@
+{
+    "title": "Studio-Konfiguration",
+    "loadError": "Die Studio-Konfiguration konnte nicht geladen werden",
+    "serverWideLink": "Zur serverweiten Ansicht der Studio-Konfiguration",
+    "serverWideLinkTitle": "Zur serverweiten Ansicht der Client-Konfiguration wechseln",
+    "environment": {
+        "label": "Datenbankumgebung",
+        "tagInfo": "Versieht das Studio mit einem <strong>Tag</strong>, das die Datenbankumgebung kennzeichnet.",
+        "noEffectInfo": "Dies hat keine Auswirkungen auf Einstellungen oder Funktionen."
+    },
+    "autoIndexes": {
+        "disableSwitch": "Erstellen neuer Auto-Indizes deaktivieren",
+        "dynamicQueryInfo": "Aktivieren Sie diese Option, um das Erstellen neuer Auto-Indizes bei einer <strong>dynamischen Abfrage</strong> zu deaktivieren.",
+        "existingIndexInfo": "Abfrageergebnisse werden nur zurückgegeben, wenn bereits ein passender Auto-Index existiert."
+    },
+    "about": {
+        "scope": "Dies ist die Ansicht <strong>Studio-Konfiguration der Datenbank</strong>.<br/>Die verfügbaren Konfigurationsoptionen gelten nur für diese Datenbank.",
+        "docsLink": "Dokumentation - Studio-Konfiguration"
+    }
+}

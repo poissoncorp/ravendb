@@ -1,0 +1,35 @@
+{
+  "title": "未使用的数据库 ID",
+  "copied": "已将 {{id}} 复制到剪贴板",
+  "usedIds": {
+    "heading": "已使用的 ID",
+    "copyTitle": "复制 ID",
+    "nodeTitle": "节点 {{nodeTag}}",
+    "shardTitle": "分片 {{shardNumber}}"
+  },
+  "unusedIds": {
+    "heading": "未使用的 ID",
+    "removeAll": "全部移除",
+    "removeAllTitle": "从列表中移除所有未使用的 ID",
+    "info": "为新建或修改的文档生成 Change Vector 时，不会使用未使用的数据库 ID",
+    "placeholder": "输入要添加的数据库 ID",
+    "addButton": "添加 ID",
+    "addButtonTitle": "将 ID 添加到列表",
+    "empty": "尚未添加未使用的 ID",
+    "copyTitle": "复制到剪贴板",
+    "removeTitle": "移除"
+  },
+  "potentialIds": {
+    "heading": "可添加到列表的 ID",
+    "addAll": "全部添加",
+    "addAllTitle": "将所有可能未使用的 ID 添加到列表",
+    "alreadyAdded": "此 ID 已添加到列表",
+    "copyTitle": "复制 ID"
+  },
+  "about": {
+    "usedIdsItem": "集群中的每个数据库实例都有自己的数据库 ID（列在“<strong>已使用的 ID</strong>”下）。<br/> 这些 ID 用于构造数据库中每个新建或修改的文档所生成的 Change Vector。",
+    "scenariosItem": "在某些场景下，例如从快照还原数据库，或通过外部复制任务从源数据库接收数据时，传入文档的 Change Vector（其中包含源数据库 ID）会被添加到目标数据库的 Change Vector 中。",
+    "unusedIdsItem": "为避免使用这些在当前数据库中已不相关的数据库 ID，<br/> 请将它们添加到“<strong>未使用的 ID</strong>”列表，这样创建新的 Change Vector 时就不会使用它们。",
+    "noteItem": "注意：<br/> 请勿将数据库组中其他节点当前正在使用的数据库 ID 添加到此列表。"
+  }
+}

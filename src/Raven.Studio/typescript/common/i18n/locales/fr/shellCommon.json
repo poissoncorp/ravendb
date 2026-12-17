@@ -1,0 +1,29 @@
+{
+    "accessLevel": {
+        "clusterAdminOrNode": "Administrateur du cluster / nœud",
+        "operator": "Opérateur",
+        "admin": "Administrateur",
+        "readWrite": "Lecture / écriture",
+        "readOnly": "Lecture seule"
+    },
+    "disableReason": {
+        "insufficientSecurityClearance": "Niveau d'habilitation insuffisant",
+        "insufficientDatabaseAccess": "Accès insuffisant à la base de données",
+        "required": "Requis  : <strong>{{accessLevel}}</strong>"
+    },
+    "activeDatabase": {
+        "disabled": "Base de données désactivée  : {{databaseName}}",
+        "notRelevant": "Base de données sans objet sur ce nœud  : {{databaseName}}"
+    },
+    "activation": {
+        "disabledTitle": "La base de données '{{databaseName}}' est désactivée  !",
+        "disabledDetails": "Vous ne pouvez accéder à aucune section de la base de données tant qu'elle est désactivée.",
+        "notRelevantTitle": "La base de données '{{databaseName}}' n'est pas concernée sur ce nœud  !",
+        "notRelevantDetails": "Vous ne pouvez accéder à aucune section de la base de données tant qu'elle n'est pas concernée.",
+        "notFound": "La base de données {{databaseName}} n'existe pas  !"
+    },
+    "logout": {
+        "title": "Se déconnecter",
+        "confirmation": "Se déconnecter  ?"
+    }
+}

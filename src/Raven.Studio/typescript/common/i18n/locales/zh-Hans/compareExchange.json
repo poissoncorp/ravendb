@@ -1,0 +1,35 @@
+{
+  "addNewItem": "添加项",
+  "deleteButton": "删除",
+  "deleteButton_all": "删除（全部）",
+  "deleteButton_selected": "删除（{{selectedCount}}）",
+  "deleteAllConfirm": {
+    "title": "确定要删除所有 Compare Exchange 项吗？",
+    "message": "即将删除<strong>所有</strong> Compare Exchange 项。",
+    "message_filtered": "即将删除与当前筛选条件匹配的<strong>所有</strong> Compare Exchange 项。",
+    "confirmButton": "全部删除"
+  },
+  "deleteConfirm": {
+    "title_other": "确定要删除 {{formattedCount}} 个 Compare Exchange 项吗？"
+  },
+  "columns": {
+    "key": "Compare Exchange 键",
+    "keyFilterPlaceholder": "键开头为...",
+    "value": "值",
+    "metadata": "元数据",
+    "raftIndex": "Raft 索引"
+  },
+  "about": {
+    "heading": "关于此视图",
+    "description": "了解此功能的更多信息",
+    "intro": "<strong>Compare Exchange</strong> 项是集群范围的键值对，可在整个数据库组内提供原子的 compare-exchange 操作。",
+    "consistency": "它们的值通过 Raft 共识算法在整个数据库内保持一致。",
+    "inThisView": "此视图显示所有 Compare Exchange 项。",
+    "keyColumn": "<strong>“Compare Exchange 键”</strong>列：<br/>项的唯一键。点击键即可编辑该项。",
+    "valueColumn": "<strong>“值”</strong>列：<br/>此键存储的值。",
+    "metadataColumn": "<strong>“元数据”</strong>列：<br/>与该项关联的可选元数据。",
+    "raftIndexColumn": "<strong>“Raft 索引”</strong>列：<br/>项的版本，由集群共识设定，用于并发控制。",
+    "actions": "可以添加项、按键前缀筛选项，并对已加载的行排序。<br/>可以选择并删除项，选择全部将删除与当前筛选条件匹配的所有项。",
+    "docsLink": "帮助文档 - Compare Exchange"
+  }
+}

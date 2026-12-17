@@ -1,0 +1,16 @@
+{
+  "nameLabel": "名稱",
+  "nameTitle": "為此連接字串輸入任意名稱",
+  "namePlaceholder": "輸入連接字串的名稱",
+  "databaseLabel": "資料庫",
+  "databasePlaceholder": "輸入連接字串使用的資料庫",
+  "databaseTitle": "目的地資料庫",
+  "discoveryUrls": {
+    "label": "探索 URL",
+    "placeholder": "輸入要新增的探索 URL",
+    "addButton": "新增 URL",
+    "testFailedTitle": "連線測試失敗！",
+    "removeTitle": "移除 URL",
+    "testTitle": "測試 URL 連線"
+  }
+}

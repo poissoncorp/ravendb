@@ -1,0 +1,33 @@
+{
+  "title_other": "将删除 {{count}} 个数据库",
+  "encrypted": "此数据库已加密",
+  "notEncrypted": "此数据库未加密",
+  "selectOption": "请在下方选择删除方式",
+  "appliesToAll": "所选方式将应用于所有要删除的数据库",
+  "deletedFromAllNodes": "数据库将从集群的所有节点中删除。",
+  "keepFiles": {
+    "title": "删除并保留文件",
+    "filesUntouched": "物理文件将原样保留在磁盘上。",
+    "exportAdvice": "如有需要，请在删除前导出这些数据。",
+    "dataNotRecovered": "以后若重新添加该数据库，<i>数据库配置、标识和 Compare Exchange</i> 数据将无法恢复。{{exportAdvice}}",
+    "secretKeyDeleted_other": "已加密数据库的<i>密钥</i>将被删除。<br/>{{exportKey}}<br/><code>./rvn offline-operation get-key &lt;path-to-database-dir&gt;</code>",
+    "exportKeyWithRvn": "如需导出密钥，请使用 rvn 工具：",
+    "exportButton": "导出数据",
+    "exportButtonTitle": "转到导出数据库视图",
+    "keepFilesButton": "删除并保留文件",
+    "keepFilesButtonTitle": "删除数据库并在磁盘上保留物理文件"
+  },
+  "deleteAll": {
+    "title": "删除所有数据",
+    "filesDeleted": "磁盘上的所有文件都将被删除。",
+    "cannotBeUndone": "此操作无法撤销。",
+    "button": "删除所有数据",
+    "buttonTitle": "删除磁盘上的所有文件"
+  },
+  "manageGroup": {
+    "singleNodeHint": "若只想从单个节点（或多个节点）删除数据库，请前往",
+    "link": "管理数据库组",
+    "linkTitle": "转到管理数据库组视图"
+  },
+  "cancelTitle": "取消删除操作"
+}

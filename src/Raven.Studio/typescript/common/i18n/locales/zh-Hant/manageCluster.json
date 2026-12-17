@@ -1,0 +1,93 @@
+{
+  "addNode": "向叢集新增節點",
+  "bootstrapTitle": "按一下初始化叢集",
+  "bootstrap": "Bootstrap 叢集",
+  "cores": {
+    "available": "可用核心：",
+    "assigned": "已指派：",
+    "assignedTitle": "已指派的 CPU 核心總數",
+    "licensed": "已授權：",
+    "licensedTitle": "已授權的核心總數",
+    "cluster": "叢集",
+    "clusterTitle": "叢集中的核心總數"
+  },
+  "term": "任期：",
+  "passive": {
+    "state": "正在執行的伺服器處於<strong>Passive 狀態</strong>，尚未加入叢集。",
+    "bootstrapOptions": "可透過以下任一方式 <strong>Bootstrap 叢集</strong>：",
+    "createDatabase": "建立新資料庫",
+    "bootstrapCluster": "Bootstrap 叢集（見上方按鈕）",
+    "addNode": "新增另一個節點（見上方按鈕），使兩個節點都加入叢集",
+    "registerLicense": "在<a target='_blank' href='{{aboutViewUrl}}'>「關於」檢視</a>中註冊授權（如果尚未註冊）"
+  },
+  "node": {
+    "tag": "標籤",
+    "name": "節點 {{nodeTag}}",
+    "type": "類型",
+    "promoteTitle": "將 Watcher 提升為 Member/Promotable",
+    "promote": "提升",
+    "demoteTitle": "將叢集節點降級為 Watcher",
+    "demote": "降級",
+    "operations": "操作",
+    "toggleDropdown": "切換下拉式功能表",
+    "reassignCores": "重新指派核心",
+    "stepDown": "退位",
+    "forceTimeout": "強制逾時",
+    "removeTitle": "從叢集中移除節點",
+    "address": "位址",
+    "cores": "核心",
+    "assignedCoresLimitTitle": "已指派的 CPU 核心數上限",
+    "totalCoresTitle": "CPU 核心總數",
+    "memory": "記憶體",
+    "memoryInGb": "{{value}} GB",
+    "installedMemoryTitle": "機器上安裝的記憶體總量",
+    "version": "版本",
+    "versionTitle": "此節點上安裝的伺服器版本：{{version}}",
+    "os": "作業系統",
+    "error": "錯誤：{{error}}",
+    "showDetails": "顯示詳細資訊",
+    "errorDetailsTitle": "錯誤詳細資訊，節點：{{nodeTag}}"
+  },
+  "confirm": {
+    "title": "確定嗎？",
+    "promote": "確定要將目前節點提升為 Member/Promotable 嗎？",
+    "promoteButton": "是，提升",
+    "demote": "確定要將目前節點降級為 Watcher 嗎？",
+    "demoteButton": "是，降級",
+    "stepDown": "確定要讓目前 Leader 退位嗎？",
+    "stepDownButton": "退位",
+    "remove": "確定要從叢集中移除 {{serverUrl}} 嗎？",
+    "removeButton": "移除",
+    "forceTimeout": "確定要強制結束等待 Leader 的逾時嗎？",
+    "forceTimeoutButton": "是，強制"
+  },
+  "topology": {
+    "title": "叢集拓撲",
+    "clusterDebugTitle": "前往叢集偵錯檢視",
+    "clusterDebug": "叢集偵錯",
+    "guideTitle": "前往叢集檢視說明文件",
+    "guide": "叢集指南"
+  },
+  "legend": {
+    "title": "圖例：",
+    "nodeType": "節點類型",
+    "connectionStatus": "連線狀態",
+    "activeConnection": "使用中的連線",
+    "brokenConnection": "已斷開的連線"
+  },
+  "nodeTypes": {
+    "leader": "Leader",
+    "watcher": "Watcher",
+    "member": "Member",
+    "promotable": "Promotable"
+  },
+  "assignCores": {
+    "close": "關閉",
+    "title": "輸入節點 {{nodeTag}} 使用的核心數",
+    "maxCores": "最多使用的核心數：",
+    "maxCoresPlaceholder": "將使用的最大核心數",
+    "utilizedCores": "已使用的核心數：",
+    "availableCores": "節點上的可用核心數：",
+    "warning_other": "最多將從叢集授權限額中租用 {{count}} 個核心"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "autoComplete": {
+    "suggestion": "候補",
+    "methodicalSyntaxNotSupported": "メソッド構文はサポートされていません"
+  },
+  "definition": {
+    "reduceEmpty": "Reduce 関数が空です",
+    "referenceCollectionSameAsOutput": "参照コレクションの名前を Reduce 出力コレクションと同じにすることはできません。"
+  },
+  "fieldOptions": {
+    "yes": "はい",
+    "no": "いいえ",
+    "inherit": "継承 ({{value}})",
+    "termVector": {
+      "no": "いいえ",
+      "withOffsets": "オフセットあり",
+      "withPositions": "位置あり",
+      "withPositionsAndOffsets": "位置とオフセットあり",
+      "yes": "はい"
+    },
+    "indexing": {
+      "default": "既定",
+      "no": "いいえ",
+      "exact": "完全一致",
+      "search": "検索",
+      "searchImplied": "検索 (暗黙)"
+    },
+    "analyzer": {
+      "usedWithExact": "Indexing.Exact を選択すると {{analyzer}} が使用されます。別のアナライザーを設定するには、先に「Indexing.Search」を選択してください。",
+      "usedWithDefault": "Indexing.Default を選択すると {{analyzer}} が使用されます。別のアナライザーを設定するには、先に「Indexing.Search」を選択してください。",
+      "searchImplied": "検索が暗黙的に指定されている場合、アナライザーは編集できません"
+    },
+    "indexOrStore": "「Indexing」と「Store」を同時に「No」にすることはできません。フィールドはインデックス化されるか、保存される必要があります。"
+  },
+  "spatial": {
+    "precisionAtEquator_kilometers": "赤道での精度; X: {{x}}、Y: {{y}} キロメートル",
+    "precisionAtEquator_miles": "赤道での精度; X: {{x}}、Y: {{y}} マイル",
+    "precision": "精度; X: {{x}}、Y: {{y}}"
+  },
+  "vector": {
+    "invalidDestinationType": "選択したソースの埋め込み型に対して、変換先の埋め込み型が無効です。",
+    "dimensionsSetByEmbedder": "次元数はエンベッダーによって内部的に設定されます。",
+    "dimensionsPositive": "ベクトルの次元数は正の値にしてください。",
+    "edgesPositive": "エッジ数は正の値にしてください。",
+    "candidatesPositive": "候補ノード数は正の値にしてください。"
+  },
+  "testIndex": {
+    "entryPreview": "エントリのプレビュー"
+  }
+}

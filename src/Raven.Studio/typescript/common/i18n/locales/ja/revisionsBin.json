@@ -1,0 +1,15 @@
+{
+ "selectionLabel": "選択",
+ "dataChanged": "データが変更されました。結果に重複や古いエントリが含まれている可能性があります。",
+ "emptyBin": "リビジョンのごみ箱は空です。",
+ "columns": {
+  "id": "ID",
+  "changeVector": "Change Vector",
+  "deletionDate": "削除日"
+ },
+ "deleteConfirm": {
+  "title": "リビジョンを削除しますか？",
+  "message": "選択した「削除リビジョン」の項目が取り除かれ、<br/>関連するすべてのリビジョンが完全に削除されます。<br/><br/>この操作は元に戻せません。",
+  "confirmButton": "削除"
+ }
+}

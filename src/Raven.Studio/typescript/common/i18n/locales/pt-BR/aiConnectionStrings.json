@@ -1,0 +1,16 @@
+{
+  "title": "Strings de conexão de IA",
+  "addButton": "Adicionar nova",
+  "addButtonTitle": "Adicionar nova string de conexão",
+  "empty": "Nenhuma string de conexão",
+  "loadError": "Não foi possível carregar as strings de conexão",
+  "about": {
+    "intro": "Esta tela permite definir e gerenciar strings de conexão para serviços de modelos de IA.",
+    "reuse": "Cada string de conexão especifica os detalhes necessários para se conectar a um provedor específico e pode ser reutilizada em várias <a>tarefas de IA</a> do banco de dados.",
+    "supportedProviders": "Os provedores compatíveis incluem:",
+    "docsLink": "Documentação - Strings de conexão de IA"
+  },
+  "featureAvailability": {
+    "ai": "IA"
+  }
+}

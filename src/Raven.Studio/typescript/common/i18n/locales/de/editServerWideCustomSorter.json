@@ -1,0 +1,11 @@
+{
+    "cancelTitle": "Zurück zur Ansicht „Serverweite benutzerdefinierte Sorter“",
+    "loadFromFileTitle": "Benutzerdefinierten Sorter aus Datei hochladen",
+    "heading_new": "Neuer serverweiter benutzerdefinierter Sorter",
+    "heading_edit": "Serverweiten benutzerdefinierten Sorter bearbeiten",
+    "testInfo": "Um diesen serverweiten Sorter zu testen, öffnen Sie in einer Datenbank die Ansicht „Benutzerdefinierte Sorter“",
+    "nameLabel": "Name des Sorters",
+    "namePlaceholder": "Name für den serverweiten Sorter eingeben",
+    "codeLabel": "Code:",
+    "notFound": "Kein serverweiter benutzerdefinierter Sorter mit diesem Namen gefunden: {{name}}"
+}

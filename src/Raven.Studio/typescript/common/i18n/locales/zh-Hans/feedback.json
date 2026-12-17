@@ -1,0 +1,13 @@
+{
+    "concernsFeatureStart": "反馈是否与",
+    "concernsFeatureEnd": "功能有关？",
+    "yes": "是",
+    "no": "否，与其他内容有关",
+    "likeIt": "我喜欢",
+    "couldBeBetter": "有待改进",
+    "namePlaceholder": "姓名",
+    "emailPlaceholder": "电子邮件",
+    "messagePlaceholder": "消息",
+    "bugTracker": "Bug 跟踪器",
+    "send": "发送"
+}

@@ -1,0 +1,15 @@
+{
+    "filterPlaceholder": "Filtern",
+    "summary": {
+        "files": "Memory-Mapped-Dateien:",
+        "sizeOnDisk": "Größe auf dem Datenträger:",
+        "mappedSize": "Zugeordnete Größe:"
+    },
+    "columns": {
+        "directory": "Verzeichnis",
+        "fileName": "Dateiname",
+        "fileSize": "Dateigröße",
+        "totalMapped": "Insgesamt zugeordnet"
+    },
+    "noEntries": "Keine Einträge gefunden."
+}

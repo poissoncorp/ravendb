@@ -1,0 +1,8 @@
+{
+    "exec": "Exec",
+    "execPlaceholder": "可執行檔路徑",
+    "arguments": "引數",
+    "argumentsPlaceholder": "傳遞給 Exec 的命令列引數",
+    "timeout": "逾時",
+    "msAddon": "ms"
+}

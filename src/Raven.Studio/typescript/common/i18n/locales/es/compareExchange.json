@@ -1,0 +1,37 @@
+{
+  "addNewItem": "Agregar elemento",
+  "deleteButton": "Eliminar",
+  "deleteButton_all": "Eliminar (todos)",
+  "deleteButton_selected": "Eliminar ({{selectedCount}})",
+  "deleteAllConfirm": {
+    "title": "¿Eliminar TODOS los elementos de Compare Exchange?",
+    "message": "Vas a eliminar <strong>TODOS</strong> los elementos de Compare Exchange.",
+    "message_filtered": "Vas a eliminar <strong>TODOS</strong> los elementos de Compare Exchange que coinciden con el filtro actual.",
+    "confirmButton": "Sí, eliminar todos"
+  },
+  "deleteConfirm": {
+    "title_one": "¿Eliminar {{formattedCount}} elemento de Compare Exchange?",
+    "title_many": "¿Eliminar {{formattedCount}} elementos de Compare Exchange?",
+    "title_other": "¿Eliminar {{formattedCount}} elementos de Compare Exchange?"
+  },
+  "columns": {
+    "key": "Clave de Compare Exchange",
+    "keyFilterPlaceholder": "La clave empieza por...",
+    "value": "Valor",
+    "metadata": "Metadatos",
+    "raftIndex": "Índice de Raft"
+  },
+  "about": {
+    "heading": "Acerca de esta vista",
+    "description": "Más información sobre esta función",
+    "intro": "Los elementos de <strong>Compare Exchange</strong> son pares clave/valor a nivel de clúster que ofrecen operaciones atómicas de comparación e intercambio en todo el grupo de bases de datos.",
+    "consistency": "Sus valores se mantienen coherentes en toda la base de datos mediante el algoritmo de consenso Raft.",
+    "inThisView": "Esta vista muestra todos los elementos de Compare Exchange.",
+    "keyColumn": "Columna <strong>“Clave de Compare Exchange”</strong>:<br/>La clave única del elemento. Haz clic en la clave para editar el elemento.",
+    "valueColumn": "Columna <strong>“Valor”</strong>:<br/>El valor almacenado para esta clave.",
+    "metadataColumn": "Columna <strong>“Metadatos”</strong>:<br/>Metadatos opcionales asociados al elemento.",
+    "raftIndexColumn": "Columna <strong>“Índice de Raft”</strong>:<br/>La versión del elemento, establecida por el consenso del clúster. Se usa para el control de concurrencia.",
+    "actions": "Puedes agregar un elemento, filtrar los elementos por prefijo de clave y ordenar las filas cargadas.<br/>Selecciona y elimina elementos: al seleccionar todos se eliminarán todos los elementos que coinciden con el filtro actual.",
+    "docsLink": "Documentación - Compare Exchange"
+  }
+}

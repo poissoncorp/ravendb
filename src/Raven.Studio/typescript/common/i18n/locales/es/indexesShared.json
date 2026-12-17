@@ -1,0 +1,13 @@
+{
+  "deleteConfirm": {
+    "intro_one": "Vas a eliminar el índice:",
+    "intro_many": "Vas a eliminar <strong>{{count}}</strong> índices:",
+    "intro_other": "Vas a eliminar <strong>{{count}}</strong> índices:",
+    "reduceResultsCollections": "(Colecciones de resultados de reduce: {{reduceOutputCollection}})",
+    "reduceResultsCollections_withReference": "(Colecciones de resultados de reduce: {{reduceOutputCollection}}, {{referenceCollection}})",
+    "skippingLocked": "Se omitirán los índices bloqueados:",
+    "reduceResultsWarning": "Los índices han creado colecciones de resultados de reduce.",
+    "reduceResultsNote": "<strong>Nota</strong>:<br/>Al hacer clic en “Eliminar” se eliminarán los índices, pero no las colecciones de resultados de reduce. Tendrás que eliminar a mano los documentos de esas colecciones.",
+    "reduceResultsImportant": "<strong>Importante</strong>:<br/>En un clúster, estos documentos deben eliminarse en <strong>cada nodo por separado</strong>, porque su eliminación no se replica entre nodos."
+  }
+}

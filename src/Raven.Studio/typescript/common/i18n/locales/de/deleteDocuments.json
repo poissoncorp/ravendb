@@ -1,0 +1,12 @@
+{
+    "title": "Wirklich löschen?",
+    "deletingDocument": "Sie löschen <strong>{{documentId}}</strong>",
+    "deletingDocuments_one": "Sie löschen <strong>{{count}}</strong> Dokument:",
+    "deletingDocuments_other": "Sie löschen <strong>{{count}}</strong> Dokumente:",
+    "deletedDocument": "{{documentId}} wurde gelöscht",
+    "deletedDocuments_one": "{{count}} Dokument wurde gelöscht",
+    "deletedDocuments_other": "{{count}} Dokumente wurden gelöscht",
+    "deleteDocumentFailed": "{{documentId}} konnte nicht gelöscht werden",
+    "deleteDocumentsFailed_one": "{{count}} Dokument konnte nicht gelöscht werden",
+    "deleteDocumentsFailed_other": "{{count}} Dokumente konnten nicht gelöscht werden"
+}

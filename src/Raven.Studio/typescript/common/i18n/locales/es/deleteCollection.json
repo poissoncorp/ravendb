@@ -1,0 +1,9 @@
+{
+  "title": "¿Seguro?",
+  "deleting": "Eliminando",
+  "documentsCount_one": "({{formattedCount}} documento)",
+  "documentsCount_many": "({{formattedCount}} documentos)",
+  "documentsCount_other": "({{formattedCount}} documentos)",
+  "hiloNote": "Nota: los documentos @hilo no se eliminarán.",
+  "hiloHint": "Para eliminar los documentos @hilo, ve a la colección @hilo."
+}

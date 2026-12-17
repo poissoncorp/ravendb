@@ -1,0 +1,49 @@
+{
+  "notAvailableSharded": "<icon/> 分片数据库不支持集成",
+  "title": "集成",
+  "postgreSqlHeading": "PostgreSQL 协议凭据",
+  "addNew": {
+    "licenseRestricted": "当前许可证不允许添加新凭据。",
+    "noPermissions": "没有添加新凭据的权限。",
+    "title": "添加新凭据",
+    "button": "添加"
+  },
+  "list": {
+    "loadError": "无法加载凭据",
+    "empty": "尚未定义凭据"
+  },
+  "item": {
+    "deleteConfirmTitle": "确定要删除凭据吗？",
+    "deleteConfirmMessage": "即将删除 PostgreSQL 用户的凭据：{{username}}",
+    "newName": "新凭据",
+    "save": "保存凭据",
+    "discardTitle": "放弃更改",
+    "discard": "放弃",
+    "deleteTitle": "删除凭据",
+    "usernameLabel": "用户名",
+    "usernamePlaceholder": "输入用户名",
+    "passwordLabel": "密码",
+    "passwordPlaceholder": "输入密码",
+    "generatePasswordTitle": "生成随机密码",
+    "generatePassword": "生成密码",
+    "copyTitle": "复制到剪贴板",
+    "passwordCopied": "密码已复制到剪贴板。"
+  },
+  "alerts": {
+    "licenseUpgradeRequired": "要使用此功能，许可证必须包含以下任一功能：PostgreSQL 集成或 Power BI。",
+    "licensingOptions": "许可选项",
+    "postgreSqlNotEnabled": "必须在 <code>settings.json</code> 文件中显式启用 PostgreSQL 支持。<a>在此</a>了解详情。"
+  },
+  "about": {
+    "credentials": "在此视图中，可定义第三方客户端连接 RavenDB 时必须提供的凭据。",
+    "secureServer": "仅当 RavenDB 安装为安全服务器时，客户端才需要提供凭据。",
+    "postgreSqlSupport": "PostgreSQL 支持：",
+    "postgreSqlProtocol": "RavenDB 实现了 PostgreSQL 协议，使用 PostgreSQL 的客户端（例如 Power BI）可以从 RavenDB 数据库检索数据。",
+    "verifyLicense": "请确认许可证支持 PostgreSQL 协议。<br/>还必须在 RavenDB 设置中显式启用 PostgreSQL 协议支持。",
+    "docsLink": "帮助文档 - 集成"
+  },
+  "featureAvailability": {
+    "postgreSql": "PostgreSQL",
+    "powerBi": "Power BI"
+  }
+}

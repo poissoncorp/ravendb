@@ -1,0 +1,46 @@
+{
+  "sharded": {
+    "featureNotAvailable": "Fonctionnalité indisponible",
+    "notAvailable": "L'importation de documents depuis un fichier CSV dans une collection n'est pas disponible pour les <icon/> bases de données avec sharding"
+  },
+  "title": "Importer des documents depuis un fichier CSV dans une collection",
+  "source": {
+    "title": "Définir la source et la destination",
+    "importFromFile": "Importer depuis un fichier",
+    "selectFile": "Sélectionner un fichier...",
+    "browse": "Parcourir",
+    "headersRequired": "Le fichier CSV doit contenir des en-têtes.",
+    "columnsAsProperties": "Chaque colonne sera traitée comme une propriété.",
+    "importToCollection": "Importer dans la collection",
+    "collectionPlaceholder": "Saisissez le nom de la collection (uniquement s'il n'existe pas dans le fichier)",
+    "collectionFromColumn": "Le nom de la collection sera tiré de la colonne <strong>@metadata.@collection</strong> du fichier CSV, si elle existe.",
+    "collectionFromInput": "Sinon, vous pouvez saisir un nom de collection ici.",
+    "collectionFromFileName": "S'il n'est pas indiqué, le nom de la collection sera tiré du nom du fichier CSV."
+  },
+  "csvOptions": {
+    "title": "Options CSV",
+    "fieldsDelimiter": "Séparateur de champs",
+    "delimiters": {
+      "comma": "Virgule",
+      "semicolon": "Point-virgule",
+      "tab": "Tabulation",
+      "space": "Espace"
+    },
+    "textQualifier": "Délimiteur de texte",
+    "quoteChars": {
+      "doubleQuote": "Guillemet double",
+      "singleQuote": "Apostrophe"
+    },
+    "whitespace": "Espaces",
+    "trimOptions": {
+      "noTrimming": "Aucune suppression",
+      "trimAroundFields": "Supprimer les espaces autour des champs",
+      "trimInsideStrings": "Supprimer les espaces à l'intérieur des chaînes"
+    },
+    "allowComments": "Autoriser les commentaires",
+    "commentCharacterPlaceholder": "Saisissez le caractère de commentaire",
+    "commentCharacterInvalid": "Saisissez un seul caractère comme caractère de commentaire"
+  },
+  "importCollection": "Importer la collection",
+  "nextOperationIdFailed": "Impossible d'obtenir l'ID de la tâche suivante."
+}

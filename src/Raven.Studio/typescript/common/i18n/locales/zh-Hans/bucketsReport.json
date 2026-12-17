@@ -1,0 +1,35 @@
+{
+  "bucketName": "分桶：{{bucket}}",
+  "tooltip": {
+    "range": "范围：",
+    "documentsCount": "文档数：",
+    "bucketsCount": "分桶数：",
+    "shards": "分片：",
+    "shard": "# {{shardNumber}}",
+    "shard_pendingRemoval": "# {{shardNumber}}（待移除）",
+    "size": "大小："
+  },
+  "table": {
+    "range": "范围",
+    "bucketsCount": "非空分桶数",
+    "documentsCount": "文档数",
+    "shards": "分片",
+    "size": "大小（∑ {{total}}）",
+    "totalPercentage": "占总量百分比",
+    "actions": "操作",
+    "pendingRemoval": "待移除",
+    "moveTo": "移动到",
+    "moveToShard": "分片 #{{shardNumber}}"
+  },
+  "resharding": {
+    "title": "确认重新分片",
+    "question_bucket": "确定要将分桶 {{from}} 移动到分片 #{{shardNumber}} 吗？",
+    "question_range": "确定要将范围 [{{from}} - {{to}}] 移动到分片 #{{shardNumber}} 吗？",
+    "start": "开始重新分片"
+  },
+  "bucketContents": {
+    "title": "此分桶中存储的项目：",
+    "itemColumn": "项目"
+  },
+  "empty": "分桶列表为空"
+}

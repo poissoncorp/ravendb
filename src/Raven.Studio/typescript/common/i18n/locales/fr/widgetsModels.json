@@ -1,0 +1,46 @@
+{
+  "noData": "Aucune donnée",
+  "connecting": "Connexion...",
+  "notAvailable": "n/d",
+  "cpuUsage": {
+    "utilizedCores_one": "{{utilized}}/{{count}} cœur",
+    "utilizedCores_many": "{{utilized}}/{{count}} cœurs",
+    "utilizedCores_other": "{{utilized}}/{{count}} cœurs",
+    "utilizedCoresNoData": "-/- cœurs",
+    "cores_one": "{{count}} cœur",
+    "cores_many": "{{count}} cœurs",
+    "cores_other": "{{count}} cœurs",
+    "coresNoData": "- cœurs"
+  },
+  "memoryUsage": {
+    "extremelyLowMemoryMode": "Mode de mémoire extrêmement faible",
+    "lowMemoryMode": "Mode de mémoire faible"
+  },
+  "gcInfo": {
+    "heapFragmentation": "Fragmentation du tas",
+    "largeObjectHeap": "Large Object Heap",
+    "pinnedObjectHeap": "Pinned Object Heap",
+    "pauseMinutes": "{{duration}} minutes",
+    "pauseMs": "{{duration}} ms"
+  },
+  "databaseOverview": {
+    "erroredIndexes_one": "{{value}} index en erreur",
+    "erroredIndexes_many": "{{value}} index en erreur",
+    "erroredIndexes_other": "{{value}} index en erreur",
+    "indexingErrors_one": "{{value}} erreur d'indexation",
+    "indexingErrors_many": "{{value}} erreurs d'indexation",
+    "indexingErrors_other": "{{value}} erreurs d'indexation",
+    "alerts_one": "{{value}} alerte",
+    "alerts_many": "{{value}} alertes",
+    "alerts_other": "{{value}} alertes",
+    "performanceHints_one": "{{value}} conseil de performance",
+    "performanceHints_many": "{{value}} conseils de performance",
+    "performanceHints_other": "{{value}} conseils de performance",
+    "noBackupTask": "Aucune tâche de sauvegarde définie",
+    "neverBackedUp": "Jamais sauvegardée",
+    "backupCreated": "Sauvegarde créée",
+    "disabled": "Désactivée",
+    "offline": "Hors ligne",
+    "online": "En ligne"
+  }
+}

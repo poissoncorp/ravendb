@@ -1,0 +1,34 @@
+{
+    "addTitle": "Neuen Cluster-Knoten speichern",
+    "add": "Hinzufügen",
+    "form": {
+        "urlPlaceholder": "Server-URL eingeben",
+        "tag": "Tag",
+        "tagPlaceholder": "Knoten-Tag manuell angeben (optional)",
+        "addAsWatcher": "Knoten als Watcher hinzufügen",
+        "watcherInfo": "Ein Watcher ist ein nicht stimmberechtigter Knoten im Cluster, der trotzdem vollständig vom Cluster verwaltet wird. <br />Einem Watcher können Datenbanken und Arbeit zugewiesen werden.",
+        "useAvailableCores": "Verfügbare Kerne verwenden",
+        "maxCores": "Maximal zu verwendende Kerne",
+        "maxCoresPlaceholder": "Maximale Anzahl der Kerne eingeben, die der neue Knoten verwenden darf"
+    },
+    "test": {
+        "title": "Verbindung zum neu erstellten Knoten testen",
+        "button": "Verbindung testen",
+        "success": "Die Verbindung zum Knoten wurde hergestellt.",
+        "failed": "Der Verbindungstest ist fehlgeschlagen.",
+        "hideDetails": "Details ausblenden",
+        "showDetails": "Details anzeigen"
+    },
+    "about": {
+        "title": "Über diesen Fehler",
+        "endpoints": "Jeder RavenDB-Server hat sowohl HTTP- als auch TCP-Endpunkte. Der HTTP-Endpunkt dient der Systemverwaltung und REST-Anfragen zwischen Client und Server, der TCP-Endpunkt der Kommunikation zwischen Servern und der erweiterten Kommunikation zwischen Client und Server.",
+        "tcpAfterHttp": "Der TCP-Endpunkt wird erst nach einer erfolgreichen HTTP-Verbindung getestet.",
+        "tcpFailed": "Der aktuelle Server konnte sich offenbar über HTTP mit dem gewünschten Server verbinden, aber nicht über TCP.",
+        "httpFailed": "Der aktuelle Server konnte sich offenbar nicht über HTTP mit dem gewünschten Knoten verbinden.",
+        "verify": "Bitte prüfen Sie, ob:",
+        "urlCorrect": "die URL korrekt ist",
+        "upAndRunning": "sowohl RavenDB als auch der Zielrechner laufen",
+        "noFirewall": "keine Firewall-Einstellungen auf einem der beiden Rechner die Verwendung dieser URL blockieren",
+        "noNetworkConfig": "keine Netzwerkkonfigurationen die Kommunikation verhindern"
+    }
+}

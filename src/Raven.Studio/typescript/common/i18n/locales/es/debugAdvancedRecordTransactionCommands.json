@@ -1,0 +1,17 @@
+{
+  "title": "Grabar comandos de transacción",
+  "warning": "¡ADVERTENCIA! Si no sabes lo que haces, grabar comandos de transacción <strong>puede afectar al rendimiento del servidor</strong>.",
+  "databaseName": "Nombre de la base de datos",
+  "selectDatabase": "Selecciona una base de datos",
+  "outputFilePath": "Ruta del archivo de salida",
+  "outputFilePathPlaceholder": "Escribe la ruta completa del archivo donde guardar la grabación",
+  "startRecording": "Iniciar grabación",
+  "recordings": {
+    "title": "Grabaciones de comandos de transacción:",
+    "status": "Estado",
+    "database": "Base de datos",
+    "completed": "Completada",
+    "running": "En ejecución",
+    "stop": "Detener"
+  }
+}

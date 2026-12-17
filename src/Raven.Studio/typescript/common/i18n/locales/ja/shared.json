@@ -1,0 +1,147 @@
+{
+    "responsibleNode": {
+        "preferredNodeTitle": "ユーザーがこのタスクに指定したノード",
+        "temporaryNodeTitle": "このタスクを一時的に担当しているクラスターのノード",
+        "hubNodeTitle": "この Sink タスクを処理している Hub ノード",
+        "clusterNodeTitle": "このタスクを担当しているクラスターのノード",
+        "noNodeTitle": "現在このタスクを処理しているノードはありません",
+        "notAvailable": "該当なし"
+    },
+    "taskNameTitle": "タスク名: {{name}}",
+    "status": {
+        "taskState_Enabled": "有効",
+        "taskState_Disabled": "無効",
+        "taskState_PartiallyEnabled": "一部有効",
+        "taskState_None": "なし",
+        "enable": "有効にする",
+        "disable": "無効にする"
+    },
+    "actions": {
+        "detailsTitle": "クリックすると詳細を表示します",
+        "editTitle": "タスクを編集",
+        "deleteTitle": "タスクを削除"
+    },
+    "connectionString": {
+        "label": "接続文字列",
+        "nameTitle": "接続文字列の名前",
+        "notDefined": "この接続文字列は定義されていません。"
+    },
+    "destinationUrl": "接続先の URL",
+    "replicationMode": {
+        "both": "Hub から Sink、Sink から Hub",
+        "hubToSink": "Hub から Sink",
+        "sinkToHub": "Sink から Hub"
+    },
+    "emptyScriptsWarning": "次のスクリプトに一致するドキュメントがありません: {{scripts}}",
+    "operationConfirm": {
+        "title_enable": "次のタスクを<strong>有効</strong>にしますか？",
+        "title_disable": "次のタスクを<strong>無効</strong>にしますか？",
+        "title_delete": "次のタスクを<strong>削除</strong>しますか？",
+        "skipping_enable": "既に有効なタスクはスキップします",
+        "skipping_disable": "既に無効なタスクはスキップします",
+        "disablingWarning_one": "このタスクを<strong>無効</strong>にすると、再度有効にするか削除するまでトゥームストーンが蓄積され続け、ディスク使用量が増加します。",
+        "disablingWarning_other": "これらのタスクを<strong>無効</strong>にすると、再度有効にするか削除するまでトゥームストーンが蓄積され続け、ディスク使用量が増加します。",
+        "disablingWarningWithSubscriptions": "選択したタスクを<strong>無効</strong>にすると（<strong>サブスクリプション</strong>タスクを除く）、再度有効にするか削除するまでトゥームストーンが蓄積され続け、ディスク使用量が増加します。サブスクリプションタスクにはこの警告は当てはまりません。",
+        "submit_enable": "有効にする",
+        "submit_disable": "無効にする",
+        "submit_delete": "削除"
+    },
+    "operations": {
+        "toggleSuccess_enabled_one": "タスクを有効にしました。",
+        "toggleSuccess_enabled_other": "タスクを有効にしました。",
+        "toggleSuccess_disabled_one": "タスクを無効にしました。",
+        "toggleSuccess_disabled_other": "タスクを無効にしました。",
+        "deleteSuccess_one": "タスクを削除しました。",
+        "deleteSuccess_other": "タスクを削除しました。"
+    },
+    "addTask": {
+        "noMatch": "フィルター条件に一致するタスクはありません",
+        "subscriptionLimit_cluster": "クラスターあたりのサブスクリプション数が上限に達しています。",
+        "subscriptionLimit_database": "データベースあたりのサブスクリプション数が上限に達しています。",
+        "shardingNotSupported": "このタスクではシャーディングはサポートされていません",
+        "categories": {
+            "ai": "AI",
+            "replication": "レプリケーション",
+            "backups": "バックアップ",
+            "subscriptions": "サブスクリプション",
+            "etlHeader": "ETL (RavenDB ⇛ TARGET)",
+            "sink": "Sink",
+            "sinkHeader": "Sink (SOURCE ⇛ RavenDB)"
+        },
+        "tasks": {
+            "genAi": {
+                "title": "GenAI",
+                "description": "LLM を使って、ドキュメントを分析し、情報を付加します。"
+            },
+            "embeddingsGeneration": {
+                "title": "埋め込み生成",
+                "description": "ドキュメントの内容から埋め込みを自動的に生成します。"
+            },
+            "externalReplication": {
+                "title": "外部レプリケーション",
+                "description": "別のクラスターにある RavenDB データベースに、このデータベースのライブレプリカを作成します。"
+            },
+            "replicationHub": {
+                "title": "Replication Hub",
+                "description": "別のクラスターにある RavenDB データベースの複数の Replication Sink タスクとの間で、ドキュメントをレプリケーションします（送信、受信、またはその両方）。"
+            },
+            "replicationSink": {
+                "title": "Replication Sink",
+                "description": "別の RavenDB クラスターにある中央の Replication Hub に接続してドキュメントを受信します。必要に応じて、逆方向のレプリケーションも行えます。"
+            },
+            "periodicBackup": {
+                "title": "定期バックアップ",
+                "description": "定義したスケジュールで、データベースの定期バックアップまたはスナップショットを作成します。"
+            },
+            "subscription": {
+                "title": "サブスクリプション",
+                "description": "あらかじめ定義したクエリに一致するドキュメントを、バッチ単位でクライアントに送信して処理させます。"
+            },
+            "ravenEtl": {
+                "description": "選択したデータベースのドキュメントを抽出、変換して、別の RavenDB データベースに書き込みます。"
+            },
+            "elasticSearchEtl": {
+                "description": "選択したドキュメントのデータを抽出、変換して、Elasticsearch の送信先に転送します。"
+            },
+            "kafkaEtl": {
+                "description": "選択したドキュメントのデータを抽出、変換して、Kafka のトピックに送信します。"
+            },
+            "sqlEtl": {
+                "description": "選択したドキュメントのデータを抽出、変換して、リレーショナルデータベースに書き込みます。"
+            },
+            "snowflakeEtl": {
+                "description": "選択したドキュメントのデータを抽出、変換して、Snowflake データベースに書き込みます。"
+            },
+            "olapEtl": {
+                "description": "選択したドキュメントのデータを抽出、変換して、Parquet ファイルとして指定の送信先にエクスポートします。"
+            },
+            "rabbitMqEtl": {
+                "description": "選択したドキュメントのデータを抽出、変換して、RabbitMQ のエクスチェンジに送信します。"
+            },
+            "azureQueueStorageEtl": {
+                "title": "Azure Queue Storage ETL",
+                "description": "選択したドキュメントのデータを抽出、変換して、Azure Queue Storage に送信します。"
+            },
+            "amazonSqsEtl": {
+                "title": "Amazon SQS ETL",
+                "description": "選択したドキュメントのデータを抽出、変換して、Amazon SQS のキューに送信します。"
+            },
+            "kafkaSink": {
+                "title": "Kafka Sink",
+                "description": "Kafka のトピックから受信した JSON メッセージを処理して、ドキュメントを作成または削除します。"
+            },
+            "rabbitMqSink": {
+                "title": "RabbitMQ Sink",
+                "description": "RabbitMQ のキューから受信した JSON メッセージを処理して、ドキュメントを作成または削除します。"
+            },
+            "azureServiceBusSink": {
+                "title": "Azure Service Bus Sink",
+                "description": "Azure Service Bus のキューから受信した JSON メッセージを処理して、ドキュメントを作成または削除します。"
+            },
+            "cdcSink": {
+                "title": "CDC Sink",
+                "description": "リレーショナルデータベースの変更データキャプチャ（CDC）ストリームを受信し、挿入、更新、削除を RavenDB のドキュメントに反映します。"
+            }
+        }
+    }
+}

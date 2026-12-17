@@ -1,0 +1,104 @@
+{
+    "heading_new": "Nueva suscripción",
+    "heading_edit": "Editar suscripción",
+    "clone": "Clonar",
+    "cloneTitle": "Clonar esta suscripción",
+    "cloneTitle_databaseLimitReached": "La base de datos alcanzó el número máximo de suscripciones por base de datos que permite tu licencia.",
+    "cloneTitle_clusterLimitReached": "El clúster alcanzó el número máximo de suscripciones por clúster que permite tu licencia.",
+    "cancelTitle": "Volver a la vista de tareas en curso",
+    "testTitle": "Probar la definición de esta suscripción",
+    "testSubscription": "Probar suscripción",
+    "closeTestAreaTitle": "Cerrar el área de pruebas",
+    "closeTestArea": "Cerrar área de pruebas",
+    "close": "Cerrar",
+    "syntax": "Sintaxis",
+    "task": {
+        "liveConnectionTitle": "Nota: al guardar se desconectará la conexión del cliente.",
+        "liveConnectionWarning": "Advertencia: estás editando una conexión de suscripción activa...",
+        "nameLabel": "Nombre de la tarea",
+        "namePlaceholder": "Escribe un nombre descriptivo para la tarea de suscripción (opcional)",
+        "nameTitle": "Nota: si no indicas un nombre, el servidor creará uno por ti",
+        "stateLabel": "Estado de la tarea",
+        "stateEnabled": "Habilitada",
+        "stateDisabled": "Deshabilitada",
+        "queryLabel": "RQL de la suscripción:",
+        "queryPlaceholder": "Escribe el script de transformación",
+        "revisionsLicense": "<strong>Tu licencia actual no admite que esta tarea de suscripción procese revisiones de documentos</strong>.<br/>Aprovecha todo el potencial de las <subscriptionIcon/> suscripciones <a href='{{upgradeUrl}}' target='_blank'>mejorando</a> tu plan."
+    },
+    "archived": {
+        "label": "Procesamiento de datos archivados",
+        "default": "Predeterminado",
+        "excludeArchived": "Excluir archivados",
+        "includeArchived": "Incluir archivados",
+        "archivedOnly": "Solo archivados",
+        "availableOptions": "Opciones disponibles:",
+        "archivedOnlyInfo": "<strong>Solo archivados</strong><br />Solo se incluirán en el procesamiento los documentos archivados.",
+        "excludeArchivedInfo": "<strong>Excluir archivados</strong> (comportamiento predeterminado)<br />Solo se incluirán en el procesamiento los documentos no archivados.",
+        "includeArchivedInfo": "<strong>Incluir archivados</strong><br />Se incluirán en el procesamiento tanto los documentos archivados como los no archivados."
+    },
+    "startingPoint": {
+        "toggleTitle": "Actívalo para definir el punto de partida desde el que se enviarán los documentos",
+        "toggle": "Usar un punto de partida definido",
+        "label": "Enviar documentos desde:",
+        "title": "Define el punto de partida de la tarea de suscripción",
+        "beginningOfTimeTitle": "Los documentos se enviarán desde el primer documento de la colección",
+        "beginningOfTime": "Principio de los tiempos",
+        "latestDocumentTitle": "Los documentos se enviarán desde el último documento de la colección",
+        "latestDocument": "Último documento",
+        "changeVectorTitle": "Los documentos se enviarán desde el documento asociado al Change Vector indicado",
+        "changeVector": "Change Vector",
+        "notAvailableSharded": "(no disponible en bases de datos con sharding)",
+        "changeVectorLabel": "Change Vector:",
+        "changeVectorPlaceholder": "Escribe el Change Vector desde el que empezar a enviar documentos"
+    },
+    "responsibleNode": {
+        "shardedTitle": "No se admite en bases de datos con sharding",
+        "title": "Actívalo para definir un nodo responsable de la tarea",
+        "toggle": "Definir nodo responsable"
+    },
+    "nextBatch": {
+        "title": "Este Change Vector es el punto de partida del siguiente lote",
+        "label": "Punto de partida del siguiente lote:"
+    },
+    "test": {
+        "heading": "Probar suscripción",
+        "resultsLimit": "Límite de resultados",
+        "resultsLimitHint": "Define el número de documentos que se obtendrán",
+        "runTitle": "Ejecutar la prueba con la configuración actual",
+        "run": "Ejecutar prueba",
+        "timeLimit": "Límite de tiempo",
+        "timeLimitPlaceholder": "Define el tiempo de espera de la operación (predeterminado: 15)",
+        "timeLimitTitle": "Define el tiempo de espera de la operación",
+        "seconds": "segundos",
+        "display": "Mostrar",
+        "results": "Resultados",
+        "includes": "Includes ({{name}})",
+        "noResults": "No hay resultados para la suscripción definida."
+    },
+    "rqlSyntax": {
+        "heading": "Ejemplos de RQL de suscripción",
+        "allDocuments": "Una suscripción a todos los documentos de una colección:",
+        "projection": "Una suscripción a datos proyectados (parciales) de documentos:",
+        "filter": "Una suscripción que filtra documentos:",
+        "revisions": "Una suscripción a revisiones de documentos:",
+        "copyTitle": "Copiar ejemplo de código",
+        "copied": "Se copió el ejemplo en el portapapeles",
+        "note": "<strong>Nota</strong>: en la cláusula <code>select</code> solo se puede usar la notación de objeto literal.",
+        "moreExamples": "Hay más ejemplos en la siguiente documentación:",
+        "creationExamplesLink": "Ejemplos de creación de suscripciones",
+        "revisionsSupportLink": "Compatibilidad de las suscripciones con revisiones"
+    },
+    "about": {
+        "defineQuery": "Define una <strong>consulta de suscripción</strong> en esta vista para crear una tarea de suscripción en el servidor de RavenDB a la que se puedan suscribir los clientes.",
+        "matchingDocuments": "Cuando un cliente abre una conexión con esta tarea, el servidor le envía para su procesamiento todos los documentos que <strong>coinciden con la consulta definida</strong>.",
+        "ongoingProcess": "Es un <strong>proceso en curso</strong>: cada vez que un documento nuevo o actualizado coincide con la consulta de la suscripción, también se envía al cliente.",
+        "batches": "Los documentos se envían al cliente en <strong>lotes</strong>.<br/>El cliente procesa un lote y recibe el siguiente solo después de confirmar que lo procesó.",
+        "startingPoint": "Se puede configurar el <strong>punto de partida</strong> desde el que se envían los documentos coincidentes.",
+        "testQuery": "Puedes <strong>probar la consulta de la suscripción</strong> en esta vista para ver una vista previa de los documentos de ejemplo que se enviarán al cliente.",
+        "docsLink": "Documentación - Tarea de suscripción"
+    },
+    "featureAvailability": {
+        "concurrentDataSubscriptions": "Suscripciones de datos simultáneas",
+        "subscriptionsRevisions": "Revisiones en suscripciones"
+    }
+}

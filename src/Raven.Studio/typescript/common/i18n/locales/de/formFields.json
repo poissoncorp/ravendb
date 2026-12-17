@@ -1,0 +1,19 @@
+{
+    "stringValueList": {
+        "empty": "Keine Werte definiert."
+    },
+    "taskConnectionString": {
+        "label": "Connection-String",
+        "createNew": "Neuen {{type}}-Connection-String erstellen"
+    },
+    "taskResponsibleNode": {
+        "shardedNotRespected": "Diese Option wird bei Datenbanken mit Sharding nicht berücksichtigt.",
+        "noNodesAvailable": "Der verantwortliche Knoten kann derzeit nicht ausgewählt werden, da keine Knoten verfügbar sind.",
+        "setResponsibleNode": "Verantwortlichen Knoten festlegen",
+        "nodeOption": "Knoten {{nodeTag}}",
+        "pinNodeTitle": "Aktivieren, um den ausgewählten Knoten anzuheften",
+        "pinNode": "Knoten anheften",
+        "info_pinned": "Der ausgewählte Knoten ist jetzt für diesen Task angeheftet.<br/>Wenn dieser Knoten ausfällt, wird der Task nicht ausgeführt, da kein anderer Knoten dafür ausgewählt wird.<br/>Wird der Knoten aus der Datenbankgruppe entfernt, erfolgt ein Failover, da der Cluster einen anderen Knoten für den Task auswählt.",
+        "info_preferred": "Der ausgewählte Knoten ist der bevorzugte Knoten für diesen Task.<br/>Wenn dieser Knoten ausfällt, wählt der Cluster einen anderen Knoten der Datenbankgruppe für den Task aus."
+    }
+}

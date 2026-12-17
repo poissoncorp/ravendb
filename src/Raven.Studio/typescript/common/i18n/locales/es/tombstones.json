@@ -1,0 +1,46 @@
+{
+  "title": "Tombstones",
+  "loadFailed": "No se pudieron cargar los tombstones",
+  "forceCleanup": "Forzar limpieza",
+  "forceCleanupConfirmTitle": "¿Forzar la limpieza de tombstones?",
+  "alert": {
+    "schedule": "De forma predeterminada, el servidor programa la limpieza de tombstones cada 5 minutos, salvo que se configure otro intervalo.",
+    "forceCleanup": "Al hacer clic en <strong>Forzar limpieza</strong>, la acción se ejecuta de inmediato y se eliminan todos los tombstones que se puedan quitar."
+  },
+  "minimumEtags": {
+    "documents": "Mínimo de todos los Etag de documentos",
+    "timeSeries": "Mínimo de todos los Etag de series temporales",
+    "counters": "Mínimo de todos los Etag de contadores"
+  },
+  "loadingPlaceholder": "Cargando contenido",
+  "perCollection": {
+    "title": "Por colección: Etag máximos que se pueden eliminar",
+    "collection": "Colección",
+    "documentTask": "Tarea de documentos",
+    "documentEtag": "Etag de documentos",
+    "timeSeriesTask": "Tarea de series temporales",
+    "timeSeriesEtag": "Etag de series temporales",
+    "counterTask": "Tarea de contadores",
+    "counterEtag": "Etag de contadores"
+  },
+  "perTask": {
+    "title": "Por tarea: Etag máximo que se puede eliminar",
+    "process": "Proceso",
+    "name": "Nombre",
+    "numberOfTombstonesLeft": "Número de tombstones restantes",
+    "tombstoneTypes": "Tipos de tombstones",
+    "tombstoneTypesDocuments": "Documentos: {{documents}}",
+    "tombstoneTypesAll": "Documentos: {{documents}}, series temporales: {{timeSeries}}, contadores: {{counters}}",
+    "collection": "Colección",
+    "etag": "Etag",
+    "cleanupStatus": "Estado de la limpieza",
+    "blocking": "Bloqueante",
+    "notBlocking": "No bloqueante"
+  },
+  "etag": {
+    "maxValue": "(valor máximo)",
+    "noneRemovableTitle": "No se puede quitar ningún tombstone",
+    "removableUpToTitle": "Se pueden quitar los tombstones de los Etag <= {{etag}}",
+    "anyRemovableTitle": "Se puede quitar cualquier tombstone"
+  }
+}

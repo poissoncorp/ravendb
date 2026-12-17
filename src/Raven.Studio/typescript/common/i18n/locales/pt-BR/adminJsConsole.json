@@ -1,0 +1,20 @@
+{
+  "title": "Console JS de administração",
+  "warning": {
+    "title": "Aviso",
+    "message": "Só use o console se tiver certeza do que está fazendo. Executar um script no console de administração pode derrubar o servidor, causar perda de dados ou outros danos irreversíveis."
+  },
+  "scriptTarget": "Destino do script",
+  "targets": {
+    "server": "Servidor",
+    "orchestrator": "{{name}} (orquestrador)"
+  },
+  "accessibleVariable": "Acessível no script pela variável <code>{{variable}}</code>",
+  "script": "Script",
+  "scriptResult": "Resultado do script",
+  "about": {
+    "intro": "O <strong>Console JS de administração</strong> é um recurso especializado, voltado principalmente à solução de erros do servidor. Ele oferece uma interface direta com o sistema subjacente e permite executar scripts para operações complexas no servidor.",
+    "usage": "Destina-se sobretudo a procedimentos avançados de diagnóstico e correção, executados por administradores de sistema ou pelo suporte do RavenDB.",
+    "docsLink": "Docs - Console JS de administração"
+  }
+}

@@ -1,0 +1,16 @@
+{
+    "selectAll": "Tout sélectionner",
+    "atLeastOneColumn": "Sélectionnez au moins une colonne",
+    "customColumn": {
+        "parseError": "Erreur d'analyse de la liaison :",
+        "bindingTitle": "Saisissez une expression de liaison. P. ex. this.ShipTo.City",
+        "bindingPlaceholder": "Liaison",
+        "aliasPlaceholder": "Alias",
+        "unableToParse": "Impossible d'analyser l'expression de liaison."
+    },
+    "addCustomColumn": "Ajouter une colonne personnalisée",
+    "resetTitle": "Rétablir les colonnes visibles et leur ordre par défaut",
+    "reset": "Rétablir par défaut",
+    "close": "Fermer",
+    "apply": "Appliquer"
+}

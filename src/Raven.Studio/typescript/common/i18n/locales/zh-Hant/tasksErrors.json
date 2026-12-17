@@ -1,0 +1,133 @@
+{
+  "title": "工作錯誤",
+  "description": "分析並檢視工作錯誤的更多詳細資料。",
+  "empty": "持續性工作運作正常。您可在此檢視中監控並解決日後出現的工作錯誤。",
+  "tasksWithErrors_other": "<b>{{count}}</b> 個工作發生錯誤",
+  "pillGroup": {
+    "tasks_other": "<b>{{count}}</b> 個工作",
+    "errors_other": "<b> {{count}}</b> 個錯誤"
+  },
+  "filters": {
+    "searchLabel": "依工作/指令碼名稱篩選",
+    "searchPlaceholder": "例如 MyPeriodicBackupTask",
+    "searchTitle": "篩選持續性工作",
+    "nodeLabel": "依節點篩選",
+    "nodeOption": "節點 {{tag}}",
+    "shardLabel": "依分片篩選",
+    "shardOption": "分片 #{{number}}",
+    "taskTypeLabel": "依工作類型篩選",
+    "taskTypes": {
+      "azureQueueStorageEtl": "Azure Queue Storage ETL",
+      "elasticSearchEtl": "Elasticsearch ETL",
+      "amazonSqsEtl": "Amazon SQS ETL",
+      "embeddingsGeneration": "嵌入生成",
+      "genAi": "GenAI",
+      "cdcSink": "CDC Sink"
+    },
+    "healthLabel": "依工作健康狀態篩選",
+    "groupByLabel": "分組方式",
+    "groupByTask": "工作",
+    "groupByNone": "無"
+  },
+  "columns": {
+    "show": "顯示",
+    "taskType": "工作類型",
+    "task": "工作",
+    "errorType": "錯誤類型",
+    "errorStep": "錯誤步驟",
+    "date": "日期",
+    "node": "節點",
+    "shard": "分片",
+    "document": "文件",
+    "affectedDocuments": "受影響的文件",
+    "currentTaskHealth": "目前工作健康狀態",
+    "content": "內容",
+    "error": "錯誤"
+  },
+  "table": {
+    "noMatch": "沒有符合目前篩選條件的工作。",
+    "deleteAllErrors": "刪除所有錯誤"
+  },
+  "panel": {
+    "deleteErrors": "刪除錯誤",
+    "toggleDetailsTitle": "按一下以檢視詳細資料",
+    "errors": "錯誤",
+    "scripts": "指令碼",
+    "nodePopover": "此工作目前執行所在的節點",
+    "shardPopover": "此工作目前執行所在的分片"
+  },
+  "details": {
+    "title": "工作錯誤詳細資料",
+    "taskName": "工作名稱/指令碼名稱",
+    "taskType": "工作類型",
+    "errorType": "錯誤類型",
+    "errorStep": "錯誤步驟",
+    "documentId": "文件 ID",
+    "affectedDocuments": "受影響的文件",
+    "date": "日期",
+    "currentTaskHealth": "目前工作健康狀態",
+    "localization": "位置"
+  },
+  "errorType": {
+    "item": "項目錯誤",
+    "process": "處理錯誤"
+  },
+  "errorTypePopover": {
+    "item": "處理單一文件時發生的錯誤。該文件已被略過，工作會繼續處理其餘文件。",
+    "process": "批次層級發生的錯誤，可能影響批次中的多份文件。"
+  },
+  "errorStep": {
+    "transformation": "轉換",
+    "load": "載入",
+    "configuration": "組態",
+    "extraction": "擷取",
+    "modelInference": "模型推論",
+    "persistence": "持久化",
+    "unknown": "未知"
+  },
+  "health": {
+    "healthy": "正常",
+    "impaired": "受損",
+    "failed": "失敗",
+    "unknown": "未知"
+  },
+  "healthPopover": {
+    "healthy": "此工作狀態良好，沒有錯誤或錯誤率偏低。",
+    "impaired": "此工作的錯誤率上升，需要留意。",
+    "failed": "此工作的錯誤率偏高，需要留意。"
+  },
+  "deleteModal": {
+    "taskTitle": "確定要刪除工作 {{taskName}} 的所有錯誤嗎？",
+    "allTitle": "確定要刪除所有錯誤嗎？",
+    "taskDescription_other": "即將刪除工作 <b>{{taskName}}</b> 的全部 <b>{{count}} 個錯誤</b>。",
+    "errorStateInfo": "刪除目前的工作錯誤後，處於<b>錯誤狀態</b>的工作不會恢復為<b>正常</b>狀態。",
+    "allDescription_other": "即將刪除 <b>{{count}}</b> 個工作的錯誤。",
+    "typeToConfirm": "輸入 DELETE 以確認",
+    "requireTypedConfirmation": "需要輸入確認文字",
+    "deleted": "工作錯誤已刪除。",
+    "deleteFailed": "無法刪除工作錯誤。",
+    "loadSettingsFailed": "無法載入 Studio 全域設定"
+  },
+  "about": {
+    "intro": "此檢視顯示持續性工作的近期錯誤，包括 <strong>ETL 工作</strong>（RavenDB、SQL、OLAP、Elasticsearch、Kafka、RabbitMQ、Azure Queue Storage、Amazon SQS、Snowflake）、<strong>AI 工作</strong>（嵌入生成、GenAI）和 <strong>CDC Sink</strong>。",
+    "errorTypesHeading": "錯誤類型",
+    "itemError": "<strong>項目錯誤</strong> - 處理單一文件時發生的錯誤。該文件已被略過，工作繼續處理其餘文件。",
+    "processError": "<strong>處理錯誤</strong> - 處理批次時發生的錯誤，可能影響多份文件。",
+    "errorStepsHeading": "錯誤步驟",
+    "transformationStep": "<strong>轉換</strong> - 執行轉換指令碼時發生錯誤。",
+    "loadStep": "<strong>載入</strong> - 將資料載入目的地時發生錯誤。",
+    "modelInferenceStep": "<strong>模型推論</strong> - 與 AI 模型通訊時發生錯誤（僅限 AI 工作）。",
+    "persistenceStep": "<strong>持久化</strong> - 將結果儲存回資料庫時發生錯誤（僅限 AI 工作）。",
+    "configurationStep": "<strong>組態</strong> - 與工作組態相關的錯誤。",
+    "taskHealthHeading": "工作健康狀態",
+    "healthStatus": "每個工作都有一個依近期錯誤率而定的健康狀態<br/>（以指數加權移動平均計算）：",
+    "healthy": "<strong>正常</strong> - 沒有錯誤，或錯誤率偏低。",
+    "impaired": "<strong>受損</strong> - 錯誤率上升，需要留意。",
+    "failed": "<strong>失敗</strong> - 錯誤率偏高，需要立即處理。",
+    "healthRecovery": "隨著新的批次成功完成，健康狀態會自動恢復。",
+    "errorStorageHeading": "錯誤儲存",
+    "storageLimit": "錯誤會持久保存在磁碟上。每個工作最多儲存 500 個項目錯誤和 500 個處理錯誤。達到上限後，較早的錯誤會自動移除。",
+    "manualDelete": "您可以手動刪除目前的工作錯誤。<br/>不過，刪除錯誤並不會使處於錯誤狀態的工作恢復為正常狀態。隨著新的批次成功完成，工作健康狀態會逐步恢復。",
+    "docsLink": "說明文件 - 工作錯誤概觀"
+  }
+}

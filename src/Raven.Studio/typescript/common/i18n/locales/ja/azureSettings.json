@@ -1,0 +1,19 @@
+{
+  "storageContainer": "ストレージコンテナー",
+  "storageContainerInfo": {
+    "storageName": "ストレージコンテナー"
+  },
+  "remoteFolderName": "リモートフォルダー名",
+  "accountName": "アカウント名",
+  "authentication": "認証",
+  "accountKey": "アカウントキー",
+  "sasToken": "SAS トークン",
+  "viewHiddenCharactersTitle": "非表示の文字を表示",
+  "hideCharactersTitle": "文字を非表示",
+  "validation": {
+    "containerNameLength": "コンテナー名は 3 文字以上 63 文字以内にしてください",
+    "allowedCharacters": "使用できる文字は、小文字の英字、数字、ダッシュです",
+    "containerNameStartEnd": "コンテナー名の先頭と末尾は、英字または数字にしてください",
+    "consecutiveDashes": "コンテナー名でダッシュを連続して使用することはできません"
+  }
+}

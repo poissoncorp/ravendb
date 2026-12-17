@@ -1,0 +1,199 @@
+{
+ "title": "パッチ",
+ "about": {
+  "heading": "この画面について",
+  "description": "この機能の詳細情報",
+  "intro": "<strong>パッチ</strong>を使うと、ドキュメントをクライアントに取得せずに、サーバー上で直接スクリプトを実行して既存のドキュメントを変更できます。<strong>この画面では</strong>、複数のドキュメントに対する更新を 1 回の操作で適用できます。",
+  "scriptParts": "<strong>パッチスクリプトは 2 つの部分で構成されます</strong>:",
+  "queryPart": "<strong>クエリ</strong>:<br/>更新するドキュメントの集合を定義する RQL クエリです。データベースやインデックスからデータを取得するクエリと同じ構文を使います。",
+  "updatePart": "<strong>更新</strong>:<br/><code>update</code> 句の中にある JavaScript ブロックで、クエリが返したドキュメントに適用する変更を定義します。",
+  "basicStructure": "<strong>基本構造</strong>:",
+  "testingHeading": "<strong>パッチスクリプトのテスト</strong>:",
+  "testingPreview": "変更を適用する前に、<strong>テスト</strong>をクリックすると、選択したドキュメントに対する update 部分の効果をプレビューできます。元のドキュメントは変更されません。",
+  "testingQueryIgnored": "テスト中はクエリが無視され、<strong>update</strong> 部分のみが実行されます。",
+  "runningHeading": "<strong>パッチスクリプトの実行</strong>:",
+  "runningExecutes": "パッチを実行すると、サーバーはクエリを実行し、クエリが返した各ドキュメントに update 句を適用します。",
+  "runningProgress": "パッチの実行中は、進行状況ダイアログで操作を確認したり中止したりできます。中止する前に変更されたドキュメントは元に戻りません。<br/>中止すると、以降のドキュメントは処理されません。",
+  "docsPatchView": "ヘルプ - パッチ画面",
+  "docsSetBasedPatchOperations": "ヘルプ - セットベースのパッチ操作"
+ },
+ "save": {
+  "namePlaceholder": "パッチ名",
+  "buttonTitle": "指定した名前でパッチを保存します",
+  "buttonWithName": "保存...",
+  "overwriteTitle": "パッチ {{name}} はすでに存在します",
+  "overwriteMessage": "既存のパッチを上書きしますか？",
+  "overwriteNo": "いいえ",
+  "overwriteConfirm": "上書き",
+  "success": "パッチを保存しました"
+ },
+ "savedPatches": {
+  "loadTitle": "保存済みのパッチを読み込む",
+  "loadButton": "パッチを読み込む",
+  "previewHeading": "パッチのプレビュー",
+  "nameLabel": "名前:",
+  "load": "読み込む",
+  "selectHeading": "パッチを選択",
+  "filterPlaceholder": "フィルター",
+  "filterTitle": "保存済みのパッチを名前で絞り込みます",
+  "deleteMessage": "パッチ「{{name}}」を削除しますか？",
+  "recentName": "最近のパッチ",
+  "recentNameWithSource": "最近のパッチ ({{source}})"
+ },
+ "settings": {
+  "button": "設定",
+  "staleIndexesHeading": "ステイルなインデックスがある場合のパッチの動作:",
+  "patchImmediately": "すぐにパッチを実行する",
+  "defineTimeout": "インデックスが最新になるまで待機するタイムアウトを指定する",
+  "timeoutWarning": "タイムアウトを過ぎると例外がスローされます",
+  "disableAutoIndex": "新しい自動インデックスを作成しない",
+  "ignoreMaxSteps": "スクリプトの最大ステップ数を無視する",
+  "limitOperations": "操作数を制限する",
+  "maxOperationsPlaceholder": "最大操作数",
+  "perSecond": "/ 秒"
+ },
+ "samples": {
+  "filterArrayItem": "配列の項目を除外する",
+  "denormalizeCompanyName": "会社名を非正規化する",
+  "useJavaScript": "JavaScript でパッチを実行する",
+  "accessMetadata": "メタデータにアクセスする",
+  "addTimeSeriesEntry": "時系列エントリを追加する",
+  "updateCollectionField": "コレクション全体のフィールドを更新する",
+  "renameField": "フィールド名を変更する",
+  "updateArrayItems": "配列の各項目を更新する",
+  "incrementCounter": "カウンターを加算する",
+  "createRelatedDocument": "関連ドキュメントを作成する",
+  "patchById": "ID を指定してドキュメントにパッチを適用する",
+  "deleteByQuery": "クエリでドキュメントを削除する",
+  "changeCollection": "コレクションを変更する"
+ },
+ "methods": {
+  "documents": {
+   "category": "ドキュメント操作",
+   "id": "ドキュメントオブジェクトの ID を返します。現在パッチを適用中のドキュメントには <code>id(this)</code> を使います。クエリのエイリアスや読み込んだ関連ドキュメントなど、スクリプト内で使える任意のドキュメント変数には <code>id(documentVariable)</code> を使います。",
+   "getMetadata": "ドキュメントのメタデータ (<code>@id</code>、<code>@collection</code>、<code>@last-modified</code> など) を返します。<code>metadataFor(document)</code> としても使えます。",
+   "lastModified": "ドキュメントの最終更新日時を、Unix エポックからの JavaScript ミリ秒 (UTC) で返します。",
+   "load": "指定した ID のドキュメントを返します。見つからない場合は undefined を返します。",
+   "loadPath": "指定したドキュメント内の <code>pathString</code> (例: <code>Foo.Bar</code> や <code>Foo.Bars[].Buzz</code>) にある ID が参照するドキュメントを返します。見つからない場合は null を返します。",
+   "put": "ドキュメントを作成または更新し、その ID を返します。ID を自動生成するには <code>null</code> または <code>undefined</code> を指定します。",
+   "del": "指定した ID のドキュメントを削除し、削除された場合は <code>true</code>、それ以外の場合は <code>false</code> を返します。",
+   "archiveAt": "指定した UTC 日時にドキュメントをアーカイブするよう予約します。",
+   "unarchive": "指定したドキュメントのアーカイブを解除します。"
+  },
+  "counters": {
+   "category": "カウンター操作",
+   "counter": "カウンターの値を取得します。カウンターが存在しない場合は null を返します。",
+   "counterRaw": "ドキュメントまたはドキュメント ID を指定して、ノードごとのカウンターの値を取得します。合計値は、すべてのノードの値の合計です。",
+   "incrementCounter": "ドキュメントまたはドキュメント ID を指定してカウンターを加算し、<code>true</code> を返します。存在しない場合は暗黙的に作成されます。値は負の数にもできます。",
+   "deleteCounter": "ドキュメントまたはドキュメント ID を指定してカウンターを削除し、<code>true</code> を返します。"
+  },
+  "timeSeries": {
+   "category": "時系列",
+   "getEntries": "すべてのエントリ、または時系列エントリの範囲を取得します。",
+   "append": "時系列に新しいエントリを追加します。",
+   "increment": "インクリメンタル時系列のエントリを加算します。<code>timestamp</code> を省略すると現在の時刻が使われます。",
+   "deleteEntries": "すべてのエントリ、または指定した時間範囲のエントリを削除します。",
+   "getStats": "時系列の統計 (<code>Start</code>、<code>End</code>、<code>Count</code>) を返します。"
+  },
+  "attachments": {
+   "category": "添付ファイル操作",
+   "deleteAttachment": "指定した添付ファイルをドキュメントから削除します。",
+   "copyFrom": "コピー元のドキュメントからコピー先のドキュメントに添付ファイルをコピーします。コピー元の添付ファイルが見つからなかった場合は <code>false</code> を返します。",
+   "remote": "指定した UTC 日時に、添付ファイルをリモートストレージへアップロードするよう予約します。"
+  },
+  "compareExchange": {
+   "category": "Compare Exchange",
+   "cmpxchg": "指定したキーの Compare Exchange 項目に保存されている値を返します。存在しない場合は <code>null</code> を返します。"
+  },
+  "strings": {
+   "category": "文字列操作",
+   "startsWith": "<code>inputString</code> が指定したプレフィックスで始まる場合は <code>true</code> を返します。大文字と小文字は区別されません。",
+   "endsWith": "<code>inputString</code> が指定したサフィックスで終わる場合は <code>true</code> を返します。大文字と小文字は区別されません。",
+   "regex": "<code>inputString</code> が指定した正規表現パターンに一致する場合は <code>true</code> を返します。",
+   "format": "文字列を書式設定し、各 <code>{index}</code> を、0 から始まる対応する引数に置き換えます。"
+  },
+  "arrays": {
+   "category": "配列とオブジェクト",
+   "map": "<code>input</code> のすべてのプロパティ (または項目) に <code>mapFunction(value, key)</code> を適用した結果の配列を返します。"
+  },
+  "math": {
+   "category": "数学演算",
+   "min": "小さい方の値を返します。数値、文字列、ブール値、null や undefined に対応しています。",
+   "max": "大きい方の値を返します。数値、文字列、ブール値、null や undefined に対応しています。"
+  },
+  "spatial": {
+   "category": "空間",
+   "distance": "2 点間の距離を返します。<code>units</code> には <code>'kilometers'</code> (既定)、<code>'miles'</code>、<code>'cartesian'</code> を指定できます。"
+  },
+  "conversion": {
+   "category": "変換と日付",
+   "scalarToRawString": "生の文字列値と数値を保持したままフィールドの値を返します。<code>double</code> の範囲を超える数値や、大きな文字列に便利です。",
+   "convertJsTimeToTimeSpanString": "指定した JavaScript のミリ秒値に対応する .NET の <code>TimeSpan</code> 文字列を返します。",
+   "convertToTimeSpanString": "指定した時間の各要素から作成した <code>TimeSpan</code> を返します。",
+   "compareDates": "2 つの日付の差を求めるか、比較します。<code>operationType</code> は <code>GreaterThan</code> や <code>Equal</code> などの <code>ExpressionType</code> です。",
+   "toStringWithFormat": "日付、数値、ブール値、日付文字列を、任意の .NET の書式とカルチャを使って書式設定します。"
+  },
+  "crypto": {
+   "category": "暗号メソッド",
+   "randomUUID": "ランダムな v4 UUID を生成します。",
+   "getRandomValues": "指定した型付き配列 (<code>ArrayBufferView</code>) を、暗号論的に安全な乱数で埋めます。",
+   "getRandomValuesBase64": "暗号論的に安全な乱数のバイト列を <code>lenInBytes</code> バイト生成し、Base64 エンコードして返します。",
+   "digest": "<code>SHA-256</code>、<code>SHA-384</code>、<code>SHA-512</code> のいずれかを使って、<code>data</code> の Base64 エンコードされたハッシュを計算します。",
+   "sign": "<code>data</code> に対する Base64 エンコードされた HMAC 署名を計算します。",
+   "verify": "<code>data</code> に対する HMAC 署名を検証します。",
+   "encryptAesGcm": "<code>data</code> を AES-GCM で暗号化し、Base64 エンコードして返します。",
+   "decryptAesGcm": "AES-GCM の <code>data</code> を復号します。<code>outputType</code> は <code>'string'</code> (既定)、<code>'raw'</code>、<code>'buffer'</code> のいずれかです。"
+  },
+  "debugging": {
+   "category": "デバッグ",
+   "output": "テスト時に、デバッグ出力にメッセージを出力します。<code>console.log(message)</code> としても使えます。"
+  }
+ },
+ "run": {
+  "calculatingTitle": "パッチを適用する前に、一致するドキュメントを計算しています",
+  "executeTitle": "パッチを実行",
+  "matchingDocuments": "パッチのクエリに一致するドキュメント数:",
+  "filteredWarning": "update スクリプトでドキュメントが除外される場合、実際に処理されるドキュメント数はこれより少なくなることがあります",
+  "staleTimeout": "インデックスが最新になるまで待機するタイムアウト:",
+  "noAutoIndex": "自動インデックスは作成されません",
+  "maxStepsIgnored": "スクリプトの最大ステップ数は無視されます",
+  "operationsLimit": "操作数の上限:",
+  "question": "一致するドキュメントにこのパッチを適用しますか？",
+  "patchAll": "すべてにパッチを適用"
+ },
+ "test": {
+  "enterTitle": "パッチのドライラン。データは変更されません。",
+  "button": "テスト",
+  "runTitle": "選択したドキュメントでパッチスクリプトをテストします",
+  "doneTitle": "テストモードを終了します",
+  "done": "完了",
+  "documentIdLabel": "ドキュメント ID",
+  "documentIdPlaceholder": "パッチのテストに使うドキュメント ID を入力",
+  "previewTitle": "ドキュメントのプレビューを表示します",
+  "loadDocumentTitle": "ドキュメントを「変更前」ビューに読み込みます",
+  "loadDocument": "ドキュメントを読み込む",
+  "tabs": {
+   "previewTitle": "パッチ適用前後のドキュメントを表示します",
+   "preview": "ドキュメントのプレビュー",
+   "loadedTitle": "テスト実行中に読み込まれた項目の情報を表示します",
+   "loaded": "読み込み",
+   "modifiedTitle": "テスト実行中に作成または変更された項目の情報を表示します",
+   "modified": "変更",
+   "deletedTitle": "テスト実行中に削除された項目の情報を表示します",
+   "deleted": "削除",
+   "outputTitle": "テスト実行中に生成された出力を表示します",
+   "output": "出力"
+  },
+  "before": "変更前",
+  "after": "変更後",
+  "loadedData": "読み込まれたデータ",
+  "modifiedData": "変更されたデータ",
+  "deletedData": "削除されたデータ",
+  "outputData": "出力データ",
+  "noOutput": "データがありません。",
+  "mapReduceNotSupported": "Map-Reduce インデックスではパッチ操作はサポートされていません",
+  "loadFailed": "ドキュメントを読み込めませんでした。",
+  "completed": "テストが完了しました"
+ },
+ "documentNotFound": "ドキュメントが存在しません。"
+}

@@ -1,0 +1,25 @@
+{
+  "filterPlaceholder": "Filtrar por nome do índice ou consulta",
+  "databasesSelector": {
+    "nSelected": " bancos de dados selecionados",
+    "allSelected": "Todos os bancos de dados selecionados"
+  },
+  "monitoring": "Monitoramento (tail -f)",
+  "columns": {
+    "abort": "Abortar",
+    "abortTitle": "Abortar esta consulta",
+    "databaseName": "Nome do banco de dados",
+    "indexName": "Nome do índice",
+    "duration": "Duração",
+    "streaming": "Streaming",
+    "query": "Consulta",
+    "details": "Detalhes"
+  },
+  "durationMs": "{{duration}} ms",
+  "empty": "Nenhuma consulta em execução no momento.",
+  "abortConfirm": {
+    "title": "Abortar a consulta?",
+    "message": "Abortar a consulta do índice: {{indexName}}?"
+  },
+  "aborting": "Abortando a consulta"
+}

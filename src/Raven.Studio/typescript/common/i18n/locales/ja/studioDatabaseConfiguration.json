@@ -1,0 +1,20 @@
+{
+  "title": "Studio の構成",
+  "loadError": "Studio の構成を読み込めませんでした",
+  "serverWideLink": "サーバー全体の Studio 構成画面へ",
+  "serverWideLinkTitle": "サーバー全体のクライアント構成画面に移動します",
+  "environment": {
+    "label": "データベースの環境",
+    "tagInfo": "データベースの環境を示す<strong>タグ</strong>を Studio に表示します。",
+    "noEffectInfo": "設定や機能には影響しません。"
+  },
+  "autoIndexes": {
+    "disableSwitch": "新しい自動インデックスの作成を無効にする",
+    "dynamicQueryInfo": "オンにすると、<strong>動的クエリ</strong>の実行時に新しい自動インデックスが作成されなくなります。",
+    "existingIndexInfo": "クエリ結果が返されるのは、一致する自動インデックスがすでに存在する場合のみです。"
+  },
+  "about": {
+    "scope": "ここは<strong>データベースの Studio 構成</strong>画面です。<br/>利用できる構成オプションは、このデータベースにのみ適用されます。",
+    "docsLink": "ヘルプ - Studio の構成"
+  }
+}

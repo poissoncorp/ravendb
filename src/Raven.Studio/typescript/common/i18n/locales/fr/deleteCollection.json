@@ -1,0 +1,9 @@
+{
+    "title": "Confirmer la suppression ?",
+    "deleting": "Suppression",
+    "documentsCount_one": "({{formattedCount}} document)",
+    "documentsCount_many": "({{formattedCount}} documents)",
+    "documentsCount_other": "({{formattedCount}} documents)",
+    "hiloNote": "Remarque : les documents @hilo ne seront pas supprimés.",
+    "hiloHint": "Pour supprimer les documents @hilo, accédez à la collection @hilo."
+}

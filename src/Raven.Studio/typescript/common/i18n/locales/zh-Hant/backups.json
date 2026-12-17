@@ -1,0 +1,39 @@
+{
+  "restoreDatabase": {
+    "title": "前往從備份建立新資料庫",
+    "button": "從備份還原資料庫"
+  },
+  "about": {
+    "backups": "<strong>備份</strong>會儲存特定時間點的資料，可將資料庫還原到該時間點。",
+    "viewEnablesCreating": "此檢視可用於建立：",
+    "manualBackup": "<strong>手動備份</strong><br/>為此資料庫建立一次性備份。",
+    "periodicBackups": "<strong>定期備份</strong><br/>定義一個持續性工作，依設定的排程為此資料庫自動建立定期備份。",
+    "docsLink": "說明文件 - 備份"
+  },
+  "manualBackup": {
+    "heading": "手動備份",
+    "createTitle": "立即備份資料庫",
+    "create": "建立備份",
+    "loadError": "無法載入資料：{{message}}",
+    "empty": "尚未建立手動備份",
+    "neverBackedUp": "從未備份",
+    "recentBackup": "最近的備份",
+    "type": "類型",
+    "backupType_Backup": "備份",
+    "backupType_Snapshot": "快照",
+    "destinations": "目的地",
+    "destinationLocal": "本機",
+    "noDestinations": "未定義目的地",
+    "encrypted": "備份已加密",
+    "notEncrypted": "備份未加密",
+    "nodeTitle": "建立此備份的叢集節點"
+  },
+  "periodicBackup": {
+    "serverWideTasksTitle": "前往伺服器層級工作檢視",
+    "serverWideTasksLink": "前往伺服器層級工作檢視",
+    "heading_other": "定期備份（{{count}}）",
+    "createTitle": "建立持續性的定期備份工作",
+    "create": "建立定期備份",
+    "empty": "尚未建立定期備份工作"
+  }
+}

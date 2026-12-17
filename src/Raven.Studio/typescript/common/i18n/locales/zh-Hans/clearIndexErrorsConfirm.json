@@ -1,0 +1,12 @@
+{
+  "title_all": "确定要清除所有索引的错误吗？",
+  "title_single": "确定要清除索引错误吗？",
+  "title_multiple": "确定要清除这些索引的错误吗？",
+  "subTitle_all": "将清除所有索引的错误",
+  "subTitle_single": "即将清除此索引的错误：",
+  "subTitleMultiple_other": "即将清除 <strong>{{count}}</strong> 个索引的错误：",
+  "errorStateInfo": "清除当前的索引错误后，<br />处于“错误”状态的索引不会恢复为“正常”状态。",
+  "clearButton": "清除索引错误",
+  "clearSucceeded": "索引错误已清除。",
+  "clearFailed": "无法清除索引错误（{{failed}} / {{total}} 失败）"
+}

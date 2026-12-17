@@ -1,0 +1,48 @@
+{
+  "columns": {
+    "toggleSelection": "Alternar seleção",
+    "preview": "Visualização",
+    "previewTitle": "Mostrar a visualização do item",
+    "node": "Nó",
+    "nodes": "Nós",
+    "timeSeries": "Séries temporais",
+    "documentFlags": "Flags do documento"
+  },
+  "row": {
+    "loadError": "Não foi possível carregar os dados"
+  },
+  "cell": {
+    "error": "Erro!",
+    "goToNode": "Ir para {{description}} no nó {{nodeTag}}"
+  },
+  "flags": {
+    "attachments": "Anexos",
+    "revisions": "Revisões",
+    "counters": "Contadores",
+    "timeSeries": "Séries temporais",
+    "archived": "Arquivado",
+    "shard": "Shard nº"
+  },
+  "timeSeries": {
+    "iconTitle": "Séries temporais",
+    "points": "Pontos",
+    "buckets": "Buckets",
+    "dateRange": "Período",
+    "notAvailable": "N/D",
+    "showValues": "Mostrar os valores da série temporal",
+    "plotTitle": "Plotar o gráfico da série temporal",
+    "plotTitle_noData": "Sem dados para plotar",
+    "plotTitle_groupedByTag": "O gráfico só está disponível quando os dados da série temporal não estão agrupados por 'tag'"
+  },
+  "preview": {
+    "dateLabel_utc": "UTC:",
+    "dateLabel_local": "Local:",
+    "relative": "Relativo:",
+    "copyToClipboard": "Copiar para a área de transferência",
+    "copied": "Copiado!",
+    "copiedMessage": "O item foi copiado para a área de transferência",
+    "documentTitle": "Visualização do documento",
+    "documentIdTitle": "Documento: {{id}}",
+    "documentIdTitle_sharded": "Documento: {{id}} (shard nº {{shardNumber}})"
+  }
+}

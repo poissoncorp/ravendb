@@ -1,0 +1,45 @@
+{
+  "title": "競合の解決",
+  "loadError": "競合の解決の設定を読み込めませんでした",
+  "finishEditingHint": "保存する前に、すべてのスクリプトの編集を完了してください",
+  "addScriptButton": "新規追加",
+  "addScriptTitle": "競合解決スクリプトを追加",
+  "scriptsHeading": "コレクションごとのスクリプト",
+  "noScripts": "スクリプトが定義されていません",
+  "resolveToLatestSwitch": "コレクションにスクリプトが定義されていない場合は、最新バージョンで競合を解決する",
+  "script": {
+    "collectionNameFallback": "コレクション名",
+    "notSaved": "スクリプトはまだ保存されていません",
+    "lastModified": "最終更新",
+    "newMark": "（新規）",
+    "collectionLabel": "コレクション",
+    "collectionPlaceholder": "コレクションを選択（または新規に入力）",
+    "scriptLabel": "スクリプト",
+    "syntaxButton": "構文",
+    "submit_add": "追加",
+    "submit_update": "更新",
+    "submitTitle_add": "スクリプトを追加",
+    "submitTitle_update": "スクリプトを更新",
+    "discard": "破棄",
+    "discardTitle": "変更を破棄",
+    "editTitle": "このスクリプトを編集",
+    "deleteTitle": "このスクリプトを削除",
+    "hideTitle": "このスクリプトを非表示",
+    "showTitle": "このスクリプトを表示",
+    "nameUsed": "このコレクション名はすでに使われています"
+  },
+  "syntax": {
+    "conflictedDocuments": "競合しているドキュメント",
+    "script": "スクリプト",
+    "result": "競合解決の結果"
+  },
+  "about": {
+    "intro": "RavenDB はクラスター内のどのノードでも書き込みを受け付けるため、<br/>同じドキュメントが 2 つの異なるノードで同時に更新されると、競合が発生することがあります。",
+    "behavior": "この画面では、ドキュメントの競合が起きたときの<strong>サーバーの動作を定義</strong>できます。<br/>競合を検出すると、サーバーは次の流れで解決を試みます。",
+    "scriptItem": "コレクションごとに解決スクリプト（JavaScript 関数）が定義されている場合は、<br/>そのスクリプトで競合を解決します。<br/>使用できるスクリプトの変数と例は、ドキュメントのリンク先を参照してください。",
+    "noScriptItem": "スクリプトが定義されていない場合:",
+    "latestOnItem": "「<strong>最新バージョンで解決</strong>」のスイッチがオンの場合:<br/>サーバーは、最新のドキュメントのバージョンで競合を解決します。",
+    "latestOffItem": "スイッチがオフの場合:<br/>競合は自動的には解決されません。<br/>Studio の<a>競合の画面</a>から手動で解決できます。",
+    "docsLink": "ヘルプ - 競合の解決"
+  }
+}

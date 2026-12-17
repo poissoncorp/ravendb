@@ -1,0 +1,366 @@
+{
+  "licenseLimits": {
+    "staticCluster_limitReached": "O cluster atingiu o <strong>número máximo de índices estáticos</strong> permitido por cluster pela sua licença <strong>({{used}}/{{limit}})</strong>. Exclua os índices não utilizados ou <strong><a>faça upgrade da licença</a></strong>",
+    "staticCluster_closeToLimit": "O cluster está chegando ao <strong>número máximo de índices estáticos</strong> permitido por cluster pela sua licença <strong>({{used}}/{{limit}})</strong>. Exclua os índices não utilizados ou <strong><a>faça upgrade da licença</a></strong>",
+    "autoCluster_limitReached": "O cluster atingiu o <strong>número máximo de índices automáticos</strong> permitido por cluster pela sua licença <strong>({{used}}/{{limit}})</strong>. Exclua os índices não utilizados ou <strong><a>faça upgrade da licença</a></strong>",
+    "autoCluster_closeToLimit": "O cluster está chegando ao <strong>número máximo de índices automáticos</strong> permitido por cluster pela sua licença <strong>({{used}}/{{limit}})</strong>. Exclua os índices não utilizados ou <strong><a>faça upgrade da licença</a></strong>",
+    "staticDatabase_limitReached": "O banco de dados atingiu o <strong>número máximo de índices estáticos</strong> permitido por banco de dados pela sua licença <strong>({{used}}/{{limit}})</strong>. Exclua os índices não utilizados ou <strong><a>faça upgrade da licença</a></strong>",
+    "staticDatabase_closeToLimit": "O banco de dados está chegando ao <strong>número máximo de índices estáticos</strong> permitido por banco de dados pela sua licença <strong>({{used}}/{{limit}})</strong>. Exclua os índices não utilizados ou <strong><a>faça upgrade da licença</a></strong>",
+    "autoDatabase_limitReached": "O banco de dados atingiu o <strong>número máximo de índices automáticos</strong> permitido por banco de dados pela sua licença <strong>({{used}}/{{limit}})</strong>. Exclua os índices não utilizados ou <strong><a>faça upgrade da licença</a></strong>",
+    "autoDatabase_closeToLimit": "O banco de dados está chegando ao <strong>número máximo de índices automáticos</strong> permitido por banco de dados pela sua licença <strong>({{used}}/{{limit}})</strong>. Exclua os índices não utilizados ou <strong><a>faça upgrade da licença</a></strong>"
+  },
+  "page": {
+    "newIndexLimit_cluster": "O cluster atingiu o número máximo de índices estáticos permitido por cluster pela sua licença.<br/>Exclua os índices não utilizados ou <strong><a>faça upgrade da licença</a></strong>",
+    "newIndexLimit_database": "O banco de dados atingiu o número máximo de índices estáticos permitido por banco de dados pela sua licença.<br/>Exclua os índices não utilizados ou <strong><a>faça upgrade da licença</a></strong>",
+    "newIndex": "Novo índice",
+    "importIndexesTitle": "Importar índices de um arquivo",
+    "importIndexes": "Importar índices",
+    "resumeIndexing": "Retomar a indexação",
+    "pauseIndexing": "Pausar a indexação",
+    "collectionTitle": "Coleção: {{name}}"
+  },
+  "about": {
+    "intro": "Gerencie todos os índices do banco de dados nesta tela.<br/>Os índices são agrupados de acordo com as coleções associadas.",
+    "detailedInfo": "São exibidas <strong>informações detalhadas</strong> de cada índice, como:<br/>o tipo do índice e a origem dos dados, o estado atual, se está desatualizado, o número de entradas do índice etc.",
+    "variousActions": "É possível executar <strong>várias ações</strong>, como:<br/>criar um novo índice, modificar um existente, excluir, reiniciar, desativar ou pausar a indexação, definir a prioridade do índice e mais.",
+    "overviewDocsLink": "Documentação - Visão geral dos índices",
+    "listDocsLink": "Documentação - Lista de índices"
+  },
+  "featureAvailability": {
+    "autoPerCluster": "Limite de índices automáticos por cluster",
+    "staticPerCluster": "Limite de índices estáticos por cluster",
+    "autoPerDatabase": "Limite de índices automáticos por banco de dados",
+    "staticPerDatabase": "Limite de índices estáticos por banco de dados"
+  },
+  "empty": {
+    "title": "Nenhum índice foi criado para este banco de dados.",
+    "createNewIndex": "Criar novo índice",
+    "importIndexes": "Importar índices"
+  },
+  "filter": {
+    "nameLabel": "Filtrar por nome",
+    "namePlaceholder": "por ex. Orders/ByCompany/*",
+    "nameTitle": "Filtrar índices",
+    "stateLabel": "Filtrar por estado",
+    "stateAll": "Todos",
+    "state": {
+      "normal": "Normal",
+      "errorOrFaulty": "Com erro ou defeituoso",
+      "stale": "Desatualizado",
+      "paused": "Pausado",
+      "disabled": "Desativado",
+      "idle": "Inativo"
+    },
+    "typeLabel": "Filtrar por tipo",
+    "type": {
+      "static": "Estático",
+      "auto": "Automático"
+    },
+    "staticLicenseLimit_one": "Sua licença permite {{count}} índice estático",
+    "staticLicenseLimit_many": "Sua licença permite {{count}} índices estáticos",
+    "staticLicenseLimit_other": "Sua licença permite {{count}} índices estáticos",
+    "autoLicenseLimit_one": "Sua licença permite {{count}} índice automático",
+    "autoLicenseLimit_many": "Sua licença permite {{count}} índices automáticos",
+    "autoLicenseLimit_other": "Sua licença permite {{count}} índices automáticos",
+    "engineLabel": "Filtrar por mecanismo",
+    "sortAndGroupLabel": "Ordenar e agrupar",
+    "sortByLabel": "Ordenar por",
+    "sortBy": {
+      "name": "Nome",
+      "creationTime": "Data de criação",
+      "lastIndexingTime": "Última indexação",
+      "lastQueryingTime": "Última consulta"
+    },
+    "sortDirectionLabel": "Direção da ordenação",
+    "sortDirection": {
+      "ascending": "Crescente",
+      "descending": "Decrescente"
+    },
+    "groupByLabel": "Agrupar por",
+    "groupBy": {
+      "collection": "Coleção",
+      "none": "Nenhum"
+    },
+    "autoRefreshInfo": "Atualiza a lista de índices automaticamente.<br/>Pode fazer a lista piscar.",
+    "autoRefresh_on": "Atualização automática ativada",
+    "autoRefresh_off": "Atualização automática desativada"
+  },
+  "selection": {
+    "selectAllTitle": "Selecionar todos ou nenhum",
+    "selectAll": "Selecionar todos",
+    "selected_one": "<strong>{{count}}</strong> selecionado",
+    "selected_many": "<strong>{{count}}</strong> selecionados",
+    "selected_other": "<strong>{{count}}</strong> selecionados",
+    "export_one": "Exportar índice",
+    "export_many": "Exportar índices",
+    "export_other": "Exportar índices",
+    "setStateTitle": "Definir o estado de indexação dos índices selecionados",
+    "setState": "Definir estado de indexação",
+    "setLockModeTitle": "Definir o modo de bloqueio dos índices selecionados",
+    "setLockMode": "Definir modo de bloqueio",
+    "unlockTitle": "Desbloquear os índices selecionados",
+    "lockTitle": "Bloquear os índices selecionados",
+    "lockErrorTitle": "Bloquear (erro) os índices selecionados"
+  },
+  "actions": {
+    "startIndexing": "Iniciar a indexação",
+    "disableIndexing": "Desativar a indexação",
+    "pauseIndexing": "Pausar a indexação até a reinicialização",
+    "unlock": "Desbloquear",
+    "lock": "Bloquear",
+    "lockError": "Bloquear (erro)",
+    "openFaulty": "Abrir índice defeituoso"
+  },
+  "resetButton": {
+    "inPlaceTitle": "Redefinir o índice no local",
+    "inPlace": "Redefinir no local",
+    "sideBySideTitle": "Redefinir o índice lado a lado",
+    "sideBySide": "Redefinir lado a lado"
+  },
+  "panel": {
+    "priority": {
+      "normal": "Prioridade normal",
+      "low": "Prioridade baixa",
+      "high": "Prioridade alta",
+      "lowTitle": "Baixa",
+      "normalTitle": "Normal",
+      "highTitle": "Alta"
+    },
+    "lockMode": {
+      "unlocked": "Desbloqueado",
+      "locked": "Bloqueado",
+      "lockedError": "Bloqueado (erro)",
+      "unlockTitle": "Desbloqueado: o índice está liberado para alterações; os aplicativos podem modificá-lo, por ex. com IndexCreation.CreateIndexes().",
+      "lockTitle": "Bloqueado: o índice está bloqueado para alterações; os aplicativos não podem modificá-lo. Tentativas de modificar o índice por código serão ignoradas.",
+      "lockErrorTitle": "Bloqueado + erro: o índice está bloqueado para alterações; os aplicativos não podem modificá-lo. Se um aplicativo tentar modificá-lo, será gerado um erro."
+    },
+    "setState": "Definir estado",
+    "pauseIndexingTitle": "Pausar até a reinicialização",
+    "query": "Consulta",
+    "terms": "Termos",
+    "editTitle": "Editar índice",
+    "viewTitle": "Ver índice",
+    "exportTitle": "Exportar índice",
+    "deleteTitle": "Excluir o índice",
+    "resetDisabledReason": {
+      "replacement": "Um índice de substituição não pode ser redefinido lado a lado",
+      "autoIndex": "Um índice automático não pode ser redefinido lado a lado",
+      "mapReduceOutput": "A redefinição lado a lado não é compatível com índices Map-Reduce que gravam o resultado do reduce em uma coleção"
+    },
+    "expandDetailsTitle": "Expandir os detalhes da distribuição",
+    "collapseDetailsTitle": "Recolher os detalhes da distribuição",
+    "reduceResultsCollection": "Os resultados do reduce são salvos na coleção:<br/><strong>{{collection}}</strong>",
+    "referencingDocumentsCollection": "Os documentos de referência são salvos na coleção:<br/><strong>{{collection}}</strong>",
+    "oldBadge": "ANTIGO",
+    "newBadge": "NOVO",
+    "source": {
+      "countersTitle": "Origem do índice: contadores",
+      "counters": "Contadores",
+      "timeSeriesTitle": "Origem do índice: séries temporais",
+      "timeSeries": "Séries temporais",
+      "documentsTitle": "Origem do índice: documentos",
+      "documents": "Documentos"
+    },
+    "entries": "Entradas",
+    "errorsTitle": "Ver os erros de indexação",
+    "errors": "Erros",
+    "referencedCollectionsTitle": "Coleções referenciadas"
+  },
+  "sideBySide": {
+    "title": "Lado a lado",
+    "swapNowTitle": "Clique para substituir a definição atual do índice pelo índice de substituição",
+    "swapNow": "Trocar agora"
+  },
+  "distribution": {
+    "legend": {
+      "node": "Nó",
+      "entries": "Entradas",
+      "errors": "Erros",
+      "indexed": "Indexados",
+      "queried": "Consultados",
+      "state": "Estado"
+    },
+    "total": "Total",
+    "notAvailable": "n/d",
+    "timeAgo": "há {{duration}}",
+    "created": "Criado em:",
+    "state": {
+      "loadErrors": "Erros de carregamento",
+      "someLoadErrors": "Alguns com erro de carregamento",
+      "faulty": "Defeituoso",
+      "someFaulty": "Alguns defeituosos",
+      "errors": "Com erros",
+      "someErrored": "Alguns com erros",
+      "disabled": "Desativado",
+      "someDisabled": "Alguns desativados",
+      "paused": "Pausado",
+      "somePaused": "Alguns pausados",
+      "pending": "Pendente",
+      "somePending": "Alguns pendentes",
+      "running": "Em execução",
+      "idle": "Inativo",
+      "upToDate": "Atualizado"
+    },
+    "progress": {
+      "loadError": "Erro de carregamento",
+      "faulty": "Defeituoso",
+      "error": "Com erro",
+      "idle": "Inativo",
+      "upToDate": "atualizado"
+    },
+    "idleInfo": "Um índice automático passa ao estado Inativo quando a diferença entre o horário da última consulta a ele e o horário da consulta mais recente ao banco de dados (por qualquer outro índice) ultrapassa um limite configurável (padrão: 30 min).<br/><br/>Enquanto está inativo, ele não é considerado desativado e continua indexando os dados relevantes. Se permanecer inativo, será excluído após um período configurável (padrão: 72 h).",
+    "idleDocsLink": "Documentação - Estados de índice"
+  },
+  "indexStatus": {
+    "disabled": "Desativado",
+    "paused": "Pausado",
+    "running": "Em execução",
+    "pending": "Pendente"
+  },
+  "tooltip": {
+    "loadError": "Não foi possível carregar o status do índice",
+    "copyToClipboard": "Copiar para a área de transferência",
+    "errorCopied": "A mensagem de erro foi copiada para a área de transferência",
+    "pill": {
+      "faulty": "Defeituoso",
+      "error": "Com erro",
+      "paused": "Pausado",
+      "disabled": "Desativado",
+      "idle": "Inativo",
+      "normal": "Normal"
+    },
+    "entries_one": "{{entries}} entrada",
+    "entries_many": "{{entries}} entradas",
+    "entries_other": "{{entries}} entradas",
+    "errors_one": "{{errors}} erro",
+    "errors_many": "{{errors}} erros",
+    "errors_other": "{{errors}} erros",
+    "timeLeft": {
+      "updating": "Atualizando...",
+      "overallProgress": "Progresso geral",
+      "completed": "Indexação concluída",
+      "estimated": "Tempo restante estimado: {{duration}}",
+      "estimatedWithRate": "Tempo restante estimado: {{duration}} ({{rate}} / s)",
+      "finalizing": "Todos os documentos e tombstones foram processados, finalizando",
+      "indexIs_disabled": "O índice está desativado",
+      "indexIs_paused": "O índice está pausado"
+    },
+    "showStalenessReason": "mostrar o motivo de estar desatualizado",
+    "upToDate": "Atualizado",
+    "progress": {
+      "documents": "documentos",
+      "tombstones": "tombstones",
+      "deletedTimeSeries": "séries temporais excluídas"
+    }
+  },
+  "bulkConfirm": {
+    "title_pause": "Confirmar a operação de pausa",
+    "title_disable": "Confirmar a operação de desativação",
+    "title_start": "Confirmar a operação de início",
+    "toDisable": "Índices a <strong>desativar</strong>",
+    "skippingDisabled": "Ignorando os índices que já estão desativados",
+    "toPause": "Índices a <strong>pausar</strong>",
+    "skippingPausedOrDisabled": "Ignorando os índices que já estão pausados ou desativados",
+    "toEnable": "Índices a <strong>ativar</strong>",
+    "toResume": "Índices a <strong>retomar</strong>",
+    "selectContext": "Selecione o contexto",
+    "confirm_pause": "Pausar",
+    "confirm_disable": "Desativar",
+    "confirm_start": "Iniciar"
+  },
+  "lockModeConfirm": {
+    "title_unlock": "<strong>Desbloquear</strong> os índices selecionados?",
+    "title_lockedIgnore": "<strong>Bloquear (ignorar)</strong> os índices selecionados?",
+    "title_lockedError": "<strong>Bloquear (erro)</strong> os índices selecionados?",
+    "indexesTo_unlock": "Índices a <strong>desbloquear</strong>",
+    "indexesTo_lockedIgnore": "Índices a <strong>bloquear (ignorar)</strong>",
+    "indexesTo_lockedError": "Índices a <strong>bloquear (erro)</strong>",
+    "staticOnly": "A definição se aplica somente a índices estáticos; o “modo de bloqueio” não é relevante para índices automáticos."
+  },
+  "deleteConfirm": {
+    "title_one": "Excluir o índice?",
+    "title_many": "Excluir os índices?",
+    "title_other": "Excluir os índices?"
+  },
+  "openFaultyConfirm": {
+    "title": "Abrir o índice defeituoso <strong>{{name}}</strong>?",
+    "confirm": "Abrir"
+  },
+  "resetConfirm": {
+    "title": "Confirmar a operação de redefinição",
+    "indexesToReset": "Índices a <strong>redefinir</strong>",
+    "sideBySideWarning_autoIndexes": "Índices automáticos não podem ser redefinidos lado a lado e serão ignorados.",
+    "sideBySideWarning_replacements": "Índices de substituição não podem ser redefinidos lado a lado e serão ignorados.",
+    "sideBySideWarning_autoIndexesAndReplacements": "Índices automáticos e de substituição não podem ser redefinidos lado a lado e serão ignorados.",
+    "removeData_selectedContext": "<strong>Redefinir</strong> remove todos os dados indexados existentes do contexto selecionado.",
+    "removeData_node": "<strong>Redefinir</strong> remove todos os dados indexados existentes do nó {{nodeTag}}.",
+    "reindexInfo": "Todos os itens correspondentes à definição do índice serão indexados novamente.",
+    "mode_inPlace": "<strong>Modo de redefinição: </strong>no local",
+    "mode_sideBySide": "<strong>Modo de redefinição: </strong>lado a lado",
+    "selectContext": "Selecione o contexto",
+    "confirm": "Redefinir"
+  },
+  "swapConfirm": {
+    "title": "Você está prestes a <span>trocar</span> o seguinte índice",
+    "info": "Ao clicar em <strong>Trocar agora</strong>, a definição atual do índice será substituída imediatamente pelo índice de substituição.",
+    "selectContext": "Selecione o contexto",
+    "confirm": "Trocar agora"
+  },
+  "migration": {
+    "csharpRequiresAdmin": "Criar um índice C# exige acesso de administrador do banco de dados",
+    "indexLanguage_csharp": "Índice C#",
+    "indexLanguage_javaScript": "Índice JavaScript"
+  },
+  "export": {
+    "title_one": "Você está prestes a <span>exportar</span> o índice selecionado <span>({{count}})</span>",
+    "title_many": "Você está prestes a <span>exportar</span> os índices selecionados <span>({{count}})</span>",
+    "title_other": "Você está prestes a <span>exportar</span> os índices selecionados <span>({{count}})</span>",
+    "toDatabase": "Para um banco de dados",
+    "toFile": "Para um arquivo",
+    "destinationPlaceholder": "Selecione o banco de dados de destino",
+    "autoIndexesSkipped": "Todos os índices automáticos selecionados serão ignorados",
+    "overwriteInfo": "Todos os índices conflitantes no banco de dados de destino serão sobrescritos após a conclusão da exportação",
+    "submitTitle": "Exportar índices",
+    "submit_database": "Exportar índices para um banco de dados",
+    "submit_file": "Exportar índices para um arquivo"
+  },
+  "import": {
+    "title": "Você está prestes a <span>importar</span> índices",
+    "fromDatabase": "De um banco de dados",
+    "fromFile": "De um arquivo",
+    "originPlaceholder": "Selecione o banco de dados de origem",
+    "loadFileError": "Não foi possível carregar o arquivo",
+    "empty": "Nenhum índice encontrado.<br/>Você pode selecionar um banco de dados ou um arquivo com índices.",
+    "autoIndexesSkipped": "Todos os índices automáticos serão ignorados",
+    "overwriteInfo": "Todos os índices conflitantes serão sobrescritos após a conclusão da importação",
+    "submitTitle": "Importar índices",
+    "submit_database": "Importar índices de um banco de dados",
+    "submit_file": "Importar índices de um arquivo"
+  },
+  "globalIndexing": {
+    "pauseTitle": "Pausar o processo de indexação de TODOS os índices até a reinicialização - nó local",
+    "pause": "Pausar a indexação até a reinicialização - nó local",
+    "resumeTitle": "Retomar o processo de indexação",
+    "resume": "Retomar a indexação"
+  },
+  "messages": {
+    "globalStatusLoadError": "Não foi possível carregar o status global de indexação do nó {{nodeTag}}",
+    "disabled_one": "O índice foi desativado.",
+    "disabled_many": "Os índices foram desativados.",
+    "disabled_other": "Os índices foram desativados.",
+    "paused_one": "O índice foi pausado.",
+    "paused_many": "Os índices foram pausados.",
+    "paused_other": "Os índices foram pausados.",
+    "started_one": "O índice foi iniciado.",
+    "started_many": "Os índices foram iniciados.",
+    "started_other": "Os índices foram iniciados.",
+    "lockModeSet_unlock": "O modo de bloqueio foi definido como: desbloqueado",
+    "lockModeSet_lockedIgnore": "O modo de bloqueio foi definido como: bloqueado (ignorar)",
+    "lockModeSet_lockedError": "O modo de bloqueio foi definido como: bloqueado (erro)",
+    "deleted_one": "{{count}} índice foi excluído.",
+    "deleted_many": "{{count}} índices foram excluídos.",
+    "deleted_other": "{{count}} índices foram excluídos.",
+    "restarted": "O índice {{name}} foi reiniciado.",
+    "replaced": "O índice {{name}} foi substituído."
+  }
+}

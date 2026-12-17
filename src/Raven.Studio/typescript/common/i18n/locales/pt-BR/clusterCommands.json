@@ -1,0 +1,32 @@
+{
+  "addNodeSucceeded": "O nó foi adicionado ao cluster.",
+  "addNodeFailed": "Não foi possível adicionar o nó ao cluster.",
+  "bootstrapSucceeded": "A inicialização do cluster foi concluída. ",
+  "bootstrapFailed": "Não foi possível inicializar o cluster.",
+  "demoteNodeFailed": "Não foi possível rebaixar o nó.",
+  "forceTimeoutSucceeded": "O timeout foi forçado.",
+  "forceTimeoutFailed": "Não foi possível forçar o timeout.",
+  "getLogEntryFailed": "Não foi possível obter a entrada de log do cluster.",
+  "getObserverDecisionsFailed": "Não foi possível obter as entradas de log do observador do cluster.",
+  "leaderStepDownFailed": "Não foi possível retirar o Leader atual.",
+  "promoteNodeFailed": "Não foi possível promover o nó.",
+  "removeLogEntrySucceeded": "A entrada do log do cluster foi removida.",
+  "removeLogEntryFailed": "Não foi possível remover a entrada de log do cluster.",
+  "setLicenseLimitsFailed": "Não foi possível definir os novos limites da licença.",
+  "setLicenseLimitsSucceeded": "O novo limite da licença foi definido.",
+  "testFailed": {
+    "ai": "Não foi possível testar a conexão de IA.",
+    "amazonSqs": "Não foi possível testar a conexão com o servidor Amazon SQS.",
+    "azureQueueStorage": "Não foi possível testar a conexão com o servidor Azure Queue Storage.",
+    "azureServiceBus": "Não foi possível testar a conexão com o servidor Azure Service Bus.",
+    "clusterNode": "Não foi possível testar a conexão.",
+    "elasticSearch": "Não foi possível testar a conexão com o Elasticsearch.",
+    "kafka": "Não foi possível testar a conexão com o servidor Kafka.",
+    "rabbitMq": "Não foi possível testar a conexão com o servidor RabbitMQ.",
+    "snowflake": "Não foi possível testar a conexão com o Snowflake.",
+    "sql": "Não foi possível testar a conexão SQL."
+  },
+  "observerToggled_suspended": "O observador do cluster foi suspenso.",
+  "observerToggled_resumed": "O observador do cluster foi retomado.",
+  "toggleObserverFailed": "Não foi possível alterar o estado do observador do cluster."
+}

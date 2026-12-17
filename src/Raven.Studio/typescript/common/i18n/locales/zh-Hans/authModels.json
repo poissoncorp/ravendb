@@ -1,0 +1,31 @@
+{
+    "license": {
+        "type": {
+            "none": "无许可证 - 适用 AGPLv3 限制",
+            "invalid": "许可证无效",
+            "cloudFree": "Cloud Free",
+            "cloudDeveloper": "Cloud Developer",
+            "cloudProduction": "Cloud Production",
+            "cloud": "Cloud"
+        },
+        "expirationDate": "{{date}} UTC",
+        "expirationInfo_expired": "许可证已于 {{date}} UTC 过期，即本地时间 {{localDate}}。",
+        "expirationInfo_active": "许可证将于 {{date}} UTC 结束时过期，即本地时间 {{localDate}}。",
+        "shortDescription_limited_other": "{{count}} 核，{{maxMemory}} GB 内存，最大集群规模：{{maxClusterSize}}",
+        "shortDescription_unlimitedMemory_other": "{{count}} 核，内存不限，最大集群规模：{{maxClusterSize}}",
+        "shortDescription_unlimitedClusterSize_other": "{{count}} 核，{{maxMemory}} GB 内存，最大集群规模：不限",
+        "shortDescription_unlimited_other": "{{count}} 核，内存不限，最大集群规模：不限",
+        "support": {
+            "community": "Community",
+            "production": "Production",
+            "professional": "Professional",
+            "partial": "Partial"
+        },
+        "statusTooltip": {
+            "none": "无许可证，适用 AGPLv3 限制",
+            "invalid": "许可证无效",
+            "expired": "许可证已过期",
+            "valid": "许可证有效"
+        }
+    }
+}

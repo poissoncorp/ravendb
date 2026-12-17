@@ -1,0 +1,175 @@
+{
+    "copyToClipboard": "クリップボードにコピー",
+    "showLess": "表示を減らす",
+    "optional": "(任意)",
+    "activeDatabaseGuard": {
+        "noLongerAvailable": "データベース <strong>{{databaseName}}</strong> は利用できなくなりました"
+    },
+    "aiTokensUsage": {
+        "prompt": "プロンプトトークン",
+        "completion": "完了トークン",
+        "reasoning": "推論トークン",
+        "cached": "キャッシュされたトークン",
+        "total": "使用トークン合計"
+    },
+    "selection": {
+        "title": "すべて選択または選択解除",
+        "selectAll": "すべて選択",
+        "deselectAll": "すべて選択解除",
+        "resetSelection": "選択をリセット"
+    },
+    "code": {
+        "language": {
+            "plaintext": "プレーンテキスト",
+            "markup": "マークアップ",
+            "clike": "C 系"
+        },
+        "disableWrapping": "行の折り返しを無効にする",
+        "enableWrapping": "行の折り返しを有効にする",
+        "wrap": "折り返し",
+        "copied": "クリップボードにコピーしました",
+        "copy": "コピー",
+        "runQuery": "クエリを実行",
+        "changeDatabase": {
+            "title": "アクティブなデータベースを変更しますか？",
+            "message": "このクエリは <strong>{{databaseName}}</strong> データベース用です。<br/><br/>「変更して実行」をクリックすると、アクティブなデータベースが <strong>{{databaseName}}</strong> に切り替わり、クエリが実行されます。",
+            "confirm": "変更して実行"
+        }
+    },
+    "confirmDialog": {
+        "yes": "はい"
+    },
+    "counterBadge": {
+        "licenseLimit": "ライセンスの上限: <strong>{{limit}}</strong>"
+    },
+    "databaseGroup": {
+        "status": {
+            "active": "アクティブ",
+            "error": "エラー",
+            "catchingUp": "追いつき中"
+        },
+        "responsibleNodeTitle": "このノードの追いつきを担当するデータベースグループのノード",
+        "error": "エラー",
+        "errorDetailsTitle": "クリックしてエラーの詳細を表示",
+        "errorDetails": "エラーの詳細",
+        "errorDialogTitle": "ノード {{nodeTag}} のエラーの詳細"
+    },
+    "dialog": {
+        "close": "閉じる"
+    },
+    "durationPicker": {
+        "days": "日",
+        "hours": "時間",
+        "minutes": "分",
+        "seconds": "秒"
+    },
+    "expandableList": {
+        "showMore_other": "さらに {{count}} 件を表示"
+    },
+    "featureNotAvailable": {
+        "badge": "利用できない機能",
+        "inYourLicense": "現在のライセンスではこの機能を利用できません。<br/>利用するには<a>プランをアップグレード</a>してください。"
+    },
+    "fileDropzone": {
+        "dropHere_single": "ここにファイルをドロップ",
+        "dropHere_multiple": "ここにファイルをドロップ",
+        "tooManyFiles_other": "アップロードできるファイルは最大 {{count}} 個です",
+        "unsupportedFiles": "対応しているのは {{extensions}} ファイルのみです",
+        "tryAgain": "もう一度試す",
+        "dropOrBrowse_single": "ここにファイルをドロップするか、<link>クリックして参照</link>",
+        "dropOrBrowse_multiple": "ここにファイルをドロップするか、<link>クリックして参照</link>",
+        "andMore_other": "ほか {{count}} 件",
+        "changeFile": "ファイルを変更"
+    },
+    "fileUpload": {
+        "heading": "添付ファイル",
+        "uploading": "アップロード中 ({{position}} / {{total}})",
+        "bytesProgress": "{{loaded}} / {{total}}",
+        "uploadedCount_other": "{{count}} 件アップロード済み",
+        "failedCount_other": "{{count}} 件失敗",
+        "skippedCount_other": "{{count}} 件スキップ",
+        "cancelledCount_other": "{{count}} 件キャンセル",
+        "filesSummary_other": "{{formattedCount}} 個のファイル • {{size}}",
+        "clearAll": "すべてクリア",
+        "remove": "{{name}} を削除",
+        "cancelUpload": "{{name}} のアップロードをキャンセル",
+        "uploadProgress": "{{name}} のアップロードの進捗",
+        "status": {
+            "uploaded": "アップロード済み",
+            "failed": "失敗",
+            "cancelled": "キャンセル済み",
+            "skipped": "スキップ (添付ファイルが既に存在します)"
+        },
+        "showAll_other": "{{count}} 個のファイルをすべて表示"
+    },
+    "form": {
+        "hidePassword": "パスワードを非表示",
+        "showPassword": "パスワードを表示",
+        "enterPath": "パスを入力"
+    },
+    "formCollectionsSelect": {
+        "selectedCollections": "選択したコレクション",
+        "allCollections": "すべてのコレクション",
+        "placeholder_creatable": "コレクションを選択 (または新しいコレクションを入力)",
+        "placeholder_existing": "コレクションを選択",
+        "addAll": "すべて追加",
+        "removeAll": "すべて削除",
+        "empty": "コレクションが選択されていません"
+    },
+    "formEncryption": {
+        "imageAlt": "暗号化",
+        "title": "保存データの暗号化",
+        "keyLabel": "キー (Base64 エンコード)",
+        "regenerateKey": "キーを再生成",
+        "copied": "暗号化キーのデータをクリップボードにコピーしました",
+        "download": "暗号化キーをダウンロード",
+        "print": "暗号化キーを印刷",
+        "saveWarning": "キーは安全な場所に保存してください。キーは再度表示されません。このキーを紛失すると、データにアクセスできなくなるおそれがあります。",
+        "qrCodeInfo": "QR コード形式の暗号化キーです。モバイル端末へ簡単にコピーできます。",
+        "whatsThis": "これは何ですか？",
+        "savedConfirmation": "暗号化キーを保存しました",
+        "invalidKey": "暗号化キーが無効です"
+    },
+    "licenseRestrictedBadge": {
+        "productionPlan": "Production プランで利用可能",
+        "professionalOrAbove": "Professional 以上のライセンスで利用可能",
+        "enterprise": "Enterprise ライセンスで利用可能",
+        "enterpriseAi": "RavenDB AI ライセンスで利用可能"
+    },
+    "licenseRestrictedMessage": {
+        "licensingOptions": "ライセンスのオプション"
+    },
+    "loadError": {
+        "title": "データの読み込みエラー"
+    },
+    "loadingView": {
+        "loading": "読み込み中"
+    },
+    "locationDistribution": {
+        "seeDetails": "詳細を表示"
+    },
+    "locationSpecificDetails": {
+        "shard": "シャード",
+        "shardAlt": "シャード番号",
+        "node": "ノード",
+        "nodeAlt": "ノードタグ"
+    },
+    "location": {
+        "node": "ノード {{nodeTag}}",
+        "orchestrator": "オーケストレーター",
+        "shard": "シャード {{shardNumber}}"
+    },
+    "namedProgress": {
+        "title_completed": "すべての項目を処理しました ({{processed}})",
+        "title_inProgress": "{{total}} 件中 {{processed}} 件を処理 (残り {{remaining}} 件)"
+    },
+    "runScriptButton": {
+        "keys": {
+            "ctrl": "ctrl",
+            "enter": "enter"
+        }
+    },
+    "splashScreen": {
+        "loading": "読み込み中..."
+    }
+}

@@ -1,0 +1,45 @@
+{
+  "title": "伺服器層級用戶端組態",
+  "loadError": "無法載入用戶端全域組態",
+  "identityPartsSeparator": {
+    "label": "識別值部分分隔符號",
+    "info": "設定自動產生的文件 ID（<i>Identity</i>、<i>HiLo</i> 和 <i>Server-side</i>）的預設分隔符號。<br/>可使用除 <code>'|'</code>（豎線）以外的任意字元。",
+    "placeholder": "'/'（預設）"
+  },
+  "maximumNumberOfRequests": {
+    "label": "每個 Session 的最大請求數",
+    "info": "設定此數值可限制用戶端 API 中每個 Session 的請求數（<code>Reads</code> 和 <code>Writes</code>）。",
+    "placeholder": "30（預設）"
+  },
+  "loadBalancing": {
+    "heading": "用戶端請求負載平衡",
+    "tutorialTitle": "前往說明文件",
+    "tutorialLink": "負載平衡教學課程"
+  },
+  "loadBalanceBehavior": {
+    "label": "負載平衡行為",
+    "info": "設定 <strong>Read</strong> 和 <strong>Write</strong> 請求的負載平衡方式。",
+    "noneItem": "<code>None</code><br/><strong>Read</strong> 請求：用戶端存取的節點取決於讀取均衡行為組態。<br/><strong>Write</strong> 請求：將傳送到偏好節點。",
+    "sessionContextItem": "<code>Use session context</code><br/>分配了相同上下文的 Session，其所有 <strong>Read 和 Write</strong> 請求都會路由到同一個節點。<br/>Session 上下文由上下文字串（由用戶端提供）和可選的種子經雜湊計算得出。"
+  },
+  "seed": {
+    "label": "種子",
+    "info": "可選的種子數值。<br/>用於對 Session 上下文進行雜湊計算。",
+    "placeholder": "0（預設）"
+  },
+  "readBalanceBehavior": {
+    "label": "讀取均衡行為",
+    "info": "設定用戶端透過 <code>Read</code> 請求存取節點時使用的讀取均衡方式。<br/><code>Write</code> 請求會傳送到偏好節點。"
+  },
+  "about": {
+    "thisView": "這是<strong>伺服器層級用戶端組態</strong>檢視。<br/>此處可用的用戶端組態選項適用於與叢集中任何資料庫通訊的所有用戶端。",
+    "perDatabase": "這些值可以在<strong>資料庫用戶端組態</strong>檢視中依資料庫自訂。",
+    "override": "在此檢視中設定伺服器上的用戶端組態，將<strong>覆寫</strong>用戶端的現有設定，這些設定最初由用戶端程式碼設定。",
+    "nextRequest": "修改伺服器的用戶端組態後，正在執行的用戶端會在下次向伺服器發出請求時收到更新後的設定。",
+    "dynamicControl": "這樣管理員即使在用戶端啟動執行之後，也能<strong>動態控制用戶端行為</strong>。例如，可以根據系統需求的變化，即時調整用戶端請求的負載平衡。",
+    "docsLink": "說明文件 - 用戶端組態"
+  },
+  "featureAvailability": {
+    "clientConfiguration": "用戶端組態"
+  }
+}

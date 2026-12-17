@@ -1,0 +1,59 @@
+{
+  "title": "Benutzerdefinierte Sorter",
+  "shardedNotAvailable": "Benutzerdefinierte Sorter sind für Datenbanken mit <icon/> Sharding nicht verfügbar",
+  "addButton": "Benutzerdefinierten Sorter hinzufügen",
+  "addButtonLimitPopover_database": "Die Datenbank hat die maximal zulässige Anzahl benutzerdefinierter Sorter pro Datenbank erreicht.<br/> Löschen Sie nicht verwendete Sorter oder <a>aktualisieren Sie Ihre Lizenz</a>",
+  "addButtonLimitPopover_cluster": "Der Cluster hat die maximal zulässige Anzahl benutzerdefinierter Sorter pro Cluster erreicht.<br/> Löschen Sie nicht verwendete Sorter oder <a>aktualisieren Sie Ihre Lizenz</a>",
+  "databaseLimitAlert_limitReached": "Die Datenbank hat die von Ihrer Lizenz erlaubte <strong>maximale Anzahl benutzerdefinierter Sorter</strong> pro Datenbank erreicht <strong>({{used}}/{{limit}})</strong><br/> Löschen Sie nicht verwendete Sorter oder <strong><a>aktualisieren Sie Ihre Lizenz</a></strong>",
+  "databaseLimitAlert_closeToLimit": "Die Datenbank nähert sich der von Ihrer Lizenz erlaubten <strong>maximalen Anzahl benutzerdefinierter Sorter</strong> pro Datenbank <strong>({{used}}/{{limit}})</strong><br/> Löschen Sie nicht verwendete Sorter oder <strong><a>aktualisieren Sie Ihre Lizenz</a></strong>",
+  "clusterLimitAlert_limitReached": "Der Cluster hat die von Ihrer Lizenz erlaubte <strong>maximale Anzahl benutzerdefinierter Sorter</strong> pro Cluster erreicht <strong>({{used}}/{{limit}})</strong><br/> Löschen Sie nicht verwendete Sorter oder <strong><a>aktualisieren Sie Ihre Lizenz</a></strong>",
+  "clusterLimitAlert_closeToLimit": "Der Cluster nähert sich der von Ihrer Lizenz erlaubten <strong>maximalen Anzahl benutzerdefinierter Sorter</strong> pro Cluster <strong>({{used}}/{{limit}})</strong><br/> Löschen Sie nicht verwendete Sorter oder <strong><a>aktualisieren Sie Ihre Lizenz</a></strong>",
+  "databaseHeading": "Benutzerdefinierte Sorter der Datenbank",
+  "serverWideHeading": "Serverweite benutzerdefinierte Sorter",
+  "serverWideLinkTitle": "Zur Ansicht der serverweiten benutzerdefinierten Sorter wechseln",
+  "loadError": "Die benutzerdefinierten Sorter konnten nicht geladen werden.",
+  "empty": "Es sind keine benutzerdefinierten Sorter definiert",
+  "serverWideEmpty": "Es sind keine serverweiten benutzerdefinierten Sorter definiert",
+  "item": {
+    "newNameFallback": "Name des neuen Sorters",
+    "overridesServerWide": "Dieser Sorter der Datenbank überschreibt den serverweiten Sorter mit demselben Namen.",
+    "testDisabledPopover": "Beenden Sie zum Testen zuerst den Bearbeitungsmodus",
+    "exitTestTitle": "Testmodus beenden",
+    "testTitle": "Benutzerdefinierten Sorter testen",
+    "saveButton": "Änderungen speichern",
+    "discardButton": "Verwerfen",
+    "editDisabledPopover": "Beenden Sie zum Bearbeiten zuerst den Testmodus",
+    "editTitle": "Benutzerdefinierten Sorter bearbeiten",
+    "deleteTitle": "Benutzerdefinierten Sorter löschen",
+    "nameLabel": "Name",
+    "namePlaceholder": "Namen des Sorters eingeben",
+    "loadFromFile": "Aus Datei laden"
+  },
+  "test": {
+    "runButton": "Test ausführen",
+    "rqlLabel": "Test-RQL eingeben:",
+    "resultsHeading": "Testergebnisse",
+    "resultsLimit": "Es werden bis zu 128 Ergebnisse angezeigt",
+    "resultsTab": "Ergebnisse",
+    "diagnosticsTab": "Diagnose",
+    "messageColumn": "Meldung"
+  },
+  "featureAvailability": {
+    "limitPerDatabase": "Limit pro Datenbank",
+    "limitPerCluster": "Limit pro Cluster",
+    "serverWide": "Serverweite benutzerdefinierte Sorter"
+  },
+  "about": {
+    "intro": "Mit einem <strong>benutzerdefinierten Sorter</strong> legen Sie fest, wie Dokumente in den Abfrageergebnissen<br/> nach Ihren eigenen Anforderungen angeordnet werden.",
+    "inThisView": "<strong>In dieser Ansicht</strong> können Sie eigene Sorter hinzufügen:",
+    "databaseScopeItem": "Die hier hinzugefügten benutzerdefinierten Sorter können nur in Abfragen dieser Datenbank verwendet werden.",
+    "serverWideScopeItem": "Die aufgeführten serverweiten benutzerdefinierten Sorter können auch in dieser Datenbank verwendet werden.",
+    "testItem": "Die benutzerdefinierten Sorter lassen sich in dieser Ansicht mit einer Beispielabfrage testen.",
+    "coraxItem": "Hinweis: Benutzerdefinierte Sorter werden bei Abfragen von Corax-Indizes nicht unterstützt.",
+    "provideCode": "Geben Sie <code>C#</code>-Code in der Editoransicht an oder laden Sie ihn aus einer Datei hoch:",
+    "nameItem": "Der Name des Sorters muss mit dem Klassennamen des Sorters in Ihrem Code übereinstimmen.",
+    "inheritItem": "Erben Sie von <code>Lucene.Net.Search.FieldComparator</code>",
+    "compilableItem": "Der Code muss kompilierbar sein und alle erforderlichen <code>using</code>-Anweisungen enthalten.",
+    "docsLink": "Dokumentation - Benutzerdefinierte Sorter"
+  }
+}

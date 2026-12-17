@@ -1,0 +1,50 @@
+{
+  "autoComplete": {
+    "suggestion": "sugerencia",
+    "methodicalSyntaxNotSupported": "La sintaxis de métodos no se admite"
+  },
+  "definition": {
+    "reduceEmpty": "La función reduce está vacía",
+    "referenceCollectionSameAsOutput": "El nombre de la colección de referencia no puede ser el mismo que el de la colección de salida de reduce."
+  },
+  "fieldOptions": {
+    "yes": "Sí",
+    "no": "No",
+    "inherit": "Heredar ({{value}})",
+    "termVector": {
+      "no": "No",
+      "withOffsets": "Con desplazamientos",
+      "withPositions": "Con posiciones",
+      "withPositionsAndOffsets": "Con posiciones y desplazamientos",
+      "yes": "Sí"
+    },
+    "indexing": {
+      "default": "Predeterminado",
+      "no": "No",
+      "exact": "Exacto",
+      "search": "Búsqueda",
+      "searchImplied": "Búsqueda (implícita)"
+    },
+    "analyzer": {
+      "usedWithExact": "{{analyzer}} se usa al seleccionar Indexing.Exact. Para establecer otro analizador, selecciona primero la opción “Indexing.Search”.",
+      "usedWithDefault": "{{analyzer}} se usa al seleccionar Indexing.Default. Para establecer otro analizador, selecciona primero la opción “Indexing.Search”.",
+      "searchImplied": "No se puede editar el analizador cuando la búsqueda es implícita"
+    },
+    "indexOrStore": "“Indexing” y “Store” no pueden estar en “No” a la vez. Un campo debe estar indexado o almacenado."
+  },
+  "spatial": {
+    "precisionAtEquator_kilometers": "Precisión en el ecuador; X: {{x}}, Y: {{y}} kilómetros",
+    "precisionAtEquator_miles": "Precisión en el ecuador; X: {{x}}, Y: {{y}} millas",
+    "precision": "Precisión; X: {{x}}, Y: {{y}}"
+  },
+  "vector": {
+    "invalidDestinationType": "El tipo de embedding de destino no es válido para el tipo de embedding de origen seleccionado.",
+    "dimensionsSetByEmbedder": "Las dimensiones las establece internamente el generador de embeddings.",
+    "dimensionsPositive": "El número de dimensiones del vector debe ser positivo.",
+    "edgesPositive": "El número de aristas debe ser positivo.",
+    "candidatesPositive": "El número de nodos candidatos debe ser positivo."
+  },
+  "testIndex": {
+    "entryPreview": "Vista previa de la entrada"
+  }
+}

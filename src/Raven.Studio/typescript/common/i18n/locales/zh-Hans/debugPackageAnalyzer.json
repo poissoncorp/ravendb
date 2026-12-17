@@ -1,0 +1,626 @@
+{
+  "title": "调试包分析器",
+  "description": "检查调试包，找出服务器存在的问题",
+  "packageSummary": {
+    "created": "创建于 {{created}}",
+    "reset": "重置"
+  },
+  "analysisInProgress": "正在分析",
+  "notAvailable": "不适用",
+  "yes": "是",
+  "no": "否",
+  "nodeName": "节点 {{nodeTag}}",
+  "taskTypes": {
+    "externalReplication": "外部复制",
+    "replicationHub": "Replication Hub",
+    "replicationSink": "Replication Sink",
+    "queueEtl": "队列 ETL",
+    "queueSink": "队列 Sink",
+    "azureQueueStorageEtl": "Azure Queue Storage ETL",
+    "amazonSqsEtl": "Amazon SQS ETL",
+    "kafkaSink": "Kafka Sink",
+    "rabbitMqSink": "RabbitMQ Sink",
+    "azureServiceBusSink": "Azure Service Bus Sink",
+    "cdcSink": "CDC Sink",
+    "backup": "备份",
+    "subscription": "订阅",
+    "embeddingsGeneration": "嵌入生成",
+    "genAi": "GenAI"
+  },
+  "analysisError": {
+    "title": "无法分析调试包",
+    "unknownError": "分析调试包时发生未知错误。",
+    "notAnalyzable": "无法分析此包，它可能已损坏或不受支持。",
+    "tryAnotherPackage": "尝试其他包",
+    "exceptionDetails_show": "显示异常详细信息",
+    "exceptionDetails_hide": "隐藏异常详细信息"
+  },
+  "analysisView": {
+    "navigation": "分析导航",
+    "expandAllNodeRows": "展开所有节点行",
+    "scopes": {
+      "cluster": "集群",
+      "node": "节点",
+      "database": "数据库"
+    },
+    "selectNode": "选择节点",
+    "nodeIssuesTitle": "所选节点的问题",
+    "selectDatabase": "选择数据库",
+    "databaseIssuesTitle": "所选数据库的问题",
+    "singleNodeDatabase": "此数据库的数据仅位于一个节点上",
+    "sections": {
+      "analysisErrors": "分析错误",
+      "analysisResults": "分析结果",
+      "clusterOverview": "集群概览",
+      "resourceUsage": "资源使用情况",
+      "databasesOverview": "数据库概览",
+      "storagePerDatabase": "各数据库存储",
+      "indexingPerNode": "各节点索引",
+      "ongoingTasks": "持续任务",
+      "clusterDebug": "集群调试",
+      "clusterObserverDecisions": "集群观察者决策",
+      "nodeOverview": "节点概览",
+      "performanceMetrics": "性能指标"
+    },
+    "noDatabases": "调试包中没有数据库"
+  },
+  "analysisErrors": {
+    "title": "分析器无法处理调试包的一部分",
+    "failed_other": "{{count}} 个组件分析失败，部分结果可能不完整。",
+    "details_show": "显示详细信息",
+    "details_hide": "隐藏详细信息",
+    "columns": {
+      "node": "节点",
+      "component": "组件",
+      "severity": "严重程度",
+      "message": "消息"
+    },
+    "severity_Error": "错误",
+    "severity_Warning": "警告",
+    "severity_Info": "信息",
+    "severity_None": "无",
+    "viewException": "查看异常",
+    "exceptionTitle": "节点 {{nodeTag}} 上的 {{component}}"
+  },
+  "analysisVerdict": {
+    "needsAttention": "需要关注",
+    "reviewRecommended": "建议检查",
+    "informational": "仅供参考",
+    "healthy": "正常",
+    "noIssues": "此调试包中未发现问题",
+    "errors_other": "{{count}} 个错误",
+    "warnings_other": "{{count}} 个警告",
+    "info_other": "{{count}} 条信息",
+    "findings_other": "{{count}} 项发现：{{details}}"
+  },
+  "analysisResults": {
+    "title": "分析结果",
+    "filterByCategory": "按问题类别筛选",
+    "filterByScope": "按范围筛选",
+    "all": "全部",
+    "category_General": "常规",
+    "category_Cluster": "集群",
+    "category_Server": "服务器",
+    "category_Database": "数据库",
+    "category_Indexes": "索引",
+    "category_None": "无",
+    "scopes": {
+      "clusterWide": "集群范围",
+      "node": "节点",
+      "database": "数据库"
+    },
+    "empty": "没有符合所选筛选条件的分析结果",
+    "group_error": "错误",
+    "group_warning": "警告",
+    "group_info": "信息提示",
+    "group_misc": "其他",
+    "showAll_error_other": "显示全部 {{count}} 个错误",
+    "showAll_warning_other": "显示全部 {{count}} 个警告",
+    "showAll_info_other": "显示全部 {{count}} 条信息提示",
+    "showAll_misc_other": "显示全部 {{count}} 项其他",
+    "showLess": "收起",
+    "recommendedAction": "建议操作：",
+    "showMore": "展开",
+    "clusterWide": "集群范围"
+  },
+  "clusterOverview": {
+    "title": "集群概览",
+    "empty": "调试包中没有集群概览数据",
+    "stats": {
+      "nodesStatus": "节点状态",
+      "nodesStatusValue": "{{online}}/{{total}} 在线",
+      "leaderNode": "Leader 节点",
+      "clusterUptime": "集群运行时间",
+      "totalDatabases": "数据库总数",
+      "licenseTier": "许可证级别"
+    },
+    "columns": {
+      "nodeTag": "节点标签",
+      "role": "角色",
+      "type": "类型",
+      "os": "操作系统",
+      "serverVersion": "服务器版本",
+      "uptime": "运行时间"
+    },
+    "roles": {
+      "offline": "离线",
+      "leader": "Leader",
+      "follower": "Follower",
+      "candidate": "Candidate",
+      "passive": "Passive"
+    }
+  },
+  "resourceUsage": {
+    "title": "资源使用情况",
+    "empty": "调试包中没有资源数据",
+    "columns": {
+      "node": "节点",
+      "processCpu": "进程 CPU",
+      "machineCpu": "机器 CPU",
+      "cores": "核心",
+      "workingSet": "工作集",
+      "availableMemory": "可用内存",
+      "dirtyMemory": "脏内存",
+      "lastGc": "最近一次 GC",
+      "gcPause": "GC 暂停"
+    },
+    "gcGeneration": "第 {{generation}} 代"
+  },
+  "nodeTable": {
+    "collapse": "收起",
+    "expand": "展开",
+    "valuesDiffer": "各节点的数据不同，展开查看详细信息"
+  },
+  "databasesOverview": {
+    "title": "数据库概览",
+    "summary": {
+      "total_other": "总计",
+      "online_other": "在线",
+      "disabled_other": "已禁用"
+    },
+    "empty": "调试包中没有数据库",
+    "columns": {
+      "database": "数据库",
+      "node": "节点",
+      "documents": "文档",
+      "indexes": "索引",
+      "indexingErrors": "索引错误",
+      "ongoingTasks": "持续任务",
+      "replicationFactor": "复制因子",
+      "state": "状态"
+    },
+    "partiallyOnline": "{{online}}/{{total}} 在线",
+    "disabled": "已禁用",
+    "online": "在线"
+  },
+  "storagePerDatabase": {
+    "title": "各数据库存储",
+    "empty": "调试包中没有存储数据",
+    "columns": {
+      "database": "数据库",
+      "node": "节点",
+      "data": "数据",
+      "temp": "临时",
+      "total": "总计"
+    }
+  },
+  "indexingPerNode": {
+    "title": "各节点索引",
+    "empty": "调试包中没有索引数据",
+    "columns": {
+      "node": "节点",
+      "indexed": "已索引/秒",
+      "mapped": "已 Map/秒",
+      "reduced": "已 Reduce/秒"
+    }
+  },
+  "ongoingTasks": {
+    "title": "持续任务",
+    "empty": "调试包中没有持续任务",
+    "columns": {
+      "task": "任务",
+      "node": "节点",
+      "count": "数量"
+    }
+  },
+  "clusterRaftDebug": {
+    "loading": "正在加载集群 Raft 日志...",
+    "empty": "调试包中没有集群 Raft 日志",
+    "title": "集群调试",
+    "nodeName": "节点 {{nodeTag}}",
+    "summary": {
+      "title": "摘要",
+      "rolePhase": "角色 / 阶段",
+      "rolePhaseInfoRole": "节点的角色：<br/>（<i>Leader、Follower、Candidate 或 Passive</i>）。",
+      "rolePhaseInfoPhase": "Follower 还会显示其当前阶段：<br/>（<i>Initial、Negotiation、Snapshot 或 Steady</i>）。",
+      "progress": "进度",
+      "progressInfo": "节点上已提交的 Raft 命令占日志中命令总数的百分比。",
+      "progressDetails": "首个条目索引：<strong>{{firstEntryIndex}}</strong><br/>最后提交索引：<strong>{{commitIndex}}</strong><br/>最后日志条目索引：<strong>{{lastLogEntryIndex}}</strong>",
+      "queueSize": "队列大小",
+      "queueSizeInfo": "节点上尚待提交的 Raft 命令数量。",
+      "lastCommitIndex": "最后提交索引",
+      "lastCommitIndexInfo": "节点上最后一条已提交的 Raft 命令的索引。",
+      "noCommitsWarning": "<prefix><icon/>警告：</prefix><span>超过 2 分钟没有提交</span>",
+      "lastCommittedDate": "最后提交时间",
+      "lastCommittedDateInfo": "节点上最后一条 Raft 命令的提交时间。",
+      "lastAppendDate": "最后追加时间",
+      "lastAppendDateInfo": "最后一条命令追加到 Raft 日志的时间。",
+      "localVersion": "本地版本",
+      "localVersionInfoCommands": "每条 Raft 命令都有一个 ID 编号（不是日志索引）。较新的 RavenDB 版本可能引入版本号更高的命令，运行旧版本的节点无法识别这些命令。",
+      "localVersionInfoValue": "此值表示该节点已知的最高 Raft 命令版本号。",
+      "connection": "连接",
+      "connectionInfo": "节点与集群中其他节点的连接状态。",
+      "criticalError": "集群严重错误",
+      "criticalErrorPill": "严重错误"
+    },
+    "logEntries": {
+      "title": "日志条目",
+      "empty": "未捕获此节点的日志条目",
+      "captured_all": "已捕获 {{captured}} / 共 {{total}}",
+      "captured_truncated": "已捕获 {{captured}} / 共 {{total}}（显示最近 {{limit}} 条）",
+      "columns": {
+        "index": "索引",
+        "commandType": "命令类型",
+        "created": "创建时间",
+        "size": "大小",
+        "term": "任期",
+        "status": "状态"
+      },
+      "statusCommitted": "已提交",
+      "statusAppended": "已追加"
+    }
+  },
+  "clusterObserverDecisions": {
+    "title": "集群观察者决策",
+    "loading": "正在加载集群观察者决策...",
+    "empty": "调试包中没有集群观察者决策",
+    "stats": {
+      "leaderNode": "Leader 节点",
+      "term": "任期",
+      "iteration": "迭代",
+      "observer": "观察者",
+      "suspended": "已暂停",
+      "running": "运行中"
+    },
+    "log": {
+      "title": "决策日志",
+      "latestShown": "显示最近 {{limit}} 条",
+      "empty": "未捕获此节点的观察者决策",
+      "columns": {
+        "date": "日期",
+        "database": "数据库",
+        "message": "消息"
+      }
+    }
+  },
+  "databaseContext": {
+    "empty": "调试包中没有 {{database}} 的数据",
+    "nodeHeading": "节点 <pill/>",
+    "groups": {
+      "global": "全局",
+      "nodeScoped": "节点范围"
+    },
+    "overview": {
+      "title": "数据库概览",
+      "empty": "调试包中没有数据库概览数据",
+      "nodeStatus": "节点状态",
+      "nodeStatusDisabled": "已禁用",
+      "nodeStatusOnline": "在线",
+      "nodeStatusOffline": "离线",
+      "documents": "文档",
+      "indexes": "索引",
+      "indexingErrors": "索引错误",
+      "ongoingTasks": "持续任务",
+      "alerts": "告警",
+      "performanceHints": "性能提示",
+      "lastBackup": "上次备份",
+      "lastBackupNever": "从未"
+    },
+    "storage": {
+      "title": "存储概览",
+      "dataSize": "数据大小",
+      "tempSize": "临时大小",
+      "totalSize": "总大小",
+      "empty": "调试包中没有存储数据"
+    },
+    "sections": {
+      "statistics": "统计信息",
+      "indexStats": "索引统计信息",
+      "indexingPerformance": "索引性能",
+      "indexDefinitions": "索引定义",
+      "indexErrors": "索引错误",
+      "ongoingTasks": "持续任务",
+      "settings": "设置"
+    }
+  },
+  "databaseStats": {
+    "title": "统计信息",
+    "loading": "正在加载节点 {{node}} 的统计信息...",
+    "loadError": "无法加载节点 {{node}} 的统计信息。调试包可能不包含此数据库的统计信息，或报告已过期。",
+    "empty": "没有节点 {{node}} 上 {{database}} 的统计信息",
+    "documents": "文档",
+    "indexes": "索引",
+    "attachments": "附件",
+    "revisions": "修订",
+    "conflicts": "冲突",
+    "tombstones": "墓碑",
+    "counters": "计数器",
+    "timeSeriesSegments": "时间序列段",
+    "sizeOnDisk": "磁盘大小",
+    "tempBuffers": "临时缓冲区",
+    "databaseId": "数据库 ID",
+    "lastIndexingTime": "上次索引时间",
+    "never": "从未",
+    "architecture": "架构",
+    "architecture64Bit": "64 位",
+    "architecture32Bit": "32 位",
+    "changeVector": "Change Vector",
+    "staleIndexes_other": "陈旧索引（{{count}}）"
+  },
+  "indexStats": {
+    "title": "索引统计信息",
+    "loading": "正在加载节点 {{node}} 的索引...",
+    "loadError": "无法加载节点 {{node}} 的索引统计信息。调试包可能不包含此数据库的索引数据，或报告已过期。",
+    "empty": "没有节点 {{node}} 上 {{database}} 的索引",
+    "columns": {
+      "index": "索引",
+      "state": "状态",
+      "priority": "优先级",
+      "type": "类型",
+      "entries": "条目",
+      "errors": "错误",
+      "stale": "陈旧",
+      "lockMode": "锁定模式"
+    },
+    "stale": "陈旧",
+    "upToDate": "最新",
+    "states": {
+      "error": "错误",
+      "disabled": "已禁用",
+      "idle": "空闲",
+      "normal": "正常"
+    }
+  },
+  "indexingPerformance": {
+    "title": "索引性能",
+    "description": "在索引性能查看器中打开调试包中的交互式索引性能时间线。",
+    "open": "在索引性能查看器中打开",
+    "databaseMissing": "此服务器上不存在数据库“{{database}}”。请创建名为“{{database}}”的空数据库，以打开其索引性能时间线。"
+  },
+  "indexDefinitions": {
+    "title": "索引定义",
+    "collapseAll": "全部收起",
+    "expandAll": "全部展开",
+    "loading": "正在加载节点 {{node}} 的索引定义...",
+    "loadError": "无法加载节点 {{node}} 的索引定义。调试包可能不包含此数据库的索引定义，或报告已过期。",
+    "empty": "没有节点 {{node}} 上 {{database}} 的索引定义",
+    "indexType": {
+      "map": "索引类型：Map",
+      "mapReduce": "索引类型：Map-Reduce",
+      "autoMap": "索引类型：Auto Map（由 RavenDB 自动创建）",
+      "autoMapReduce": "索引类型：Auto Map-Reduce（由 RavenDB 自动创建）",
+      "javaScriptMap": "索引类型：Map（JavaScript）",
+      "javaScriptMapReduce": "索引类型：Map-Reduce（JavaScript）",
+      "faulty": "索引类型：故障，索引处于错误状态"
+    },
+    "sourceType": {
+      "documentsTitle": "源类型：文档",
+      "documents": "文档",
+      "timeSeriesTitle": "源类型：时间序列",
+      "timeSeries": "时间序列",
+      "countersTitle": "源类型：计数器",
+      "counters": "计数器"
+    },
+    "outputTo": "输出到 {{collection}}",
+    "priorityTitle": "索引调度优先级",
+    "priority": {
+      "low": "低",
+      "normal": "正常",
+      "high": "高"
+    },
+    "lockModeTitle": "索引锁定模式",
+    "lockMode": {
+      "lockedIgnore": "已锁定（忽略）",
+      "lockedError": "已锁定（错误）",
+      "unlocked": "未锁定"
+    },
+    "collapse": "收起",
+    "expand": "展开",
+    "details": {
+      "referencesCollection": "引用集合",
+      "outputReferencePattern": "输出引用模式",
+      "reduceOutputIndex": "Reduce 输出索引",
+      "deploymentMode": "部署模式",
+      "archivedData": "已归档数据",
+      "compoundFields": "复合字段",
+      "additionalAssemblies": "附加程序集"
+    },
+    "map_single": "Map",
+    "map_numbered": "Map {{number}}",
+    "reduce": "Reduce",
+    "fields": {
+      "title_other": "字段（{{count}}）",
+      "field": "字段",
+      "indexing": "索引",
+      "storage": "存储",
+      "analyzer": "分析器",
+      "suggestions": "建议",
+      "termVector": "词项向量"
+    },
+    "additionalSources": "附加源",
+    "configuration": "配置"
+  },
+  "indexErrors": {
+    "title": "索引错误",
+    "loadError": "无法加载节点 {{node}} 上 {{database}} 的索引错误。分析报告可能已在服务器上过期（请重新上传调试包以检查），或未捕获此数据库的索引数据。",
+    "empty": "没有节点 {{node}} 上 {{database}} 的索引错误"
+  },
+  "databaseOngoingTasks": {
+    "title": "持续任务",
+    "loading": "正在加载持续任务...",
+    "empty": "调试包中没有 {{database}} 的持续任务",
+    "emptyOnNode": "节点 {{nodeTag}} 上没有运行 {{database}} 的持续任务",
+    "summary": {
+      "onNode_other": "位于节点 {{nodeTag}}",
+      "total_other": "总计",
+      "active_other": "活动",
+      "disabled_other": "已禁用"
+    },
+    "columns": {
+      "task": "任务",
+      "name": "名称",
+      "responsibleNode": "负责节点",
+      "state": "状态"
+    },
+    "pinned": "（已固定）",
+    "notAssigned": "未分配",
+    "states": {
+      "error": "错误",
+      "active": "活动",
+      "disabled": "已禁用",
+      "partiallyEnabled": "部分启用"
+    }
+  },
+  "databaseSettings": {
+    "title": "设置",
+    "showDefaults": "显示默认值",
+    "shownOfTotal": "{{shown}} / {{total}}",
+    "loading": "正在加载节点 {{node}} 的配置...",
+    "loadError": "无法加载节点 {{node}} 的配置。调试包可能不包含此数据库的设置，或报告已过期。",
+    "empty": "没有节点 {{node}} 上 {{database}} 的配置设置",
+    "noCustomized": "没有自定义设置，全部为默认值",
+    "columns": {
+      "key": "键",
+      "category": "类别",
+      "origin": "来源",
+      "effectiveValue": "生效值"
+    },
+    "origins": {
+      "database": "数据库",
+      "server": "服务器",
+      "default": "默认"
+    },
+    "securedValue": "[已保护]"
+  },
+  "nodeOverview": {
+    "title": "节点概览",
+    "nodeHeading": "节点 <pill/>",
+    "nodeStatus": "节点状态",
+    "online": "在线",
+    "state": "状态",
+    "type": "类型",
+    "os": "操作系统",
+    "serverVersion": "服务器版本",
+    "uptime": "运行时间"
+  },
+  "performanceMetrics": {
+    "title": "性能指标",
+    "tabs": {
+      "cpu": "CPU",
+      "memory": "内存",
+      "gc": "GC",
+      "network": "网络",
+      "threads": "线程"
+    },
+    "openStackTraces": "在堆栈跟踪查看器中打开",
+    "durationMs": "{{duration}} 毫秒",
+    "cpu": {
+      "empty": "调试包中没有 CPU 数据",
+      "processCpu": "进程 CPU",
+      "machineCpu": "机器 CPU",
+      "averageCpu": "平均 CPU",
+      "kernelTime": "内核时间",
+      "cores": "核心",
+      "utilizedCores": "已使用的核心",
+      "topCurrentThreads": "当前 CPU 使用率最高的线程",
+      "topOverallThreads": "总体 CPU 使用率最高的线程",
+      "threadColumn": "线程"
+    },
+    "memory": {
+      "empty": "调试包中没有内存数据",
+      "workingSet": "工作集",
+      "physicalMemory": "物理内存",
+      "availableMemory": "可用内存",
+      "availableForProcessing": "可用于处理",
+      "dirtyMemory": "脏内存",
+      "memoryMapped": "内存映射",
+      "columns": {
+        "metric": "指标",
+        "value": "值"
+      },
+      "metrics": {
+        "managedAllocations": "托管分配",
+        "luceneManagedTermCache": "Lucene 托管分配（词项缓存）",
+        "unmanagedAllocations": "非托管分配",
+        "encryptionBuffersInUse": "使用中的加密缓冲区",
+        "encryptionBuffersPool": "加密缓冲池",
+        "encryptionLockedMemory": "加密锁定内存",
+        "luceneUnmanagedSorting": "Lucene 非托管分配（排序）",
+        "luceneUnmanagedTermCache": "Lucene 非托管分配（词项缓存）"
+      }
+    },
+    "gc": {
+      "empty": "调试包中没有 GC 数据",
+      "lastGeneration": "最近一次 GC 代数",
+      "generation": "第 {{generation}} 代",
+      "gcIndex": "GC 索引",
+      "pauseTime": "暂停时间",
+      "totalHeapAfter": "回收后堆总量",
+      "concurrent": "并发",
+      "compacted": "已压实",
+      "heapByGeneration": "按代划分的堆",
+      "columns": {
+        "generation": "代",
+        "sizeBefore": "回收前大小",
+        "sizeAfter": "回收后大小",
+        "fragmentationBefore": "回收前碎片",
+        "fragmentationAfter": "回收后碎片"
+      },
+      "largeObjectHeap": "大对象堆",
+      "pinnedObjectHeap": "固定对象堆",
+      "pauseDurations": "暂停时长：{{durations}}"
+    },
+    "network": {
+      "loading": "正在加载节点 {{nodeTag}} 的网络信息...",
+      "loadError": "无法加载节点 {{nodeTag}} 的网络信息。分析报告可能已在服务器上过期（请重新上传调试包以检查），或未捕获此数据。",
+      "empty": "调试包中没有网络数据",
+      "activeTcpConnections": "活动的 TCP 连接",
+      "connectionStates": "连接状态",
+      "tcpEmpty": "调试包中没有 TCP 连接数据",
+      "tcpColumns": {
+        "tcpState": "TCP 状态",
+        "connections": "连接数",
+        "topRemoteEndpoints": "主要远程端点"
+      },
+      "pingTitle": "节点间 Ping（来自节点 {{nodeTag}}）",
+      "pingEmpty": "调试包中没有 Ping 测试数据",
+      "pingColumns": {
+        "targetNode": "目标节点",
+        "setupAlive": "Setup-alive",
+        "tcpPing": "TCP Ping",
+        "status": "状态"
+      },
+      "pingError": "错误",
+      "pingOk": "正常"
+    },
+    "threads": {
+      "loading": "正在加载节点 {{nodeTag}} 的线程...",
+      "loadError": "无法加载节点 {{nodeTag}} 的线程。分析报告可能已在服务器上过期（请重新上传调试包以检查），或未捕获此数据。",
+      "empty": "调试包中没有线程数据",
+      "processCpu": "进程 CPU",
+      "threadsCount": "线程",
+      "dedicatedThreads": "专用线程",
+      "activeCores": "活动核心",
+      "noThreads": "调试包中没有线程",
+      "columns": {
+        "thread": "线程",
+        "cpu": "CPU",
+        "state": "状态",
+        "processorTime": "处理器时间",
+        "unmanagedAlloc": "非托管分配",
+        "ioRead": "IO 读取",
+        "ioWrite": "IO 写入"
+      }
+    }
+  }
+}

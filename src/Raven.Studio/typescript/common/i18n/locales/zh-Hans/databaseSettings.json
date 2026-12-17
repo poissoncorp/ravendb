@@ -1,0 +1,73 @@
+{
+  "notAuthorized": "无权查看此页面！",
+  "filterPlaceholder": "筛选键",
+  "refreshTitle": "重新加载设置",
+  "edit": "编辑",
+  "pendingValuesNote": "注意：待生效的值只有在重新加载数据库后才会生效",
+  "reload": {
+    "title": "可通过以下几种方式重新加载数据库：",
+    "restartDatabase": "在 Studio 的数据库视图中重启数据库。",
+    "disableAndEnable": "在 Studio 的数据库视图中先禁用再启用数据库。<br/>这会立即在集群的所有节点上重新加载数据库。",
+    "restartNodes": "在所有节点上重启 RavenDB。<br/>数据库设置配置会在每个节点重启后在该节点生效。"
+  },
+  "columns": {
+    "category": "类别",
+    "configurationKey": "配置键",
+    "value": "值",
+    "effectiveValueInUse": "当前生效值",
+    "pendingValue": "待生效值",
+    "effectiveValue": "生效值",
+    "origin": "来源"
+  },
+  "origin": {
+    "database": "数据库",
+    "server": "服务器",
+    "default": "默认"
+  },
+  "originTitle": {
+    "database": "该值已为数据库自定义，覆盖了服务器和默认设置",
+    "server": "该值已为服务器自定义，覆盖了默认设置",
+    "default": "未设置自定义值"
+  },
+  "customizedEntriesCountTitle": "类别中已自定义的条目数",
+  "noMatchingCategory": "没有匹配的类别",
+  "noMatchingEntries": "没有匹配的条目。",
+  "entry": {
+    "unauthorized": "无权访问该值！",
+    "sourceTitle_server": "这是服务器级配置",
+    "sourceTitle_default": "这是默认配置",
+    "serverWideOnlyTitle": "这是服务器级条目。<br/>可通过 RavenDB 可执行文件所在文件夹中的 <strong>settings.json</strong> 文件进行编辑。",
+    "overrideTitle": "自定义数据库的值",
+    "override": "覆盖",
+    "pendingTitle": "此配置只有在重新加载数据库后才会生效",
+    "pending": "此配置待生效",
+    "valuePlaceholder": "输入新值（或留空表示 null）",
+    "numberPlaceholder_nullable": "输入新数字（或留空表示 null）",
+    "numberPlaceholder_notNullable": "输入新数字",
+    "pathPlaceholder": "输入新路径",
+    "timePlaceholder_nullable": "输入新时间（或留空表示 null）",
+    "timePlaceholder_notNullable": "输入新时间",
+    "sizePlaceholder_nullable": "输入新大小（或留空表示 null）",
+    "sizePlaceholder_notNullable": "输入新大小",
+    "setDefaultTitle": "使用默认值",
+    "setDefault": "恢复默认"
+  },
+  "refreshed": "数据库设置已刷新",
+  "unsavedChanges": {
+    "title": "存在未保存的更改",
+    "message": "存在未保存的更改。要如何处理？",
+    "stayButton": "留在编辑模式",
+    "discardButton": "放弃更改"
+  },
+  "editModeConfirm": {
+    "title": "确定要编辑吗？",
+    "message": "仅在了解后果的情况下才修改数据库设置。",
+    "okButton": "确定"
+  },
+  "saveConfirm": {
+    "note": "注意：",
+    "reloadRequired": "保存后，必须重新加载数据库，这些配置更改才会生效。",
+    "notAppliedWithoutReload": "如果不重新加载数据库，这些更改将不会生效（尽管已写入数据库记录）。",
+    "settingsToSave": "将保存以下数据库设置："
+  }
+}

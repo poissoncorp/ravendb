@@ -1,0 +1,16 @@
+{
+  "title": "Compresión de documentos",
+  "loadError": "No se pudo cargar la configuración de la compresión de documentos",
+  "storageReportLink": "Informe de almacenamiento",
+  "compressedDocuments": "Documentos que se comprimirán:",
+  "newDocumentsItem_all": "Documentos nuevos creados en todas las colecciones",
+  "newDocumentsItem_selected": "Documentos nuevos creados en las colecciones seleccionadas",
+  "modifiedDocumentsItem_all": "Documentos existentes que se modifican y guardan en todas las colecciones",
+  "modifiedDocumentsItem_selected": "Documentos existentes que se modifican y guardan en las colecciones seleccionadas",
+  "compressRevisionsSwitch": "Comprimir las revisiones de todas las colecciones",
+  "about": {
+    "storageItem": "Habilita la compresión de documentos para almacenar los datos de forma eficiente.<br/>El espacio de almacenamiento se reduce con el algoritmo de compresión zstd.",
+    "scopeItem": "La compresión de documentos se puede definir para todas las colecciones, para colecciones seleccionadas y para todas las revisiones.",
+    "docsLink": "Documentación - Compresión de documentos"
+  }
+}

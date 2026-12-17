@@ -1,0 +1,71 @@
+{
+  "title": "服务器级任务",
+  "loadError": "无法加载服务器级任务",
+  "addButton": "添加服务器级任务",
+  "empty": "尚未创建服务器级任务",
+  "perDatabaseLink": {
+    "label": "各数据库的持续任务",
+    "title": "转到所选数据库的持续任务视图",
+    "noDatabase": "请选择数据库，以转到其持续任务视图"
+  },
+  "filter": {
+    "nameLabel": "按名称筛选",
+    "namePlaceholder": "例如 BackupTask",
+    "nameTitle": "筛选服务器级任务",
+    "typeLabel": "按类型筛选",
+    "noMatch": "没有符合筛选条件的任务"
+  },
+  "taskType": {
+    "replication": "外部复制",
+    "backup": "备份"
+  },
+  "task": {
+    "nameTitle": "任务名称：{{name}}",
+    "responsibleNodeTitle": "负责此任务的集群节点",
+    "stateTitle": "设置任务状态",
+    "state_Enabled": "已启用",
+    "state_Disabled": "已禁用",
+    "state_PartiallyEnabled": "部分启用",
+    "state_None": "无",
+    "enable": "启用",
+    "disable": "禁用",
+    "detailsTitle": "单击查看详细信息",
+    "editTitle": "编辑任务",
+    "deleteTitle": "删除任务",
+    "excludedDatabases": "已排除的数据库"
+  },
+  "replication": {
+    "discoveryUrls": "拓扑发现 URL",
+    "noUrls": "未定义 URL",
+    "delay": "复制延迟"
+  },
+  "backup": {
+    "backupType": "备份类型",
+    "destinations": "目标",
+    "noDestinations": "未定义目标",
+    "encrypted": "已加密",
+    "yes": "是",
+    "no": "否",
+    "retention": "保留"
+  },
+  "operations": {
+    "toggleSuccess_enabled_other": "任务已启用。",
+    "toggleSuccess_disabled_other": "任务已禁用。",
+    "deleteSuccess_other": "任务已删除。"
+  },
+  "add": {
+    "title": "添加服务器级任务",
+    "replicationTitle": "服务器级外部复制",
+    "replicationDescription": "为集群中的所有数据库创建实时副本，将每个数据库复制到另一个集群中同名的 RavenDB 数据库。",
+    "backupTitle": "服务器级备份",
+    "backupDescription": "为集群中的所有数据库创建定期备份或快照，通过一个任务统一管理计划、保留策略和目标。"
+  },
+  "about": {
+    "heading": "关于此视图",
+    "description": "获取有关此功能的更多信息",
+    "intro": "<strong>服务器级任务</strong>是在集群级别定义一次、并应用于集群中所有数据库的持续任务。",
+    "backupItem": "<strong>服务器级备份</strong>为集群中的所有数据库创建定期备份或快照。",
+    "replicationItem": "<strong>服务器级外部复制</strong>为另一个集群中的所有数据库创建实时副本。",
+    "exclusion": "可以从每个任务中排除特定数据库。"
+  }
+}

@@ -1,0 +1,20 @@
+{
+    "errorMessage": "{{row}},{{column}}: Fehler: {{text}}",
+    "loadSampleConfirm": {
+        "title": "Beispiel in den Editor laden?",
+        "message": "Der aktuelle Inhalt des Editors wird ersetzt.",
+        "confirm": "Laden"
+    },
+    "fullScreenHint": "Mit Umschalt+F11 wechseln Sie in den Vollbildmodus",
+    "samplesPlaceholder": "// Beginnen Sie zu schreiben oder <button>durchsuchen Sie die Beispiele</button>",
+    "actions": {
+        "browseSamples": "Beispiele durchsuchen",
+        "resizeToContent": "An Inhalt anpassen",
+        "format": "Formatieren",
+        "fullScreen": "Vollbild",
+        "syntaxHelp": "Syntaxhilfe",
+        "loadFromFile": "Aus Datei laden",
+        "toggleNewLines": "Zeilenumbrüche ein-/ausblenden",
+        "invalidJson": "Die Dokumentdaten sind kein gültiger JSON-Ausdruck."
+    }
+}

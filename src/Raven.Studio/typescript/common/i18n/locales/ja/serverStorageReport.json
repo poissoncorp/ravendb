@@ -1,0 +1,42 @@
+{
+  "items": {
+    "datafile": "データファイル",
+    "tables": "テーブル",
+    "trees": "ツリー",
+    "free": "空き",
+    "preAllocatedBuffers": "事前割り当てバッファー",
+    "preAllocatedBuffersSpace": "事前割り当てバッファーの領域",
+    "structure": "構造",
+    "tableData": "テーブルデータ",
+    "indexes": "インデックス",
+    "journals": "ジャーナル",
+    "journal": "ジャーナル #{{number}}",
+    "temporaryFiles": "一時ファイル"
+  },
+  "size": {
+    "preAllocatedTitle": "予約済みの {{originalSize}} のうち {{allocatedSize}} が利用可能",
+    "preAllocated": "{{allocatedSize}} (全体: {{originalSize}})",
+    "streamTitle": "ストリームの長さ: {{length}} / 割り当て合計: {{allocatedSize}}"
+  },
+  "tooltip": {
+    "name": "名前: {{name}}",
+    "type": "種類: <strong>{{type}}</strong>",
+    "entries": "エントリ数: <strong>{{entries}}</strong>",
+    "size": "サイズ: <strong>{{size}}</strong>"
+  },
+  "table": {
+    "type": "種類",
+    "name": "名前",
+    "pages": "ページ数",
+    "entries": "エントリ数",
+    "dataAndJournals": "データ + ジャーナル",
+    "temporaryBuffers": "一時バッファー",
+    "size": "サイズ (∑ {{size}})",
+    "size_total": "合計サイズ (∑ {{size}})",
+    "percentOfTotal": "合計に占める割合",
+    "disabled": "無効",
+    "loadError": "読み込みエラー",
+    "storedInJournalsDirectory": "ジャーナルディレクトリに保存"
+  },
+  "loadDatabasesError": "データベースを読み込めませんでした"
+}

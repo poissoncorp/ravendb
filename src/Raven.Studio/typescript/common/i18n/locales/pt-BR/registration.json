@@ -1,0 +1,48 @@
+{
+  "title": {
+    "register": "Registrar licença",
+    "replace": "Substituir licença",
+    "expired": "Licença expirada",
+    "renew": "Renovar licença"
+  },
+  "close": "Fechar",
+  "currentLicenseId": "ID da licença atual",
+  "daysLeftToRegister_one": "<strong class=\"text-warning\">{{count}}</strong> dia restante para registrar",
+  "daysLeftToRegister_many": "<strong class=\"text-warning\">{{count}}</strong> dias restantes para registrar",
+  "daysLeftToRegister_other": "<strong class=\"text-warning\">{{count}}</strong> dias restantes para registrar",
+  "error": {
+    "invalid": "Licença inválida",
+    "invalidWithMessage": "Licença inválida: {{message}}",
+    "expired": "A licença expirou",
+    "expiredOn": "A licença expirou em {{date}} UTC {{icon}}"
+  },
+  "selectOption": "Selecione uma das opções a seguir:",
+  "renew": {
+    "title": "Renovar licença",
+    "description": "Clique para renovar a licença atual.<br>A data de expiração da licença será estendida.",
+    "sent": "A licença renovada foi enviada para: <strong class=\"text-info\">{{email}}</strong><br/>A nova data de expiração é: <strong class=\"text-info\">{{date}}</strong>",
+    "buttonTitle_sent": "Verifique seu e-mail para ver a licença renovada",
+    "buttonTitle_notSent": "Clique para renovar sua licença",
+    "button": "Renovar"
+  },
+  "forceUpdate": {
+    "title": "Forçar atualização",
+    "description": "Clique para aplicar a nova data de expiração definida para você.",
+    "buttonTitle": "Clique para aplicar a nova data de expiração",
+    "button": "Forçar"
+  },
+  "submitLicense": {
+    "title": "Enviar licença",
+    "pasteRenewedKey": "Cole a chave da licença renovada recebida por e-mail e clique em Enviar.",
+    "obtainNewLicense": "Clique aqui para <strong><a target=\"_blank\" href=\"{{url}}\">obter uma nova licença.</a></strong><br>Já tem uma? Cole a chave da licença abaixo e clique em Enviar.",
+    "pasteKeyAfterRenew": "Cole aqui a chave da licença renovada que você receberá por e-mail depois de clicar em Renovar.",
+    "licenseKeyPlaceholder": "por ex.\n{{sample}}"
+  },
+  "connectionToLicenseServer": "Conexão com o servidor de licenças:",
+  "licenseServerUnreachable": "Não foi possível acessar o servidor de licenças do RavenDB em <code>api.ravendb.net</code><br>{{exception}}",
+  "checkConnectionTitle": "Clique para verificar a conexão",
+  "submitTitle": "Clique para enviar a nova licença",
+  "submit": "Enviar",
+  "dismissForOneDay": "Dispensar por 1 dia",
+  "licenseRegistered": "Sua licença foi registrada. Obrigado por escolher o RavenDB."
+}

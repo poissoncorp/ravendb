@@ -1,0 +1,40 @@
+{
+    "noData": "Keine Daten",
+    "connecting": "Verbindung wird hergestellt...",
+    "notAvailable": "n. v.",
+    "cpuUsage": {
+        "utilizedCores_one": "{{utilized}}/{{count}} Kern",
+        "utilizedCores_other": "{{utilized}}/{{count}} Kerne",
+        "utilizedCoresNoData": "-/- Kerne",
+        "cores_one": "{{count}} Kern",
+        "cores_other": "{{count}} Kerne",
+        "coresNoData": "- Kerne"
+    },
+    "memoryUsage": {
+        "extremelyLowMemoryMode": "Modus für extrem wenig Arbeitsspeicher",
+        "lowMemoryMode": "Modus für wenig Arbeitsspeicher"
+    },
+    "gcInfo": {
+        "heapFragmentation": "Heap-Fragmentierung",
+        "largeObjectHeap": "Large Object Heap",
+        "pinnedObjectHeap": "Pinned Object Heap",
+        "pauseMinutes": "{{duration}} Minuten",
+        "pauseMs": "{{duration}} ms"
+    },
+    "databaseOverview": {
+        "erroredIndexes_one": "{{value}} fehlerhafter Index",
+        "erroredIndexes_other": "{{value}} fehlerhafte Indizes",
+        "indexingErrors_one": "{{value}} Indizierungsfehler",
+        "indexingErrors_other": "{{value}} Indizierungsfehler",
+        "alerts_one": "{{value}} Alert",
+        "alerts_other": "{{value}} Alerts",
+        "performanceHints_one": "{{value}} Leistungshinweis",
+        "performanceHints_other": "{{value}} Leistungshinweise",
+        "noBackupTask": "Kein Backup-Task definiert",
+        "neverBackedUp": "Nie gesichert",
+        "backupCreated": "Das Backup wurde erstellt",
+        "disabled": "Deaktiviert",
+        "offline": "Offline",
+        "online": "Online"
+    }
+}

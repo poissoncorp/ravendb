@@ -1,0 +1,29 @@
+{
+  "accessLevel": {
+    "clusterAdminOrNode": "Cluster Admin/Nodo",
+    "operator": "Operator",
+    "admin": "Administrador",
+    "readWrite": "Lectura/escritura",
+    "readOnly": "Solo lectura"
+  },
+  "disableReason": {
+    "insufficientSecurityClearance": "Nivel de seguridad insuficiente",
+    "insufficientDatabaseAccess": "Acceso insuficiente a la base de datos",
+    "required": "Requerido: <strong>{{accessLevel}}</strong>"
+  },
+  "activeDatabase": {
+    "disabled": "Se deshabilitó la base de datos {{databaseName}}",
+    "notRelevant": "La base de datos {{databaseName}} ya no es relevante en este nodo"
+  },
+  "activation": {
+    "disabledTitle": "La base de datos '{{databaseName}}' está deshabilitada",
+    "disabledDetails": "No puedes acceder a ninguna sección de la base de datos mientras esté deshabilitada.",
+    "notRelevantTitle": "La base de datos '{{databaseName}}' no es relevante en este nodo",
+    "notRelevantDetails": "No puedes acceder a ninguna sección de la base de datos mientras no sea relevante.",
+    "notFound": "La base de datos {{databaseName}} no existe"
+  },
+  "logout": {
+    "title": "Cerrar sesión",
+    "confirmation": "¿Seguro que quieres cerrar sesión?"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "title": "資料庫記錄",
+  "loadError": "無法載入資料庫記錄",
+  "fetchError": "擷取資料庫記錄時發生錯誤！",
+  "editButton": "編輯記錄",
+  "hideEmptyValuesSwitch": "隱藏空值",
+  "expandButton": "展開記錄",
+  "collapseButton": "摺疊記錄",
+  "editConfirm": {
+    "title": "即將進入編輯模式",
+    "confirmButton": "我了解風險，繼續",
+    "riskWarning": "更動資料庫記錄可能導致非預期的行為，包括遺失資料庫及其所有資料。"
+  },
+  "saveConfirm": {
+    "title": "確定要儲存變更嗎？",
+    "confirmButton": "是，儲存變更"
+  },
+  "discardConfirm": {
+    "title": "確定要捨棄變更嗎？",
+    "confirmButton": "是，捨棄變更"
+  },
+  "noAccess": {
+    "badge": "權限不足",
+    "message": "您無權檢視此頁面"
+  },
+  "about": {
+    "storesItem": "資料庫記錄儲存資料庫的所有設定和組態，並持續更新。叢集中的每個節點都保留一份最新的該文件副本。",
+    "editingItem": "強烈不建議編輯資料庫記錄。<br/>變更可能導致非預期的後果，包括遺失整個資料庫及其資料。",
+    "docsLink": "說明文件 - 資料庫記錄"
+  }
+}

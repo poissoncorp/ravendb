@@ -1,0 +1,20 @@
+{
+    "title": "目的地",
+    "local": "本機",
+    "overrideViaScript": "透過外部指令碼覆寫組態",
+    "backupDirectory": "備份目錄",
+    "folderPathPlaceholder_relative": "相對備份路徑",
+    "folderPathPlaceholder_full": "完整備份目錄路徑",
+    "location": {
+        "heading": "備份檔案將建立於：",
+        "nodeTag": "節點標籤：",
+        "path": "路徑：",
+        "error": "錯誤：",
+        "freeDiskSpace": "可用磁碟空間：",
+        "total": "總計：",
+        "pathUnreachable": "（無法存取路徑）"
+    },
+    "useCustomS3Host": "使用自訂 S3 主機",
+    "testCredentials": "測試認證資訊",
+    "createdInPath": "備份檔案將建立於下列路徑："
+}

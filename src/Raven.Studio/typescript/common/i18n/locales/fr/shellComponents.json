@@ -1,0 +1,38 @@
+{
+    "aiAssistant": {
+        "giveConsentFailed": "Impossible de donner le consentement à l'assistant IA. {{reason}}"
+    },
+    "validation": {
+        "required": "Obligatoire",
+        "invalidNumber": "Saisissez un nombre valide",
+        "invalidText": "Saisissez un texte valide",
+        "invalidValue": "Saisissez une valeur valide",
+        "invalidUrl": "Saisissez une URL valide",
+        "invalidEmail": "Saisissez une adresse e-mail valide",
+        "exactLength_one": "Saisissez exactement {{count}} caractère",
+        "exactLength_many": "Saisissez exactement {{count}} caractères",
+        "exactLength_other": "Saisissez exactement {{count}} caractères",
+        "minLength_one": "Saisissez au moins {{count}} caractère",
+        "minLength_many": "Saisissez au moins {{count}} caractères",
+        "minLength_other": "Saisissez au moins {{count}} caractères",
+        "maxLength_one": "Le texte ne doit pas dépasser {{count}} caractère",
+        "maxLength_many": "Le texte ne doit pas dépasser {{count}} caractères",
+        "maxLength_other": "Le texte ne doit pas dépasser {{count}} caractères",
+        "trim": "Supprimez les espaces",
+        "integer": "Saisissez un nombre entier",
+        "positive": "Saisissez un nombre positif",
+        "minNumber": "La valeur doit être supérieure ou égale à {{min}}",
+        "maxNumber": "La valeur doit être inférieure ou égale à {{max}}",
+        "minDate": "La date doit être le {{min}} ou postérieure",
+        "maxDate": "La date doit être le {{max}} ou antérieure",
+        "minItems_one": "La liste doit contenir au moins {{count}} élément",
+        "minItems_many": "La liste doit contenir au moins {{count}} éléments",
+        "minItems_other": "La liste doit contenir au moins {{count}} éléments",
+        "maxItems_one": "La liste ne doit pas contenir plus de {{count}} élément",
+        "maxItems_many": "La liste ne doit pas contenir plus de {{count}} éléments",
+        "maxItems_other": "La liste ne doit pas contenir plus de {{count}} éléments",
+        "invalidBase64": "Saisissez une chaîne base64 valide",
+        "invalidIpv4": "Saisissez une adresse IPv4 valide",
+        "invalidPhone": "Saisissez un numéro de téléphone valide"
+    }
+}

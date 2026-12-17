@@ -1,0 +1,37 @@
+{
+    "basic": "基本",
+    "advanced": "高级设置",
+    "periods": {
+        "hour": "时",
+        "month": "月",
+        "year": "年"
+    },
+    "daysOfWeek": {
+        "sunday": "星期日",
+        "monday": "星期一",
+        "tuesday": "星期二",
+        "wednesday": "星期三",
+        "thursday": "星期四",
+        "friday": "星期五",
+        "saturday": "星期六"
+    },
+    "months": {
+        "january": "一月",
+        "february": "二月",
+        "march": "三月",
+        "april": "四月",
+        "may": "五月",
+        "june": "六月",
+        "july": "七月",
+        "august": "八月",
+        "september": "九月",
+        "october": "十月",
+        "november": "十一月",
+        "december": "十二月"
+    },
+    "month": "月",
+    "hour": "时",
+    "hourAm": "上午 {{hour}}",
+    "hourPm": "下午 {{hour}}",
+    "nextRunNotAvailable": "不适用"
+}

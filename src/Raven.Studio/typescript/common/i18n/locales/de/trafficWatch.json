@@ -1,0 +1,97 @@
+{
+    "pause": "Anhalten",
+    "resume": "Fortsetzen",
+    "export": "Exportieren",
+    "typesSelector": {
+        "nSelected": " Typen ausgewählt",
+        "allSelected": "Alle Typen"
+    },
+    "sizeFilter": {
+        "requestSize": "Anfragegröße",
+        "responseSize": "Antwortgröße",
+        "minLabel": "Min. (Bytes)",
+        "minPlaceholder": "Min.",
+        "maxLabel": "Max. (Bytes)",
+        "maxPlaceholder": "Max."
+    },
+    "filterPlaceholder": "Filtern",
+    "showErrorsOnly": "Nur Fehler anzeigen",
+    "adminLogsInfo": "Das Traffic-Watch-Logging legen Sie in der <a>Ansicht „Admin-Logs“</a> fest",
+    "stats": {
+        "button": "Statistiken",
+        "general": "Allgemein",
+        "sourceIps": "Quell-IPs",
+        "httpRequestsTitle": "Anzahl der HTTP-Anfragen <br> (einschließlich WebSockets)",
+        "httpRequests": "HTTP-Anfragen",
+        "tcpOperations": "TCP-Vorgänge",
+        "requestDuration": "Anfragedauer (HTTP)",
+        "requestDurationTitle": "Perzentile der Anfragedauer <br> (ohne WebSockets, berechnet aus den letzten 2048 Einträgen)",
+        "responseSize": "Antwortgröße (HTTP)",
+        "responseSizeTitle": "Perzentile der Antwortgröße <br> (ohne WebSockets, berechnet aus den letzten 2048 Einträgen)",
+        "average": "Durchschnitt",
+        "minimum": "Minimum",
+        "maximum": "Maximum",
+        "filteredData": "Statistiken für die gefilterten Daten"
+    },
+    "monitoring": "Monitoring (tail -f)",
+    "clear": "Leeren",
+    "columns": {
+        "timestamp": "Zeitstempel",
+        "source": "Quelle",
+        "httpStatus": "HTTP-Status",
+        "requestSize": "Anfragegröße",
+        "responseSize": "Antwortgröße",
+        "databaseName": "Datenbankname",
+        "duration": "Dauer",
+        "method": "Methode",
+        "type": "Typ",
+        "details": "Details",
+        "tag": "Tag",
+        "customInfo": "Benutzerdefinierte Infos",
+        "queryTimings": "Abfrage-Timings",
+        "username": "Benutzername"
+    },
+    "durationMs": "{{duration}} ms",
+    "notAvailable": "k. A.",
+    "tcpDetails_node": "{{operation}} von Knoten {{node}}",
+    "tcpDetails_version": "{{operation}} (Version {{version}})",
+    "tcpDetails_nodeAndVersion": "{{operation}} von Knoten {{node}} (Version {{version}})",
+    "openQueryTimings": "Abfrage-Timings öffnen",
+    "runQuery": {
+        "button": "Abfrage ausführen",
+        "button_multiple": "Abfrage ausführen ...",
+        "queryName": "Traffic-Watch-Abfrage"
+    },
+    "sourceDetails": {
+        "source": "Quelle:",
+        "proxy": "Proxy:",
+        "ssoUser": "SSO-Benutzer:",
+        "certificate": "Zertifikat:",
+        "thumbprint": "Fingerabdruck:"
+    },
+    "sourceCopy": {
+        "source": "Quelle: {{ip}}",
+        "proxy": "Proxy = {{ip}}",
+        "ssoUser": "SSO-Benutzer = {{identity}}",
+        "certificateName": "Zertifikatsname = {{name}}",
+        "certificateThumbprint": "Zertifikatsfingerabdruck = {{thumbprint}}"
+    },
+    "wellKnownAdminCertificate": "Bekanntes Administratorzertifikat",
+    "empty": "Derzeit keine Einträge.",
+    "paused": "Das Traffic-Watch-Log ist angehalten",
+    "connecting": "Verbindung wird hergestellt",
+    "bufferFull": "Der Logpuffer ist voll.",
+    "clearAllEntries": "Alle Einträge leeren.",
+    "queryTimingsDialog": {
+        "title": "Abfrage-Timings",
+        "closeTitle": "Klicken zum Schließen",
+        "logScale": "Logarithmische Skala verwenden",
+        "close": "Schließen"
+    },
+    "queriesDialog": {
+        "title": "Abfrage ausführen",
+        "cancelTitle": "Klicken zum Abbrechen",
+        "selectQuery": "Auszuführende Abfrage auswählen:",
+        "runTitle": "Klicken, um die Abfrage auszuführen"
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "tabs": {
+        "sampleScripts": "示例脚本",
+        "methods": "方法",
+        "close": "关闭",
+        "searchPlaceholder": "搜索",
+        "searchBySignature": "按签名搜索"
+    },
+    "methods": {
+        "noMatches": "没有与搜索匹配的可用方法。",
+        "empty": "没有可用方法。",
+        "signature": "方法签名",
+        "description": "说明",
+        "returnType": "返回类型",
+        "exampleUsage": "用法示例"
+    },
+    "loadButton": {
+        "title": "加载到编辑器",
+        "label": "加载"
+    }
+}

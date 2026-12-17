@@ -1,0 +1,50 @@
+{
+  "connectionString": {
+    "nameAlreadyUsed": "连接字符串名称已被使用"
+  },
+  "authenticationType": {
+    "basic": "基本",
+    "connectionString": "连接字符串",
+    "passwordless": "无密码"
+  },
+  "azureQueueStorage": {
+    "requiredFields": "请定义所有必填字段：DefaultEndpointsProtocol、AccountName 和 AccountKey"
+  },
+  "elasticSearch": {
+    "auth": {
+      "none": "无身份验证",
+      "basic": "基本",
+      "apiKey": "API 密钥",
+      "encodedApiKey": "编码的 API 密钥",
+      "certificate": "证书"
+    },
+    "certificateNotUploaded": "证书未上传",
+    "uploadCertificateFailed": "无法上传证书",
+    "nodeUrlRequired": "至少需要一个 Elasticsearch 节点 URL。请输入 URL 并点击“添加”。"
+  },
+  "kafka": {
+    "keyAndValueRequired": "键和值均为必填",
+    "bootstrapServerNoProtocol": "Bootstrap Server 不能以 http/https 开头",
+    "bootstrapServersFormat": "格式应为：'hostA:portNumber,hostB:portNumber,...'",
+    "serverCertificateInfo": "使用 RavenDB 服务器证书时，将自动设置以下<strong>配置选项</strong>："
+  },
+  "olap": {
+    "destinationRequired": "请至少选择一个目标"
+  },
+  "raven": {
+    "discoveryUrlRequired": "至少需要一个发现 URL"
+  },
+  "sql": {
+    "deprecatedProvider": "已弃用：{{provider}}",
+    "connectionStringPlaceholder": "输入连接字符串",
+    "connectionStringForProviderPlaceholder": "输入 {{provider}} 的完整连接字符串"
+  },
+  "databaseSettings": {
+    "noDescription": "没有可用的说明",
+    "databaseValueDeleted": "<数据库值已删除>",
+    "minValue": "请输入大于或等于 {{min}} 的值"
+  },
+  "discoveryUrl": {
+    "httpsNotSupported": "不支持从不安全的服务器（http）连接到安全的服务器（https）。"
+  }
+}

@@ -1,0 +1,234 @@
+{
+    "title": ".ravendbdump ファイルからデータをインポート",
+    "overwriteWarning": "注意: インポートすると、既存のドキュメントとインデックスが上書きされます。",
+    "importButton": "データベースをインポート",
+    "commandButton": "インポートコマンドを使用",
+    "noIncludeWarning": "注意: 「含める」オプションを少なくとも 1 つオンにしてください。",
+    "selectAll": "すべて選択",
+    "deselectAll": "すべて選択解除",
+    "customize": "カスタマイズ",
+    "close": "閉じる",
+    "uploadInProgress": {
+        "title": "アップロード中です",
+        "message": "アップロードが完了するまでお待ちください。",
+        "okButton": "OK"
+    },
+    "importErrors": {
+        "invalidOptions": "インポートのオプションが正しくありません",
+        "nextOperationId": "次のタスク ID を取得できませんでした。"
+    },
+    "sections": {
+        "selectFile": "インポートするファイルを選択",
+        "dataToImport": "インポートするデータ",
+        "collectionsToImport": "インポートするコレクション",
+        "documentsAndExtensions": "ドキュメントと拡張データ",
+        "configurationToImport": "インポートする構成",
+        "databaseEntities": "データベースのエンティティ",
+        "databaseSettings": "データベースの設定",
+        "importProcessing": "インポートの処理とセキュリティ"
+    },
+    "selectFile": {
+        "backupFile": "選択したファイルは <strong>RavenDB のバックアップファイル</strong>です。バックアップファイルからデータを復元するには、（新しいデータベースの作成にある）<strong>復元</strong>オプションを使用してください。",
+        "licenseRestrictions": {
+            "title": "一部のデータはインポートされません",
+            "description": "現在のライセンスには次の機能が含まれていません。このファイル内の関連するデータは自動的にスキップされます。",
+            "upgrade": "このデータをインポートするには、アップグレードしてください。<a>ライセンスの比較を見る <icon/></a>"
+        },
+        "minPeriod": {
+            "title": "ライセンスにより頻度が制限されています",
+            "description": "現在のライセンスでは、次の設定の頻度が制限されています。このファイルの頻度がそれより短い場合は、インポート全体が失敗します。インポートから除外するには、該当の設定をオフにしてください。",
+            "setting_one": "{{label}}（最小 {{count}} 時間）",
+            "setting_other": "{{label}}（最小 {{count}} 時間）"
+        },
+        "otherRestrictions": {
+            "title": "一部のデータはインポートできません",
+            "description": "次の機能は、このデータベースまたは現在の証明書では利用できません。このファイル内の関連するデータは自動的にスキップされます。"
+        }
+    },
+    "data": {
+        "chooseCollections": "インポートするコレクションを選択",
+        "importAllCollections": "すべてのコレクションをインポートする",
+        "customizeCollections": "インポートするコレクションをカスタマイズ",
+        "selectDocuments": "ドキュメントと拡張データを選択",
+        "includeDocuments": "ドキュメントを含める",
+        "includeAttachments": "添付ファイルを含める",
+        "includeCounters": "カウンターを含める",
+        "includeRevisions": "リビジョンを含める",
+        "includeTimeSeries": "時系列を含める",
+        "includeTimeSeriesDeletedRanges": "時系列の削除済み範囲を含める",
+        "includeLegacyAttachments": "レガシーの添付ファイルを含める",
+        "includeDocumentsTombstones": "ドキュメントのトゥームストーンを含める",
+        "includeArtificialDocuments": "人工ドキュメントを含める",
+        "artificialDocumentsInfo": "人工ドキュメントをインポートすると、OutputReduceToCollection を使用する Map-Reduce インデックスのインポートでエラーが発生することがあります。",
+        "includeArchivedDocuments": "アーカイブされたドキュメントを含める",
+        "includeExpiredDocuments": "有効期限切れのドキュメントを含める",
+        "includeConflicts": "競合を含める",
+        "includeCompareExchange": "Compare Exchange を含める",
+        "includeCompareExchangeTombstones": "Compare Exchange のトゥームストーンを含める",
+        "includeSubscriptions": "サブスクリプションを含める",
+        "withoutDocumentsWarning": "ドキュメントを含めずに {{items}} のデータをインポートします。エクスポートしたこのファイルを別のデータベースにインポートするときは、ドキュメントが必要です。",
+        "withoutDocumentsItems": {
+            "counters": "カウンター",
+            "timeSeries": "時系列",
+            "revisions": "リビジョン"
+        }
+    },
+    "collections": {
+        "namePlaceholder": "インポートするファイル内のコレクション名を入力",
+        "addButton": "追加",
+        "nameHeader": "コレクション名",
+        "empty": "コレクションが追加されていません。上にインポートするファイル内のコレクション名を入力して、「追加」をクリックしてください。",
+        "removeTitle": "コレクションを削除",
+        "nameRequired": "コレクション名を入力してください",
+        "nameDuplicate": "このコレクションは既に一覧にあります"
+    },
+    "configuration": {
+        "selectEntities": "データベースのエンティティを選択",
+        "includeIndexes": "インデックスを含める",
+        "includeIndexHistory": "インデックスの履歴を含める",
+        "removeAnalyzers": "アナライザーを除外する",
+        "includeIdentities": "アイデンティティを含める",
+        "includeTasks": "接続文字列と継続タスクを含める",
+        "resetToDefault": "既定に戻す",
+        "ongoingTasks": "継続タスク",
+        "selectAllOngoingTasks": "すべての継続タスクを選択",
+        "missingConnectionString": "このタスクは接続文字列なしで選択されています。インポートはされますが、一致する接続文字列がこのデータベースに作成されるまで実行されません。",
+        "connectionStrings": "接続文字列",
+        "selectAllConnectionStrings": "すべての接続文字列を選択",
+        "tasksDisabledInfo": "インポートされた継続タスクは、既定で無効になります。",
+        "selectSettings": "データベースの設定を選択",
+        "importAllSettings": "すべての設定をインポートする",
+        "settingName": "設定名",
+        "selectAllSettings": "すべてのデータベースの設定を選択"
+    },
+    "processing": {
+        "transformation": "データの変換と整合性",
+        "useTransformScript": "変換スクリプトを使用する",
+        "transformScriptInfo": "変換スクリプトは JavaScript で記述します",
+        "optimization": "インポートの最適化とセキュリティ",
+        "setMaxReadOps": "1 秒あたりの最大読み取り操作数を設定する",
+        "maxReadOpsPlaceholder": "1 秒あたりの最大読み取り操作数",
+        "isEncrypted": "インポートするファイルは暗号化されている",
+        "keyPlaceholder": "キー",
+        "keyHint": "暗号化キー（Base64 エンコード）"
+    },
+    "validation": {
+        "fileRequired": "インポートするファイルを選択してください",
+        "snapshotFile": "選択したファイルは RavenDB のスナップショットファイルのため、インポートできません。スナップショットファイルからデータを復元するには、（新しいデータベースの作成にある）「復元」オプションを使用してください。",
+        "transformScriptRequired": "変換スクリプトを有効にした場合は、スクリプトが必要です",
+        "invalidJavaScript": "JavaScript が正しくありません: {{message}}",
+        "minValue": "1 以上の値を入力してください",
+        "valueRequired": "値を入力してください",
+        "encryptionKeyRequired": "暗号化キーを入力してください"
+    },
+    "labels": {
+        "archivedDocuments": "アーカイブされたドキュメント",
+        "databaseSettings": {
+            "settings": "設定",
+            "conflictSolverConfig": "競合解決の構成",
+            "client": "クライアント構成",
+            "revisions": "リビジョンの構成",
+            "refresh": "ドキュメントの更新",
+            "expiration": "ドキュメントの有効期限",
+            "documentsCompression": "ドキュメント圧縮",
+            "schemaValidation": "ドキュメントのスキーマ",
+            "dataArchival": "データのアーカイブ",
+            "timeSeries": "時系列の構成",
+            "sorters": "カスタムソーター",
+            "analyzers": "カスタムアナライザー",
+            "postgreSqlIntegration": "PostgreSQL 連携"
+        },
+        "ongoingTasks": {
+            "periodicBackups": "定期バックアップ",
+            "externalReplications": "外部レプリケーション",
+            "ravenEtls": "RavenDB ETL",
+            "sqlEtls": "SQL ETL",
+            "snowflakeEtls": "Snowflake ETL",
+            "olapEtls": "OLAP ETL",
+            "elasticSearchEtls": "Elasticsearch ETL",
+            "queueEtls": "Queue ETL（Kafka、RabbitMQ、Azure Queue Storage、Amazon SQS）",
+            "hubReplications": "Replication Hub",
+            "sinkReplications": "Replication Sink",
+            "embeddingsGeneration": "埋め込み生成",
+            "genAi": "GenAI",
+            "cdcSinks": "CDC Sink",
+            "aiAgents": "AI エージェント",
+            "remoteAttachments": "リモート添付ファイル"
+        },
+        "connectionStrings": {
+            "ravenConnectionStrings": "RavenDB 接続文字列",
+            "sqlConnectionStrings": "SQL 接続文字列",
+            "snowflakeConnectionStrings": "Snowflake 接続文字列",
+            "olapConnectionStrings": "OLAP 接続文字列",
+            "elasticSearchConnectionStrings": "Elasticsearch 接続文字列",
+            "queueConnectionStrings": "キュー接続文字列（Kafka、RabbitMQ、Azure Queue Storage、Amazon SQS）",
+            "aiConnectionStrings": "AI 接続文字列"
+        }
+    },
+    "restrictionTooltips": {
+        "license": "{{label}}で作成されたデータはインポートされません。この機能は現在のライセンスに含まれていません",
+        "sharding": "{{label}}はシャーディングされたデータベースではサポートされておらず、インポートされません",
+        "access": "現在の証明書には、{{label}}をインポートするために十分な権限がありません"
+    },
+    "licenseLimitWarnings": {
+        "subscriptions_database": "現在のライセンスでは、サブスクリプションはデータベースあたり {{perDatabase}} 件までに制限されています。上限を超える分はインポートに失敗します。",
+        "subscriptions_cluster": "現在のライセンスでは、サブスクリプションはクラスターあたり {{perCluster}} 件までに制限されています。上限を超える分はインポートに失敗します。",
+        "subscriptions_databaseAndCluster": "現在のライセンスでは、サブスクリプションはデータベースあたり {{perDatabase}} 件、クラスターあたり {{perCluster}} 件までに制限されています。上限を超える分はインポートに失敗します。",
+        "customSorters_database": "現在のライセンスでは、カスタムソーターはデータベースあたり {{perDatabase}} 件までに制限されています。上限を超える分はインポートに失敗します。",
+        "customSorters_cluster": "現在のライセンスでは、カスタムソーターはクラスターあたり {{perCluster}} 件までに制限されています。上限を超える分はインポートに失敗します。",
+        "customSorters_databaseAndCluster": "現在のライセンスでは、カスタムソーターはデータベースあたり {{perDatabase}} 件、クラスターあたり {{perCluster}} 件までに制限されています。上限を超える分はインポートに失敗します。",
+        "customAnalyzers_database": "現在のライセンスでは、カスタムアナライザーはデータベースあたり {{perDatabase}} 件までに制限されています。上限を超える分はインポートに失敗します。",
+        "customAnalyzers_cluster": "現在のライセンスでは、カスタムアナライザーはクラスターあたり {{perCluster}} 件までに制限されています。上限を超える分はインポートに失敗します。",
+        "customAnalyzers_databaseAndCluster": "現在のライセンスでは、カスタムアナライザーはデータベースあたり {{perDatabase}} 件、クラスターあたり {{perCluster}} 件までに制限されています。上限を超える分はインポートに失敗します。"
+    },
+    "command": {
+        "title": "インポートコマンド",
+        "description": "使用するシェルを選択し、データベースのダンプをインポートするコマンドをコピーします。"
+    },
+    "result": {
+        "title": "データベースのインポート",
+        "date": "日付",
+        "duration": "所要時間",
+        "status": "状態",
+        "shardProgressInfo": "レポートにはシャード #{{shardNumber}} の進行状況のみが含まれています。すべてのシャードの処理が完了すると、完全なレポートを確認できます。",
+        "operationStatus": {
+            "completed": "完了",
+            "failed": "失敗",
+            "canceled": "キャンセル済み",
+            "inProgress": "実行中"
+        },
+        "columns": {
+            "status": "状態",
+            "read": "読み取り",
+            "skipped": "スキップ",
+            "errors": "エラー"
+        },
+        "rows": {
+            "databaseRecord": "データベースレコード",
+            "documents": "ドキュメント",
+            "attachments": "添付ファイル",
+            "counters": "カウンター",
+            "timeSeries": "時系列",
+            "tombstones": "トゥームストーン",
+            "revisions": "リビジョン",
+            "conflicts": "競合",
+            "indexes": "インデックス",
+            "identities": "アイデンティティ",
+            "compareExchange": "Compare Exchange",
+            "compareExchangeTombstones": "Compare Exchange のトゥームストーン",
+            "subscriptions": "サブスクリプション",
+            "timeSeriesDeletedRanges": "時系列の削除済み範囲"
+        },
+        "rowStatus": {
+            "skipped": "スキップ",
+            "processedWithErrors": "エラーありで処理済み",
+            "processed": "処理済み",
+            "processing": "処理中",
+            "pending": "保留中",
+            "notProcessed": "未処理"
+        },
+        "utcBadge": "日時はすべて UTC です",
+        "showDetails": "詳細を表示",
+        "hideDetails": "詳細を非表示"
+    }
+}

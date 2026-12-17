@@ -1,0 +1,19 @@
+{
+  "about": {
+    "intro": "Cette vue permet de gérer les tâches IA - <br/>créez de nouvelles tâches, modifiez les tâches existantes ou supprimez-les selon vos besoins.",
+    "genAi": {
+      "heading": "<strong>Tâches GenAI</strong> :",
+      "enrichDocuments": "Utilisez des grands modèles de langage (LLM) pour analyser et enrichir vos documents.",
+      "updateDocuments": "Mettez à jour automatiquement des documents ou créez-en de nouveaux à partir de contenu généré par l'IA."
+    },
+    "embeddings": {
+      "heading": "<strong>Tâches de génération d'embeddings</strong> :",
+      "extractText": "Extrayez le texte de vos documents,",
+      "generateEmbeddings": "Connectez-vous à un service d'IA pour générer des embeddings à partir de ce texte,",
+      "saveEmbeddings": "Enregistrez les embeddings générés dans des collections dédiées de la base de données.",
+      "vectorSearch": "Utilisez les embeddings pour effectuer des requêtes de recherche vectorielle."
+    },
+    "genAiDocsLink": "Documentation - Vue d'ensemble des tâches GenAI",
+    "embeddingsDocsLink": "Documentation - Vue d'ensemble de la génération d'embeddings"
+  }
+}

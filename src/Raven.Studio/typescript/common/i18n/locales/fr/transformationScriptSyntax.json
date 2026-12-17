@@ -1,0 +1,48 @@
+{
+    "close": "Fermer",
+    "copySampleTitle": "Copier l'exemple de code",
+    "sampleCopied": "L'exemple a été copié dans le presse-papiers",
+    "raven": {
+        "title": "Exemples de scripts de transformation pour l'ETL RavenDB",
+        "simple": "Script de transformation simple",
+        "counters": "Script de transformation avec logique personnalisée pour les compteurs",
+        "deletions": "Script de transformation avec logique personnalisée pour la suppression de documents"
+    },
+    "sql": {
+        "title": "Exemple de script de transformation pour l'ETL SQL"
+    },
+    "snowflake": {
+        "title": "Exemple de script de transformation pour l'ETL Snowflake"
+    },
+    "elasticsearch": {
+        "title": "Exemple de script de transformation pour l'ETL Elasticsearch"
+    },
+    "olap": {
+        "title": "Exemples de scripts de transformation pour l'ETL OLAP",
+        "withPartitions": "Transformation avec partitions",
+        "withoutPartitions": "Transformation sans partitions",
+        "partitionWithKey": "Partition avec clé",
+        "customPartition": "Partition avec partition personnalisée"
+    },
+    "kafka": {
+        "title": "Exemple de script de transformation pour l'ETL Kafka"
+    },
+    "rabbitMq": {
+        "title": "Exemple de script de transformation pour l'ETL RabbitMQ",
+        "example": "Exemple",
+        "loadToOption": "Option <em>loadTo</em>",
+        "targetExchange": "Exchange cible",
+        "routingKey": "Clé de routage",
+        "emptyDefault": "vide (par défaut)"
+    },
+    "azureQueueStorage": {
+        "title": "Exemple de script de transformation pour l'ETL Azure Queue Storage"
+    },
+    "amazonSqs": {
+        "title": "Exemple de script de transformation pour l'ETL Amazon SQS"
+    },
+    "embeddings": {
+        "title": "Exemple de script de génération d'embeddings",
+        "text": "Texte"
+    }
+}

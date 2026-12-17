@@ -1,0 +1,59 @@
+{
+  "timeElapsed": "Tiempo transcurrido:",
+  "shardProgressOnly": "El informe solo contiene el progreso del shard n.º {{shard}}. El informe completo estará disponible cuando la operación termine en todos los shards.",
+  "operationFailed": "No se pudo completar la operación.",
+  "legend": {
+    "status": "estado",
+    "read": "leídos",
+    "skipped": "omitidos",
+    "errors": "errores"
+  },
+  "items": {
+    "backedUpFiles": "Archivos de la copia de seguridad",
+    "preparingRestore": "Preparando la restauración",
+    "databaseRecord": "Registro de la base de datos",
+    "documents": "Documentos",
+    "attachments": "Archivos adjuntos",
+    "counters": "Contadores",
+    "timeSeries": "Series temporales",
+    "revisions": "Revisiones",
+    "conflicts": "Conflictos",
+    "indexes": "Índices",
+    "identities": "Identidades",
+    "compareExchange": "Compare Exchange",
+    "subscriptions": "Suscripciones",
+    "timeSeriesDeletedRanges": "Rangos eliminados de series temporales"
+  },
+  "stage": {
+    "processed": "Procesados",
+    "processedWithErrors": "Procesados con errores",
+    "error": "Error",
+    "skipped": "Omitidos",
+    "processing": "En proceso",
+    "pending": "Pendientes"
+  },
+  "itemsPerSecond": "{{speed}} elementos/s",
+  "currentFile": "Archivo actual",
+  "uploadTo": "Cargar en {{destination}}",
+  "hideDetails": "Ocultar detalles",
+  "showDetails": "Mostrar detalles",
+  "monitoring": "Supervisión (tail -f)",
+  "copyDetails": "Copiar detalles al portapapeles",
+  "detailsCopied": "Se copiaron los detalles al portapapeles.",
+  "delayBackup": {
+    "button": "Retrasar copia de seguridad",
+    "hours_one": "{{count}} hora",
+    "hours_many": "{{count}} horas",
+    "hours_other": "{{count}} horas",
+    "days_one": "{{count}} día",
+    "days_many": "{{count}} días",
+    "days_other": "{{count}} días",
+    "confirmTitle": "Retrasar copia de seguridad",
+    "confirmMessage": "¿Retrasar la copia de seguridad {{duration}}?",
+    "confirm": "Retrasar"
+  },
+  "closeTitle": "Cerrar este cuadro de diálogo",
+  "close": "Cerrar",
+  "abortTitle": "Anular esta operación",
+  "abort": "Anular"
+}

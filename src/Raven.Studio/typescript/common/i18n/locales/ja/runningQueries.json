@@ -1,0 +1,25 @@
+{
+  "filterPlaceholder": "インデックス名またはクエリでフィルター",
+  "databasesSelector": {
+    "nSelected": " 個のデータベースを選択中",
+    "allSelected": "すべてのデータベースを選択中"
+  },
+  "monitoring": "モニタリング (tail -f)",
+  "columns": {
+    "abort": "中止",
+    "abortTitle": "このクエリを中止",
+    "databaseName": "データベース名",
+    "indexName": "インデックス名",
+    "duration": "実行時間",
+    "streaming": "ストリーミング",
+    "query": "クエリ",
+    "details": "詳細"
+  },
+  "durationMs": "{{duration}} ミリ秒",
+  "empty": "現在実行中のクエリはありません。",
+  "abortConfirm": {
+    "title": "クエリを中止しますか？",
+    "message": "インデックス {{indexName}} のクエリを中止します。"
+  },
+  "aborting": "クエリを中止しています"
+}

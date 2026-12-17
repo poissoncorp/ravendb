@@ -1,0 +1,9 @@
+{
+  "heading_new": "新建自定义分析器",
+  "heading_edit": "编辑自定义分析器",
+  "cancelTitle": "返回自定义分析器视图",
+  "loadFromFileTitle": "从文件上传自定义分析器",
+  "nameLabel": "分析器名称",
+  "namePlaceholder": "输入分析器名称",
+  "codeLabel": "代码："
+}

@@ -1,0 +1,12 @@
+{
+    "title": "雙因素驗證",
+    "certificateName": "憑證名稱：",
+    "enterCode": "請輸入應用產生的 6 位驗證碼",
+    "additionalSettings": "其他 Session 設定",
+    "sessionDuration": "Session 時長",
+    "minutes": "分鐘",
+    "accessClearance": "存取權限層級",
+    "trustBrowser": "僅信任此瀏覽器",
+    "trustAllClients": "信任所有用戶端",
+    "proceed": "繼續"
+}

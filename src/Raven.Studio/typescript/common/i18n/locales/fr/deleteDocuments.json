@@ -1,0 +1,15 @@
+{
+    "title": "Confirmer la suppression ?",
+    "deletingDocument": "Vous allez supprimer <strong>{{documentId}}</strong>",
+    "deletingDocuments_one": "Vous allez supprimer <strong>{{count}}</strong> document :",
+    "deletingDocuments_many": "Vous allez supprimer <strong>{{count}}</strong> documents :",
+    "deletingDocuments_other": "Vous allez supprimer <strong>{{count}}</strong> documents :",
+    "deletedDocument": "Document supprimé : {{documentId}}",
+    "deletedDocuments_one": "{{count}} document supprimé",
+    "deletedDocuments_many": "{{count}} documents supprimés",
+    "deletedDocuments_other": "{{count}} documents supprimés",
+    "deleteDocumentFailed": "Impossible de supprimer {{documentId}}",
+    "deleteDocumentsFailed_one": "Impossible de supprimer {{count}} document",
+    "deleteDocumentsFailed_many": "Impossible de supprimer {{count}} documents",
+    "deleteDocumentsFailed_other": "Impossible de supprimer {{count}} documents"
+}

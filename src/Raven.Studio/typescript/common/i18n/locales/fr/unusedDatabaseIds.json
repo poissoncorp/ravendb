@@ -1,0 +1,35 @@
+{
+  "title": "ID de base de données inutilisés",
+  "copied": "ID copié dans le presse-papiers : {{id}}",
+  "usedIds": {
+    "heading": "ID utilisés",
+    "copyTitle": "Copier l'ID",
+    "nodeTitle": "Nœud {{nodeTag}}",
+    "shardTitle": "Shard {{shardNumber}}"
+  },
+  "unusedIds": {
+    "heading": "ID inutilisés",
+    "removeAll": "Tout retirer",
+    "removeAllTitle": "Retirer tous les ID inutilisés de la liste",
+    "info": "Les ID de base de données inutilisés ne seront pas utilisés dans le Change Vector généré pour un document nouveau ou modifié",
+    "placeholder": "Saisissez l'ID de base de données à ajouter",
+    "addButton": "Ajouter l'ID",
+    "addButtonTitle": "Ajouter l'ID à la liste",
+    "empty": "Aucun ID inutilisé n'a été ajouté",
+    "copyTitle": "Copier dans le presse-papiers",
+    "removeTitle": "Retirer"
+  },
+  "potentialIds": {
+    "heading": "ID pouvant être ajoutés à la liste",
+    "addAll": "Tout ajouter",
+    "addAllTitle": "Ajouter à la liste tous les ID potentiellement inutilisés",
+    "alreadyAdded": "Cet ID a déjà été ajouté à la liste",
+    "copyTitle": "Copier l'ID"
+  },
+  "about": {
+    "usedIdsItem": "Chaque instance de base de données du cluster a son propre ID de base de données (listé sous « <strong>ID utilisés</strong> »).<br/> Ces ID servent à construire le Change Vector généré pour chaque document créé ou modifié dans la base de données.",
+    "scenariosItem": "Dans certains cas, comme la restauration d'une base de données à partir d'un snapshot ou la réception de données d'une base de données source via une tâche de réplication externe, les Change Vectors des documents entrants, qui incluent les ID de la base de données source, sont ajoutés au Change Vector de la base de données cible.",
+    "unusedIdsItem": "Pour éviter d'utiliser ces ID de base de données qui ne sont plus pertinents pour la base de données actuelle,<br/> ajoutez-les à la liste des « <strong>ID inutilisés</strong> » afin qu'ils ne soient pas utilisés lors de la création de nouveaux Change Vectors.",
+    "noteItem": "Remarque :<br/> n'ajoutez pas à cette liste des ID de base de données actuellement utilisés par d'autres nœuds du groupe de bases de données."
+  }
+}

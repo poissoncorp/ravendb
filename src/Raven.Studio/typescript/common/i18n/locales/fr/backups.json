@@ -1,0 +1,41 @@
+{
+    "restoreDatabase": {
+        "title": "Accéder à la création d'une base de données à partir d'une sauvegarde",
+        "button": "Restaurer une base de données à partir d'une sauvegarde"
+    },
+    "about": {
+        "backups": "Les <strong>sauvegardes</strong> enregistrent vos données à un instant précis et permettent de restaurer votre base de données à cet instant.",
+        "viewEnablesCreating": "Cette vue permet de créer :",
+        "manualBackup": "<strong>Sauvegarde manuelle</strong><br/>Créez une sauvegarde ponctuelle de cette base de données.",
+        "periodicBackups": "<strong>Sauvegardes périodiques</strong><br/>Définissez une tâche en cours qui crée automatiquement des sauvegardes périodiques de cette base de données selon le calendrier défini.",
+        "docsLink": "Documentation - Sauvegardes"
+    },
+    "manualBackup": {
+        "heading": "Sauvegarde manuelle",
+        "createTitle": "Sauvegarder la base de données maintenant",
+        "create": "Créer une sauvegarde",
+        "loadError": "Impossible de charger les données : {{message}}",
+        "empty": "Aucune sauvegarde manuelle créée",
+        "neverBackedUp": "Aucune sauvegarde effectuée",
+        "recentBackup": "Sauvegarde récente",
+        "type": "Type",
+        "backupType_Backup": "Sauvegarde",
+        "backupType_Snapshot": "Snapshot",
+        "destinations": "Destinations",
+        "destinationLocal": "Local",
+        "noDestinations": "Aucune destination définie",
+        "encrypted": "La sauvegarde est chiffrée",
+        "notEncrypted": "La sauvegarde n'est pas chiffrée",
+        "nodeTitle": "Nœud du cluster qui a créé cette sauvegarde"
+    },
+    "periodicBackup": {
+        "serverWideTasksTitle": "Accéder à la vue des tâches à l'échelle du serveur",
+        "serverWideTasksLink": "Aller à la vue des tâches à l'échelle du serveur",
+        "heading_one": "Sauvegarde périodique ({{count}})",
+        "heading_many": "Sauvegardes périodiques ({{count}})",
+        "heading_other": "Sauvegardes périodiques ({{count}})",
+        "createTitle": "Créer une tâche de sauvegarde périodique en cours",
+        "create": "Créer une sauvegarde périodique",
+        "empty": "Aucune tâche de sauvegarde périodique créée"
+    }
+}

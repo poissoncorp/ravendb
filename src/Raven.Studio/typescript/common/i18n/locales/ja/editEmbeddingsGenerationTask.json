@@ -1,0 +1,97 @@
+{
+  "heading_new": "新しい埋め込み生成",
+  "heading_edit": "埋め込み生成を編集",
+  "about": {
+    "intro": "この画面では、AI サービスを使ってドキュメントの内容から埋め込みを生成する継続タスクを設定できます。<br/>生成された埋め込みは専用のコレクションに保存され、ベクトル検索に使用できます。",
+    "configurationIncludes": "設定には次の内容が含まれます。",
+    "destination": "<strong>送信先の AI サービス:</strong><br/><a>接続文字列</a>を選択して、使用する AI サービスとモデルを指定します。",
+    "sourceData": "<strong>ソースデータ:</strong><br/>ソースコレクションを選択します。テキストはドキュメントのプロパティから直接抽出するか、スクリプトで変換して取得します。内容を分割するチャンク分割の方法も定義します。",
+    "quantization": "<strong>量子化の方法:</strong><br/>生成された埋め込みを保存する形式を選択します。",
+    "expiration": "<strong>埋め込みの有効期限:</strong><br/>生成された埋め込みをデータベースに保持する期間を設定します。",
+    "queryTime": "<strong>クエリ時の設定:</strong><br/>ベクトル検索クエリで使用する検索語についても埋め込みが生成されます。これらの埋め込みのチャンク分割とキャッシュの有効期限を設定します。",
+    "ongoingProcessing": "<strong>継続的な処理:</strong><br/>選択したコレクションのドキュメントが変更されるたびにタスクが起動し、更新されたテキストを抽出して埋め込みを再生成します。",
+    "overviewDocsLink": "ヘルプ - 埋め込み生成の概要",
+    "taskDocsLink": "ヘルプ - 埋め込み生成タスク",
+    "chunkingDocsLink": "ヘルプ - チャンク分割の方法とトークン",
+    "quantizationDocsLink": "ヘルプ - 量子化のオプション"
+  },
+  "featureAvailability": {
+    "embeddedModel": "組み込みモデル",
+    "externalModels": "外部モデル"
+  },
+  "task": {
+    "nameLabel": "タスク名",
+    "namePlaceholder": "AI タスクのわかりやすい名前を入力",
+    "identifierLabel": "識別子",
+    "identifierInfo": "ドキュメントのパスで使用される一意の識別子です。<br/>指定しない場合は、タスク名から自動的に生成されます。",
+    "identifierPlaceholder": "識別子を入力 (省略可)",
+    "regenerateIdentifierTitle": "クリックすると、タスク名から識別子を生成します",
+    "regenerateIdentifier": "再生成",
+    "stateLabel": "タスクの状態",
+    "stateEnabled": "有効",
+    "stateDisabled": "無効",
+    "encryptedDatabase": "注意: データベース <strong>{{databaseName}}</strong> は暗号化されています",
+    "allowNonEncryptedChannel": "暗号化されていない通信経路でのタスクの実行を許可する",
+    "responsibleNodeShardedTitle": "シャーディングされたデータベースではサポートされていません",
+    "responsibleNodeTitle": "オンにすると、タスクの担当ノードを設定します",
+    "responsibleNodeToggle": "担当ノードを設定",
+    "connectionStringLabel": "接続文字列",
+    "selectConnectionString": "接続文字列を選択",
+    "createConnectionString": "新しい AI 接続文字列を作成"
+  },
+  "testConnection": {
+    "title": "AI サービスへの接続をテスト",
+    "button": "接続をテスト",
+    "connectionStringNotFound": "接続文字列が見つかりません",
+    "connectionStringNotFoundTitle": "警告",
+    "success": "サーバーに接続しました",
+    "failed": "接続テストに失敗しました: {{error}}",
+    "hideDetails": "詳細を非表示",
+    "showDetails": "詳細を表示"
+  },
+  "documentExpiration": {
+    "enable": "ドキュメントの有効期限を有効にする",
+    "info": "このタスクで作成された埋め込みはキャッシュされます。<br/>指定した期間が過ぎたら埋め込みが期限切れになって削除されるように、「ドキュメントの有効期限」を有効にしてください。"
+  },
+  "source": {
+    "collectionLabel": "コレクション",
+    "collectionPlaceholder": "コレクションを選択 (または入力)",
+    "embeddingsSourceLabel": "埋め込みのソース",
+    "selectEmbeddingsSource": "埋め込みのソースを選択",
+    "script": "スクリプト",
+    "paths": "パス",
+    "pathConfigurations": "パスの設定",
+    "sourceTextPath": "ソーステキストのパス",
+    "sourceTextPathPlaceholder": "ソーステキストのパスを入力",
+    "addPathConfiguration": "パスの設定を追加",
+    "pathColumn": "パス",
+    "removePathTitle": "パスを削除",
+    "scriptLabel": "スクリプト",
+    "syntax": "構文"
+  },
+  "chunking": {
+    "chunkingMethod": "チャンク分割の方法",
+    "chunkingMethodInfo": "スクリプトで特定の方法が指定されていない場合は、選択した方法が既定で使用されます。",
+    "maxTokensPerChunk": "チャンクあたりの最大トークン数",
+    "overlapTokens": "オーバーラップのトークン数",
+    "defaultPlaceholder": "既定: {{value}}",
+    "defaultValueInfo": "スクリプトで特定の値が設定されていない場合は、この値が既定で使用されます。",
+    "overlapTokensApplicability": "チャンク分割の方法が<br/><em>「プレーンテキスト: 段落で分割」</em>または<em>「Markdown: 段落で分割」</em>の場合にのみ適用されます。"
+  },
+  "quantization": {
+    "label": "量子化",
+    "info": "AI モデルによって生成される埋め込みベクトルの保存形式を選択します。",
+    "single": "<code>Single</code> - 量子化なし。<br/>次元ごとに 32 ビットの浮動小数点値を使用します。<br/>ベクトルを最も正確に表現できます。",
+    "int8": "<code>Int8</code> - 次元ごとに 8 ビットの整数値を使用します。<br/>保存サイズを約 4 分の 1 に削減します。<br/>精度の低下は中程度で、良好なパフォーマンスが得られます。",
+    "binary": "<code>Binary</code> - 次元ごとに 1 ビットを使用します。<br/>保存容量を最小限に抑え、非常に高速な検索ができますが、精度は大きく低下します。大まかな類似度で足りる場合に適しています。"
+  },
+  "cacheExpiration": {
+    "label": "埋め込みキャッシュの有効期限",
+    "info": "生成された埋め込みをデータベースに保持する期間を設定します。"
+  },
+  "regenerateEmbeddings": "すべてのドキュメントの埋め込みを再生成する",
+  "querying": {
+    "title": "クエリ",
+    "info": "ベクトル検索クエリを実行すると、保存されているベクトルと比較するために、指定された<strong>検索語</strong>からも埋め込みが生成されます。<br/>以下のオプションは、クエリで使用する検索語に適用されます。"
+  }
+}

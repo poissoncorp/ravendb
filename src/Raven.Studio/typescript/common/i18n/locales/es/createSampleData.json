@@ -1,0 +1,16 @@
+{
+  "intro": "Esta acción llena la base de datos con varias colecciones, documentos .json, índices y extensiones de documentos como series temporales, contadores, archivos adjuntos y revisiones.",
+  "docsInfo": "La <a>documentación de RavenDB</a> incluye numerosos ejemplos basados en estos datos de ejemplo. Es una forma sencilla y eficaz de familiarizarte con las funciones de RavenDB y de experimentar con los datos.",
+  "createButton_idle": "Crear datos de ejemplo",
+  "createButton_success": "Datos de ejemplo creados",
+  "requiresEmptyDatabase": "Requiere una base de datos vacía",
+  "goToDocuments": "Ir a los documentos",
+  "codeSample": {
+    "toggle_show": "Mostrar clases de C#",
+    "toggle_hide": "Ocultar clases de C#",
+    "title": "Código C# de los datos de ejemplo",
+    "copy": "Copiar clases de C#",
+    "copied": "Se copiaron las clases de C# al portapapeles.",
+    "loadError": "No se pudieron cargar las clases de los datos de ejemplo"
+  }
+}

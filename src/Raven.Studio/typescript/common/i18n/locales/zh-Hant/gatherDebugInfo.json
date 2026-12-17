@@ -1,0 +1,43 @@
+{
+  "title": "收集偵錯資訊",
+  "description": "產生完整的診斷套件，協助疑難排解並解決問題。",
+  "downloadCluster": "下載整個叢集的診斷套件",
+  "downloadServer": "僅下載目前伺服器的診斷套件",
+  "abort": "中止",
+  "packageAnalyzer": "偵錯套件分析器",
+  "selectAll": "全選",
+  "dataSource": {
+    "heading": "選取資料源",
+    "includeServer": "包含伺服器",
+    "includeDatabases": "包含資料庫",
+    "includeLogs": "包含日誌"
+  },
+  "databases": {
+    "heading": "選取資料庫",
+    "exportAll": "匯出所有資料庫",
+    "customize": "自訂匯出",
+    "searchPlaceholder": "搜尋資料庫",
+    "nameColumn": "資料庫名稱",
+    "empty": "未找到資料庫",
+    "required": "必要"
+  },
+  "icons": {
+    "replication": "複寫",
+    "performance": "效能",
+    "io": "I/O",
+    "storage": "儲存",
+    "memory": "記憶體",
+    "other": "其他"
+  },
+  "abortConfirm": {
+    "title": "確定嗎？",
+    "message": "確定要中止診斷套件的建立嗎？"
+  },
+  "leaveConfirm": {
+    "title": "中止建立偵錯套件",
+    "message": "離開此頁面將中止診斷套件的建立。<br>要如何繼續？",
+    "stay": "留在此頁面",
+    "leave": "離開並中止"
+  },
+  "nextOperationIdError": "無法取得下一個工作 ID。"
+}

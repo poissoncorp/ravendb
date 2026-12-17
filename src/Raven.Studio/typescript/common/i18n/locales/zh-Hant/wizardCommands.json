@@ -1,0 +1,13 @@
+{
+    "checkDomainAvailabilityFailed": "無法檢查網域名稱可用性",
+    "claimDomainFailed": "無法取得網域名稱資訊",
+    "configureClusterNodeFailed": "無法設定叢集節點",
+    "extractNodesInfoFailed": "無法取得組態參數",
+    "finishSetupFailed": "無法儲存組態",
+    "getIpsInfoFailed": "無法取得 IP 資訊",
+    "getSetupLocalNodeIpsFailed": "無法取得安裝節點的 IP",
+    "getSetupParametersFailed": "無法取得安裝參數",
+    "listHostsForCertificateFailed": "無法從憑證取得 CN",
+    "loadAgreementFailed": "無法載入 Let's Encrypt 協定",
+    "registrationInfoFailed": "無法完成網域名稱註冊"
+}

@@ -1,0 +1,38 @@
+{
+    "notAvailable": "不適用",
+    "bucket": {
+        "pendingRemovalTooltip": "此 Bucket 正在移動到分片 #{{ownerShard}}。重新分片完成後，此分片上的複本將被移除。"
+    },
+    "ioStats": {
+        "indexesTrack": "索引",
+        "invalidFileFormat": "IO 統計資料檔案格式無效",
+        "parseFailed": "無法剖析 JSON 資料",
+        "clearConfirm": {
+            "title": "清除圖表資料",
+            "message": "確定要捨棄所有已收集的 IO 統計資料嗎？"
+        },
+        "meterType": {
+            "journalWrite": "Journal 寫入",
+            "dataFlush": "Voron 資料 Flush",
+            "dataSync": "Voron 資料同步",
+            "compression": "壓縮率"
+        },
+        "tooltip": {
+            "gapStartTime": "空檔開始時間：",
+            "gapDuration": "空檔時長：",
+            "duration": "時長：",
+            "size": "大小：",
+            "sizeInBytes": "大小（位元組）：",
+            "allocatedSize": "已配置大小：",
+            "allocatedSizeInBytes": "已配置大小（位元組）：",
+            "speed": "速度：",
+            "originalSize": "原始大小：",
+            "originalSizeInBytes": "原始大小（位元組）：",
+            "compressedSize": "壓縮後大小：",
+            "compressedSizeInBytes": "壓縮後大小（位元組）：",
+            "compressionRatio": "壓縮率：",
+            "compressionSpeed": "壓縮速度：",
+            "unknownSpeed": "未知"
+        }
+    }
+}

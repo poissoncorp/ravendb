@@ -1,0 +1,52 @@
+{
+    "preview": {
+        "title": "Document : {{id}}"
+    },
+    "timeSeriesConfiguration": {
+        "nothingDefined": "Aucune politique de rollup, durée de rétention ou valeur nommée n'est définie.",
+        "namesNotUnique": "Les noms des séries temporelles doivent être uniques"
+    },
+    "namedValues": {
+        "valueRequired": "Au moins une valeur est requise",
+        "namesNotUnique": "Les noms des valeurs doivent être uniques"
+    },
+    "policy": {
+        "timeUnits": {
+            "seconds": "secondes",
+            "minutes": "minutes",
+            "hours": "heures",
+            "days": "jours",
+            "months": "mois",
+            "years": "ans",
+            "custom": "personnalisé"
+        },
+        "nameNotUnique": "Le nom de la politique doit être unique.",
+        "minimumValue": "La valeur minimale pour les unités de temps « secondes » ou « mois » est 1",
+        "aggregationNotPositive": "La durée d'agrégation doit être supérieure à zéro",
+        "wholeNumber": "Veuillez utiliser un nombre entier pour les unités de temps « secondes » ou « mois »",
+        "aggregationNotGreaterThanPrevious": "La période doit être supérieure à la durée d'agrégation précédente ({{time}})",
+        "aggregationNotLessThanPreviousRetention": "La période doit être inférieure à la durée de rétention précédente ({{time}})",
+        "aggregationNotMultiple": "La durée doit être divisible par la durée d'agrégation de la politique précédente, sans reste",
+        "retentionNotPositive": "La durée de rétention doit être supérieure à zéro"
+    },
+    "timeValue": {
+        "seconds_one": "{{formattedCount}} seconde",
+        "seconds_many": "{{formattedCount}} secondes",
+        "seconds_other": "{{formattedCount}} secondes",
+        "minutes_one": "{{formattedCount}} minute",
+        "minutes_many": "{{formattedCount}} minutes",
+        "minutes_other": "{{formattedCount}} minutes",
+        "hours_one": "{{formattedCount}} heure",
+        "hours_many": "{{formattedCount}} heures",
+        "hours_other": "{{formattedCount}} heures",
+        "days_one": "{{formattedCount}} jour",
+        "days_many": "{{formattedCount}} jours",
+        "days_other": "{{formattedCount}} jours",
+        "months_one": "{{formattedCount}} mois",
+        "months_many": "{{formattedCount}} mois",
+        "months_other": "{{formattedCount}} mois",
+        "years_one": "{{formattedCount}} an",
+        "years_many": "{{formattedCount}} ans",
+        "years_other": "{{formattedCount}} ans"
+    }
+}

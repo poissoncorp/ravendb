@@ -1,0 +1,46 @@
+{
+  "customize": "自定义配置和持续任务",
+  "ongoingTasks": {
+    "title": "持续任务",
+    "periodicBackups": "定期备份",
+    "externalReplications": "外部复制",
+    "ravenEtls": "RavenDB ETL",
+    "sqlEtls": "SQL ETL",
+    "snowflakeEtls": "Snowflake ETL",
+    "olapEtls": "OLAP ETL",
+    "elasticsearchEtls": "Elasticsearch ETL",
+    "queueEtls": "队列 ETL（Kafka、RabbitMQ、Azure Queue Storage）",
+    "replicationHubs": "Replication Hub",
+    "replicationSinks": "Replication Sink",
+    "embeddingsGeneration": "嵌入生成",
+    "genAi": "GenAI",
+    "cdcSinks": "CDC Sink",
+    "disabledByDefault": "导入的持续任务默认处于禁用状态。"
+  },
+  "other": {
+    "title": "其他",
+    "settings": "设置",
+    "conflictSolver": "冲突解决器配置",
+    "clientConfiguration": "客户端配置",
+    "revisions": "修订配置",
+    "documentRefresh": "文档刷新",
+    "documentExpiration": "文档过期",
+    "documentsCompression": "文档压缩",
+    "timeSeries": "时间序列配置",
+    "customSorters": "自定义排序器",
+    "customAnalyzers": "自定义分析器",
+    "postgreSqlIntegration": "PostgreSQL 集成",
+    "aiAgents": "AI 智能体",
+    "remoteAttachments": "远程附件"
+  },
+  "connectionStrings": {
+    "title": "连接字符串",
+    "ravenDb": "RavenDB 连接字符串",
+    "sql": "SQL 连接字符串",
+    "snowflake": "Snowflake 连接字符串",
+    "olap": "OLAP 连接字符串",
+    "elasticsearch": "Elasticsearch 连接字符串",
+    "queue": "队列连接字符串（Kafka、RabbitMQ、Azure Queue Storage）",
+    "ai": "AI 连接字符串"
+  }
+}

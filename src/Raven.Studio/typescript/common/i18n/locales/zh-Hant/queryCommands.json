@@ -1,0 +1,6 @@
+{
+  "killFailed": "無法終止查詢",
+  "errorQueryingIndex": "查詢索引時發生錯誤",
+  "indexNotFound": "找不到索引",
+  "incorrectSyntax": "查詢命令語法不正確"
+}

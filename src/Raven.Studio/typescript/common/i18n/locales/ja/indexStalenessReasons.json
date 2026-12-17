@@ -1,0 +1,7 @@
+{
+  "heading_stale": "インデックス {{indexName}} はステイルです。",
+  "heading_upToDate": "インデックス {{indexName}} は最新の状態です。",
+  "location": "場所:",
+  "reasonsIntro": "次の理由により、インデックスが最新の状態になっていません。",
+  "close": "閉じる"
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Configuration de Studio",
+  "loadError": "Impossible de charger la configuration de Studio",
+  "serverWideLink": "Aller à la vue Configuration de Studio à l'échelle du serveur",
+  "serverWideLinkTitle": "Aller à la vue Configuration de Studio à l'échelle du serveur",
+  "environment": {
+    "label": "Environnement de la base de données",
+    "tagInfo": "Affiche dans Studio un <strong>tag</strong> indiquant l'environnement de la base de données.",
+    "noEffectInfo": "Cela n'a aucune incidence sur les paramètres ni sur les fonctionnalités."
+  },
+  "autoIndexes": {
+    "disableSwitch": "Désactiver la création de nouveaux index automatiques",
+    "dynamicQueryInfo": "Activez cette option pour empêcher la création de nouveaux index automatiques lors d'une <strong>requête dynamique</strong>.",
+    "existingIndexInfo": "Les résultats d'une requête ne sont renvoyés que s'il existe déjà un index automatique correspondant."
+  },
+  "about": {
+    "scope": "Voici la vue <strong>Configuration de Studio de la base de données</strong>.<br/>Les options de configuration disponibles ne s'appliquent qu'à cette base de données.",
+    "docsLink": "Documentation - Configuration de Studio"
+  }
+}

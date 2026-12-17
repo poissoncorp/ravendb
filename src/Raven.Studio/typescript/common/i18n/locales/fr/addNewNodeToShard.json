@@ -1,0 +1,12 @@
+{
+  "title": "Ajouter un nœud au shard",
+  "nodeTag": "Tag du nœud",
+  "node": "Nœud {{nodeTag}}",
+  "selectClusterNode": "Sélectionner un nœud du cluster",
+  "mentorTooltip": "Le nœud mentor se charge de répliquer les données vers le nœud nouvellement ajouté",
+  "setPreferredMentor": "Définir le nœud mentor préféré",
+  "preferredMentor": "Mentor préféré",
+  "selectPreferredMentor": "Sélectionner le mentor préféré",
+  "encryptionConfiguration": "Configuration du chiffrement",
+  "addNode": "Ajouter le nœud"
+}

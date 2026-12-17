@@ -1,0 +1,18 @@
+{
+    "serverWideLinkTitle": "前往伺服器層級用戶端組態檢視",
+    "serverWideLink": "前往伺服器層級用戶端組態檢視",
+    "overrideServer": "覆寫伺服器組態",
+    "columns": {
+        "database": "資料庫組態",
+        "serverLinkTitle": "前往伺服器層級用戶端組態",
+        "server": "伺服器組態",
+        "effective": "有效組態"
+    },
+    "identityPartsSeparator": "識別值部分分隔符號",
+    "maxRequestsPerSession": "每個 Session 的最大請求數",
+    "maxRequestsPerSessionPlaceholder": "輸入請求數",
+    "useSessionContext": "使用 Session 上下文進行負載平衡",
+    "seed": "種子",
+    "seedPlaceholder": "輸入數字",
+    "readBalanceBehavior": "讀取平衡行為"
+}

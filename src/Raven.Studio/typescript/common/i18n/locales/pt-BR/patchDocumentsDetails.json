@@ -1,0 +1,11 @@
+{
+  "timeElapsed": "Tempo decorrido:",
+  "index": "Índice:",
+  "processed": "Processados:",
+  "processingSpeed": "Velocidade de processamento:",
+  "docsPerSecond": "{{speed}} docs/s",
+  "estimatedTimeLeft": "Tempo restante estimado:",
+  "query": "Consulta:",
+  "operationFailed": "Operação com falha!",
+  "copyErrorMessage": "Copiar mensagem de erro"
+}

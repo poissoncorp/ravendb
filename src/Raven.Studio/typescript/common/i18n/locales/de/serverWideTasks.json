@@ -1,0 +1,74 @@
+{
+    "title": "Serverweite Tasks",
+    "loadError": "Die serverweiten Tasks konnten nicht geladen werden.",
+    "addButton": "Serverweiten Task hinzufügen",
+    "empty": "Es wurden keine serverweiten Tasks erstellt",
+    "perDatabaseLink": {
+        "label": "Laufende Tasks pro Datenbank",
+        "title": "Zur Ansicht „Laufende Tasks“ der ausgewählten Datenbank wechseln",
+        "noDatabase": "Datenbank auswählen, um zu deren Ansicht der laufenden Tasks zu wechseln"
+    },
+    "filter": {
+        "nameLabel": "Nach Name filtern",
+        "namePlaceholder": "z. B. BackupTask",
+        "nameTitle": "Serverweite Tasks filtern",
+        "typeLabel": "Nach Typ filtern",
+        "noMatch": "Keine Tasks entsprechen Ihren Filterkriterien"
+    },
+    "taskType": {
+        "replication": "Externe Replikation",
+        "backup": "Backup"
+    },
+    "task": {
+        "nameTitle": "Task-Name: {{name}}",
+        "responsibleNodeTitle": "Cluster-Knoten, der für diesen Task verantwortlich ist",
+        "stateTitle": "Task-Status festlegen",
+        "state_Enabled": "Aktiviert",
+        "state_Disabled": "Deaktiviert",
+        "state_PartiallyEnabled": "Teilweise aktiviert",
+        "state_None": "Keiner",
+        "enable": "Aktivieren",
+        "disable": "Deaktivieren",
+        "detailsTitle": "Klicken für Details",
+        "editTitle": "Task bearbeiten",
+        "deleteTitle": "Task löschen",
+        "excludedDatabases": "Ausgeschlossene Datenbanken"
+    },
+    "replication": {
+        "discoveryUrls": "URLs zur Topologieerkennung",
+        "noUrls": "Keine URLs definiert",
+        "delay": "Replikationsverzögerung"
+    },
+    "backup": {
+        "backupType": "Backup-Typ",
+        "destinations": "Ziele",
+        "noDestinations": "Keine Ziele definiert",
+        "encrypted": "Verschlüsselt",
+        "yes": "Ja",
+        "no": "Nein",
+        "retention": "Aufbewahrung"
+    },
+    "operations": {
+        "toggleSuccess_enabled_one": "Der Task wurde aktiviert.",
+        "toggleSuccess_enabled_other": "Die Tasks wurden aktiviert.",
+        "toggleSuccess_disabled_one": "Der Task wurde deaktiviert.",
+        "toggleSuccess_disabled_other": "Die Tasks wurden deaktiviert.",
+        "deleteSuccess_one": "Der Task wurde gelöscht.",
+        "deleteSuccess_other": "Die Tasks wurden gelöscht."
+    },
+    "add": {
+        "title": "Serverweiten Task hinzufügen",
+        "replicationTitle": "Serverweite externe Replikation",
+        "replicationDescription": "Erstellt Live-Replikate aller Datenbanken Ihres Clusters und repliziert jede davon in eine gleichnamige RavenDB-Datenbank in einem anderen Cluster.",
+        "backupTitle": "Serverweites Backup",
+        "backupDescription": "Erstellt periodische Backups oder Snapshots aller Datenbanken Ihres Clusters. Zeitplan, Aufbewahrung und Ziel verwalten Sie in einem einzigen Task."
+    },
+    "about": {
+        "heading": "Über diese Ansicht",
+        "description": "Weitere Informationen zu dieser Funktion",
+        "intro": "<strong>Serverweite Tasks</strong> sind laufende Tasks, die einmal auf Cluster-Ebene definiert und auf alle Datenbanken im Cluster angewendet werden.",
+        "backupItem": "Das <strong>serverweite Backup</strong> erstellt periodische Backups oder Snapshots aller Datenbanken Ihres Clusters.",
+        "replicationItem": "Die <strong>serverweite externe Replikation</strong> erstellt Live-Replikate aller Datenbanken in einem anderen Cluster.",
+        "exclusion": "Bestimmte Datenbanken können von jedem Task ausgeschlossen werden."
+    }
+}

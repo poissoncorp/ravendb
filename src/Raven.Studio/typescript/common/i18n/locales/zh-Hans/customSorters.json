@@ -1,0 +1,59 @@
+{
+  "title": "自定义排序器",
+  "shardedNotAvailable": "<icon/> 分片数据库不支持自定义排序器",
+  "addButton": "添加自定义排序器",
+  "addButtonLimitPopover_database": "数据库已达到每个数据库允许的自定义排序器数量上限。<br/>请删除未使用的排序器或<a>升级许可证</a>",
+  "addButtonLimitPopover_cluster": "集群已达到每个集群允许的自定义排序器数量上限。<br/>请删除未使用的排序器或<a>升级许可证</a>",
+  "databaseLimitAlert_limitReached": "数据库已达到许可证允许的每个数据库<strong>自定义排序器数量上限</strong><strong>（{{used}}/{{limit}}）</strong><br/>请删除未使用的排序器或<strong><a>升级许可证</a></strong>",
+  "databaseLimitAlert_closeToLimit": "数据库即将达到许可证允许的每个数据库<strong>自定义排序器数量上限</strong><strong>（{{used}}/{{limit}}）</strong><br/>请删除未使用的排序器或<strong><a>升级许可证</a></strong>",
+  "clusterLimitAlert_limitReached": "集群已达到许可证允许的每个集群<strong>自定义排序器数量上限</strong><strong>（{{used}}/{{limit}}）</strong><br/>请删除未使用的排序器或<strong><a>升级许可证</a></strong>",
+  "clusterLimitAlert_closeToLimit": "集群即将达到许可证允许的每个集群<strong>自定义排序器数量上限</strong><strong>（{{used}}/{{limit}}）</strong><br/>请删除未使用的排序器或<strong><a>升级许可证</a></strong>",
+  "databaseHeading": "数据库自定义排序器",
+  "serverWideHeading": "服务器级自定义排序器",
+  "serverWideLinkTitle": "转到服务器级自定义排序器视图",
+  "loadError": "无法加载自定义排序器",
+  "empty": "未定义自定义排序器",
+  "serverWideEmpty": "未定义服务器级自定义排序器",
+  "item": {
+    "newNameFallback": "新排序器名称",
+    "overridesServerWide": "此数据库排序器会覆盖同名的服务器级排序器。",
+    "testDisabledPopover": "如需测试，请先退出编辑模式",
+    "exitTestTitle": "退出测试模式",
+    "testTitle": "测试自定义排序器",
+    "saveButton": "保存更改",
+    "discardButton": "放弃",
+    "editDisabledPopover": "如需编辑，请先退出测试模式",
+    "editTitle": "编辑自定义排序器",
+    "deleteTitle": "删除自定义排序器",
+    "nameLabel": "名称",
+    "namePlaceholder": "输入排序器名称",
+    "loadFromFile": "从文件加载"
+  },
+  "test": {
+    "runButton": "运行测试",
+    "rqlLabel": "输入测试用 RQL：",
+    "resultsHeading": "测试结果",
+    "resultsLimit": "最多显示 128 条结果",
+    "resultsTab": "结果",
+    "diagnosticsTab": "诊断",
+    "messageColumn": "消息"
+  },
+  "featureAvailability": {
+    "limitPerDatabase": "每个数据库的上限",
+    "limitPerCluster": "每个集群的上限",
+    "serverWide": "服务器级自定义排序器"
+  },
+  "about": {
+    "intro": "<strong>自定义排序器</strong>可根据具体需求，<br/>定义查询结果中文档的排序方式。",
+    "inThisView": "<strong>在此视图中</strong>，可以添加自己的排序器：",
+    "databaseScopeItem": "在此处添加的自定义排序器只能用于此数据库中的查询。",
+    "serverWideScopeItem": "所列的服务器级自定义排序器也可用于此数据库。",
+    "testItem": "可在此视图中使用示例查询测试自定义排序器。",
+    "coraxItem": "注意：查询 Corax 索引时不支持自定义排序器。",
+    "provideCode": "在编辑器中提供 <code>C#</code> 代码，或从文件上传：",
+    "nameItem": "排序器名称必须与代码中排序器的类名一致。",
+    "inheritItem": "继承自 <code>Lucene.Net.Search.FieldComparator</code>",
+    "compilableItem": "代码必须可编译，并包含所有必要的 <code>using</code> 语句。",
+    "docsLink": "帮助文档 - 自定义排序器"
+  }
+}

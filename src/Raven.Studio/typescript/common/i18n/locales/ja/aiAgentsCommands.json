@@ -1,0 +1,11 @@
+{
+  "deleteSucceeded": "AI エージェント {{agentId}} を削除しました",
+  "deleteFailed": "AI エージェントを削除できませんでした",
+  "generateCodeFailed": "AI エージェントのコードを生成できませんでした",
+  "getOneFailed": "ID が {{agentId}} の AI エージェントを取得できませんでした",
+  "getAllFailed": "AI エージェントを取得できませんでした",
+  "unknownError": "不明なエラー",
+  "runFailed": "AI エージェントを実行できませんでした",
+  "saveFailed": "AI エージェントを保存できませんでした",
+  "testFailed": "AI エージェントをテストできませんでした"
+}

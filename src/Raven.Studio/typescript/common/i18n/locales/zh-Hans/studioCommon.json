@@ -1,0 +1,47 @@
+{
+  "unknownRoute": {
+    "title": "未知路由",
+    "message": "路由 {{route}} 不存在，正在重定向..."
+  },
+  "copyToClipboardFailed": "无法复制到剪贴板",
+  "downloadFailed": "无法下载文件",
+  "imageDownloadFailed": "无法下载图片！",
+  "showDetails": "显示详细信息",
+  "certificate": {
+    "noPrivateKey": "所提供的证书文件不包含私钥。请提供包含私钥的 PFX 文件。",
+    "multipleCertificates": "文件包含多个证书。请提取并上传单个证书。"
+  },
+  "validation": {
+    "invalidUrl": "URL 格式应为：“http(s)://hostName”",
+    "invalidAddress": "请输入有效的地址",
+    "invalidAddress_ipv4": "请输入有效的 IPv4 地址",
+    "invalidAddress_ipv6": "请输入有效的 IPv6 地址",
+    "invalidAddress_ip": "请输入有效的 IP 地址",
+    "addressWithPort": "请输入不带端口号的地址",
+    "addressWithPort_ipv4": "请输入不带端口号的 IPv4 地址",
+    "addressWithPort_ipv6": "请输入不带端口号的 IPv6 地址",
+    "addressWithPort_ip": "请输入不带端口号的 IP 地址",
+    "numberOrNaN": "请输入数字或 NaN",
+    "base64": "Base64 字符串无效。",
+    "license": "许可证格式无效"
+  },
+  "duration": {
+    "years_other": "{{formattedCount}} 年",
+    "months_other": "{{formattedCount}} 个月",
+    "days_other": "{{formattedCount}} 天",
+    "hours_other": "{{formattedCount}} 小时",
+    "minutes_other": "{{formattedCount}} 分钟",
+    "seconds_other": "{{formattedCount}} 秒",
+    "lessThanMinute": "不到 1 分钟",
+    "relative_future": "{{duration}}后",
+    "relative_past": "{{duration}}前"
+  },
+  "location": {
+    "shardOnNode": "节点 {{nodeTag}} 上的分片 #{{shardNumber}}",
+    "node": "节点 {{nodeTag}}"
+  },
+  "timings": {
+    "total": "总计",
+    "duration": "{{duration}} ms"
+  }
+}

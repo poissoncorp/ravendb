@@ -1,0 +1,241 @@
+{
+    "taskTypes": {
+        "externalReplication": "外部复制",
+        "replicationHub": "Replication Hub",
+        "replicationSink": "Replication Sink",
+        "azureQueueStorageEtl": "Azure Queue Storage ETL",
+        "amazonSqsEtl": "Amazon SQS ETL"
+    },
+    "connectionStatus": {
+        "active": "活动",
+        "reconnect": "重新连接",
+        "notActive": "未活动",
+        "notOnNode": "不在此节点",
+        "none": "无"
+    },
+    "state": {
+        "enabled": "已启用",
+        "disabled": "已禁用",
+        "partial": "部分启用"
+    },
+    "delayDescription": "文档将在延迟 <strong>{{delayTimeHumane}}</strong> 后复制",
+    "applyToAllCollections": "应用于所有集合",
+    "validation": {
+        "includeOptionRequired": "注意：至少需要勾选一个“包含”选项...",
+        "transformationScriptNotDefined": "未定义转换脚本",
+        "collectionRequired": "至少需要一个集合",
+        "valueGreaterThanZero": "请输入大于 0 的值",
+        "replicationModeRequired": "请至少选择一种复制模式"
+    },
+    "exportDatabase": {
+        "itemsToWarnAbout": {
+            "counters": "计数器",
+            "timeSeries": "时间序列",
+            "revisions": "修订"
+        }
+    },
+    "migrateRavenDb": {
+        "versionNotAvailable": "不适用",
+        "versionUnknown": "未知",
+        "serverVersion": "{{majorVersion}}（构建：{{buildVersion}}）",
+        "resourceType_fileSystem": "文件系统",
+        "resourceType_database": "数据库",
+        "unauthorized": "无权访问服务器，请输入凭据",
+        "fieldRequired": "此字段为必填项。",
+        "configurationOptionRequired": "注意：至少需要勾选一个“配置”选项..."
+    },
+    "elasticSearchEtl": {
+        "indexNotDefined": "未定义 Elasticsearch 索引"
+    },
+    "snowflakeEtl": {
+        "tableNotDefined": "未定义 Snowflake 表"
+    },
+    "sqlEtl": {
+        "tableNotDefined": "未定义 SQL 表"
+    },
+    "queueEtl": {
+        "duplicateQueueNames": "队列名称重复"
+    },
+    "queueSink": {
+        "scriptNotDefined": "未定义脚本",
+        "queueRequired": "至少需要一个队列"
+    },
+    "embeddingsGeneration": {
+        "chunkingMethods": {
+            "plainTextSplit": "纯文本：拆分",
+            "plainTextSplitLines": "纯文本：按行拆分",
+            "plainTextSplitParagraphs": "纯文本：按段落拆分",
+            "markdownSplitLines": "Markdown：按行拆分",
+            "markdownSplitParagraphs": "Markdown：按段落拆分",
+            "htmlStrip": "HTML：去除标签"
+        },
+        "quantizationTypes": {
+            "single": "Single（无量化）",
+            "int8": "Int8",
+            "binary": "二进制"
+        },
+        "selectQuantizationType": "选择量化类型",
+        "selectChunkingMethod": "选择分块方法",
+        "embeddingsSource": {
+            "script": "脚本",
+            "paths": "路径"
+        },
+        "identifierFormat": "仅允许小写字母（a-z）、数字（0-9）和连字符（-）。",
+        "pathRequired": "至少需要一个路径",
+        "overlapTokensTooLarge": "重叠 Token 数必须小于或等于每个块的最大 Token 数",
+        "pathExists": "路径已存在"
+    },
+    "subscription": {
+        "changeVectorRequired": "请输入 Change Vector"
+    },
+    "replicationAccess": {
+        "filteringPathRequired": "请至少添加一个筛选路径",
+        "filteringPathOrHubToSinkRequired": "请至少添加一个筛选路径，或使用 Hub to Sink 路径",
+        "singleDocumentPatternWarning": "不以 *（星号）结尾的路径模式只会匹配单个文档",
+        "hubToSinkPaths_other": "Hub to Sink（{{count}} 条路径）",
+        "sinkToHubPaths_other": "Sink to Hub（{{count}} 条路径）",
+        "bothDirectionsPaths": "{{hubToSink}}，{{sinkToHub}}",
+        "exportBeforeSaving": "保存前请导出访问配置或下载证书。",
+        "certificateSource_server": "使用服务器证书",
+        "certificateSource_own": "提供自有证书",
+        "certificateNotExtracted": "无法从此文件提取证书",
+        "privateKeyRequired": "需要包含私钥的证书",
+        "extractCertificateFailed": "无法从文件提取证书。请确认文件是包含单个私钥的 .pfx 文件，并检查所提供的密码。",
+        "prefixPathWildcard": "使用 '*' 作为最后一个字符时，前一个字符必须是 '/' 或 '-'",
+        "certificateExpired": "{{date}} 已过期"
+    },
+    "serverWide": {
+        "noDatabasesAdded": "未添加数据库"
+    },
+    "smugglerDatabaseRecord": {
+        "connectionStringsNotSelected": {
+            "ravenDb": "未选择 RavenDB 连接字符串。",
+            "sql": "未选择 SQL 连接字符串。",
+            "snowflake": "未选择 Snowflake 连接字符串。",
+            "olap": "未选择 OLAP 连接字符串。",
+            "elasticsearch": "未选择 Elasticsearch 连接字符串。",
+            "queue": "未选择队列连接字符串。",
+            "ai": "未选择 AI 连接字符串。"
+        }
+    },
+    "sqlMigration": {
+        "attachment": "附件",
+        "mySqlDataProvider": "已弃用：MySQL Server (MySql.Data.MySqlClient)"
+    },
+    "backup": {
+        "title_manual": "创建备份",
+        "title_new": "新建定期备份",
+        "title_edit": "编辑定期备份",
+        "uploadModes": {
+            "default": "默认",
+            "directUpload": "直接上传"
+        },
+        "noDestination": "未定义目标位置",
+        "fullOrIncrementalRequired": "请选择完整备份或增量备份",
+        "compressionLevels": {
+            "optimal": "最佳",
+            "fastest": "最快",
+            "noCompression": "不压缩",
+            "smallestSize": "最小体积"
+        },
+        "compressionAlgorithms": {
+            "default": "默认"
+        },
+        "retention": {
+            "noBackupsRemoved": "不会删除任何备份。",
+            "backupsRemoved": "早于 <strong>{{retentionTimeHumane}}</strong> 的备份将在下一次计划备份任务时删除",
+            "minimumPeriod": "保留期必须大于 1 天"
+        },
+        "encryption": {
+            "modes": {
+                "useDatabaseKey": "使用数据库加密密钥加密",
+                "useProvidedKey": "提供自己的加密密钥"
+            },
+            "keySourceTitle": {
+                "select": "选择加密密钥模式",
+                "snapshotUsesDatabaseKey": "选择快照类型时将使用数据库加密密钥",
+                "databaseNotEncrypted": "数据库未加密。请为备份任务提供自己的加密密钥。"
+            },
+            "confirmUnencryptedBackup": "请确认要对已加密的数据库执行未加密备份",
+            "backupTypeNotSelected": "未选择备份类型。请选择备份类型以继续。",
+            "snapshotUnencryptedNotAllowed": "已选择“快照”备份类型。只有选择“备份”备份类型时，才能为已加密的数据库定义未加密备份。",
+            "snapshotEncryptedNotSupported": "已选择“快照”备份类型。只有选择“备份”备份类型时，才支持为未加密的数据库创建加密备份。"
+        },
+        "awsRegions": {
+            "afSouth1": "Africa (Cape Town)",
+            "apEast1": "Asia Pacific (Hong Kong)",
+            "apSouth2": "Asia Pacific (Hyderabad)",
+            "apSoutheast3": "Asia Pacific (Jakarta)",
+            "apSoutheast4": "Asia Pacific (Melbourne)",
+            "apSouth1": "Asia Pacific (Mumbai)",
+            "apNortheast3": "Asia Pacific (Osaka)",
+            "apNortheast2": "Asia Pacific (Seoul)",
+            "apSoutheast1": "Asia Pacific (Singapore)",
+            "apSoutheast2": "Asia Pacific (Sydney)",
+            "apNortheast1": "Asia Pacific (Tokyo)",
+            "caCentral1": "Canada (Central)",
+            "cnNorth1": "China (Beijing)",
+            "cnNorthwest1": "China (Ningxia)",
+            "euCentral1": "Europe (Frankfurt)",
+            "euWest1": "Europe (Ireland)",
+            "euWest2": "Europe (London)",
+            "euSouth1": "Europe (Milan)",
+            "euWest3": "Europe (Paris)",
+            "euNorth1": "Europe (Stockholm)",
+            "euSouth2": "Europe (Spain)",
+            "euCentral2": "Europe (Zurich)",
+            "ilCentral1": "Israel (Tel Aviv)",
+            "meSouth1": "Middle East (Bahrain)",
+            "meCentral1": "Middle East (UAE)",
+            "saEast1": "South America (São Paulo)",
+            "usEast1": "US East (N. Virginia)",
+            "usEast2": "US East (Ohio)",
+            "usWest1": "US West (N. California)",
+            "usWest2": "US West (Oregon)",
+            "usGovEast1": "AWS GovCloud (US-East)",
+            "usGovWest1": "AWS GovCloud (US-West)"
+        },
+        "invalidRegion": "区域无效",
+        "regionFormat": "AWS 区域必须包含 '-'，且不能以 '-' 开头或结尾",
+        "info": {
+            "differences": "备份与快照的区别：",
+            "data": "数据",
+            "dataBackup": "<strong>备份</strong>包含文档、标识和索引定义。<br />不包含索引数据，还原数据库时会根据已备份的定义重建索引。",
+            "dataSnapshot": "<strong>快照</strong>包含原始数据，其中有索引（定义和数据，或仅定义）。",
+            "indexDataDifferences": "快照同时备份索引定义和索引数据时的区别：",
+            "speed": "速度",
+            "speedDetails": "<strong>备份</strong>通常比<strong>快照</strong>快得多",
+            "size": "大小",
+            "sizeDetails": "<strong>备份</strong>通常比<strong>快照</strong>小得多",
+            "restore": "还原",
+            "restoreDetails": "还原<strong>快照</strong>通常比还原<strong>备份</strong>更快",
+            "notes": "说明：",
+            "incrementalSnapshot": "增量快照与增量备份相同",
+            "incrementalSnapshotSharded": "分片数据库不支持增量快照"
+        },
+        "ageInfo": {
+            "minimumTime": "定义备份（和快照）在系统中保留的最短时间。",
+            "fullBackupDeleted": "早于指定保留时间的<strong>完整备份</strong>将由 RavenDB 服务器删除。",
+            "incrementalBackups": "如果存在<strong>增量备份</strong>，只有当<em>最后一个增量备份</em>早于定义的保留时间时，才会删除完整备份及其增量备份。",
+            "deletionSchedule": "删除操作在备份任务按计划触发时进行。"
+        },
+        "ftpHostInfo": {
+            "protocol": "要指定服务器协议，请在主机前加上协议标识（支持 ftp 和 ftps）。",
+            "defaultProtocol": "如果未指定协议，将使用默认协议（ftp://）。",
+            "completeUrl": "也可以输入完整的 URL",
+            "example": "例如 <strong>{{url}}</strong>"
+        },
+        "serverWideSnapshotEncryption": {
+            "intro": "选择<strong>“快照”</strong>备份类型时，是否加密取决于任务所操作的数据库。",
+            "encrypted": "如果被备份的数据库已<strong>加密</strong>，快照也会加密（使用数据库密钥）。",
+            "notEncrypted": "如果被备份的数据库<strong>未加密</strong>，快照也不会加密。"
+        },
+        "targetOperation": "备份",
+        "storageCreatedManually": "需要手动创建 {{storageName}}，此{{targetOperation}}才能正常工作。",
+        "testCredentials": "可使用“测试凭据”按钮验证其是否存在。",
+        "bucketNamingGuidelines": "存储桶命名准则"
+    },
+    "externalScriptNotAllowedForNonClusterAdmins": "非集群管理员不允许通过外部脚本设置配置。",
+    "etlTaskNameLocked": "ETL 任务创建后无法更改名称。如需使用其他名称，请删除并重新创建该任务。",
+    "taskNameLocked": "任务创建后无法更改名称。如需使用其他名称，请删除并重新创建该任务。"
+}

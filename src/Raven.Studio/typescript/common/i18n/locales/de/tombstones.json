@@ -1,0 +1,46 @@
+{
+    "title": "Tombstones",
+    "loadFailed": "Die Tombstones konnten nicht geladen werden",
+    "forceCleanup": "Bereinigung erzwingen",
+    "forceCleanupConfirmTitle": "Bereinigung der Tombstones erzwingen?",
+    "alert": {
+        "schedule": "Standardmäßig führt der Server die Bereinigung der Tombstones alle 5 Minuten aus, sofern nichts anderes konfiguriert ist.",
+        "forceCleanup": "Mit einem Klick auf <strong>Bereinigung erzwingen</strong> wird die Aktion sofort ausgeführt: Jeder Tombstone, der entfernt werden kann, wird gelöscht."
+    },
+    "minimumEtags": {
+        "documents": "Minimaler Etag aller Dokumente",
+        "timeSeries": "Minimaler Etag aller Zeitreihen",
+        "counters": "Minimaler Etag aller Zähler"
+    },
+    "loadingPlaceholder": "Platzhalter wird geladen",
+    "perCollection": {
+        "title": "Pro Collection - Maximale Etags, die gelöscht werden können",
+        "collection": "Collection",
+        "documentTask": "Dokument-Task",
+        "documentEtag": "Dokument-Etag",
+        "timeSeriesTask": "Zeitreihen-Task",
+        "timeSeriesEtag": "Zeitreihen-Etag",
+        "counterTask": "Zähler-Task",
+        "counterEtag": "Zähler-Etag"
+    },
+    "perTask": {
+        "title": "Pro Task - Maximaler Etag, der gelöscht werden kann",
+        "process": "Prozess",
+        "name": "Name",
+        "numberOfTombstonesLeft": "Anzahl verbleibender Tombstones",
+        "tombstoneTypes": "Tombstone-Typen",
+        "tombstoneTypesDocuments": "Dokumente: {{documents}}",
+        "tombstoneTypesAll": "Dokumente: {{documents}}, Zeitreihen: {{timeSeries}}, Zähler: {{counters}}",
+        "collection": "Collection",
+        "etag": "Etag",
+        "cleanupStatus": "Bereinigungsstatus",
+        "blocking": "Blockiert",
+        "notBlocking": "Blockiert nicht"
+    },
+    "etag": {
+        "maxValue": "(Maximalwert)",
+        "noneRemovableTitle": "Es können keine Tombstones entfernt werden",
+        "removableUpToTitle": "Tombstones für Etags <= {{etag}} können entfernt werden",
+        "anyRemovableTitle": "Jeder Tombstone kann entfernt werden"
+    }
+}

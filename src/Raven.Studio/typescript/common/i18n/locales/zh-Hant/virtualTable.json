@@ -1,0 +1,96 @@
+{
+    "table": {
+        "defaultItemsName": "項目",
+        "loadError": "無法載入{{itemsName}}。",
+        "retry": "重試",
+        "fetchRowsError": "無法擷取資料列",
+        "noResults": "沒有結果",
+        "scrollToTop": "回到頂端",
+        "domLimit": "已到達 DOM 末端。請使用查詢尋找更多{{itemsName}}",
+        "domLimit_canPaginate": "已到達 DOM 末端。<button>開啟分頁</button>以取得更多{{itemsName}}"
+    },
+    "head": {
+        "pinnedColumn": "固定欄"
+    },
+    "columnSettings": {
+        "sortAscending": "遞增排序",
+        "sortDescending": "遞減排序",
+        "title": "欄設定",
+        "filterLabel": "篩選欄",
+        "filterPlaceholder": "搜尋...",
+        "filterPlaceholder_number": "例如 > 100 或 10..20",
+        "clearFilter": "清除篩選"
+    },
+    "pagination": {
+        "noRows": "沒有資料列",
+        "noRows_withTotal": "沒有資料列（共 {{total}} 列）",
+        "rowsRange": "{{first}}-{{last}}",
+        "rowsRange_withTotal": "{{first}}-{{last}} / {{total}}",
+        "rowsPerPage": "每頁資料列數",
+        "firstPage": "第一頁",
+        "previousPage": "上一頁",
+        "pageOfTotal": "<prefix>第</prefix><input/><suffix>頁，共 {{total}} 頁</suffix>",
+        "pageInput": "頁碼",
+        "nextPage": "下一頁",
+        "lastPage": "最後一頁"
+    },
+    "columns": {
+        "preview": "預覽",
+        "flags": "旗標"
+    },
+    "flags": {
+        "attachments": "附件",
+        "revisions": "修訂",
+        "counters": "計數器",
+        "timeSeries": "時間序列",
+        "archived": "已封存",
+        "shard": "分片 {{shardNumber}}"
+    },
+    "cells": {
+        "utcLabel": "UTC：",
+        "relativeLabel": "相對：",
+        "actions": "動作",
+        "copyToClipboard": "複製到剪貼簿",
+        "dateCopied": "日期已複製到剪貼簿",
+        "itemCopied": "項目已複製到剪貼簿",
+        "valueLoadError": "無法載入值：{{message}}",
+        "valueMissing": "該值已不存在",
+        "showPreview": "顯示預覽",
+        "documentTitle": "文件：<strong>{{id}}</strong>",
+        "documentTitle_sharded": "文件：<strong>{{id}}（分片 #{{shardNumber}}）</strong>",
+        "documentPreview": "文件預覽",
+        "jsonPreview": "預覽",
+        "close": "關閉"
+    },
+    "customColumns": {
+        "parseError": "無法剖析運算式：{{message}}",
+        "evaluateError": "無法評估運算式：{{message}}"
+    },
+    "displaySettings": {
+        "title": "欄版面配置設定",
+        "addCustomColumn": "新增自訂欄",
+        "selectAll": "全選",
+        "pinned": "已固定",
+        "resetToDefault": "重設為預設",
+        "applyTitle": "套用變更",
+        "apply": "套用",
+        "customColumnForm": {
+            "expressionLabel": "繫結運算式",
+            "expressionPlaceholder": "例如 this.ShipTo.City",
+            "aliasLabel": "別名",
+            "aliasPlaceholder": "欄名稱",
+            "save": "儲存欄",
+            "expressionRequired": "必須填寫繫結運算式",
+            "aliasRequired": "必須填寫別名"
+        },
+        "column": {
+            "dragToReorder": "拖曳以重新排序",
+            "alwaysVisible": "此欄一律顯示，無法隱藏",
+            "edit": "編輯自訂欄",
+            "remove": "移除自訂欄",
+            "cannotPin": "此欄無法固定",
+            "unpin": "取消固定欄",
+            "pinToLeft": "將欄固定到左側"
+        }
+    }
+}

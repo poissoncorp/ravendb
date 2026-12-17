@@ -1,0 +1,59 @@
+{
+  "revisionsItemsName": "revisões",
+  "removeButton": "Remover revisões",
+  "removeSelectedButton_one": "Remover {{count}} revisão",
+  "removeSelectedButton_other": "Remover {{count}} revisões",
+  "removeSelectedButton_many": "Remover {{count}} revisões",
+  "deleteConfirm": {
+    "title_one": "Excluir a revisão selecionada <strong>({{count}})</strong>?",
+    "title_other": "Excluir as revisões selecionadas <strong>({{count}})</strong>?",
+    "title_many": "Excluir as revisões selecionadas <strong>({{count}})</strong>?",
+    "message": "Esta ação é irreversível. <br/>As revisões removidas não podem ser recuperadas."
+  },
+  "removeSuccess_one": "{{count}} revisão removida",
+  "removeSuccess_other": "{{count}} revisões removidas",
+  "removeSuccess_many": "{{count}} revisões removidas",
+  "filters": {
+    "collectionLabel": "Filtrar por coleção",
+    "collectionPlaceholder": "Selecione a coleção",
+    "typeLabel": "Filtrar por tipo",
+    "types": {
+      "all": "Todas",
+      "regular": "Regulares",
+      "deleted": "Excluídas"
+    },
+    "typePopovers": {
+      "all": "Mostra todas as revisões.",
+      "regular": "Mostra apenas as revisões criadas pela criação ou modificação de documentos.",
+      "deleted": "Mostra apenas as “Revisões de exclusão” criadas pela exclusão de documentos."
+    }
+  },
+  "pagination": {
+    "label": "Paginação",
+    "title": "Mostrar as revisões página por página em vez de rolar a tela"
+  },
+  "smallSampleWarning_one": "A tabela mostra apenas parte dos resultados. Quando uma coleção e um tipo diferente de “Todas” estão selecionados, somente o primeiro resultado ({{count}}) fica visível.",
+  "smallSampleWarning_other": "A tabela mostra apenas parte dos resultados. Quando uma coleção e um tipo diferente de “Todas” estão selecionados, somente os primeiros {{count}} resultados ficam visíveis.",
+  "smallSampleWarning_many": "A tabela mostra apenas parte dos resultados. Quando uma coleção e um tipo diferente de “Todas” estão selecionados, somente os primeiros {{count}} resultados ficam visíveis.",
+  "columns": {
+    "id": "ID",
+    "collection": "Coleção",
+    "etag": "Etag",
+    "lastModified": "Última modificação",
+    "flags": "Flags",
+    "shardNumber": "Número do shard",
+    "deleteRevisionPopover": "Uma “Revisão de exclusão” só pode ser excluída na<br/><a>tela Lixeira de revisões</a>"
+  },
+  "about": {
+    "intro": "Esta tela mostra TODAS as revisões de todos os documentos do banco de dados.<br/>Você pode filtrar as revisões por <strong>coleção</strong> ou <strong>tipo</strong>:",
+    "regularHeading": "<strong>Revisões regulares</strong>:",
+    "regularCreated": "Uma revisão regular é criada para um documento sempre que ele é modificado.",
+    "regularDeletable": "Essas revisões podem ser excluídas diretamente nesta tela.<br/> Depois que uma revisão é removida, ela deixa de estar disponível no banco de dados e NÃO é listada nesta tela.",
+    "deletedHeading": "<strong>Revisões excluídas</strong>:",
+    "deletedCreated": "Uma “Revisão de exclusão” é criada para um documento quando ele é excluído. Essas revisões também são listadas na tela Lixeira de revisões.",
+    "deletedDeletableFrom": "As “Revisões de exclusão” podem ser excluídas em:",
+    "revisionsBinItem": "A <a>tela Lixeira de revisões</a>",
+    "binCleanerItem": "Ou configure a exclusão automática com o <a>Limpador da lixeira de revisões</a>",
+    "caution": "Tenha cuidado ao excluir revisões, pois esta ação não pode ser desfeita."
+  }
+}

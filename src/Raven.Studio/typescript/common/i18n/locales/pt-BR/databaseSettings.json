@@ -1,0 +1,73 @@
+{
+  "notAuthorized": "Você não tem autorização para ver esta página!",
+  "filterPlaceholder": "Filtrar chaves",
+  "refreshTitle": "Recarregar configurações",
+  "edit": "Editar",
+  "pendingValuesNote": "Observação: os valores pendentes só entram em vigor quando o banco de dados for recarregado",
+  "reload": {
+    "title": "Há algumas formas de recarregar o banco de dados:",
+    "restartDatabase": "Reinicie o banco de dados na tela de bancos de dados do Studio.",
+    "disableAndEnable": "Desative e depois ative o banco de dados na tela de bancos de dados do Studio.<br/>Isso recarrega o banco de dados imediatamente em TODOS os nós do cluster.",
+    "restartNodes": "Reinicie o RavenDB em todos os nós.<br/>A configuração do banco de dados passa a valer em cada nó que for reiniciado."
+  },
+  "columns": {
+    "category": "Categoria",
+    "configurationKey": "Chave de configuração",
+    "value": "Valor",
+    "effectiveValueInUse": "Valor efetivo em uso",
+    "pendingValue": "Valor pendente",
+    "effectiveValue": "Valor efetivo",
+    "origin": "Origem"
+  },
+  "origin": {
+    "database": "Banco de dados",
+    "server": "Servidor",
+    "default": "Padrão"
+  },
+  "originTitle": {
+    "database": "O valor foi personalizado para o banco de dados e substitui as configurações do servidor e as padrão",
+    "server": "O valor foi personalizado para o servidor e substitui as configurações padrão",
+    "default": "Nenhum valor personalizado foi definido"
+  },
+  "customizedEntriesCountTitle": "Número de entradas personalizadas na categoria",
+  "noMatchingCategory": "Nenhuma categoria correspondente",
+  "noMatchingEntries": "Nenhuma entrada correspondente.",
+  "entry": {
+    "unauthorized": "Sem autorização para acessar o valor!",
+    "sourceTitle_server": "Esta é uma configuração em todo o servidor",
+    "sourceTitle_default": "Esta é a configuração padrão",
+    "serverWideOnlyTitle": "Esta é uma entrada em todo o servidor.<br/>Ela pode ser editada no arquivo <strong>settings.json</strong>, na pasta do executável do RavenDB.",
+    "overrideTitle": "Personalizar o valor do banco de dados",
+    "override": "Substituir",
+    "pendingTitle": "Esta configuração só entra em vigor depois que o banco de dados for recarregado",
+    "pending": "Esta configuração está pendente",
+    "valuePlaceholder": "Informe um novo valor (ou deixe vazio para null)",
+    "numberPlaceholder_nullable": "Informe um novo número (ou deixe vazio para null)",
+    "numberPlaceholder_notNullable": "Informe um novo número",
+    "pathPlaceholder": "Informe um novo caminho",
+    "timePlaceholder_nullable": "Informe um novo tempo (ou deixe vazio para null)",
+    "timePlaceholder_notNullable": "Informe um novo tempo",
+    "sizePlaceholder_nullable": "Informe um novo tamanho (ou deixe vazio para null)",
+    "sizePlaceholder_notNullable": "Informe um novo tamanho",
+    "setDefaultTitle": "Usar o valor padrão",
+    "setDefault": "Definir padrão"
+  },
+  "refreshed": "As configurações do banco de dados foram atualizadas.",
+  "unsavedChanges": {
+    "title": "Alterações não salvas",
+    "message": "Há alterações não salvas. Como deseja continuar?",
+    "stayButton": "Continuar editando",
+    "discardButton": "Descartar alterações"
+  },
+  "editModeConfirm": {
+    "title": "Você é especialista?",
+    "message": "Modifique as configurações do banco de dados somente se souber o que está fazendo.",
+    "okButton": "OK"
+  },
+  "saveConfirm": {
+    "note": "Observação:",
+    "reloadRequired": "Depois de salvar, o banco de dados precisa ser recarregado para que essas alterações de configuração entrem em vigor.",
+    "notAppliedWithoutReload": "Sem recarregar o banco de dados, as alterações NÃO serão aplicadas (apesar de gravadas no registro do banco de dados).",
+    "settingsToSave": "As seguintes configurações do banco de dados serão salvas:"
+  }
+}

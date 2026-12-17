@@ -1,0 +1,45 @@
+{
+  "title": "サーバー全体のクライアント構成",
+  "loadError": "クライアントのグローバル構成を読み込めませんでした",
+  "identityPartsSeparator": {
+    "label": "アイデンティティ部分の区切り文字",
+    "info": "自動生成されるドキュメント ID (<i>Identity</i>、<i>HiLo</i>、<i>Server-side</i>) の既定の区切り文字を設定します。<br/><code>'|'</code> (パイプ) 以外の任意の文字を使用できます。",
+    "placeholder": "'/' (既定)"
+  },
+  "maximumNumberOfRequests": {
+    "label": "セッションあたりの最大リクエスト数",
+    "info": "クライアント API でセッションあたりに許可するリクエスト (<code>Reads</code> と <code>Writes</code>) の数を制限するには、この値を設定します。",
+    "placeholder": "30 (既定)"
+  },
+  "loadBalancing": {
+    "heading": "クライアントリクエストの負荷分散",
+    "tutorialTitle": "ドキュメントを開く",
+    "tutorialLink": "負荷分散のチュートリアル"
+  },
+  "loadBalanceBehavior": {
+    "label": "負荷分散の動作",
+    "info": "<strong>Read</strong> リクエストと <strong>Write</strong> リクエストの負荷分散方式を設定します。",
+    "noneItem": "<code>None</code><br/><strong>Read</strong> リクエスト: クライアントが対象とするノードは、Read の負荷分散の動作の設定に基づいて決まります。<br/><strong>Write</strong> リクエスト: 優先ノードに送信されます。",
+    "sessionContextItem": "<code>Use session context</code><br/>同じコンテキストが割り当てられたセッションでは、すべての <strong>Read と Write</strong> のリクエストが同じノードにルーティングされます。<br/>セッションコンテキストは、クライアントが指定するコンテキスト文字列と、任意のシードからハッシュ化されます。"
+  },
+  "seed": {
+    "label": "シード",
+    "info": "任意のシード値です。<br/>セッションコンテキストのハッシュ化に使用されます。",
+    "placeholder": "0 (既定)"
+  },
+  "readBalanceBehavior": {
+    "label": "Read の負荷分散の動作",
+    "info": "クライアントが <code>Read</code> リクエストでノードにアクセスするときに使用する、Read の負荷分散方式を設定します。<br/><code>Write</code> リクエストは優先ノードに送信されます。"
+  },
+  "about": {
+    "thisView": "ここは<strong>サーバー全体のクライアント構成</strong>の画面です。<br/>利用可能なクライアント構成のオプションは、クラスター内のあらゆるデータベースと通信するすべてのクライアントに適用されます。",
+    "perDatabase": "これらの値は、<strong>データベースのクライアント構成</strong>の画面でデータベースごとにカスタマイズできます。",
+    "override": "この画面でサーバーにクライアント構成を設定すると、クライアントコードで最初に設定された既存の設定が<strong>上書き</strong>されます。",
+    "nextRequest": "サーバーのクライアント構成を変更すると、実行中のクライアントは、次にサーバーへリクエストを送信したときに更新後の設定を受け取ります。",
+    "dynamicControl": "これにより、管理者はクライアントの実行開始後でも<strong>クライアントの動作を動的に制御</strong>できます。たとえば、システム負荷の変化に応じて、クライアントリクエストの負荷分散をその場で調整できます。",
+    "docsLink": "ヘルプ - クライアント構成"
+  },
+  "featureAvailability": {
+    "clientConfiguration": "クライアント構成"
+  }
+}

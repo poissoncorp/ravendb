@@ -1,0 +1,9 @@
+{
+    "backTitle": "インポートオプションに戻る",
+    "routes": {
+        "migrateRavenDb": "別の RavenDB からデータベースをインポート",
+        "importCsv": "CSV ファイルからコレクションをインポート",
+        "importSql": "SQL データベースからインポート",
+        "migrate": "データベースの移行"
+    }
+}

@@ -1,0 +1,43 @@
+{
+  "title": "デバッグ情報の収集",
+  "description": "問題のトラブルシューティングと解決に役立つ、包括的な診断パッケージを生成します。",
+  "downloadCluster": "クラスター全体のパッケージをダウンロード",
+  "downloadServer": "現在のサーバーのみダウンロード",
+  "abort": "中止",
+  "packageAnalyzer": "デバッグパッケージアナライザー",
+  "selectAll": "すべて選択",
+  "dataSource": {
+    "heading": "データソースを選択",
+    "includeServer": "サーバーを含める",
+    "includeDatabases": "データベースを含める",
+    "includeLogs": "ログを含める"
+  },
+  "databases": {
+    "heading": "データベースを選択",
+    "exportAll": "すべてのデータベースをエクスポート",
+    "customize": "エクスポートをカスタマイズ",
+    "searchPlaceholder": "データベースを検索",
+    "nameColumn": "データベース名",
+    "empty": "データベースが見つかりませんでした",
+    "required": "必須"
+  },
+  "icons": {
+    "replication": "レプリケーション",
+    "performance": "パフォーマンス",
+    "io": "I/O",
+    "storage": "ストレージ",
+    "memory": "メモリ",
+    "other": "その他"
+  },
+  "abortConfirm": {
+    "title": "パッケージの作成を中止しますか？",
+    "message": "パッケージの作成を中止します。"
+  },
+  "leaveConfirm": {
+    "title": "デバッグパッケージの作成を中止",
+    "message": "このページを離れると、パッケージの作成が中止されます。<br>どうしますか？",
+    "stay": "このページに留まる",
+    "leave": "離れて中止する"
+  },
+  "nextOperationIdError": "次のタスク ID を取得できませんでした。"
+}

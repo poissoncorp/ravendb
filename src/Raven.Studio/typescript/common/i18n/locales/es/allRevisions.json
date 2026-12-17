@@ -1,0 +1,59 @@
+{
+  "revisionsItemsName": "revisiones",
+  "removeButton": "Eliminar revisiones",
+  "removeSelectedButton_one": "Eliminar {{count}} revisión",
+  "removeSelectedButton_many": "Eliminar {{count}} revisiones",
+  "removeSelectedButton_other": "Eliminar {{count}} revisiones",
+  "deleteConfirm": {
+    "title_one": "¿Eliminar la revisión seleccionada <strong>({{count}})</strong>?",
+    "title_many": "¿Eliminar las revisiones seleccionadas <strong>({{count}})</strong>?",
+    "title_other": "¿Eliminar las revisiones seleccionadas <strong>({{count}})</strong>?",
+    "message": "Esta acción es irreversible. <br/>Las revisiones eliminadas no se pueden recuperar."
+  },
+  "removeSuccess_one": "Se eliminó {{count}} revisión",
+  "removeSuccess_many": "Se eliminaron {{count}} revisiones",
+  "removeSuccess_other": "Se eliminaron {{count}} revisiones",
+  "filters": {
+    "collectionLabel": "Filtrar por colección",
+    "collectionPlaceholder": "Selecciona una colección",
+    "typeLabel": "Filtrar por tipo",
+    "types": {
+      "all": "Todas",
+      "regular": "Normales",
+      "deleted": "Eliminadas"
+    },
+    "typePopovers": {
+      "all": "Muestra todas las revisiones.",
+      "regular": "Muestra solo las revisiones creadas al crear o modificar un documento.",
+      "deleted": "Muestra solo las “revisiones de eliminación” creadas al eliminar un documento."
+    }
+  },
+  "pagination": {
+    "label": "Paginación",
+    "title": "Mostrar las revisiones por páginas en lugar de desplazarse"
+  },
+  "smallSampleWarning_one": "La tabla muestra solo una parte de los resultados. Si se selecciona una colección y un tipo distinto de “Todas”, solo se ve {{count}} resultado.",
+  "smallSampleWarning_many": "La tabla muestra solo una parte de los resultados. Si se selecciona una colección y un tipo distinto de “Todas”, solo se ven los primeros {{count}} resultados.",
+  "smallSampleWarning_other": "La tabla muestra solo una parte de los resultados. Si se selecciona una colección y un tipo distinto de “Todas”, solo se ven los primeros {{count}} resultados.",
+  "columns": {
+    "id": "ID",
+    "collection": "Colección",
+    "etag": "Etag",
+    "lastModified": "Última modificación",
+    "flags": "Flags",
+    "shardNumber": "Número de shard",
+    "deleteRevisionPopover": "Una “revisión de eliminación” solo se puede eliminar desde la<br/><a>vista Papelera de revisiones</a>"
+  },
+  "about": {
+    "intro": "Esta vista muestra TODAS las revisiones de todos los documentos de la base de datos.<br/>Puedes filtrar las revisiones por <strong>colección</strong> o por <strong>tipo</strong>:",
+    "regularHeading": "<strong>Revisiones normales</strong>:",
+    "regularCreated": "Se crea una revisión normal de un documento cada vez que se modifica.",
+    "regularDeletable": "Estas revisiones se pueden eliminar directamente desde esta vista.<br/> Una vez eliminada, la revisión deja de estar disponible en la base de datos y NO aparece en esta vista.",
+    "deletedHeading": "<strong>Revisiones eliminadas</strong>:",
+    "deletedCreated": "Al eliminar un documento se crea para él una “revisión de eliminación”. Estas revisiones también aparecen en la vista Papelera de revisiones.",
+    "deletedDeletableFrom": "Las “revisiones de eliminación” se pueden eliminar desde:",
+    "revisionsBinItem": "La <a>vista Papelera de revisiones</a>",
+    "binCleanerItem": "O bien configura la eliminación automática con el <a>limpiador de la papelera de revisiones</a>",
+    "caution": "Ten cuidado al eliminar revisiones: esta acción no se puede deshacer."
+  }
+}

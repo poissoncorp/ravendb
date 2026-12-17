@@ -1,0 +1,7 @@
+{
+  "sampleDataFailed": "无法创建示例数据",
+  "sampleDataCreated": "示例数据已创建",
+  "uploadFailed": "无法上传数据",
+  "csvImported": "CSV 文件已导入。",
+  "migrateFailed": "无法迁移数据库"
+}

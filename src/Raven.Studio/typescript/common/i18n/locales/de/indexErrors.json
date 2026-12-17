@@ -1,0 +1,67 @@
+{
+  "title": "Indexfehler",
+  "about": {
+    "intro": "Ein Indizierungsfehler kann auftreten, wenn die Indizierungsfunktion fehlerhaft ist oder die Dokumentdaten beschädigt sind oder fehlen. Überschreitet die Fehlerrate einen bestimmten Schwellenwert, wird der Index in den Zustand <i>Fehler</i> versetzt und lässt sich nicht mehr abfragen.",
+    "listIntro": "Diese Ansicht listet die aktuellen Indexfehler aller Indizes auf allen Cluster-Knoten auf:",
+    "filterItem": "<strong>Angezeigte Indizes filtern</strong><br/>Sie können die Liste der angezeigten Indizes nach bestimmten Indizes oder nach Aktion filtern.<br/>Die Aktion bezeichnet den Teil der Indizierung, in dem der Fehler aufgetreten ist, z. B. <i>Map</i>, <i>Reduce</i> oder <i>Analyzer</i>.",
+    "deleteItem": "<strong>Fehler löschen</strong><br/>Sie können die Fehler ausgewählter Indizes löschen.<br/>Beachten Sie: Es werden nur die Fehler entfernt, der Zustand des Index ändert sich nicht. Er bleibt im Zustand <b>Fehler</b> und wird nicht wieder auf <b>Normal</b> gesetzt."
+  },
+  "filter": {
+    "indexesTitle": "Anzuzeigende Indizes auswählen",
+    "actionsTitle": "Anzuzeigende Indizes nach Aktion auswählen",
+    "selected_indexes": "Ausgewählte Indizes ({{selectedCount}})",
+    "selected_actions": "Ausgewählte Aktionen ({{selectedCount}})",
+    "allSelected_indexes": "Alle Indizes ausgewählt",
+    "allSelected_actions": "Alle Aktionen ausgewählt",
+    "noItems_indexes": "Keine Indizes mit Indizierungsfehlern vorhanden",
+    "noItems_actions": "Keine Aktionen mit Indizierungsfehlern vorhanden"
+  },
+  "panel": {
+    "status": {
+      "error": "Fehler",
+      "loading": "Wird geladen",
+      "errors": "Fehler",
+      "ok": "OK"
+    },
+    "expandDetails": "Fehlerdetails einblenden",
+    "collapseDetails": "Fehlerdetails ausblenden",
+    "deleteErrorsTitle": "Fehler der ausgewählten Indizes löschen",
+    "deleteErrors": "Fehler löschen",
+    "totalCount": "Gesamtanzahl",
+    "errorsCount_one": "{{count}} Fehler",
+    "errorsCount_other": "{{count}} Fehler",
+    "utc": "UTC: ",
+    "relative": "Relativ: ",
+    "mostRecent": "Zuletzt",
+    "loadError": "Die Indizierungsfehler konnten nicht geladen werden."
+  },
+  "columns": {
+    "show": "Anzeigen",
+    "indexName": "Indexname",
+    "documentId": "Dokument-ID",
+    "date": "Datum",
+    "action": "Aktion",
+    "error": "Fehler",
+    "showErrorDetails": "Fehlerdetails anzeigen"
+  },
+  "sheet": {
+    "title": "Details zum Indizierungsfehler",
+    "indexName": "Indexname",
+    "documentId": "Dokument-ID",
+    "date": "Datum",
+    "action": "Aktion",
+    "close": "Schließen"
+  },
+  "deleteModal": {
+    "title": "Fehler für <nodeIcon/> <strong>{{nodeTag}}</strong> löschen?",
+    "title_shard": "Fehler für <nodeIcon/> <strong>{{nodeTag}}</strong> <shardIcon/> <strong>#{{shardNumber}}</strong> löschen?",
+    "allIndexes": "Die Fehler werden für <strong>ALLE</strong> Indizes gelöscht. <br/>Um die Fehler <b>bestimmter Indizes</b> zu löschen, wählen Sie diese in der Dropdown-Liste aus.",
+    "selectedIndexes_one": "Sie löschen die Fehler von <b>{{count}}</b> Index:",
+    "selectedIndexes_other": "Sie löschen die Fehler von <b>{{count}}</b> Indizes:",
+    "info": "Die aktuellen Indizierungsfehler werden zwar gelöscht, ein Index im Zustand <b>Fehler</b> wird jedoch nicht wieder auf <b>Normal</b> gesetzt.",
+    "typeToConfirm": "Zur Bestätigung DELETE eingeben",
+    "requireTypedConfirmation": "Eingabe als Bestätigung verlangen",
+    "loadSettingsFailed": "Die globalen Studio-Einstellungen konnten nicht geladen werden.",
+    "success": "Die Indexfehler für {{location}} wurden gelöscht."
+  }
+}

@@ -1,0 +1,151 @@
+{
+    "title": "Dokumentschema",
+    "selectActions": {
+        "selectAllTitle": "Alle oder keine auswählen",
+        "selectAll": "Alle auswählen",
+        "selected_one": "<strong>{{count}}</strong> ausgewählt",
+        "selected_other": "<strong>{{count}}</strong> ausgewählt",
+        "runTest": "Test ausführen",
+        "setStateTitle": "Status (aktiviert/deaktiviert) der ausgewählten Dokumentschemas festlegen",
+        "setState": "Status festlegen",
+        "playgroundTitle": "Playground öffnen, um Beispielschemas an vorhandenen Dokumenten zu testen",
+        "playground": "Schema-Playground",
+        "globalToggle_enable": "Schemavalidierung aktivieren",
+        "globalToggle_disable": "Schemavalidierung deaktivieren"
+    },
+    "globalConfirm": {
+        "title_enable": "Schemavalidierung global aktivieren?",
+        "title_disable": "Schemavalidierung global deaktivieren?",
+        "message_enable": "Dadurch wird die <b>Schemavalidierung global aktiviert</b>, und zwar für alle Collections der Datenbank. Dokumente werden anhand der für sie definierten Schemas validiert. Wurde die Validierung eines Schemas <b>einzeln deaktiviert</b>, müssen Sie sie <b>manuell aktivieren</b>. Die globale Einstellung überschreibt keine Konfigurationen einzelner Schemas.",
+        "message_disable": "Dadurch wird die Schemavalidierung für alle Collections der Datenbank deaktiviert. Dokumente werden nicht mehr anhand ihrer Schemas validiert."
+    },
+    "filter": {
+        "collectionLabel": "Nach Collection filtern",
+        "collectionPlaceholder": "Alle Collections",
+        "stateLabel": "Nach Status filtern",
+        "all": "Alle"
+    },
+    "status": {
+        "enabled": "Aktiviert",
+        "disabled": "Deaktiviert"
+    },
+    "actions": {
+        "enable": "Aktivieren",
+        "disable": "Deaktivieren"
+    },
+    "list": {
+        "addNewTitle": "Neues Schema für eine Collection hinzufügen",
+        "addNew": "Neu hinzufügen",
+        "heading": "Collection-spezifische Dokumentschemas",
+        "headingInfo": "JSON-Schemas für jede Collection definieren und verwalten",
+        "loadError": "Die Dokumentschemas konnten nicht geladen werden. Bitte versuchen Sie es später erneut.",
+        "empty": "Es gibt keine Collection-spezifischen Dokumentschemas."
+    },
+    "item": {
+        "testUnsavedPopover": "Das Schema muss gespeichert sein, damit es an vorhandenen Dokumenten getestet werden kann.",
+        "testTitle": "Dieses Schema an vorhandenen Dokumenten testen",
+        "saveTitle": "Änderungen an diesem Schema speichern",
+        "editTitle": "Dieses Schema bearbeiten",
+        "discardTitle": "Änderungen an diesem Schema verwerfen",
+        "discard": "Verwerfen",
+        "deleteTitle": "Dieses Schema löschen",
+        "readOnlyLabel": "Dokumentschema (schreibgeschützt)",
+        "collectionLabel": "Collection",
+        "collectionPlaceholder": "Collection auswählen (oder neue eingeben)",
+        "schemaLabel": "Dokumentschema",
+        "schemaInfo": "JSON-Schema für Dokumente der Collection bearbeiten",
+        "newTitle": "Neues Collection-Schema"
+    },
+    "validation": {
+        "collectionExists": "Für diese Collection gibt es bereits ein Schema",
+        "invalidJson": "Ungültiges JSON",
+        "notJsonSchema": "Das JSON entspricht nicht der JSON-Schema-Spezifikation",
+        "missingPropertiesOrType": "Das Schema muss 'properties' oder 'type' definieren",
+        "invalidJsonSchema": "Ungültiges JSON-Schema: {{message}}"
+    },
+    "deleteModal": {
+        "titleBulk_one": "Schema für <b>{{count}}</b> Collection löschen?",
+        "titleBulk_other": "Schemas für <b>{{count}}</b> Collections löschen?",
+        "title": "Schema für <b>{{name}}</b> löschen?",
+        "messageBulk": "Dadurch werden die JSON-Schemas der ausgewählten Collections endgültig gelöscht. Dieser Vorgang kann nicht rückgängig gemacht werden.",
+        "message": "Dadurch wird das JSON-Schema der Collection {{name}} endgültig gelöscht. Dieser Vorgang kann nicht rückgängig gemacht werden.",
+        "confirmQuestion": "Möchten Sie fortfahren?",
+        "close": "Schließen",
+        "deleteSchema": "Schema löschen",
+        "deleteSchemas": "Schemas löschen"
+    },
+    "operationConfirm": {
+        "enableTitle": "Die folgenden Dokumentschemas werden <strong>aktiviert</strong>",
+        "enableSkipping": "Bereits aktivierte Schemas werden übersprungen",
+        "disableTitle": "Die folgenden Dokumentschemas werden <strong>deaktiviert</strong>",
+        "disableSkipping": "Bereits deaktivierte Schemas werden übersprungen"
+    },
+    "about": {
+        "defineSchema": "In dieser Ansicht definieren Sie pro Collection ein <strong>JSON-Schema</strong> im Standardformat <a>JSON Schema</a>.",
+        "enforced": "Die Dokumentvalidierung anhand des definierten Schemas wird in folgenden Fällen <strong>erzwungen</strong>:",
+        "enforcedSession": "Einfügen von Dokumenten per <i>Session</i> und per <i>Bulk-Insert</i>: ungültige Dokumente werden abgelehnt.",
+        "enforcedPatch": "Einfügen von Dokumenten per <i>Patch nach Abfrage</i>: der Vorgang wird beendet, sobald ein ungültiges Dokument auftritt.",
+        "enforcedImport": "Import einer Datenbank: ungültige Dokumente werden übersprungen.",
+        "enforcedEtl": "RavenDB-ETL-Task: Erzeugt den Task Dokumente, die für die Zieldatenbank ungültig sind, wird der gesamte Batch abgelehnt, und der Task wiederholt den Vorgang so lange, bis das Problem behoben ist.",
+        "bypassed": "In folgenden Fällen wird die Validierung <strong>umgangen</strong> (übersprungen):",
+        "bypassedInternalReplication": "Interne Replikation",
+        "bypassedExternalReplication": "Externe Replikation",
+        "bypassedRestore": "Wiederherstellung einer Datenbank aus einem Backup",
+        "keywords": "RavenDB validiert die meisten Standard-Schlüsselwörter von JSON Schema, <strong>außer</strong>:",
+        "keywordsUnevaluated": "Das Schlüsselwort <code>unevaluatedProperties</code> wird nicht validiert.",
+        "keywordsRecursive": "Rekursive Verweise werden nicht unterstützt.",
+        "enableDisable": "Sobald Schemas definiert sind, können Sie die Schemavalidierung in dieser Ansicht pro Collection oder global für alle Collections aktivieren oder deaktivieren.",
+        "revisionsNote": "Hinweis: Dokumente können nicht auf frühere Revisionen zurückgesetzt werden, wenn für ihre Collection ein Validierungsschema definiert und aktiviert ist.",
+        "playground": "Um ein JSON-Schema zu testen, ohne es zu speichern, verwenden Sie den <strong>Schema-Playground</strong>."
+    },
+    "featureAvailability": {
+        "schemaValidation": "Schemavalidierung"
+    },
+    "syntaxHelp": "Beispielschema für ein Dokument der Collection <code>Employees</code>:",
+    "playground": {
+        "title": "Dokumentschema-Playground",
+        "intro": "Erstellen Sie Schemas und testen Sie sie schnell an Ihren Dokumenten, ohne gespeicherte Schemadefinitionen zu ändern.<br/> Der Schema-Playground ist ein temporärer Arbeitsbereich, in dem Sie Schemas gefahrlos ausprobieren können.",
+        "runTest": "Test ausführen",
+        "addNew": "Neu hinzufügen",
+        "heading": "Beispiel-Dokumentschemas pro Collection",
+        "headingInfo": "Beispielschemas definieren, die an vorhandenen Dokumenten getestet werden",
+        "sampleName": "Beispiel-Dokumentschema {{number}}",
+        "collectionLabel": "Collection",
+        "collectionPlaceholder": "Collection auswählen",
+        "schemaLabel": "Dokumentschema",
+        "schemaInfo": "Geben Sie ein JSON-Schema ein, das an der ausgewählten Collection getestet wird. Es wird nicht gespeichert und ändert keine vorhandenen Schemadefinitionen.",
+        "about": {
+            "test": "In diesem Playground können Sie testen, wie Ihre Dokumente gegen Beispiel-JSON-Schemas validiert werden.",
+            "safe": "Dies ist ein sicherer, temporärer Arbeitsbereich. Ihre vorhandenen Dokumente und gespeicherten Schemadefinitionen bleiben unverändert.",
+            "steps": "Definieren Sie ein oder mehrere Beispielschemas pro Collection, führen Sie den Test aus und prüfen Sie die gefundenen Validierungsfehler."
+        }
+    },
+    "validationTest": {
+        "title": "Test des Validierungsschemas",
+        "running": "Test des Validierungsschemas läuft...",
+        "documentsTested_one": "{{validated}} / {{count}} Dokument getestet",
+        "documentsTested_other": "{{validated}} / {{count}} Dokumente getestet",
+        "unexpectedError": "Bei der Validierung ist ein unerwarteter Fehler aufgetreten.",
+        "aboutToTest": "Ihre Dokumente werden anhand des Beispielschemas für die folgenden Collections getestet:",
+        "invalidFound_one": "Anhand der Beispielschemas wurde <b>{{count}} ungültiges Dokument</b> gefunden.",
+        "invalidFound_other": "Anhand der Beispielschemas wurden <b>{{count}} ungültige Dokumente</b> gefunden.",
+        "allValid": "<success><icon/><b>Alle Dokumente wurden erfolgreich validiert</b></success> (gegen die Beispielschemas). Es wurden keine Fehler gefunden.",
+        "collectionAllValid": "Alle gültig",
+        "collectionInvalid_one": "{{count}} ungültig",
+        "collectionInvalid_other": "{{count}} ungültig",
+        "outOfDocuments_one": "(von {{count}} Dokument)",
+        "outOfDocuments_other": "(von {{count}} Dokumenten)",
+        "documentCount_one": "({{count}}) Dokument",
+        "documentCount_other": "({{count}}) Dokumente",
+        "testSettings": "Testeinstellungen",
+        "testSettingsInfo": "Legen Sie die maximale Dokumentanzahl und Laufzeit fest. Ohne Angabe gibt es keine Begrenzung.",
+        "maxDocumentsLabel": "Maximale Anzahl zu prüfender Dokumente (pro Collection)",
+        "maxDocumentsAddon": "Dokumente",
+        "maxErrorsLabel": "Maximale Anzahl zurückgegebener Fehlermeldungen (pro Collection)",
+        "maxErrorsAddon": "Fehler",
+        "unlimitedPlaceholder": "z. B. 1000 (Standard: unbegrenzt)",
+        "abort": "Vorgang abbrechen",
+        "runTest": "Test ausführen",
+        "errorMessageColumn": "Fehlermeldung"
+    }
+}

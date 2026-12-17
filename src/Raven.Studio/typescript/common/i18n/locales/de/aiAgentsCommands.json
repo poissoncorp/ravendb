@@ -1,0 +1,11 @@
+{
+    "deleteSucceeded": "Der KI-Agent {{agentId}} wurde gelöscht",
+    "deleteFailed": "Der KI-Agent konnte nicht gelöscht werden",
+    "generateCodeFailed": "Der Code für den KI-Agenten konnte nicht generiert werden",
+    "getOneFailed": "Der KI-Agent mit dieser ID konnte nicht abgerufen werden: {{agentId}}",
+    "getAllFailed": "Die KI-Agenten konnten nicht abgerufen werden",
+    "unknownError": "Unbekannter Fehler",
+    "runFailed": "Der KI-Agent konnte nicht ausgeführt werden",
+    "saveFailed": "Der KI-Agent konnte nicht gespeichert werden",
+    "testFailed": "Der KI-Agent konnte nicht getestet werden"
+}

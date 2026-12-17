@@ -1,0 +1,20 @@
+{
+  "timeElapsed": "Verstrichene Zeit:",
+  "operationFailed": "Vorgang fehlgeschlagen!",
+  "legend": {
+    "status": "Status",
+    "read": "gelesen",
+    "skipped": "übersprungen",
+    "errors": "Fehler"
+  },
+  "stage": {
+    "processed": "Verarbeitet",
+    "error": "Fehler",
+    "processing": "In Verarbeitung",
+    "pending": "Ausstehend"
+  },
+  "monitoring": "Monitoring (tail -f)",
+  "hideDetails": "Details ausblenden",
+  "showDetails": "Details anzeigen",
+  "copyErrorMessage": "Fehlermeldung kopieren"
+}

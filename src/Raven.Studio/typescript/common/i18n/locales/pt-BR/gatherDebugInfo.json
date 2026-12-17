@@ -1,0 +1,43 @@
+{
+  "title": "Coletar informações de depuração",
+  "description": "Gere um pacote de diagnóstico completo para ajudar a investigar e resolver problemas.",
+  "downloadCluster": "Baixar o pacote de todo o cluster",
+  "downloadServer": "Baixar apenas do servidor atual",
+  "abort": "Abortar",
+  "packageAnalyzer": "Analisador de pacote de depuração",
+  "selectAll": "Selecionar tudo",
+  "dataSource": {
+    "heading": "Selecione a fonte de dados",
+    "includeServer": "Incluir servidor",
+    "includeDatabases": "Incluir bancos de dados",
+    "includeLogs": "Incluir logs"
+  },
+  "databases": {
+    "heading": "Selecione os bancos de dados",
+    "exportAll": "Exportar todos os bancos de dados",
+    "customize": "Personalizar exportação",
+    "searchPlaceholder": "Pesquisar banco de dados",
+    "nameColumn": "Nome do banco de dados",
+    "empty": "Nenhum banco de dados encontrado",
+    "required": "Obrigatório"
+  },
+  "icons": {
+    "replication": "Replicação",
+    "performance": "Desempenho",
+    "io": "I/O",
+    "storage": "Armazenamento",
+    "memory": "Memória",
+    "other": "Outros"
+  },
+  "abortConfirm": {
+    "title": "Abortar a criação do pacote?",
+    "message": "A criação do pacote será abortada."
+  },
+  "leaveConfirm": {
+    "title": "Abortar a criação do pacote de depuração?",
+    "message": "Sair desta página aborta a criação do pacote.<br>Como deseja prosseguir?",
+    "stay": "Permanecer nesta página",
+    "leave": "Sair e abortar"
+  },
+  "nextOperationIdError": "Não foi possível obter o próximo ID de tarefa."
+}

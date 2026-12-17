@@ -1,0 +1,29 @@
+{
+    "button": "AI 助手",
+    "disabledInSettings": "AI 助手已禁用（Ai.Assistant.Disable）。<br/>可在 settings.json 文件中修改。",
+    "window": {
+        "title": "AI 助手",
+        "refining": "正在优化文本，请稍候...",
+        "failed": "无法提供协助，请重试。",
+        "discard": "放弃",
+        "accept": "接受"
+    },
+    "consent": {
+        "checking": "正在检查许可，请稍候...",
+        "checkFailed": "无法检查许可。<button>请重试</button>",
+        "required": "要使用内置 AI 功能（如 <em>AI 助手</em>），需要先表示同意。在接受之前，该功能将不可用。",
+        "review": "查看许可条款"
+    },
+    "eula": {
+        "title": "开始使用 AI 助手",
+        "description": "内置 AI 助手可大幅提升工作效率。要启用此功能，请阅读并接受使用条款。",
+        "accept": "我接受 <a>RavenDB AI 助手使用条款</a>",
+        "agree": "同意并启用"
+    },
+    "errors": {
+        "failedToCheckConsent": "无法检查许可，请重试。",
+        "invalidCredentials": "许可证无效，请使用其他许可证。",
+        "invalidData": "数据无效，请检查数据后重试。",
+        "outOfTokens": "本月的 AI 助手 Token 额度已用完，额度将在下月初重置。"
+    }
+}

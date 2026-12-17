@@ -1,0 +1,7 @@
+{
+  "heading_stale": "Der Index {{indexName}} ist veraltet.",
+  "heading_upToDate": "Der Index {{indexName}} ist auf dem neuesten Stand.",
+  "location": "Speicherort:",
+  "reasonsIntro": "Folgende Gründe verhindern, dass der Index auf dem neuesten Stand ist:",
+  "close": "Schließen"
+}

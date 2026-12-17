@@ -1,0 +1,17 @@
+{
+    "generateError": "Das Schema konnte nicht generiert werden. Prüfen Sie das Beispielobjekt.",
+    "sampleObject": {
+        "label": "Beispielobjekt für die Antwort",
+        "tooltip": "Dieses Objekt definiert die Struktur der Ausgabe, die Sie vom Modell erwarten. Es wird nicht an das Modell gesendet.<br/>RavenDB erzeugt daraus ein <strong>JSON-Schema</strong>, das in die Anfrage an das Modell aufgenommen wird.",
+        "autoGenerateHint": "Der Server generiert aus diesem Objekt automatisch ein Schema"
+    },
+    "jsonSchema": {
+        "label": "JSON-Schema",
+        "tooltip": "Das JSON-Schema definiert die Struktur und die Typen der Ausgabe, die Sie vom Modell erwarten.<br/>Dieses Schema wird in die Anfrage an das Modell aufgenommen.<br/><br/>Wenn Sie kein Schema angeben, generiert RavenDB automatisch eines auf Grundlage des Beispielobjekts für die Antwort.<br/><br/>Wenn Sie sowohl ein Beispielobjekt als auch ein Schema angeben, hat das Schema Vorrang und wird an das Modell gesendet.",
+        "viewTitle": "Klicken, um das vom Server generierte Schema anzuzeigen und zu bearbeiten",
+        "view": "Schema anzeigen",
+        "regenerateTitle": "Das Schema aus dem Beispielobjekt für die Antwort neu generieren",
+        "regenerate": "Schema neu generieren",
+        "sentToModelHint": "Dieses Schema wird an das Modell gesendet"
+    }
+}

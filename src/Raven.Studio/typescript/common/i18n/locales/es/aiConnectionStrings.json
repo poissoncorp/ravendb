@@ -1,0 +1,16 @@
+{
+  "title": "Cadenas de conexión de IA",
+  "addButton": "Agregar",
+  "addButtonTitle": "Agregar una cadena de conexión nueva",
+  "empty": "No hay cadenas de conexión",
+  "loadError": "No se pudieron cargar las cadenas de conexión",
+  "about": {
+    "intro": "Esta vista permite definir y administrar cadenas de conexión para servicios de modelos de IA.",
+    "reuse": "Cada cadena de conexión especifica los datos necesarios para conectarse a un proveedor concreto y se puede reutilizar en varias <a>tareas de IA</a> de la base de datos.",
+    "supportedProviders": "Los proveedores admitidos son:",
+    "docsLink": "Documentación - Cadenas de conexión de IA"
+  },
+  "featureAvailability": {
+    "ai": "IA"
+  }
+}

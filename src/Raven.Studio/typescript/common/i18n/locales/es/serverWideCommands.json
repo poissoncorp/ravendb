@@ -1,0 +1,54 @@
+{
+  "analyzers": {
+    "deleteSucceeded": "Se eliminó el analizador personalizado a nivel de servidor: {{name}}",
+    "deleteFailed": "No se pudo eliminar el analizador personalizado a nivel de servidor: {{name}}",
+    "getFailed": "No se pudieron obtener los analizadores personalizados a nivel de servidor",
+    "saveSucceeded": "Se guardó el analizador personalizado a nivel de servidor {{name}}",
+    "saveFailed": "No se pudo guardar el analizador personalizado a nivel de servidor"
+  },
+  "connectionStrings": {
+    "deleteSucceeded": "Se eliminó la cadena de conexión a nivel de servidor - {{name}}",
+    "deleteFailed": "No se pudo eliminar la cadena de conexión a nivel de servidor - {{name}}",
+    "getFailed": "No se pudieron obtener las cadenas de conexión a nivel de servidor",
+    "saveFailed": "No se pudo guardar la cadena de conexión a nivel de servidor",
+    "saveSucceeded": "Se guardó la cadena de conexión a nivel de servidor",
+    "testFailed": {
+      "ai": "No se pudo probar la conexión de IA",
+      "amazonSqs": "No se pudo probar la conexión con el servidor de Amazon SQS",
+      "azureQueueStorage": "No se pudo probar la conexión con el servidor de Azure Queue Storage",
+      "azureServiceBus": "No se pudo probar la conexión con el servidor de Azure Service Bus",
+      "elasticSearch": "No se pudo probar la conexión con Elasticsearch",
+      "kafka": "No se pudo probar la conexión con el servidor de Kafka",
+      "rabbitMq": "No se pudo probar la conexión con el servidor de RabbitMQ",
+      "snowflake": "No se pudo probar la conexión con Snowflake",
+      "sql": "No se pudo probar la conexión con SQL"
+    }
+  },
+  "sorters": {
+    "deleteSucceeded": "Se eliminó el sorter personalizado a nivel de servidor: {{name}}",
+    "deleteFailed": "No se pudo eliminar el sorter personalizado a nivel de servidor: {{name}}",
+    "getFailed": "No se pudieron obtener los sorters personalizados a nivel de servidor",
+    "saveSucceeded": "Se guardó el sorter personalizado a nivel de servidor {{name}}",
+    "saveFailed": "No se pudo guardar el sorter personalizado a nivel de servidor"
+  },
+  "tasks": {
+    "deleteFailed": "No se pudo eliminar la tarea de {{type}} a nivel de servidor: {{name}}",
+    "getFailed": "No se pudo obtener la tarea a nivel de servidor: {{name}}",
+    "getAllFailed": "No se pudieron obtener todas las tareas a nivel de servidor",
+    "getBackupConfigFailed": "No se pudo obtener la configuración a nivel de servidor",
+    "getBackupLocationFailed": "No se pudo calcular la ruta de la copia de seguridad completa",
+    "getInfoFailed": "No se pudo obtener la información de la tarea de {{type}} a nivel de servidor con el nombre: {{name}}.",
+    "backupSaved_created": "Se creó la tarea de copia de seguridad a nivel de servidor",
+    "backupSaved_updated": "Se actualizó la tarea de copia de seguridad a nivel de servidor",
+    "saveBackupFailed": "No se pudo guardar la tarea de copia de seguridad a nivel de servidor: {{name}}",
+    "externalReplicationSaved_created": "Se creó la tarea de replicación externa a nivel de servidor",
+    "externalReplicationSaved_updated": "Se actualizó la tarea de replicación externa a nivel de servidor",
+    "saveExternalReplicationFailed": "No se pudo guardar la tarea de replicación externa a nivel de servidor: {{name}}",
+    "toggleFailed_disable": "No se pudo deshabilitar la tarea a nivel de servidor {{name}}. ",
+    "toggleFailed_enable": "No se pudo habilitar la tarea a nivel de servidor {{name}}. "
+  },
+  "backupCredentials": {
+    "testFailed": "No se pudo probar la conexión",
+    "connectionFailed": "Falló la conexión con {{type}}"
+  }
+}

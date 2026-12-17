@@ -1,0 +1,22 @@
+{
+    "save": "保存",
+    "cancel": "キャンセル",
+    "delete": "削除",
+    "refresh": "更新",
+    "loadFromFile": "ファイルから読み込む",
+    "usefulLinks": "関連リンク",
+    "defaultPlaceholder": "既定（{{value}}）",
+    "abort": "中止",
+    "back": "戻る",
+    "next": "次へ",
+    "edit": "編集",
+    "close": "閉じる",
+    "copy": "コピー",
+    "test": "テスト",
+    "whenToUse": "こんなときに",
+    "responsibleNode": {
+        "setLabel": "担当ノードを設定",
+        "nodeOption": "ノード {{nodeTag}}",
+        "pinLabel": "ノードを固定"
+    }
+}

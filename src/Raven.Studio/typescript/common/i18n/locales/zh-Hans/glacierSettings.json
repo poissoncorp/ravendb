@@ -1,0 +1,19 @@
+{
+  "vaultName": "Vault 名称",
+  "vaultInfo": {
+    "storageName": "Vault",
+    "targetOperationBackup": "备份"
+  },
+  "remoteFolderName": "远程文件夹名称",
+  "region": "区域",
+  "regionPlaceholder": "选择 AWS 区域",
+  "accessKey": "Access Key",
+  "secretKey": "Secret Key",
+  "sessionToken": "会话令牌",
+  "viewHiddenCharactersTitle": "显示隐藏的字符",
+  "hideCharactersTitle": "隐藏字符",
+  "validation": {
+    "vaultNameLength": "Vault 名称长度必须为 1 到 255 个字符",
+    "allowedCharacters": "允许的字符为 a-z、A-Z、0-9、“_”（下划线）、“-”（连字符）和“.”（句点）"
+  }
+}

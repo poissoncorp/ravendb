@@ -1,0 +1,148 @@
+{
+  "sharded": {
+    "featureNotAvailable": "功能不可用",
+    "notAvailable": "<icon/> 分片資料庫不支援將 SQL 資料庫中的文件匯入到目前的 RavenDB 資料庫"
+  },
+  "title": "將 SQL 資料庫中的文件匯入到目前的 RavenDB 資料庫",
+  "newImport": {
+    "title": "建立新的匯入組態",
+    "databaseDriver": "SQL 資料庫驅動程式",
+    "mySqlDataDeprecated": "此連接器已淘汰，將改用 MySqlConnector。請將 Factory 更新為：MySqlConnector.MySqlConnectorFactory。",
+    "connectionString": "連接字串",
+    "syntax": "語法",
+    "connectionStringTitle": {
+      "msSql": "SQL Server 的連接字串",
+      "mySql": "MySQL 伺服器的連接字串",
+      "npgSql": "PostgreSQL 的連接字串",
+      "oracle": "Oracle 資料庫的連接字串"
+    },
+    "connectionStringPlaceholder": {
+      "msSql": "輸入 Microsoft SQL Server 的完整連接字串",
+      "mySql": "輸入 MySQL 伺服器的完整連接字串",
+      "npgSql": "輸入 PostgreSQL 的完整連接字串",
+      "oracle": "輸入 Oracle 資料庫的完整連接字串"
+    },
+    "includeDatabaseName": "請在連接字串中包含資料庫名稱。",
+    "advanced": "進階",
+    "createNewImport": "建立新匯入",
+    "testConnectionTitle": "測試連接字串的連線",
+    "testConnection": "測試連線"
+  },
+  "advancedOptions": {
+    "title": "進階選項",
+    "pascalCase": "將屬性名稱轉換為 <strong>PascalCase</strong>",
+    "trimSuffix": "移除屬性名稱的後綴：",
+    "detectManyToMany": "偵測<strong>多對多</strong>關聯",
+    "includeUnsupported": "包含<strong>不支援的</strong>資料類型",
+    "specifySchemas": "指定要使用的 Schema <small>（以逗號分隔）</small>"
+  },
+  "testConnection": {
+    "success": "已成功連線到伺服器",
+    "failed": "連線測試失敗：{{error}}",
+    "details_hide": "隱藏詳細資料",
+    "details_show": "顯示詳細資料"
+  },
+  "continueMigration": {
+    "title": "繼續現有移轉",
+    "note": "注意：如果已匯出移轉檔案，請使用此選項",
+    "selectFile": "選取檔案...",
+    "browse": "瀏覽",
+    "continueWithFile": "使用組態檔繼續"
+  },
+  "errors": {
+    "parseJsonFailed": "無法剖析 JSON 資料",
+    "invalidFileFormat": "SQL 移轉檔案格式無效"
+  },
+  "migration": {
+    "selectAllTitle": "全選或全不選",
+    "migrate_other": "移轉 {{formattedCount}} 個資料表",
+    "migrate_partial_other": "移轉 {{formattedCount}} 個資料表（部分）",
+    "filterPlaceholder": "篩選",
+    "filterTitle": "篩選資料表（Alt+/）",
+    "exportConfiguration": "匯出組態",
+    "fullScreen": "全螢幕模式",
+    "exitFullScreen": "結束全螢幕",
+    "settings": "設定"
+  },
+  "deselectAll": {
+    "title": "取消選取所有資料表",
+    "message": "為保持連接的完整性，所有動作為<strong>「link」</strong>的參照都將設為<strong>「skip」</strong>。<br/> 要繼續嗎？",
+    "confirm": "將參照設為「skip」並取消全選"
+  },
+  "table": {
+    "schema": "Schema",
+    "table": "資料表",
+    "collection": "集合",
+    "filteringEnabled": "已啟用篩選",
+    "filtering": "篩選",
+    "transformEnabled": "已啟用轉換指令碼",
+    "transform": "轉換",
+    "showIncomingLinks": "顯示傳入連結",
+    "filterTransform": "篩選/轉換",
+    "duplicateProperties": "此文件包含重複的屬性名稱",
+    "documentId": "文件 ID："
+  },
+  "references": {
+    "primaryKey": "主鍵",
+    "oneToMany": "一對多關聯",
+    "fromForeignKey": "來自外鍵",
+    "navigateToReverse": "前往 {{tableName}} 資料表中的反向參照",
+    "foreignKey": "外鍵",
+    "manyToOne": "多對一關聯",
+    "fromPrimaryKey": "來自主鍵",
+    "inTable": "位於資料表",
+    "actions": {
+      "skip": "skip",
+      "link": "link",
+      "embed": "embed"
+    },
+    "sqlKeys": "SQL 鍵",
+    "skipSqlKeys": "略過 @sql-keys",
+    "sqlKeysAsNestedProperty": "將 @sql-keys 放入巢狀的文件屬性",
+    "sqlKeysInMetadata": "將 @sql-keys 放入文件中繼資料"
+  },
+  "hints": {
+    "tableNotIncluded": "目前未包含資料表 <strong>{{tableName}}</strong>。",
+    "includeTable": "建立連結之前，<button>請按一下此處將 <strong>{{tableName}}</strong> 加入移轉</button><br />",
+    "tableSelected": "已選取資料表 {{tableName}}",
+    "incomingLinks_other": "此資料表有 <strong>{{count}}</strong> 個傳入連結。",
+    "skipOrEmbed": "請先將它們全部<em><strong>略過</strong></em>或<em><strong>內嵌</strong></em>，再繼續。",
+    "viewIncomingLinks": "按一下 <icon/> 按鈕可檢視傳入連結",
+    "embeddedWithoutLinks": "資料表 <strong>{{tableName}}</strong> 沒有傳入連結，且已內嵌。",
+    "deselectSuggestion": "可以取消選取此資料表，以避免資料重複。",
+    "deselectTable": "取消選取 {{tableName}}",
+    "tableDeselected": "已取消選取資料表 {{tableName}}"
+  },
+  "pagination": {
+    "location": "第 {{page}} 頁（資料表 {{start}}-{{end}}，共 {{total}} 個）",
+    "location_filtered": "第 {{page}} 頁（資料表 {{start}}-{{end}}，共 {{total}} 個，已篩選）"
+  },
+  "editTransform": {
+    "sqlTable": "SQL 資料表：",
+    "filterRecords": "篩選來源資料表記錄",
+    "sqlQuery": "SQL 查詢：",
+    "transformDocuments": "轉換文件",
+    "transformScriptInfo": "轉換指令碼以 JavaScript 撰寫",
+    "script": "指令碼：",
+    "testMode": "測試模式：",
+    "useFirstRecord": "使用第一筆符合查詢的記錄",
+    "specifyPrimaryKeys": "指定要使用的主鍵值",
+    "test": "測試",
+    "testResultTitle": "文件：{{documentId}}"
+  },
+  "settings": {
+    "batchSize": "批次大小",
+    "batchSizePlaceholder": "移轉批次大小",
+    "binaryToAttachments": "將二進位資料行轉換為附件",
+    "partialMigration": "部分移轉",
+    "partialMigrationDescription": "限制每個資料表的<br /> 最大文件數",
+    "maxRows": "最大處理資料列數",
+    "maxRowsDescription": "每個 SQL 資料表"
+  },
+  "referenceUsage": {
+    "title": "資料表的傳入連結參照",
+    "referencePath": "參照路徑",
+    "action": "動作"
+  },
+  "close": "關閉"
+}

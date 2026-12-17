@@ -1,0 +1,49 @@
+{
+    "notAvailableSharded": "Integrationen sind für <icon/> Datenbanken mit Sharding nicht verfügbar",
+    "title": "Integrationen",
+    "postgreSqlHeading": "Zugangsdaten für das PostgreSQL-Protokoll",
+    "addNew": {
+        "licenseRestricted": "Mit Ihrer Lizenz ist das Hinzufügen neuer Zugangsdaten nicht möglich.",
+        "noPermissions": "Sie haben keine Berechtigung, neue Zugangsdaten hinzuzufügen.",
+        "title": "Neue Zugangsdaten hinzufügen",
+        "button": "Neu hinzufügen"
+    },
+    "list": {
+        "loadError": "Die Zugangsdaten konnten nicht geladen werden",
+        "empty": "Es wurden keine Zugangsdaten definiert"
+    },
+    "item": {
+        "deleteConfirmTitle": "Zugangsdaten löschen?",
+        "deleteConfirmMessage": "Die PostgreSQL-Zugangsdaten für diesen Benutzer werden gelöscht: {{username}}",
+        "newName": "Neue Zugangsdaten",
+        "save": "Zugangsdaten speichern",
+        "discardTitle": "Änderungen verwerfen",
+        "discard": "Verwerfen",
+        "deleteTitle": "Zugangsdaten löschen",
+        "usernameLabel": "Benutzername",
+        "usernamePlaceholder": "Benutzernamen eingeben",
+        "passwordLabel": "Passwort",
+        "passwordPlaceholder": "Passwort eingeben",
+        "generatePasswordTitle": "Zufälliges Passwort generieren",
+        "generatePassword": "Passwort generieren",
+        "copyTitle": "In die Zwischenablage kopieren",
+        "passwordCopied": "Das Passwort wurde in die Zwischenablage kopiert."
+    },
+    "alerts": {
+        "licenseUpgradeRequired": "Um diese Funktion zu nutzen, muss Ihre Lizenz mindestens eine der folgenden Funktionen enthalten: PostgreSQL-Integration oder Power BI.",
+        "licensingOptions": "Lizenzoptionen",
+        "postgreSqlNotEnabled": "Die PostgreSQL-Unterstützung muss in Ihrer Datei <code>settings.json</code> ausdrücklich aktiviert werden. Weitere Informationen finden Sie <a>hier</a>."
+    },
+    "about": {
+        "credentials": "In dieser Ansicht definieren Sie Zugangsdaten, die Clients von Drittanbietern beim Verbinden mit RavenDB angeben müssen.",
+        "secureServer": "Die Angabe der Zugangsdaten ist nur erforderlich, wenn RavenDB als sicherer Server installiert ist.",
+        "postgreSqlSupport": "PostgreSQL-Unterstützung:",
+        "postgreSqlProtocol": "RavenDB implementiert das PostgreSQL-Protokoll. Clients, die PostgreSQL verwenden (z. B. Power BI), können dadurch Daten aus einer RavenDB-Datenbank abrufen.",
+        "verifyLicense": "Prüfen Sie, ob Ihre Lizenz das PostgreSQL-Protokoll unterstützt.<br/>Die Unterstützung des PostgreSQL-Protokolls muss außerdem in den Einstellungen von RavenDB ausdrücklich aktiviert werden.",
+        "docsLink": "Dokumentation - Integrationen"
+    },
+    "featureAvailability": {
+        "postgreSql": "PostgreSQL",
+        "powerBi": "Power BI"
+    }
+}

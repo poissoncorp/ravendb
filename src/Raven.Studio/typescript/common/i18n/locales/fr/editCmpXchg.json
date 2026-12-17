@@ -1,0 +1,56 @@
+{
+    "clone": "Cloner",
+    "atomicGuardWarning": "Cet élément Compare Exchange est utilisé comme <strong>Atomic Guard</strong>, identifié par le préfixe <code>rvn-atomic/</code>.<br />Sa modification manuelle peut compromettre les garanties de concurrence des documents.<br />En savoir plus dans la <a href='{{url}}' target='_blank'>documentation sur les Atomic Guards</a>.",
+    "externalChange": "La valeur a été modifiée en dehors de Studio.",
+    "clickToRefresh": "Cliquez ici pour actualiser.",
+    "reloadConfirm": "Recharger l'élément Compare Exchange ?",
+    "key": {
+        "label": "Clé",
+        "info": "Un identifiant unique dans la base de données",
+        "placeholder": "Saisissez la clé Compare Exchange",
+        "backslashNotAllowed": "La clé ne peut pas contenir de barre oblique inverse",
+        "atomicGuardPrefixReserved": "Le préfixe 'rvn-atomic/' est réservé par RavenDB aux Atomic Guards"
+    },
+    "value": {
+        "label": "Valeur",
+        "info": "Une valeur associée à la clé."
+    },
+    "anyJsonInfo": "Peut être un nombre, une chaîne, un tableau ou tout objet JSON valide.",
+    "metadata": {
+        "label": "Métadonnées",
+        "info": "Les métadonnées sont associées à la clé, comme celles d'un document.",
+        "expirationInfo": "Permettent de définir l'<strong>expiration de l'élément Compare Exchange.</strong>",
+        "expiresFieldInfo": "Définissez le champ <i>@expires</i> pour planifier l'expiration.",
+        "expiresExample": "p. ex. <code>{{example}}</code>",
+        "add": "Ajouter des métadonnées",
+        "removeTitle": "Supprimer les métadonnées de l'élément Compare Exchange"
+    },
+    "raftIndex": {
+        "label": "Index Raft",
+        "versionInfo": "L'index Raft indique la <strong>version de l'élément Compare Exchange</strong>.",
+        "concurrencyInfo": "Utilisé pour le contrôle de concurrence."
+    },
+    "editor": {
+        "copyTitle": "Copier les métadonnées dans le presse-papiers",
+        "copy": "Copier",
+        "format": "Formater",
+        "expand": "Développer",
+        "collapse": "Réduire",
+        "toggleNewLines": "Basculer les sauts de ligne",
+        "copied_Value": "La valeur a été copiée dans le presse-papiers",
+        "copied_Metadata": "Les métadonnées ont été copiées dans le presse-papiers",
+        "formatFailed": "Impossible de formater le JSON",
+        "invalidJson_Value": "Le contenu de la valeur n'est pas une expression JSON valide",
+        "invalidJson_Metadata": "Le contenu des métadonnées n'est pas une expression JSON valide"
+    },
+    "saveSucceeded": "Élément Compare Exchange enregistré, clé : {{key}}",
+    "saveFailed": "Impossible d'enregistrer l'élément Compare Exchange. L'enregistrement a été demandé avec l'index {{index}}, mais la clé {{key}} a l'index {{currentIndex}}.",
+    "deleteConfirm": {
+        "title_single": "Supprimer l'élément Compare Exchange ?",
+        "title_multiple": "Supprimer les éléments Compare Exchange ?",
+        "subTitle": "Vous allez supprimer un élément Compare Exchange avec la clé :",
+        "subTitleMultiple_one": "Vous allez supprimer <strong>{{count}}</strong> élément Compare Exchange avec les clés :",
+        "subTitleMultiple_many": "Vous allez supprimer <strong>{{count}}</strong> éléments Compare Exchange avec les clés :",
+        "subTitleMultiple_other": "Vous allez supprimer <strong>{{count}}</strong> éléments Compare Exchange avec les clés :"
+    }
+}

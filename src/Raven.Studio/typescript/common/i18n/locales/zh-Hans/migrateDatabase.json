@@ -1,0 +1,30 @@
+{
+  "sharded": {
+    "featureNotAvailable": "功能不可用",
+    "notAvailable": "<icon/> 分片数据库不支持从其他数据库迁移数据"
+  },
+  "title": "从其他数据库迁移数据",
+  "overwriteWarning": "注意：迁移将覆盖所有现有文档。",
+  "migratorPath": {
+    "label": "Migrator 路径",
+    "info": "对于 RavenDB 4.x 及更高版本，<strong>Raven.Migrator</strong> 可执行文件位于 <strong>Tools</strong> 包中。<br/>Tools 包可从 <a>ravendb.net</a> 网站下载。",
+    "definedByAdministrator": "Raven.Migrator 可执行文件的路径已由管理员定义",
+    "deployTools": "请通过 <a>RavenDB Cloud 门户</a>部署 RavenDB Tools",
+    "placeholder": "输入包含 Raven.Migrator 可执行文件的目录的完整路径",
+    "foundTitle": "在指定路径下找到了 Raven.Migrator"
+  },
+  "databaseSource": "数据库源",
+  "azureEndpointUrl": "Azure 端点 URL",
+  "primaryKey": "主密钥",
+  "databaseName": "数据库名称",
+  "migrateAllCollections": "迁移所有集合",
+  "collections": "集合",
+  "transformScript": {
+    "toggle": "使用转换脚本",
+    "info": "转换脚本使用 JavaScript 编写"
+  },
+  "submit": {
+    "all": "迁移所有集合",
+    "selected_other": "迁移 {{formattedCount}} 个集合"
+  }
+}

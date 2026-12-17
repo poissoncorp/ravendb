@@ -1,0 +1,48 @@
+{
+    "columns": {
+        "toggleSelection": "Auswahl umschalten",
+        "preview": "Vorschau",
+        "previewTitle": "Vorschau des Elements anzeigen",
+        "node": "Knoten",
+        "nodes": "Knoten",
+        "timeSeries": "Zeitreihen",
+        "documentFlags": "Dokument-Flags"
+    },
+    "row": {
+        "loadError": "Die Daten konnten nicht geladen werden"
+    },
+    "cell": {
+        "error": "Fehler!",
+        "goToNode": "Zu {{description}} auf Knoten {{nodeTag}} wechseln"
+    },
+    "flags": {
+        "attachments": "Anhänge",
+        "revisions": "Revisionen",
+        "counters": "Zähler",
+        "timeSeries": "Zeitreihen",
+        "archived": "Archiviert",
+        "shard": "Shard #"
+    },
+    "timeSeries": {
+        "iconTitle": "Zeitreihen",
+        "points": "Punkte",
+        "buckets": "Buckets",
+        "dateRange": "Zeitraum",
+        "notAvailable": "k. A.",
+        "showValues": "Werte der Zeitreihe anzeigen",
+        "plotTitle": "Diagramm der Zeitreihe darstellen",
+        "plotTitle_noData": "Keine Daten für das Diagramm",
+        "plotTitle_groupedByTag": "Das Diagramm ist nur verfügbar, wenn die Zeitreihendaten nicht nach „tag“ gruppiert sind"
+    },
+    "preview": {
+        "dateLabel_utc": "UTC:",
+        "dateLabel_local": "Lokal:",
+        "relative": "Relativ:",
+        "copyToClipboard": "In die Zwischenablage kopieren",
+        "copied": "Kopiert",
+        "copiedMessage": "Das Element wurde in die Zwischenablage kopiert",
+        "documentTitle": "Dokumentvorschau",
+        "documentIdTitle": "Dokument: {{id}}",
+        "documentIdTitle_sharded": "Dokument: {{id}} (Shard #{{shardNumber}})"
+    }
+}

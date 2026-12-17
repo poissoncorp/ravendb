@@ -1,0 +1,241 @@
+{
+    "taskTypes": {
+        "externalReplication": "外部レプリケーション",
+        "replicationHub": "Replication Hub",
+        "replicationSink": "Replication Sink",
+        "azureQueueStorageEtl": "Azure Queue Storage ETL",
+        "amazonSqsEtl": "Amazon SQS ETL"
+    },
+    "connectionStatus": {
+        "active": "アクティブ",
+        "reconnect": "再接続",
+        "notActive": "非アクティブ",
+        "notOnNode": "ノードで未実行",
+        "none": "なし"
+    },
+    "state": {
+        "enabled": "有効",
+        "disabled": "無効",
+        "partial": "一部有効"
+    },
+    "delayDescription": "ドキュメントは <strong>{{delayTimeHumane}}</strong> の遅延後にレプリケーションされます。",
+    "applyToAllCollections": "すべてのコレクションに適用",
+    "validation": {
+        "includeOptionRequired": "注: 「含める」オプションを 1 つ以上選択してください。",
+        "transformationScriptNotDefined": "変換スクリプトが定義されていません",
+        "collectionRequired": "コレクションを 1 つ以上指定してください",
+        "valueGreaterThanZero": "0 より大きい値を入力してください",
+        "replicationModeRequired": "レプリケーションモードを 1 つ以上選択してください"
+    },
+    "exportDatabase": {
+        "itemsToWarnAbout": {
+            "counters": "カウンター",
+            "timeSeries": "時系列",
+            "revisions": "リビジョン"
+        }
+    },
+    "migrateRavenDb": {
+        "versionNotAvailable": "なし",
+        "versionUnknown": "不明",
+        "serverVersion": "{{majorVersion}}（ビルド: {{buildVersion}}）",
+        "resourceType_fileSystem": "ファイルシステム",
+        "resourceType_database": "データベース",
+        "unauthorized": "サーバーへのアクセスが許可されていません。認証情報を入力してください。",
+        "fieldRequired": "この項目は必須です。",
+        "configurationOptionRequired": "注: 「構成」オプションを 1 つ以上選択してください。"
+    },
+    "elasticSearchEtl": {
+        "indexNotDefined": "Elasticsearch のインデックスが定義されていません"
+    },
+    "snowflakeEtl": {
+        "tableNotDefined": "Snowflake のテーブルが定義されていません"
+    },
+    "sqlEtl": {
+        "tableNotDefined": "SQL テーブルが定義されていません"
+    },
+    "queueEtl": {
+        "duplicateQueueNames": "キュー名が重複しています"
+    },
+    "queueSink": {
+        "scriptNotDefined": "スクリプトが定義されていません",
+        "queueRequired": "キューを 1 つ以上指定してください"
+    },
+    "embeddingsGeneration": {
+        "chunkingMethods": {
+            "plainTextSplit": "プレーンテキスト: 分割",
+            "plainTextSplitLines": "プレーンテキスト: 行で分割",
+            "plainTextSplitParagraphs": "プレーンテキスト: 段落で分割",
+            "markdownSplitLines": "Markdown: 行で分割",
+            "markdownSplitParagraphs": "Markdown: 段落で分割",
+            "htmlStrip": "HTML: タグを除去"
+        },
+        "quantizationTypes": {
+            "single": "Single（量子化なし）",
+            "int8": "Int8",
+            "binary": "Binary"
+        },
+        "selectQuantizationType": "量子化の種類を選択",
+        "selectChunkingMethod": "チャンク分割の方法を選択",
+        "embeddingsSource": {
+            "script": "スクリプト",
+            "paths": "パス"
+        },
+        "identifierFormat": "使用できるのは、英小文字（a-z）、数字（0-9）、ハイフン（-）のみです。",
+        "pathRequired": "パスを 1 つ以上指定してください",
+        "overlapTokensTooLarge": "オーバーラップのトークン数は、チャンクあたりの最大トークン数以下にしてください",
+        "pathExists": "このパスはすでに存在します"
+    },
+    "subscription": {
+        "changeVectorRequired": "Change Vector を入力してください"
+    },
+    "replicationAccess": {
+        "filteringPathRequired": "フィルターのパスを 1 つ以上追加してください",
+        "filteringPathOrHubToSinkRequired": "フィルターのパスを 1 つ以上追加するか、Hub から Sink へのパスを使用してください",
+        "singleDocumentPatternWarning": "* （アスタリスク）で終わらないパスパターンは、1 件のドキュメントにのみ一致します",
+        "hubToSinkPaths_other": "Hub から Sink（{{count}} 件のパス）",
+        "sinkToHubPaths_other": "Sink から Hub（{{count}} 件のパス）",
+        "bothDirectionsPaths": "{{hubToSink}}、{{sinkToHub}}",
+        "exportBeforeSaving": "保存する前に、アクセス構成をエクスポートするか、証明書をダウンロードしてください。",
+        "certificateSource_server": "サーバーの証明書を使用する",
+        "certificateSource_own": "独自の証明書を指定する",
+        "certificateNotExtracted": "このファイルから証明書を抽出できませんでした",
+        "privateKeyRequired": "秘密キーを含む証明書が必要です",
+        "extractCertificateFailed": "ファイルから証明書を抽出できませんでした。単一の秘密キーを含む .pfx ファイルであることと、入力したパスワードを確認してください。",
+        "prefixPathWildcard": "最後の文字に「*」を使う場合、その前の文字は「/」または「-」にしてください",
+        "certificateExpired": "{{date}} に期限切れ"
+    },
+    "serverWide": {
+        "noDatabasesAdded": "データベースが追加されていません"
+    },
+    "smugglerDatabaseRecord": {
+        "connectionStringsNotSelected": {
+            "ravenDb": "RavenDB の接続文字列が選択されていません。",
+            "sql": "SQL の接続文字列が選択されていません。",
+            "snowflake": "Snowflake の接続文字列が選択されていません。",
+            "olap": "OLAP の接続文字列が選択されていません。",
+            "elasticsearch": "Elasticsearch の接続文字列が選択されていません。",
+            "queue": "キューの接続文字列が選択されていません。",
+            "ai": "AI の接続文字列が選択されていません。"
+        }
+    },
+    "sqlMigration": {
+        "attachment": "添付ファイル",
+        "mySqlDataProvider": "非推奨: MySQL Server（MySql.Data.MySqlClient）"
+    },
+    "backup": {
+        "title_manual": "バックアップを作成",
+        "title_new": "新しい定期バックアップ",
+        "title_edit": "定期バックアップを編集",
+        "uploadModes": {
+            "default": "既定",
+            "directUpload": "ダイレクトアップロード"
+        },
+        "noDestination": "保存先が定義されていません",
+        "fullOrIncrementalRequired": "フルバックアップまたは増分バックアップを選択してください",
+        "compressionLevels": {
+            "optimal": "最適",
+            "fastest": "最速",
+            "noCompression": "圧縮なし",
+            "smallestSize": "最小サイズ"
+        },
+        "compressionAlgorithms": {
+            "default": "既定"
+        },
+        "retention": {
+            "noBackupsRemoved": "バックアップは削除されません。",
+            "backupsRemoved": "<strong>{{retentionTimeHumane}}</strong> より古いバックアップは、次回のスケジュールされたバックアップタスクで削除されます。",
+            "minimumPeriod": "保持期間は 1 日より長くしてください"
+        },
+        "encryption": {
+            "modes": {
+                "useDatabaseKey": "データベースの暗号化キーで暗号化する",
+                "useProvidedKey": "独自の暗号化キーを指定する"
+            },
+            "keySourceTitle": {
+                "select": "暗号化キーのモードを選択",
+                "snapshotUsesDatabaseKey": "スナップショットの種類を選択した場合は、データベースの暗号化キーが使用されます",
+                "databaseNotEncrypted": "データベースは暗号化されていません。バックアップタスクには独自の暗号化キーを指定してください。"
+            },
+            "confirmUnencryptedBackup": "暗号化されたデータベースを暗号化せずにバックアップすることを確認してください",
+            "backupTypeNotSelected": "バックアップの種類が選択されていません。続行するには種類を選択してください。",
+            "snapshotUnencryptedNotAllowed": "バックアップの種類に「スナップショット」が選択されています。暗号化されたデータベースを暗号化せずにバックアップできるのは、「バックアップ」の種類を選択した場合のみです。",
+            "snapshotEncryptedNotSupported": "バックアップの種類に「スナップショット」が選択されています。暗号化されていないデータベースの暗号化バックアップを作成できるのは、「バックアップ」の種類を選択した場合のみです。"
+        },
+        "awsRegions": {
+            "afSouth1": "Africa (Cape Town)",
+            "apEast1": "Asia Pacific (Hong Kong)",
+            "apSouth2": "Asia Pacific (Hyderabad)",
+            "apSoutheast3": "Asia Pacific (Jakarta)",
+            "apSoutheast4": "Asia Pacific (Melbourne)",
+            "apSouth1": "Asia Pacific (Mumbai)",
+            "apNortheast3": "Asia Pacific (Osaka)",
+            "apNortheast2": "Asia Pacific (Seoul)",
+            "apSoutheast1": "Asia Pacific (Singapore)",
+            "apSoutheast2": "Asia Pacific (Sydney)",
+            "apNortheast1": "Asia Pacific (Tokyo)",
+            "caCentral1": "Canada (Central)",
+            "cnNorth1": "China (Beijing)",
+            "cnNorthwest1": "China (Ningxia)",
+            "euCentral1": "Europe (Frankfurt)",
+            "euWest1": "Europe (Ireland)",
+            "euWest2": "Europe (London)",
+            "euSouth1": "Europe (Milan)",
+            "euWest3": "Europe (Paris)",
+            "euNorth1": "Europe (Stockholm)",
+            "euSouth2": "Europe (Spain)",
+            "euCentral2": "Europe (Zurich)",
+            "ilCentral1": "Israel (Tel Aviv)",
+            "meSouth1": "Middle East (Bahrain)",
+            "meCentral1": "Middle East (UAE)",
+            "saEast1": "South America (São Paulo)",
+            "usEast1": "US East (N. Virginia)",
+            "usEast2": "US East (Ohio)",
+            "usWest1": "US West (N. California)",
+            "usWest2": "US West (Oregon)",
+            "usGovEast1": "AWS GovCloud (US-East)",
+            "usGovWest1": "AWS GovCloud (US-West)"
+        },
+        "invalidRegion": "無効なリージョンです",
+        "regionFormat": "AWS リージョンには「-」を含める必要があり、先頭と末尾には使用できません",
+        "info": {
+            "differences": "バックアップとスナップショットの違い:",
+            "data": "データ",
+            "dataBackup": "<strong>バックアップ</strong>には、ドキュメント、アイデンティティ、インデックスの定義が含まれます。<br />インデックスのデータは含まれません。データベースの復元時に、バックアップされた定義からインデックスが再構築されます。",
+            "dataSnapshot": "<strong>スナップショット</strong>には、インデックス（定義とデータ、または定義のみ）を含む生データが含まれます。",
+            "indexDataDifferences": "スナップショットがインデックスの定義とデータの両方をバックアップする場合の違い:",
+            "speed": "速度",
+            "speedDetails": "通常、<strong>バックアップ</strong>は<strong>スナップショット</strong>よりはるかに高速です",
+            "size": "サイズ",
+            "sizeDetails": "通常、<strong>バックアップ</strong>は<strong>スナップショット</strong>よりはるかに小さくなります",
+            "restore": "復元",
+            "restoreDetails": "通常、<strong>スナップショット</strong>の復元は<strong>バックアップ</strong>の復元より高速です",
+            "notes": "注:",
+            "incrementalSnapshot": "増分スナップショットは増分バックアップと同じです",
+            "incrementalSnapshotSharded": "シャーディングされたデータベースでは、増分スナップショットはサポートされていません"
+        },
+        "ageInfo": {
+            "minimumTime": "バックアップ（およびスナップショット）をシステムに保持する最小期間を指定します。",
+            "fullBackupDeleted": "指定した保持期間より古い<strong>フルバックアップ</strong>は、RavenDB サーバーによって削除されます。",
+            "incrementalBackups": "<strong>増分バックアップ</strong>がある場合、フルバックアップとその増分バックアップは、<em>最後の増分バックアップ</em>が指定した保持期間より古い場合にのみ削除されます。",
+            "deletionSchedule": "削除は、スケジュールに従ってバックアップタスクが実行されるときに行われます。"
+        },
+        "ftpHostInfo": {
+            "protocol": "サーバーのプロトコルを指定するには、ホストの前にプロトコル識別子を付けます（ftp と ftps に対応）。",
+            "defaultProtocol": "プロトコルを指定しない場合は、既定のプロトコル（ftp://）が使用されます。",
+            "completeUrl": "完全な URL を入力することもできます",
+            "example": "例: <strong>{{url}}</strong>"
+        },
+        "serverWideSnapshotEncryption": {
+            "intro": "バックアップの種類に<strong>「スナップショット」</strong>を選択した場合、暗号化はタスクが対象とするデータベースによって決まります。",
+            "encrypted": "バックアップ対象のデータベースが<strong>暗号化されている</strong>場合、スナップショットも（データベースのキーで）暗号化されます。",
+            "notEncrypted": "バックアップ対象のデータベースが<strong>暗号化されていない</strong>場合、スナップショットも暗号化されません。"
+        },
+        "targetOperation": "バックアップ",
+        "storageCreatedManually": "この{{targetOperation}}を動作させるには、{{storageName}} を手動で作成する必要があります。",
+        "testCredentials": "「認証情報をテスト」ボタンで存在を確認できます。",
+        "bucketNamingGuidelines": "バケットの命名ガイドライン"
+    },
+    "externalScriptNotAllowedForNonClusterAdmins": "クラスター管理者以外は、外部スクリプトによる構成を設定できません。",
+    "etlTaskNameLocked": "ETL タスクの名前は作成後に変更できません。別の名前を使うには、タスクを削除して作成し直してください。",
+    "taskNameLocked": "タスクの名前は作成後に変更できません。別の名前を使うには、タスクを削除して作成し直してください。"
+}

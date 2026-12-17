@@ -1,0 +1,12 @@
+{
+    "title": "双因素身份验证",
+    "certificateName": "证书名称：",
+    "enterCode": "请输入应用生成的 6 位验证码",
+    "additionalSettings": "其他会话设置",
+    "sessionDuration": "会话时长",
+    "minutes": "分钟",
+    "accessClearance": "访问权限级别",
+    "trustBrowser": "仅信任此浏览器",
+    "trustAllClients": "信任所有客户端",
+    "proceed": "继续"
+}

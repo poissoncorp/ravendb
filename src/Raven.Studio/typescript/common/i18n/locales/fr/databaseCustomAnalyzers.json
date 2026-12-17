@@ -1,0 +1,41 @@
+{
+    "title": "Analyseurs personnalisés",
+    "addButton": "Ajouter un analyseur personnalisé",
+    "addButtonLimitPopover_database": "La base de données a atteint le nombre maximal d'analyseurs personnalisés autorisé par base de données.<br/>Supprimez les analyseurs inutilisés ou <a>mettez à niveau votre licence</a>",
+    "addButtonLimitPopover_cluster": "Le cluster a atteint le nombre maximal d'analyseurs personnalisés autorisé par cluster.<br/>Supprimez les analyseurs inutilisés ou <a>mettez à niveau votre licence</a>",
+    "databaseLimitAlert_limitReached": "La base de données a atteint le <strong>nombre maximal d'analyseurs personnalisés</strong> autorisé par base de données par votre licence <strong>({{used}}/{{limit}})</strong><br/>Supprimez les analyseurs inutilisés ou <strong><a>mettez à niveau votre licence</a></strong>",
+    "databaseLimitAlert_closeToLimit": "La base de données approche du <strong>nombre maximal d'analyseurs personnalisés</strong> autorisé par base de données par votre licence <strong>({{used}}/{{limit}})</strong><br/>Supprimez les analyseurs inutilisés ou <strong><a>mettez à niveau votre licence</a></strong>",
+    "clusterLimitAlert_limitReached": "Le cluster a atteint le <strong>nombre maximal d'analyseurs personnalisés</strong> autorisé par cluster par votre licence <strong>({{used}}/{{limit}})</strong><br/>Supprimez les analyseurs inutilisés ou <strong><a>mettez à niveau votre licence</a></strong>",
+    "clusterLimitAlert_closeToLimit": "Le cluster approche du <strong>nombre maximal d'analyseurs personnalisés</strong> autorisé par cluster par votre licence <strong>({{used}}/{{limit}})</strong><br/>Supprimez les analyseurs inutilisés ou <strong><a>mettez à niveau votre licence</a></strong>",
+    "databaseHeading": "Analyseurs personnalisés de la base de données",
+    "serverWideHeading": "Analyseurs personnalisés à l'échelle du serveur",
+    "serverWideLinkTitle": "Aller à la vue à l'échelle du serveur pour modifier",
+    "loadError": "Impossible de charger les analyseurs personnalisés",
+    "empty": "Aucun analyseur personnalisé n'a été défini",
+    "serverWideEmpty": "Aucun analyseur personnalisé à l'échelle du serveur n'a été défini",
+    "item": {
+        "newNameFallback": "Nom du nouvel analyseur",
+        "overridesServerWide": "Remplace l'analyseur à l'échelle du serveur",
+        "nameLabel": "Nom",
+        "namePlaceholder": "Saisissez un nom d'analyseur",
+        "loadFromFile": "Charger depuis un fichier",
+        "saveButton": "Enregistrer les modifications",
+        "discardButton": "Abandonner"
+    },
+    "featureAvailability": {
+        "limitPerDatabase": "Limite par base de données",
+        "limitPerCluster": "Limite par cluster",
+        "serverWide": "Analyseurs personnalisés à l'échelle du serveur"
+    },
+    "about": {
+        "analyzers": "Les <strong>analyseurs</strong> sont utilisés par les index pour découper les champs d'index en tokens (termes).<br/>L'analyseur définit la manière dont le champ est découpé.<br/>Lors de l'interrogation d'un index, ces termes servent à définir les critères de recherche et à filtrer les résultats de la requête.",
+        "inThisView": "<strong>Dans cette vue</strong>, vous pouvez ajouter vos propres analyseurs en plus de ceux fournis avec RavenDB.",
+        "databaseScopeItem": "Les analyseurs personnalisés ajoutés ici ne peuvent être utilisés que par les index de cette base de données.",
+        "serverWideScopeItem": "Les analyseurs personnalisés à l'échelle du serveur listés ici peuvent aussi être utilisés dans cette base de données.",
+        "provideCode": "Fournissez du code <code>C#</code> dans l'éditeur, ou téléversez-le depuis un fichier.",
+        "nameItem": "Le nom de l'analyseur doit être identique au nom de la classe de l'analyseur dans votre code.",
+        "inheritItem": "Héritez de <code>Lucene.Net.Analysis.Analyzer</code>",
+        "compilableItem": "Le code doit être compilable et inclure toutes les instructions <code>using</code> nécessaires.",
+        "docsLink": "Documentation - Analyseurs personnalisés"
+    }
+}

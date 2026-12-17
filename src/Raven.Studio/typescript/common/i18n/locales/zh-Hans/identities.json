@@ -1,0 +1,33 @@
+{
+  "title": "标识",
+  "addButton": "添加标识",
+  "loadError": "加载标识时出错",
+  "columns": {
+    "prefix": "文档 ID 前缀",
+    "latestValue": "最新值",
+    "edit": "编辑",
+    "editTitle": "编辑标识设置"
+  },
+  "modal": {
+    "title_new": "添加标识",
+    "title_edit": "编辑标识",
+    "prefixLabel": "前缀",
+    "prefixPlaceholder": "输入文档 ID 前缀",
+    "valueLabel": "值",
+    "valuePlaceholder": "输入标识值",
+    "separatorInfo": "配置中当前生效的标识分隔符为：",
+    "nextDocumentInfo": "下一个使用前缀“<strong>{{prefix}}|</strong>”创建的文档，其 ID 将为：“<code>{{prefix}}{{separator}}{{nextValue}}</code>”",
+    "prefixExample": "<Prefix>",
+    "nextValueExample": "<Value + 1>",
+    "close": "关闭",
+    "saveButton": "保存标识"
+  },
+  "about": {
+    "identity": "<strong>标识</strong>是数据库中唯一的文档 ID。创建文档时，如果在请求的文档 ID 后加上竖线后缀，服务器就会生成该 ID。",
+    "composition": "标识 ID 由集合名称和一个数字组成，该数字在每次创建文档时持续递增。",
+    "inThisView": "此视图显示数据库中所有集合的<strong>最新标识值</strong>。<br/>可以为集合设置新值，或更新现有值。",
+    "prefixColumn": "<strong>“文档 ID 前缀”</strong>列：<br/>此列显示服务器上已设置标识值的集合名称。",
+    "latestValueColumn": "<strong>“最新值”</strong>列：<br/>此列显示服务器上为每个集合设置的最新标识数字。<br/>为集合创建的下一个标识 ID，会在生成的文档 ID 中使用该最新数字加 1 的值。",
+    "docsLink": "帮助文档 - 标识"
+  }
+}

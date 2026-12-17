@@ -1,0 +1,184 @@
+{
+    "copyToClipboard": "In die Zwischenablage kopieren",
+    "showLess": "Weniger anzeigen",
+    "optional": "(optional)",
+    "activeDatabaseGuard": {
+        "noLongerAvailable": "Die Datenbank <strong>{{databaseName}}</strong> ist nicht mehr verfügbar"
+    },
+    "aiTokensUsage": {
+        "prompt": "Prompt-Tokens",
+        "completion": "Completion-Tokens",
+        "reasoning": "Reasoning-Tokens",
+        "cached": "Zwischengespeicherte Tokens",
+        "total": "Verbrauchte Tokens gesamt"
+    },
+    "selection": {
+        "title": "Alle oder keine auswählen",
+        "selectAll": "Alle auswählen",
+        "deselectAll": "Auswahl aufheben",
+        "resetSelection": "Auswahl zurücksetzen"
+    },
+    "code": {
+        "language": {
+            "plaintext": "Klartext",
+            "markup": "Markup",
+            "clike": "C-ähnlich"
+        },
+        "disableWrapping": "Zeilenumbruch deaktivieren",
+        "enableWrapping": "Zeilenumbruch aktivieren",
+        "wrap": "Umbruch",
+        "copied": "In die Zwischenablage kopiert",
+        "copy": "Kopieren",
+        "runQuery": "Abfrage ausführen",
+        "changeDatabase": {
+            "title": "Aktive Datenbank wechseln?",
+            "message": "Diese Abfrage ist für die Datenbank <strong>{{databaseName}}</strong> vorgesehen.<br/><br/>Mit „Wechseln und ausführen“ wird die aktive Datenbank auf <strong>{{databaseName}}</strong> umgestellt und die Abfrage ausgeführt.",
+            "confirm": "Wechseln und ausführen"
+        }
+    },
+    "confirmDialog": {
+        "yes": "Ja"
+    },
+    "counterBadge": {
+        "licenseLimit": "Lizenzlimit: <strong>{{limit}}</strong>"
+    },
+    "databaseGroup": {
+        "status": {
+            "active": "Aktiv",
+            "error": "Fehler",
+            "catchingUp": "Wird aufgeholt"
+        },
+        "responsibleNodeTitle": "Knoten der Datenbankgruppe, der dafür zuständig ist, diesen Knoten auf den aktuellen Stand zu bringen",
+        "error": "Fehler",
+        "errorDetailsTitle": "Klicken, um die Fehlerdetails anzuzeigen",
+        "errorDetails": "Fehlerdetails",
+        "errorDialogTitle": "Fehlerdetails für Knoten {{nodeTag}}"
+    },
+    "dialog": {
+        "close": "Schließen"
+    },
+    "durationPicker": {
+        "days": "Tage",
+        "hours": "Stunden",
+        "minutes": "Minuten",
+        "seconds": "Sekunden"
+    },
+    "expandableList": {
+        "showMore_one": "{{count}} weiteres anzeigen",
+        "showMore_other": "{{count}} weitere anzeigen"
+    },
+    "featureNotAvailable": {
+        "badge": "Funktion nicht verfügbar",
+        "inYourLicense": "Ihre aktuelle Lizenz unterstützt diese Funktion nicht.<br/><a>Aktualisieren Sie Ihren Plan</a>, um sie zu nutzen."
+    },
+    "fileDropzone": {
+        "dropHere_single": "Datei hier ablegen",
+        "dropHere_multiple": "Dateien hier ablegen",
+        "tooManyFiles_one": "Es kann maximal {{count}} Datei hochgeladen werden",
+        "tooManyFiles_other": "Es können maximal {{count}} Dateien hochgeladen werden",
+        "unsupportedFiles": "Es werden nur Dateien vom Typ {{extensions}} unterstützt",
+        "tryAgain": "Erneut versuchen",
+        "dropOrBrowse_single": "Datei hier ablegen oder <link>zum Durchsuchen klicken</link>",
+        "dropOrBrowse_multiple": "Dateien hier ablegen oder <link>zum Durchsuchen klicken</link>",
+        "andMore_one": "und {{count}} weitere",
+        "andMore_other": "und {{count}} weitere",
+        "changeFile": "Datei ändern"
+    },
+    "fileUpload": {
+        "heading": "Anhänge",
+        "uploading": "Hochladen: {{position}} von {{total}}",
+        "bytesProgress": "{{loaded}} von {{total}}",
+        "uploadedCount_one": "{{count}} hochgeladen",
+        "uploadedCount_other": "{{count}} hochgeladen",
+        "failedCount_one": "{{count}} fehlgeschlagen",
+        "failedCount_other": "{{count}} fehlgeschlagen",
+        "skippedCount_one": "{{count}} übersprungen",
+        "skippedCount_other": "{{count}} übersprungen",
+        "cancelledCount_one": "{{count}} abgebrochen",
+        "cancelledCount_other": "{{count}} abgebrochen",
+        "filesSummary_one": "{{formattedCount}} Datei • {{size}}",
+        "filesSummary_other": "{{formattedCount}} Dateien • {{size}}",
+        "clearAll": "Alle entfernen",
+        "remove": "{{name}} entfernen",
+        "cancelUpload": "Hochladen von {{name}} abbrechen",
+        "uploadProgress": "Fortschritt beim Hochladen von {{name}}",
+        "status": {
+            "uploaded": "Hochgeladen",
+            "failed": "Fehlgeschlagen",
+            "cancelled": "Abgebrochen",
+            "skipped": "Übersprungen, der Anhang existiert bereits"
+        },
+        "showAll_one": "{{count}} Datei anzeigen",
+        "showAll_other": "Alle {{count}} Dateien anzeigen"
+    },
+    "form": {
+        "hidePassword": "Passwort ausblenden",
+        "showPassword": "Passwort anzeigen",
+        "enterPath": "Pfad eingeben"
+    },
+    "formCollectionsSelect": {
+        "selectedCollections": "Ausgewählte Collections",
+        "allCollections": "Alle Collections",
+        "placeholder_creatable": "Collection auswählen (oder neue Collection eingeben)",
+        "placeholder_existing": "Collection auswählen",
+        "addAll": "Alle hinzufügen",
+        "removeAll": "Alle entfernen",
+        "empty": "Es wurden keine Collections ausgewählt"
+    },
+    "formEncryption": {
+        "imageAlt": "Verschlüsselung",
+        "title": "Verschlüsselung ruhender Daten",
+        "keyLabel": "Schlüssel (Base64-Kodierung)",
+        "regenerateKey": "Schlüssel neu generieren",
+        "copied": "Die Daten des Verschlüsselungsschlüssels wurden in die Zwischenablage kopiert",
+        "download": "Verschlüsselungsschlüssel herunterladen",
+        "print": "Verschlüsselungsschlüssel drucken",
+        "saveWarning": "Speichern Sie den Schlüssel an einem sicheren Ort. Er ist danach nicht mehr verfügbar. Wenn Sie diesen Schlüssel verlieren, können Sie den Zugriff auf Ihre Daten verlieren.",
+        "qrCodeInfo": "Dies ist der Verschlüsselungsschlüssel als QR-Code, damit er sich leicht auf ein Mobilgerät übertragen lässt.",
+        "whatsThis": "Was ist das?",
+        "savedConfirmation": "Ich habe den Verschlüsselungsschlüssel gespeichert",
+        "invalidKey": "Der Verschlüsselungsschlüssel ist ungültig"
+    },
+    "licenseRestrictedBadge": {
+        "productionPlan": "Im Production-Plan verfügbar",
+        "professionalOrAbove": "Ab der Professional-Lizenz verfügbar",
+        "enterprise": "In der Enterprise-Lizenz verfügbar",
+        "enterpriseAi": "In der RavenDB-KI-Lizenz verfügbar"
+    },
+    "licenseRestrictedMessage": {
+        "licensingOptions": "Lizenzoptionen"
+    },
+    "loadError": {
+        "title": "Die Daten konnten nicht geladen werden"
+    },
+    "loadingView": {
+        "loading": "Wird geladen"
+    },
+    "locationDistribution": {
+        "seeDetails": "Details anzeigen"
+    },
+    "locationSpecificDetails": {
+        "shard": "SHARD",
+        "shardAlt": "Shard-Nummer",
+        "node": "KNOTEN",
+        "nodeAlt": "Knoten-Tag"
+    },
+    "location": {
+        "node": "Knoten {{nodeTag}}",
+        "orchestrator": "Orchestrator",
+        "shard": "Shard {{shardNumber}}"
+    },
+    "namedProgress": {
+        "title_completed": "Alle Elemente verarbeitet ({{processed}})",
+        "title_inProgress": "{{processed}} von {{total}} verarbeitet ({{remaining}} verbleibend)"
+    },
+    "runScriptButton": {
+        "keys": {
+            "ctrl": "strg",
+            "enter": "eingabe"
+        }
+    },
+    "splashScreen": {
+        "loading": "Wird geladen..."
+    }
+}

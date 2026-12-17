@@ -1,0 +1,28 @@
+{
+    "filterPlaceholder": "Indizes filtern",
+    "filterTitle": "Indizes filtern (Alt+/)",
+    "expandTitle": "Details der I/O-Statistiken der Indizes einblenden",
+    "expand": "Einblenden",
+    "collapseTitle": "Details der I/O-Statistiken der Indizes ausblenden",
+    "collapse": "Ausblenden",
+    "exportTitle": "Aktuelles Diagramm der I/O-Statistiken in eine Datei exportieren",
+    "export": "Exportieren",
+    "import": "Importieren",
+    "importTitle": "Datei mit einem Diagramm der I/O-Statistiken importieren",
+    "legend": {
+        "compression": "Komprimierung",
+        "journalWrite": "Journal-Schreibvorgang",
+        "dataFlush": "Daten-Flush",
+        "dataSync": "Daten-Sync"
+    },
+    "bufferUsage": "Datenpuffer-Auslastung: {{usage}} %",
+    "bufferFull": "Der Datenpuffer ist voll. Löschen Sie die Diagrammdaten, um fortzufahren.",
+    "clearSelection": "Auswahl aufheben",
+    "closeImportTitle": "Zurück zum aktuell ausgewählten Diagramm der I/O-Statistiken",
+    "closeImport": "Import schließen ({{fileName}})",
+    "monitoring": "Monitoring (tail -f)",
+    "clearGraph": "Diagramm leeren",
+    "noData": "Keine Daten.",
+    "loading": "Wird geladen ...",
+    "connecting": "Verbindung wird hergestellt"
+}

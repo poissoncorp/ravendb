@@ -1,0 +1,54 @@
+{
+    "databaseSwitcher": {
+        "noDatabaseSelected": "未選取資料庫",
+        "disabled": "已停用",
+        "environment": {
+            "production": "生產",
+            "testing": "測試",
+            "development": "開發"
+        }
+    },
+    "search": {
+        "placeholder_cmd": "按 ⌘ + K 搜尋",
+        "placeholder_ctrl": "按 Ctrl + K 搜尋",
+        "askAiAbout": "詢問 AI：{{query}}",
+        "askAi": "詢問 AI",
+        "activeDatabase": "目前資料庫",
+        "noActiveDatabase": "沒有目前資料庫<br/>請從選取器中選取資料庫，或輸入資料庫名稱",
+        "searchDatabase": "搜尋 <b>{{name}}</b><br/>輸入內容以在此資料庫中尋找",
+        "noMatches": "在 <b>{{name}}</b> 中找不到與 <b>{{query}}</b> 符合的結果",
+        "refineSearch": "請最佳化搜尋條件，或詢問 AI",
+        "groups": {
+            "collections": "集合",
+            "documents": "文件",
+            "revisions": "修訂",
+            "indexes": "索引",
+            "tasks": "工作",
+            "settings": "設定",
+            "stats": "統計",
+            "aiHub": "AI 中心"
+        },
+        "switchActiveDatabase": "切換目前資料庫",
+        "databaseSearchTerms": {
+            "db": "db",
+            "database": "資料庫",
+            "activeDatabase": "目前資料庫",
+            "selectDatabase": "選取資料庫"
+        },
+        "server": "伺服器",
+        "legend": {
+            "moveUp": "上移",
+            "moveDown": "下移",
+            "moveRight": "右移",
+            "moveLeft": "左移",
+            "select": "選取",
+            "close": "關閉",
+            "keys": {
+                "alt": "ALT",
+                "enter": "Enter",
+                "esc": "Esc",
+                "ctrl": "Ctrl"
+            }
+        }
+    }
+}

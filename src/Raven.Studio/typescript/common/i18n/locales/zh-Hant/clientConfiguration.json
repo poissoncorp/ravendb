@@ -1,0 +1,48 @@
+{
+  "title": "用戶端組態",
+  "loadError": "無法載入用戶端組態",
+  "serverWideLinkTitle": "前往伺服器層級用戶端組態檢視",
+  "serverWideLink": "前往伺服器層級用戶端組態檢視",
+  "useServerConfig": "使用伺服器組態",
+  "useDatabaseConfig": "使用資料庫組態",
+  "serverConfigHeading": "伺服器組態",
+  "serverSettingsTitle": "伺服器設定",
+  "databaseConfigHeading": "資料庫組態",
+  "identityPartsSeparator": {
+    "label": "識別值部分分隔符號",
+    "info": "設定自動產生的文件 ID 所使用的預設分隔符號（<i>Identity</i>、<i>HiLo</i> 和<i>伺服器端</i>）。<br/>可使用 <code>'|'</code>（直線）以外的任何字元。",
+    "placeholder": "'/'（預設）"
+  },
+  "maxRequests": {
+    "label": "每個 Session 的請求數上限",
+    "serverInfo": "設定此數值，可限制用戶端 API 中每個 Session 的請求數（<code>Reads</code> 和 <code>Writes</code>）。",
+    "databaseInfo": "設定此數值，可限制用戶端 API 中<br/>每個 Session 的請求數（<code>Reads</code> 和 <code>Writes</code>）。",
+    "placeholder": "30（預設）"
+  },
+  "loadBalancing": {
+    "heading": "用戶端請求負載平衡",
+    "tutorialLinkTitle": "前往說明文件",
+    "tutorialLink": "負載平衡教學課程",
+    "behaviorLabel": "負載平衡行為",
+    "behaviorInfo": "設定<strong>讀取</strong>和<strong>寫入</strong>請求的負載平衡方式。",
+    "behaviorInfoNone": "<code>None</code><br/><strong>讀取</strong>請求：用戶端存取的節點取決於讀取平衡行為的組態。<br/><strong>寫入</strong>請求：傳送至慣用節點。",
+    "behaviorInfoSessionContext": "<code>Use session context</code><br/>指派相同上下文的 Session，其所有<strong>讀取和寫入</strong>請求都會路由至同一個節點。<br/>Session 上下文由上下文字串（由用戶端提供）和選用的種子經雜湊得出。",
+    "nonePlaceholder": "無",
+    "seedLabel": "種子",
+    "seedInfo": "選用的種子數值。<br/>用於對 Session 上下文進行雜湊。",
+    "seedPlaceholder": "0（預設）",
+    "readBehaviorLabel": "讀取平衡行為",
+    "readBehaviorInfo": "設定用戶端以 <code>Read</code> 請求存取節點時使用的讀取平衡方式。<br/><code>Write</code> 請求會傳送至慣用節點。"
+  },
+  "about": {
+    "viewItem": "這是<strong>資料庫用戶端組態</strong>檢視。<br/>在此檢視中設定的值將套用至與此資料庫通訊的所有用戶端。",
+    "overrideServerWideItem": "如果<strong>伺服器層級用戶端組態</strong>檢視中已設定某些值，<br/>則可在此檢視中覆寫伺服器層級用戶端組態，<br/>並為此資料庫自訂特定的值。",
+    "overrideClientItem": "在此檢視中於伺服器上設定用戶端組態，將<strong>覆寫</strong>用戶端現有的設定（這些設定最初由用戶端程式碼設定）。",
+    "updateItem": "修改伺服器的用戶端組態後，執行中的用戶端會在下次向伺服器發出請求時收到更新後的設定。",
+    "dynamicControlItem": "這讓管理員即使在用戶端啟動後，也能<strong>動態控制用戶端行為</strong>。例如，可依系統需求的變化，即時管理用戶端請求的負載平衡。",
+    "docsLink": "說明文件 - 用戶端組態"
+  },
+  "featureAvailability": {
+    "clientConfiguration": "用戶端組態"
+  }
+}

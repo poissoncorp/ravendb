@@ -1,0 +1,143 @@
+{
+  "title": "Errores de tareas",
+  "description": "Analiza y obtén más detalles sobre los errores de tus tareas.",
+  "empty": "Tus tareas en curso funcionan sin problemas. En esta vista puedes supervisar y resolver los errores de tareas que surjan en el futuro.",
+  "tasksWithErrors_one": "<b>{{count}}</b> tarea con errores",
+  "tasksWithErrors_many": "<b>{{count}}</b> tareas con errores",
+  "tasksWithErrors_other": "<b>{{count}}</b> tareas con errores",
+  "pillGroup": {
+    "tasks_one": "<b>{{count}}</b> tarea",
+    "tasks_many": "<b>{{count}}</b> tareas",
+    "tasks_other": "<b>{{count}}</b> tareas",
+    "errors_one": "<b> {{count}}</b> error",
+    "errors_many": "<b> {{count}}</b> errores",
+    "errors_other": "<b> {{count}}</b> errores"
+  },
+  "filters": {
+    "searchLabel": "Filtrar por nombre de tarea o script",
+    "searchPlaceholder": "p. ej. MyPeriodicBackupTask",
+    "searchTitle": "Filtrar tareas en curso",
+    "nodeLabel": "Filtrar por nodo",
+    "nodeOption": "Nodo {{tag}}",
+    "shardLabel": "Filtrar por shard",
+    "shardOption": "Shard #{{number}}",
+    "taskTypeLabel": "Filtrar por tipo de tarea",
+    "taskTypes": {
+      "azureQueueStorageEtl": "ETL de Azure Queue Storage",
+      "elasticSearchEtl": "ETL de Elasticsearch",
+      "amazonSqsEtl": "ETL de Amazon SQS",
+      "embeddingsGeneration": "Generación de embeddings",
+      "genAi": "IA generativa",
+      "cdcSink": "CDC Sink"
+    },
+    "healthLabel": "Filtrar por estado de la tarea",
+    "groupByLabel": "Agrupar por",
+    "groupByTask": "Tarea",
+    "groupByNone": "Ninguno"
+  },
+  "columns": {
+    "show": "Mostrar",
+    "taskType": "Tipo de tarea",
+    "task": "Tarea",
+    "errorType": "Tipo de error",
+    "errorStep": "Paso del error",
+    "date": "Fecha",
+    "node": "Nodo",
+    "shard": "Shard",
+    "document": "Documento",
+    "affectedDocuments": "Documentos afectados",
+    "currentTaskHealth": "Estado actual de la tarea",
+    "content": "Contenido",
+    "error": "Error"
+  },
+  "table": {
+    "noMatch": "Ninguna tarea coincide con los filtros actuales.",
+    "deleteAllErrors": "Eliminar todos los errores"
+  },
+  "panel": {
+    "deleteErrors": "Eliminar errores",
+    "toggleDetailsTitle": "Haz clic para ver los detalles",
+    "errors": "Errores",
+    "scripts": "Scripts",
+    "nodePopover": "El nodo en el que se ejecuta actualmente esta tarea",
+    "shardPopover": "El shard en el que se ejecuta actualmente esta tarea"
+  },
+  "details": {
+    "title": "Detalles del error de la tarea",
+    "taskName": "Nombre de la tarea o del script",
+    "taskType": "Tipo de tarea",
+    "errorType": "Tipo de error",
+    "errorStep": "Paso del error",
+    "documentId": "ID de documento",
+    "affectedDocuments": "Documentos afectados",
+    "date": "Fecha",
+    "currentTaskHealth": "Estado actual de la tarea",
+    "localization": "Ubicación"
+  },
+  "errorType": {
+    "item": "Error de elemento",
+    "process": "Error de proceso"
+  },
+  "errorTypePopover": {
+    "item": "Un error ocurrido al procesar un solo documento. Se omitió el documento y la tarea sigue procesando los demás.",
+    "process": "Un error ocurrido a nivel de lote que puede afectar a varios documentos del lote."
+  },
+  "errorStep": {
+    "transformation": "Transformación",
+    "load": "Carga",
+    "configuration": "Configuración",
+    "extraction": "Extracción",
+    "modelInference": "Inferencia del modelo",
+    "persistence": "Persistencia",
+    "unknown": "Desconocido"
+  },
+  "health": {
+    "healthy": "Correcto",
+    "impaired": "Degradado",
+    "failed": "Con errores",
+    "unknown": "Desconocido"
+  },
+  "healthPopover": {
+    "healthy": "Esta tarea está en buen estado, sin errores o con una tasa de errores baja.",
+    "impaired": "Esta tarea requiere tu atención porque tiene una tasa de errores elevada.",
+    "failed": "Esta tarea requiere tu atención porque tiene una tasa de errores alta."
+  },
+  "deleteModal": {
+    "taskTitle": "¿Eliminar todos los errores de la tarea {{taskName}}?",
+    "allTitle": "¿Eliminar todos los errores?",
+    "taskDescription_one": "Vas a eliminar <b>{{count}} error</b> de la tarea <b>{{taskName}}</b>.",
+    "taskDescription_many": "Vas a eliminar todos los <b>{{count}} errores</b> de la tarea <b>{{taskName}}</b>.",
+    "taskDescription_other": "Vas a eliminar todos los <b>{{count}} errores</b> de la tarea <b>{{taskName}}</b>.",
+    "errorStateInfo": "Aunque se eliminen los errores actuales de la tarea, una tarea en <b>estado de error</b> no volverá al estado <b>Normal</b>.",
+    "allDescription_one": "Vas a eliminar los errores de <b>{{count}}</b> tarea.",
+    "allDescription_many": "Vas a eliminar los errores de <b>{{count}}</b> tareas.",
+    "allDescription_other": "Vas a eliminar los errores de <b>{{count}}</b> tareas.",
+    "typeToConfirm": "Escribe DELETE para confirmar",
+    "requireTypedConfirmation": "Requerir confirmación escrita",
+    "deleted": "Se eliminaron los errores de las tareas.",
+    "deleteFailed": "No se pudieron eliminar los errores de las tareas.",
+    "loadSettingsFailed": "No se pudo cargar la configuración global de Studio"
+  },
+  "about": {
+    "intro": "Esta vista muestra los errores recientes de tus tareas en curso, incluidas las <strong>tareas de ETL</strong> (RavenDB, SQL, OLAP, Elasticsearch, Kafka, RabbitMQ, Azure Queue Storage, Amazon SQS, Snowflake), las <strong>tareas de IA</strong> (generación de embeddings, IA generativa) y los <strong>CDC Sink</strong>.",
+    "errorTypesHeading": "Tipos de error",
+    "itemError": "<strong>Error de elemento</strong>: un error ocurrido al procesar un solo documento. Se omitió el documento y la tarea siguió procesando los demás.",
+    "processError": "<strong>Error de proceso</strong>: un error ocurrido al procesar un lote que puede afectar a varios documentos.",
+    "errorStepsHeading": "Pasos del error",
+    "transformationStep": "<strong>Transformación</strong>: error durante la ejecución del script de transformación.",
+    "loadStep": "<strong>Carga</strong>: error al cargar los datos en el destino.",
+    "modelInferenceStep": "<strong>Inferencia del modelo</strong>: error de comunicación con el modelo de IA (solo en tareas de IA).",
+    "persistenceStep": "<strong>Persistencia</strong>: error al guardar los resultados en la base de datos (solo en tareas de IA).",
+    "configurationStep": "<strong>Configuración</strong>: error relacionado con la configuración de la tarea.",
+    "taskHealthHeading": "Estado de la tarea",
+    "healthStatus": "Cada tarea tiene un estado según su tasa de errores reciente<br/>(calculada con una media móvil ponderada exponencialmente):",
+    "healthy": "<strong>Correcto</strong>: sin errores o con una tasa de errores baja.",
+    "impaired": "<strong>Degradado</strong>: una tasa de errores elevada que requiere atención.",
+    "failed": "<strong>Con errores</strong>: una tasa de errores alta que requiere atención inmediata.",
+    "healthRecovery": "El estado se recupera automáticamente a medida que se completan nuevos lotes correctamente.",
+    "errorStorageHeading": "Almacenamiento de errores",
+    "storageLimit": "Los errores se guardan en disco. Se almacenan como máximo 500 errores de elemento y 500 errores de proceso por tarea. Al alcanzar este límite, los errores más antiguos se eliminan automáticamente.",
+    "manualDelete": "Puedes eliminar manualmente los errores actuales de la tarea.<br/>Sin embargo, eliminar los errores no devuelve al estado Normal a una tarea en estado de error. El estado de la tarea se recuperará poco a poco a medida que se completen nuevos lotes correctamente.",
+    "docsLink": "Documentación - Descripción general de los errores de tareas"
+  }
+}

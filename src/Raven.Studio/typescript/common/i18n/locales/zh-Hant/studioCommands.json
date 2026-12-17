@@ -1,0 +1,7 @@
+{
+  "sampleDataFailed": "無法建立範例資料",
+  "sampleDataCreated": "範例資料已建立",
+  "uploadFailed": "無法上傳資料",
+  "csvImported": "CSV 檔案已匯入。",
+  "migrateFailed": "無法移轉資料庫"
+}

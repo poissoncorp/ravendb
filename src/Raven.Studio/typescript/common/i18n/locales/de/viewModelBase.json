@@ -1,0 +1,10 @@
+{
+    "accessForbidden": "Der Zugriff ist nicht erlaubt. Sie werden zur Datenbankansicht weitergeleitet.",
+    "unsavedChanges": {
+        "title": "Nicht gespeicherte Änderungen",
+        "message": "Es gibt nicht gespeicherte Änderungen. Wie möchten Sie fortfahren?",
+        "discard": "Änderungen verwerfen",
+        "stay": "Auf dieser Seite bleiben"
+    },
+    "unsavedData": "Es gibt nicht gespeicherte Daten."
+}

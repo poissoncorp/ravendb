@@ -1,0 +1,95 @@
+{
+  "title": "リモート添付ファイル",
+  "loadError": "リモート添付ファイルを読み込めませんでした",
+  "settings": {
+    "enable": "リモート添付ファイルを有効にする",
+    "checkFrequency": "リモート添付ファイルタスクの実行間隔を設定する",
+    "checkFrequencyUnit": "秒",
+    "checkFrequencyPlaceholder": "既定値 (60)",
+    "maxItemsToProcess": "1 回の実行で処理する添付ファイルの最大数を設定する",
+    "maxItemsToProcessPlaceholder": "既定値 (無制限)",
+    "attachmentsUnit": "件",
+    "concurrentUploads": "同時アップロードの最大数を設定する",
+    "concurrentUploadsPlaceholder": "既定値 (8)"
+  },
+  "destinations": {
+    "heading": "宛先",
+    "addButton": "新規追加",
+    "addButtonTitle": "クリックして新しい宛先を定義します",
+    "empty": "宛先が定義されていません。",
+    "deleteConfirmTitle": "リモートの宛先「{{identifier}}」を削除します",
+    "deleteConfirmMessage": "この操作は元に戻せません。"
+  },
+  "destination": {
+    "statusEnabled": "有効",
+    "statusDisabled": "無効",
+    "enable": "有効にする",
+    "disable": "無効にする",
+    "toggleNoAccess": "宛先を変更する権限がありません (Database Admin アクセスが必要です)",
+    "editNoAccess": "宛先を編集する権限がありません (Database Admin アクセスが必要です)",
+    "deleteNoAccess": "宛先を削除する権限がありません (Database Admin アクセスが必要です)",
+    "provider": "宛先"
+  },
+  "editor": {
+    "heading_edit": "宛先を編集",
+    "heading_new": "新しい宛先を定義",
+    "provider": "プロバイダー",
+    "testCredentials": "認証情報をテスト",
+    "applyConfiguration": "構成を適用"
+  },
+  "fields": {
+    "identifier": "宛先の識別子",
+    "identifierPlaceholder": "このリモートの宛先を識別する一意の名前を入力",
+    "remoteFolderName": "リモートフォルダー名 <small>(省略可)</small>",
+    "remoteFolderNamePlaceholder": "リモートフォルダー名を入力"
+  },
+  "s3": {
+    "useCustomHost": "カスタム S3 ホストを使用する",
+    "forcePathStyle": "パス形式を強制する",
+    "forcePathStyleInfo": "S3 オブジェクトの URL にパス形式を強制するかどうか<br/>例: <code>{{pathStyleUrl}}</code><br/>(<code>{{virtualHostedUrl}}</code> ではなく)",
+    "customServerUrl": "カスタムサーバー URL",
+    "customServerUrlPlaceholder": "カスタムサーバー URL を入力",
+    "bucketName": "バケット名",
+    "bucketNamePlaceholder": "バケット名を入力",
+    "region": "リージョン",
+    "region_optional": "リージョン <small>(省略可)</small>",
+    "regionInputPlaceholder": "AWS リージョンを入力",
+    "regionSelectPlaceholder": "AWS リージョンを選択 (または新規入力)",
+    "accessKey": "アクセスキー",
+    "accessKeyPlaceholder": "アクセスキーを入力",
+    "secretKey": "シークレットキー",
+    "secretKeyPlaceholder": "シークレットキーを入力",
+    "storageClass": "S3 ストレージクラス"
+  },
+  "azure": {
+    "storageContainer": "ストレージコンテナー",
+    "storageContainerPlaceholder": "ストレージコンテナーを入力",
+    "accountName": "アカウント名",
+    "accountNamePlaceholder": "アカウント名を入力",
+    "sasTokenPlaceholder": "SAS トークンを入力",
+    "accountKeyPlaceholder": "アカウントキーを入力"
+  },
+  "connection": {
+    "success": "接続しました",
+    "failure": "接続に失敗しました"
+  },
+  "validation": {
+    "identifierUnique": "識別子は一意である必要があります"
+  },
+  "about": {
+    "intro": "ローカルストレージの使用量を減らすため、添付ファイルを RavenDB サーバーに置かず、<strong>リモートに保存</strong>できます。保存先の宛先と希望するアップロード時刻は、ドキュメントに添付ファイルを追加するときに指定する必要があります。",
+    "whenEnabled": "<strong>リモート添付ファイル</strong>機能を有効にすると、次のようになります。",
+    "backgroundTaskItem": "RavenDB はバックグラウンドタスクを実行し、リモートへのアップロードが指定された添付ファイルをデータベースから定期的に探して、構成済みのリモート保存先に送信します。",
+    "nonBlockingItem": "アップロードはバックグラウンドで処理され、クライアントの操作を妨げません。",
+    "inThisView": "この画面では次の操作ができます。",
+    "enableItem": "リモート添付ファイル機能の有効化と無効化。",
+    "destinationsItem": "接続の詳細や認証情報を含む、リモートの宛先の構成。対応する宛先は <strong>Azure Blob Storage</strong>、<strong>Amazon S3</strong>、およびその他の <strong>S3 互換</strong>ストレージサービスです。",
+    "fineTuneItem": "次の設定によるバックグラウンド処理の微調整。",
+    "intervalItem": "バックグラウンドタスクの実行間隔",
+    "maxItemsItem": "1 回の実行で処理する添付ファイルの最大数",
+    "concurrentUploadsItem": "同時にアップロードする添付ファイルの数"
+  },
+  "featureAvailability": {
+    "remoteAttachments": "リモート添付ファイル"
+  }
+}

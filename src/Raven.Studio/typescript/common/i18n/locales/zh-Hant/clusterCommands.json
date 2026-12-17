@@ -1,0 +1,32 @@
+{
+  "addNodeSucceeded": "已將節點新增到叢集",
+  "addNodeFailed": "無法將節點新增到叢集",
+  "bootstrapSucceeded": "叢集 Bootstrap 已完成。",
+  "bootstrapFailed": "無法 Bootstrap 叢集",
+  "demoteNodeFailed": "無法降級節點",
+  "forceTimeoutSucceeded": "已強制逾時",
+  "forceTimeoutFailed": "無法強制逾時",
+  "getLogEntryFailed": "無法取得叢集日誌項目",
+  "getObserverDecisionsFailed": "無法取得叢集觀察者日誌項目",
+  "leaderStepDownFailed": "無法讓目前 Leader 退位",
+  "promoteNodeFailed": "無法提升節點",
+  "removeLogEntrySucceeded": "叢集日誌項目已刪除",
+  "removeLogEntryFailed": "無法從叢集中刪除日誌項目",
+  "setLicenseLimitsFailed": "無法設定新的授權限制",
+  "setLicenseLimitsSucceeded": "已設定新的授權限制",
+  "testFailed": {
+    "ai": "無法測試 AI 連線",
+    "amazonSqs": "無法測試 Amazon SQS 伺服器連線",
+    "azureQueueStorage": "無法測試 Azure Queue Storage 伺服器連線",
+    "azureServiceBus": "無法測試 Azure Service Bus 伺服器連線",
+    "clusterNode": "無法測試連線",
+    "elasticSearch": "無法測試 Elasticsearch 連線",
+    "kafka": "無法測試 Kafka 伺服器連線",
+    "rabbitMq": "無法測試 RabbitMQ 伺服器連線",
+    "snowflake": "無法測試 Snowflake 連線",
+    "sql": "無法測試 SQL 連線"
+  },
+  "observerToggled_suspended": "叢集觀察者已暫停",
+  "observerToggled_resumed": "叢集觀察者已恢復",
+  "toggleObserverFailed": "無法切換叢集觀察者狀態"
+}

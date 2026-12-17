@@ -1,0 +1,32 @@
+{
+  "addNodeSucceeded": "ノードをクラスターに追加しました",
+  "addNodeFailed": "ノードをクラスターに追加できませんでした",
+  "bootstrapSucceeded": "クラスターのブートストラップが完了しました。",
+  "bootstrapFailed": "クラスターのブートストラップに失敗しました",
+  "demoteNodeFailed": "ノードを降格できませんでした",
+  "forceTimeoutSucceeded": "タイムアウトを強制しました",
+  "forceTimeoutFailed": "タイムアウトを強制できませんでした",
+  "getLogEntryFailed": "クラスターのログエントリを取得できませんでした",
+  "getObserverDecisionsFailed": "クラスターオブザーバーのログエントリを取得できませんでした",
+  "leaderStepDownFailed": "現在の Leader をステップダウンさせられませんでした",
+  "promoteNodeFailed": "ノードを昇格できませんでした",
+  "removeLogEntrySucceeded": "クラスターのログエントリを削除しました",
+  "removeLogEntryFailed": "クラスターからログエントリを削除できませんでした",
+  "setLicenseLimitsFailed": "新しいライセンス制限を設定できませんでした",
+  "setLicenseLimitsSucceeded": "新しいライセンス制限を設定しました",
+  "testFailed": {
+    "ai": "AI 接続をテストできませんでした",
+    "amazonSqs": "Amazon SQS サーバーへの接続をテストできませんでした",
+    "azureQueueStorage": "Azure Queue Storage サーバーへの接続をテストできませんでした",
+    "azureServiceBus": "Azure Service Bus サーバーへの接続をテストできませんでした",
+    "clusterNode": "接続をテストできませんでした",
+    "elasticSearch": "Elasticsearch への接続をテストできませんでした",
+    "kafka": "Kafka サーバーへの接続をテストできませんでした",
+    "rabbitMq": "RabbitMQ サーバーへの接続をテストできませんでした",
+    "snowflake": "Snowflake への接続をテストできませんでした",
+    "sql": "SQL 接続をテストできませんでした"
+  },
+  "observerToggled_suspended": "クラスターオブザーバーを一時停止しました",
+  "observerToggled_resumed": "クラスターオブザーバーを再開しました",
+  "toggleObserverFailed": "クラスターオブザーバーの状態を切り替えられませんでした"
+}

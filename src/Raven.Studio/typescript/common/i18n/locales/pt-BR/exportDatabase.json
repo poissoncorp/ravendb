@@ -1,0 +1,62 @@
+{
+    "title": "Exportar o banco de dados para um arquivo .ravendbdump",
+    "fileNameLabel": "Nome do arquivo de destino:",
+    "documents": {
+        "title": "Documentos e extensões:",
+        "includeDocuments": "Incluir documentos",
+        "includeAttachments": "Incluir anexos",
+        "includeCounters": "Incluir contadores",
+        "includeTimeSeries": "Incluir séries temporais",
+        "includeRevisions": "Incluir revisões",
+        "includeArtificialDocuments": "Incluir documentos artificiais",
+        "includeArchivedDocuments": "Incluir documentos arquivados",
+        "includeConflicts": "Incluir conflitos",
+        "includeTimeSeriesDeletedRanges": "Incluir intervalos excluídos de séries temporais"
+    },
+    "clusterEntities": {
+        "title": "Entidades do cluster:",
+        "includeIndexes": "Incluir índices",
+        "includeIndexHistory": "Incluir histórico dos índices",
+        "removeAnalyzers": "Remover analisadores",
+        "includeIdentities": "Incluir identidades",
+        "includeCompareExchange": "Incluir Compare Exchange",
+        "includeSubscriptions": "Incluir assinaturas",
+        "includeConfiguration": "Incluir configuração e tarefas em andamento",
+        "customize": "Personalizar",
+        "ongoingTasksDisabledInfo": "As tarefas em andamento importadas serão desativadas por padrão."
+    },
+    "encryptExportedFile": "Criptografar o arquivo exportado",
+    "advanced": {
+        "title": "Avançado",
+        "exportAllCollections": "Exportar todas as coleções",
+        "noCollections": "Nenhuma coleção disponível",
+        "selectCollections": "Selecione as coleções:",
+        "filterPlaceholder": "Filtrar",
+        "useTransformScript": "Usar script de transformação",
+        "transformScriptInfo": "Os scripts de transformação são escritos em JavaScript",
+        "skipCorruptedData": "Ignorar dados corrompidos",
+        "skipCorruptedDataInfo": {
+            "checked": "<strong>Marcada</strong>: a exportação continua mesmo com dados corrompidos e registra os erros no relatório.",
+            "unchecked": "<strong>Desmarcada</strong>: a exportação é interrompida ao encontrar dados corrompidos."
+        },
+        "setMaxReadOpsPerSecond": "Definir o máximo de operações de leitura por segundo",
+        "maxReadOpsPerSecondPlaceholder": "Máximo de operações de leitura por segundo",
+        "compressionAlgorithm": "Algoritmo de compressão:",
+        "compressionAlgorithmDefault": "Padrão",
+        "commandType": "Comando de exportação - {{commandType}}",
+        "copyCommandTitle": "Copiar o comando de exportação para a área de transferência",
+        "commandCopied": "O comando de exportação foi copiado para a área de transferência."
+    },
+    "warning": {
+        "exportingWithoutDocuments": "Observação: você está exportando dados de {{items}} sem incluir os documentos.",
+        "documentsNeeded": "Os documentos serão necessários ao importar este arquivo exportado em outro banco de dados."
+    },
+    "toggleAdvanced_open": "Avançado",
+    "toggleAdvanced_close": "Fechar configurações avançadas",
+    "exportDatabase": "Exportar banco de dados",
+    "errors": {
+        "invalidOptions": "Opções de exportação inválidas",
+        "nextOperationIdFailed": "Não foi possível obter o próximo ID de tarefa.",
+        "exportFailed": "Não foi possível exportar o banco de dados: {{message}}"
+    }
+}

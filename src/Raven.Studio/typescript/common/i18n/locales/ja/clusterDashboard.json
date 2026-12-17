@@ -1,0 +1,293 @@
+{
+  "emptyState": {
+    "noWidgets": "ウィジェットが追加されていません",
+    "goAheadAndClick": "ウィジェットを追加するには",
+    "here": "ここ",
+    "toAdd": "をクリックしてください"
+  },
+  "addWidgetTitle": "ボードにウィジェットを追加します",
+  "addWidget": {
+    "close": "閉じる",
+    "title": "ウィジェットを追加",
+    "alreadyAdded": "追加済み",
+    "addAll": "すべて追加",
+    "widgets": {
+      "welcome": "ウェルカム画面",
+      "license": "ライセンス情報",
+      "clusterOverview": "クラスターの概要",
+      "storage": "ストレージ",
+      "cpu": "CPU",
+      "memory": "メモリ",
+      "indexing": "インデックス作成",
+      "ioStats": "IO 統計",
+      "traffic": "トラフィック",
+      "databaseIndexing": "データベース別のインデックス作成",
+      "databaseTraffic": "データベース別のトラフィック",
+      "databaseStorage": "データベース別のストレージ",
+      "databaseOverview": "データベースの概要",
+      "ongoingTasks": "継続タスク",
+      "gc": "GC",
+      "databaseNotifications": "データベースの通知"
+    }
+  },
+  "widget": {
+    "openSettings": "ウィジェットの設定を開きます",
+    "remove": "ボードからウィジェットを削除します",
+    "minimize": "ウィジェットを最小化します",
+    "maximize": "ウィジェットを最大化します",
+    "noData": "データなし",
+    "createDatabase": "データベースを作成",
+    "databaseColumn": "データベース",
+    "chartTime": "時刻:"
+  },
+  "welcome": {
+    "title": "はじめましょう",
+    "intro": {
+      "welcome": "RavenDB へようこそ。",
+      "overview": "ここではクラスター全体の概要を確認できます。",
+      "getStarted": "次の手順で始めましょう:"
+    },
+    "createDatabaseAlt": "新しいデータベースを作成",
+    "create": "新しいデータベースを",
+    "newDatabase": "作成",
+    "setupClusterAlt": "クラスターをセットアップ",
+    "setupCluster": "クラスターをセットアップ",
+    "connectAlt": "データベースに接続",
+    "learnHowTo": "クライアントをデータベースに接続する方法を",
+    "connectClient": "確認",
+    "searchIndexAlt": "検索/インデックス",
+    "learnMoreAbout": "詳細:",
+    "querying": "クエリ",
+    "and": "、",
+    "indexes": "インデックス",
+    "hide": "このウィジェットを非表示にします"
+  },
+  "clusterOverview": {
+    "title": "クラスターの概要",
+    "connecting": "接続しています...",
+    "nodeStates": {
+      "leader": "Leader",
+      "leaderElect": "LeaderElect",
+      "follower": "Follower",
+      "candidate": "Candidate",
+      "passive": "Passive"
+    },
+    "nodeTypes": {
+      "member": "Member",
+      "promotable": "Promotable",
+      "watcher": "Watcher"
+    },
+    "open": "開く",
+    "startTimeTitle": "開始時刻: {{startTime}}",
+    "uptime": "稼働時間:",
+    "fewSeconds": "数秒",
+    "serverVersionTitle": "サーバーのバージョン",
+    "version": "バージョン:"
+  },
+  "cpu": {
+    "title": "CPU",
+    "ravendbUsage": "RavenDB の CPU 使用率",
+    "machineUsage": "マシンの CPU 使用率"
+  },
+  "memory": {
+    "title": "メモリ",
+    "ravendbUsage": "RavenDB のメモリ使用量",
+    "managedAllocations": "マネージド割り当て",
+    "unmanagedAllocations": "アンマネージド割り当て",
+    "luceneManagedTermCache": "タームキャッシュ用の Lucene マネージド割り当て",
+    "luceneUnmanagedTermCache": "タームキャッシュ用の Lucene アンマネージド割り当て",
+    "luceneUnmanagedSorting": "ソート用の Lucene アンマネージド割り当て",
+    "encryptionBuffersInUse": "使用中の暗号化バッファー",
+    "encryptionBuffersPool": "暗号化バッファーのプール",
+    "dirtyMemory": "ダーティメモリ",
+    "memoryMapped": "メモリマップト",
+    "machineUsage": "マシンのメモリ使用量",
+    "swap": "スワップ",
+    "swapInUseTitle": "使用中のスワップ",
+    "totalSwapTitle": "スワップの合計",
+    "available": "利用可能",
+    "availableForProcessing": "処理に利用可能"
+  },
+  "indexing": {
+    "title": "インデックス作成",
+    "mapIndexes": "Map インデックス",
+    "indexedItemsPerSecond": "インデックス作成項目数/秒",
+    "mapReduceIndexes": "Map-Reduce インデックス",
+    "mappedItemsPerSecond": "Map 項目数/秒",
+    "reducedEntriesPerSecond": "Reduce した Map エントリ数/秒"
+  },
+  "ioStats": {
+    "title": "IO 統計",
+    "iops": "IOPS",
+    "throughput": "スループット",
+    "diskQueue": "ディスクキュー",
+    "settings": {
+      "title": "IO 統計ウィジェットの設定",
+      "splitGraphs": "読み取りと書き込みのグラフを分けて表示する対象:"
+    }
+  },
+  "storage": {
+    "title": "ストレージ",
+    "ravenDataTitle": "RavenDB のデータによる使用量",
+    "tempBuffersTitle": "RavenDB の一時バッファーによる使用量",
+    "usedTitle": "使用中のストレージ",
+    "freeTitle": "空きストレージ",
+    "totalTitle": "利用可能なストレージの合計",
+    "settings": {
+      "title": "ストレージウィジェットの設定",
+      "scaleDriveSizeTitle": "オンにすると、スケールしたサイズを表示します",
+      "scaleDriveSize": "ドライブサイズをスケールする"
+    }
+  },
+  "traffic": {
+    "title": "トラフィック",
+    "requestsPerSecond": "リクエスト数/秒",
+    "avgRequestTime": "平均リクエスト時間",
+    "ms": "ms",
+    "writesPerSecond": "書き込み数/秒",
+    "items": "項目",
+    "documents": "ドキュメント",
+    "attachments": "添付ファイル",
+    "counters": "カウンター",
+    "timeSeries": "時系列",
+    "dataWrittenPerSecond": "書き込みデータ量/秒"
+  },
+  "license": {
+    "title": "ライセンス",
+    "licenseType": "ライセンスの種類",
+    "updatesExpiration": "アップデートの有効期限",
+    "licenseExpiration": "ライセンスの有効期限",
+    "cloudAutoRenew": "クラウドライセンスは自動的に更新されます",
+    "supportType": "サポートの種類",
+    "serverCertificateExpiration": "サーバー証明書の有効期限",
+    "details": "ライセンスの詳細"
+  },
+  "gc": {
+    "title": "GC",
+    "totalHeapSizeAfterGc": "GC 後のヒープサイズの合計",
+    "pinnedTitle": "データを固定しました。いずれかのチャートをクリックすると固定を解除します",
+    "gcKind": "GC の種類",
+    "concurrent": "コンカレント",
+    "compacted": "コンパクション済み",
+    "generation": "世代",
+    "generationsHeading": "世代 (GC 前 → GC 後)",
+    "legend": {
+      "gen0": "Gen0",
+      "gen1": "Gen1",
+      "gen2": "Gen2",
+      "lohTitle": "Large Object Heap",
+      "loh": "LOH",
+      "pohTitle": "Pinned Object Heap",
+      "poh": "POH"
+    },
+    "pauses": "GC の一時停止",
+    "pauseTimePercent": "一時停止時間の割合 (%)",
+    "backgroundPausesTitle": "バックグラウンド GC には2回の一時停止があります",
+    "pause": "一時停止",
+    "pauseWarning": "GC の一時停止が 5% を超えると遅延が発生する可能性がありますが、許容できるパフォーマンスを維持できる場合もあります。",
+    "pauseDanger": "GC の一時停止が 10% を超えると、通常はパフォーマンスの問題を示しています。特に一時停止が長い場合や頻繁に発生する場合は、顕著な遅延が生じるおそれがあります。"
+  },
+  "databaseIndexing": {
+    "title": "データベース別のインデックス作成",
+    "targetDescription": "インデックス作成のパフォーマンス画面",
+    "columns": {
+      "indexedPerSecond": "インデックス作成/秒",
+      "indexedPerSecondTitle": "1秒あたりのインデックス作成項目数",
+      "mappedPerSecond": "Map/秒",
+      "mappedPerSecondTitle": "1秒あたりの Map 項目数",
+      "reducedPerSecond": "Reduce/秒",
+      "reducedPerSecondTitle": "1秒あたりの Reduce した Map エントリ数"
+    }
+  },
+  "databaseTraffic": {
+    "title": "データベース別のトラフィック",
+    "targetDescription": "Traffic Watch 画面",
+    "columns": {
+      "requestsPerSecond": "リクエスト/秒",
+      "requestsPerSecondTitle": "1秒あたりにノードへ送信されたリクエスト数",
+      "writesPerSecond": "書き込み/秒",
+      "writesPerSecondTitle": "1秒あたりにノードが書き込んだ項目数",
+      "dataWrittenPerSecond": "書き込みデータ量/秒",
+      "dataWrittenPerSecondTitle": "1秒あたりにノードが書き込んだバイト数",
+      "avgRequestTime": "平均リクエスト時間",
+      "avgRequestTimeTitle": "リクエスト時間の平均",
+      "avgRequestTimeValue": "{{duration}} ms"
+    }
+  },
+  "databaseStorage": {
+    "title": "データベース別のストレージ",
+    "targetDescription": "ストレージレポート画面",
+    "columns": {
+      "data": "データ",
+      "dataTitle": "データファイルのストレージ使用量",
+      "temp": "一時",
+      "tempTitle": "一時ファイルのストレージ使用量",
+      "total": "合計",
+      "totalTitle": "ファイルのストレージ使用量の合計 (データ + 一時)"
+    }
+  },
+  "databaseOverview": {
+    "title": "データベースの概要",
+    "summary": {
+      "total": "合計",
+      "online": "オンライン",
+      "offline": "オフライン",
+      "disabled": "無効"
+    },
+    "targetDescription": "ドキュメント画面",
+    "columns": {
+      "documents": "ドキュメント",
+      "alerts": "アラート",
+      "indexes": "インデックス",
+      "indexingErrors": "インデックス作成エラー",
+      "ongoingTasks": "継続タスク",
+      "backups": "バックアップ",
+      "state": "状態"
+    }
+  },
+  "ongoingTasks": {
+    "title": "継続タスク",
+    "taskTypes": {
+      "replication": "外部レプリケーション",
+      "replicationHub": "Replication Hub",
+      "replicationSink": "Replication Sink",
+      "azureQueueStorageEtl": "Azure Queue Storage ETL",
+      "amazonSqsEtl": "Amazon SQS ETL",
+      "embeddingsGeneration": "埋め込み生成",
+      "genAi": "GenAI",
+      "kafkaSink": "Kafka Sink",
+      "rabbitMqSink": "RabbitMQ Sink",
+      "azureServiceBusSink": "Azure Service Bus Sink",
+      "backup": "バックアップ",
+      "subscription": "サブスクリプション",
+      "cdcSink": "CDC Sink"
+    },
+    "taskTitle": "{{name}} タスク",
+    "countTitle_other": "{{taskType}} タスクの合計: {{count}} 件",
+    "columns": {
+      "task": "タスク",
+      "taskTitle": "タスクの種類",
+      "count": "数",
+      "countTitle": "タスク数",
+      "databaseLinkTitle": "データベース {{database}} の継続タスク",
+      "nodesTitle": "タスクを実行しているノード",
+      "nodeLinkTitle": "ノード {{nodeTag}} 上のデータベース {{database}} の継続タスク"
+    }
+  },
+  "databaseNotifications": {
+    "title": "データベースの通知",
+    "summary": {
+      "total": "合計 <span>{{total}}</span>",
+      "alerts": "アラート <span>{{alerts}}</span>",
+      "performanceHints": "パフォーマンスのヒント <span>{{hints}}</span>"
+    },
+    "columns": {
+      "node": "ノード",
+      "expandAllNodes": "すべてのノードを展開",
+      "expandNode": "ノードを展開",
+      "alerts": "アラート",
+      "performanceHints": "パフォーマンスのヒント"
+    },
+    "onlineOnlyInfo": "このリストには、現在オンラインのデータベースのみが表示されます。オフラインのデータベースは表示されません。"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "license": {
+    "type": {
+      "none": "Sem licença - restrições da AGPLv3 aplicadas",
+      "invalid": "Licença inválida",
+      "cloudFree": "Cloud Free",
+      "cloudDeveloper": "Cloud Developer",
+      "cloudProduction": "Cloud Production",
+      "cloud": "Cloud"
+    },
+    "expirationDate": "{{date}} UTC",
+    "expirationInfo_expired": "Sua licença expirou em {{date}} UTC, ou seja, {{localDate}} no seu horário local.",
+    "expirationInfo_active": "Sua licença expira no fim de {{date}} UTC, ou seja, {{localDate}} no seu horário local.",
+    "shortDescription_limited_one": "{{count}} núcleo, {{maxMemory}} GB de RAM, tamanho máximo do cluster: {{maxClusterSize}}",
+    "shortDescription_limited_many": "{{count}} núcleos, {{maxMemory}} GB de RAM, tamanho máximo do cluster: {{maxClusterSize}}",
+    "shortDescription_limited_other": "{{count}} núcleos, {{maxMemory}} GB de RAM, tamanho máximo do cluster: {{maxClusterSize}}",
+    "shortDescription_unlimitedMemory_one": "{{count}} núcleo, memória ilimitada, tamanho máximo do cluster: {{maxClusterSize}}",
+    "shortDescription_unlimitedMemory_many": "{{count}} núcleos, memória ilimitada, tamanho máximo do cluster: {{maxClusterSize}}",
+    "shortDescription_unlimitedMemory_other": "{{count}} núcleos, memória ilimitada, tamanho máximo do cluster: {{maxClusterSize}}",
+    "shortDescription_unlimitedClusterSize_one": "{{count}} núcleo, {{maxMemory}} GB de RAM, tamanho máximo do cluster: ilimitado",
+    "shortDescription_unlimitedClusterSize_many": "{{count}} núcleos, {{maxMemory}} GB de RAM, tamanho máximo do cluster: ilimitado",
+    "shortDescription_unlimitedClusterSize_other": "{{count}} núcleos, {{maxMemory}} GB de RAM, tamanho máximo do cluster: ilimitado",
+    "shortDescription_unlimited_one": "{{count}} núcleo, memória ilimitada, tamanho máximo do cluster: ilimitado",
+    "shortDescription_unlimited_many": "{{count}} núcleos, memória ilimitada, tamanho máximo do cluster: ilimitado",
+    "shortDescription_unlimited_other": "{{count}} núcleos, memória ilimitada, tamanho máximo do cluster: ilimitado",
+    "support": {
+      "community": "Community",
+      "production": "Production",
+      "professional": "Professional",
+      "partial": "Partial"
+    },
+    "statusTooltip": {
+      "none": "Sem licença - restrições da AGPLv3 aplicadas",
+      "invalid": "Licença inválida",
+      "expired": "A licença expirou",
+      "valid": "Licença válida"
+    }
+  }
+}

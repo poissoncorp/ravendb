@@ -1,0 +1,33 @@
+{
+  "forcePathStyle": "强制路径样式",
+  "forcePathStyleTitle": "是否对 S3 对象强制使用路径样式的 URL（例如 https://{Server-URL}/{Bucket-Name}，而不是 https://{Bucket-Name}.{Server-URL}）",
+  "disableChecksumValidation": "禁用校验和验证",
+  "disableChecksumValidationTitle": "上传时禁用 S3 校验和验证",
+  "customServerUrl": "自定义服务器 URL",
+  "bucketName": "存储桶名称",
+  "bucketInfo": {
+    "storageName": "存储桶",
+    "targetOperationBackup": "备份"
+  },
+  "remoteFolderName": "远程文件夹名称",
+  "storageClass": "存储类别",
+  "storageClassTitle": "选择存储类别",
+  "region": "区域",
+  "regionPlaceholder": "选择 AWS 区域",
+  "accessKey": "Access Key",
+  "applicationKeyId": "应用程序密钥 ID",
+  "secretKey": "Secret Key",
+  "applicationKey": "应用程序密钥",
+  "sessionToken": "会话令牌",
+  "viewHiddenCharactersTitle": "显示隐藏的字符",
+  "hideCharactersTitle": "隐藏字符",
+  "validation": {
+    "bucketNameLength": "存储桶名称长度应为 3 到 63 个字符",
+    "allowedCharacters": "允许的字符为小写字母、数字、句点和短横线",
+    "bucketNameStart": "存储桶名称应以数字或字母开头",
+    "bucketNameEnd": "存储桶名称应以数字或字母结尾",
+    "consecutivePeriods": "存储桶名称不能包含连续的句点",
+    "dashesNextToPeriods": "存储桶名称中的短横线不能紧邻句点（例如 \" -.\" 和/或 \".-\"）",
+    "ipAddress": "存储桶名称不能采用 IP 地址的格式（例如 192.168.5.4）"
+  }
+}

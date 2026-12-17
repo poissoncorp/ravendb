@@ -1,0 +1,9 @@
+{
+    "cancelTitle": "Revenir à la vue des analyseurs personnalisés à l'échelle du serveur",
+    "loadFromFileTitle": "Téléverser un analyseur personnalisé depuis un fichier",
+    "heading_new": "Nouvel analyseur personnalisé à l'échelle du serveur",
+    "heading_edit": "Modifier l'analyseur personnalisé à l'échelle du serveur",
+    "nameLabel": "Nom de l'analyseur",
+    "namePlaceholder": "Saisissez un nom pour l'analyseur à l'échelle du serveur",
+    "codeLabel": "Code :"
+}

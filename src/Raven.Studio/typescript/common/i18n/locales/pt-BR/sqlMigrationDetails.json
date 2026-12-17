@@ -1,0 +1,20 @@
+{
+  "timeElapsed": "Tempo decorrido:",
+  "operationFailed": "Operação com falha!",
+  "legend": {
+    "status": "status",
+    "read": "lidos",
+    "skipped": "ignorados",
+    "errors": "erros"
+  },
+  "stage": {
+    "processed": "Processados",
+    "error": "Com erro",
+    "processing": "Em processamento",
+    "pending": "Pendentes"
+  },
+  "monitoring": "Monitoramento (tail -f)",
+  "hideDetails": "Ocultar detalhes",
+  "showDetails": "Mostrar detalhes",
+  "copyErrorMessage": "Copiar mensagem de erro"
+}

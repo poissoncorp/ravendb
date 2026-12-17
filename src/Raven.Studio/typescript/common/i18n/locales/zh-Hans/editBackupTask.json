@@ -1,0 +1,68 @@
+{
+    "type": {
+        "listLabel": "备份类型",
+        "backup": {
+            "title": "备份"
+        },
+        "snapshot": {
+            "title": "快照"
+        }
+    },
+    "settings": {
+        "additionalHeading": "其他设置",
+        "encryptionHeading": "加密",
+        "taskName": "任务名称",
+        "taskState": "任务状态",
+        "stateEnabled": "已启用",
+        "stateDisabled": "已禁用",
+        "uploadModeDefault": "默认",
+        "compressionAlgorithmDefault": "默认",
+        "compressionLevelOptimal": "最佳",
+        "compressionLevelFastest": "最快",
+        "maxReadOpsSwitch": "设置每秒最大读取操作数",
+        "maxReadOps": "每秒最大读取操作数"
+    },
+    "encryption": {
+        "key": "键",
+        "keySavedCheckbox": "我已保存加密密钥",
+        "keyFileWarning": "请将它保存在私密、安全的地方。"
+    },
+    "schedule": {
+        "fullEnableLabel": "启用完整备份",
+        "incrementalEnableLabel": "启用增量备份"
+    },
+    "summary": {
+        "backupType": "备份类型",
+        "configurationSettings": "配置设置",
+        "responsibleNode": "负责节点",
+        "nodeValue": "节点 {{nodeTag}}",
+        "destinations": "目标",
+        "destinationState": "状态",
+        "destinationLocation": "位置",
+        "testCredentials": "测试凭据",
+        "enabledValue": "已启用",
+        "disabledValue": "已禁用"
+    },
+    "validation": {
+        "confirmKeySaved": "请确认已保存加密密钥"
+    },
+    "requiredFields": {
+        "responsibleNode": "负责节点"
+    },
+    "infoHub": {
+        "optionsIntro": "可用的配置选项：",
+        "typeItem": "自定义备份类型（备份或快照）",
+        "encryptionItem": "可对备份数据加密，提高数据安全性",
+        "docsLink": "帮助文档 - 备份",
+        "manualIntro": "为此数据库生成一次性备份。",
+        "manualAdHocItem": "升级前或需要计划外备份时，创建临时备份可能必不可少。",
+        "periodicScheduleItem": "选择完整备份和/或增量备份",
+        "periodicInAddition": "此外：",
+        "periodicNodeItem": "可指定负责处理此任务的节点",
+        "features": {
+            "periodicBackups": "定期备份",
+            "encryptedBackups": "加密备份",
+            "snapshotBackups": "快照备份"
+        }
+    }
+}

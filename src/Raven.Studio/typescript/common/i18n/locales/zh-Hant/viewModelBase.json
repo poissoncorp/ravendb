@@ -1,0 +1,10 @@
+{
+    "accessForbidden": "禁止存取，正在重新導向至資料庫檢視。",
+    "unsavedChanges": {
+        "title": "未儲存的變更",
+        "message": "有未儲存的變更，要如何處理？",
+        "discard": "捨棄變更",
+        "stay": "留在此頁面"
+    },
+    "unsavedData": "有未儲存的資料。"
+}

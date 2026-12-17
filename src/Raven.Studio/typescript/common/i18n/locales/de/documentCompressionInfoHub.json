@@ -1,0 +1,14 @@
+{
+  "about": {
+    "intro": "Verringern Sie den Speicherplatzbedarf der Datenbank, indem Sie in dieser Ansicht die Dokumentkomprimierung aktivieren.",
+    "canBeSetFor": "Die Dokumentkomprimierung lässt sich festlegen für:",
+    "documentsItem": "Dokumente in allen oder ausgewählten Collections.",
+    "revisionsItem": "Revisionen in allen Collections.",
+    "notApplied": "Anhänge, Zähler und Zeitreihendaten werden nicht komprimiert, nur der Inhalt von Dokumenten und Revisionen.",
+    "triggeredWhen": "Ist die Komprimierung aktiviert, wird sie vom Server für die konfigurierten Collections in folgenden Fällen ausgelöst:",
+    "storingItem": "Speichern neuer Dokumente.",
+    "modifyingItem": "Ändern und Speichern vorhandener Dokumente.",
+    "compactItem": "Wird über die Client-API eine Kompaktierung gestartet, werden vorhandene Dokumente komprimiert.",
+    "docsLink": "Dokumentation - Dokumentkomprimierung"
+  }
+}

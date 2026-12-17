@@ -1,0 +1,7 @@
+{
+    "deleteConfirm": "Sie sind dabei, den folgenden benutzerdefinierten Analyzer zu <span>löschen</span>:",
+    "deleteConfirm_serverWide": "Sie sind dabei, den folgenden serverweiten benutzerdefinierten Analyzer zu <span>löschen</span>:",
+    "validation": {
+        "classNameMismatch": "Der Klassenname muss mit dem oben angegebenen Namen des Analyzers übereinstimmen"
+    }
+}

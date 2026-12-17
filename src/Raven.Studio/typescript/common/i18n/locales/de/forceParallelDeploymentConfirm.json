@@ -1,0 +1,15 @@
+{
+  "title": "Erzwungene Aktion auswählen",
+  "allNodes": {
+    "heading": "Parallele Indizierung - Alle Knoten",
+    "description": "Das Deployment der Indizierung wird auf allen Knoten im Parallelmodus fortgesetzt.",
+    "forceButton": "Parallel erzwingen - Alle"
+  },
+  "currentNode": {
+    "heading": "Parallele Indizierung - Nur aktueller Knoten",
+    "description": "Das Deployment der Indizierung wird nur auf diesem Knoten parallel zu allen anderen Knoten fortgesetzt.",
+    "otherNodesDescription": "Das Deployment der Indizierung auf allen anderen Knoten wird im Rolling-Modus fortgesetzt.",
+    "forceButton": "Parallel erzwingen - Aktueller"
+  },
+  "close": "Schließen"
+}

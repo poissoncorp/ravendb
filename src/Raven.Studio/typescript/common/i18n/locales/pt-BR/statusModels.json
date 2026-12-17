@@ -1,0 +1,38 @@
+{
+  "notAvailable": "n/d",
+  "bucket": {
+    "pendingRemovalTooltip": "Este bucket está sendo movido para o shard #{{ownerShard}}. A cópia neste shard será removida quando o resharding for concluído."
+  },
+  "ioStats": {
+    "indexesTrack": "Índices",
+    "invalidFileFormat": "Formato inválido do arquivo de estatísticas de I/O",
+    "parseFailed": "Não foi possível interpretar os dados JSON",
+    "clearConfirm": {
+      "title": "Limpar dados do gráfico",
+      "message": "Descartar todas as estatísticas de I/O coletadas?"
+    },
+    "meterType": {
+      "journalWrite": "Gravação de journal",
+      "dataFlush": "Flush de dados do Voron",
+      "dataSync": "Sincronização de dados do Voron",
+      "compression": "Taxa de compressão"
+    },
+    "tooltip": {
+      "gapStartTime": "Início da lacuna:",
+      "gapDuration": "Duração da lacuna:",
+      "duration": "Duração:",
+      "size": "Tamanho:",
+      "sizeInBytes": "Tamanho (bytes):",
+      "allocatedSize": "Tamanho alocado:",
+      "allocatedSizeInBytes": "Tamanho alocado (bytes):",
+      "speed": "Velocidade:",
+      "originalSize": "Tamanho original:",
+      "originalSizeInBytes": "Tamanho original (bytes):",
+      "compressedSize": "Tamanho comprimido:",
+      "compressedSizeInBytes": "Tamanho comprimido (bytes):",
+      "compressionRatio": "Taxa de compressão:",
+      "compressionSpeed": "Velocidade de compressão:",
+      "unknownSpeed": "desconhecida"
+    }
+  }
+}

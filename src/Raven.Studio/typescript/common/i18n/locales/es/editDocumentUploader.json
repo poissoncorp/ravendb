@@ -1,0 +1,10 @@
+{
+  "overwrite": {
+    "title_one": "¿Sobrescribir el archivo adjunto existente?",
+    "title_many": "¿Sobrescribir los archivos adjuntos existentes?",
+    "title_other": "¿Sobrescribir los archivos adjuntos existentes?",
+    "message": "El documento ya tiene: {{names}}. Al sobrescribir se reemplaza el contenido actual; al omitir solo se cargan los archivos nuevos.",
+    "skip": "No, omitir los existentes",
+    "confirm": "Sí, sobrescribir"
+  }
+}

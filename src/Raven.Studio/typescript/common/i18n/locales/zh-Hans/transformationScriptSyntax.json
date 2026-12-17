@@ -1,0 +1,48 @@
+{
+  "close": "关闭",
+  "copySampleTitle": "复制代码示例",
+  "sampleCopied": "示例已复制到剪贴板",
+  "raven": {
+    "title": "RavenDB ETL 转换脚本示例",
+    "simple": "简单转换脚本",
+    "counters": "带计数器自定义逻辑的转换脚本",
+    "deletions": "带文档删除自定义逻辑的转换脚本"
+  },
+  "sql": {
+    "title": "SQL ETL 转换脚本示例"
+  },
+  "snowflake": {
+    "title": "Snowflake ETL 转换脚本示例"
+  },
+  "elasticsearch": {
+    "title": "Elasticsearch ETL 转换脚本示例"
+  },
+  "olap": {
+    "title": "OLAP ETL 转换脚本示例",
+    "withPartitions": "带分区的转换",
+    "withoutPartitions": "不带分区的转换",
+    "partitionWithKey": "带键的分区",
+    "customPartition": "自定义分区"
+  },
+  "kafka": {
+    "title": "Kafka ETL 转换脚本示例"
+  },
+  "rabbitMq": {
+    "title": "RabbitMQ ETL 转换脚本示例",
+    "example": "示例",
+    "loadToOption": "<em>loadTo</em> 选项",
+    "targetExchange": "目标交换机",
+    "routingKey": "路由键",
+    "emptyDefault": "空（默认）"
+  },
+  "azureQueueStorage": {
+    "title": "Azure Queue Storage ETL 转换脚本示例"
+  },
+  "amazonSqs": {
+    "title": "Amazon SQS ETL 转换脚本示例"
+  },
+  "embeddings": {
+    "title": "嵌入生成脚本示例",
+    "text": "文本"
+  }
+}

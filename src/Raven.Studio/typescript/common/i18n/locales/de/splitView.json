@@ -1,0 +1,11 @@
+{
+    "navigation": {
+        "previous": "Zurück",
+        "next": "Weiter"
+    },
+    "unsavedChanges": {
+        "title": "Nicht gespeicherte Änderungen",
+        "message": "Es gibt nicht gespeicherte Änderungen. Möchten Sie sie verwerfen?",
+        "confirm": "Verwerfen"
+    }
+}

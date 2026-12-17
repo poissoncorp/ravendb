@@ -1,0 +1,104 @@
+{
+    "heading_new": "新しいサブスクリプション",
+    "heading_edit": "サブスクリプションを編集",
+    "clone": "複製",
+    "cloneTitle": "このサブスクリプションを複製します",
+    "cloneTitle_databaseLimitReached": "データベースあたりのサブスクリプション数が、ライセンスで許可されている上限に達しています。",
+    "cloneTitle_clusterLimitReached": "クラスターあたりのサブスクリプション数が、ライセンスで許可されている上限に達しています。",
+    "cancelTitle": "継続タスクの一覧に戻る",
+    "testTitle": "このサブスクリプションの定義をテストします",
+    "testSubscription": "サブスクリプションをテスト",
+    "closeTestAreaTitle": "テスト領域を閉じます",
+    "closeTestArea": "テスト領域を閉じる",
+    "close": "閉じる",
+    "syntax": "構文",
+    "task": {
+        "liveConnectionTitle": "注意: 保存すると、クライアントの接続が切断されます。",
+        "liveConnectionWarning": "警告: 接続中のサブスクリプションを編集しています...",
+        "nameLabel": "タスク名",
+        "namePlaceholder": "サブスクリプションタスクのわかりやすい名前を入力（省略可）",
+        "nameTitle": "注意: 名前を指定しない場合は、サーバーが名前を作成します",
+        "stateLabel": "タスクの状態",
+        "stateEnabled": "有効",
+        "stateDisabled": "無効",
+        "queryLabel": "サブスクリプション RQL:",
+        "queryPlaceholder": "変換スクリプトを入力",
+        "revisionsLicense": "<strong>現在のライセンスでは、このサブスクリプションタスクによるドキュメントのリビジョン処理を利用できません</strong>。<br/>プランを<a href='{{upgradeUrl}}' target='_blank'>アップグレード</a>して、<subscriptionIcon/> サブスクリプションの機能をフルに活用しましょう。"
+    },
+    "archived": {
+        "label": "アーカイブされたデータの処理方法",
+        "default": "既定",
+        "excludeArchived": "アーカイブを除外",
+        "includeArchived": "アーカイブを含める",
+        "archivedOnly": "アーカイブのみ",
+        "availableOptions": "選択できるオプション:",
+        "archivedOnlyInfo": "<strong>アーカイブのみ</strong><br />アーカイブされたドキュメントのみを処理の対象にします。",
+        "excludeArchivedInfo": "<strong>アーカイブを除外</strong>（既定の動作）<br />アーカイブされていないドキュメントのみを処理の対象にします。",
+        "includeArchivedInfo": "<strong>アーカイブを含める</strong><br />アーカイブされたドキュメントとされていないドキュメントの両方を処理の対象にします。"
+    },
+    "startingPoint": {
+        "toggleTitle": "オンにすると、ドキュメントの送信を開始する位置を設定できます",
+        "toggle": "開始位置を指定する",
+        "label": "ドキュメントの送信開始位置:",
+        "title": "サブスクリプションタスクの開始位置を設定します",
+        "beginningOfTimeTitle": "コレクションの最初のドキュメントから送信します",
+        "beginningOfTime": "最初から",
+        "latestDocumentTitle": "コレクションの最新のドキュメントから送信します",
+        "latestDocument": "最新のドキュメント",
+        "changeVectorTitle": "指定した Change Vector に対応するドキュメントから送信します",
+        "changeVector": "Change Vector",
+        "notAvailableSharded": "（シャーディングされたデータベースでは利用できません）",
+        "changeVectorLabel": "Change Vector:",
+        "changeVectorPlaceholder": "ドキュメントの送信を開始する Change Vector を入力"
+    },
+    "responsibleNode": {
+        "shardedTitle": "シャーディングされたデータベースではサポートされていません",
+        "title": "オンにすると、タスクの担当ノードを設定できます",
+        "toggle": "担当ノードを設定する"
+    },
+    "nextBatch": {
+        "title": "この Change Vector が次のバッチの開始位置です",
+        "label": "次のバッチの開始位置:"
+    },
+    "test": {
+        "heading": "サブスクリプションのテスト",
+        "resultsLimit": "結果の上限",
+        "resultsLimitHint": "取得するドキュメント数を設定します",
+        "runTitle": "現在の設定でテストを実行します",
+        "run": "テストを実行",
+        "timeLimit": "時間制限",
+        "timeLimitPlaceholder": "操作のタイムアウトを設定（既定: 15）",
+        "timeLimitTitle": "操作のタイムアウトを設定します",
+        "seconds": "秒",
+        "display": "表示",
+        "results": "結果",
+        "includes": "Includes（{{name}}）",
+        "noResults": "定義したサブスクリプションに該当する結果はありません。"
+    },
+    "rqlSyntax": {
+        "heading": "サブスクリプション RQL のサンプル",
+        "allDocuments": "コレクション内のすべてのドキュメントを対象にしたサブスクリプション:",
+        "projection": "ドキュメントの一部のデータ（射影）を対象にしたサブスクリプション:",
+        "filter": "ドキュメントを絞り込むサブスクリプション:",
+        "revisions": "ドキュメントのリビジョンを対象にしたサブスクリプション:",
+        "copyTitle": "コードサンプルをコピー",
+        "copied": "サンプルをクリップボードにコピーしました",
+        "note": "<strong>注意</strong>: <code>select</code> 句では、オブジェクトリテラル表記のみ使用できます。",
+        "moreExamples": "その他の例は、次のドキュメントを参照してください:",
+        "creationExamplesLink": "サブスクリプションの作成例",
+        "revisionsSupportLink": "サブスクリプションのリビジョンサポート"
+    },
+    "about": {
+        "defineQuery": "この画面で<strong>サブスクリプションクエリ</strong>を定義すると、クライアントがサブスクライブできるサブスクリプションタスクを RavenDB サーバーに作成します。",
+        "matchingDocuments": "クライアントがこのタスクへの接続を開くと、サーバーは<strong>定義したクエリに一致する</strong>すべてのドキュメントを、処理のためにクライアントへ送信します。",
+        "ongoingProcess": "これは<strong>継続的な処理</strong>です。サブスクリプションクエリに一致する新規または更新されたドキュメントも、クライアントへ送信されます。",
+        "batches": "ドキュメントは<strong>バッチ</strong>単位でクライアントに送信されます。<br/>クライアントはバッチを処理し、処理済みであることを通知してから、次のバッチを受け取ります。",
+        "startingPoint": "一致するドキュメントの送信を開始する<strong>開始位置</strong>を設定できます。",
+        "testQuery": "この画面で<strong>サブスクリプションクエリをテスト</strong>して、クライアントに送信されるドキュメントの結果のサンプルをプレビューできます。",
+        "docsLink": "ヘルプ - サブスクリプションタスク"
+    },
+    "featureAvailability": {
+        "concurrentDataSubscriptions": "同時データサブスクリプション",
+        "subscriptionsRevisions": "サブスクリプションのリビジョン"
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "databaseSwitcher": {
+        "noDatabaseSelected": "Aucune base de données sélectionnée",
+        "disabled": "Désactivée",
+        "environment": {
+            "production": "Prod",
+            "testing": "Test",
+            "development": "Dev"
+        }
+    },
+    "search": {
+        "placeholder_cmd": "Utilisez ⌘ + K pour rechercher",
+        "placeholder_ctrl": "Utilisez Ctrl + K pour rechercher",
+        "askAiAbout": "Demander à l'IA  : {{query}}",
+        "askAi": "Demander à l'IA",
+        "activeDatabase": "Base de données active",
+        "noActiveDatabase": "Aucune base de données active<br/>Choisissez une base de données dans le sélecteur ou saisissez son nom",
+        "searchDatabase": "Rechercher dans <b>{{name}}</b><br/>Saisissez du texte pour trouver des résultats dans cette base de données",
+        "noMatches": "Aucun résultat pour <b>{{query}}</b> dans <b>{{name}}</b>",
+        "refineSearch": "Affinez votre recherche ou demandez à l'IA",
+        "groups": {
+            "collections": "Collections",
+            "documents": "Documents",
+            "revisions": "Révisions",
+            "indexes": "Index",
+            "tasks": "Tâches",
+            "settings": "Paramètres",
+            "stats": "Statistiques",
+            "aiHub": "Hub IA"
+        },
+        "switchActiveDatabase": "Changer de base de données active",
+        "databaseSearchTerms": {
+            "db": "db",
+            "database": "Base de données",
+            "activeDatabase": "Base de données active",
+            "selectDatabase": "Sélectionner une base de données"
+        },
+        "server": "Serveur",
+        "legend": {
+            "moveUp": "Monter",
+            "moveDown": "Descendre",
+            "moveRight": "Aller à droite",
+            "moveLeft": "Aller à gauche",
+            "select": "Sélectionner",
+            "close": "Fermer",
+            "keys": {
+                "alt": "ALT",
+                "enter": "Entrée",
+                "esc": "Échap",
+                "ctrl": "Ctrl"
+            }
+        }
+    }
+}

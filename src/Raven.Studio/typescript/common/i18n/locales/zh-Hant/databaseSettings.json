@@ -1,0 +1,73 @@
+{
+  "notAuthorized": "您無權檢視此頁面！",
+  "filterPlaceholder": "篩選鍵",
+  "refreshTitle": "重新載入設定",
+  "edit": "編輯",
+  "pendingValuesNote": "注意：待生效的值只有在重新載入資料庫後才會生效",
+  "reload": {
+    "title": "可透過下列幾種方式重新載入資料庫：",
+    "restartDatabase": "在 Studio 的資料庫檢視中重新啟動資料庫。",
+    "disableAndEnable": "在 Studio 的資料庫檢視中先停用再啟用資料庫。<br/>這會立即在叢集的所有節點上重新載入資料庫。",
+    "restartNodes": "在所有節點上重新啟動 RavenDB。<br/>資料庫設定組態會在每個節點重新啟動後於該節點生效。"
+  },
+  "columns": {
+    "category": "類別",
+    "configurationKey": "組態鍵",
+    "value": "值",
+    "effectiveValueInUse": "目前生效值",
+    "pendingValue": "待生效值",
+    "effectiveValue": "生效值",
+    "origin": "來源"
+  },
+  "origin": {
+    "database": "資料庫",
+    "server": "伺服器",
+    "default": "預設"
+  },
+  "originTitle": {
+    "database": "該值已為資料庫自訂，覆寫了伺服器和預設設定",
+    "server": "該值已為伺服器自訂，覆寫了預設設定",
+    "default": "未設定自訂值"
+  },
+  "customizedEntriesCountTitle": "類別中已自訂的項目數",
+  "noMatchingCategory": "沒有相符的類別",
+  "noMatchingEntries": "沒有相符的項目。",
+  "entry": {
+    "unauthorized": "無權存取該值！",
+    "sourceTitle_server": "這是伺服器層級組態",
+    "sourceTitle_default": "這是預設組態",
+    "serverWideOnlyTitle": "這是伺服器層級項目。<br/>可透過 RavenDB 可執行檔所在資料夾中的 <strong>settings.json</strong> 檔案進行編輯。",
+    "overrideTitle": "自訂資料庫的值",
+    "override": "覆寫",
+    "pendingTitle": "此組態只有在重新載入資料庫後才會生效",
+    "pending": "此組態待生效",
+    "valuePlaceholder": "輸入新值（或留空表示 null）",
+    "numberPlaceholder_nullable": "輸入新數字（或留空表示 null）",
+    "numberPlaceholder_notNullable": "輸入新數字",
+    "pathPlaceholder": "輸入新路徑",
+    "timePlaceholder_nullable": "輸入新時間（或留空表示 null）",
+    "timePlaceholder_notNullable": "輸入新時間",
+    "sizePlaceholder_nullable": "輸入新大小（或留空表示 null）",
+    "sizePlaceholder_notNullable": "輸入新大小",
+    "setDefaultTitle": "使用預設值",
+    "setDefault": "還原預設值"
+  },
+  "refreshed": "已重新整理資料庫設定",
+  "unsavedChanges": {
+    "title": "有未儲存的變更",
+    "message": "有未儲存的變更。要如何處理？",
+    "stayButton": "留在編輯模式",
+    "discardButton": "捨棄變更"
+  },
+  "editModeConfirm": {
+    "title": "確定要編輯嗎？",
+    "message": "僅在了解後果的情況下才修改資料庫設定。",
+    "okButton": "確定"
+  },
+  "saveConfirm": {
+    "note": "注意：",
+    "reloadRequired": "儲存後，必須重新載入資料庫，這些組態變更才會生效。",
+    "notAppliedWithoutReload": "如果不重新載入資料庫，這些變更將不會生效（儘管已寫入資料庫記錄）。",
+    "settingsToSave": "將儲存下列資料庫設定："
+  }
+}

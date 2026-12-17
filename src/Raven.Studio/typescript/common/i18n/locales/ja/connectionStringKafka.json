@@ -1,0 +1,16 @@
+{
+  "nameLabel": "名前",
+  "nameTitle": "この接続文字列の名前を自由に入力してください",
+  "namePlaceholder": "接続文字列の名前を入力",
+  "bootstrapServersLabel": "ブートストラップサーバー",
+  "bootstrapServersPlaceholder": "ブートストラップサーバーをカンマ区切りで入力",
+  "useRavenCertificate": "RavenDB の証明書を使用する",
+  "connectionOptions": {
+    "label": "接続オプション",
+    "keyPlaceholder": "オプションのキー",
+    "valuePlaceholder": "オプションの値",
+    "removeTitle": "この接続オプションを削除",
+    "addButton": "接続オプションを追加",
+    "empty": "接続オプションが追加されていません"
+  }
+}

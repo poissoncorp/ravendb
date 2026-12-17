@@ -1,0 +1,48 @@
+{
+    "title": {
+        "register": "Enregistrer la licence",
+        "replace": "Remplacer la licence",
+        "expired": "Licence expirée",
+        "renew": "Renouveler la licence"
+    },
+    "close": "Fermer",
+    "currentLicenseId": "ID de la licence actuelle",
+    "daysLeftToRegister_one": "<strong class=\"text-warning\">{{count}}</strong> jour restant pour s'enregistrer",
+    "daysLeftToRegister_many": "<strong class=\"text-warning\">{{count}}</strong> jours restants pour s'enregistrer",
+    "daysLeftToRegister_other": "<strong class=\"text-warning\">{{count}}</strong> jours restants pour s'enregistrer",
+    "error": {
+        "invalid": "Licence non valide",
+        "invalidWithMessage": "Licence non valide  : {{message}}",
+        "expired": "La licence a expiré",
+        "expiredOn": "La licence a expiré le {{date}} UTC {{icon}}"
+    },
+    "selectOption": "Sélectionnez l'une des options suivantes  :",
+    "renew": {
+        "title": "Renouveler la licence",
+        "description": "Cliquez pour renouveler la licence existante.<br>La date d'expiration de la licence sera prolongée.",
+        "sent": "La licence renouvelée a été envoyée à  : <strong class=\"text-info\">{{email}}</strong><br/>La nouvelle date d'expiration est  : <strong class=\"text-info\">{{date}}</strong>",
+        "buttonTitle_sent": "Consultez votre messagerie pour récupérer la licence renouvelée",
+        "buttonTitle_notSent": "Cliquez pour renouveler votre licence",
+        "button": "Renouveler"
+    },
+    "forceUpdate": {
+        "title": "Forcer la mise à jour",
+        "description": "Cliquez pour appliquer la nouvelle date d'expiration définie pour vous.",
+        "buttonTitle": "Cliquez pour appliquer la nouvelle date d'expiration",
+        "button": "Forcer"
+    },
+    "submitLicense": {
+        "title": "Envoyer la licence",
+        "pasteRenewedKey": "Collez la clé de licence renouvelée reçue par e-mail, puis cliquez sur Envoyer.",
+        "obtainNewLicense": "Cliquez ici pour <strong><a target=\"_blank\" href=\"{{url}}\">obtenir une nouvelle licence.</a></strong><br>Vous en avez déjà une ? Collez votre clé de licence ci-dessous, puis cliquez sur Envoyer.",
+        "pasteKeyAfterRenew": "Collez ici la clé de licence renouvelée que vous recevrez par e-mail après avoir cliqué sur Renouveler.",
+        "licenseKeyPlaceholder": "p. ex.\n{{sample}}"
+    },
+    "connectionToLicenseServer": "Connexion au serveur de licences  :",
+    "licenseServerUnreachable": "Impossible de joindre le serveur de licences RavenDB à l'adresse <code>api.ravendb.net</code><br>{{exception}}",
+    "checkConnectionTitle": "Cliquez pour vérifier la connexion",
+    "submitTitle": "Cliquez pour envoyer la nouvelle licence",
+    "submit": "Envoyer",
+    "dismissForOneDay": "Ignorer pendant 1 jour",
+    "licenseRegistered": "Votre licence a été enregistrée. Merci d'avoir choisi RavenDB."
+}

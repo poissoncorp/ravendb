@@ -1,0 +1,77 @@
+{
+  "title": "Tareas a nivel de servidor",
+  "loadError": "No se pudieron cargar las tareas a nivel de servidor",
+  "addButton": "Agregar una tarea a nivel de servidor",
+  "empty": "No se creó ninguna tarea a nivel de servidor",
+  "perDatabaseLink": {
+    "label": "Tareas en curso por base de datos",
+    "title": "Ir a la vista de tareas en curso de la base de datos seleccionada",
+    "noDatabase": "Selecciona una base de datos para ir a su vista de tareas en curso"
+  },
+  "filter": {
+    "nameLabel": "Filtrar por nombre",
+    "namePlaceholder": "p. ej. BackupTask",
+    "nameTitle": "Filtrar tareas a nivel de servidor",
+    "typeLabel": "Filtrar por tipo",
+    "noMatch": "Ninguna tarea coincide con los criterios del filtro"
+  },
+  "taskType": {
+    "replication": "Replicación externa",
+    "backup": "Copia de seguridad"
+  },
+  "task": {
+    "nameTitle": "Nombre de la tarea: {{name}}",
+    "responsibleNodeTitle": "Nodo del clúster responsable de esta tarea",
+    "stateTitle": "Establecer el estado de la tarea",
+    "state_Enabled": "Habilitada",
+    "state_Disabled": "Deshabilitada",
+    "state_PartiallyEnabled": "Habilitada parcialmente",
+    "state_None": "Ninguno",
+    "enable": "Habilitar",
+    "disable": "Deshabilitar",
+    "detailsTitle": "Haz clic para ver los detalles",
+    "editTitle": "Editar tarea",
+    "deleteTitle": "Eliminar tarea",
+    "excludedDatabases": "Bases de datos excluidas"
+  },
+  "replication": {
+    "discoveryUrls": "URL de descubrimiento de la topología",
+    "noUrls": "No se definió ninguna URL",
+    "delay": "Retraso de la replicación"
+  },
+  "backup": {
+    "backupType": "Tipo de copia de seguridad",
+    "destinations": "Destinos",
+    "noDestinations": "No se definió ningún destino",
+    "encrypted": "Cifrada",
+    "yes": "Sí",
+    "no": "No",
+    "retention": "Retención"
+  },
+  "operations": {
+    "toggleSuccess_enabled_one": "Se habilitó la tarea.",
+    "toggleSuccess_enabled_many": "Se habilitaron las tareas.",
+    "toggleSuccess_enabled_other": "Se habilitaron las tareas.",
+    "toggleSuccess_disabled_one": "Se deshabilitó la tarea.",
+    "toggleSuccess_disabled_many": "Se deshabilitaron las tareas.",
+    "toggleSuccess_disabled_other": "Se deshabilitaron las tareas.",
+    "deleteSuccess_one": "Se eliminó la tarea.",
+    "deleteSuccess_many": "Se eliminaron las tareas.",
+    "deleteSuccess_other": "Se eliminaron las tareas."
+  },
+  "add": {
+    "title": "Agregar una tarea a nivel de servidor",
+    "replicationTitle": "Replicación externa a nivel de servidor",
+    "replicationDescription": "Crea réplicas en vivo de todas las bases de datos del clúster, replicando cada una en una base de datos de RavenDB con el mismo nombre en otro clúster.",
+    "backupTitle": "Copia de seguridad a nivel de servidor",
+    "backupDescription": "Crea copias de seguridad o instantáneas periódicas de todas las bases de datos del clúster y gestiona la programación, la retención y el destino desde una sola tarea."
+  },
+  "about": {
+    "heading": "Acerca de esta vista",
+    "description": "Obtén más información sobre esta función",
+    "intro": "Las <strong>tareas a nivel de servidor</strong> son tareas en curso que se definen una sola vez en el ámbito del clúster y se aplican a todas las bases de datos del clúster.",
+    "backupItem": "La <strong>copia de seguridad a nivel de servidor</strong> crea copias de seguridad o instantáneas periódicas de todas las bases de datos del clúster.",
+    "replicationItem": "La <strong>replicación externa a nivel de servidor</strong> crea réplicas en vivo de todas las bases de datos en otro clúster.",
+    "exclusion": "Se pueden excluir bases de datos concretas de cada tarea."
+  }
+}

@@ -1,0 +1,46 @@
+{
+    "title": {
+        "register": "注册许可证",
+        "replace": "替换许可证",
+        "expired": "许可证已过期",
+        "renew": "续订许可证"
+    },
+    "close": "关闭",
+    "currentLicenseId": "当前许可证 ID",
+    "daysLeftToRegister_other": "距离注册截止还剩 <strong class=\"text-warning\">{{count}}</strong> 天",
+    "error": {
+        "invalid": "许可证无效",
+        "invalidWithMessage": "许可证无效：{{message}}",
+        "expired": "许可证已过期",
+        "expiredOn": "许可证已于 {{date}} UTC {{icon}} 过期"
+    },
+    "selectOption": "请选择以下选项之一：",
+    "renew": {
+        "title": "续订许可证",
+        "description": "点击续订当前许可证。<br>许可证的到期日期将被延长。",
+        "sent": "续订后的许可证已发送至：<strong class=\"text-info\">{{email}}</strong><br/>新的到期日期：<strong class=\"text-info\">{{date}}</strong>",
+        "buttonTitle_sent": "请查收邮件中续订后的许可证",
+        "buttonTitle_notSent": "点击续订许可证",
+        "button": "续订"
+    },
+    "forceUpdate": {
+        "title": "强制更新",
+        "description": "点击应用为你设置的新到期日期。",
+        "buttonTitle": "点击应用新的到期日期",
+        "button": "强制"
+    },
+    "submitLicense": {
+        "title": "提交许可证",
+        "pasteRenewedKey": "请粘贴邮件中收到的续订许可证密钥，然后点击“提交”。",
+        "obtainNewLicense": "点击此处<strong><a target=\"_blank\" href=\"{{url}}\">获取新许可证。</a></strong><br>已有许可证？请在下方粘贴许可证密钥，然后点击“提交”。",
+        "pasteKeyAfterRenew": "请在此粘贴点击“续订”后通过邮件收到的续订许可证密钥。",
+        "licenseKeyPlaceholder": "例如：\n{{sample}}"
+    },
+    "connectionToLicenseServer": "与许可证服务器的连接：",
+    "licenseServerUnreachable": "无法访问 RavenDB 许可证服务器 <code>api.ravendb.net</code><br>{{exception}}",
+    "checkConnectionTitle": "点击检查连接",
+    "submitTitle": "点击提交新许可证",
+    "submit": "提交",
+    "dismissForOneDay": "1 天内不再提示",
+    "licenseRegistered": "许可证已成功注册。感谢选择 RavenDB。"
+}

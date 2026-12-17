@@ -1,0 +1,16 @@
+{
+    "selectAll": "Seleccionar todo",
+    "atLeastOneColumn": "Selecciona al menos una columna",
+    "customColumn": {
+        "parseError": "Error al analizar el enlace:",
+        "bindingTitle": "Escribe la expresión de enlace. P. ej.: this.ShipTo.City",
+        "bindingPlaceholder": "Enlace",
+        "aliasPlaceholder": "Alias",
+        "unableToParse": "No se pudo analizar la expresión de enlace."
+    },
+    "addCustomColumn": "Agregar columna personalizada",
+    "resetTitle": "Restablecer las columnas visibles y su orden a los valores predeterminados",
+    "reset": "Restablecer valores predeterminados",
+    "close": "Cerrar",
+    "apply": "Aplicar"
+}

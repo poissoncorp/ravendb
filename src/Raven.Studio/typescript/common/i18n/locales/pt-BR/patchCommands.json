@@ -1,0 +1,6 @@
+{
+  "scheduled": "O patch foi agendado com base na consulta",
+  "failed_test": "Não foi possível testar o patch",
+  "failed_schedule": "Não foi possível agendar o patch",
+  "incorrectSyntax": "Sintaxe incorreta do comando de patch"
+}

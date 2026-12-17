@@ -1,0 +1,21 @@
+{
+    "bucket": "Bucket",
+    "bucketInfo": {
+        "storageName": "Bucket"
+    },
+    "remoteFolderName": "Nome da pasta remota",
+    "credentialsJson": "Credenciais do Google (JSON)",
+    "credentialsPlaceholder": "por ex.\n{{example}}",
+    "viewCredentialsTitle": "Mostrar credenciais",
+    "showCredentials": "Mostrar credenciais",
+    "hideCredentials": "Ocultar credenciais",
+    "validation": {
+        "bucketNameLength": "O nome do bucket deve ter de 3 a 63 caracteres. Nomes com pontos podem ter até 222 caracteres, mas cada componente separado por pontos deve ter no máximo 63",
+        "allowedCharacters": "O nome do bucket deve conter somente letras minúsculas, números, hifens (-), sublinhados (_) e pontos (.)",
+        "bucketNameStartEnd": "O nome do bucket deve começar e terminar com um número ou uma letra",
+        "adjacentSpecialCharacters": "Hifens, pontos e sublinhados não podem ficar um ao lado do outro",
+        "missingType": "As credenciais do Google (JSON) não têm o campo 'type'",
+        "missingPrivateKey": "As credenciais do Google (JSON) não têm o campo 'private_key'",
+        "missingClientEmail": "As credenciais do Google (JSON) não têm o campo 'client_email'"
+    }
+}

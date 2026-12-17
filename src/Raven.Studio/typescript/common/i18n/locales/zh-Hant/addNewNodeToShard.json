@@ -1,0 +1,12 @@
+{
+  "title": "向分片新增節點",
+  "nodeTag": "節點標籤",
+  "node": "節點 {{nodeTag}}",
+  "selectClusterNode": "選取叢集節點",
+  "mentorTooltip": "導師節點負責將資料複寫到新新增的節點",
+  "setPreferredMentor": "設定偏好的導師節點",
+  "preferredMentor": "偏好的導師節點",
+  "selectPreferredMentor": "選取偏好的導師節點",
+  "encryptionConfiguration": "加密組態",
+  "addNode": "新增節點"
+}

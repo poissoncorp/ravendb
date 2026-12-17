@@ -1,0 +1,17 @@
+{
+  "documents": {
+    "title": "Documentos",
+    "id": "ID"
+  },
+  "counters": {
+    "title": "Contadores",
+    "name": "Nombre"
+  },
+  "timeSeries": {
+    "title": "Series temporales",
+    "name": "Nombre",
+    "entriesFrom": "Entradas desde",
+    "to": "Hasta"
+  },
+  "empty": "No hay datos disponibles"
+}

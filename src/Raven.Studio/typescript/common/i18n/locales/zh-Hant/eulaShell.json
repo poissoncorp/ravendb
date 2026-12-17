@@ -1,0 +1,8 @@
+{
+    "title": "RavenDB 使用者授權合約",
+    "studioVersion": "Studio 版本",
+    "serverVersion": "伺服器版本",
+    "unknownRoute": "未知路由",
+    "routeDoesNotExist": "路由 {{route}} 不存在，正在重新導向...",
+    "failedToLoadModule": "無法載入路由模組！"
+}

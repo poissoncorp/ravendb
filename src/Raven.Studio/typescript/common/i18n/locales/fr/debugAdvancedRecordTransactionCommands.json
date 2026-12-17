@@ -1,0 +1,17 @@
+{
+    "title": "Enregistrement des commandes de transaction",
+    "warning": "ATTENTION : à moins de savoir exactement ce que vous faites, l'enregistrement des commandes de transaction <strong>peut nuire aux performances du serveur.</strong>",
+    "databaseName": "Nom de la base de données",
+    "selectDatabase": "Sélectionner une base de données",
+    "outputFilePath": "Chemin du fichier de sortie",
+    "outputFilePathPlaceholder": "Saisissez le chemin complet du fichier où enregistrer la sortie",
+    "startRecording": "Démarrer l'enregistrement",
+    "recordings": {
+        "title": "Enregistrements des commandes de transaction :",
+        "status": "Statut",
+        "database": "Base de données",
+        "completed": "Terminé",
+        "running": "En cours",
+        "stop": "Arrêter"
+    }
+}

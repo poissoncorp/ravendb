@@ -1,0 +1,27 @@
+{
+  "documents": {
+    "title": "Documentos",
+    "showDocuments": "Mostrar documentos",
+    "id": "ID",
+    "putDocument": "Gravar documento"
+  },
+  "counters": {
+    "title": "Contadores",
+    "name": "Nome",
+    "valueBefore": "Valor antes",
+    "noValueBefore": "<None>",
+    "valueAfter": "Valor depois",
+    "created": "<Contador criado>"
+  },
+  "timeSeries": {
+    "title": "Séries temporais",
+    "showValues": "Mostrar valores",
+    "name": "Nome",
+    "entryTag": "Tag da entrada",
+    "noTag": "<None>",
+    "timestamp": "Timestamp",
+    "valuesAppended": "Valores acrescentados",
+    "created": "<Série temporal criada>"
+  },
+  "empty": "Nenhum dado disponível"
+}

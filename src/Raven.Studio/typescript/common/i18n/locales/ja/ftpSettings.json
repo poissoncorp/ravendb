@@ -1,0 +1,14 @@
+{
+    "host": "ホスト",
+    "userName": "ユーザー名",
+    "password": "パスワード",
+    "viewHiddenCharactersTitle": "非表示の文字を表示",
+    "hideCharactersTitle": "文字を非表示",
+    "certificate": "証明書",
+    "certificateLoaded": "<certificate>",
+    "selectFile": "ファイルを選択...",
+    "browse": "参照",
+    "validation": {
+        "urlProtocol": "URL は ftp:// または ftps:// で始まる必要があります"
+    }
+}

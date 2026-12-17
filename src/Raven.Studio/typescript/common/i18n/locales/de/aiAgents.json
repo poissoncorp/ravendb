@@ -1,0 +1,105 @@
+{
+    "title": "KI-Agenten",
+    "shardedNotAvailable": "KI-Agenten sind für <icon/> Datenbanken mit Sharding nicht verfügbar",
+    "addNewAgent": "Neuen Agenten hinzufügen",
+    "filter": {
+        "label": "Nach Namen filtern",
+        "placeholder": "z. B. CustomerServiceAgent",
+        "title": "Agenten filtern (Alt+/)"
+    },
+    "noAgentsFound": "Keine Agenten gefunden",
+    "card": {
+        "nameTitle": "Name des KI-Agenten",
+        "disabled": "Deaktiviert",
+        "identifierTitle": "Kennung des KI-Agenten",
+        "identifierCopied": "Die Kennung des Agenten wurde in die Zwischenablage kopiert.",
+        "copyToClipboard": "In die Zwischenablage kopieren",
+        "startNewChat": "Neuen Chat starten",
+        "generateClientCode": "Client-Code generieren",
+        "edit": "Bearbeiten",
+        "clone": "Klonen",
+        "enable": "Aktivieren",
+        "disable": "Deaktivieren",
+        "deleteConfirm": {
+            "title": "<strong>{{name}}</strong> wird gelöscht",
+            "message": "Dabei werden alle Daten endgültig gelöscht. Dieser Vorgang kann nicht rückgängig gemacht werden.<br/>Bestätigen Sie, wenn Sie das tatsächlich möchten, oder brechen Sie ab.",
+            "confirmText": "Agenten löschen"
+        }
+    },
+    "generateCode": {
+        "title": "Client-Code des KI-Agenten",
+        "loadError": "Der Code konnte nicht generiert werden"
+    },
+    "linkedConversations": "Verknüpfte Unterhaltungen",
+    "parameters": {
+        "title": "Parameter",
+        "sentToModel": "An das Modell gesendet",
+        "internalOnly": "Nur intern",
+        "heading": "Geben Sie die Werte der Agentenparameter an, bevor Sie den Chat starten",
+        "headingInfo": "Wird ein Abfrage-Tool verwendet, setzt der Agent diese Werte in die Abfragedefinition ein, bevor er sie auf die Datenbank anwendet. So werden die Daten gefiltert, und die Abfrage ruft nur Daten im erlaubten Bereich ab.",
+        "sendToModel": "An das Modell senden",
+        "booleanTrue": "True",
+        "booleanFalse": "False",
+        "valuePlaceholder_withExample": "Wert für <{{name}}> eingeben (z. B. {{exampleValue}})",
+        "valuePlaceholder_withoutExample": "Wert für <{{name}}> eingeben",
+        "types": {
+            "string": "String",
+            "number": "Number",
+            "boolean": "Boolean",
+            "arrayOfString": "String[]",
+            "arrayOfNumber": "Number[]",
+            "arrayOfBoolean": "Boolean[]",
+            "any": "Any",
+            "null": "Null"
+        },
+        "validation": {
+            "invalidNumber": "Der Wert muss ein gültiger Number-Wert sein",
+            "invalidBoolean": "Der Wert muss ein gültiger Boolean-Wert sein",
+            "invalidArray": "Der Wert muss ein gültiger {{label}}-Wert sein, z. B. {{exampleValue}}"
+        }
+    },
+    "messages": {
+        "systemPrompt": "System-Prompt",
+        "downloadAttachment": "Anhang herunterladen",
+        "promptNumber": "Prompt #{{number}}",
+        "aiAgent": "KI-Agent",
+        "tokensUsed": "Verwendete Tokens: {{tokens}}",
+        "showMore": "Mehr anzeigen",
+        "showLess": "Weniger anzeigen",
+        "actionToolResponse": "Antwort des Aktions-Tools: <strong>{{toolName}}</strong>",
+        "submitted": "Gesendet",
+        "actionResponseLabel": "Geben Sie eine Antwort ein, sobald die Aktion für <strong>{{name}}</strong> abgeschlossen ist",
+        "actionResponsePlaceholder": "Geben Sie dem LLM nach Abschluss der angeforderten Aktion eine Antwort in Freitext, z. B.:\nDas Problem wurde an das Support-Team weitergeleitet.",
+        "submit": "Senden"
+    },
+    "transcript": {
+        "queryTool": "Abfrage-Tool: {{name}}",
+        "actionTool": "Aktions-Tool: {{name}}",
+        "subAgent": "Subagent: {{name}}",
+        "tool": "Tool: {{name}}",
+        "seeDetails": "Details anzeigen",
+        "description": "Beschreibung",
+        "query": "Abfrage",
+        "testQueryTitle": "Diese Abfrage in der Abfrageansicht des Studios testen",
+        "testQuery": "Abfrage testen",
+        "queryToolResult": "Ergebnis des Abfrage-Tools",
+        "subConversationCreated": "Unterunterhaltung erstellt",
+        "openTestSubConversationTitle": "Das Transkript des Subagenten öffnen, das der aktuelle Testlauf zurückgegeben hat",
+        "conversationDetails": "Unterhaltungsdetails",
+        "subAgentFinalAnswer": "Endgültige Antwort des Subagenten",
+        "result": "Ergebnis",
+        "parametersFilledByLlm": "Vom LLM ausgefüllte Parameter",
+        "parametersSchema": "Parameterschema",
+        "sampleParametersObject": "Beispiel-Parameterobjekt"
+    },
+    "about": {
+        "intro": "Ein KI-Agent ist ein <strong>Assistent für Unterhaltungen</strong> in natürlicher Sprache, der von einem LLM angetrieben wird.",
+        "conversations": "Der Agent ermöglicht Unterhaltungen mit einem LLM über Ihre Daten. Er kann Informationen aus Ihrer Datenbank abrufen, um Prompts zu beantworten, und bei Bedarf bestimmte Aktionen auslösen.",
+        "thisView": "Diese Ansicht zeigt alle definierten KI-Agenten.<br/> Sie können neue Agenten hinzufügen sowie vorhandene bearbeiten, löschen oder als Ausgangspunkt klonen.",
+        "startChat": "Um mit einem Agenten zu interagieren,<br/> klicken Sie auf „Neuen Chat starten“ und beginnen Sie direkt im Studio eine Unterhaltung.",
+        "docsLink": "Dokumentation - Übersicht über KI-Agenten"
+    },
+    "featureAvailability": {
+        "aiAgents": "KI-Agenten"
+    }
+}

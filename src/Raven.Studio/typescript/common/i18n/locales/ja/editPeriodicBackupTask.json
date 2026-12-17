@@ -1,0 +1,85 @@
+{
+    "about": {
+        "periodic": {
+            "intro": "定義した<strong>スケジュール</strong>で、このデータベースの定期バックアップを自動的に作成する継続タスクを定義します。",
+            "backupKindsItem": "フルバックアップと増分バックアップのどちらか、または両方を選択",
+            "retentionItem": "バックアップの保持期間を設定",
+            "destinationsItem": "バックアップファイルを保存する宛先を指定",
+            "inAddition": "そのほかに:",
+            "taskStateItem": "必要に応じてタスクを無効にできます",
+            "responsibleNodeItem": "このタスクを処理する担当ノードを設定できます"
+        },
+        "manual": {
+            "intro": "このデータベースの 1 回限りのバックアップを作成します。",
+            "adHocItem": "アップグレード前や、スケジュール外のバックアップが必要なときは、アドホックバックアップの作成が重要になる場合があります。",
+            "noRetentionItem": "このバックアップには保持期間が定義されていないため、自動的には削除されません。",
+            "destinationsItem": "バックアップファイルを保存する宛先を指定"
+        },
+        "configurationOptions": "利用できる設定オプション:",
+        "backupTypeItem": "バックアップの種類（バックアップまたはスナップショット）を選択",
+        "encryptionItem": "バックアップデータを暗号化して、セキュリティを強化",
+        "docsLink": "ヘルプ - バックアップ"
+    },
+    "featureAvailability": {
+        "periodic": {
+            "periodicBackups": "定期バックアップ",
+            "snapshotBackups": "スナップショットバックアップ"
+        },
+        "manual": {
+            "encryption": "暗号化",
+            "remoteDestinations": "リモートの宛先",
+            "snapshotBackups": "スナップショットバックアップ"
+        }
+    },
+    "licenseRestricted": "現在のライセンスではこの機能を利用できません。<br /><a href='{{upgradeUrl}}' target='_blank'>プランをアップグレード</a>してください。",
+    "backupNow": "今すぐバックアップ",
+    "task": {
+        "nameLabel": "タスク名",
+        "namePlaceholder": "バックアップタスクのわかりやすい名前を入力してください（省略可）",
+        "stateLabel": "タスクの状態",
+        "stateEnabled": "有効",
+        "stateDisabled": "無効",
+        "backupUploadMode": "バックアップのアップロードモード",
+        "backupType": "バックアップの種類",
+        "backupTypePlaceholder": "バックアップの種類を選択...",
+        "backupTypeOption_backup": "バックアップ",
+        "backupTypeOption_snapshot": "スナップショット",
+        "snapshotNotSupportedInSharded": "スナップショットは <icon/> シャーディングされたデータベースではサポートされていません",
+        "compressionAlgorithm": "圧縮アルゴリズム",
+        "compressionLevel": "圧縮レベル",
+        "responsibleNodeShardedTitle": "シャーディングされたデータベースではサポートされていません",
+        "responsibleNodeTitle": "オンにするとタスクの担当ノードを設定します",
+        "responsibleNodeToggle": "担当ノードを設定する",
+        "maxReadOpsTitle": "この設定は、バックアップ操作がデータベースのパフォーマンスに与える影響を抑えるために使用します。",
+        "maxReadOpsToggle": "1 秒あたりの最大読み取り操作数を設定する",
+        "maxReadOpsLabel": "1 秒あたりの最大読み取り操作数",
+        "maxReadOpsPlaceholder": "1 秒あたりの最大読み取り操作数を入力",
+        "excludeIndexesTitle": "インデックスの定義のみをバックアップします。復元時に、これらの定義からインデックスが再構築されます。",
+        "excludeIndexes": "インデックスのデータを除外する"
+    },
+    "schedule": {
+        "heading": "スケジュール",
+        "full": "フル",
+        "enableFull": "フルバックアップを有効にする",
+        "incremental": "増分",
+        "enableIncremental": "増分バックアップを有効にする"
+    },
+    "retention": {
+        "heading": "保持ポリシー",
+        "limitByAge": "バックアップの数を経過期間で制限する",
+        "minimumRetentionTime": "最小保持期間"
+    },
+    "encryption": {
+        "heading": "暗号化",
+        "encryptBackup": "バックアップを暗号化する",
+        "allowUnencrypted": "暗号化されたデータベースの暗号化なしバックアップを許可する",
+        "modeLabel": "暗号化モード",
+        "modePlaceholder": "暗号化キーの種類を選択...",
+        "currentKey": "現在の暗号化キー",
+        "currentKeyTitle": "このキーは現在使用されています",
+        "changeKey": "暗号化キーを変更",
+        "keyConfigurationHeading": "暗号化キーの構成",
+        "selectNewKeyHeading": "新しい暗号化キーを選択"
+    },
+    "destinationDisabled": "宛先は管理者によって無効にされました"
+}

@@ -1,0 +1,20 @@
+{
+    "title": "目标位置",
+    "local": "本地",
+    "overrideViaScript": "通过外部脚本覆盖配置",
+    "backupDirectory": "备份目录",
+    "folderPathPlaceholder_relative": "相对备份路径",
+    "folderPathPlaceholder_full": "完整备份目录路径",
+    "location": {
+        "heading": "备份文件将创建在：",
+        "nodeTag": "节点标签：",
+        "path": "路径：",
+        "error": "错误：",
+        "freeDiskSpace": "可用磁盘空间：",
+        "total": "总计：",
+        "pathUnreachable": "（路径无法访问）"
+    },
+    "useCustomS3Host": "使用自定义 S3 主机",
+    "testCredentials": "测试凭据",
+    "createdInPath": "备份文件将创建在以下路径："
+}

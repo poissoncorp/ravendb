@@ -1,0 +1,29 @@
+{
+    "addNode": {
+        "nodeTagPattern": "Der Node-Tag darf nur Großbuchstaben enthalten."
+    },
+    "graph": {
+        "state": {
+            "waiting": "WARTEND",
+            "passive": "PASSIV",
+            "voting": "STIMMBERECHTIGT"
+        }
+    },
+    "node": {
+        "osName32Bit": "{{name}} 32-Bit",
+        "osTooltip": {
+            "name": "Name des Betriebssystems: <strong>{{name}}</strong>",
+            "version": "Version: <strong>{{version}}</strong>",
+            "buildVersion_kernel": "Kernelversion: <strong>{{version}}</strong>",
+            "buildVersion_build": "Build-Version: <strong>{{version}}</strong>"
+        },
+        "memoryTooltip": "Lizenzlimit pro Knoten.<br> Gilt nicht für Memory-Mapped-Dateien, die vom Betriebssystem verwaltet werden.",
+        "state": {
+            "waiting": "Wartend",
+            "passive": "Passiv",
+            "voting": "Stimmberechtigt",
+            "active": "Aktiv",
+            "error": "Fehler"
+        }
+    }
+}

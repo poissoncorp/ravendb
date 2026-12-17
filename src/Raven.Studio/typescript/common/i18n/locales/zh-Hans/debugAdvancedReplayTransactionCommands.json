@@ -1,0 +1,10 @@
+{
+  "title": "重放事务命令",
+  "databaseName": "数据库名称",
+  "selectDatabase": "选择数据库",
+  "inputFile": "输入文件",
+  "selectFile": "选择文件...",
+  "browse": "浏览",
+  "startReplay": "开始重放",
+  "nextTaskIdFailed": "无法获取下一个任务 ID。"
+}

@@ -1,0 +1,14 @@
+{
+    "readBalanceBehavior": {
+        "none": "Keine",
+        "roundRobin": "Round Robin",
+        "fastestNode": "Schnellster Knoten"
+    },
+    "loadBalanceBehavior": {
+        "none": "Keine",
+        "useSessionContext": "Session-Kontext verwenden"
+    },
+    "validation": {
+        "identityPartsSeparatorPipe": "Das Trennzeichen für Identity-Teile darf nicht „|“ sein."
+    }
+}

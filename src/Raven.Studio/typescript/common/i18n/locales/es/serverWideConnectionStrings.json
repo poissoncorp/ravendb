@@ -1,0 +1,20 @@
+{
+  "title": "Cadenas de conexión a nivel de servidor",
+  "loadError": "No se pudieron cargar las cadenas de conexión a nivel de servidor",
+  "addButton": "Agregar una cadena de conexión a nivel de servidor",
+  "empty": "No se definió ninguna cadena de conexión a nivel de servidor",
+  "about": {
+    "heading": "Acerca de esta vista",
+    "description": "Obtén más información sobre esta función",
+    "manageItem": "Usa esta vista para administrar las cadenas de conexión a nivel de servidor en el ámbito del clúster.",
+    "propagationItem": "Las <strong>cadenas de conexión a nivel de servidor</strong> se propagan automáticamente a TODAS las bases de datos del clúster, salvo que se excluyan bases de datos concretas.",
+    "ongoingTasksItem": "Las tareas en curso definidas en una base de datos pueden usar las cadenas de conexión a nivel de servidor disponibles para esa base de datos.",
+    "deleteItem": "Las cadenas de conexión que usan tareas en curso no se pueden eliminar.",
+    "exportItem": "Las cadenas de conexión a nivel de servidor no se incluyen al exportar una base de datos ni al restaurarla desde una copia de seguridad.",
+    "overviewDocsLink": "Documentación - Descripción general de las cadenas de conexión",
+    "serverWideDocsLink": "Documentación - Cadenas de conexión a nivel de servidor"
+  },
+  "featureAvailability": {
+    "serverWide": "Cadenas de conexión a nivel de servidor"
+  }
+}

@@ -1,0 +1,12 @@
+{
+ "title_all": "すべてのインデックスのエラーをクリアしますか？",
+ "title_single": "インデックスのエラーをクリアしますか？",
+ "title_multiple": "インデックスのエラーをクリアしますか？",
+ "subTitle_all": "すべてのインデックスのエラーをクリアします",
+ "subTitle_single": "次のインデックスのエラーをクリアします:",
+ "subTitleMultiple_other": "次の <strong>{{count}}</strong> 件のインデックスのエラーをクリアします:",
+ "errorStateInfo": "現在のインデックス作成エラーはクリアされますが、<br />「エラー」状態のインデックスが「通常」状態に戻ることはありません。",
+ "clearButton": "インデックスのエラーをクリア",
+ "clearSucceeded": "インデックス作成エラーをクリアしました。",
+ "clearFailed": "インデックスのエラーをクリアできませんでした ({{total}} 件中 {{failed}} 件が失敗)"
+}

@@ -1,0 +1,16 @@
+{
+  "nameLabel": "名前",
+  "nameTitle": "この接続文字列の名前を自由に入力してください",
+  "namePlaceholder": "接続文字列の名前を入力",
+  "databaseLabel": "データベース",
+  "databasePlaceholder": "接続文字列のデータベースを入力",
+  "databaseTitle": "接続先のデータベース",
+  "discoveryUrls": {
+    "label": "ディスカバリー URL",
+    "placeholder": "追加するディスカバリー URL を入力",
+    "addButton": "URL を追加",
+    "testFailedTitle": "接続テストに失敗しました",
+    "removeTitle": "URL を削除",
+    "testTitle": "URL の接続をテスト"
+  }
+}

@@ -1,0 +1,7 @@
+{
+    "aceEditor": {
+        "fullScreenHint": "Appuyez sur Maj+F11 pour passer en mode plein écran",
+        "enterFullScreen": "Appuyez sur Maj + F11 pour passer en mode plein écran",
+        "leaveFullScreen": "Appuyez sur Maj + F11 ou sur Échap pour quitter le mode plein écran"
+    }
+}

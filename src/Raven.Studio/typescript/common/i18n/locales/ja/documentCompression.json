@@ -1,0 +1,16 @@
+{
+  "title": "ドキュメント圧縮",
+  "loadError": "ドキュメント圧縮の構成を読み込めませんでした",
+  "storageReportLink": "ストレージレポート",
+  "compressedDocuments": "圧縮されるドキュメント:",
+  "newDocumentsItem_all": "すべてのコレクションで新しく作成されたドキュメント",
+  "newDocumentsItem_selected": "選択したコレクションで新しく作成されたドキュメント",
+  "modifiedDocumentsItem_all": "すべてのコレクションで変更されて保存された既存のドキュメント",
+  "modifiedDocumentsItem_selected": "選択したコレクションで変更されて保存された既存のドキュメント",
+  "compressRevisionsSwitch": "すべてのコレクションのリビジョンを圧縮する",
+  "about": {
+    "storageItem": "ドキュメント圧縮を有効にすると、データを効率よく保存できます。<br/>zstd 圧縮アルゴリズムにより、ストレージ容量が削減されます。",
+    "scopeItem": "ドキュメント圧縮は、すべてのコレクション、選択したコレクション、すべてのリビジョンに設定できます。",
+    "docsLink": "ヘルプ - ドキュメント圧縮"
+  }
+}

@@ -1,0 +1,53 @@
+{
+    "unknownRoute": {
+        "title": "不明なルート",
+        "message": "ルート {{route}} は存在しません。リダイレクトしています..."
+    },
+    "copyToClipboardFailed": "クリップボードにコピーできません",
+    "downloadFailed": "ファイルをダウンロードできませんでした",
+    "imageDownloadFailed": "画像をダウンロードできません。",
+    "showDetails": "詳細を表示",
+    "certificate": {
+        "noPrivateKey": "指定した証明書ファイルに秘密キーが含まれていません。秘密キーを含む PFX ファイルを指定してください。",
+        "multipleCertificates": "ファイルに複数の証明書が含まれています。証明書を 1 つだけ取り出してアップロードしてください。"
+    },
+    "validation": {
+        "invalidUrl": "URL の形式は「http(s)://ホスト名」にしてください",
+        "invalidAddress": "有効なアドレスを入力してください",
+        "invalidAddress_ipv4": "有効な IPv4 アドレスを入力してください",
+        "invalidAddress_ipv6": "有効な IPv6 アドレスを入力してください",
+        "invalidAddress_ip": "有効な IP アドレスを入力してください",
+        "addressWithPort": "ポート番号を含まないアドレスを入力してください",
+        "addressWithPort_ipv4": "ポート番号を含まない IPv4 アドレスを入力してください",
+        "addressWithPort_ipv6": "ポート番号を含まない IPv6 アドレスを入力してください",
+        "addressWithPort_ip": "ポート番号を含まない IP アドレスを入力してください",
+        "numberOrNaN": "数値または NaN を入力してください",
+        "base64": "Base64 文字列が正しくありません。",
+        "license": "ライセンスの形式が正しくありません"
+    },
+    "duration": {
+        "years_one": "{{formattedCount}} 年",
+        "years_other": "{{formattedCount}} 年",
+        "months_one": "{{formattedCount}} か月",
+        "months_other": "{{formattedCount}} か月",
+        "days_one": "{{formattedCount}} 日",
+        "days_other": "{{formattedCount}} 日",
+        "hours_one": "{{formattedCount}} 時間",
+        "hours_other": "{{formattedCount}} 時間",
+        "minutes_one": "{{formattedCount}} 分",
+        "minutes_other": "{{formattedCount}} 分",
+        "seconds_one": "{{formattedCount}} 秒",
+        "seconds_other": "{{formattedCount}} 秒",
+        "lessThanMinute": "1 分未満",
+        "relative_future": "{{duration}}後",
+        "relative_past": "{{duration}}前"
+    },
+    "location": {
+        "shardOnNode": "ノード {{nodeTag}} のシャード #{{shardNumber}}",
+        "node": "ノード {{nodeTag}}"
+    },
+    "timings": {
+        "total": "合計",
+        "duration": "{{duration}} ms"
+    }
+}

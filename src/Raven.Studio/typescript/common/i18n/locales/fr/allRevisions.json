@@ -1,0 +1,59 @@
+{
+    "revisionsItemsName": "révisions",
+    "removeButton": "Supprimer les révisions",
+    "removeSelectedButton_one": "Supprimer {{count}} révision",
+    "removeSelectedButton_many": "Supprimer {{count}} révisions",
+    "removeSelectedButton_other": "Supprimer {{count}} révisions",
+    "deleteConfirm": {
+        "title_one": "Supprimer la révision sélectionnée <strong>({{count}})</strong> ?",
+        "title_many": "Supprimer les révisions sélectionnées <strong>({{count}})</strong> ?",
+        "title_other": "Supprimer les révisions sélectionnées <strong>({{count}})</strong> ?",
+        "message": "Cette action est irréversible. <br/>Les révisions supprimées ne peuvent pas être récupérées."
+    },
+    "removeSuccess_one": "{{count}} révision supprimée",
+    "removeSuccess_many": "{{count}} révisions supprimées",
+    "removeSuccess_other": "{{count}} révisions supprimées",
+    "filters": {
+        "collectionLabel": "Filtrer par collection",
+        "collectionPlaceholder": "Sélectionner une collection",
+        "typeLabel": "Filtrer par type",
+        "types": {
+            "all": "Toutes",
+            "regular": "Régulières",
+            "deleted": "Supprimées"
+        },
+        "typePopovers": {
+            "all": "Afficher toutes les révisions.",
+            "regular": "Afficher uniquement les révisions créées par la création ou la modification d'un document.",
+            "deleted": "Afficher uniquement les « révisions de suppression » créées par la suppression d'un document."
+        }
+    },
+    "pagination": {
+        "label": "Pagination",
+        "title": "Afficher les révisions page par page plutôt que par défilement"
+    },
+    "smallSampleWarning_one": "Le tableau n'affiche qu'une partie des résultats. Lorsqu'une collection et un type autre que « Toutes » sont sélectionnés, seul {{count}} résultat est visible.",
+    "smallSampleWarning_many": "Le tableau n'affiche qu'une partie des résultats. Lorsqu'une collection et un type autre que « Toutes » sont sélectionnés, seuls les {{count}} premiers résultats sont visibles.",
+    "smallSampleWarning_other": "Le tableau n'affiche qu'une partie des résultats. Lorsqu'une collection et un type autre que « Toutes » sont sélectionnés, seuls les {{count}} premiers résultats sont visibles.",
+    "columns": {
+        "id": "ID",
+        "collection": "Collection",
+        "etag": "Etag",
+        "lastModified": "Dernière modification",
+        "flags": "Flags",
+        "shardNumber": "Numéro du shard",
+        "deleteRevisionPopover": "Une « révision de suppression » ne peut être supprimée que depuis la<br/><a>vue Corbeille des révisions</a>"
+    },
+    "about": {
+        "intro": "Cette vue affiche TOUTES les révisions de chaque document de la base de données.<br/>Vous pouvez filtrer les révisions par <strong>collection</strong> ou par <strong>type</strong> :",
+        "regularHeading": "<strong>Révisions régulières</strong> :",
+        "regularCreated": "Une révision régulière est créée pour un document à chaque modification.",
+        "regularDeletable": "Ces révisions peuvent être supprimées directement depuis cette vue.<br/> Une fois supprimée, une révision n'est plus disponible dans la base de données et n'apparaît plus dans cette vue.",
+        "deletedHeading": "<strong>Révisions supprimées</strong> :",
+        "deletedCreated": "Une « révision de suppression » est créée pour un document lorsqu'il est supprimé. Ces révisions sont également listées dans la vue Corbeille des révisions.",
+        "deletedDeletableFrom": "Les « révisions de suppression » peuvent être supprimées depuis :",
+        "revisionsBinItem": "La <a>vue Corbeille des révisions</a>",
+        "binCleanerItem": "Ou configurez la suppression automatique avec le <a>nettoyeur de la corbeille des révisions</a>",
+        "caution": "Procédez avec prudence : la suppression de révisions est irréversible."
+    }
+}

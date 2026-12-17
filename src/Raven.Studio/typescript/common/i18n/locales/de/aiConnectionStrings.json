@@ -1,0 +1,16 @@
+{
+    "title": "KI-Connection-Strings",
+    "addButton": "Neu hinzufügen",
+    "addButtonTitle": "Neuen Connection-String hinzufügen",
+    "empty": "Keine Connection-Strings",
+    "loadError": "Die Connection-Strings konnten nicht geladen werden",
+    "about": {
+        "intro": "In dieser Ansicht definieren und verwalten Sie Connection-Strings für KI-Modelldienste.",
+        "reuse": "Jeder Connection-String enthält die Angaben, die für die Verbindung mit einem bestimmten Anbieter nötig sind, und kann für mehrere <a>KI-Tasks</a> der Datenbank wiederverwendet werden.",
+        "supportedProviders": "Unterstützte Anbieter:",
+        "docsLink": "Dokumentation - KI-Connection-Strings"
+    },
+    "featureAvailability": {
+        "ai": "KI"
+    }
+}

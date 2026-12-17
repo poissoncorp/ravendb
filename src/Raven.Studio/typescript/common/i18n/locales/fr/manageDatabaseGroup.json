@@ -1,0 +1,96 @@
+{
+  "settings": {
+    "toggle": "Paramètres",
+    "dynamicDistribution": "Distribution dynamique de la base de données",
+    "noLicenseWarning": "Votre licence ne comprend pas la fonctionnalité de distribution dynamique des nœuds.",
+    "encryptedWarning": "La distribution dynamique de la base de données n'est pas disponible lorsque celle-ci est chiffrée.",
+    "singleNodeWarning": "Le groupe ne contient qu'un seul nœud."
+  },
+  "addShard": "Ajouter un shard",
+  "addNode": "Ajouter un nœud",
+  "nodeGroup": {
+    "title": "Groupe de bases de données"
+  },
+  "orchestrators": {
+    "title": "Orchestrateurs",
+    "deleteConfirmTitle": "Supprimer l'orchestrateur du nœud <strong>{{nodeTag}}</strong> ?",
+    "remove": "Retirer"
+  },
+  "shardGroup": {
+    "title": "Shard n°{{shardNumber}}"
+  },
+  "reorder": {
+    "reorderNodes": "Réordonner les nœuds",
+    "save": "Enregistrer l'ordre",
+    "shuffleOrder": "Mélanger l'ordre des nœuds<br/>après une reprise sur incident",
+    "maintainOrder": "Essayer de conserver l'ordre des nœuds"
+  },
+  "node": {
+    "promoteConfirmTitle": "Promouvoir le nœud {{nodeTag}} en Member ?",
+    "promoteTitle": "Promouvoir en Member",
+    "promote": "Promouvoir",
+    "advanced": "Avancé",
+    "debugShard": "Déboguer ce shard",
+    "deleteFromGroup": "Supprimer du groupe",
+    "softDelete": "Suppression logique",
+    "softDeleteDescription": "Arrête la réplication et conserve les fichiers de la base de données sur le nœud",
+    "hardDelete": "Suppression physique",
+    "hardDeleteDescription": "Arrête la réplication et supprime les fichiers de la base de données du nœud",
+    "deleteLocked": "Impossible de supprimer la base de données du nœud en raison du mode de verrouillage défini"
+  },
+  "deletionInProgress": {
+    "title": "Suppression en cours",
+    "label": "Suppression"
+  },
+  "deleteModal": {
+    "lastNodeTitle": "Supprimer la base de données <strong>{{databaseName}}</strong> ?",
+    "shardTitle_hard": "Supprimer physiquement le shard <strong>n°{{shardNumber}}</strong> du nœud <strong>{{nodeTag}}</strong> ?",
+    "shardTitle_soft": "Supprimer logiquement le shard <strong>n°{{shardNumber}}</strong> du nœud <strong>{{nodeTag}}</strong> ?",
+    "databaseTitle_hard": "Supprimer physiquement la base de données <strong>{{databaseName}}</strong> du nœud <strong>{{nodeTag}}</strong> ?",
+    "databaseTitle_soft": "Supprimer logiquement la base de données <strong>{{databaseName}}</strong> du nœud <strong>{{nodeTag}}</strong> ?",
+    "lastNodeDeletesDatabase": "Le nœud <strong>{{nodeTag}}</strong> est le seul nœud du groupe : <strong>la base de données {{databaseName}} sera supprimée du cluster.</strong>",
+    "lastNodeFilesDeleted": "Les fichiers de la base de données seront supprimés du nœud {{nodeTag}}. Cette action est irréversible.",
+    "lastNodeFilesKept": "Les fichiers de la base de données restent sur le nœud {{nodeTag}}.",
+    "leavesGroup": "Le nœud <strong>{{nodeTag}}</strong> quitte le groupe et cesse de répliquer.",
+    "filesDeleted": "Ses fichiers de base de données seront supprimés du nœud {{nodeTag}}.",
+    "filesKept": "Ses fichiers de base de données restent sur le nœud {{nodeTag}}.",
+    "tombstonesWarning": "Les autres nœuds cessent de conserver les tombstones du nœud {{nodeTag}}. <strong>S'il rejoint le groupe avec ces fichiers, les documents supprimés entre-temps y resteront.</strong>",
+    "useHardDeleteInstead": "Utiliser plutôt la suppression physique",
+    "copyDataHint": "Besoin d'une copie des données ? <backup>Sauvegardez</backup> ou <export>exportez</export> d'abord.",
+    "typedConfirmLabel": "Saisissez DELETE pour confirmer",
+    "requireTypedConfirm": "Exiger une confirmation saisie",
+    "deleteButton_hard": "Oui, supprimer physiquement",
+    "deleteButton_soft": "Oui, supprimer logiquement",
+    "loadSettingsError": "Impossible de charger les paramètres globaux de Studio"
+  },
+  "nodeSelect": {
+    "nodeTag": "Tag du nœud",
+    "node": "Nœud {{nodeTag}}",
+    "selectClusterNode": "Sélectionner un nœud du cluster"
+  },
+  "addNodeDialog": {
+    "title": "Ajouter un nœud au groupe de bases de données",
+    "mentorTooltip": "Le nœud mentor est chargé de répliquer les données vers le nœud nouvellement ajouté",
+    "setPreferredMentor": "Définir le nœud mentor préféré",
+    "preferredMentor": "Mentor préféré",
+    "selectPreferredMentor": "Sélectionnez le mentor préféré",
+    "encryptionConfiguration": "Configuration du chiffrement"
+  },
+  "addOrchestratorDialog": {
+    "title": "Ajouter un orchestrateur au groupe de bases de données",
+    "addButton": "Ajouter l'orchestrateur"
+  },
+  "addShardDialog": {
+    "imageAlt": "Shard",
+    "title": "Ajouter un shard",
+    "replicationConfiguration": "Configuration de la réplication",
+    "replicationFactorTooltip": "Définit le nombre de nœuds qui contiendront la base de données",
+    "replicationFactor": "Facteur de réplication",
+    "replicationFactorPlaceholder": "Saisissez le nombre de nœuds",
+    "manualMode": "Définir manuellement la disposition des nœuds",
+    "manualModeDescription": "Sélectionnez les nœuds de réplication dans la liste ci-dessous.",
+    "availableNodes": "Nœuds disponibles",
+    "allClusterNodes": "Tous les nœuds du cluster",
+    "addButton": "Ajouter le shard"
+  }
+}

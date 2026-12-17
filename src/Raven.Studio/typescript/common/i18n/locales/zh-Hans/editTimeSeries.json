@@ -1,0 +1,209 @@
+{
+  "zone_local": "本地",
+  "zone_utc": "UTC",
+  "dateWithZone_local": "{{date}}（本地）",
+  "dateWithZone_utc": "{{date}}Z（UTC）",
+  "valueNumber": "值 #{{index}}",
+  "aggregation": {
+    "first": "首个",
+    "last": "末个",
+    "min": "最小值",
+    "max": "最大值",
+    "sum": "总和",
+    "count": "计数"
+  },
+  "header": {
+    "goToDocument": "转到文档：{{documentId}}",
+    "timeSeriesLabel": "时间序列",
+    "rawData": "这是原始数据",
+    "rawDataInfo": {
+      "rawData": "下方是<strong>原始时间序列数据</strong>，可根据需要编辑条目。",
+      "aggregation": "可以按<a>时间序列设置</a>视图中配置的时间段对原始数据进行聚合。"
+    },
+    "rollupData": "由<a>降采样策略</a>生成的数据",
+    "rollupInfo": {
+      "notRawData": "下方不是原始数据。",
+      "rolledUp": "每个条目都是<strong>降采样数据</strong>，按<a>降采样策略</a>定义的<strong>特定时间范围</strong>聚合而成。",
+      "availability": "只有策略定义的聚合时间范围结束后，才能获得降采样数据。"
+    },
+    "moreThanFiveValues": "此时间序列的条目包含 5 个以上的值，<a>降采样策略</a>不会生成任何数据。"
+  },
+  "toolbar": {
+    "creatingNew": "<新建中>",
+    "newEntryTitle": "向时间序列 {{name}} 添加条目",
+    "newEntry": "新建条目",
+    "toggleDropdown": "切换下拉菜单",
+    "addTimeSeries": "添加时间序列",
+    "deleteButton_all": "全部删除",
+    "deleteButton_range": "删除范围",
+    "deleteButton_selection": "删除所选",
+    "timezoneTitle": "下方时间戳所使用的时区",
+    "timezone": "时区：",
+    "utcTitle": "以 UTC 显示时间戳（数据的存储方式）",
+    "localTitle": "以浏览器的本地时区显示时间戳",
+    "filter": "筛选",
+    "plot": "绘图",
+    "plotRawTitle": "将时间序列绘制为原始数据（不分组）",
+    "plotRaw": "原始数据",
+    "plotGrouped": {
+      "secondsTitle": "按秒分组绘制时间序列",
+      "seconds": "按秒分组",
+      "minutesTitle": "按分钟分组绘制时间序列",
+      "minutes": "按分钟分组",
+      "hoursTitle": "按小时分组绘制时间序列",
+      "hours": "按小时分组",
+      "daysTitle": "按天分组绘制时间序列",
+      "days": "按天分组",
+      "monthsTitle": "按月分组绘制时间序列",
+      "months": "按月分组",
+      "quartersTitle": "按季度分组绘制时间序列",
+      "quarters": "按季度分组",
+      "yearsTitle": "按年分组绘制时间序列",
+      "years": "按年分组"
+    },
+    "plotQueryName": "时间序列：{{name}}（文档 ID：{{documentId}}）"
+  },
+  "grid": {
+    "edit": "编辑",
+    "editTitle": "编辑条目",
+    "date_local": "日期（本地）",
+    "date_utc": "日期（UTC）",
+    "aggregatedValueNumber": "{{aggregation}}（值 #{{index}}）",
+    "notAvailable": "不适用",
+    "tag": "标签",
+    "empty": "暂无条目。"
+  },
+  "notFound": "找不到时间序列：{{name}}",
+  "unableToFind": "无法找到名称为 {{name}} 的时间序列",
+  "deletedValues": "已删除时间序列值",
+  "filterBadge": {
+    "between_local": "{{start}} 至 {{end}}（本地）",
+    "between_utc": "{{start}} 至 {{end}}（UTC）",
+    "before_local": "{{end}} 之前（本地）",
+    "before_utc": "{{end}} 之前（UTC）",
+    "after_local": "{{start}} 之后（本地）",
+    "after_utc": "{{start}} 之后（UTC）",
+    "editTitle": "编辑筛选条件",
+    "clearTitle": "清除筛选条件"
+  },
+  "filterModal": {
+    "title": "筛选时间序列",
+    "description": "筛选发生在指定起止时间戳之内的数据点。",
+    "completeRange": "请补全范围后再应用。",
+    "apply": "应用筛选"
+  },
+  "rangePicker": {
+    "presets": {
+      "today": "今天",
+      "last3Days": "最近 3 天",
+      "last7Days": "最近 7 天",
+      "thisWeek": "本周",
+      "thisMonth": "本月",
+      "lastYear": "去年",
+      "untilToday": "截至今天",
+      "until3DaysAgo": "截至 3 天前",
+      "until7DaysAgo": "截至 7 天前",
+      "until30DaysAgo": "截至 30 天前",
+      "untilStartOfWeek": "截至本周初",
+      "untilStartOfMonth": "截至本月初",
+      "untilStartOfYear": "截至本年初",
+      "sinceToday": "自今天起",
+      "since3DaysAgo": "自 3 天前起",
+      "since7DaysAgo": "自 7 天前起",
+      "since30DaysAgo": "自 30 天前起",
+      "sinceStartOfWeek": "自本周初起",
+      "sinceStartOfMonth": "自本月初起",
+      "sinceStartOfYear": "自本年初起"
+    },
+    "timezone": "时区",
+    "mode": {
+      "between": "介于",
+      "before": "之前",
+      "after": "之后"
+    },
+    "startDate": "开始日期",
+    "endDate": "结束日期",
+    "date": "日期",
+    "time": "时间",
+    "endBeforeStart": "结束日期必须晚于或等于开始日期。",
+    "summary": {
+      "between_local": "包含 <strong>{{start}}</strong> 至 <strong>{{end}}</strong>（本地）之间的所有条目。",
+      "between_utc": "包含 <strong>{{start}}</strong> 至 <strong>{{end}}</strong>（UTC）之间的所有条目。",
+      "before_local": "包含 <strong>{{end}}</strong>（本地）之前的所有条目。",
+      "before_utc": "包含 <strong>{{end}}</strong>（UTC）之前的所有条目。",
+      "after_local": "包含 <strong>{{start}}</strong>（本地）之后的所有条目。",
+      "after_utc": "包含 <strong>{{start}}</strong>（UTC）之后的所有条目。"
+    }
+  },
+  "datePicker": {
+    "previousMonth": "上个月",
+    "month": "月",
+    "year": "年",
+    "nextMonth": "下个月"
+  },
+  "timePicker": {
+    "hour": "时",
+    "minute": "分",
+    "second": "秒",
+    "now": "现在",
+    "apply": "应用"
+  },
+  "deleteRangeModal": {
+    "title": "删除范围",
+    "description": "将从 <strong>{{name}}</strong> 中永久删除指定范围内的所有数据点。此操作无法撤销。",
+    "checkingCount": "正在检查此范围内有多少条目…",
+    "countFailed": "无法确定此范围内有多少条目。仍可以删除，但条目数未知。",
+    "emptyRange": "此范围内没有条目，无需删除。",
+    "willBeDeleted_other": "将删除 <strong>{{formattedCount}} 个条目</strong>。",
+    "tooManyToCount": "此范围内的条目过多，无法在此统计。",
+    "deleting": {
+      "between_local": "即将删除从 {{start}} 到 {{end}}（本地）的条目，包含两端边界。",
+      "between_utc": "即将删除从 {{start}} 到 {{end}}（UTC）的条目，包含两端边界。",
+      "upTo_local": "即将删除截至 {{end}}（本地）的所有条目，包含该时间点。",
+      "upTo_utc": "即将删除截至 {{end}}（UTC）的所有条目，包含该时间点。",
+      "from_local": "即将删除自 {{start}}（本地）起的所有条目。",
+      "from_utc": "即将删除自 {{start}}（UTC）起的所有条目。",
+      "all": "即将删除所有条目。"
+    },
+    "narrowRange": "缩小范围可查看确切数量。",
+    "cannotBeUndone": "此操作无法撤销。",
+    "completeRange": "请补全范围后再删除。",
+    "noEntries": "此范围内没有条目。",
+    "deletingProgress": "正在删除…",
+    "deleteButton": "删除范围",
+    "deleteCount_other": "删除 {{formattedCount}} 个条目"
+  },
+  "deleteDialog": {
+    "title": "删除时间序列条目",
+    "deletingAll": "即将删除时间序列 <strong>{{name}}</strong> 中的<strong>所有</strong>条目。",
+    "deletingSelection_other": "即将删除时间序列 <strong>{{name}}</strong> 中的 <strong>{{formattedCount}}</strong> 个条目。"
+  },
+  "entry": {
+    "documentId": "文档 ID",
+    "createIncremental": "创建增量时间序列",
+    "incrementalInfo": {
+      "incremental": "<strong>增量时间序列</strong>允许按某个增量对值进行递增或递减。<br/>值的总内容是所有节点内容合并后的结果。",
+      "regular": "<strong>常规时间序列</strong>的值被修改时，会覆盖当前值。"
+    },
+    "seriesName": "序列名称",
+    "seriesNamePlaceholder_incremental": "INC:时间序列名称",
+    "seriesNamePlaceholder_regular": "时间序列名称",
+    "timestamp": "时间戳",
+    "timestampPlaceholder": "输入时间戳",
+    "localAddon": "（本地）",
+    "invalidDate": "日期无效",
+    "tag": "标签",
+    "tagPlaceholder": "输入标签（可选）",
+    "showValuesPerNode": "按节点显示值",
+    "values": "值",
+    "removeValue": "移除值",
+    "totalValue": "总值",
+    "incrementBy": "增量",
+    "node": "节点 {{nodeTag}}",
+    "databaseId": "数据库 ID：{{databaseId}}",
+    "addValue": "添加值",
+    "rollupNote": "注意：此时间序列的值由预定义的降采样策略生成。",
+    "rollupImpact": "编辑或删除任何值都可能影响其他聚合和查询。",
+    "tooManyValues": "警告：如果条目包含 5 个以上的值，则不会为该时间序列创建聚合的降采样数据。"
+  }
+}

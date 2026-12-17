@@ -1,0 +1,19 @@
+{
+    "stringValueList": {
+        "empty": "未定義值。"
+    },
+    "taskConnectionString": {
+        "label": "連接字串",
+        "createNew": "建立新的 {{type}} 連接字串"
+    },
+    "taskResponsibleNode": {
+        "shardedNotRespected": "對分片資料庫，此選項不生效。",
+        "noNodesAvailable": "目前沒有可用節點，無法選取負責節點。",
+        "setResponsibleNode": "設定負責節點",
+        "nodeOption": "節點 {{nodeTag}}",
+        "pinNodeTitle": "開啟以固定所選節點",
+        "pinNode": "固定節點",
+        "info_pinned": "所選節點現已固定，負責處理此工作。<br/>該節點停機時，工作將不會執行，因為不會選取其他節點處理工作。<br/>如果該節點從資料庫群組中移除，將發生容錯移轉，叢集會選取另一個節點處理工作。",
+        "info_preferred": "所選節點將作為處理工作的優先節點。<br/>該節點停機時，叢集會從資料庫群組中選取另一個節點處理工作。"
+    }
+}

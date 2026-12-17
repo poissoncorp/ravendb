@@ -1,0 +1,16 @@
+{
+    "title": "Bereinigung des Revisionspapierkorbs",
+    "loadError": "Die Bereinigung des Revisionspapierkorbs konnte nicht geladen werden",
+    "enableSwitch": "Bereinigung des Revisionspapierkorbs aktivieren",
+    "minimumAgeSwitch": "Mindestalter der aufzubewahrenden Einträge festlegen",
+    "minimumAgeOffWarning": "Alle Elemente im Revisionspapierkorb werden gelöscht, wenn „Mindestalter der aufzubewahrenden Einträge festlegen“ deaktiviert wird.",
+    "customFrequencySwitch": "Eigene Häufigkeit der Bereinigung festlegen",
+    "defaultPlaceholder": "Standard ({{value}})",
+    "secondsAddon": "Sekunden",
+    "about": {
+        "automaticDeletion": "<strong>Automatisches Löschen</strong>:<br/>In dieser Ansicht konfigurieren Sie das automatische Löschen von <strong><code>„Löschrevisionen“</code></strong>, die im <a>Revisionspapierkorb</a> gespeichert sind. Folgendes lässt sich festlegen:",
+        "minimumAge": "<strong>Mindestalter</strong><br/>Revisionen, die länger als diese Dauer im Revisionspapierkorb liegen, werden bei der nächsten Bereinigung entfernt.",
+        "cleanerFrequency": "<strong>Häufigkeit der Bereinigung</strong><br/>Legt fest, wie oft die Bereinigung ausgeführt wird, um Revisionen zu entfernen.",
+        "manualDeletion": "<strong>Manuelles Löschen</strong>:<br/>Einzelne „Löschrevisionen“ können in der <a>Ansicht des Revisionspapierkorbs</a> manuell gelöscht werden."
+    }
+}

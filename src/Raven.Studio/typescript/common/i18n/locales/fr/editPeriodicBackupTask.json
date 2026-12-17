@@ -1,0 +1,85 @@
+{
+    "about": {
+        "periodic": {
+            "intro": "Définissez une tâche en cours qui crée automatiquement des sauvegardes périodiques de cette base de données selon le <strong>planning</strong> défini.",
+            "backupKindsItem": "Choisir des sauvegardes complètes et/ou incrémentielles",
+            "retentionItem": "Définir la durée de rétention des sauvegardes",
+            "destinationsItem": "Indiquer les destinations où les fichiers de sauvegarde seront stockés",
+            "inAddition": "En complément :",
+            "taskStateItem": "La tâche peut être désactivée au besoin",
+            "responsibleNodeItem": "Vous pouvez définir un nœud responsable de cette tâche"
+        },
+        "manual": {
+            "intro": "Générer une sauvegarde unique de cette base de données.",
+            "adHocItem": "Une sauvegarde ponctuelle peut être indispensable avant une mise à niveau ou chaque fois qu'une sauvegarde hors planning est nécessaire.",
+            "noRetentionItem": "Aucune durée de rétention n'est définie pour cette sauvegarde, elle ne sera donc pas supprimée automatiquement.",
+            "destinationsItem": "Indiquer les destinations où le fichier de sauvegarde sera stocké"
+        },
+        "configurationOptions": "Options de configuration disponibles :",
+        "backupTypeItem": "Personnaliser le type de sauvegarde (sauvegarde ou snapshot)",
+        "encryptionItem": "Chiffrer les données de la sauvegarde pour renforcer leur sécurité",
+        "docsLink": "Documentation - Sauvegardes"
+    },
+    "featureAvailability": {
+        "periodic": {
+            "periodicBackups": "Sauvegardes périodiques",
+            "snapshotBackups": "Sauvegardes snapshot"
+        },
+        "manual": {
+            "encryption": "Chiffrement",
+            "remoteDestinations": "Destinations distantes",
+            "snapshotBackups": "Sauvegardes snapshot"
+        }
+    },
+    "licenseRestricted": "Votre licence ne prend pas en charge cette fonctionnalité.<br /><a href='{{upgradeUrl}}' target='_blank'>Passez à une offre supérieure</a> pour y accéder.",
+    "backupNow": "Sauvegarder maintenant",
+    "task": {
+        "nameLabel": "Nom de la tâche",
+        "namePlaceholder": "Saisissez un nom descriptif pour la tâche de sauvegarde (facultatif)",
+        "stateLabel": "État de la tâche",
+        "stateEnabled": "Activée",
+        "stateDisabled": "Désactivée",
+        "backupUploadMode": "Mode de téléversement de la sauvegarde",
+        "backupType": "Type de sauvegarde",
+        "backupTypePlaceholder": "Sélectionnez le type de sauvegarde...",
+        "backupTypeOption_backup": "Sauvegarde",
+        "backupTypeOption_snapshot": "Snapshot",
+        "snapshotNotSupportedInSharded": "Le snapshot n'est pas pris en charge dans les <icon/> bases de données avec sharding",
+        "compressionAlgorithm": "Algorithme de compression",
+        "compressionLevel": "Niveau de compression",
+        "responsibleNodeShardedTitle": "Non pris en charge dans les bases de données avec sharding",
+        "responsibleNodeTitle": "Activez pour définir un nœud responsable pour la tâche",
+        "responsibleNodeToggle": "Définir un nœud responsable",
+        "maxReadOpsTitle": "Ce paramètre limite l'impact des opérations de sauvegarde sur les performances de la base de données.",
+        "maxReadOpsToggle": "Définir un maximum d'opérations de lecture par seconde",
+        "maxReadOpsLabel": "Maximum d'opérations de lecture par seconde",
+        "maxReadOpsPlaceholder": "Saisissez le maximum d'opérations de lecture par seconde",
+        "excludeIndexesTitle": "Sauvegarder uniquement les définitions des index. Les index seront reconstruits à partir de ces définitions lors de la restauration.",
+        "excludeIndexes": "Exclure les données des index"
+    },
+    "schedule": {
+        "heading": "Planning",
+        "full": "Complète",
+        "enableFull": "Activer la sauvegarde complète",
+        "incremental": "Incrémentielle",
+        "enableIncremental": "Activer la sauvegarde incrémentielle"
+    },
+    "retention": {
+        "heading": "Politique de rétention",
+        "limitByAge": "Limiter le nombre de sauvegardes selon leur ancienneté",
+        "minimumRetentionTime": "Durée de rétention minimale"
+    },
+    "encryption": {
+        "heading": "Chiffrement",
+        "encryptBackup": "Chiffrer la sauvegarde",
+        "allowUnencrypted": "Autoriser une sauvegarde non chiffrée pour une base de données chiffrée",
+        "modeLabel": "Mode de chiffrement",
+        "modePlaceholder": "Sélectionnez le type de clé de chiffrement...",
+        "currentKey": "Clé de chiffrement actuelle",
+        "currentKeyTitle": "Cette clé est actuellement utilisée",
+        "changeKey": "Changer la clé de chiffrement",
+        "keyConfigurationHeading": "Configuration de la clé de chiffrement",
+        "selectNewKeyHeading": "Sélectionner une nouvelle clé de chiffrement"
+    },
+    "destinationDisabled": "La destination a été désactivée par un administrateur"
+}

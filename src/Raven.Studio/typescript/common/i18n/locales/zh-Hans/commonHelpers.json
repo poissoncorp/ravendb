@@ -1,0 +1,18 @@
+{
+    "confirm": {
+        "no": "否",
+        "yes": "是"
+    },
+    "documentFetchFailed": "无法获取文档：{{id}}",
+    "progress": {
+        "overall": "总体进度",
+        "timeLeft": "预计剩余时间：{{duration}}",
+        "timeLeft_withRate": "预计剩余时间：{{duration}}（{{rate}} / 秒）",
+        "processedAll": "已处理全部项（{{total}}）",
+        "processed": "已处理 {{processed}} 项，共 {{total}} 项（剩余 {{left}} 项）"
+    },
+    "sqlSyntax": {
+        "example": "示例：<code>{{connectionString}}</code>",
+        "moreExamples": "更多示例见<a>完整语法参考</a>"
+    }
+}

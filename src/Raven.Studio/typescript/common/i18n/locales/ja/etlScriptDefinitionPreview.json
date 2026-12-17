@@ -1,0 +1,13 @@
+{
+  "title": "ETL スクリプト定義のプレビュー",
+  "taskType": "タスクの種類:",
+  "taskName": "タスク名:",
+  "transformationName": "変換名:",
+  "collections": "コレクション:",
+  "collectionsTitle": "変換されるコレクション",
+  "allCollections": "すべてのコレクション",
+  "transformationScript": "変換スクリプト:",
+  "noTransformScript": "変換スクリプトが定義されていません。ドキュメントは変更されずに送信されます。",
+  "transformScript": "変換スクリプト:",
+  "close": "閉じる"
+}

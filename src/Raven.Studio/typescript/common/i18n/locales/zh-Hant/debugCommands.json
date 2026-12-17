@@ -1,0 +1,22 @@
+{
+    "tombstonesCleanup": {
+        "nothingToCleanup": "沒有需要清理的墓碑",
+        "success_other": "已清理 {{formattedCount}} 個墓碑",
+        "failed": "無法清理墓碑"
+    },
+    "loadBucketFailed": "無法載入 Bucket",
+    "loadBucketsReportFailed": "無法載入 Bucket 報告",
+    "loadMemoryStatsFailed": "無法載入記憶體統計資料",
+    "loadThreadsRuntimeInfoFailed": "無法載入執行緒執行階段資訊",
+    "loadDetailedStorageReportFailed": "無法載入詳細儲存空間報告",
+    "loadStorageReportFailed": "無法載入儲存空間報告",
+    "loadTombstonesStateFailed": "無法取得墓碑狀態",
+    "promoteNodeFailed": "無法提升節點 {{nodeTag}}",
+    "transactionsRecording": {
+        "started": "已開始為資料庫錄製交易命令：{{databaseName}}",
+        "startFailed": "無法開始錄製交易命令",
+        "stopped": "已停止錄製交易命令",
+        "stopFailed": "無法停止錄製交易命令"
+    },
+    "replayTransactionsFailed": "無法重播交易命令"
+}

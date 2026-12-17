@@ -1,0 +1,97 @@
+{
+  "pause": "暫停",
+  "resume": "繼續",
+  "export": "匯出",
+  "typesSelector": {
+    "nSelected": " 個類型已選取",
+    "allSelected": "所有類型"
+  },
+  "sizeFilter": {
+    "requestSize": "請求大小",
+    "responseSize": "回應大小",
+    "minLabel": "最小值（位元組）",
+    "minPlaceholder": "最小值",
+    "maxLabel": "最大值（位元組）",
+    "maxPlaceholder": "最大值"
+  },
+  "filterPlaceholder": "篩選",
+  "showErrorsOnly": "僅顯示錯誤",
+  "adminLogsInfo": "要設定 Traffic Watch 記錄功能，請前往<a>管理日誌檢視</a>",
+  "stats": {
+    "button": "統計",
+    "general": "一般",
+    "sourceIps": "來源 IP",
+    "httpRequestsTitle": "HTTP 請求數 <br> （包括 WebSocket）",
+    "httpRequests": "HTTP 請求",
+    "tcpOperations": "TCP 作業",
+    "requestDuration": "請求持續時間（HTTP）",
+    "requestDurationTitle": "請求持續時間的百分位數 <br> （不含 WebSocket，基於最近 2048 項計算）",
+    "responseSize": "回應大小（HTTP）",
+    "responseSizeTitle": "回應大小的百分位數 <br> （不含 WebSocket，基於最近 2048 項計算）",
+    "average": "平均值",
+    "minimum": "最小值",
+    "maximum": "最大值",
+    "filteredData": "正在顯示篩選後資料的統計資訊"
+  },
+  "monitoring": "監控（tail -f）",
+  "clear": "清除",
+  "columns": {
+    "timestamp": "時間戳記",
+    "source": "來源",
+    "httpStatus": "HTTP 狀態",
+    "requestSize": "請求大小",
+    "responseSize": "回應大小",
+    "databaseName": "資料庫名稱",
+    "duration": "持續時間",
+    "method": "方法",
+    "type": "類型",
+    "details": "詳細資訊",
+    "tag": "標籤",
+    "customInfo": "自訂資訊",
+    "queryTimings": "查詢耗時",
+    "username": "使用者名"
+  },
+  "durationMs": "{{duration}} 毫秒",
+  "notAvailable": "不適用",
+  "tcpDetails_node": "{{operation}}，來自節點 {{node}}",
+  "tcpDetails_version": "{{operation}}（版本 {{version}}）",
+  "tcpDetails_nodeAndVersion": "{{operation}}，來自節點 {{node}}（版本 {{version}}）",
+  "openQueryTimings": "開啟查詢耗時",
+  "runQuery": {
+    "button": "執行查詢",
+    "button_multiple": "執行查詢...",
+    "queryName": "Traffic Watch 查詢"
+  },
+  "sourceDetails": {
+    "source": "來源：",
+    "proxy": "代理：",
+    "ssoUser": "SSO 使用者：",
+    "certificate": "憑證：",
+    "thumbprint": "指紋："
+  },
+  "sourceCopy": {
+    "source": "來源：{{ip}}",
+    "proxy": "代理 = {{ip}}",
+    "ssoUser": "SSO 使用者 = {{identity}}",
+    "certificateName": "憑證名稱 = {{name}}",
+    "certificateThumbprint": "憑證指紋 = {{thumbprint}}"
+  },
+  "wellKnownAdminCertificate": "已知的管理員憑證",
+  "empty": "目前沒有項目。",
+  "paused": "Traffic Watch 日誌已暫停",
+  "connecting": "正在嘗試連線",
+  "bufferFull": "日誌緩衝區已滿。",
+  "clearAllEntries": "清除所有項目。",
+  "queryTimingsDialog": {
+    "title": "查詢耗時",
+    "closeTitle": "按一下關閉",
+    "logScale": "使用對數刻度",
+    "close": "關閉"
+  },
+  "queriesDialog": {
+    "title": "執行查詢",
+    "cancelTitle": "按一下取消",
+    "selectQuery": "選取要執行的查詢：",
+    "runTitle": "按一下執行查詢"
+  }
+}

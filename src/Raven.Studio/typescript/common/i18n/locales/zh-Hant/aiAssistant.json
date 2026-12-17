@@ -1,0 +1,29 @@
+{
+    "button": "AI 助理",
+    "disabledInSettings": "AI 助理已停用（Ai.Assistant.Disable）。<br/>可在 settings.json 檔案中修改。",
+    "window": {
+        "title": "AI 助理",
+        "refining": "正在最佳化文字，請稍候...",
+        "failed": "無法提供協助，請重試。",
+        "discard": "捨棄",
+        "accept": "接受"
+    },
+    "consent": {
+        "checking": "正在檢查同意狀態，請稍候...",
+        "checkFailed": "無法檢查同意狀態。<button>請重試</button>",
+        "required": "使用內建 AI 功能（如 <em>AI 助理</em>）前，需要先表示同意。在接受之前，此功能將無法使用。",
+        "review": "檢視使用條款"
+    },
+    "eula": {
+        "title": "開始使用 AI 助理",
+        "description": "內建 AI 助理可大幅提升工作效率。若要啟用此功能，請閱讀並接受使用條款。",
+        "accept": "我接受 <a>RavenDB AI 助理使用條款</a>",
+        "agree": "同意並啟用"
+    },
+    "errors": {
+        "failedToCheckConsent": "無法檢查同意狀態，請重試。",
+        "invalidCredentials": "授權無效，請改用其他授權。",
+        "invalidData": "資料無效，請檢查資料後重試。",
+        "outOfTokens": "本月的 AI 助理 Token 額度已用完，額度將於下個月初重設。"
+    }
+}

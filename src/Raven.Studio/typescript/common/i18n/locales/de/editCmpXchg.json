@@ -1,0 +1,55 @@
+{
+  "clone": "Klonen",
+  "atomicGuardWarning": "Dieses Compare-Exchange-Element wird als <strong>Atomic Guard</strong> verwendet, erkennbar am Präfix <code>rvn-atomic/</code>.<br />Eine manuelle Bearbeitung kann die Garantien für die Dokumentparallelität beeinträchtigen.<br />Weitere Informationen finden Sie in der <a href='{{url}}' target='_blank'>Dokumentation zu Atomic Guards</a>.",
+  "externalChange": "Der Wert wurde außerhalb von Studio geändert.",
+  "clickToRefresh": "Hier klicken, um zu aktualisieren.",
+  "reloadConfirm": "Compare-Exchange-Element neu laden?",
+  "key": {
+    "label": "Schlüssel",
+    "info": "Ein eindeutiger Bezeichner in der Datenbank",
+    "placeholder": "Compare-Exchange-Schlüssel eingeben",
+    "backslashNotAllowed": "Der Schlüssel darf keinen umgekehrten Schrägstrich (Backslash) enthalten.",
+    "atomicGuardPrefixReserved": "Das Präfix „rvn-atomic/“ ist in RavenDB für Atomic Guards reserviert."
+  },
+  "value": {
+    "label": "Wert",
+    "info": "Ein Wert, der dem Schlüssel zugeordnet ist."
+  },
+  "anyJsonInfo": "Kann eine Zahl, ein String, ein Array oder ein beliebiges gültiges JSON-Objekt sein.",
+  "metadata": {
+    "label": "Metadaten",
+    "info": "Die Metadaten sind dem Schlüssel zugeordnet, ähnlich den Metadaten eines Dokuments.",
+    "expirationInfo": "Damit lässt sich der <strong>Ablauf des Compare-Exchange-Elements</strong> festlegen.",
+    "expiresFieldInfo": "Legen Sie das Feld <i>@expires</i> fest, um den Ablauf zu planen.",
+    "expiresExample": "z. B. <code>{{example}}</code>",
+    "add": "Metadaten hinzufügen",
+    "removeTitle": "Die Metadaten aus dem Compare-Exchange-Element entfernen"
+  },
+  "raftIndex": {
+    "label": "Raft-Index",
+    "versionInfo": "Der Raft-Index gibt die <strong>Version des Compare-Exchange-Elements</strong> an.",
+    "concurrencyInfo": "Dient der Nebenläufigkeitskontrolle."
+  },
+  "editor": {
+    "copyTitle": "Metadaten in die Zwischenablage kopieren",
+    "copy": "Kopieren",
+    "format": "Formatieren",
+    "expand": "Erweitern",
+    "collapse": "Reduzieren",
+    "toggleNewLines": "Zeilenumbrüche umschalten",
+    "copied_Value": "Der Wert wurde in die Zwischenablage kopiert.",
+    "copied_Metadata": "Die Metadaten wurden in die Zwischenablage kopiert.",
+    "formatFailed": "Das JSON konnte nicht formatiert werden.",
+    "invalidJson_Value": "Der Wert ist kein gültiger JSON-Ausdruck.",
+    "invalidJson_Metadata": "Die Metadaten sind kein gültiger JSON-Ausdruck."
+  },
+  "saveSucceeded": "Das Compare-Exchange-Element mit dem Schlüssel {{key}} wurde gespeichert.",
+  "saveFailed": "Das Compare-Exchange-Element konnte nicht gespeichert werden. Der Speichervorgang wurde mit dem Index {{index}} aufgerufen, der Schlüssel {{key}} hat jedoch den Index {{currentIndex}}.",
+  "deleteConfirm": {
+    "title_single": "Compare-Exchange-Element löschen?",
+    "title_multiple": "Compare-Exchange-Elemente löschen?",
+    "subTitle": "Sie löschen ein Compare-Exchange-Element mit dem Schlüssel:",
+    "subTitleMultiple_one": "Sie löschen <strong>{{count}}</strong> Compare-Exchange-Element mit dem Schlüssel:",
+    "subTitleMultiple_other": "Sie löschen <strong>{{count}}</strong> Compare-Exchange-Elemente mit den Schlüsseln:"
+  }
+}

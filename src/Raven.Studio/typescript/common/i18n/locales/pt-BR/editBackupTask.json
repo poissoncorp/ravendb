@@ -1,0 +1,68 @@
+{
+    "type": {
+        "listLabel": "Tipo de backup",
+        "backup": {
+            "title": "Backup"
+        },
+        "snapshot": {
+            "title": "Snapshot"
+        }
+    },
+    "settings": {
+        "additionalHeading": "Configurações adicionais",
+        "encryptionHeading": "Criptografia",
+        "taskName": "Nome da tarefa",
+        "taskState": "Estado da tarefa",
+        "stateEnabled": "Ativado",
+        "stateDisabled": "Desativado",
+        "uploadModeDefault": "Padrão",
+        "compressionAlgorithmDefault": "Padrão",
+        "compressionLevelOptimal": "Ideal",
+        "compressionLevelFastest": "Mais rápida",
+        "maxReadOpsSwitch": "Definir o máximo de operações de leitura por segundo",
+        "maxReadOps": "Máximo de operações de leitura por segundo"
+    },
+    "encryption": {
+        "key": "Chave",
+        "keySavedCheckbox": "Salvei a chave de criptografia",
+        "keyFileWarning": "Guarde-a em um local privado e seguro."
+    },
+    "schedule": {
+        "fullEnableLabel": "Ativar backup completo",
+        "incrementalEnableLabel": "Ativar backup incremental"
+    },
+    "summary": {
+        "backupType": "Tipo de backup",
+        "configurationSettings": "Configurações",
+        "responsibleNode": "Nó responsável",
+        "nodeValue": "Nó {{nodeTag}}",
+        "destinations": "Destinos",
+        "destinationState": "Estado",
+        "destinationLocation": "Local",
+        "testCredentials": "Testar credenciais",
+        "enabledValue": "Ativado",
+        "disabledValue": "Desativado"
+    },
+    "validation": {
+        "confirmKeySaved": "Confirme que você salvou a chave de criptografia"
+    },
+    "requiredFields": {
+        "responsibleNode": "Nó responsável"
+    },
+    "infoHub": {
+        "optionsIntro": "Opções de configuração disponíveis:",
+        "typeItem": "Personalize o tipo de backup (backup ou snapshot)",
+        "encryptionItem": "Opte pela criptografia dos dados do backup para aumentar a segurança",
+        "docsLink": "Documentação - Backups",
+        "manualIntro": "Gere um backup único deste banco de dados.",
+        "manualAdHocItem": "Um backup avulso pode ser essencial antes de uma atualização de versão ou sempre que for necessário um backup fora do agendamento.",
+        "periodicScheduleItem": "Escolha backups completos e/ou incrementais",
+        "periodicInAddition": "Além disso:",
+        "periodicNodeItem": "Você pode definir um nó responsável por esta tarefa",
+        "features": {
+            "periodicBackups": "Backups periódicos",
+            "encryptedBackups": "Backups criptografados",
+            "snapshotBackups": "Backups de snapshot"
+        }
+    }
+}

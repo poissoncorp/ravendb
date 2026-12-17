@@ -1,0 +1,11 @@
+{
+  "navigation": {
+    "previous": "Anterior",
+    "next": "Próximo"
+  },
+  "unsavedChanges": {
+    "title": "Alterações não salvas",
+    "message": "Há alterações não salvas. Descartá-las?",
+    "confirm": "Descartar"
+  }
+}

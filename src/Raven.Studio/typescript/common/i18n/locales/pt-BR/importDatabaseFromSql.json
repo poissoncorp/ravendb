@@ -1,0 +1,154 @@
+{
+    "sharded": {
+        "featureNotAvailable": "Recurso indisponível",
+        "notAvailable": "A importação de documentos de um banco de dados SQL para o banco de dados atual do RavenDB não está disponível em bancos de dados com <icon/> sharding"
+    },
+    "title": "Importar documentos de um banco de dados SQL para o banco de dados atual do RavenDB",
+    "newImport": {
+        "title": "Criar uma nova configuração de importação",
+        "databaseDriver": "Driver do banco de dados SQL",
+        "mySqlDataDeprecated": "Este conector está obsoleto. Em seu lugar, será usado o MySqlConnector. Atualize a Factory para: MySqlConnector.MySqlConnectorFactory.",
+        "connectionString": "String de conexão",
+        "syntax": "Sintaxe",
+        "connectionStringTitle": {
+            "msSql": "A string de conexão do servidor SQL",
+            "mySql": "A string de conexão do servidor MySQL",
+            "npgSql": "A string de conexão do PostgreSQL",
+            "oracle": "A string de conexão do Oracle Database"
+        },
+        "connectionStringPlaceholder": {
+            "msSql": "Informe a string de conexão completa do Microsoft SQL Server",
+            "mySql": "Informe a string de conexão completa do MySQL Server",
+            "npgSql": "Informe a string de conexão completa do PostgreSQL",
+            "oracle": "Informe a string de conexão completa do Oracle Database"
+        },
+        "includeDatabaseName": "Inclua o nome do banco de dados na string de conexão.",
+        "advanced": "Avançado",
+        "createNewImport": "Criar nova importação",
+        "testConnectionTitle": "Testar a conexão da string de conexão",
+        "testConnection": "Testar conexão"
+    },
+    "advancedOptions": {
+        "title": "Opções avançadas",
+        "pascalCase": "Converter os nomes das propriedades para <strong>PascalCase</strong>",
+        "trimSuffix": "Remover o sufixo dos nomes das propriedades:",
+        "detectManyToMany": "Detectar relações <strong>muitos para muitos</strong>",
+        "includeUnsupported": "Incluir tipos de dados <strong>sem suporte</strong>",
+        "specifySchemas": "Especificar os esquemas a usar <small>(separados por vírgula)</small>"
+    },
+    "testConnection": {
+        "success": "A conexão com o servidor foi estabelecida",
+        "failed": "O teste de conexão falhou: {{error}}",
+        "details_hide": "ocultar detalhes",
+        "details_show": "mostrar detalhes"
+    },
+    "continueMigration": {
+        "title": "Continuar uma migração existente",
+        "note": "Observação: use esta opção se você tiver um arquivo de migração exportado",
+        "selectFile": "Selecionar arquivo...",
+        "browse": "Procurar",
+        "continueWithFile": "Continuar usando o arquivo de configuração"
+    },
+    "errors": {
+        "parseJsonFailed": "Não foi possível ler os dados JSON",
+        "invalidFileFormat": "Formato inválido do arquivo de migração SQL"
+    },
+    "migration": {
+        "selectAllTitle": "Selecionar tudo ou nada",
+        "migrate_one": "Migrar {{formattedCount}} tabela",
+        "migrate_many": "Migrar {{formattedCount}} tabelas",
+        "migrate_other": "Migrar {{formattedCount}} tabelas",
+        "migrate_partial_one": "Migrar {{formattedCount}} tabela (parcial)",
+        "migrate_partial_many": "Migrar {{formattedCount}} tabelas (parcial)",
+        "migrate_partial_other": "Migrar {{formattedCount}} tabelas (parcial)",
+        "filterPlaceholder": "Filtrar",
+        "filterTitle": "Filtrar tabelas (Alt+/)",
+        "exportConfiguration": "Exportar configuração",
+        "fullScreen": "Modo de tela cheia",
+        "exitFullScreen": "Sair da tela cheia",
+        "settings": "Configurações"
+    },
+    "deselectAll": {
+        "title": "Desmarcar todas as tabelas",
+        "message": "Para manter a integridade das conexões, todas as referências com a ação <strong>'link'</strong> passarão para <strong>'skip'</strong>.<br/> Continuar?",
+        "confirm": "Definir as referências como 'skip' e desmarcar tudo"
+    },
+    "table": {
+        "schema": "Esquema",
+        "table": "Tabela",
+        "collection": "Coleção",
+        "filteringEnabled": "O filtro está ativado",
+        "filtering": "filtro",
+        "transformEnabled": "O script de transformação está ativado",
+        "transform": "transformação",
+        "showIncomingLinks": "Mostrar links de entrada",
+        "filterTransform": "Filtro / transformação",
+        "duplicateProperties": "Este documento contém nomes de propriedades duplicados",
+        "documentId": "ID do documento:"
+    },
+    "references": {
+        "primaryKey": "chave primária",
+        "oneToMany": "relação um para muitos",
+        "fromForeignKey": "da chave estrangeira",
+        "navigateToReverse": "Ir para a referência inversa na tabela {{tableName}}",
+        "foreignKey": "chave estrangeira",
+        "manyToOne": "relação muitos para um",
+        "fromPrimaryKey": "da chave primária",
+        "inTable": "na tabela",
+        "actions": {
+            "skip": "skip",
+            "link": "link",
+            "embed": "embed"
+        },
+        "sqlKeys": "Chaves SQL",
+        "skipSqlKeys": "Ignorar @sql-keys",
+        "sqlKeysAsNestedProperty": "Colocar @sql-keys como propriedade de um documento aninhado",
+        "sqlKeysInMetadata": "Colocar @sql-keys nos metadados do documento"
+    },
+    "hints": {
+        "tableNotIncluded": "A tabela <strong>{{tableName}}</strong> não está incluída no momento.",
+        "includeTable": "<button>Clique aqui para incluir <strong>{{tableName}}</strong> na migração</button><br /> antes de criar o link",
+        "tableSelected": "A tabela {{tableName}} foi selecionada",
+        "incomingLinks_one": "Esta tabela tem <strong>{{count}}</strong> link de entrada.",
+        "incomingLinks_many": "Esta tabela tem <strong>{{count}}</strong> links de entrada.",
+        "incomingLinks_other": "Esta tabela tem <strong>{{count}}</strong> links de entrada.",
+        "skipOrEmbed": "Use <em><strong>skip</strong></em> ou <em><strong>embed</strong></em> em todos eles antes de continuar.",
+        "viewIncomingLinks": "Para ver os links de entrada, clique no botão <icon/>",
+        "embeddedWithoutLinks": "A tabela <strong>{{tableName}}</strong> não tem links de entrada e está embutida.",
+        "deselectSuggestion": "Provavelmente você pode desmarcar esta tabela para evitar a duplicação de dados.",
+        "deselectTable": "Desmarcar {{tableName}}",
+        "tableDeselected": "A tabela {{tableName}} foi desmarcada"
+    },
+    "pagination": {
+        "location": "Página {{page}} (tabelas {{start}}-{{end}} de {{total}})",
+        "location_filtered": "Página {{page}} (tabelas {{start}}-{{end}} de {{total}} - filtradas)"
+    },
+    "editTransform": {
+        "sqlTable": "Tabela SQL:",
+        "filterRecords": "Filtrar os registros da tabela de origem",
+        "sqlQuery": "Consulta SQL:",
+        "transformDocuments": "Transformar documentos",
+        "transformScriptInfo": "Os scripts de transformação são escritos em JavaScript",
+        "script": "Script:",
+        "testMode": "Modo de teste:",
+        "useFirstRecord": "Usar o primeiro registro que corresponde à consulta",
+        "specifyPrimaryKeys": "Especificar os valores de chave primária a usar",
+        "test": "Testar",
+        "testResultTitle": "Documento: {{documentId}}"
+    },
+    "settings": {
+        "batchSize": "Tamanho do lote",
+        "batchSizePlaceholder": "Tamanho do lote da migração",
+        "binaryToAttachments": "Converter colunas binárias em anexos",
+        "partialMigration": "Migração parcial",
+        "partialMigrationDescription": "limita o número máximo de documentos<br /> por tabela",
+        "maxRows": "Máximo de linhas a processar",
+        "maxRowsDescription": "por tabela SQL"
+    },
+    "referenceUsage": {
+        "title": "Referências de links de entrada da tabela",
+        "referencePath": "Caminho da referência",
+        "action": "Ação"
+    },
+    "close": "Fechar"
+}

@@ -1,0 +1,19 @@
+{
+    "about": {
+        "intro": "In dieser Ansicht verwalten Sie KI-Tasks: <br/>Sie können neue Tasks erstellen sowie vorhandene bearbeiten oder löschen.",
+        "genAi": {
+            "heading": "<strong>GenAI-Tasks</strong>:",
+            "enrichDocuments": "Mit großen Sprachmodellen (LLMs) Ihre Dokumente analysieren und anreichern.",
+            "updateDocuments": "Dokumente automatisch aktualisieren oder anhand von KI-generierten Inhalten neue erstellen."
+        },
+        "embeddings": {
+            "heading": "<strong>Tasks zur Embeddings-Generierung</strong>:",
+            "extractText": "Text aus Ihren Dokumenten extrahieren,",
+            "generateEmbeddings": "einen KI-Dienst anbinden, der aus diesem Text Embeddings generiert,",
+            "saveEmbeddings": "die generierten Embeddings in eigenen Collections der Datenbank speichern.",
+            "vectorSearch": "Mit den Embeddings Vektorsuchabfragen ausführen."
+        },
+        "genAiDocsLink": "Dokumentation - Übersicht über GenAI-Tasks",
+        "embeddingsDocsLink": "Dokumentation - Übersicht über das Generieren von Embeddings"
+    }
+}

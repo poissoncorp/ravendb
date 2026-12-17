@@ -1,0 +1,81 @@
+{
+  "heading_new": "Nova tarefa de backup em todo o servidor",
+  "heading_edit": "Editar tarefa de backup em todo o servidor",
+  "licenseRestrictedTooltip": "Sua licença atual não oferece suporte a este recurso.<br /><a>Faça upgrade do plano</a> para acessá-lo.",
+  "cancelTitle": "Voltar para a tela de tarefas em todo o servidor",
+  "taskName": "Nome da tarefa",
+  "taskNamePlaceholder": "Informe um nome para a tarefa de backup em todo o servidor",
+  "taskState": "Estado da tarefa",
+  "stateEnabled": "Ativada",
+  "stateDisabled": "Desativada",
+  "backupUploadMode": "Modo de envio do backup",
+  "backupType": "Tipo de backup",
+  "backupTypePlaceholder": "Selecione o tipo de backup...",
+  "snapshotNotSupportedInSharded": "Snapshot não é compatível com <icon/> bancos de dados com sharding",
+  "compressionAlgorithm": "Algoritmo de compressão",
+  "compressionLevel": "Nível de compressão",
+  "responsibleNodeTitle": "Ative para definir um nó responsável pela tarefa",
+  "setResponsibleNode": "Definir nó responsável",
+  "excludeIndexesTitle": "Fazer backup apenas das definições dos índices. Os índices serão reconstruídos a partir dessas definições na restauração.",
+  "excludeIndexes": "Excluir os dados dos índices",
+  "excludeDatabases": {
+    "title": "Selecione os bancos de dados a excluir do backup em todo o servidor",
+    "label": "Excluir bancos de dados",
+    "placeholder": "Selecione (ou informe) um banco de dados a excluir",
+    "add": "Adicionar banco de dados",
+    "excludedHeading": "Bancos de dados excluídos:",
+    "removeTitle": "Remover banco de dados",
+    "shardedTitle": "Snapshot não é compatível com bancos de dados com sharding. Os bancos de dados com sharding, atuais e novos, serão excluídos desta tarefa.",
+    "shardedExcluded": "Todos os bancos de dados com sharding listados abaixo são <strong>excluídos automaticamente</strong>, pois Snapshot não é compatível com eles"
+  },
+  "schedule": {
+    "heading": "Agendamento",
+    "full": "Completo",
+    "enableFull": "Ativar backup completo",
+    "incremental": "Incremental",
+    "enableIncremental": "Ativar backup incremental"
+  },
+  "retention": {
+    "heading": "Política de retenção",
+    "limitByAge": "Limitar o número de backups por idade",
+    "minimumRetentionTime": "Tempo mínimo de retenção"
+  },
+  "encryption": {
+    "heading": "Criptografia",
+    "encryptBackup": "Criptografar o backup",
+    "allowUnencrypted": "Permitir backup sem criptografia para banco de dados criptografado",
+    "currentKey": "Chave de criptografia atual",
+    "currentKeyTitle": "Esta chave está em uso no momento",
+    "changeKey": "Alterar a chave de criptografia",
+    "keyConfigurationHeading": "Configuração da chave de criptografia",
+    "selectNewKeyHeading": "Selecionar nova chave de criptografia",
+    "keyUsageNote": "A chave de criptografia definida nesta seção será usada somente se o banco de dados do backup <strong>não for criptografado</strong>.<br/>Se o banco de dados do backup for <strong>criptografado</strong>, o backup usará a própria chave do banco de dados."
+  },
+  "destinationDisabled": "O destino foi desativado pelo administrador",
+  "popovers": {
+    "bucketRequired": "O bucket deve ser criado manualmente para que este backup em todo o servidor funcione.",
+    "storageContainerRequired": "O contêiner de armazenamento deve ser criado manualmente para que este backup em todo o servidor funcione.",
+    "vaultRequired": "O vault deve ser criado manualmente para que este backup em todo o servidor funcione.",
+    "testCredentials": "Use o botão \"Testar credenciais\" para verificar se ele existe.",
+    "bucketNamingGuidelines": "Diretrizes de nomenclatura de buckets"
+  },
+  "about": {
+    "serverWideTask": "Definir uma <strong>tarefa de backup em todo o servidor</strong> cria uma tarefa de backup periódico em andamento para cada banco de dados do cluster.",
+    "excludeItem": "Você pode selecionar bancos de dados específicos para excluir da tarefa.",
+    "configurationsItem": "As configurações da tarefa em todo o servidor são aplicadas à tarefa de backup em andamento correspondente criada para cada banco de dados.",
+    "configurationOptions": "Opções de configuração disponíveis:",
+    "backupTypeItem": "Escolher o tipo de backup (Backup ou Snapshot)",
+    "backupKindsItem": "Selecionar backups completos e/ou incrementais",
+    "retentionItem": "Definir o período de retenção dos backups",
+    "destinationsItem": "Especificar os destinos onde os arquivos de backup serão armazenados",
+    "encryptionItem": "Optar pela criptografia dos dados do backup para aumentar a segurança",
+    "inAddition": "Além disso:",
+    "responsibleNodeItem": "Você pode definir um nó responsável por esta tarefa.",
+    "disablingItem": "Desativar esta tarefa desativa as tarefas correspondentes de cada banco de dados.",
+    "docsLink": "Documentação - Tarefa de backup em todo o servidor"
+  },
+  "featureAvailability": {
+    "serverWideBackups": "Backups em todo o servidor",
+    "snapshotBackups": "Backups de snapshot"
+  }
+}

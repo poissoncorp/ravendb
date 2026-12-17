@@ -1,0 +1,11 @@
+{
+  "cancelTitle": "返回服务器级自定义排序器视图",
+  "loadFromFileTitle": "从文件上传自定义排序器",
+  "heading_new": "新建服务器级自定义排序器",
+  "heading_edit": "编辑服务器级自定义排序器",
+  "testInfo": "要测试此服务器级排序器，请前往数据库中的自定义排序器视图",
+  "nameLabel": "排序器名称",
+  "namePlaceholder": "输入服务器级排序器的名称",
+  "codeLabel": "代码：",
+  "notFound": "未找到名为 {{name}} 的服务器级自定义排序器"
+}

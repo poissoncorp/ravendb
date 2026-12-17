@@ -1,0 +1,33 @@
+{
+  "title": "ドキュメントをリビジョンに戻す",
+  "revertButton": "戻す",
+  "revertTooltip_all": "すべてのコレクションのドキュメントを指定した時点に戻します",
+  "revertTooltip_selected": "選択したコレクションのドキュメントを指定した時点に戻します",
+  "confirmTitle": "ドキュメントの状態を {{pointInTime}} の時点に戻しますか？",
+  "backLink": "リビジョンの画面に戻る",
+  "backLinkTitle": "ドキュメントのリビジョンの画面に移動します",
+  "pointInTime": {
+    "label": "時点",
+    "placeholder": "時点を選択",
+    "localAddon": "ローカル"
+  },
+  "timeWindow": {
+    "label": "時間枠",
+    "placeholder": "既定値 ({{value}})",
+    "units": {
+      "minutes": "分",
+      "hours": "時間",
+      "days": "日"
+    }
+  },
+  "about": {
+    "intro": "この画面では、指定した<strong>時点</strong>のリビジョンの状態にドキュメントを戻します。<br/>すべてのコレクションのドキュメントを戻すことも、選択したコレクションのドキュメントだけを戻すこともできます。",
+    "timeWindow": "<strong>時間枠</strong>パラメーターはパフォーマンスを最適化するためのものです。リビジョンは日付順に並んでいないため、時間枠の外にあるバージョン管理されたドキュメントに達した時点で、戻す処理を停止します。",
+    "effects": "指定した<strong>時点</strong>に基づき、<br/>戻す処理では次のことが行われます。",
+    "modifiedItem": "時点<code> {{pointInTime}} </code>より後に<strong><em>変更</em></strong>されたドキュメントは、<code> {{pointInTime}} </code>より前の最新バージョンに戻されます (新しいリビジョンを作成します)。",
+    "limitItem": "コレクションにリビジョン数の上限があり、そのすべてが時点<code> {{pointInTime}} </code>より後に<strong><em>作成</em></strong>されている場合は、最も古いリビジョンが使われます。",
+    "createdItem": "時点<code> {{pointInTime}} </code>より後に<strong><em>作成</em></strong>されたドキュメントは、<strong><em>リビジョンのごみ箱</em></strong>に移動されます。",
+    "remainingItem": "それ以外のドキュメントは変更されません。",
+    "docsLink": "ヘルプ - ドキュメントをリビジョンに戻す"
+  }
+}

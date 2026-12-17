@@ -1,0 +1,17 @@
+{
+  "addNodeSucceeded": "Knoten {{nodeTag}} wurde hinzugefügt.",
+  "addNodeFailed": "Der Knoten konnte der Datenbankgruppe nicht hinzugefügt werden.",
+  "addNodeToShardSucceeded": "Knoten {{nodeTag}} wurde zum Shard {{databaseName}} hinzugefügt.",
+  "addNodeToShardFailed": "Der Knoten konnte dem Shard nicht hinzugefügt werden.",
+  "addOrchestratorSucceeded": "Knoten {{nodeTag}} wurde als Orchestrator zu {{databaseName}} hinzugefügt.",
+  "addOrchestratorFailed": "Der Orchestrator konnte der Datenbankgruppe nicht hinzugefügt werden.",
+  "addShardSucceeded": "Der neue Shard wurde erstellt.",
+  "addShardFailed": "Der neue Shard konnte nicht erstellt werden.",
+  "promoteNodeFailed": "Knoten {{nodeTag}} konnte nicht heraufgestuft werden.",
+  "reorderNodesSucceeded": "Die Reihenfolge der Knoten wurde gespeichert.",
+  "reorderNodesFailed": "Die Reihenfolge der Knoten konnte nicht geändert werden.",
+  "startReshardingFailed": "Der Resharding-Vorgang konnte nicht gestartet werden.",
+  "dynamicDistributionToggled_on": "Die dynamische Verteilung der Datenbank wurde aktiviert.",
+  "dynamicDistributionToggled_off": "Die dynamische Verteilung der Datenbank wurde deaktiviert.",
+  "dynamicDistributionToggleFailed": "Der Modus der Datenbankverteilung konnte nicht umgeschaltet werden."
+}

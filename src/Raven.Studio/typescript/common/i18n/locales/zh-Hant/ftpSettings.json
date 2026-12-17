@@ -1,0 +1,14 @@
+{
+  "host": "主機",
+  "userName": "使用者名稱",
+  "password": "密碼",
+  "viewHiddenCharactersTitle": "顯示隱藏的字元",
+  "hideCharactersTitle": "隱藏字元",
+  "certificate": "憑證",
+  "certificateLoaded": "<certificate>",
+  "selectFile": "選取檔案...",
+  "browse": "瀏覽",
+  "validation": {
+    "urlProtocol": "URL 必須以 ftp:// 或 ftps:// 開頭"
+  }
+}

@@ -1,0 +1,13 @@
+{
+    "title": "Vorschau der ETL-Skriptdefinition",
+    "taskType": "Task-Typ:",
+    "taskName": "Task-Name:",
+    "transformationName": "Name der Transformation:",
+    "collections": "Collections:",
+    "collectionsTitle": "Die transformierten Collections",
+    "allCollections": "Alle Collections",
+    "transformationScript": "Transformationsskript:",
+    "noTransformScript": "Es wurde kein Transformationsskript definiert. Dokumente werden ohne Änderungen gesendet.",
+    "transformScript": "Transformationsskript:",
+    "close": "Schließen"
+}

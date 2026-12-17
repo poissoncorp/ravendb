@@ -1,0 +1,42 @@
+{
+  "items": {
+    "datafile": "資料檔案",
+    "tables": "資料表",
+    "trees": "樹",
+    "free": "可用",
+    "preAllocatedBuffers": "預先配置的緩衝區",
+    "preAllocatedBuffersSpace": "預先配置的緩衝區空間",
+    "structure": "結構",
+    "tableData": "表資料",
+    "indexes": "索引",
+    "journals": "Journal",
+    "journal": "Journal #{{number}}",
+    "temporaryFiles": "暫存檔案"
+  },
+  "size": {
+    "preAllocatedTitle": "已預留 {{originalSize}}，其中 {{allocatedSize}} 可用",
+    "preAllocated": "{{allocatedSize}}（共 {{originalSize}}）",
+    "streamTitle": "串流長度：{{length}} / 配置總量：{{allocatedSize}}"
+  },
+  "tooltip": {
+    "name": "名稱：{{name}}",
+    "type": "類型：<strong>{{type}}</strong>",
+    "entries": "項目：<strong>{{entries}}</strong>",
+    "size": "大小：<strong>{{size}}</strong>"
+  },
+  "table": {
+    "type": "類型",
+    "name": "名稱",
+    "pages": "頁數",
+    "entries": "項目",
+    "dataAndJournals": "資料 + Journal",
+    "temporaryBuffers": "暫存緩衝區",
+    "size": "大小（∑ {{size}}）",
+    "size_total": "總大小（∑ {{size}}）",
+    "percentOfTotal": "佔總量 %",
+    "disabled": "已停用",
+    "loadError": "載入錯誤",
+    "storedInJournalsDirectory": "儲存在 Journal 目錄中"
+  },
+  "loadDatabasesError": "無法載入資料庫"
+}

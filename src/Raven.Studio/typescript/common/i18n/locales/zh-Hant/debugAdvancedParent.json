@@ -1,0 +1,10 @@
+{
+  "tabs": {
+    "threadsRuntime": "執行緒執行階段資訊",
+    "memoryMappedFiles": "記憶體對應檔案",
+    "observerLog": "叢集觀察者日誌",
+    "clusterDebug": "叢集偵錯",
+    "recordTransactionCommands": "錄製交易命令",
+    "replayTransactionCommands": "重播交易命令"
+  }
+}

@@ -1,0 +1,97 @@
+{
+    "pause": "Pause",
+    "resume": "Reprendre",
+    "export": "Exporter",
+    "typesSelector": {
+        "nSelected": " types sélectionnés",
+        "allSelected": "Tous les types"
+    },
+    "sizeFilter": {
+        "requestSize": "Taille de la requête",
+        "responseSize": "Taille de la réponse",
+        "minLabel": "Min (octets)",
+        "minPlaceholder": "Min",
+        "maxLabel": "Max (octets)",
+        "maxPlaceholder": "Max"
+    },
+    "filterPlaceholder": "Filtrer",
+    "showErrorsOnly": "Afficher uniquement les erreurs",
+    "adminLogsInfo": "Pour configurer les logs de Traffic Watch, ouvrez la <a>vue Logs d'administration</a>",
+    "stats": {
+        "button": "Statistiques",
+        "general": "Général",
+        "sourceIps": "IP sources",
+        "httpRequestsTitle": "Nombre de requêtes HTTP <br> (WebSockets inclus)",
+        "httpRequests": "Requêtes HTTP",
+        "tcpOperations": "Opérations TCP",
+        "requestDuration": "Durée des requêtes (HTTP)",
+        "requestDurationTitle": "Percentiles de la durée des requêtes <br> (hors WebSockets, calculés sur les 2048 derniers éléments)",
+        "responseSize": "Taille des réponses (HTTP)",
+        "responseSizeTitle": "Percentiles de la taille des réponses <br> (hors WebSockets, calculés sur les 2048 derniers éléments)",
+        "average": "Moyenne",
+        "minimum": "Minimum",
+        "maximum": "Maximum",
+        "filteredData": "Statistiques affichées sur les données filtrées"
+    },
+    "monitoring": "Suivi (tail -f)",
+    "clear": "Effacer",
+    "columns": {
+        "timestamp": "Timestamp",
+        "source": "Source",
+        "httpStatus": "Statut HTTP",
+        "requestSize": "Taille de la requête",
+        "responseSize": "Taille de la réponse",
+        "databaseName": "Nom de la base de données",
+        "duration": "Durée",
+        "method": "Méthode",
+        "type": "Type",
+        "details": "Détails",
+        "tag": "Tag",
+        "customInfo": "Infos personnalisées",
+        "queryTimings": "Temps d'exécution de la requête",
+        "username": "Nom d'utilisateur"
+    },
+    "durationMs": "{{duration}} ms",
+    "notAvailable": "n/d",
+    "tcpDetails_node": "{{operation}} depuis le nœud {{node}}",
+    "tcpDetails_version": "{{operation}} (version {{version}})",
+    "tcpDetails_nodeAndVersion": "{{operation}} depuis le nœud {{node}} (version {{version}})",
+    "openQueryTimings": "Ouvrir les temps d'exécution de la requête",
+    "runQuery": {
+        "button": "Exécuter la requête",
+        "button_multiple": "Exécuter la requête...",
+        "queryName": "Requête Traffic Watch"
+    },
+    "sourceDetails": {
+        "source": "Source :",
+        "proxy": "Proxy :",
+        "ssoUser": "Utilisateur SSO :",
+        "certificate": "Certificat :",
+        "thumbprint": "Empreinte :"
+    },
+    "sourceCopy": {
+        "source": "Source : {{ip}}",
+        "proxy": "Proxy = {{ip}}",
+        "ssoUser": "Utilisateur SSO = {{identity}}",
+        "certificateName": "Nom du certificat = {{name}}",
+        "certificateThumbprint": "Empreinte du certificat = {{thumbprint}}"
+    },
+    "wellKnownAdminCertificate": "Certificat administrateur connu",
+    "empty": "Aucune entrée pour le moment.",
+    "paused": "Le log Traffic Watch est en pause",
+    "connecting": "Connexion en cours",
+    "bufferFull": "Le buffer de logs est plein.",
+    "clearAllEntries": "Effacer toutes les entrées.",
+    "queryTimingsDialog": {
+        "title": "Temps d'exécution de la requête",
+        "closeTitle": "Cliquez pour fermer",
+        "logScale": "Utiliser l'échelle logarithmique",
+        "close": "Fermer"
+    },
+    "queriesDialog": {
+        "title": "Exécuter la requête",
+        "cancelTitle": "Cliquez pour annuler",
+        "selectQuery": "Sélectionnez une requête à exécuter :",
+        "runTitle": "Cliquez pour exécuter la requête"
+    }
+}

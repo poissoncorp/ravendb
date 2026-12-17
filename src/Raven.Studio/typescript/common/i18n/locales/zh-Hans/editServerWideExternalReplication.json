@@ -1,0 +1,61 @@
+{
+  "licenseRestricted": "当前许可证不支持此功能。<br /><a href='{{upgradeUrl}}' target='_blank'>升级方案</a>即可使用。",
+  "heading_new": "新建服务器级外部复制",
+  "heading_edit": "编辑服务器级外部复制",
+  "cancelTitle": "返回服务器级任务视图",
+  "taskName": "任务名称",
+  "taskNamePlaceholder": "输入服务器级复制任务的名称（可选）",
+  "taskState": "任务状态",
+  "stateEnabled": "已启用",
+  "stateDisabled": "已禁用",
+  "delayTimeTitle": "为任务设置延迟时间",
+  "setDelayTime": "设置复制延迟时间",
+  "delayTime": "延迟时间",
+  "responsibleNodeTitle": "启用后可为任务指定负责节点",
+  "setResponsibleNode": "指定负责节点",
+  "excludeDatabases": {
+    "title": "选择要从服务器级外部复制中排除的数据库",
+    "label": "排除数据库",
+    "placeholder": "选择（或输入）要排除的数据库",
+    "add": "添加数据库",
+    "excludedHeading": "已排除的数据库：",
+    "removeTitle": "移除数据库"
+  },
+  "connectionString": {
+    "label": "连接字符串",
+    "createdPerDatabase": "将为每个数据库自动创建连接字符串。",
+    "sourceNameAsDestination": "源数据库名称将用作目标数据库名称。",
+    "discoveryUrls": "发现 URL",
+    "discoveryUrlPlaceholder": "输入要添加的发现 URL",
+    "addUrl": "添加 URL",
+    "removeUrlTitle": "移除 URL",
+    "testUrlTitle": "测试 URL 连接"
+  },
+  "testConnection": {
+    "success": "已成功连接到节点",
+    "failed": "连接测试失败！",
+    "details_hide": "隐藏详细信息",
+    "details_show": "显示详细信息",
+    "aboutError": "关于此错误",
+    "endpoints": "每个 RavenDB 服务器都有 HTTP 和 TCP 两个端点。HTTP 端点用于系统管理和客户端与服务器之间的 REST 请求，TCP 端点用于服务器之间以及高级的客户端与服务器通信。",
+    "tcpAfterHttp": "只有 HTTP 连接成功后，连接测试才会测试 TCP 端点。",
+    "httpSucceeded": "当前服务器似乎能够通过 HTTP 连接到目标服务器，但通过 TCP 连接失败。",
+    "httpFailed": "当前服务器似乎无法通过 HTTP 连接到目标节点。",
+    "pleaseVerify": "请确认：",
+    "urlCorrect": "URL 正确",
+    "machinesRunning": "RavenDB 和目标机器都已启动并正在运行",
+    "noFirewall": "两台机器上都没有防火墙设置阻止使用该 URL",
+    "noNetworkConfig": "没有任何网络配置阻止通信"
+  },
+  "about": {
+    "serverWideTask": "定义<strong>服务器级外部复制任务</strong>后，会为集群中的每个数据库创建一个持续的外部复制任务。",
+    "excludeItem": "可以选择要从任务中排除的数据库。",
+    "configurationsItem": "服务器级任务中的配置将应用于为每个数据库创建的对应持续任务。",
+    "connectionString": "每个对应数据库任务所用的<strong>连接字符串</strong>由以下内容组成：",
+    "discoveryUrlsItem": "此处提供的发现 URL。",
+    "databaseNameItem": "目标数据库名称与各个源数据库的名称相同。"
+  },
+  "featureAvailability": {
+    "serverWideExternalReplication": "服务器级外部复制"
+  }
+}

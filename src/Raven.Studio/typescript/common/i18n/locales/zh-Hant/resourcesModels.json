@@ -1,0 +1,5 @@
+{
+    "shard": {
+        "name": "分片 #{{shardNumber}}"
+    }
+}

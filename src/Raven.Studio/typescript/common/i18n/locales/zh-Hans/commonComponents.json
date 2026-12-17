@@ -1,0 +1,175 @@
+{
+    "copyToClipboard": "复制到剪贴板",
+    "showLess": "收起",
+    "optional": "（可选）",
+    "activeDatabaseGuard": {
+        "noLongerAvailable": "数据库 <strong>{{databaseName}}</strong> 已不可用"
+    },
+    "aiTokensUsage": {
+        "prompt": "提示词 Token",
+        "completion": "补全 Token",
+        "reasoning": "推理 Token",
+        "cached": "缓存 Token",
+        "total": "已使用 Token 总数"
+    },
+    "selection": {
+        "title": "全选或全不选",
+        "selectAll": "全选",
+        "deselectAll": "取消全选",
+        "resetSelection": "重置选择"
+    },
+    "code": {
+        "language": {
+            "plaintext": "纯文本",
+            "markup": "标记",
+            "clike": "类 C"
+        },
+        "disableWrapping": "禁用自动换行",
+        "enableWrapping": "启用自动换行",
+        "wrap": "换行",
+        "copied": "已复制到剪贴板",
+        "copy": "复制",
+        "runQuery": "运行查询",
+        "changeDatabase": {
+            "title": "切换活动数据库",
+            "message": "此查询适用于 <strong>{{databaseName}}</strong> 数据库。<br/><br/>点击“更改并运行”会将活动数据库切换为 <strong>{{databaseName}}</strong> 并执行查询。",
+            "confirm": "更改并运行"
+        }
+    },
+    "confirmDialog": {
+        "yes": "是"
+    },
+    "counterBadge": {
+        "licenseLimit": "许可证上限：<strong>{{limit}}</strong>"
+    },
+    "databaseGroup": {
+        "status": {
+            "active": "活动",
+            "error": "错误",
+            "catchingUp": "追赶中"
+        },
+        "responsibleNodeTitle": "负责此节点追赶进度的数据库组节点",
+        "error": "错误",
+        "errorDetailsTitle": "点击查看错误详情",
+        "errorDetails": "错误详情",
+        "errorDialogTitle": "节点 {{nodeTag}} 的错误详情"
+    },
+    "dialog": {
+        "close": "关闭"
+    },
+    "durationPicker": {
+        "days": "天",
+        "hours": "小时",
+        "minutes": "分钟",
+        "seconds": "秒"
+    },
+    "expandableList": {
+        "showMore_other": "再显示 {{count}} 项"
+    },
+    "featureNotAvailable": {
+        "badge": "功能不可用",
+        "inYourLicense": "当前许可证不支持此功能。<br/><a>升级方案</a>后即可使用。"
+    },
+    "fileDropzone": {
+        "dropHere_single": "将文件拖放到此处",
+        "dropHere_multiple": "将文件拖放到此处",
+        "tooManyFiles_other": "最多可上传 {{count}} 个文件",
+        "unsupportedFiles": "仅支持 {{extensions}} 文件",
+        "tryAgain": "重试",
+        "dropOrBrowse_single": "将文件拖放到此处，或<link>点击浏览</link>",
+        "dropOrBrowse_multiple": "将文件拖放到此处，或<link>点击浏览</link>",
+        "andMore_other": "另有 {{count}} 项",
+        "changeFile": "更换文件"
+    },
+    "fileUpload": {
+        "heading": "附件",
+        "uploading": "正在上传第 {{position}} 个，共 {{total}} 个",
+        "bytesProgress": "{{loaded}} / {{total}}",
+        "uploadedCount_other": "{{count}} 个已上传",
+        "failedCount_other": "{{count}} 个失败",
+        "skippedCount_other": "{{count}} 个已跳过",
+        "cancelledCount_other": "{{count}} 个已取消",
+        "filesSummary_other": "{{formattedCount}} 个文件 • {{size}}",
+        "clearAll": "全部清除",
+        "remove": "移除 {{name}}",
+        "cancelUpload": "取消上传 {{name}}",
+        "uploadProgress": "{{name}} 的上传进度",
+        "status": {
+            "uploaded": "已上传",
+            "failed": "失败",
+            "cancelled": "已取消",
+            "skipped": "已跳过：附件已存在"
+        },
+        "showAll_other": "显示全部 {{count}} 个文件"
+    },
+    "form": {
+        "hidePassword": "隐藏密码",
+        "showPassword": "显示密码",
+        "enterPath": "输入路径"
+    },
+    "formCollectionsSelect": {
+        "selectedCollections": "已选集合",
+        "allCollections": "所有集合",
+        "placeholder_creatable": "选择集合（或输入新集合）",
+        "placeholder_existing": "选择集合",
+        "addAll": "全部添加",
+        "removeAll": "全部移除",
+        "empty": "未选择集合"
+    },
+    "formEncryption": {
+        "imageAlt": "加密",
+        "title": "静态加密",
+        "keyLabel": "密钥（Base64 编码）",
+        "regenerateKey": "重新生成密钥",
+        "copied": "加密密钥数据已复制到剪贴板",
+        "download": "下载加密密钥",
+        "print": "打印加密密钥",
+        "saveWarning": "请将密钥保存在安全的地方。密钥不会再次显示。丢失此密钥可能导致无法访问数据",
+        "qrCodeInfo": "这是二维码格式的加密密钥，便于复制到移动设备。",
+        "whatsThis": "这是什么？",
+        "savedConfirmation": "我已保存加密密钥",
+        "invalidKey": "加密密钥无效"
+    },
+    "licenseRestrictedBadge": {
+        "productionPlan": "Production 方案可用",
+        "professionalOrAbove": "Professional 及以上许可证可用",
+        "enterprise": "Enterprise 许可证可用",
+        "enterpriseAi": "RavenDB AI 许可证可用"
+    },
+    "licenseRestrictedMessage": {
+        "licensingOptions": "许可选项"
+    },
+    "loadError": {
+        "title": "加载数据时出错"
+    },
+    "loadingView": {
+        "loading": "正在加载"
+    },
+    "locationDistribution": {
+        "seeDetails": "查看详细信息"
+    },
+    "locationSpecificDetails": {
+        "shard": "分片",
+        "shardAlt": "分片编号",
+        "node": "节点",
+        "nodeAlt": "节点标签"
+    },
+    "location": {
+        "node": "节点 {{nodeTag}}",
+        "orchestrator": "协调器",
+        "shard": "分片 {{shardNumber}}"
+    },
+    "namedProgress": {
+        "title_completed": "已处理全部项（{{processed}}）",
+        "title_inProgress": "已处理 {{processed}} 项，共 {{total}} 项（剩余 {{remaining}} 项）"
+    },
+    "runScriptButton": {
+        "keys": {
+            "ctrl": "ctrl",
+            "enter": "enter"
+        }
+    },
+    "splashScreen": {
+        "loading": "正在加载..."
+    }
+}

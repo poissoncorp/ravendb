@@ -1,0 +1,61 @@
+{
+  "licenseRestricted": "現在のライセンスではこの機能を利用できません。<br /><a href='{{upgradeUrl}}' target='_blank'>プランをアップグレード</a>してください。",
+  "heading_new": "新しいサーバー全体の外部レプリケーション",
+  "heading_edit": "サーバー全体の外部レプリケーションを編集",
+  "cancelTitle": "サーバー全体のタスクの画面に戻る",
+  "taskName": "タスク名",
+  "taskNamePlaceholder": "サーバー全体のレプリケーションタスクの名前を入力 (省略可)",
+  "taskState": "タスクの状態",
+  "stateEnabled": "有効",
+  "stateDisabled": "無効",
+  "delayTimeTitle": "タスクの遅延時間を設定します",
+  "setDelayTime": "レプリケーションの遅延時間を設定",
+  "delayTime": "遅延時間",
+  "responsibleNodeTitle": "オンにすると、タスクの担当ノードを設定します",
+  "setResponsibleNode": "担当ノードを設定",
+  "excludeDatabases": {
+    "title": "サーバー全体の外部レプリケーションから除外するデータベースを選択",
+    "label": "除外するデータベース",
+    "placeholder": "除外するデータベースを選択 (または入力)",
+    "add": "データベースを追加",
+    "excludedHeading": "除外されたデータベース:",
+    "removeTitle": "データベースを削除"
+  },
+  "connectionString": {
+    "label": "接続文字列",
+    "createdPerDatabase": "接続文字列はデータベースごとに自動的に作成されます。",
+    "sourceNameAsDestination": "コピー元のデータベース名がコピー先のデータベース名として使用されます。",
+    "discoveryUrls": "検出 URL",
+    "discoveryUrlPlaceholder": "追加する検出 URL を入力",
+    "addUrl": "URL を追加",
+    "removeUrlTitle": "URL を削除",
+    "testUrlTitle": "URL への接続をテスト"
+  },
+  "testConnection": {
+    "success": "ノードに接続しました",
+    "failed": "接続テストに失敗しました。",
+    "details_hide": "詳細を非表示",
+    "details_show": "詳細を表示",
+    "aboutError": "このエラーについて",
+    "endpoints": "RavenDB サーバーには HTTP エンドポイントと TCP エンドポイントの両方があります。HTTP はシステム管理とクライアントサーバー間の REST リクエストに、TCP はサーバー間通信と高度なクライアントサーバー間通信に使用されます。",
+    "tcpAfterHttp": "接続テストでは、HTTP 接続に成功した後でのみ TCP エンドポイントをテストします。",
+    "httpSucceeded": "現在のサーバーは HTTP では接続先のサーバーに接続できましたが、TCP では接続できなかったようです。",
+    "httpFailed": "現在のサーバーは HTTP で接続先のノードに接続できなかったようです。",
+    "pleaseVerify": "次の点を確認してください:",
+    "urlCorrect": "URL が正しい",
+    "machinesRunning": "RavenDB と接続先のマシンの両方が稼働している",
+    "noFirewall": "どちらのマシンにも、その URL の使用をブロックするファイアウォール設定がない",
+    "noNetworkConfig": "通信を妨げるネットワーク設定がない"
+  },
+  "about": {
+    "serverWideTask": "<strong>サーバー全体の外部レプリケーションタスク</strong>を定義すると、クラスター内の各データベースに対して継続的な外部レプリケーションタスクが作成されます。",
+    "excludeItem": "タスクから除外するデータベースを個別に選択できます。",
+    "configurationsItem": "サーバー全体のタスクで設定した内容は、データベースごとに作成される対応する継続タスクに適用されます。",
+    "connectionString": "対応する各データベースのタスクで使用される<strong>接続文字列</strong>は、次の内容で構成されます:",
+    "discoveryUrlsItem": "ここで指定した検出 URL。",
+    "databaseNameItem": "コピー先のデータベース名は、コピー元の各データベース名になります。"
+  },
+  "featureAvailability": {
+    "serverWideExternalReplication": "サーバー全体の外部レプリケーション"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Analisadores em todo o servidor",
+  "addButton": "Adicionar analisador personalizado em todo o servidor",
+  "heading": "Analisadores personalizados em todo o servidor",
+  "loadError": "Não foi possível carregar os analisadores personalizados.",
+  "empty": "Nenhum analisador personalizado em todo o servidor foi definido",
+  "item": {
+    "newNameFallback": "Nome do novo analisador",
+    "saveButton": "Salvar alterações",
+    "discardButton": "Descartar",
+    "nameLabel": "Nome",
+    "namePlaceholder": "Informe o nome do analisador",
+    "loadFromFile": "Carregar de um arquivo"
+  },
+  "about": {
+    "analyzers": "Os <strong>analisadores</strong> são usados pelos índices para dividir os campos do índice em tokens (termos).<br/>O analisador define como o campo é tokenizado.<br/>Ao consultar um índice, esses termos definem os critérios de pesquisa e filtram os resultados da consulta.",
+    "inThisView": "<strong>Nesta tela</strong>, você pode adicionar seus próprios analisadores, além dos que já acompanham o RavenDB. Os analisadores personalizados adicionados aqui podem ser usados por índices de TODOS os bancos de dados do cluster.",
+    "provideCode": "Informe o código <code>C#</code> no editor ou carregue-o de um arquivo.",
+    "nameItem": "O nome do analisador deve ser igual ao nome da classe do analisador no seu código.",
+    "inheritItem": "Herde de <code>Lucene.Net.Analysis.Analyzer</code>",
+    "compilableItem": "O código deve ser compilável e incluir todas as instruções <code>using</code> necessárias.",
+    "docsLink": "Documentação - Analisadores personalizados"
+  },
+  "featureAvailability": {
+    "serverWide": "Analisadores personalizados em todo o servidor"
+  }
+}

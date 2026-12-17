@@ -1,0 +1,56 @@
+{
+  "licenseRestricted": "Sua licença atual não oferece suporte a este recurso.<br /><a href='{{upgradeUrl}}' target='_blank'>Faça upgrade do plano</a> para ter acesso.",
+  "heading_new": "Nova replicação externa",
+  "heading_edit": "Editar replicação externa",
+  "cancelTitle": "Voltar para a tela de tarefas em andamento",
+  "taskName": "Nome da tarefa",
+  "taskNamePlaceholder": "Informe um nome descritivo para a tarefa de replicação (opcional)",
+  "taskState": "Estado da tarefa",
+  "stateEnabled": "Ativada",
+  "stateDisabled": "Desativada",
+  "delayTimeTitle": "Ative para definir um tempo de atraso para a tarefa",
+  "setDelayTime": "Definir tempo de atraso da replicação",
+  "delayTime": "Tempo de atraso",
+  "responsibleNodeTitle": "Ative para definir um nó responsável pela tarefa",
+  "responsibleNodeNotSupportedSharded": "Sem suporte em bancos de dados com sharding",
+  "setResponsibleNode": "Definir nó responsável",
+  "createNewConnectionString": "Criar uma nova string de conexão do RavenDB",
+  "connectionString": {
+    "label": "String de conexão",
+    "noneDefinedTitle": "Nenhuma string de conexão foi definida",
+    "select": "Selecione uma string de conexão",
+    "destinationDb": "Banco de dados de destino:",
+    "noneDefinedYet": "Nenhuma string de conexão foi definida ainda"
+  },
+  "testConnection": {
+    "success": "Conexão com o nó estabelecida",
+    "failed": "O teste de conexão falhou.",
+    "details_hide": "ocultar detalhes",
+    "details_show": "mostrar detalhes",
+    "aboutError": "Sobre este erro",
+    "endpoints": "Cada servidor RavenDB tem endpoints HTTP e TCP. O primeiro é usado para o gerenciamento do sistema e para as requisições REST entre cliente e servidor; o segundo, para a comunicação entre servidores e a comunicação avançada entre cliente e servidor.",
+    "tcpAfterHttp": "O teste só verifica o endpoint TCP depois de uma conexão HTTP bem-sucedida.",
+    "httpSucceeded": "Parece que o servidor atual conseguiu se conectar ao servidor desejado por HTTP, mas não por TCP.",
+    "httpFailed": "Parece que o servidor atual não conseguiu se conectar ao nó desejado por HTTP.",
+    "pleaseVerify": "Verifique se:",
+    "urlCorrect": "A URL está correta",
+    "machinesRunning": "O RavenDB e a máquina de destino estão em execução",
+    "noFirewall": "Nenhuma configuração de firewall em qualquer uma das máquinas bloqueia o uso dessa URL",
+    "noNetworkConfig": "Nenhuma configuração de rede impede a comunicação"
+  },
+  "about": {
+    "task": "Agende uma tarefa em andamento de <strong>replicação externa</strong> para manter uma réplica ativa dos seus dados em outro banco de dados RavenDB, em outro cluster.",
+    "failoverItem": "A réplica pode servir como solução de failover caso o cluster de origem fique fora do ar.",
+    "whatIsReplicated": "O que é replicado:",
+    "documentsItem": "Os documentos e os dados relacionados a eles (anexos, revisões, contadores, séries temporais).",
+    "clusterItemsItem": "Itens do servidor e do cluster (por ex., índices, identidades, itens de Compare Exchange, definições de tarefas em andamento etc.) NÃO são replicados.",
+    "taskDefinition": "A definição da tarefa inclui:",
+    "connectionStringItem": "Uma string de conexão para o banco de dados de destino, com as URLs dos servidores do cluster de destino.",
+    "delayItem": "Um tempo de atraso opcional para a replicação dos dados.",
+    "responsibleNodeItem": "É possível definir um nó responsável por esta tarefa.",
+    "docsLink": "Documentação - Replicação externa"
+  },
+  "featureAvailability": {
+    "externalReplication": "Replicação externa"
+  }
+}

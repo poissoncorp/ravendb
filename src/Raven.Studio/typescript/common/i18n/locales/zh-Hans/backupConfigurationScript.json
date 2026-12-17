@@ -1,0 +1,8 @@
+{
+    "exec": "Exec",
+    "execPlaceholder": "可执行文件路径",
+    "arguments": "参数",
+    "argumentsPlaceholder": "传递给 Exec 的命令行参数",
+    "timeout": "超时",
+    "msAddon": "ms"
+}

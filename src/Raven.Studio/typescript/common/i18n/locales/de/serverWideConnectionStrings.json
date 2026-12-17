@@ -1,0 +1,20 @@
+{
+    "title": "Serverweite Connection-Strings",
+    "loadError": "Die serverweiten Connection-Strings konnten nicht geladen werden.",
+    "addButton": "Serverweiten Connection-String hinzufügen",
+    "empty": "Es wurden keine serverweiten Connection-Strings definiert",
+    "about": {
+        "heading": "Über diese Ansicht",
+        "description": "Weitere Informationen zu dieser Funktion",
+        "manageItem": "In dieser Ansicht verwalten Sie serverweite Connection-Strings auf Cluster-Ebene.",
+        "propagationItem": "<strong>Serverweite Connection-Strings</strong> werden automatisch an ALLE Datenbanken im Cluster weitergegeben, sofern keine Datenbanken ausgeschlossen sind.",
+        "ongoingTasksItem": "Laufende Tasks einer Datenbank können die serverweiten Connection-Strings verwenden, die dieser Datenbank zur Verfügung stehen.",
+        "deleteItem": "Connection-Strings, die von laufenden Tasks verwendet werden, können nicht gelöscht werden.",
+        "exportItem": "Serverweite Connection-Strings sind weder im Export einer Datenbank noch in der Wiederherstellung aus einem Backup enthalten.",
+        "overviewDocsLink": "Dokumentation - Übersicht zu Connection-Strings",
+        "serverWideDocsLink": "Dokumentation - Serverweite Connection-Strings"
+    },
+    "featureAvailability": {
+        "serverWide": "Serverweite Connection-Strings"
+    }
+}

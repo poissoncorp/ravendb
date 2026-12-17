@@ -1,0 +1,158 @@
+{
+  "title": "Schéma de document",
+  "selectActions": {
+    "selectAllTitle": "Tout sélectionner ou ne rien sélectionner",
+    "selectAll": "Tout sélectionner",
+    "selected_one": "<strong>{{count}}</strong> sélectionné",
+    "selected_many": "<strong>{{count}}</strong> sélectionnés",
+    "selected_other": "<strong>{{count}}</strong> sélectionnés",
+    "runTest": "Lancer le test",
+    "setStateTitle": "Définir l'état (activé/désactivé) des schémas de document sélectionnés",
+    "setState": "Définir l'état",
+    "playgroundTitle": "Ouvrir le Playground pour tester des schémas d'exemple sur les documents existants",
+    "playground": "Playground de schémas",
+    "globalToggle_enable": "Activer la validation des schémas",
+    "globalToggle_disable": "Désactiver la validation des schémas"
+  },
+  "globalConfirm": {
+    "title_enable": "Activer la validation des schémas globalement ?",
+    "title_disable": "Désactiver la validation des schémas globalement ?",
+    "message_enable": "La validation des schémas sera <b>activée globalement</b> pour toutes les collections de la base de données. Les documents seront validés par rapport à leurs schémas. Si la validation d'un schéma a été <b>désactivée individuellement</b>, vous devrez l'<b>activer manuellement</b>. Le paramètre global ne remplace pas la configuration propre à chaque schéma.",
+    "message_disable": "La validation des schémas sera désactivée pour toutes les collections de la base de données. Les documents ne seront plus validés par rapport à leurs schémas."
+  },
+  "filter": {
+    "collectionLabel": "Filtrer par collection",
+    "collectionPlaceholder": "Toutes les collections",
+    "stateLabel": "Filtrer par état",
+    "all": "Tous"
+  },
+  "status": {
+    "enabled": "Activé",
+    "disabled": "Désactivé"
+  },
+  "actions": {
+    "enable": "Activer",
+    "disable": "Désactiver"
+  },
+  "list": {
+    "addNewTitle": "Cliquez pour ajouter un schéma pour une collection",
+    "addNew": "Ajouter",
+    "heading": "Schémas de document par collection",
+    "headingInfo": "Définissez et gérez les schémas JSON de chaque collection",
+    "loadError": "Impossible de charger les schémas de document. Veuillez réessayer plus tard.",
+    "empty": "Aucun schéma de document par collection."
+  },
+  "item": {
+    "testUnsavedPopover": "Le schéma doit être enregistré pour pouvoir être testé sur les documents existants.",
+    "testTitle": "Cliquez pour tester ce schéma sur les documents existants",
+    "saveTitle": "Enregistrer les modifications de ce schéma",
+    "editTitle": "Modifier ce schéma",
+    "discardTitle": "Annuler les modifications de ce schéma",
+    "discard": "Annuler",
+    "deleteTitle": "Supprimer ce schéma",
+    "readOnlyLabel": "Schéma de document (lecture seule)",
+    "collectionLabel": "Collection",
+    "collectionPlaceholder": "Sélectionnez une collection (ou saisissez-en une nouvelle)",
+    "schemaLabel": "Schéma de document",
+    "schemaInfo": "Modifiez le schéma JSON des documents de la collection",
+    "newTitle": "Nouveau schéma de collection"
+  },
+  "validation": {
+    "collectionExists": "Un schéma existe déjà pour cette collection",
+    "invalidJson": "JSON non valide",
+    "notJsonSchema": "Le JSON ne respecte pas la spécification JSON Schema",
+    "missingPropertiesOrType": "Le schéma doit définir 'properties' ou 'type'",
+    "invalidJsonSchema": "JSON Schema non valide : {{message}}"
+  },
+  "deleteModal": {
+    "titleBulk_one": "Supprimer les schémas de <b>{{count}}</b> collection ?",
+    "titleBulk_many": "Supprimer les schémas de <b>{{count}}</b> collections ?",
+    "titleBulk_other": "Supprimer les schémas de <b>{{count}}</b> collections ?",
+    "title": "Supprimer le schéma de <b>{{name}}</b> ?",
+    "messageBulk": "Les schémas JSON des collections sélectionnées seront définitivement supprimés. Cette action est irréversible.",
+    "message": "Le schéma JSON de la collection {{name}} sera définitivement supprimé. Cette action est irréversible.",
+    "confirmQuestion": "Voulez-vous continuer ?",
+    "close": "Fermer",
+    "deleteSchema": "Oui, supprimer le schéma",
+    "deleteSchemas": "Oui, supprimer les schémas"
+  },
+  "operationConfirm": {
+    "enableTitle": "Vous êtes sur le point d'<strong>activer</strong> les schémas de document suivants",
+    "enableSkipping": "Les schémas déjà activés sont ignorés",
+    "disableTitle": "Vous êtes sur le point de <strong>désactiver</strong> les schémas de document suivants",
+    "disableSkipping": "Les schémas déjà désactivés sont ignorés"
+  },
+  "about": {
+    "defineSchema": "Cette vue permet de définir un <strong>schéma JSON par collection</strong> selon le <a>format JSON Schema</a> standard.",
+    "enforced": "La validation des documents selon le schéma défini est <strong>appliquée</strong> dans les cas suivants :",
+    "enforcedSession": "Insertion de documents via une <i>session</i> ou une <i>insertion en masse</i> : les documents non valides sont rejetés.",
+    "enforcedPatch": "Insertion de documents via un <i>patch par requête</i> : l'opération s'arrête dès qu'un document non valide est rencontré.",
+    "enforcedImport": "Importation d'une base de données : les documents non valides sont ignorés.",
+    "enforcedEtl": "Tâche ETL RavenDB : si la tâche génère des documents non valides pour la base de données de destination, le lot entier est rejeté et la tâche entre dans une boucle de nouvelles tentatives jusqu'à ce que le problème soit résolu.",
+    "bypassed": "La validation est <strong>contournée</strong> (ignorée) dans les cas suivants :",
+    "bypassedInternalReplication": "Réplication interne",
+    "bypassedExternalReplication": "Réplication externe",
+    "bypassedRestore": "Restauration d'une base de données à partir d'une sauvegarde",
+    "keywords": "RavenDB valide la plupart des mots-clés standard de JSON Schema, <strong>sauf</strong> :",
+    "keywordsUnevaluated": "Le mot-clé <code>unevaluatedProperties</code> n'est pas validé.",
+    "keywordsRecursive": "Les références récursives ne sont pas prises en charge.",
+    "enableDisable": "Une fois les schémas définis, vous pouvez activer ou désactiver la validation par collection, ou globalement pour toutes les collections, depuis cette vue.",
+    "revisionsNote": "Remarque : il est impossible de rétablir des documents à des révisions antérieures si un schéma de validation est défini et activé pour leur collection.",
+    "playground": "Pour tester un schéma JSON sans l'enregistrer, utilisez le <strong>Playground de schémas</strong>."
+  },
+  "featureAvailability": {
+    "schemaValidation": "Validation des schémas"
+  },
+  "syntaxHelp": "Exemple de schéma pour un document de la collection <code>Employees</code> :",
+  "playground": {
+    "title": "Playground de schémas de document",
+    "intro": "Créez et testez rapidement des schémas sur vos documents sans toucher aux schémas enregistrés.<br/> Le Playground de schémas est un espace de travail temporaire où vous pouvez essayer des schémas en toute sécurité.",
+    "runTest": "Lancer le test",
+    "addNew": "Ajouter",
+    "heading": "Schémas de document d'exemple par collection",
+    "headingInfo": "Définissez des schémas d'exemple à tester sur les documents existants",
+    "sampleName": "Schéma de document d'exemple {{number}}",
+    "collectionLabel": "Collection",
+    "collectionPlaceholder": "Sélectionnez une collection",
+    "schemaLabel": "Schéma de document",
+    "schemaInfo": "Saisissez un schéma JSON à tester sur la collection sélectionnée. Il ne sera pas enregistré et ne modifiera pas les schémas existants.",
+    "about": {
+      "test": "Dans ce Playground, vous pouvez tester la validité de vos documents par rapport à des schémas JSON d'exemple.",
+      "safe": "Cet espace de travail est temporaire et sans risque. Aucune modification n'est apportée à vos documents ni à vos schémas enregistrés.",
+      "steps": "Définissez un ou plusieurs schémas d'exemple par collection, lancez le test et consultez les erreurs de validation éventuelles."
+    }
+  },
+  "validationTest": {
+    "title": "Test du schéma de validation",
+    "running": "Test du schéma de validation en cours...",
+    "documentsTested_one": "{{validated}} / {{count}} document testé",
+    "documentsTested_many": "{{validated}} / {{count}} documents testés",
+    "documentsTested_other": "{{validated}} / {{count}} documents testés",
+    "unexpectedError": "Une erreur inattendue s'est produite pendant la validation.",
+    "aboutToTest": "Vous êtes sur le point de tester vos documents par rapport au schéma d'exemple des collections suivantes :",
+    "invalidFound_one": "<b>{{count}} document non valide</b> a été trouvé d'après les schémas d'exemple.",
+    "invalidFound_many": "<b>{{count}} documents non valides</b> ont été trouvés d'après les schémas d'exemple.",
+    "invalidFound_other": "<b>{{count}} documents non valides</b> ont été trouvés d'après les schémas d'exemple.",
+    "allValid": "<success><icon/><b>Tous les documents sont valides</b></success> par rapport aux schémas d'exemple. Aucune erreur trouvée.",
+    "collectionAllValid": "Tous valides",
+    "collectionInvalid_one": "{{count}} non valide",
+    "collectionInvalid_many": "{{count}} non valides",
+    "collectionInvalid_other": "{{count}} non valides",
+    "outOfDocuments_one": "(sur {{count}} document)",
+    "outOfDocuments_many": "(sur {{count}} documents)",
+    "outOfDocuments_other": "(sur {{count}} documents)",
+    "documentCount_one": "({{count}}) document",
+    "documentCount_many": "({{count}}) documents",
+    "documentCount_other": "({{count}}) documents",
+    "testSettings": "Paramètres du test",
+    "testSettingsInfo": "Indiquez le nombre maximal de documents et la durée d'exécution, ou laissez vide pour ne pas limiter.",
+    "maxDocumentsLabel": "Nombre maximal de documents à analyser (par collection)",
+    "maxDocumentsAddon": "documents",
+    "maxErrorsLabel": "Nombre maximal de messages d'erreur à renvoyer (par collection)",
+    "maxErrorsAddon": "erreurs",
+    "unlimitedPlaceholder": "p. ex. 1000 (par défaut : illimité)",
+    "abort": "Abandonner l'opération",
+    "runTest": "Lancer le test",
+    "errorMessageColumn": "Message d'erreur"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "addNode": {
+    "nodeTagPattern": "La etiqueta del nodo solo puede contener letras mayúsculas."
+  },
+  "graph": {
+    "state": {
+      "waiting": "EN ESPERA",
+      "passive": "PASSIVE",
+      "voting": "VOTANDO"
+    }
+  },
+  "node": {
+    "osName32Bit": "{{name}} de 32 bits",
+    "osTooltip": {
+      "name": "Nombre del SO: <strong>{{name}}</strong>",
+      "version": "Versión: <strong>{{version}}</strong>",
+      "buildVersion_kernel": "Versión del kernel: <strong>{{version}}</strong>",
+      "buildVersion_build": "Versión de compilación: <strong>{{version}}</strong>"
+    },
+    "memoryTooltip": "Límite de la licencia en un solo nodo.<br> No se aplica a los archivos mapeados en memoria que administra el sistema operativo.",
+    "state": {
+      "waiting": "En espera",
+      "passive": "Passive",
+      "voting": "Votando",
+      "active": "Activo",
+      "error": "Error"
+    }
+  }
+}

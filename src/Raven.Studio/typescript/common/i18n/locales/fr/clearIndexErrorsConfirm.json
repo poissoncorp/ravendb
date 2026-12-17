@@ -1,0 +1,14 @@
+{
+    "title_all": "Effacer les erreurs de TOUS les index ?",
+    "title_single": "Effacer les erreurs de l'index ?",
+    "title_multiple": "Effacer les erreurs des index ?",
+    "subTitle_all": "Les erreurs de TOUS les index seront effacées",
+    "subTitle_single": "Vous effacez les erreurs de cet index :",
+    "subTitleMultiple_one": "Vous effacez les erreurs de <strong>{{count}}</strong> index :",
+    "subTitleMultiple_many": "Vous effacez les erreurs de <strong>{{count}}</strong> index :",
+    "subTitleMultiple_other": "Vous effacez les erreurs de <strong>{{count}}</strong> index :",
+    "errorStateInfo": "Les erreurs d'indexation actuelles seront effacées,<br />mais un index à l'état Erreur ne repassera pas à l'état Normal.",
+    "clearButton": "Oui, effacer les erreurs",
+    "clearSucceeded": "Les erreurs d'indexation ont été effacées.",
+    "clearFailed": "Impossible d'effacer les erreurs des index ({{failed}} échecs sur {{total}})"
+}

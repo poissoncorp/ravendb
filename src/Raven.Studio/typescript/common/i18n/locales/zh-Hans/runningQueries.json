@@ -1,0 +1,25 @@
+{
+  "filterPlaceholder": "按索引名称或查询筛选",
+  "databasesSelector": {
+    "nSelected": " 个数据库已选择",
+    "allSelected": "已选择所有数据库"
+  },
+  "monitoring": "监控（tail -f）",
+  "columns": {
+    "abort": "中止",
+    "abortTitle": "中止此查询",
+    "databaseName": "数据库名称",
+    "indexName": "索引名称",
+    "duration": "持续时间",
+    "streaming": "流式传输",
+    "query": "查询",
+    "details": "详细信息"
+  },
+  "durationMs": "{{duration}} 毫秒",
+  "empty": "目前没有正在运行的查询。",
+  "abortConfirm": {
+    "title": "中止查询",
+    "message": "确定要中止索引 {{indexName}} 的查询吗？"
+  },
+  "aborting": "正在中止查询"
+}

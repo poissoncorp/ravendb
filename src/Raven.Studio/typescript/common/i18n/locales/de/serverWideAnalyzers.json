@@ -1,0 +1,27 @@
+{
+    "title": "Serverweite Analyzer",
+    "addButton": "Serverweiten benutzerdefinierten Analyzer hinzufügen",
+    "heading": "Serverweite benutzerdefinierte Analyzer",
+    "loadError": "Die benutzerdefinierten Analyzer konnten nicht geladen werden.",
+    "empty": "Es wurden keine serverweiten benutzerdefinierten Analyzer definiert",
+    "item": {
+        "newNameFallback": "Name des neuen Analyzers",
+        "saveButton": "Änderungen speichern",
+        "discardButton": "Verwerfen",
+        "nameLabel": "Name",
+        "namePlaceholder": "Name des Analyzers eingeben",
+        "loadFromFile": "Aus Datei laden"
+    },
+    "about": {
+        "analyzers": "<strong>Analyzer</strong> werden von Indizes verwendet, um Indexfelder in Tokens (Terme) zu zerlegen.<br/>Der Analyzer legt fest, wie das Feld in Tokens zerlegt wird.<br/>Bei einer Abfrage an einen Index dienen diese Terme als Suchkriterien und filtern die Abfrageergebnisse.",
+        "inThisView": "<strong>In dieser Ansicht</strong> können Sie zusätzlich zu den mitgelieferten Analyzern von RavenDB eigene Analyzer hinzufügen. Die hier hinzugefügten benutzerdefinierten Analyzer können von Indizes in ALLEN Datenbanken Ihres Clusters verwendet werden.",
+        "provideCode": "Geben Sie <code>C#</code>-Code im Editor ein oder laden Sie ihn aus einer Datei hoch.",
+        "nameItem": "Der Name des Analyzers muss mit dem Klassennamen des Analyzers in Ihrem Code übereinstimmen.",
+        "inheritItem": "Erbt von <code>Lucene.Net.Analysis.Analyzer</code>",
+        "compilableItem": "Der Code muss kompilierbar sein und alle erforderlichen <code>using</code>-Anweisungen enthalten.",
+        "docsLink": "Dokumentation - Benutzerdefinierte Analyzer"
+    },
+    "featureAvailability": {
+        "serverWide": "Serverweite benutzerdefinierte Analyzer"
+    }
+}

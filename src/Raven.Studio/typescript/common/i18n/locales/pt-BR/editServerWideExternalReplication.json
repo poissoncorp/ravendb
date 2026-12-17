@@ -1,0 +1,61 @@
+{
+  "licenseRestricted": "Sua licença atual não oferece suporte a este recurso.<br /><a href='{{upgradeUrl}}' target='_blank'>Faça upgrade do plano</a> para acessá-lo.",
+  "heading_new": "Nova replicação externa em todo o servidor",
+  "heading_edit": "Editar replicação externa em todo o servidor",
+  "cancelTitle": "Voltar para a tela de tarefas em todo o servidor",
+  "taskName": "Nome da tarefa",
+  "taskNamePlaceholder": "Informe um nome para a tarefa de replicação em todo o servidor (opcional)",
+  "taskState": "Estado da tarefa",
+  "stateEnabled": "Ativada",
+  "stateDisabled": "Desativada",
+  "delayTimeTitle": "Definir um tempo de atraso para a tarefa",
+  "setDelayTime": "Definir tempo de atraso da replicação",
+  "delayTime": "Tempo de atraso",
+  "responsibleNodeTitle": "Ative para definir um nó responsável pela tarefa",
+  "setResponsibleNode": "Definir nó responsável",
+  "excludeDatabases": {
+    "title": "Selecione os bancos de dados a excluir da replicação externa em todo o servidor",
+    "label": "Excluir bancos de dados",
+    "placeholder": "Selecione (ou informe) um banco de dados a excluir",
+    "add": "Adicionar banco de dados",
+    "excludedHeading": "Bancos de dados excluídos:",
+    "removeTitle": "Remover banco de dados"
+  },
+  "connectionString": {
+    "label": "String de conexão",
+    "createdPerDatabase": "Uma string de conexão será criada automaticamente para cada banco de dados.",
+    "sourceNameAsDestination": "O nome do banco de dados de origem será usado como banco de dados de destino.",
+    "discoveryUrls": "URLs de descoberta",
+    "discoveryUrlPlaceholder": "Informe a URL de descoberta a adicionar",
+    "addUrl": "Adicionar URL",
+    "removeUrlTitle": "Remover URL",
+    "testUrlTitle": "Testar a conexão com a URL"
+  },
+  "testConnection": {
+    "success": "A conexão com o nó foi estabelecida.",
+    "failed": "O teste de conexão falhou!",
+    "details_hide": "ocultar detalhes",
+    "details_show": "mostrar detalhes",
+    "aboutError": "Sobre este erro",
+    "endpoints": "Cada servidor RavenDB tem endpoints HTTP e TCP. O primeiro é usado no gerenciamento do sistema e nas requisições REST entre cliente e servidor; o segundo, na comunicação entre servidores e na comunicação avançada entre cliente e servidor.",
+    "tcpAfterHttp": "O teste testa o endpoint TCP somente depois de uma conexão HTTP bem-sucedida.",
+    "httpSucceeded": "Parece que o servidor atual conseguiu se conectar ao servidor desejado por HTTP, mas não por TCP.",
+    "httpFailed": "Parece que o servidor atual não conseguiu se conectar ao nó desejado por HTTP.",
+    "pleaseVerify": "Verifique se:",
+    "urlCorrect": "A URL está correta",
+    "machinesRunning": "O RavenDB e a máquina de destino estão em execução",
+    "noFirewall": "Nenhuma configuração de firewall em nenhuma das máquinas bloqueia o uso dessa URL",
+    "noNetworkConfig": "Nenhuma configuração de rede impede a comunicação"
+  },
+  "about": {
+    "serverWideTask": "Definir uma <strong>tarefa de replicação externa em todo o servidor</strong> cria uma tarefa de replicação externa em andamento para cada banco de dados do cluster.",
+    "excludeItem": "Você pode selecionar bancos de dados específicos para excluir da tarefa.",
+    "configurationsItem": "As configurações da tarefa em todo o servidor são aplicadas à tarefa em andamento correspondente criada para cada banco de dados.",
+    "connectionString": "A <strong>string de conexão</strong> usada na tarefa de cada banco de dados será composta por:",
+    "discoveryUrlsItem": "As URLs de descoberta informadas aqui.",
+    "databaseNameItem": "O nome do banco de dados de destino será o nome de cada banco de dados de origem."
+  },
+  "featureAvailability": {
+    "serverWideExternalReplication": "Replicação externa em todo o servidor"
+  }
+}

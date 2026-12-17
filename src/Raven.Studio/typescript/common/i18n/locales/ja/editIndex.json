@@ -1,0 +1,365 @@
+{
+ "heading_new": "新しいインデックス",
+ "heading_edit": "インデックスを編集",
+ "toolbar": {
+  "cancelTitle": "インデックスの一覧に戻ります",
+  "clone": "複製",
+  "cloneTitle": "このインデックスを複製します",
+  "cloneTitle_databaseLimitReached": "データベースあたりの静的インデックス数が、ライセンスで許可されている上限に達しました。",
+  "cloneTitle_clusterLimitReached": "クラスターあたりの静的インデックス数が、ライセンスで許可されている上限に達しました。",
+  "copyCSharp": "C# をコピー",
+  "copyCSharpTitle": "インデックスの C# コードをコピーします",
+  "cSharpDefinitionTitle": "C# のインデックス定義",
+  "query": "クエリ",
+  "queryTitle": "インデックスをクエリします",
+  "terms": "ターム",
+  "termsTitle": "インデックスのタームに移動します",
+  "advanced": "詳細",
+  "dump": "ダンプ",
+  "dumpTitle": "Lucene インデックスの生ファイルをダンプします",
+  "optimize": "最適化",
+  "optimizeTitle": "Lucene インデックスファイルを最適化します",
+  "convertToStatic": "静的インデックスに変換",
+  "convertToStaticTitle": "静的インデックスに変換します",
+  "deleteIndexTitle": "インデックスを削除: {{name}}",
+  "deleteThisIndexTitle": "このインデックスを削除します"
+ },
+ "history": {
+  "button": "インデックスの履歴",
+  "viewHistoryTitle": "このインデックスの履歴を表示します",
+  "viewClonedFromHistoryTitle": "複製元のインデックスの履歴を表示します",
+  "creationTime": "インデックスの作成日時",
+  "utc": "UTC:",
+  "relative": "相対:",
+  "clickToLoad": "クリックしてこのインデックスのリビジョンを読み込みます",
+  "loadIndex": "インデックスを読み込む",
+  "loadIndexTitle": "このインデックスのリビジョンの完全な定義を読み込みます",
+  "toggleDropdown": "ドロップダウンを切り替え",
+  "loadMapAndReduce": "Map と Reduce のみ読み込む",
+  "loadMapAndReduceTitle": "Map と Reduce のメソッドのみ読み込みます",
+  "definitionPreview": "インデックス定義のプレビュー",
+  "createdBy": "作成者:",
+  "rollingDeploymentStats": "ローリングデプロイの統計",
+  "columns": {
+   "node": "ノード",
+   "started": "開始",
+   "finished": "終了",
+   "duration": "所要時間"
+  },
+  "notAvailable": "なし"
+ },
+ "messages": {
+  "loadIndexFailed": "インデックス {{indexName}} を読み込めませんでした",
+  "indexNotFound": "インデックス {{indexName}} が見つかりませんでした"
+ },
+ "mergeSuggestion": "次のインデックスをマージする新しいインデックスの提案です。<br />{{indexes}}<br />保存する前にインデックス定義を確認してください。<br />保存後、次のダイアログに削除できる元のインデックスが一覧表示されます。",
+ "indexName": {
+  "title": "インデックス名",
+  "placeholder": "インデックス名を入力",
+  "alreadyUsed": "既存のインデックスですでに使用されています。"
+ },
+ "deploymentMode": {
+  "title": "デプロイモード",
+  "databaseDefault_rolling": "データベースの既定 (ローリング: 1 ノードずつ)",
+  "databaseDefault_parallel": "データベースの既定 (並列: すべてのノードで同時)",
+  "rolling": "ローリング (1 ノードずつ)",
+  "parallel": "並列 (すべてのノードで同時)"
+ },
+ "syntax": "構文",
+ "format": "整形",
+ "maps": {
+  "title": "Map",
+  "removeTitle": "この Map をインデックスから削除します",
+  "add": "Map を追加"
+ },
+ "reduce": {
+  "title": "Reduce",
+  "removeTitle": "Reduce 関数をインデックスから削除します",
+  "add": "Reduce を追加",
+  "outputToCollection": "Reduce 結果をコレクションに出力",
+  "outputToCollectionInfo": "Reduce 結果は、指定したコレクション名のもとに作成されるドキュメントに保存されます。",
+  "collectionNamePlaceholder": "Reduce 結果コレクションの名前を入力",
+  "createReferences": "結果コレクションへの参照を作成",
+  "createReferencesInfo": {
+   "referenceCollection": "上記の<i>Reduce 結果コレクション</i>を参照するドキュメントを持つ<i>参照コレクション</i>が作成されます。",
+   "customize": "コレクション名と参照ドキュメントの ID パターンは、以下でカスタマイズできます。"
+  },
+  "referencePattern": "参照ドキュメントの ID パターン",
+  "referencePatternPlaceholder": "参照ドキュメントの ID パターンを入力",
+  "referencePatternInfo": {
+   "usage": "入力した<strong>パターン</strong>は、参照コレクションのドキュメントの ID の作成に使われます。",
+   "example": "パターンには、インデックスフィールドと固定テキストを自由に組み合わせて指定できます。<br>例: <strong>{{example}}</strong>"
+  },
+  "referenceCollectionName": "参照ドキュメントのコレクション名",
+  "referenceCollectionNamePlaceholder": "参照ドキュメントのコレクション名を入力 (任意)",
+  "referenceCollectionNameInfo": {
+   "enterName": "参照ドキュメントのコレクションの名前を入力します。",
+   "defaultName": "<strong>既定の名前</strong>: <strong>{{defaultName}}</strong>"
+  }
+ },
+ "tabs": {
+  "fields": "フィールド",
+  "configuration": "構成",
+  "archivedData": "アーカイブ済みデータ",
+  "additionalAssemblies": "追加のアセンブリ",
+  "additionalSources": "追加のソース",
+  "schemaDefinitions": "スキーマ定義"
+ },
+ "fields": {
+  "addField": "フィールドを追加",
+  "addCompoundField": "複合フィールドを追加",
+  "compoundFieldsCoraxOnly": "複合フィールドは Corax 検索エンジンでのみ利用できます。",
+  "vectorSearchCoraxOnly": "ベクトル検索は Corax 検索エンジンでのみ利用できます。",
+  "changeToCorax": "Corax に変更",
+  "changedToCorax": "インデックスの検索エンジンを Corax に変更しました",
+  "addDefaultFieldOptions": "既定のフィールドオプションを追加",
+  "duplicateNames": "フィールド名が重複しています",
+  "compoundFieldsIgnored": "<code>Lucene</code> 検索エンジンでは、定義済みの<code>複合フィールド</code>はすべて無視されます。",
+  "compoundFields": "複合フィールド",
+  "empty": "フィールドが追加されていません"
+ },
+ "compoundField": {
+  "firstFieldPlaceholder": "1 つ目のフィールド名",
+  "secondFieldPlaceholder": "2 つ目のフィールド名"
+ },
+ "fieldOptions": {
+  "defaultFieldOptions": "既定のフィールドオプション",
+  "fieldNamePlaceholder": "フィールド名",
+  "switchToRegularTitle": "クリックして通常のフィールド構成に戻します",
+  "setVectorPropertiesTitle": "クリックしてベクトルフィールドのプロパティを設定します",
+  "configureVectorField": "ベクトルフィールドを構成",
+  "advanced": "詳細",
+  "removeTitle": "このフィールドをインデックスから削除します",
+  "store": "保存",
+  "storeInfo": {
+   "title": "フィールドをインデックスに保存する必要があるか確認してください。",
+   "notNecessary": "インデックスをクエリするときにフィールドで絞り込むために、<strong>フィールドを保存する必要はありません</strong>。",
+   "fullTextSearch": "フィールドを保存しなくても、全文検索は利用できます。",
+   "onlyWhen": "<strong>フィールドを保存するのは</strong>、インデックス作成時に値を計算し、<br>クエリ時にその値をプロジェクションで使いたい場合のみにしてください。",
+   "disadvantage": "デメリット:",
+   "indexSizeIncrease": "ディスク上のインデックスのサイズが増えます (フィールドの値がインデックスに保存されるため)。",
+   "advantage": "メリット:",
+   "fetchedFromIndex": "値がドキュメントストアではなく、インデックスから直接取得されます。",
+   "tutorial": "保存に関するチュートリアル"
+  },
+  "yes": "はい",
+  "no": "いいえ",
+  "fullTextSearch": "全文検索",
+  "highlighting": "ハイライト",
+  "suggestions": "サジェスト",
+  "spatial": "空間",
+  "type": "種類",
+  "strategy": "方式",
+  "radiusUnits": "半径の単位",
+  "minX": "Min X",
+  "minY": "Min Y",
+  "maxTreeLevel": "ツリーの最大レベル",
+  "maxX": "Max X",
+  "maxY": "Max Y",
+  "precisionTitle": "精度",
+  "precision": "精度:",
+  "termVector": "TermVector",
+  "indexing": "インデックス作成",
+  "indexingNotDefinedTitle": "インデックス作成が定義されていません。アナライザーが定義されているため、検索が暗黙的に指定されます",
+  "analyzer": "アナライザー"
+ },
+ "vectorField": {
+  "dimensions": "次元数",
+  "dimensionsPlaceholder": "元の埋め込みの次元数",
+  "candidatesForIndexing": "インデックス作成の候補数",
+  "candidatesForIndexingPlaceholder": "候補数",
+  "edges": "エッジ数",
+  "edgesPlaceholder": "エッジ数",
+  "destinationEmbeddingType": "出力先の埋め込みの種類",
+  "sourceEmbeddingType": "元の埋め込みの種類"
+ },
+ "configuration": {
+  "add": "カスタムのインデックス作成構成を追加",
+  "inheritSearchEngine": "継承 ({{engine}})",
+  "keyPlaceholder": "インデックス作成構成のキー",
+  "unknownKeyTitle": "認識できないインデックスごとの構成オプションです。サーバーに無視される可能性があります。",
+  "ignoredOnEncryptedTitle": "暗号化されたデータベースでは無視されます。\n暗号化されたデータベースでは HNSW ノードキャッシュがサポートされないため、ベクトルクエリはディスクから HNSW グラフを読み取ります。",
+  "valuePlaceholder": "値",
+  "removeTitle": "このカスタム構成を削除します"
+ },
+ "archivedData": {
+  "defaultBehaviorInfo": "アーカイブ済みデータの既定のインデックス作成の動作は、インデックスのデータソースによって異なります。",
+  "dataSource": "データソース:",
+  "defaultIndexingBehavior": "既定のインデックス作成の動作:",
+  "documents": "ドキュメント",
+  "counters": "カウンター",
+  "timeSeries": "時系列",
+  "excludeArchivedDocuments": "アーカイブ済みドキュメントを除外",
+  "includeArchivedDocuments": "アーカイブ済みドキュメントを含める",
+  "queryingInfo": "インデックスをクエリすると、結果にはインデックス作成の対象に含まれたドキュメントのデータのみが反映されます。",
+  "processingBehavior": "処理の動作",
+  "behavior": {
+   "default": "既定",
+   "archivedOnly": "アーカイブ済みのみ",
+   "includeArchived": "アーカイブ済みを含める",
+   "excludeArchived": "アーカイブ済みを除外"
+  },
+  "behaviorDescription": {
+   "archivedOnly": "=> アーカイブ済みのドキュメントのみが対象になります",
+   "includeArchived": "=> アーカイブ済みと未アーカイブの両方のドキュメントが対象になります",
+   "excludeArchived": "=> 未アーカイブのドキュメントのみが対象になります"
+  }
+ },
+ "additionalAssemblies": {
+  "add": "アセンブリを追加",
+  "source": "アセンブリのソース",
+  "sourceTitle": "アセンブリのソースの種類を選択します",
+  "serverRuntime": "サーバーランタイム",
+  "path": "パス",
+  "assemblyName": "アセンブリ名",
+  "assemblyNamePlaceholder": "アセンブリ名を入力",
+  "assemblyPath": "アセンブリのパス",
+  "assemblyPathPlaceholder": "アセンブリのパスを入力",
+  "packageName": "パッケージ名",
+  "packageNamePlaceholder": "パッケージ名を入力",
+  "packageVersion": "パッケージのバージョン",
+  "packageVersionPlaceholder": "パッケージのバージョンを入力",
+  "useDefaultPackageSource": "既定のパッケージソース URL を使用する",
+  "packageSourceUrl": "パッケージソース URL",
+  "packageSourceUrlPlaceholder": "パッケージソース URL を入力",
+  "usings": "Using ディレクティブ",
+  "namespacePlaceholder": "名前空間を入力 (例: System.Net)",
+  "addNamespace": "名前空間を追加",
+  "removeNamespaceTitle": "名前空間を削除",
+  "removeTitle": "この追加アセンブリの情報を削除します",
+  "empty": "追加のアセンブリはありません"
+ },
+ "additionalSources": {
+  "upload": "ソースファイルをアップロード",
+  "downloadTitle": "このファイルをダウンロードします",
+  "removeTitle": "このエントリを削除します",
+  "clickToView": "ソースファイルをクリックすると表示します",
+  "empty": "アップロードされた追加のソースはありません"
+ },
+ "schemaDefinitions": {
+  "add": "新しいスキーマ定義を追加",
+  "selectCollectionLabel": "スキーマ定義のコレクションを選択",
+  "selectCollection": "コレクションを選択",
+  "formatTitle": "JSON を整形",
+  "removeTitle": "このスキーマ定義を削除します",
+  "empty": "スキーマ定義が追加されていません"
+ },
+ "test": {
+  "title": "インデックスをテスト",
+  "scanLimit": "スキャンの上限",
+  "scanLimitPlaceholder": "処理するドキュメントの最大数を設定",
+  "scanLimitTitle": "処理するドキュメント数を設定します (既定: 10,000)",
+  "timeLimit": "時間の上限",
+  "timeLimitPlaceholder": "操作のタイムアウトを設定 (既定: 15)",
+  "timeLimitTitle": "操作のタイムアウトを設定します",
+  "seconds": "秒",
+  "run": "テストを実行",
+  "runTitle": "現在の設定でテストを実行します",
+  "toggleResultsTitle": "テスト結果の表示と非表示を切り替えます",
+  "query": "クエリ",
+  "queryPlaceholder": "変換スクリプトを入力",
+  "display": "表示",
+  "results": "結果",
+  "indexEntries": "インデックスエントリ",
+  "mapResults": "Map 結果",
+  "reduceResults": "Reduce 結果",
+  "noResults": "テスト結果がありません。"
+ },
+ "autoIndex": {
+  "index": "インデックス",
+  "mapReduce": "Map-Reduce",
+  "map": "Map",
+  "collection": "コレクション",
+  "groupBy": "グループ化",
+  "reduceKey": "Reduce キー",
+  "indexFields": "インデックスフィールド",
+  "noAggregationFields": "集計フィールドはありません",
+  "search": "検索",
+  "highlighting": "ハイライト",
+  "exact": "完全一致",
+  "vectorSearch": "ベクトル検索",
+  "spatial": "空間"
+ },
+ "about": {
+  "intro": "この画面で、新しいインデックスを作成したり、既存のインデックスを編集したりできます。<br/>インデックスを保存すると、インデックス作成がすぐに始まります。",
+  "indexTypes": "作成できるインデックスの種類:<br/>Map / マルチ Map / Map-Reduce / マルチ Map-Reduce",
+  "deploymentMode": "インデックスのデプロイモードを選択できます。<br/>並列 / ローリング",
+  "fields": "インデックスフィールドで次の項目を構成できます。<br/>全文検索、ハイライト、サジェスト、空間クエリ、<br/>インデックスフィールドの保存",
+  "configuration": "インデックスの構成をカスタマイズできます。<br/>例: インデックス作成エンジン (Corax / Lucene) の選択",
+  "additionalSources": "追加のアセンブリとソースを加えると、他のファイルのクラスやメソッドを参照して、インデックスの関数を拡張できます。",
+  "test": "インデックスは、保存する前にこの画面でテストできます。",
+  "history": "既存のインデックスを編集しているときは、インデックスの履歴を利用できます。<br/>最新のインデックスのリビジョンが表示されます。",
+  "docsLink": "ヘルプ - インデックス画面"
+ },
+ "featureAvailability": {
+  "additionalAssembliesFromNuGet": "NuGet からの追加アセンブリ"
+ },
+ "dialog": {
+  "close": "閉じる",
+  "closeTitle": "このダイアログを閉じます"
+ },
+ "syntaxSamples": {
+  "exampleHeading": "<strong>{{language}} </strong>の例",
+  "copyTitle": "コードサンプルをコピー",
+  "copied": "サンプルをクリップボードにコピーしました"
+ },
+ "mapSyntax": {
+  "title": "インデックスの Map 関数",
+  "description": "Map 関数は、検索対象のフィールドや、Reduce 関数でグループ化するフィールドを射影します。<br/>マルチ Map を使う場合、各 Map 関数は<strong>同じ</strong>フィールドの集合を射影してください。",
+  "examplesInfo": "次の例では、米国にある企業のデータにインデックスを作成します。",
+  "exampleHeading": "<strong>{{language}} </strong>の Map の例"
+ },
+ "mapReduceSyntax": {
+  "title": "インデックスの Reduce 関数",
+  "description": "Reduce 関数は、Map 段階の結果を指定したフィールドでグループ化し、値を合計します。<br/>Map 関数と Reduce 関数の出力は、<strong>同じ</strong>構造にしてください。",
+  "examplesInfo": "次の Map-Reduce インデックス定義の例では、単価が 10 を超え、販売中止になっていない製品について、サプライヤーごと、カテゴリごとの総売上にインデックスを作成します。",
+  "exampleHeading": "<strong>{{language}} </strong>の Map-Reduce の例:"
+ },
+ "additionalSyntax": {
+  "title": "追加のソースとアセンブリ",
+  "externalCode": "インデックスの Map 関数と Reduce 関数は、外部のソースファイルのコードを参照できます。",
+  "uploadRequired": "インデックスをコンパイルするには、関連するソースをインデックス定義にアップロードする必要があります。",
+  "whereToAdd": "追加のソースファイルは<strong>「追加のソース」タブ</strong>でアップロードできます。<br/>参照する追加のアセンブリは<strong>「追加のアセンブリ」タブ</strong>で追加できます (C# のみ)。",
+  "toUse": "使い方:",
+  "addPackage": "「追加のアセンブリ」タブで、NuGet パッケージ <strong>DocumentFormat.OpenXml</strong> を追加します。",
+  "uploadSource": "「追加のソース」タブで、ソースファイルをアップロードします。"
+ },
+ "dump": {
+  "title": "インデックスをダンプ",
+  "directoryPath": "ディレクトリのパス",
+  "directoryPathPlaceholder": "インデックスの生ファイルをダンプするフォルダーのパスを入力",
+  "context": "コンテキスト",
+  "dumpFiles": "インデックスファイルをダンプ"
+ },
+ "optimize": {
+  "title": "インデックスを最適化",
+  "removeUnnecessaryData": "最適化の処理では、インデックスから不要なデータを取り除き、より最適な形式に書き換えます。",
+  "indexDisabled": "最適化の実行中、インデックスは無効になります。",
+  "noReindexing": "インデックスを最適化しても、再インデックス作成は行われません。",
+  "optimizeFiles": "インデックスファイルを最適化"
+ },
+ "convertToStatic": {
+  "title": "静的インデックスに変換",
+  "createTitle": "静的インデックスを作成",
+  "create": "新しい静的インデックスを作成",
+  "downloadJsonTitle": "静的インデックスを JSON としてダウンロードします",
+  "downloadJson": "JSON をダウンロード",
+  "downloadCsharpTitle": "静的インデックスを C# クラスとしてダウンロードします",
+  "downloadCsharp": "C# クラスをダウンロード"
+ },
+ "deleteConfirm": {
+  "title_single": "インデックスを削除しますか？",
+  "title_multiple": "インデックスを削除しますか？",
+  "subTitle": "次のインデックスを削除します:",
+  "subTitleMultiple_other": "次の <strong>{{count}}</strong> 件のインデックスを削除します:",
+  "reduceResultsCollections": "(Reduce 結果コレクション: {{collection}}、{{referenceCollection}})",
+  "reduceResultsCollection": "(Reduce 結果コレクション: {{collection}})",
+  "skippingLocked": "ロックされているため、次のインデックスはスキップします:",
+  "warning": {
+   "collectionsCreated": "インデックスによって「Reduce 結果コレクション」が作成されました。",
+   "note": "<strong>注意</strong>:<br/>「削除」をクリックするとインデックスは削除されますが、Reduce 結果コレクションは削除されません。これらのコレクションのドキュメントは手動で削除する必要があります。",
+   "important": "<strong>重要</strong>:<br/>クラスターで実行している場合、これらのドキュメントの削除はノード間でレプリケートされないため、<strong>各ノードで個別に</strong>削除する必要があります。"
+  },
+  "success_other": "{{count}} 件のインデックスを削除しました"
+ }
+}

@@ -1,0 +1,540 @@
+{
+    "documents": {
+        "title": "文件",
+        "allDocuments": "所有文件",
+        "allRevisions": {
+            "title": "所有修訂",
+            "revisions": "修訂"
+        },
+        "revisionsBin": "修訂資源回收筒",
+        "patch": "Patch",
+        "query": "查詢",
+        "editDocument": {
+            "title": "編輯文件",
+            "addNew": "新增文件",
+            "create": "建立文件"
+        },
+        "editTimeSeries": "編輯時間序列",
+        "identities": {
+            "title": "識別值",
+            "addNew": "新增識別值",
+            "create": "建立識別值"
+        },
+        "compareExchange": "Compare Exchange",
+        "editCompareExchange": {
+            "title": "編輯 Compare Exchange 值",
+            "addNew": "新增 Compare Exchange 值",
+            "create": "建立 Compare Exchange 值"
+        },
+        "conflicts": "衝突"
+    },
+    "indexes": {
+        "title": "索引",
+        "query": "查詢",
+        "listOfIndexes": {
+            "title": "索引清單",
+            "setPriority": "設定優先順序",
+            "setLowPriority": "設定低優先順序",
+            "setNormalPriority": "設定正常優先順序",
+            "setHighPriority": "設定高優先順序",
+            "setLockMode": "設定鎖定模式",
+            "unlockIndex": "解除鎖定索引",
+            "lockIndex": "鎖定索引",
+            "setState": "設定狀態",
+            "startIndexing": "啟動索引",
+            "disableIndexing": "停用索引",
+            "pauseIndexingUntilRestart": "暫停索引直到重新啟動",
+            "deleteIndex": "刪除索引",
+            "removeIndex": "移除索引",
+            "editIndex": "編輯索引",
+            "resetIndex": "重設索引（重建）",
+            "resetInPlace": "就地重設",
+            "resetSideBySide": "Side by side 重設",
+            "exportIndexes": "匯出索引",
+            "importIndexes": "匯入索引"
+        },
+        "indexingPerformance": {
+            "title": "索引效能",
+            "tooltip": "顯示索引效能的詳細資料",
+            "exportPerformance": "匯出索引效能",
+            "importPerformance": "匯入索引效能"
+        },
+        "mapReduceVisualizer": "Map-Reduce 視覺化工具",
+        "indexCleanup": {
+            "title": "索引清理",
+            "mergeIndexes": "合併索引",
+            "removeSubIndexes": "移除子索引",
+            "deleteSubIndexes": "刪除子索引",
+            "removeUnusedIndexes": "移除未使用的索引",
+            "deleteUnusedIndexes": "刪除未使用的索引",
+            "unmergableIndexes": "無法合併的索引"
+        },
+        "indexErrors": "索引錯誤",
+        "addNewIndex": {
+            "title": "新增索引",
+            "createIndex": "建立索引"
+        },
+        "editIndex": "編輯索引",
+        "terms": "詞彙"
+    },
+    "tasks": {
+        "title": "工作",
+        "backups": "備份",
+        "backupTask": {
+            "title": "備份工作",
+            "addNew": "新增備份工作",
+            "createManual": "建立手動備份工作",
+            "addNewPeriodic": "新增定期備份工作",
+            "createPeriodic": "建立定期備份工作"
+        },
+        "ongoingTasks": {
+            "title": "持續性工作",
+            "hub": "Hub",
+            "sink": "Sink",
+            "subscription": "訂閱",
+            "replication": "複寫",
+            "enableTask": "啟用資料庫工作",
+            "disableTask": "停用資料庫工作",
+            "editTask": "編輯資料庫工作",
+            "deleteTask": "刪除資料庫工作",
+            "removeTask": "移除資料庫工作"
+        },
+        "addNewOngoingTask": "新增持續性工作",
+        "importData": {
+            "title": "匯入資料",
+            "fromFile": "從檔案匯入資料庫",
+            "fromRavenDbServer": "從 RavenDB 伺服器匯入資料庫",
+            "fromCsv": "從 CSV 匯入文件",
+            "fromSql": "從 SQL 匯入文件",
+            "migrateDatabase": "從其他資料庫遷移資料"
+        },
+        "exportDatabase": "匯出資料庫",
+        "createSampleData": "建立範例資料",
+        "externalReplicationTask": {
+            "title": "外部複寫工作",
+            "addNew": "新增外部複寫工作",
+            "create": "建立外部複寫工作"
+        },
+        "replicationHubTask": {
+            "title": "Replication Hub 工作",
+            "addNew": "新增 Replication Hub 工作",
+            "create": "建立 Replication Hub 工作"
+        },
+        "replicationSinkTask": {
+            "title": "Replication Sink 工作",
+            "addNew": "新增 Replication Sink 工作",
+            "create": "建立 Replication Sink 工作"
+        },
+        "subscriptionTask": {
+            "title": "訂閱工作",
+            "addNew": "新增訂閱工作",
+            "create": "建立訂閱工作"
+        },
+        "ravenEtlTask": {
+            "title": "RavenDB ETL 工作",
+            "addNew": "新增 RavenDB ETL 工作",
+            "create": "建立 RavenDB ETL 工作"
+        },
+        "sqlEtlTask": {
+            "title": "SQL ETL 工作",
+            "addNew": "新增 SQL ETL 工作",
+            "create": "建立 SQL ETL 工作"
+        },
+        "snowflakeEtlTask": {
+            "title": "Snowflake ETL 工作",
+            "addNew": "新增 Snowflake ETL 工作",
+            "create": "建立 Snowflake ETL 工作"
+        },
+        "olapEtlTask": {
+            "title": "OLAP ETL 工作",
+            "addNew": "新增 OLAP ETL 工作",
+            "create": "建立 OLAP ETL 工作"
+        },
+        "elasticSearchEtlTask": {
+            "title": "Elasticsearch ETL 工作",
+            "addNew": "新增 Elasticsearch ETL 工作",
+            "create": "建立 Elasticsearch ETL 工作"
+        },
+        "kafkaEtlTask": {
+            "title": "Kafka ETL 工作",
+            "addNew": "新增 Kafka ETL 工作",
+            "create": "建立 Kafka ETL 工作"
+        },
+        "rabbitMqEtlTask": {
+            "title": "RabbitMQ ETL 工作",
+            "addNew": "新增 RabbitMQ ETL 工作",
+            "create": "建立 RabbitMQ ETL 工作"
+        },
+        "azureQueueStorageEtlTask": {
+            "title": "Azure Queue Storage ETL 工作",
+            "addNew": "新增 Azure Queue Storage ETL 工作",
+            "create": "建立 Azure Queue Storage ETL 工作"
+        },
+        "amazonSqsEtlTask": {
+            "title": "Amazon SQS ETL 工作",
+            "addNew": "新增 Amazon SQS ETL 工作",
+            "create": "建立 Amazon SQS ETL 工作"
+        },
+        "embeddingsGenerationTask": {
+            "title": "嵌入產生工作",
+            "addNew": "新增嵌入產生工作",
+            "create": "建立嵌入產生工作"
+        },
+        "genAiTask": {
+            "title": "GenAI 工作",
+            "addNew": "新增 GenAI 工作",
+            "create": "建立 GenAI 工作"
+        },
+        "kafkaSinkTask": {
+            "title": "Kafka Sink 工作",
+            "addNew": "新增 Kafka Sink 工作",
+            "create": "建立 Kafka Sink 工作"
+        },
+        "rabbitMqSinkTask": {
+            "title": "RabbitMQ Sink 工作",
+            "addNew": "新增 RabbitMQ Sink 工作",
+            "create": "建立 RabbitMQ Sink 工作"
+        },
+        "azureServiceBusSinkTask": {
+            "title": "Azure Service Bus Sink 工作",
+            "addNew": "新增 Azure Service Bus Sink 工作",
+            "create": "建立 Azure Service Bus Sink 工作"
+        },
+        "taskErrors": "工作錯誤",
+        "cdcSinkTask": {
+            "title": "CDC Sink 工作",
+            "addNew": "新增 CDC Sink 工作",
+            "create": "建立 CDC Sink 工作"
+        }
+    },
+    "settings": {
+        "title": "設定",
+        "databaseSettings": "資料庫設定",
+        "connectionStrings": {
+            "title": "連接字串",
+            "addNew": "新增連接字串",
+            "create": "建立連接字串",
+            "delete": "刪除連接字串",
+            "remove": "移除連接字串",
+            "edit": "編輯連接字串",
+            "test": "測試連接字串"
+        },
+        "conflictResolution": "衝突解決",
+        "clientConfiguration": {
+            "title": "用戶端組態",
+            "identityPartsSeparator": "識別值部分分隔符",
+            "maxNumberOfRequestsPerSession": "每個 Session 的最大請求數",
+            "loadBalanceBehavior": "負載平衡行為",
+            "seed": "種子",
+            "readBalanceBehavior": "讀取平衡行為"
+        },
+        "studioConfiguration": {
+            "title": "Studio 組態",
+            "databaseEnvironment": "資料庫環境",
+            "disableCreatingNewAutoIndexes": "禁止建立新的自動索引"
+        },
+        "documentRefresh": {
+            "title": "文件重新整理",
+            "enable": "啟用文件重新整理",
+            "setCustomFrequency": "設定自訂重新整理頻率"
+        },
+        "documentExpiration": {
+            "title": "文件到期",
+            "enable": "啟用文件到期",
+            "setCustomFrequency": "設定自訂到期頻率"
+        },
+        "documentCompression": {
+            "title": "文件壓縮",
+            "compressAllRevisions": "壓縮所有集合的修訂"
+        },
+        "documentSchema": "文件 Schema",
+        "documentSchemaPlayground": "文件 Schema Playground",
+        "documentRevisions": {
+            "title": "文件修訂",
+            "enforceConfiguration": "強制套用修訂組態",
+            "addNew": "新增修訂組態",
+            "create": "建立修訂組態",
+            "delete": "刪除修訂組態",
+            "remove": "移除修訂組態",
+            "edit": "編輯修訂組態",
+            "enable": "啟用修訂組態",
+            "disable": "停用修訂組態"
+        },
+        "revisionsBinCleaner": {
+            "title": "修訂資源回收筒清理器",
+            "setAutomaticConfiguration": "設定自動修訂資源回收筒組態",
+            "configureRetentionPolicies": "設定保留原則",
+            "viewCurrentConfiguration": "檢視目前修訂資源回收筒組態"
+        },
+        "revertRevisions": "還原修訂",
+        "dataArchival": {
+            "title": "資料封存",
+            "enable": "啟用資料封存",
+            "setCustomFrequency": "設定自訂封存頻率"
+        },
+        "remoteAttachments": {
+            "title": "遠端附件",
+            "enable": "啟用遠端附件",
+            "turnOn": "開啟遠端附件",
+            "activate": "啟用遠端附件",
+            "addNewDestination": "新增目標",
+            "createDestination": "建立目標",
+            "addRemoteDestination": "新增遠端目標",
+            "newAttachmentDestination": "新增附件目標",
+            "deleteDestination": "刪除目標",
+            "removeDestination": "移除目標",
+            "removeRemoteDestination": "移除遠端目標",
+            "deleteRemoteAttachment": "刪除遠端附件"
+        },
+        "timeSeries": {
+            "title": "時間序列",
+            "enable": "啟用時間序列",
+            "disable": "停用時間序列",
+            "policyCheckFrequency": "原則檢查頻率",
+            "delete": "刪除時間序列",
+            "remove": "移除時間序列",
+            "edit": "編輯時間序列",
+            "addNewCollectionConfiguration": "新增集合專用組態",
+            "createCollectionConfiguration": "建立集合專用組態"
+        },
+        "customSorters": {
+            "title": "自訂排序器",
+            "addNew": "新增自訂排序器",
+            "create": "建立自訂排序器",
+            "delete": "刪除自訂排序器",
+            "remove": "移除自訂排序器",
+            "edit": "編輯自訂排序器",
+            "test": "測試自訂排序器"
+        },
+        "customAnalyzers": {
+            "title": "自訂分析器",
+            "addNew": "新增自訂分析器",
+            "create": "建立自訂分析器",
+            "delete": "刪除自訂分析器",
+            "remove": "移除自訂分析器",
+            "edit": "編輯自訂分析器"
+        },
+        "manageDatabaseGroup": {
+            "title": "管理資料庫群組",
+            "addNode": "新增節點",
+            "reorderNodes": "調整節點順序",
+            "allowDynamicDistribution": "允許動態指派資料庫",
+            "addShard": "新增分片",
+            "deleteFromGroup": "從群組中刪除",
+            "removeFromGroup": "從群組中移除"
+        },
+        "integrations": {
+            "title": "整合",
+            "postgreSqlCredentials": "PostgreSQL 協定認證資訊",
+            "addNewCredentials": "新增認證資訊",
+            "createCredentials": "建立認證資訊",
+            "deleteCredentials": "刪除認證資訊",
+            "removeCredentials": "移除認證資訊"
+        },
+        "advanced": "進階",
+        "databaseRecord": "資料庫記錄",
+        "unusedDatabaseIds": "未使用的資料庫 ID"
+    },
+    "stats": {
+        "title": "統計資料",
+        "ioStats": {
+            "title": "IO 統計",
+            "tooltip": "顯示 IO 指標狀態",
+            "export": "匯出 IO 統計",
+            "import": "匯入 IO 統計"
+        },
+        "storageReport": "儲存空間報告",
+        "bucketsReport": "Bucket 報告",
+        "runningQueries": "正在執行的查詢",
+        "ongoingTaskStats": {
+            "title": "持續性工作統計",
+            "export": "匯出持續性工作統計",
+            "import": "匯入持續性工作統計"
+        },
+        "advanced": "進階",
+        "tombstones": {
+            "title": "墓碑",
+            "forceCleanup": "強制清理"
+        },
+        "debug": "偵錯"
+    },
+    "aiHub": {
+        "title": "AI 中心",
+        "connectionStrings": "AI 連接字串",
+        "agents": "AI Agent",
+        "agent": {
+            "title": "AI Agent",
+            "addNew": "新增 AI Agent",
+            "create": "建立 AI Agent"
+        },
+        "agentChat": "AI Agent 聊天",
+        "tasks": "AI 工作",
+        "taskStats": "AI 工作統計",
+        "taskErrors": "AI 工作錯誤"
+    },
+    "server": "伺服器",
+    "databases": {
+        "title": "資料庫",
+        "addNew": "新增資料庫",
+        "create": "建立資料庫",
+        "restoreFromBackup": "從備份還原資料庫",
+        "disable": "停用資料庫",
+        "enable": "啟用資料庫",
+        "pauseIndexingUntilRestart": "暫停索引直到重新啟動",
+        "disableIndexing": "停用索引",
+        "resumeIndexing": "恢復索引",
+        "restart": "重新啟動資料庫",
+        "compact": "壓實資料庫",
+        "delete": "刪除資料庫",
+        "remove": "移除資料庫",
+        "allowDelete": "允許刪除資料庫",
+        "preventDelete": "禁止刪除資料庫"
+    },
+    "clusterDashboard": {
+        "title": "叢集儀表板",
+        "addWidgets": "向儀表板新增小工具",
+        "deleteWidget": "從儀表板刪除小工具",
+        "removeWidget": "從儀表板移除小工具",
+        "maximizeWidget": "最大化小工具"
+    },
+    "manageServer": {
+        "title": "管理伺服器",
+        "cluster": {
+            "title": "叢集",
+            "clusterTopology": "叢集拓撲",
+            "deleteNode": "從叢集刪除節點",
+            "removeNode": "從叢集移除節點",
+            "reassignCores": "重新指派核心",
+            "forceTimeout": "強制逾時"
+        },
+        "addClusterNode": {
+            "title": "新增叢集節點",
+            "addNew": "新增叢集節點",
+            "create": "建立叢集節點"
+        },
+        "clientConfiguration": {
+            "title": "用戶端組態",
+            "identityPartsSeparator": "識別值部分分隔符",
+            "maxNumberOfRequestsPerSession": "每個 Session 的最大請求數",
+            "loadBalanceBehavior": "負載平衡行為",
+            "seed": "種子",
+            "readBalanceBehavior": "讀取平衡行為"
+        },
+        "studioConfiguration": {
+            "title": "Studio 組態",
+            "serverEnvironment": "伺服器環境",
+            "defaultReplicationFactor": "預設複寫因數",
+            "collapseDocuments": "開啟時摺疊文件",
+            "gatherUsageStatistics": "收集匿名使用統計資訊，說明改進 Studio"
+        },
+        "serverSettings": "伺服器設定",
+        "adminJsConsole": "管理員 JS 主控台",
+        "userAccessManagement": {
+            "title": "使用者存取管理",
+            "certificates": "憑證"
+        },
+        "serverWideTasks": {
+            "title": "伺服器層級工作",
+            "externalReplication": "伺服器層級外部複寫",
+            "periodicBackup": "伺服器層級定期備份"
+        },
+        "addServerWideTask": {
+            "title": "新增伺服器層級工作",
+            "addNew": "新增伺服器層級工作",
+            "create": "建立伺服器層級工作"
+        },
+        "editServerWideBackup": {
+            "title": "編輯伺服器層級備份工作",
+            "addNew": "新增伺服器層級備份工作",
+            "create": "建立伺服器層級備份工作"
+        },
+        "editServerWideExternalReplication": {
+            "title": "編輯伺服器層級外部複寫工作",
+            "addNew": "新增伺服器層級外部複寫工作",
+            "create": "建立伺服器層級外部複寫工作"
+        },
+        "serverWideAnalyzers": {
+            "title": "伺服器層級分析器",
+            "addNew": "新增伺服器層級自訂分析器",
+            "create": "建立伺服器層級自訂分析器",
+            "edit": "編輯伺服器層級自訂分析器",
+            "delete": "刪除伺服器層級自訂分析器",
+            "remove": "移除伺服器層級自訂分析器"
+        },
+        "serverWideSorters": {
+            "title": "伺服器層級排序器",
+            "addNew": "新增伺服器層級自訂排序器",
+            "create": "建立伺服器層級自訂排序器",
+            "edit": "編輯伺服器層級自訂排序器",
+            "delete": "刪除伺服器層級自訂排序器",
+            "remove": "移除伺服器層級自訂排序器"
+        },
+        "serverWideConnectionStrings": {
+            "title": "伺服器層級連接字串",
+            "addNew": "新增伺服器層級連接字串",
+            "create": "建立伺服器層級連接字串",
+            "edit": "編輯伺服器層級連接字串",
+            "delete": "刪除伺服器層級連接字串",
+            "remove": "移除伺服器層級連接字串"
+        },
+        "debug": "偵錯",
+        "adminLogs": {
+            "title": "管理日誌",
+            "exportLogs": "匯出日誌",
+            "downloadLogs": "下載日誌"
+        },
+        "trafficWatch": {
+            "title": "Traffic Watch",
+            "exportLogs": "匯出流量日誌"
+        },
+        "debugPackage": {
+            "title": "偵錯套件",
+            "create": "建立偵錯套件",
+            "gatherDebugInfo": "收集偵錯資訊",
+            "download": "下載偵錯套件"
+        },
+        "debugPackageAnalyzer": {
+            "title": "偵錯套件分析器",
+            "analyze": "分析偵錯套件",
+            "upload": "上傳偵錯套件"
+        },
+        "storageReport": "儲存空間報告",
+        "ioStats": {
+            "title": "IO 統計",
+            "tooltip": "顯示 IO 指標狀態",
+            "export": "匯出 IO 統計",
+            "import": "匯入 IO 統計"
+        },
+        "stackTraces": {
+            "title": "堆疊追蹤",
+            "capture": "擷取堆疊追蹤",
+            "export": "匯出堆疊追蹤",
+            "import": "匯入堆疊追蹤"
+        },
+        "runningQueries": "正在執行的查詢",
+        "advanced": {
+            "title": "進階",
+            "threadsRuntime": "執行緒執行階段資訊",
+            "memoryMappedFiles": "記憶體對應檔案",
+            "observerLog": "叢集觀察者日誌",
+            "recordTransactionCommands": "錄製交易命令",
+            "replayTransactionCommands": "重播交易命令"
+        }
+    },
+    "about": {
+        "title": "關於",
+        "license": "授權",
+        "renewLicense": "更新授權",
+        "replaceLicense": "取代授權",
+        "upgradeLicense": "升級授權",
+        "forceUpdateLicense": "強制更新授權",
+        "licenseDetails": "授權詳細資料",
+        "version": "版本",
+        "serverVersion": "伺服器版本",
+        "softwareVersion": "軟體版本",
+        "checkForUpdates": "檢查更新",
+        "support": "支援",
+        "sendFeedback": "傳送意見回饋"
+    },
+    "releaseNotes": "發行說明"
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Benutzerdefinierte Analyzer",
+  "addButton": "Benutzerdefinierten Analyzer hinzufügen",
+  "addButtonLimitPopover_database": "Die Datenbank hat die maximal zulässige Anzahl benutzerdefinierter Analyzer pro Datenbank erreicht.<br/>Löschen Sie nicht verwendete Analyzer oder <a>aktualisieren Sie Ihre Lizenz</a>",
+  "addButtonLimitPopover_cluster": "Der Cluster hat die maximal zulässige Anzahl benutzerdefinierter Analyzer pro Cluster erreicht.<br/>Löschen Sie nicht verwendete Analyzer oder <a>aktualisieren Sie Ihre Lizenz</a>",
+  "databaseLimitAlert_limitReached": "Die Datenbank hat die von Ihrer Lizenz erlaubte <strong>maximale Anzahl benutzerdefinierter Analyzer</strong> pro Datenbank erreicht <strong>({{used}}/{{limit}})</strong><br/>Löschen Sie nicht verwendete Analyzer oder <strong><a>aktualisieren Sie Ihre Lizenz</a></strong>",
+  "databaseLimitAlert_closeToLimit": "Die Datenbank nähert sich der von Ihrer Lizenz erlaubten <strong>maximalen Anzahl benutzerdefinierter Analyzer</strong> pro Datenbank <strong>({{used}}/{{limit}})</strong><br/>Löschen Sie nicht verwendete Analyzer oder <strong><a>aktualisieren Sie Ihre Lizenz</a></strong>",
+  "clusterLimitAlert_limitReached": "Der Cluster hat die von Ihrer Lizenz erlaubte <strong>maximale Anzahl benutzerdefinierter Analyzer</strong> pro Cluster erreicht <strong>({{used}}/{{limit}})</strong><br/>Löschen Sie nicht verwendete Analyzer oder <strong><a>aktualisieren Sie Ihre Lizenz</a></strong>",
+  "clusterLimitAlert_closeToLimit": "Der Cluster nähert sich der von Ihrer Lizenz erlaubten <strong>maximalen Anzahl benutzerdefinierter Analyzer</strong> pro Cluster <strong>({{used}}/{{limit}})</strong><br/>Löschen Sie nicht verwendete Analyzer oder <strong><a>aktualisieren Sie Ihre Lizenz</a></strong>",
+  "databaseHeading": "Benutzerdefinierte Analyzer der Datenbank",
+  "serverWideHeading": "Serverweite benutzerdefinierte Analyzer",
+  "serverWideLinkTitle": "Zum Bearbeiten zur serverweiten Ansicht wechseln",
+  "loadError": "Die benutzerdefinierten Analyzer konnten nicht geladen werden.",
+  "empty": "Es sind keine benutzerdefinierten Analyzer definiert",
+  "serverWideEmpty": "Es sind keine serverweiten benutzerdefinierten Analyzer definiert",
+  "item": {
+    "newNameFallback": "Name des neuen Analyzers",
+    "overridesServerWide": "Serverweiten Analyzer überschreiben",
+    "nameLabel": "Name",
+    "namePlaceholder": "Namen des Analyzers eingeben",
+    "loadFromFile": "Aus Datei laden",
+    "saveButton": "Änderungen speichern",
+    "discardButton": "Verwerfen"
+  },
+  "featureAvailability": {
+    "limitPerDatabase": "Limit pro Datenbank",
+    "limitPerCluster": "Limit pro Cluster",
+    "serverWide": "Serverweite benutzerdefinierte Analyzer"
+  },
+  "about": {
+    "analyzers": "<strong>Analyzer</strong> werden von Indizes verwendet, um die Indexfelder in Tokens (Terme) zu zerlegen.<br/>Der Analyzer legt fest, wie das Feld in Tokens aufgeteilt wird.<br/>Bei einer Abfrage an einen Index dienen diese Terme als Suchkriterien und zum Filtern der Abfrageergebnisse.",
+    "inThisView": "<strong>In dieser Ansicht</strong> können Sie zusätzlich zu den mit RavenDB gelieferten Analyzern eigene Analyzer hinzufügen.",
+    "databaseScopeItem": "Die hier hinzugefügten benutzerdefinierten Analyzer können nur von Indizes dieser Datenbank verwendet werden.",
+    "serverWideScopeItem": "Die aufgeführten serverweiten benutzerdefinierten Analyzer können auch in dieser Datenbank verwendet werden.",
+    "provideCode": "Geben Sie <code>C#</code>-Code in der Editoransicht an oder laden Sie ihn aus einer Datei hoch.",
+    "nameItem": "Der Name des Analyzers muss mit dem Klassennamen des Analyzers in Ihrem Code übereinstimmen.",
+    "inheritItem": "Erben Sie von <code>Lucene.Net.Analysis.Analyzer</code>",
+    "compilableItem": "Der Code muss kompilierbar sein und alle erforderlichen <code>using</code>-Anweisungen enthalten.",
+    "docsLink": "Dokumentation - Benutzerdefinierte Analyzer"
+  }
+}

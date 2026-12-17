@@ -1,0 +1,97 @@
+{
+  "heading_new": "Nova geração de embeddings",
+  "heading_edit": "Editar geração de embeddings",
+  "about": {
+    "intro": "Nesta tela, você pode configurar uma tarefa em andamento que gera embeddings a partir do conteúdo dos documentos usando um serviço de IA.<br/>Os embeddings gerados são salvos em uma coleção dedicada e podem ser usados na busca vetorial.",
+    "configurationIncludes": "A configuração inclui:",
+    "destination": "<strong>Serviço de IA de destino:</strong><br/>Selecione uma <a>string de conexão</a> para indicar qual serviço de IA e qual modelo usar.",
+    "sourceData": "<strong>Dados de origem:</strong><br/>Selecione a coleção de origem. Extraia o texto diretamente das propriedades do documento ou transforme-o com um script. Defina o método de chunking do conteúdo.",
+    "quantization": "<strong>Método de quantização:</strong><br/>Escolha o formato em que os embeddings gerados serão salvos.",
+    "expiration": "<strong>Expiração dos embeddings:</strong><br/>Defina por quanto tempo os embeddings gerados são mantidos no banco de dados.",
+    "queryTime": "<strong>Configurações no momento da consulta:</strong><br/>Também são gerados embeddings para os termos de busca usados em consultas de busca vetorial. Configure o chunking e a expiração do cache desses embeddings.",
+    "ongoingProcessing": "<strong>Processamento contínuo:</strong><br/>Sempre que um documento da coleção selecionada é modificado, a tarefa é acionada para extrair o texto atualizado e gerar os embeddings novamente.",
+    "overviewDocsLink": "Documentação - Visão geral da geração de embeddings",
+    "taskDocsLink": "Documentação - A tarefa de geração de embeddings",
+    "chunkingDocsLink": "Documentação - Métodos de chunking e tokens",
+    "quantizationDocsLink": "Documentação - Opções de quantização"
+  },
+  "featureAvailability": {
+    "embeddedModel": "Modelo embutido",
+    "externalModels": "Modelos externos"
+  },
+  "task": {
+    "nameLabel": "Nome da tarefa",
+    "namePlaceholder": "Informe um nome descritivo para a tarefa de IA",
+    "identifierLabel": "Identificador",
+    "identifierInfo": "Um identificador único usado nos caminhos dos documentos.<br/>Se não for informado, será gerado automaticamente a partir do nome da tarefa.",
+    "identifierPlaceholder": "Informe um identificador (opcional)",
+    "regenerateIdentifierTitle": "Clique para gerar o identificador a partir do nome da tarefa",
+    "regenerateIdentifier": "Gerar novamente",
+    "stateLabel": "Estado da tarefa",
+    "stateEnabled": "Ativada",
+    "stateDisabled": "Desativada",
+    "encryptedDatabase": "Observação: o banco de dados <strong>{{databaseName}}</strong> é criptografado",
+    "allowNonEncryptedChannel": "Permitir a tarefa em um canal de comunicação não criptografado",
+    "responsibleNodeShardedTitle": "Sem suporte em bancos de dados com sharding",
+    "responsibleNodeTitle": "Ative para definir um nó responsável pela tarefa",
+    "responsibleNodeToggle": "Definir nó responsável",
+    "connectionStringLabel": "String de conexão",
+    "selectConnectionString": "Selecione uma string de conexão",
+    "createConnectionString": "Criar uma nova string de conexão de IA"
+  },
+  "testConnection": {
+    "title": "Testar a conexão com o serviço de IA",
+    "button": "Testar conexão",
+    "connectionStringNotFound": "String de conexão não encontrada",
+    "connectionStringNotFoundTitle": "Aviso",
+    "success": "Conectado ao servidor.",
+    "failed": "O teste de conexão falhou: {{error}}",
+    "hideDetails": "ocultar detalhes",
+    "showDetails": "mostrar detalhes"
+  },
+  "documentExpiration": {
+    "enable": "Ativar a expiração de documentos",
+    "info": "Os embeddings criados por esta tarefa ficarão em cache.<br/>Para que expirem e sejam excluídos após o período definido, ative a “expiração de documentos”."
+  },
+  "source": {
+    "collectionLabel": "Coleção",
+    "collectionPlaceholder": "Selecione (ou informe) uma coleção",
+    "embeddingsSourceLabel": "Origem dos embeddings",
+    "selectEmbeddingsSource": "Selecione a origem dos embeddings",
+    "script": "Script",
+    "paths": "Caminhos",
+    "pathConfigurations": "Configurações de caminho",
+    "sourceTextPath": "Caminho do texto de origem",
+    "sourceTextPathPlaceholder": "Informe o caminho do texto de origem",
+    "addPathConfiguration": "Adicionar configuração de caminho",
+    "pathColumn": "Caminho",
+    "removePathTitle": "Remover caminho",
+    "scriptLabel": "Script",
+    "syntax": "Sintaxe"
+  },
+  "chunking": {
+    "chunkingMethod": "Método de chunking",
+    "chunkingMethodInfo": "O método de chunking selecionado será usado como padrão quando o script não indicar um método específico.",
+    "maxTokensPerChunk": "Máximo de tokens por chunk",
+    "overlapTokens": "Tokens de sobreposição",
+    "defaultPlaceholder": "Padrão: {{value}}",
+    "defaultValueInfo": "Este valor será usado como padrão quando o script não definir um valor específico.",
+    "overlapTokensApplicability": "Aplicável somente quando o método de chunking é<br/><em>“Texto simples: dividir por parágrafos”</em> ou <em>“Markdown: dividir por parágrafos”</em>."
+  },
+  "quantization": {
+    "label": "Quantização",
+    "info": "Escolha o formato em que os vetores de embedding gerados pelo modelo de IA serão armazenados:",
+    "single": "<code>Single</code> - Sem quantização.<br/>Um valor de ponto flutuante de 32 bits por dimensão.<br/>Oferece a representação vetorial mais precisa.",
+    "int8": "<code>Int8</code> - Um valor inteiro de 8 bits por dimensão.<br/>Reduz o tamanho de armazenamento em cerca de 4 vezes.<br/>Oferece bom desempenho com perda moderada de precisão.",
+    "binary": "<code>Binary</code> - 1 bit por dimensão.<br/>Minimiza o uso de armazenamento e permite uma busca muito rápida, mas com perda de precisão muito alta. Adequado quando uma similaridade aproximada é aceitável."
+  },
+  "cacheExpiration": {
+    "label": "Expiração do cache de embeddings",
+    "info": "Defina por quanto tempo os embeddings gerados serão mantidos no banco de dados."
+  },
+  "regenerateEmbeddings": "Gerar os embeddings novamente para todos os documentos",
+  "querying": {
+    "title": "Consultas",
+    "info": "Ao fazer uma consulta de busca vetorial, também são gerados embeddings a partir do <strong>termo de busca</strong> informado, para comparação com os vetores armazenados.<br/>As opções abaixo se aplicam ao termo de busca usado na consulta."
+  }
+}

@@ -1,0 +1,8 @@
+{
+    "deleteConfirm": "次のカスタムソーターを<span>削除</span>しようとしています:",
+    "deleteConfirm_serverWide": "次のサーバー全体のカスタムソーターを<span>削除</span>しようとしています:",
+    "validation": {
+        "nameTaken": "この名前のソーターは既に存在します",
+        "classNameMismatch": "クラス名は上のソーター名と同じにしてください"
+    }
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Identidades",
+  "addButton": "Agregar identidad",
+  "loadError": "Error al cargar las identidades",
+  "columns": {
+    "prefix": "Prefijo del ID de documento",
+    "latestValue": "Último valor",
+    "edit": "Editar",
+    "editTitle": "Editar la configuración de la identidad"
+  },
+  "modal": {
+    "title_new": "Agregar identidad",
+    "title_edit": "Editar identidad",
+    "prefixLabel": "Prefijo",
+    "prefixPlaceholder": "Introduce el prefijo del ID de documento",
+    "valueLabel": "Valor",
+    "valuePlaceholder": "Introduce el valor de la identidad",
+    "separatorInfo": "El separador de identidad vigente en la configuración es:",
+    "nextDocumentInfo": "El siguiente documento que se cree con el prefijo \"<strong>{{prefix}}|</strong>\" tendrá el ID: \"<code>{{prefix}}{{separator}}{{nextValue}}</code>\"",
+    "prefixExample": "<Prefix>",
+    "nextValueExample": "<Valor + 1>",
+    "close": "Cerrar",
+    "saveButton": "Guardar identidad"
+  },
+  "about": {
+    "identity": "Una <strong>identidad</strong> es un ID de documento único en la base de datos. El servidor la genera cuando se agrega una barra vertical al final del ID de documento solicitado al crear el documento.",
+    "composition": "El ID de la identidad se compone del nombre de la colección y de un número que aumenta de forma continua con cada documento creado.",
+    "inThisView": "Esta vista muestra los <strong>últimos valores de identidad</strong> de todas las colecciones de la base de datos.<br/> Puedes establecer un valor nuevo o actualizar uno existente para una colección.",
+    "prefixColumn": "Columna <strong>“Prefijo del ID de documento”</strong>:<br/>Muestra el nombre de la colección para la que se ha establecido un valor de identidad en el servidor.",
+    "latestValueColumn": "Columna <strong>“Último valor”</strong>:<br/>Muestra el último número de identidad establecido en el servidor para cada colección.<br/>El siguiente ID de identidad que se cree para una colección usará el último número incrementado en 1 como valor en el ID de documento generado.",
+    "docsLink": "Documentación - Identidades"
+  }
+}

@@ -1,0 +1,55 @@
+{
+    "timeElapsed": "已用時間：",
+    "shardProgressOnly": "報告僅包含分片 #{{shard}} 的進度。所有分片的作業完成後，才會提供完整報告。",
+    "operationFailed": "作業失敗！",
+    "legend": {
+        "status": "狀態",
+        "read": "已讀取",
+        "skipped": "已略過",
+        "errors": "錯誤"
+    },
+    "items": {
+        "backedUpFiles": "已備份檔案",
+        "preparingRestore": "準備還原",
+        "databaseRecord": "資料庫記錄",
+        "documents": "文件",
+        "attachments": "附件",
+        "counters": "計數器",
+        "timeSeries": "時間序列",
+        "revisions": "修訂",
+        "conflicts": "衝突",
+        "indexes": "索引",
+        "identities": "識別值",
+        "compareExchange": "Compare Exchange",
+        "subscriptions": "訂閱",
+        "timeSeriesDeletedRanges": "時間序列已刪除範圍"
+    },
+    "stage": {
+        "processed": "已處理",
+        "processedWithErrors": "已處理，有錯誤",
+        "error": "錯誤",
+        "skipped": "已略過",
+        "processing": "處理中",
+        "pending": "等待中"
+    },
+    "itemsPerSecond": "{{speed}} 項/秒",
+    "currentFile": "目前檔案",
+    "uploadTo": "上傳到 {{destination}}",
+    "hideDetails": "隱藏詳細資料",
+    "showDetails": "顯示詳細資料",
+    "monitoring": "監視（tail -f）",
+    "copyDetails": "將詳細資料複製到剪貼簿",
+    "detailsCopied": "詳細資料已複製到剪貼簿。",
+    "delayBackup": {
+        "button": "延遲備份",
+        "hours_other": "{{count}} 小時",
+        "days_other": "{{count}} 天",
+        "confirmTitle": "延遲備份",
+        "confirmMessage": "確定要將備份延遲 {{duration}} 嗎？",
+        "confirm": "延遲"
+    },
+    "closeTitle": "關閉此對話方塊",
+    "close": "關閉",
+    "abortTitle": "中止此作業",
+    "abort": "中止"
+}

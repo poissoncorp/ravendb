@@ -1,0 +1,35 @@
+{
+  "bucketName": "バケット: {{bucket}}",
+  "tooltip": {
+    "range": "範囲:",
+    "documentsCount": "ドキュメント数:",
+    "bucketsCount": "バケット数:",
+    "shards": "シャード:",
+    "shard": "# {{shardNumber}}",
+    "shard_pendingRemoval": "# {{shardNumber}} (削除待ち)",
+    "size": "サイズ:"
+  },
+  "table": {
+    "range": "範囲",
+    "bucketsCount": "空でないバケット数",
+    "documentsCount": "ドキュメント数",
+    "shards": "シャード",
+    "size": "サイズ (合計 {{total}})",
+    "totalPercentage": "合計に対する割合",
+    "actions": "操作",
+    "pendingRemoval": "削除待ち",
+    "moveTo": "移動先",
+    "moveToShard": "シャード #{{shardNumber}}"
+  },
+  "resharding": {
+    "title": "リシャーディングの確認",
+    "question_bucket": "バケット {{from}} をシャード #{{shardNumber}} に移動しますか？",
+    "question_range": "範囲 [{{from}} - {{to}}] をシャード #{{shardNumber}} に移動しますか？",
+    "start": "リシャーディングを開始"
+  },
+  "bucketContents": {
+    "title": "このバケットに格納されている項目:",
+    "itemColumn": "項目"
+  },
+  "empty": "バケットのリストが空です"
+}

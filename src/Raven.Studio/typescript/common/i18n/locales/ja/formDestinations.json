@@ -1,0 +1,91 @@
+{
+    "destinations": "保存先",
+    "types": {
+        "local": "ローカル"
+    },
+    "testCredentials": "認証情報をテスト",
+    "overrideViaScript": "外部スクリプトで構成を上書きする",
+    "remoteFolderName": "リモートフォルダー名",
+    "editor": {
+        "destination": "保存先",
+        "apply": "構成を適用"
+    },
+    "panel": {
+        "stateEnabled": "有効",
+        "stateDisabled": "無効",
+        "enable": "有効にする",
+        "disable": "無効にする"
+    },
+    "script": {
+        "arguments": "引数",
+        "timeoutPlaceholder": "10000 (既定)"
+    },
+    "local": {
+        "folderPath": "フォルダーのパス",
+        "backupDirectory": "バックアップディレクトリ",
+        "nodeTag": "ノードタグ: <strong>{{nodeTag}}</strong>",
+        "path": "パス: <strong>{{path}}</strong>",
+        "freeSpace": "空き容量: <strong>{{freeSpace}}</strong>",
+        "unreachable": "(パスにアクセスできません)"
+    },
+    "aws": {
+        "region": "リージョン",
+        "regionSelectPlaceholder": "AWS リージョンを選択",
+        "accessKey": "アクセスキー",
+        "secretKey": "シークレットキー",
+        "secretKeyPlaceholder": "シークレットキーを入力",
+        "sessionToken": "セッショントークン"
+    },
+    "s3": {
+        "provider": "プロバイダー",
+        "customServerUrl": "カスタムサーバーの URL",
+        "forcePathStyle": "パス形式を強制する",
+        "forcePathStyleInfo": "S3 オブジェクトの URL にパススタイルを強制するかどうか (例: <code>https://{Bucket-Name}.{Server-URL}</code> ではなく <code>https://{Server-URL}/{Bucket-Name}</code>)",
+        "disableChecksumInfo": "アップロード時の S3 チェックサム検証を無効にします",
+        "bucketName": "バケット名",
+        "storageClass": "ストレージクラス"
+    },
+    "glacier": {
+        "vaultName": "ボールト名"
+    },
+    "azure": {
+        "accountName": "アカウント名",
+        "authentication": "認証",
+        "accountKey": "アカウントキー",
+        "accountKeyPlaceholder": "アカウントキーを入力",
+        "sasToken": "SAS トークン",
+        "sasTokenPlaceholder": "SAS トークンを入力",
+        "storageContainer": "ストレージコンテナー"
+    },
+    "googleCloud": {
+        "showCredentials": "認証情報を表示",
+        "hideCredentials": "認証情報を非表示",
+        "bucket": "バケット",
+        "namingGuidelines": "バケット名のガイドライン"
+    },
+    "ftp": {
+        "host": "サーバーの URL",
+        "username": "ユーザー名",
+        "password": "パスワード",
+        "passwordPlaceholder": "パスワードを入力",
+        "certificate": "クライアント証明書",
+        "selectFile": "ファイルを選択...",
+        "browse": "参照"
+    },
+    "validation": {
+        "atLeastOneDestination": "保存先を 1 つ以上選択してください",
+        "awsRegionDash": "AWS リージョンには '-' を含める必要があり、先頭と末尾には使用できません",
+        "s3BucketStart": "バケット名の先頭は英字または数字にしてください",
+        "s3BucketEnd": "バケット名の末尾は英字または数字にしてください",
+        "s3BucketConsecutivePeriods": "バケット名にピリオドを連続して含めることはできません",
+        "s3BucketIpAddress": "バケット名は IP アドレスの形式にできません (例: 192.168.5.4)",
+        "azureContainerStart": "コンテナー名の先頭は英字または数字にしてください",
+        "azureContainerEnd": "コンテナー名の末尾は英字または数字にしてください",
+        "azureContainerConsecutiveDashes": "コンテナー名にハイフンを連続して含めることはできません",
+        "googleBucketLength": "バケット名は 3 文字から 63 文字にしてください。ドットを含む名前は最大 222 文字まで使用できますが、ドットで区切られた各部分は 63 文字以内にしてください",
+        "googleBucketAllowedCharacters": "バケット名に使用できるのは、英小文字、数字、ハイフン (-)、アンダースコア (_)、ドット (.) のみです",
+        "googleBucketStart": "バケット名の先頭は英字または数字にしてください",
+        "googleBucketEnd": "バケット名の末尾は英字または数字にしてください",
+        "glacierVaultAllowedCharacters": "使用できる文字は a-z、A-Z、0-9、'_' (アンダースコア)、'-' (ハイフン)、'.' (ピリオド) です"
+    }
+}

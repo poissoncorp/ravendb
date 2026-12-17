@@ -1,0 +1,13 @@
+{
+  "title": "Aperçu de la définition du script ETL",
+  "taskType": "Type de tâche :",
+  "taskName": "Nom de la tâche :",
+  "transformationName": "Nom de la transformation :",
+  "collections": "Collections :",
+  "collectionsTitle": "Les collections transformées",
+  "allCollections": "Toutes les collections",
+  "transformationScript": "Script de transformation :",
+  "noTransformScript": "Aucun script de transformation n'est défini. Les documents sont envoyés sans modification.",
+  "transformScript": "Script de transformation :",
+  "close": "Fermer"
+}

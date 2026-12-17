@@ -1,0 +1,25 @@
+{
+  "loadError": "获取字段时出错",
+  "title": "<a>{{indexName}}</a> 的索引词项",
+  "loaded_other": "已加载 {{count}} 个",
+  "noFields": "未找到字段",
+  "field": {
+    "dynamic": "动态字段",
+    "vector": "向量字段",
+    "noEntries": "未找到条目。",
+    "loadMore": "加载更多"
+  },
+  "term": {
+    "queryName": "{{indexName}} 的索引词项（{{fieldName}}：{{term}}）",
+    "queryTitle": "使用该词项查询索引",
+    "previewTitle": "预览项",
+    "copied": "索引词项已复制到剪贴板",
+    "copyTitle": "复制到剪贴板"
+  },
+  "preview": {
+    "title": "索引词项值",
+    "previous": "上一个",
+    "next": "下一个",
+    "close": "关闭"
+  }
+}

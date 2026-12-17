@@ -1,0 +1,17 @@
+{
+    "generateError": "無法產生 Schema，請檢查範例物件",
+    "sampleObject": {
+        "label": "範例回應物件",
+        "tooltip": "此物件定義預期模型輸出的結構，不會傳送給模型。<br/>RavenDB 將用它產生 <strong>JSON Schema</strong>，並包含在傳給模型的請求中。",
+        "autoGenerateHint": "伺服器將根據此物件自動產生 Schema"
+    },
+    "jsonSchema": {
+        "label": "JSON Schema",
+        "tooltip": "JSON Schema 定義預期模型輸出的結構和類型。<br/>此 Schema 會包含在傳給模型的請求中。<br/><br/>未提供 Schema 時，RavenDB 會根據範例回應物件自動產生。<br/><br/>同時提供範例物件和 Schema 時，以 Schema 為準並傳送給模型。",
+        "viewTitle": "按一下以檢視和編輯伺服器產生的 Schema",
+        "view": "檢視 Schema",
+        "regenerateTitle": "根據範例回應物件重新產生 Schema",
+        "regenerate": "重新產生 Schema",
+        "sentToModelHint": "此 Schema 將傳送給模型"
+    }
+}

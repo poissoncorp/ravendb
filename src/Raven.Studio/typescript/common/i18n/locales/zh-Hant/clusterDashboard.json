@@ -1,0 +1,293 @@
+{
+  "emptyState": {
+    "noWidgets": "尚未新增小工具",
+    "goAheadAndClick": "請按一下",
+    "here": "此處",
+    "toAdd": "新增小工具"
+  },
+  "addWidgetTitle": "將小工具新增到儀表板",
+  "addWidget": {
+    "close": "關閉",
+    "title": "新增小工具",
+    "alreadyAdded": "已新增",
+    "addAll": "全部新增",
+    "widgets": {
+      "welcome": "歡迎畫面",
+      "license": "授權資訊",
+      "clusterOverview": "叢集概觀",
+      "storage": "儲存空間",
+      "cpu": "CPU",
+      "memory": "記憶體",
+      "indexing": "索引",
+      "ioStats": "IO 統計資料",
+      "traffic": "流量",
+      "databaseIndexing": "各資料庫的索引",
+      "databaseTraffic": "各資料庫的流量",
+      "databaseStorage": "各資料庫的儲存空間",
+      "databaseOverview": "資料庫概觀",
+      "ongoingTasks": "持續性工作",
+      "gc": "GC",
+      "databaseNotifications": "資料庫通知"
+    }
+  },
+  "widget": {
+    "openSettings": "開啟小工具設定",
+    "remove": "從儀表板移除小工具",
+    "minimize": "最小化小工具",
+    "maximize": "最大化小工具",
+    "noData": "無資料",
+    "createDatabase": "建立資料庫",
+    "databaseColumn": "資料庫",
+    "chartTime": "時間："
+  },
+  "welcome": {
+    "title": "開始使用",
+    "intro": {
+      "welcome": "歡迎使用 RavenDB。",
+      "overview": "在這裡可以查看整個叢集的概觀。",
+      "getStarted": "請依下列步驟開始："
+    },
+    "createDatabaseAlt": "建立新資料庫",
+    "create": "建立",
+    "newDatabase": "新資料庫",
+    "setupClusterAlt": "設定叢集",
+    "setupCluster": "設定叢集",
+    "connectAlt": "連線到資料庫",
+    "learnHowTo": "了解如何",
+    "connectClient": "將用戶端連線到資料庫",
+    "searchIndexAlt": "搜尋/索引",
+    "learnMoreAbout": "深入了解",
+    "querying": "查詢",
+    "and": "和",
+    "indexes": "索引",
+    "hide": "隱藏此小工具"
+  },
+  "clusterOverview": {
+    "title": "叢集概觀",
+    "connecting": "連線中...",
+    "nodeStates": {
+      "leader": "Leader",
+      "leaderElect": "LeaderElect",
+      "follower": "Follower",
+      "candidate": "Candidate",
+      "passive": "Passive"
+    },
+    "nodeTypes": {
+      "member": "Member",
+      "promotable": "Promotable",
+      "watcher": "Watcher"
+    },
+    "open": "開啟",
+    "startTimeTitle": "啟動時間：{{startTime}}",
+    "uptime": "運作時間：",
+    "fewSeconds": "幾秒",
+    "serverVersionTitle": "伺服器版本",
+    "version": "版本："
+  },
+  "cpu": {
+    "title": "CPU",
+    "ravendbUsage": "RavenDB CPU 使用率",
+    "machineUsage": "機器 CPU 使用率"
+  },
+  "memory": {
+    "title": "記憶體",
+    "ravendbUsage": "RavenDB 記憶體使用量",
+    "managedAllocations": "Managed 記憶體配置",
+    "unmanagedAllocations": "Unmanaged 記憶體配置",
+    "luceneManagedTermCache": "Lucene 詞彙快取的 Managed 記憶體配置",
+    "luceneUnmanagedTermCache": "Lucene 詞彙快取的 Unmanaged 記憶體配置",
+    "luceneUnmanagedSorting": "Lucene 排序的 Unmanaged 記憶體配置",
+    "encryptionBuffersInUse": "使用中的加密緩衝區",
+    "encryptionBuffersPool": "加密緩衝池",
+    "dirtyMemory": "髒記憶體",
+    "memoryMapped": "記憶體對應",
+    "machineUsage": "機器記憶體使用量",
+    "swap": "交換空間",
+    "swapInUseTitle": "使用中的交換空間",
+    "totalSwapTitle": "交換空間總量",
+    "available": "可用",
+    "availableForProcessing": "可用於處理"
+  },
+  "indexing": {
+    "title": "索引",
+    "mapIndexes": "Map 索引",
+    "indexedItemsPerSecond": "已索引項目數/秒",
+    "mapReduceIndexes": "Map-Reduce 索引",
+    "mappedItemsPerSecond": "已 Map 項目數/秒",
+    "reducedEntriesPerSecond": "已 Reduce 的 Map 項目數/秒"
+  },
+  "ioStats": {
+    "title": "IO 統計資料",
+    "iops": "IOPS",
+    "throughput": "輸送量",
+    "diskQueue": "磁碟佇列",
+    "settings": {
+      "title": "IO 統計資料小工具設定",
+      "splitGraphs": "為下列項目分別顯示讀取和寫入圖表："
+    }
+  },
+  "storage": {
+    "title": "儲存空間",
+    "ravenDataTitle": "RavenDB 資料佔用",
+    "tempBuffersTitle": "RavenDB 暫存緩衝區佔用",
+    "usedTitle": "已使用儲存空間",
+    "freeTitle": "可用儲存空間",
+    "totalTitle": "儲存空間總容量",
+    "settings": {
+      "title": "儲存空間小工具設定",
+      "scaleDriveSizeTitle": "開啟後顯示縮放後的大小",
+      "scaleDriveSize": "縮放磁碟機大小"
+    }
+  },
+  "traffic": {
+    "title": "流量",
+    "requestsPerSecond": "請求數/秒",
+    "avgRequestTime": "平均請求時間",
+    "ms": "毫秒",
+    "writesPerSecond": "寫入數/秒",
+    "items": "項目",
+    "documents": "文件",
+    "attachments": "附件",
+    "counters": "計數器",
+    "timeSeries": "時間序列",
+    "dataWrittenPerSecond": "寫入資料量/秒"
+  },
+  "license": {
+    "title": "授權",
+    "licenseType": "授權類型",
+    "updatesExpiration": "更新到期時間",
+    "licenseExpiration": "授權到期時間",
+    "cloudAutoRenew": "雲端授權會自動續約",
+    "supportType": "支援類型",
+    "serverCertificateExpiration": "伺服器憑證到期時間",
+    "details": "授權詳細資料"
+  },
+  "gc": {
+    "title": "GC",
+    "totalHeapSizeAfterGc": "GC 後的堆積總大小",
+    "pinnedTitle": "資料已固定。按一下任一圖表即可取消固定",
+    "gcKind": "GC 類型",
+    "concurrent": "並行",
+    "compacted": "已壓實",
+    "generation": "世代",
+    "generationsHeading": "各世代（GC 前 → GC 後）",
+    "legend": {
+      "gen0": "Gen0",
+      "gen1": "Gen1",
+      "gen2": "Gen2",
+      "lohTitle": "大型物件堆積",
+      "loh": "LOH",
+      "pohTitle": "已固定物件堆積",
+      "poh": "POH"
+    },
+    "pauses": "GC 暫停",
+    "pauseTimePercent": "暫停時間佔比",
+    "backgroundPausesTitle": "背景 GC 有兩次暫停",
+    "pause": "暫停",
+    "pauseWarning": "GC 暫停時間佔比超過 5% 可能帶來一些延遲，但通常仍可控制，效能尚可接受。",
+    "pauseDanger": "GC 暫停時間佔比超過 10% 通常表示存在效能問題。使用者可能會感受到明顯的延遲，尤其是在 GC 暫停時間較長或較頻繁時。"
+  },
+  "databaseIndexing": {
+    "title": "各資料庫的索引",
+    "targetDescription": "索引效能檢視",
+    "columns": {
+      "indexedPerSecond": "已索引/秒",
+      "indexedPerSecondTitle": "每秒已索引的項目數",
+      "mappedPerSecond": "已 Map/秒",
+      "mappedPerSecondTitle": "每秒已 Map 的項目數",
+      "reducedPerSecond": "已 Reduce/秒",
+      "reducedPerSecondTitle": "每秒已 Reduce 的 Map 項目數"
+    }
+  },
+  "databaseTraffic": {
+    "title": "各資料庫的流量",
+    "targetDescription": "Traffic Watch 檢視",
+    "columns": {
+      "requestsPerSecond": "請求數/秒",
+      "requestsPerSecondTitle": "每秒對節點發出的請求數",
+      "writesPerSecond": "寫入數/秒",
+      "writesPerSecondTitle": "節點每秒寫入的項目數",
+      "dataWrittenPerSecond": "寫入資料量/秒",
+      "dataWrittenPerSecondTitle": "節點每秒寫入的位元組數",
+      "avgRequestTime": "平均請求時間",
+      "avgRequestTimeTitle": "平均請求時間",
+      "avgRequestTimeValue": "{{duration}} 毫秒"
+    }
+  },
+  "databaseStorage": {
+    "title": "各資料庫的儲存空間",
+    "targetDescription": "儲存空間報告檢視",
+    "columns": {
+      "data": "資料",
+      "dataTitle": "資料檔案的儲存空間佔用",
+      "temp": "暫存",
+      "tempTitle": "暫存檔案的儲存空間佔用",
+      "total": "總計",
+      "totalTitle": "所有檔案的儲存空間佔用（資料 + 暫存）"
+    }
+  },
+  "databaseOverview": {
+    "title": "資料庫概觀",
+    "summary": {
+      "total": "總計",
+      "online": "線上",
+      "offline": "離線",
+      "disabled": "已停用"
+    },
+    "targetDescription": "文件檢視",
+    "columns": {
+      "documents": "文件",
+      "alerts": "警示",
+      "indexes": "索引",
+      "indexingErrors": "索引錯誤",
+      "ongoingTasks": "持續性工作",
+      "backups": "備份",
+      "state": "狀態"
+    }
+  },
+  "ongoingTasks": {
+    "title": "持續性工作",
+    "taskTypes": {
+      "replication": "外部複寫",
+      "replicationHub": "Replication Hub",
+      "replicationSink": "Replication Sink",
+      "azureQueueStorageEtl": "Azure Queue Storage ETL",
+      "amazonSqsEtl": "Amazon SQS ETL",
+      "embeddingsGeneration": "嵌入生成",
+      "genAi": "GenAI",
+      "kafkaSink": "Kafka Sink",
+      "rabbitMqSink": "RabbitMQ Sink",
+      "azureServiceBusSink": "Azure Service Bus Sink",
+      "backup": "備份",
+      "subscription": "訂閱",
+      "cdcSink": "CDC Sink"
+    },
+    "taskTitle": "{{name}} 工作",
+    "countTitle_other": "共 {{count}} 個 {{taskType}} 工作",
+    "columns": {
+      "task": "工作",
+      "taskTitle": "工作類型",
+      "count": "數量",
+      "countTitle": "工作數量",
+      "databaseLinkTitle": "資料庫 {{database}} 的持續性工作",
+      "nodesTitle": "執行工作的節點",
+      "nodeLinkTitle": "資料庫 {{database}} 在節點 {{nodeTag}} 上的持續性工作"
+    }
+  },
+  "databaseNotifications": {
+    "title": "資料庫通知",
+    "summary": {
+      "total": "總計 <span>{{total}}</span>",
+      "alerts": "警示 <span>{{alerts}}</span>",
+      "performanceHints": "效能提示 <span>{{hints}}</span>"
+    },
+    "columns": {
+      "node": "節點",
+      "expandAllNodes": "展開所有節點",
+      "expandNode": "展開節點",
+      "alerts": "警示",
+      "performanceHints": "效能提示"
+    },
+    "onlineOnlyInfo": "此清單只顯示目前在線上的資料庫，不顯示離線的資料庫。"
+  }
+}

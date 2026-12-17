@@ -1,0 +1,62 @@
+{
+    "title": "Datenbank in eine .ravendbdump-Datei exportieren",
+    "fileNameLabel": "Name der Zieldatei:",
+    "documents": {
+        "title": "Dokumente und Erweiterungen:",
+        "includeDocuments": "Dokumente einschließen",
+        "includeAttachments": "Anhänge einschließen",
+        "includeCounters": "Zähler einschließen",
+        "includeTimeSeries": "Zeitreihen einschließen",
+        "includeRevisions": "Revisionen einschließen",
+        "includeArtificialDocuments": "Künstliche Dokumente einschließen",
+        "includeArchivedDocuments": "Archivierte Dokumente einschließen",
+        "includeConflicts": "Konflikte einschließen",
+        "includeTimeSeriesDeletedRanges": "Gelöschte Bereiche von Zeitreihen einschließen"
+    },
+    "clusterEntities": {
+        "title": "Cluster-Entitäten:",
+        "includeIndexes": "Indizes einschließen",
+        "includeIndexHistory": "Indexverlauf einschließen",
+        "removeAnalyzers": "Analyzer entfernen",
+        "includeIdentities": "Identities einschließen",
+        "includeCompareExchange": "Compare Exchange einschließen",
+        "includeSubscriptions": "Subscriptions einschließen",
+        "includeConfiguration": "Konfiguration und laufende Tasks einschließen",
+        "customize": "Anpassen",
+        "ongoingTasksDisabledInfo": "Importierte laufende Tasks sind standardmäßig deaktiviert."
+    },
+    "encryptExportedFile": "Exportierte Datei verschlüsseln",
+    "advanced": {
+        "title": "Erweitert",
+        "exportAllCollections": "Alle Collections exportieren",
+        "noCollections": "Keine Collections vorhanden",
+        "selectCollections": "Collections auswählen:",
+        "filterPlaceholder": "Filtern",
+        "useTransformScript": "Transformationsskript verwenden",
+        "transformScriptInfo": "Transformationsskripte werden in JavaScript geschrieben",
+        "skipCorruptedData": "Beschädigte Daten überspringen",
+        "skipCorruptedDataInfo": {
+            "checked": "<strong>Aktiviert</strong>: Der Export wird trotz beschädigter Daten fortgesetzt, die Fehler werden im Bericht protokolliert.",
+            "unchecked": "<strong>Deaktiviert</strong>: Der Export wird beim Auftreten beschädigter Daten angehalten."
+        },
+        "setMaxReadOpsPerSecond": "Maximale Leseoperationen pro Sekunde festlegen",
+        "maxReadOpsPerSecondPlaceholder": "Maximale Leseoperationen pro Sekunde",
+        "compressionAlgorithm": "Komprimierungsalgorithmus:",
+        "compressionAlgorithmDefault": "Standard",
+        "commandType": "Exportbefehl - {{commandType}}",
+        "copyCommandTitle": "Exportbefehl in die Zwischenablage kopieren",
+        "commandCopied": "Der Exportbefehl wurde in die Zwischenablage kopiert."
+    },
+    "warning": {
+        "exportingWithoutDocuments": "Hinweis: Sie exportieren {{items}}, ohne die Dokumente einzuschließen.",
+        "documentsNeeded": "Die Dokumente werden benötigt, wenn Sie diese Exportdatei in eine andere Datenbank importieren."
+    },
+    "toggleAdvanced_open": "Erweitert",
+    "toggleAdvanced_close": "Erweitert schließen",
+    "exportDatabase": "Datenbank exportieren",
+    "errors": {
+        "invalidOptions": "Ungültige Exportoptionen",
+        "nextOperationIdFailed": "Die nächste Task-ID konnte nicht abgerufen werden.",
+        "exportFailed": "Die Datenbank konnte nicht exportiert werden: {{message}}"
+    }
+}

@@ -1,0 +1,96 @@
+{
+  "settings": {
+    "toggle": "设置",
+    "dynamicDistribution": "动态数据库分布",
+    "noLicenseWarning": "当前许可证不包含动态节点分布功能。",
+    "encryptedWarning": "数据库已加密时，动态数据库分布不可用。",
+    "singleNodeWarning": "该组中只有一个节点。"
+  },
+  "addShard": "添加分片",
+  "addNode": "添加节点",
+  "nodeGroup": {
+    "title": "数据库组"
+  },
+  "orchestrators": {
+    "title": "协调器",
+    "deleteConfirmTitle": "确定要删除节点 <strong>{{nodeTag}}</strong> 上的协调器吗？",
+    "remove": "移除"
+  },
+  "shardGroup": {
+    "title": "分片 #{{shardNumber}}"
+  },
+  "reorder": {
+    "reorderNodes": "调整节点顺序",
+    "save": "保存顺序",
+    "shuffleOrder": "故障恢复后<br/>随机打乱节点顺序",
+    "maintainOrder": "尽量保持节点顺序"
+  },
+  "node": {
+    "promoteConfirmTitle": "确定要将节点 {{nodeTag}} 提升为 Member 吗？",
+    "promoteTitle": "提升为 Member",
+    "promote": "提升",
+    "advanced": "高级",
+    "debugShard": "调试此分片",
+    "deleteFromGroup": "从组中删除",
+    "softDelete": "软删除",
+    "softDeleteDescription": "停止复制，并在节点上保留数据库文件",
+    "hardDelete": "硬删除",
+    "hardDeleteDescription": "停止复制，并删除节点上的数据库文件",
+    "deleteLocked": "由于已设置锁定模式，无法从节点删除数据库"
+  },
+  "deletionInProgress": {
+    "title": "正在删除",
+    "label": "删除中"
+  },
+  "deleteModal": {
+    "lastNodeTitle": "确定要删除数据库 <strong>{{databaseName}}</strong> 吗？",
+    "shardTitle_hard": "确定要从节点 <strong>{{nodeTag}}</strong> 硬删除分片 <strong>#{{shardNumber}}</strong> 吗？",
+    "shardTitle_soft": "确定要从节点 <strong>{{nodeTag}}</strong> 软删除分片 <strong>#{{shardNumber}}</strong> 吗？",
+    "databaseTitle_hard": "确定要从节点 <strong>{{nodeTag}}</strong> 硬删除数据库 <strong>{{databaseName}}</strong> 吗？",
+    "databaseTitle_soft": "确定要从节点 <strong>{{nodeTag}}</strong> 软删除数据库 <strong>{{databaseName}}</strong> 吗？",
+    "lastNodeDeletesDatabase": "节点 <strong>{{nodeTag}}</strong> 是该组中的唯一节点，因此<strong>数据库 {{databaseName}} 将从集群中删除。</strong>",
+    "lastNodeFilesDeleted": "数据库文件将从节点 {{nodeTag}} 删除，且无法撤销。",
+    "lastNodeFilesKept": "数据库文件将保留在节点 {{nodeTag}} 上。",
+    "leavesGroup": "节点 <strong>{{nodeTag}}</strong> 将退出该组并停止复制。",
+    "filesDeleted": "其数据库文件将从节点 {{nodeTag}} 删除。",
+    "filesKept": "其数据库文件将保留在节点 {{nodeTag}} 上。",
+    "tombstonesWarning": "其他节点将不再为节点 {{nodeTag}} 保留墓碑。<strong>如果它带着这些文件重新加入，在此期间删除的文档会保留在该节点上。</strong>",
+    "useHardDeleteInstead": "改用硬删除",
+    "copyDataHint": "需要数据副本？请先<backup>备份</backup>或<export>导出</export>。",
+    "typedConfirmLabel": "输入 DELETE 以确认",
+    "requireTypedConfirm": "要求输入文字确认",
+    "deleteButton_hard": "硬删除",
+    "deleteButton_soft": "软删除",
+    "loadSettingsError": "无法加载 Studio 全局设置"
+  },
+  "nodeSelect": {
+    "nodeTag": "节点标签",
+    "node": "节点 {{nodeTag}}",
+    "selectClusterNode": "选择集群节点"
+  },
+  "addNodeDialog": {
+    "title": "向数据库组添加新节点",
+    "mentorTooltip": "导师节点负责将数据复制到新添加的节点",
+    "setPreferredMentor": "设置首选导师节点",
+    "preferredMentor": "首选导师节点",
+    "selectPreferredMentor": "选择首选导师节点",
+    "encryptionConfiguration": "加密配置"
+  },
+  "addOrchestratorDialog": {
+    "title": "向数据库组添加新协调器",
+    "addButton": "添加协调器"
+  },
+  "addShardDialog": {
+    "imageAlt": "分片",
+    "title": "添加新分片",
+    "replicationConfiguration": "复制配置",
+    "replicationFactorTooltip": "设置包含该数据库的节点数量",
+    "replicationFactor": "复制因子",
+    "replicationFactorPlaceholder": "输入节点数量",
+    "manualMode": "手动设置节点布局",
+    "manualModeDescription": "从下方列表中选择复制节点。",
+    "availableNodes": "可用节点",
+    "allClusterNodes": "所有集群节点",
+    "addButton": "添加分片"
+  }
+}

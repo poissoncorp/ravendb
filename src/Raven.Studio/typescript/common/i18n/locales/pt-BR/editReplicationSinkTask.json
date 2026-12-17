@@ -1,0 +1,117 @@
+{
+    "heading_new": "Novo Replication Sink",
+    "heading_edit": "Editar Replication Sink",
+    "licenseRestricted": "Sua licença não permite este recurso.<br /><a href='{{upgradeUrl}}' target='_blank'>Faça upgrade do seu plano</a> para acessá-lo.",
+    "cancelTitle": "Voltar à tela de tarefas em andamento",
+    "importConfigurationTitle": "Importar a configuração do arquivo de configuração criado no Hub",
+    "importConfiguration": "Importar configuração do Hub",
+    "importConfigurationInvalid": "Formato de configuração inválido",
+    "importConfigurationParseFailed": "Não foi possível ler a configuração",
+    "task": {
+        "nameLabel": "Nome da tarefa Sink",
+        "namePlaceholder": "Informe um nome descritivo para a tarefa Sink (opcional)",
+        "hubNameLabel": "Nome da tarefa Hub",
+        "hubNamePlaceholder": "Informe o nome da tarefa Replication Hub",
+        "stateLabel": "Estado da tarefa",
+        "stateEnabled": "Ativada",
+        "stateDisabled": "Desativada",
+        "responsibleNodeShardedTitle": "Não há suporte em bancos de dados com sharding",
+        "responsibleNodeTitle": "Ative para definir um nó responsável pela tarefa",
+        "responsibleNodeToggle": "Definir nó responsável",
+        "allowHubToSink": "Permitir a replicação do Hub para o Sink",
+        "allowSinkToHub": "Permitir a replicação do Sink para o Hub"
+    },
+    "connectionString": {
+        "createNew": "Criar uma nova string de conexão do RavenDB",
+        "label": "String de conexão",
+        "noneDefinedTitle": "Nenhuma string de conexão foi definida",
+        "select": "Selecione uma string de conexão",
+        "destinationDb": "Banco de dados de destino:",
+        "noneDefinedYet": "Nenhuma string de conexão foi definida ainda"
+    },
+    "testConnection": {
+        "success": "A conexão com o nó foi estabelecida",
+        "failed": "O teste de conexão falhou!",
+        "hideDetails": "ocultar detalhes",
+        "showDetails": "mostrar detalhes",
+        "aboutError": "Sobre este erro",
+        "endpoints": "Cada servidor RavenDB tem endpoints HTTP e TCP. O primeiro é usado para o gerenciamento do sistema e para as requisições REST entre cliente e servidor; o segundo, para a comunicação entre servidores e a comunicação avançada entre cliente e servidor.",
+        "tcpAfterHttp": "O teste de conexão só verifica o endpoint TCP depois que a conexão HTTP é bem-sucedida.",
+        "tcpFailed": "Parece que o servidor atual conseguiu se conectar ao servidor desejado por HTTP, mas não por TCP.",
+        "httpFailed": "Parece que o servidor atual não conseguiu se conectar ao nó desejado por HTTP.",
+        "verify": "Verifique se:",
+        "urlCorrect": "A URL está correta",
+        "serversRunning": "O RavenDB e a máquina de destino estão em execução",
+        "noFirewall": "Nenhuma configuração de firewall em uma das máquinas bloqueia o uso dessa URL",
+        "noNetworkIssues": "Nenhuma configuração de rede impede a comunicação"
+    },
+    "access": {
+        "heading": "Acesso de replicação",
+        "nameLabel": "Nome do acesso",
+        "namePlaceholder": "Informe um nome para o acesso de replicação"
+    },
+    "certificate": {
+        "sourceLabel": "Origem do certificado",
+        "sourceTitle": "Selecione a origem do certificado",
+        "provideOwn": "Fornecer seu próprio certificado",
+        "useServer": "Usar o certificado do servidor",
+        "info": {
+            "authenticate": "O certificado é usado para autenticar o Sink ao se conectar ao Hub.",
+            "keys": "O Sink mantém as <strong>chaves pública e privada</strong>.",
+            "matchingKey": "A tarefa Hub precisa conter a chave pública correspondente."
+        },
+        "download": "Baixar",
+        "downloadInfo": {
+            "serverCertificates": "Baixe o certificado do servidor do cluster (ou os certificados) como um arquivo *.pfx.",
+            "publicKeysOnly": "Somente as chaves públicas são baixadas."
+        },
+        "fileLabel": "Arquivo do certificado",
+        "filePlaceholder": "Envie um arquivo *.pfx ou importe a configuração do Hub",
+        "browse": "Procurar",
+        "passphraseLabel": "Senha do certificado",
+        "label": "Certificado",
+        "thumbprintTitle": "Thumbprint do certificado",
+        "removeTitle": "Remover certificado",
+        "validFrom": "Válido a partir de",
+        "expiration": "Expiração"
+    },
+    "paths": {
+        "heading": "Filtrar os documentos replicados por caminhos de ID",
+        "hubToSinkLabel": "Do Hub para o Sink",
+        "hubToSinkInfo": {
+            "allowed": "Estes caminhos de ID definem <strong>quais documentos o Sink permite que o Hub envie</strong>.",
+            "hubDefinition": "Os documentos só serão enviados pelo Hub se estes caminhos também forem permitidos na definição da tarefa Hub."
+        },
+        "placeholder": "Informe o caminho de ID dos documentos. Use <path>/* para todos os caminhos filhos.",
+        "addPath": "Adicionar caminho",
+        "removeTitle": "Remover caminho de prefixo",
+        "useForBothDirections": "Usar os caminhos acima (<i>do Hub para o Sink</i>) nas duas direções",
+        "sinkToHubLabel": "Do Sink para o Hub",
+        "sinkToHubInfo": {
+            "allowed": "Estes caminhos de ID definem <strong>quais documentos podem ser enviados deste Sink para o Hub</strong>.",
+            "hubDefinition": "Os documentos só serão enviados ao Hub se estes caminhos também forem permitidos na definição da tarefa Hub."
+        },
+        "allChildPathsInfo": "Para enviar todos os documentos de um caminho, use <code>&lt;path&gt;/*</code> ou <code>&lt;path&gt;-*</code>",
+        "sameAsHubToSink": "Igual ao caminho <i>do Hub para o Sink</i>"
+    },
+    "about": {
+        "definition": "Defina uma tarefa <strong>Replication Sink</strong> para abrir um canal de comunicação entre este banco de dados e um Replication Hub central, localizado em outro cluster do RavenDB.",
+        "initiatedBySink": "A conexão com o Hub é sempre iniciada pelo Sink.",
+        "multipleSinks": "Vários Sinks podem se conectar ao mesmo Replication Hub.",
+        "bidirectional": "A replicação de dados pode ser bidirecional.",
+        "replicatedData": "Somente os documentos e seus dados relacionados (anexos, revisões, contadores e séries temporais) são replicados.",
+        "secureServer": "Com um servidor SEGURO:",
+        "replicationAccess": "<strong>Acesso de replicação</strong>:<br/>defina um acesso de replicação na tarefa Sink, com um certificado que o Sink usará para se autenticar e estabelecer a conexão com o Replication Hub.",
+        "filteredReplication": "<strong>Replicação filtrada</strong>:<br/>na definição do acesso, você pode filtrar os documentos que serão replicados por caminhos de ID.",
+        "sinkToHub": "A <strong>replicação do Sink para o Hub</strong> só está disponível com um servidor seguro.",
+        "taskDefinition": "A definição da tarefa inclui:",
+        "connectionString": "Uma string de conexão com o Replication Hub.",
+        "direction": "A direção da replicação.",
+        "accessDefinition": "A definição do acesso de replicação.",
+        "responsibleNode": "Um nó responsável por esta tarefa, que pode ser definido.",
+        "docsLink": "Documentação - Replication Sink"
+    },
+    "featureAvailability": {
+        "replicationSink": "Replication Sink"
+    }
+}

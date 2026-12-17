@@ -1,0 +1,46 @@
+{
+  "customize": "自訂組態和持續性工作",
+  "ongoingTasks": {
+    "title": "持續性工作",
+    "periodicBackups": "定期備份",
+    "externalReplications": "外部複寫",
+    "ravenEtls": "RavenDB ETL",
+    "sqlEtls": "SQL ETL",
+    "snowflakeEtls": "Snowflake ETL",
+    "olapEtls": "OLAP ETL",
+    "elasticsearchEtls": "Elasticsearch ETL",
+    "queueEtls": "佇列 ETL（Kafka、RabbitMQ、Azure Queue Storage）",
+    "replicationHubs": "Replication Hub",
+    "replicationSinks": "Replication Sink",
+    "embeddingsGeneration": "嵌入生成",
+    "genAi": "GenAI",
+    "cdcSinks": "CDC Sink",
+    "disabledByDefault": "匯入的持續性工作預設為停用狀態。"
+  },
+  "other": {
+    "title": "其他",
+    "settings": "設定",
+    "conflictSolver": "衝突解決器組態",
+    "clientConfiguration": "用戶端組態",
+    "revisions": "修訂組態",
+    "documentRefresh": "文件重新整理",
+    "documentExpiration": "文件到期",
+    "documentsCompression": "文件壓縮",
+    "timeSeries": "時間序列組態",
+    "customSorters": "自訂排序器",
+    "customAnalyzers": "自訂分析器",
+    "postgreSqlIntegration": "PostgreSQL 整合",
+    "aiAgents": "AI Agent",
+    "remoteAttachments": "遠端附件"
+  },
+  "connectionStrings": {
+    "title": "連接字串",
+    "ravenDb": "RavenDB 連接字串",
+    "sql": "SQL 連接字串",
+    "snowflake": "Snowflake 連接字串",
+    "olap": "OLAP 連接字串",
+    "elasticsearch": "Elasticsearch 連接字串",
+    "queue": "佇列連接字串（Kafka、RabbitMQ、Azure Queue Storage）",
+    "ai": "AI 連接字串"
+  }
+}

@@ -1,0 +1,11 @@
+{
+    "navigation": {
+        "previous": "Anterior",
+        "next": "Siguiente"
+    },
+    "unsavedChanges": {
+        "title": "Cambios sin guardar",
+        "message": "Hay cambios sin guardar. ¿Quieres descartarlos?",
+        "confirm": "Descartar"
+    }
+}

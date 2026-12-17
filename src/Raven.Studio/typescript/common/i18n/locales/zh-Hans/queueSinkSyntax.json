@@ -1,0 +1,33 @@
+{
+  "close": "关闭",
+  "samples": {
+    "title": "示例脚本",
+    "assignCollection": "指定集合并写入文档",
+    "mapAndPut": "映射并写入文档",
+    "copyTitle": "复制代码示例",
+    "copied": "示例已复制到剪贴板"
+  },
+  "methods": {
+    "title": "方法签名",
+    "intro": "脚本中可以使用以下函数：",
+    "fullList": "完整列表请参阅 RavenDB 在线帮助文档。"
+  },
+  "functions": {
+    "documents": "文档：",
+    "load": "按 ID 加载文档",
+    "put": "按给定的名称和数据写入文档",
+    "del": "按 ID 删除文档",
+    "counters": "计数器：",
+    "counter": "按文档或文档 ID 获取计数器的值",
+    "incrementCounter": "按文档或文档 ID 递增计数器",
+    "deleteCounter": "按文档或文档 ID 删除计数器",
+    "timeSeries": "时间序列：",
+    "timeSeriesGet": "获取时间序列条目",
+    "timeSeriesAppend": "向时间序列添加新条目",
+    "timeSeriesDelete": "从时间序列中删除条目",
+    "general": "常规：",
+    "output": "测试时输出调试信息",
+    "docsTitle": "转到脚本函数帮助文档",
+    "syntaxTutorial": "语法教程"
+  }
+}

@@ -1,0 +1,96 @@
+{
+    "table": {
+        "defaultItemsName": "項目",
+        "loadError": "{{itemsName}}を読み込めませんでした。",
+        "retry": "再試行",
+        "fetchRowsError": "行を取得できませんでした",
+        "noResults": "結果がありません",
+        "scrollToTop": "先頭へスクロール",
+        "domLimit": "DOM の末尾に達しました。クエリを使用して、{{itemsName}}をさらに検索してください",
+        "domLimit_canPaginate": "DOM の末尾に達しました。<button>ページネーションをオン</button>にすると、{{itemsName}}をさらに取得できます"
+    },
+    "head": {
+        "pinnedColumn": "固定された列"
+    },
+    "columnSettings": {
+        "sortAscending": "昇順に並べ替え",
+        "sortDescending": "降順に並べ替え",
+        "title": "列の設定",
+        "filterLabel": "列をフィルター",
+        "filterPlaceholder": "検索...",
+        "filterPlaceholder_number": "例: > 100 または 10..20",
+        "clearFilter": "フィルターをクリア"
+    },
+    "pagination": {
+        "noRows": "行なし",
+        "noRows_withTotal": "行なし (全 {{total}} 行)",
+        "rowsRange": "{{first}}-{{last}}",
+        "rowsRange_withTotal": "{{first}}-{{last}} / {{total}}",
+        "rowsPerPage": "1 ページあたりの行数",
+        "firstPage": "最初のページ",
+        "previousPage": "前のページ",
+        "pageOfTotal": "<prefix>ページ</prefix><input/><suffix>/ {{total}}</suffix>",
+        "pageInput": "ページ",
+        "nextPage": "次のページ",
+        "lastPage": "最後のページ"
+    },
+    "columns": {
+        "preview": "プレビュー",
+        "flags": "フラグ"
+    },
+    "flags": {
+        "attachments": "添付ファイル",
+        "revisions": "リビジョン",
+        "counters": "カウンター",
+        "timeSeries": "時系列",
+        "archived": "アーカイブ済み",
+        "shard": "シャード {{shardNumber}}"
+    },
+    "cells": {
+        "utcLabel": "UTC:",
+        "relativeLabel": "相対:",
+        "actions": "操作",
+        "copyToClipboard": "クリップボードにコピー",
+        "dateCopied": "日付をクリップボードにコピーしました",
+        "itemCopied": "項目をクリップボードにコピーしました",
+        "valueLoadError": "値を読み込めませんでした: {{message}}",
+        "valueMissing": "この値は存在しなくなりました",
+        "showPreview": "プレビューを表示",
+        "documentTitle": "ドキュメント: <strong>{{id}}</strong>",
+        "documentTitle_sharded": "ドキュメント: <strong>{{id}} (シャード #{{shardNumber}})</strong>",
+        "documentPreview": "ドキュメントのプレビュー",
+        "jsonPreview": "プレビュー",
+        "close": "閉じる"
+    },
+    "customColumns": {
+        "parseError": "式を解析できませんでした: {{message}}",
+        "evaluateError": "式を評価できませんでした: {{message}}"
+    },
+    "displaySettings": {
+        "title": "列レイアウトの設定",
+        "addCustomColumn": "カスタム列を追加",
+        "selectAll": "すべて選択",
+        "pinned": "固定",
+        "resetToDefault": "既定に戻す",
+        "applyTitle": "変更を適用",
+        "apply": "適用",
+        "customColumnForm": {
+            "expressionLabel": "バインディング式",
+            "expressionPlaceholder": "例: this.ShipTo.City",
+            "aliasLabel": "エイリアス",
+            "aliasPlaceholder": "列名",
+            "save": "列を保存",
+            "expressionRequired": "バインディング式は必須です",
+            "aliasRequired": "エイリアスは必須です"
+        },
+        "column": {
+            "dragToReorder": "ドラッグして並べ替え",
+            "alwaysVisible": "この列は常に表示され、非表示にできません",
+            "edit": "カスタム列を編集",
+            "remove": "カスタム列を削除",
+            "cannotPin": "この列は固定できません",
+            "unpin": "列の固定を解除",
+            "pinToLeft": "列を左に固定"
+        }
+    }
+}

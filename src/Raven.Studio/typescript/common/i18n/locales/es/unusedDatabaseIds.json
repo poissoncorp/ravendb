@@ -1,0 +1,35 @@
+{
+  "title": "ID de base de datos sin usar",
+  "copied": "Se copió el vector {{id}} al portapapeles",
+  "usedIds": {
+    "heading": "ID en uso",
+    "copyTitle": "Copiar ID",
+    "nodeTitle": "Nodo {{nodeTag}}",
+    "shardTitle": "Shard {{shardNumber}}"
+  },
+  "unusedIds": {
+    "heading": "ID sin usar",
+    "removeAll": "Quitar todos",
+    "removeAllTitle": "Quitar todos los ID sin usar de la lista",
+    "info": "Los ID de base de datos sin usar no se utilizarán en el Change Vector que se genere para un documento nuevo o modificado",
+    "placeholder": "Escribe el ID de base de datos que agregar",
+    "addButton": "Agregar ID",
+    "addButtonTitle": "Agregar el ID a la lista",
+    "empty": "No se ha agregado ningún ID sin usar",
+    "copyTitle": "Copiar al portapapeles",
+    "removeTitle": "Quitar"
+  },
+  "potentialIds": {
+    "heading": "ID que se pueden agregar a la lista",
+    "addAll": "Agregar todos",
+    "addAllTitle": "Agregar a la lista todos los ID que podrían estar sin usar",
+    "alreadyAdded": "Este ID ya se agregó a la lista",
+    "copyTitle": "Copiar ID"
+  },
+  "about": {
+    "usedIdsItem": "Cada instancia de base de datos del clúster tiene su propio ID de base de datos (en la lista \"<strong>ID en uso</strong>\").<br/> Estos ID se usan para construir el Change Vector que se genera para cada documento que se crea o modifica en la base de datos.",
+    "scenariosItem": "En algunos casos, como al restaurar una base de datos desde una instantánea o al recibir datos de una base de datos de origen mediante una tarea de replicación externa, los Change Vector de los documentos entrantes, que incluyen los ID de la base de datos de origen, se agregan al Change Vector de la base de datos de destino.",
+    "unusedIdsItem": "Para evitar usar estos ID de base de datos que ya no son relevantes en la base de datos actual,<br/> agrégalos a la lista de \"<strong>ID sin usar</strong>\" y no se utilizarán al crear Change Vector nuevos.",
+    "noteItem": "Nota:<br/> No agregues a esta lista ID de base de datos que estén en uso por otros nodos del grupo de bases de datos."
+  }
+}

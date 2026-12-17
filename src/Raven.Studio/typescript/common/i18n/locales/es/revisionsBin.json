@@ -1,0 +1,15 @@
+{
+  "selectionLabel": "Selección",
+  "dataChanged": "Los datos han cambiado. Es posible que los resultados contengan duplicados o entradas desactualizadas.",
+  "emptyBin": "La papelera de revisiones está vacía.",
+  "columns": {
+    "id": "ID",
+    "changeVector": "Change Vector",
+    "deletionDate": "Fecha de eliminación"
+  },
+  "deleteConfirm": {
+    "title": "¿Eliminar las revisiones?",
+    "message": "Se quitarán los elementos “revisión de eliminación” seleccionados<br/>y se eliminarán de forma permanente todas las revisiones asociadas a ellos.<br/><br/>Esta acción no se puede deshacer.",
+    "confirmButton": "Sí, eliminar"
+  }
+}

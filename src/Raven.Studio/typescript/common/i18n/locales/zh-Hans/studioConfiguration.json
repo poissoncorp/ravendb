@@ -1,0 +1,9 @@
+{
+    "environments": {
+        "none": "无",
+        "development": "开发",
+        "testing": "测试",
+        "production": "生产"
+    },
+    "defaultFont": "默认"
+}

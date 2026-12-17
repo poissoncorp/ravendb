@@ -1,0 +1,30 @@
+{
+    "keyLabel": "Schlüssel <small class=\"text-muted\">(Base64-Kodierung)</small>",
+    "keyPlaceholder": "Schlüssel",
+    "generateKeyTitle": "Anderen Schlüssel erzeugen",
+    "qrCode": "QR-Code:",
+    "validateFirst": "Datenbankname und Schlüssel zuerst überprüfen!",
+    "download": "Verschlüsselungsschlüssel herunterladen",
+    "copyToClipboard": "In die Zwischenablage kopieren",
+    "copied": "Der Verschlüsselungsschlüssel wurde in die Zwischenablage kopiert.",
+    "print": "Verschlüsselungsschlüssel drucken",
+    "savedConfirmation": "Ich habe den Verschlüsselungsschlüssel gespeichert.",
+    "savedConfirmationRequired": "Bitte bestätigen Sie, dass Sie den Verschlüsselungsschlüssel gespeichert haben.",
+    "warning": {
+        "saveSafely_availableAgain": "Bewahren Sie diesen Schlüssel an einem sicheren Ort auf.",
+        "saveSafely_notAvailableAgain": "Bewahren Sie diesen Schlüssel an einem sicheren Ort auf. Er ist später nicht mehr verfügbar.",
+        "loseAccess": "Wenn Sie diesen Schlüssel verlieren, können Sie den Zugriff auf Ihre Daten verlieren!"
+    },
+    "keyFile": {
+        "databaseKey": "Verschlüsselungsschlüssel für die Datenbank „{{databaseName}}“: {{encryptionKey}}",
+        "databaseUsage": "Dieser Schlüssel dient zum Verschlüsseln der RavenDB-Datenbank und wird für die Wiederherstellung der Datenbank benötigt.",
+        "databaseKeepSafe": "Bewahren Sie ihn an einem privaten, sicheren Ort auf, da er später nicht mehr verfügbar ist!",
+        "backupKey": "Backup-Verschlüsselungsschlüssel für die Datenbank „{{databaseName}}“: {{encryptionKey}}",
+        "backupUsage": "Dieser Schlüssel dient zum Verschlüsseln des Backups und wird für die Wiederherstellung der Datenbank benötigt.",
+        "serverWideBackupKey": "Verschlüsselungsschlüssel für das serverweite Backup: {{encryptionKey}}",
+        "serverWideBackupUsage": "Dieser Schlüssel dient zum Verschlüsseln des serverweiten Backups und wird für die Wiederherstellung der Daten benötigt.",
+        "exportKey": "Verschlüsselungsschlüssel für die exportierte Datenbank „{{databaseName}}“: {{encryptionKey}}",
+        "exportUsage": "Dieser Schlüssel dient zum Verschlüsseln des Exports und wird für den Import der Datenbank benötigt.",
+        "keepSafe": "Bewahren Sie ihn an einem privaten, sicheren Ort auf."
+    }
+}

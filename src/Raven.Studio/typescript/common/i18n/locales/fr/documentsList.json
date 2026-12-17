@@ -1,0 +1,104 @@
+{
+    "loadError": "Impossible de charger les collections",
+    "collectionRemoved": "{{collectionName}} a été supprimée",
+    "toolbar": {
+        "newDocument": "Nouveau document",
+        "moreOptions": "Plus d'options",
+        "newDocumentInCollection": "Nouveau document dans la collection actuelle",
+        "dataChanged": "Les données ont changé. Les résultats peuvent contenir des doublons ou des entrées obsolètes.",
+        "queryTitle": "Interroger la collection actuelle",
+        "query": "Requête",
+        "recentQueryName": "Requête récente ({{collectionName}})",
+        "displayTitle": "Paramètres d'affichage",
+        "displayTitle_custom": "Colonnes personnalisées et leur ordre en cours d'utilisation",
+        "display": "Affichage",
+        "columnLayoutSettings": "Paramètres de la disposition des colonnes",
+        "paginationNotAvailable": "La pagination n'est pas disponible dans une base de données avec sharding",
+        "paginationTitle": "Afficher les documents page par page plutôt que par défilement",
+        "pagination": "Pagination"
+    },
+    "export": {
+        "title": "Exporter les documents au format CSV/JSON",
+        "button": "Exporter vers un fichier",
+        "formatLabel": "Format",
+        "columnsLabel": "Colonnes",
+        "columns": {
+            "all": "Toutes",
+            "visible": "Visibles"
+        },
+        "exportButton": "Exporter"
+    },
+    "columns": {
+        "selectAll": "Sélectionner tous les documents",
+        "selectDocument": "Sélectionner le document",
+        "id": "ID",
+        "lastModified": "Dernière modification",
+        "collection": "Collection",
+        "documentNoLongerExists": "Le document n'existe plus"
+    },
+    "itemsName": "documents",
+    "emptyMessage_allDocuments": "La base de données ne contient aucun document",
+    "emptyMessage_collection": "La collection est vide",
+    "selection": {
+        "selectedCount_one": "<strong>{{formattedCount}}</strong> sélectionné",
+        "selectedCount_many": "<strong>{{formattedCount}}</strong> sélectionnés",
+        "selectedCount_other": "<strong>{{formattedCount}}</strong> sélectionnés",
+        "selectAll_one": "Tout sélectionner ({{formattedCount}})",
+        "selectAll_many": "Tout sélectionner ({{formattedCount}})",
+        "selectAll_other": "Tout sélectionner ({{formattedCount}})",
+        "copyLimit_one": "Vous ne pouvez copier que {{count}} document au maximum",
+        "copyLimit_many": "Vous ne pouvez copier que {{count}} documents au maximum",
+        "copyLimit_other": "Vous ne pouvez copier que {{count}} documents au maximum",
+        "copy": "Copier",
+        "moreCopyOptions": "Plus d'options de copie",
+        "copyIds": "Copier les ID",
+        "clearSelection": "Effacer la sélection",
+        "deleteConfirmTitle_one": "Supprimer {{formattedCount}} document ?",
+        "deleteConfirmTitle_many": "Supprimer {{formattedCount}} documents ?",
+        "deleteConfirmTitle_other": "Supprimer {{formattedCount}} documents ?",
+        "deleteSuccess": {
+            "single": "Document supprimé : {{id}}",
+            "many_one": "{{count}} document supprimé",
+            "many_many": "{{count}} documents supprimés",
+            "many_other": "{{count}} documents supprimés"
+        },
+        "deleteFailed": {
+            "single": "Impossible de supprimer le document : {{id}}",
+            "many_one": "Impossible de supprimer {{count}} document",
+            "many_many": "Impossible de supprimer {{count}} documents",
+            "many_other": "Impossible de supprimer {{count}} documents"
+        },
+        "copyFailed": "Impossible de copier les documents",
+        "documentsNoLongerExist": "Documents inexistants : {{ids}}",
+        "copyDocumentsTitle": "Documents",
+        "copyIdsTitle": "ID des documents"
+    },
+    "copyModal": {
+        "close": "Fermer",
+        "copied": "Copié dans le presse-papiers",
+        "copyToClipboard": "Copier dans le presse-papiers"
+    },
+    "deleteModal": {
+        "title_all": "Supprimer tous les documents ?",
+        "title_selected": "Supprimer les documents sélectionnés ?",
+        "info_allFromAllCollections_one": "Tous les documents de <b>toutes</b> les collections seront supprimés ({{formattedCount}} document).",
+        "info_allFromAllCollections_many": "Tous les documents de <b>toutes</b> les collections seront supprimés ({{formattedCount}} documents).",
+        "info_allFromAllCollections_other": "Tous les documents de <b>toutes</b> les collections seront supprimés ({{formattedCount}} documents).",
+        "info_selectedFromAllCollections_one": "Les documents sélectionnés de <b>toutes</b> les collections seront supprimés ({{formattedCount}} document).",
+        "info_selectedFromAllCollections_many": "Les documents sélectionnés de <b>toutes</b> les collections seront supprimés ({{formattedCount}} documents).",
+        "info_selectedFromAllCollections_other": "Les documents sélectionnés de <b>toutes</b> les collections seront supprimés ({{formattedCount}} documents).",
+        "info_allFromCollection_one": "Tous les documents de la collection <b>{{collectionName}}</b> seront supprimés ({{formattedCount}} document).",
+        "info_allFromCollection_many": "Tous les documents de la collection <b>{{collectionName}}</b> seront supprimés ({{formattedCount}} documents).",
+        "info_allFromCollection_other": "Tous les documents de la collection <b>{{collectionName}}</b> seront supprimés ({{formattedCount}} documents).",
+        "info_selectedFromCollection_one": "Les documents sélectionnés de la collection <b>{{collectionName}}</b> seront supprimés ({{formattedCount}} document).",
+        "info_selectedFromCollection_many": "Les documents sélectionnés de la collection <b>{{collectionName}}</b> seront supprimés ({{formattedCount}} documents).",
+        "info_selectedFromCollection_other": "Les documents sélectionnés de la collection <b>{{collectionName}}</b> seront supprimés ({{formattedCount}} documents).",
+        "typeToConfirm": "Saisissez DELETE pour confirmer",
+        "requireTypedConfirmation": "Exiger une confirmation saisie",
+        "loadSettingsFailed": "Impossible de charger les paramètres globaux de Studio",
+        "collectionDeleted": "Collection supprimée : {{collectionName}}",
+        "documentsDeleted_one": "{{formattedCount}} document supprimé de {{collectionName}}",
+        "documentsDeleted_many": "{{formattedCount}} documents supprimés de {{collectionName}}",
+        "documentsDeleted_other": "{{formattedCount}} documents supprimés de {{collectionName}}"
+    }
+}

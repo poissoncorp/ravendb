@@ -1,0 +1,97 @@
+{
+  "pause": "暂停",
+  "resume": "继续",
+  "export": "导出",
+  "typesSelector": {
+    "nSelected": " 个类型已选择",
+    "allSelected": "所有类型"
+  },
+  "sizeFilter": {
+    "requestSize": "请求大小",
+    "responseSize": "响应大小",
+    "minLabel": "最小值（字节）",
+    "minPlaceholder": "最小值",
+    "maxLabel": "最大值（字节）",
+    "maxPlaceholder": "最大值"
+  },
+  "filterPlaceholder": "筛选",
+  "showErrorsOnly": "仅显示错误",
+  "adminLogsInfo": "要设置 Traffic Watch 日志记录，请前往<a>管理日志视图</a>",
+  "stats": {
+    "button": "统计",
+    "general": "常规",
+    "sourceIps": "来源 IP",
+    "httpRequestsTitle": "HTTP 请求数 <br> （包括 WebSocket）",
+    "httpRequests": "HTTP 请求",
+    "tcpOperations": "TCP 操作",
+    "requestDuration": "请求持续时间（HTTP）",
+    "requestDurationTitle": "请求持续时间的百分位数 <br> （不含 WebSocket，基于最近 2048 项计算）",
+    "responseSize": "响应大小（HTTP）",
+    "responseSizeTitle": "响应大小的百分位数 <br> （不含 WebSocket，基于最近 2048 项计算）",
+    "average": "平均值",
+    "minimum": "最小值",
+    "maximum": "最大值",
+    "filteredData": "正在显示筛选后数据的统计信息"
+  },
+  "monitoring": "监控（tail -f）",
+  "clear": "清除",
+  "columns": {
+    "timestamp": "时间戳",
+    "source": "来源",
+    "httpStatus": "HTTP 状态",
+    "requestSize": "请求大小",
+    "responseSize": "响应大小",
+    "databaseName": "数据库名称",
+    "duration": "持续时间",
+    "method": "方法",
+    "type": "类型",
+    "details": "详细信息",
+    "tag": "标签",
+    "customInfo": "自定义信息",
+    "queryTimings": "查询耗时",
+    "username": "用户名"
+  },
+  "durationMs": "{{duration}} 毫秒",
+  "notAvailable": "不适用",
+  "tcpDetails_node": "{{operation}}，来自节点 {{node}}",
+  "tcpDetails_version": "{{operation}}（版本 {{version}}）",
+  "tcpDetails_nodeAndVersion": "{{operation}}，来自节点 {{node}}（版本 {{version}}）",
+  "openQueryTimings": "打开查询耗时",
+  "runQuery": {
+    "button": "运行查询",
+    "button_multiple": "运行查询...",
+    "queryName": "Traffic Watch 查询"
+  },
+  "sourceDetails": {
+    "source": "来源：",
+    "proxy": "代理：",
+    "ssoUser": "SSO 用户：",
+    "certificate": "证书：",
+    "thumbprint": "指纹："
+  },
+  "sourceCopy": {
+    "source": "来源：{{ip}}",
+    "proxy": "代理 = {{ip}}",
+    "ssoUser": "SSO 用户 = {{identity}}",
+    "certificateName": "证书名称 = {{name}}",
+    "certificateThumbprint": "证书指纹 = {{thumbprint}}"
+  },
+  "wellKnownAdminCertificate": "已知的管理员证书",
+  "empty": "目前没有条目。",
+  "paused": "Traffic Watch 日志已暂停",
+  "connecting": "正在尝试连接",
+  "bufferFull": "日志缓冲区已满。",
+  "clearAllEntries": "清除所有条目。",
+  "queryTimingsDialog": {
+    "title": "查询耗时",
+    "closeTitle": "单击关闭",
+    "logScale": "使用对数刻度",
+    "close": "关闭"
+  },
+  "queriesDialog": {
+    "title": "运行查询",
+    "cancelTitle": "单击取消",
+    "selectQuery": "选择要运行的查询：",
+    "runTitle": "单击运行查询"
+  }
+}

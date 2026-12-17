@@ -1,0 +1,31 @@
+{
+  "title": "数据库记录",
+  "loadError": "无法加载数据库记录",
+  "fetchError": "获取数据库记录时出错！",
+  "editButton": "编辑记录",
+  "hideEmptyValuesSwitch": "隐藏空值",
+  "expandButton": "展开记录",
+  "collapseButton": "折叠记录",
+  "editConfirm": {
+    "title": "即将进入编辑模式",
+    "confirmButton": "我了解风险，继续",
+    "riskWarning": "改动数据库记录可能导致意外行为，包括丢失数据库及其所有数据。"
+  },
+  "saveConfirm": {
+    "title": "确定要保存更改吗？",
+    "confirmButton": "是，保存更改"
+  },
+  "discardConfirm": {
+    "title": "确定要放弃更改吗？",
+    "confirmButton": "是，放弃更改"
+  },
+  "noAccess": {
+    "badge": "权限不足",
+    "message": "无权查看此页面"
+  },
+  "about": {
+    "storesItem": "数据库记录存储数据库的所有设置和配置，并持续更新。集群中的每个节点都保留一份最新的该文档副本。",
+    "editingItem": "强烈不建议编辑数据库记录。<br/>更改可能导致意外后果，包括丢失整个数据库及其数据。",
+    "docsLink": "帮助文档 - 数据库记录"
+  }
+}

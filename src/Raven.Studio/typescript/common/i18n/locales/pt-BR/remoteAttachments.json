@@ -1,0 +1,95 @@
+{
+  "title": "Anexos remotos",
+  "loadError": "Não foi possível carregar os anexos remotos",
+  "settings": {
+    "enable": "Ativar anexos remotos",
+    "checkFrequency": "Definir o intervalo entre as execuções da tarefa de anexos remotos",
+    "checkFrequencyUnit": "segundos",
+    "checkFrequencyPlaceholder": "Padrão (60)",
+    "maxItemsToProcess": "Definir o número máximo de anexos a processar em uma execução",
+    "maxItemsToProcessPlaceholder": "Padrão (sem limite)",
+    "attachmentsUnit": "anexos",
+    "concurrentUploads": "Definir o número máximo de uploads simultâneos",
+    "concurrentUploadsPlaceholder": "Padrão (8)"
+  },
+  "destinations": {
+    "heading": "Destinos",
+    "addButton": "Adicionar novo",
+    "addButtonTitle": "Clique para definir um novo destino",
+    "empty": "Nenhum destino foi definido.",
+    "deleteConfirmTitle": "Você vai excluir o destino remoto: '{{identifier}}'",
+    "deleteConfirmMessage": "Não é possível desfazer esta ação."
+  },
+  "destination": {
+    "statusEnabled": "Ativado",
+    "statusDisabled": "Desativado",
+    "enable": "Ativar",
+    "disable": "Desativar",
+    "toggleNoAccess": "Você não tem a permissão necessária para modificar destinos (é preciso acesso de administrador do banco de dados)",
+    "editNoAccess": "Você não tem a permissão necessária para editar destinos (é preciso acesso de administrador do banco de dados)",
+    "deleteNoAccess": "Você não tem a permissão necessária para excluir destinos (é preciso acesso de administrador do banco de dados)",
+    "provider": "Destino"
+  },
+  "editor": {
+    "heading_edit": "Editar destino",
+    "heading_new": "Definir novo destino",
+    "provider": "Provedor",
+    "testCredentials": "Testar credenciais",
+    "applyConfiguration": "Aplicar configuração"
+  },
+  "fields": {
+    "identifier": "Identificador do destino",
+    "identifierPlaceholder": "Digite um identificador único para este destino remoto",
+    "remoteFolderName": "Nome da pasta remota <small>(opcional)</small>",
+    "remoteFolderNamePlaceholder": "Digite o nome de uma pasta remota"
+  },
+  "s3": {
+    "useCustomHost": "Usar um host S3 personalizado",
+    "forcePathStyle": "Forçar estilo de caminho",
+    "forcePathStyleInfo": "Se as URLs dos objetos S3 devem usar o estilo de caminho<br/>Por exemplo: <code>{{pathStyleUrl}}</code><br/>em vez de: <code>{{virtualHostedUrl}}</code>",
+    "customServerUrl": "URL do servidor personalizado",
+    "customServerUrlPlaceholder": "Digite a URL de um servidor personalizado",
+    "bucketName": "Nome do bucket",
+    "bucketNamePlaceholder": "Digite o nome de um bucket",
+    "region": "Região",
+    "region_optional": "Região <small>(opcional)</small>",
+    "regionInputPlaceholder": "Digite uma região da AWS",
+    "regionSelectPlaceholder": "Selecione uma região da AWS (ou digite uma nova)",
+    "accessKey": "Chave de acesso",
+    "accessKeyPlaceholder": "Digite uma chave de acesso",
+    "secretKey": "Chave secreta",
+    "secretKeyPlaceholder": "Digite uma chave secreta",
+    "storageClass": "Classe de armazenamento do S3"
+  },
+  "azure": {
+    "storageContainer": "Contêiner de armazenamento",
+    "storageContainerPlaceholder": "Digite um contêiner de armazenamento",
+    "accountName": "Nome da conta",
+    "accountNamePlaceholder": "Digite o nome de uma conta",
+    "sasTokenPlaceholder": "Digite um token SAS",
+    "accountKeyPlaceholder": "Digite uma chave de conta"
+  },
+  "connection": {
+    "success": "Conexão estabelecida",
+    "failure": "Falha na conexão"
+  },
+  "validation": {
+    "identifierUnique": "O identificador deve ser único"
+  },
+  "about": {
+    "intro": "Para reduzir o uso do armazenamento local, os anexos podem ser <strong>armazenados remotamente</strong> em vez de ficarem no servidor do RavenDB. O destino de armazenamento e o momento desejado do upload precisam ser especificados quando o anexo é adicionado a um documento.",
+    "whenEnabled": "Quando o recurso de <strong>anexos remotos</strong> está ativado:",
+    "backgroundTaskItem": "O RavenDB executa uma tarefa em segundo plano que examina periodicamente o banco de dados em busca de anexos marcados para upload remoto e os envia para os destinos de armazenamento remoto configurados.",
+    "nonBlockingItem": "Os uploads são feitos em segundo plano e não bloqueiam as operações dos clientes.",
+    "inThisView": "Nesta tela:",
+    "enableItem": "Ative ou desative o recurso de anexos remotos.",
+    "destinationsItem": "Configure os destinos remotos, incluindo os detalhes de conexão e as credenciais. Os destinos compatíveis são o <strong>Azure Blob Storage</strong>, o <strong>Amazon S3</strong> ou qualquer outro serviço de armazenamento <strong>compatível com S3</strong>.",
+    "fineTuneItem": "Ajuste o comportamento do processamento em segundo plano definindo:",
+    "intervalItem": "O intervalo entre as execuções da tarefa em segundo plano",
+    "maxItemsItem": "O número máximo de anexos processados por execução",
+    "concurrentUploadsItem": "O número de anexos enviados simultaneamente"
+  },
+  "featureAvailability": {
+    "remoteAttachments": "Anexos remotos"
+  }
+}

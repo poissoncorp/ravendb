@@ -1,0 +1,62 @@
+{
+    "title": "データベースを .ravendbdump ファイルにエクスポート",
+    "fileNameLabel": "出力ファイル名:",
+    "documents": {
+        "title": "ドキュメントと拡張データ:",
+        "includeDocuments": "ドキュメントを含める",
+        "includeAttachments": "添付ファイルを含める",
+        "includeCounters": "カウンターを含める",
+        "includeTimeSeries": "時系列を含める",
+        "includeRevisions": "リビジョンを含める",
+        "includeArtificialDocuments": "人工ドキュメントを含める",
+        "includeArchivedDocuments": "アーカイブされたドキュメントを含める",
+        "includeConflicts": "競合を含める",
+        "includeTimeSeriesDeletedRanges": "時系列の削除済み範囲を含める"
+    },
+    "clusterEntities": {
+        "title": "クラスターのエンティティ:",
+        "includeIndexes": "インデックスを含める",
+        "includeIndexHistory": "インデックスの履歴を含める",
+        "removeAnalyzers": "アナライザーを除外する",
+        "includeIdentities": "アイデンティティを含める",
+        "includeCompareExchange": "Compare Exchange を含める",
+        "includeSubscriptions": "サブスクリプションを含める",
+        "includeConfiguration": "構成と継続タスクを含める",
+        "customize": "カスタマイズ",
+        "ongoingTasksDisabledInfo": "インポートされた継続タスクは、既定で無効になります。"
+    },
+    "encryptExportedFile": "エクスポートするファイルを暗号化する",
+    "advanced": {
+        "title": "詳細設定",
+        "exportAllCollections": "すべてのコレクションをエクスポートする",
+        "noCollections": "利用できるコレクションがありません",
+        "selectCollections": "コレクションを選択:",
+        "filterPlaceholder": "フィルター",
+        "useTransformScript": "変換スクリプトを使用する",
+        "transformScriptInfo": "変換スクリプトは JavaScript で記述します",
+        "skipCorruptedData": "破損したデータをスキップする",
+        "skipCorruptedDataInfo": {
+            "checked": "<strong>オン</strong>: 破損したデータがあってもエクスポートを続行し、エラーをレポートに記録します。",
+            "unchecked": "<strong>オフ</strong>: 破損したデータが見つかった時点でエクスポートを停止します。"
+        },
+        "setMaxReadOpsPerSecond": "1 秒あたりの最大読み取り操作数を設定する",
+        "maxReadOpsPerSecondPlaceholder": "1 秒あたりの最大読み取り操作数",
+        "compressionAlgorithm": "圧縮アルゴリズム:",
+        "compressionAlgorithmDefault": "既定",
+        "commandType": "エクスポートコマンド - {{commandType}}",
+        "copyCommandTitle": "エクスポートコマンドをクリップボードにコピー",
+        "commandCopied": "エクスポートコマンドをクリップボードにコピーしました。"
+    },
+    "warning": {
+        "exportingWithoutDocuments": "注意: ドキュメントを含めずに {{items}} のデータをエクスポートします。",
+        "documentsNeeded": "エクスポートしたファイルを別のデータベースにインポートするときは、ドキュメントが必要です。"
+    },
+    "toggleAdvanced_open": "詳細設定",
+    "toggleAdvanced_close": "詳細設定を閉じる",
+    "exportDatabase": "データベースをエクスポート",
+    "errors": {
+        "invalidOptions": "エクスポートのオプションが正しくありません",
+        "nextOperationIdFailed": "次のタスク ID を取得できませんでした。",
+        "exportFailed": "データベースをエクスポートできませんでした: {{message}}"
+    }
+}

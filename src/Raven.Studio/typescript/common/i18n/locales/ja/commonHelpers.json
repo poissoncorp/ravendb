@@ -1,0 +1,18 @@
+{
+    "confirm": {
+        "no": "いいえ",
+        "yes": "はい"
+    },
+    "documentFetchFailed": "ドキュメントを取得できませんでした: {{id}}",
+    "progress": {
+        "overall": "全体の進捗",
+        "timeLeft": "残り時間 (推定): {{duration}}",
+        "timeLeft_withRate": "残り時間 (推定): {{duration}} ({{rate}} / 秒)",
+        "processedAll": "すべての項目を処理しました ({{total}})",
+        "processed": "{{total}} 件中 {{processed}} 件を処理 (残り {{left}} 件)"
+    },
+    "sqlSyntax": {
+        "example": "例: <code>{{connectionString}}</code>",
+        "moreExamples": "その他の例は<a>構文の完全なリファレンス</a>を参照してください"
+    }
+}

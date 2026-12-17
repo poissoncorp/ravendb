@@ -1,0 +1,80 @@
+{
+  "title": "时间序列",
+  "about": {
+    "intro": "在此视图中，可<strong>为每个集合添加时间序列配置</strong>，以帮助管理不断累积的大量时间序列数据。",
+    "configurablePerCollection": "可为每个集合配置以下内容：",
+    "rollupPolicies": "<strong>降采样策略</strong>：<br/>=> 定义降采样策略，将时间序列数据聚合为更小的汇总数据集，称为<strong>降采样</strong>。降采样时间序列中的每个条目，都是原始时间序列中某个指定时间间隔内数据的汇总。<br/>=> 可以定义多个降采样策略，每个策略聚合上一级降采样时间序列。这会降低原始数据的粒度，并可能简化分析。<br/>=> 如果时间序列的条目包含超过 5 个值，则不会创建降采样条目（即使已定义策略）。",
+    "retentionPeriods": "<strong>保留期限</strong>：<br/>可为原始数据条目和每个降采样策略分别定义保留期限。超出该时间范围的时间序列条目将被移除。",
+    "namedValues": "<strong>命名值</strong>：<br/>每个时间序列条目都有特定的时间戳和最多 32 个数据值。可为时间序列条目中的每个值指定有意义的名称。",
+    "applying": "应用配置：",
+    "policyCheckFrequency": "请务必设置<strong>策略检查频率</strong>，因为服务器仅在该计划时间执行已定义的降采样和保留策略。",
+    "enableOrDisable": "每个集合的配置都可以启用或禁用。",
+    "appliesToCollection": "配置适用于指定集合内所有文档的全部时间序列数据。降采样内容可在文档视图中查看。",
+    "docsLink": "帮助文档 - 时间序列"
+  },
+  "featureAvailability": {
+    "rollupsAndRetention": "降采样与保留"
+  },
+  "toolbar": {
+    "selectAllTitle": "全选或取消全选",
+    "selectionLabel": "选择",
+    "setStatus": "设置状态",
+    "toggleDropdown": "展开或收起下拉菜单",
+    "enableTitle": "为此集合启用时间序列配置",
+    "disableTitle": "为此集合禁用时间序列配置",
+    "saveTitle": "保存更改"
+  },
+  "enable": "启用",
+  "disable": "禁用",
+  "policyCheckFrequency": "策略检查频率",
+  "empty": "尚未创建集合专用配置。",
+  "addConfiguration": "添加集合专用配置",
+  "pickItemToEdit": "添加新配置<br/>或编辑现有配置",
+  "rawData": "原始数据",
+  "edit": {
+    "collectionLabel": "集合",
+    "collectionPlaceholder": "选择集合",
+    "enableRetention": "启用保留",
+    "rollupPolicies": "降采样策略",
+    "policyNameLabel": "策略名称",
+    "policyNamePlaceholder": "输入策略名称",
+    "deletePolicyTitle": "删除此策略",
+    "aggregationTimeLabel": "聚合时间",
+    "groupEvery": "分组间隔：",
+    "addPolicy": "添加策略",
+    "namedValues": "命名值",
+    "timeSeriesNameLabel": "时间序列名称",
+    "valuesNamesLabel": "值名称",
+    "timeSeriesNamePlaceholder": "输入时间序列名称",
+    "deleteEntryTitle": "删除此条目",
+    "valueNamePlaceholder": "输入名称",
+    "addName": "添加名称",
+    "addNamedValues": "添加命名值",
+    "applyButton_add": "添加",
+    "applyButton_update": "更新",
+    "retentionTimeLabel": "保留时间",
+    "keepDataFor": "数据保留时长："
+  },
+  "rollupPoliciesInfo": {
+    "newTimeSeries": "每个已定义的降采样策略都会创建<strong>一个新的时间序列</strong>。<br/>其名称为 <code>&lt;Raw-data-time-series-name&gt;@&lt;Rollup-policy-name&gt;</code>",
+    "entryValues": "此类自动生成的时间序列中，每个条目包含以下值：<br/><i>First、Last、Min、Max、Sum、Count</i>（针对每个原始值）<br/>这些是降采样数据，<strong>仅基于策略定义的聚合时间范围！</strong>",
+    "inputData": "第一个降采样策略生成的数据基于原始时间序列数据。<br/>此后，每个降采样策略的输入数据是上一个策略生成的数据。",
+    "important": "<strong>重要</strong>：<br/>如果时间序列的条目包含超过 5 个值，则不会创建降采样条目！<br/>（即使已定义策略）"
+  },
+  "namedValuesInfo": {
+    "associate": "<strong>为时间序列的值关联名称</strong>。",
+    "defaultName": "每个值的默认名称是其位置（例如 <code>Value #0</code>）<br/>也可以自定义值的名称。",
+    "example": "<strong>例如</strong>：如果时间序列记录股票交易数据，<br/>可以指定以下名称：Open、Close、High、Low、Volume。"
+  },
+  "item": {
+    "state_enabled": "已启用",
+    "state_disabled": "已禁用",
+    "editTitle": "编辑配置",
+    "deleteTitle": "删除配置",
+    "retention": "保留：",
+    "keepForever": "永久保留",
+    "aggregation": "聚合：",
+    "namedValues": "命名值："
+  },
+  "saved": "时间序列配置已保存"
+}

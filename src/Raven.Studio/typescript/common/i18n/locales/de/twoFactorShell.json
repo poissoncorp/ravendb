@@ -1,0 +1,12 @@
+{
+  "title": "Zwei-Faktor-Authentifizierung",
+  "certificateName": "Zertifikatsname:",
+  "enterCode": "Geben Sie den 6-stelligen Authentifizierungscode ein, den Ihre App erzeugt hat",
+  "additionalSettings": "Weitere Sitzungseinstellungen",
+  "sessionDuration": "Sitzungsdauer",
+  "minutes": "Minuten",
+  "accessClearance": "Zugriffsfreigabe",
+  "trustBrowser": "Nur diesem Browser vertrauen",
+  "trustAllClients": "Allen Clients vertrauen",
+  "proceed": "Fortfahren"
+}

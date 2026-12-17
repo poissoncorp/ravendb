@@ -1,0 +1,8 @@
+{
+    "exec": "実行ファイル",
+    "execPlaceholder": "実行ファイルのパス",
+    "arguments": "引数",
+    "argumentsPlaceholder": "実行ファイルに渡すコマンドライン引数",
+    "timeout": "タイムアウト",
+    "msAddon": "ms"
+}

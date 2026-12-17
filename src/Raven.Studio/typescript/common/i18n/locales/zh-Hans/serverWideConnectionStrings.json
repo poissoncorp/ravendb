@@ -1,0 +1,20 @@
+{
+  "title": "服务器级连接字符串",
+  "loadError": "无法加载服务器级连接字符串",
+  "addButton": "添加服务器级连接字符串",
+  "empty": "尚未定义服务器级连接字符串",
+  "about": {
+    "heading": "关于此视图",
+    "description": "获取有关此功能的更多信息",
+    "manageItem": "使用此视图在集群级别管理服务器级连接字符串。",
+    "propagationItem": "<strong>服务器级连接字符串</strong>会自动传播到集群中的所有数据库，除非明确排除了某些数据库。",
+    "ongoingTasksItem": "数据库上定义的持续任务可以使用该数据库可用的服务器级连接字符串。",
+    "deleteItem": "持续任务正在使用的连接字符串无法删除。",
+    "exportItem": "导出数据库或从备份还原数据库时，不包含服务器级连接字符串。",
+    "overviewDocsLink": "帮助文档 - 连接字符串概述",
+    "serverWideDocsLink": "帮助文档 - 服务器级连接字符串"
+  },
+  "featureAvailability": {
+    "serverWide": "服务器级连接字符串"
+  }
+}

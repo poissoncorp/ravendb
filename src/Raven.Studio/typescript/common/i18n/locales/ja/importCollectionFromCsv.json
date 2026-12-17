@@ -1,0 +1,46 @@
+{
+    "sharded": {
+        "featureNotAvailable": "この機能は利用できません",
+        "notAvailable": "CSV ファイルからコレクションへのドキュメントのインポートは、<icon/> シャーディングされたデータベースでは利用できません"
+    },
+    "title": "CSV ファイルからコレクションにドキュメントをインポート",
+    "source": {
+        "title": "インポート元とインポート先を定義",
+        "importFromFile": "ファイルからインポート",
+        "selectFile": "ファイルを選択...",
+        "browse": "参照",
+        "headersRequired": "CSV ファイルにはヘッダー行が必要です。",
+        "columnsAsProperties": "各カラムはプロパティとして扱われます。",
+        "importToCollection": "インポート先のコレクション",
+        "collectionPlaceholder": "コレクション名を入力（ファイルに含まれていない場合のみ）",
+        "collectionFromColumn": "CSV ファイルに <strong>@metadata.@collection</strong> カラムがある場合、コレクション名はそのカラムから取得されます。",
+        "collectionFromInput": "ない場合は、ここでコレクション名を入力できます。",
+        "collectionFromFileName": "指定しない場合は、CSV ファイル名がコレクション名になります。"
+    },
+    "csvOptions": {
+        "title": "CSV のオプション",
+        "fieldsDelimiter": "フィールドの区切り文字",
+        "delimiters": {
+            "comma": "カンマ",
+            "semicolon": "セミコロン",
+            "tab": "タブ",
+            "space": "スペース"
+        },
+        "textQualifier": "テキスト修飾子",
+        "quoteChars": {
+            "doubleQuote": "二重引用符",
+            "singleQuote": "単一引用符"
+        },
+        "whitespace": "空白",
+        "trimOptions": {
+            "noTrimming": "削除しない",
+            "trimAroundFields": "フィールドの前後の空白を削除",
+            "trimInsideStrings": "文字列内の空白を削除"
+        },
+        "allowComments": "コメントを許可する",
+        "commentCharacterPlaceholder": "コメント文字を入力",
+        "commentCharacterInvalid": "コメント文字は 1 文字だけ入力してください"
+    },
+    "importCollection": "コレクションをインポート",
+    "nextOperationIdFailed": "次のタスク ID を取得できませんでした。"
+}

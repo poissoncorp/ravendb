@@ -1,0 +1,117 @@
+{
+    "heading_new": "新しい Replication Sink",
+    "heading_edit": "Replication Sink を編集",
+    "licenseRestricted": "現在のライセンスではこの機能を利用できません。<br /><a href='{{upgradeUrl}}' target='_blank'>プランをアップグレード</a>してください。",
+    "cancelTitle": "継続タスクの一覧に戻る",
+    "importConfigurationTitle": "Hub で作成した構成ファイルから構成をインポートします",
+    "importConfiguration": "Hub から構成をインポート",
+    "importConfigurationInvalid": "構成の形式が正しくありません",
+    "importConfigurationParseFailed": "構成を解析できません",
+    "task": {
+        "nameLabel": "Sink タスク名",
+        "namePlaceholder": "Sink タスクのわかりやすい名前を入力（省略可）",
+        "hubNameLabel": "Hub タスク名",
+        "hubNamePlaceholder": "Replication Hub タスクの名前を入力",
+        "stateLabel": "タスクの状態",
+        "stateEnabled": "有効",
+        "stateDisabled": "無効",
+        "responsibleNodeShardedTitle": "シャーディングされたデータベースではサポートされていません",
+        "responsibleNodeTitle": "オンにすると、タスクの担当ノードを設定できます",
+        "responsibleNodeToggle": "担当ノードを設定する",
+        "allowHubToSink": "Hub から Sink へのレプリケーションを許可する",
+        "allowSinkToHub": "Sink から Hub へのレプリケーションを許可する"
+    },
+    "connectionString": {
+        "createNew": "新しい RavenDB 接続文字列を作成",
+        "label": "接続文字列",
+        "noneDefinedTitle": "接続文字列が定義されていません",
+        "select": "接続文字列を選択",
+        "destinationDb": "接続先データベース:",
+        "noneDefinedYet": "接続文字列はまだ定義されていません"
+    },
+    "testConnection": {
+        "success": "ノードに接続しました",
+        "failed": "接続テストに失敗しました。",
+        "hideDetails": "詳細を非表示",
+        "showDetails": "詳細を表示",
+        "aboutError": "このエラーについて",
+        "endpoints": "RavenDB サーバーには HTTP と TCP の両方のエンドポイントがあります。HTTP はシステム管理とクライアントからの REST リクエストに、TCP はサーバー間の通信とクライアントとの高度な通信に使用されます。",
+        "tcpAfterHttp": "接続テストでは、HTTP 接続に成功した後にのみ TCP エンドポイントをテストします。",
+        "tcpFailed": "現在のサーバーから対象のサーバーへ HTTP では接続できましたが、TCP での接続に失敗したようです。",
+        "httpFailed": "現在のサーバーから対象のノードへ HTTP で接続できなかったようです。",
+        "verify": "次の点を確認してください。",
+        "urlCorrect": "URL が正しい",
+        "serversRunning": "RavenDB と対象のマシンの両方が稼働している",
+        "noFirewall": "どちらのマシンでも、その URL の使用をファイアウォールの設定がブロックしていない",
+        "noNetworkIssues": "通信を妨げるネットワーク構成がない"
+    },
+    "access": {
+        "heading": "レプリケーションアクセス",
+        "nameLabel": "アクセス名",
+        "namePlaceholder": "レプリケーションアクセスの名前を入力"
+    },
+    "certificate": {
+        "sourceLabel": "証明書のソース",
+        "sourceTitle": "証明書のソースを選択",
+        "provideOwn": "独自の証明書を指定する",
+        "useServer": "サーバー証明書を使用する",
+        "info": {
+            "authenticate": "この証明書は、Sink が Hub に接続するときの認証に使用されます。",
+            "keys": "Sink は<strong>公開キーと秘密キーの両方</strong>を保持します。",
+            "matchingKey": "Hub タスクには、対応する公開キーが含まれている必要があります。"
+        },
+        "download": "ダウンロード",
+        "downloadInfo": {
+            "serverCertificates": "クラスターのサーバー証明書を *.pfx ファイルとしてダウンロードします。",
+            "publicKeysOnly": "ダウンロードされるのは公開キーのみです。"
+        },
+        "fileLabel": "証明書ファイル",
+        "filePlaceholder": "*.pfx をアップロード、または Hub から構成をインポート",
+        "browse": "参照",
+        "passphraseLabel": "証明書のパスフレーズ",
+        "label": "証明書",
+        "thumbprintTitle": "証明書のサムプリント",
+        "removeTitle": "証明書を削除",
+        "validFrom": "有効開始日",
+        "expiration": "有効期限"
+    },
+    "paths": {
+        "heading": "ID パスによるレプリケーション対象ドキュメントの絞り込み",
+        "hubToSinkLabel": "Hub から Sink",
+        "hubToSinkInfo": {
+            "allowed": "これらの ID パスは、<strong>Sink が Hub からの送信を許可するドキュメント</strong>を定義します。",
+            "hubDefinition": "Hub から送信されるのは、Hub タスクの定義でもこれらのパスが許可されている場合のみです。"
+        },
+        "placeholder": "ドキュメント ID のパスを入力。すべての子パスには <path>/* を使用します。",
+        "addPath": "パスを追加",
+        "removeTitle": "プレフィックスパスを削除",
+        "useForBothDirections": "上記のパス（<i>Hub から Sink</i>）を両方向に使用する",
+        "sinkToHubLabel": "Sink から Hub",
+        "sinkToHubInfo": {
+            "allowed": "これらの ID パスは、<strong>この Sink から Hub への送信を許可するドキュメント</strong>を定義します。",
+            "hubDefinition": "Hub に送信されるのは、Hub タスクの定義でもこれらのパスが許可されている場合のみです。"
+        },
+        "allChildPathsInfo": "特定のパス以下のすべてのドキュメントを送信するには、<code>&lt;path&gt;/*</code> または <code>&lt;path&gt;-*</code> を使用します",
+        "sameAsHubToSink": "<i>Hub から Sink</i> と同じ"
+    },
+    "about": {
+        "definition": "<strong>Replication Sink</strong> タスクを定義すると、このデータベースと、別の RavenDB クラスターにある中央の Replication Hub との間に通信チャネルを開きます。",
+        "initiatedBySink": "Hub への接続は、常に Sink から開始されます。",
+        "multipleSinks": "複数の Sink を同じ Replication Hub に接続できます。",
+        "bidirectional": "データのレプリケーションは双方向にできます。",
+        "replicatedData": "レプリケーションされるのは、ドキュメントとその関連データ（添付ファイル、リビジョン、カウンター、時系列）のみです。",
+        "secureServer": "セキュアなサーバーで実行している場合:",
+        "replicationAccess": "<strong>レプリケーションアクセス</strong>:<br/>Sink タスクにレプリケーションアクセスの定義を設定します。Sink タスクは、その証明書を使用して認証し、Replication Hub との接続を確立します。",
+        "filteredReplication": "<strong>フィルター付きレプリケーション</strong>:<br/>アクセスの定義で、レプリケーションするドキュメントを ID パスで絞り込めます。",
+        "sinkToHub": "<strong>Sink から Hub へのレプリケーション</strong>は、セキュアなサーバーでのみ利用できます。",
+        "taskDefinition": "タスクの定義に含まれる内容:",
+        "connectionString": "Replication Hub への接続文字列。",
+        "direction": "レプリケーションの方向の設定。",
+        "accessDefinition": "レプリケーションアクセスの定義。",
+        "responsibleNode": "このタスクを処理する担当ノードを設定できます。",
+        "docsLink": "ヘルプ - Replication Sink"
+    },
+    "featureAvailability": {
+        "replicationSink": "Replication Sink"
+    }
+}

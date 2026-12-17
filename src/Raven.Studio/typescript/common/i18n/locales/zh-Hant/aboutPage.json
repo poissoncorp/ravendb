@@ -1,0 +1,316 @@
+{
+  "loadingPlaceholder": "載入佔位符",
+  "licenseServerUnreachable": "無法連線到 <code>api.ravendb.net</code> 上的 RavenDB 授權伺服器",
+  "passiveState": {
+    "heading": "正在執行的伺服器處於 <strong>Passive 狀態</strong>，尚未加入叢集。",
+    "licenseInfo": "伺服器加入叢集後才會顯示授權資訊。",
+    "bootstrapIntro": "可透過以下任一方式 Bootstrap 叢集：",
+    "createDatabase": "建立<a>新資料庫</a>",
+    "registerLicense": "註冊授權",
+    "bootstrapCluster": "在<a>叢集檢視</a>中 Bootstrap 叢集<br/>（或新增另一個節點，使兩個節點都加入叢集）"
+  },
+  "license": {
+    "title": "授權",
+    "licenseType": "授權類型",
+    "expires": "到期時間",
+    "updatesExpiration": "更新到期時間",
+    "expirationDate": "{{date}} UTC",
+    "expirationInfo_expired": "授權已於 {{date}} UTC 到期，即本機時間 {{localDate}}。",
+    "expirationInfo_active": "授權將於 {{date}} UTC 結束時到期，即本機時間 {{localDate}}。",
+    "cloudAutoRenewal": "雲端授權會自動續訂。",
+    "licenseServer": "授權伺服器",
+    "connected": "已連線",
+    "connectionException": "例外：{{exception}}",
+    "checkConnectionTitle": "按一下檢查連線",
+    "testAgain": "重新測試",
+    "renewAction": "續訂目前授權（將延長到期日期）",
+    "renewTitle": "續訂",
+    "renew": "續訂授權",
+    "replaceAction": "用另一個授權取代目前授權",
+    "replaceTitle": "取代授權",
+    "replace": "取代",
+    "forceUpdateAction": "將目前授權與授權伺服器同步",
+    "forceUpdateTitle": "強制更新授權",
+    "forceUpdate": "強制更新",
+    "registerAction": "註冊新授權",
+    "registerTitle": "註冊新授權",
+    "register": "註冊授權",
+    "forceUpdateConfirm": {
+      "title": "強制更新授權？",
+      "message": "確定要強制更新授權嗎？",
+      "confirm": "更新"
+    },
+    "tooltip": {
+      "disabledInConfiguration": "伺服器組態中已停用{{operation}}。",
+      "disabledInConfiguration_noPrivileges": "伺服器組態中已停用{{operation}}。權限不足，只有 Cluster Admin 才能執行此操作。",
+      "noPrivileges": "權限不足，只有 Cluster Admin 才能執行此操作。"
+    }
+  },
+  "aiAssistant": {
+    "title": "AI 助理",
+    "tokensUsage": "Token 用量",
+    "tokensUsageInfo": "可用 Token 數量取決於授權，用於支援 AI 助理。",
+    "resets": "重設於 {{date}}",
+    "checkingUsage": "正在檢查用量...",
+    "checkUsageFailed": "無法檢查用量，請重試。",
+    "remaining": "剩餘 <strong>{{remaining}}%</strong>",
+    "consent": "同意",
+    "consentInfo": "使用 AI 助理需要接受使用條款。",
+    "withdrawConsentInfo": "如需撤回同意，請聯絡支援團隊。",
+    "checkingConsent": "正在檢查同意狀態...",
+    "notAccepted": "未接受",
+    "accepted": "已接受",
+    "reviewConsent": "檢視同意內容",
+    "retry": "重試"
+  },
+  "versions": {
+    "title": "軟體版本",
+    "serverVersion": "伺服器版本",
+    "notAvailable": "不適用",
+    "changelog": "變更日誌",
+    "updates": "更新",
+    "checkForUpdates": "檢查更新",
+    "loadError": "無法載入最新版本",
+    "updateAvailable": "有可用更新",
+    "whatsNew": "新功能",
+    "usingLatest": "目前已是最新版本"
+  },
+  "supportSummary": {
+    "title": "支援與社群",
+    "supportType": "支援類型",
+    "supportPlan_community": "Community",
+    "supportPlan_professional": "Professional",
+    "supportPlan_production": "Production",
+    "supportPlan_partial": "Partial",
+    "cloudSupport": "雲端支援",
+    "requestSupport": "請求支援",
+    "solveTogether": "讓我們一起解決",
+    "developersCommunity": "開發者社群",
+    "joinDiscord": "加入 Discord"
+  },
+  "tabs": {
+    "licenseDetails": "授權詳細資訊",
+    "supportPlan": "支援方案"
+  },
+  "licenseDetails": {
+    "licenseId": "授權 ID",
+    "licenseTo": "授權對象",
+    "noLicense": "無授權 - 適用 AGPLv3 限制",
+    "getFreeLicense": "取得免費授權",
+    "filterPlaceholder": "篩選：例如 ETL",
+    "filterTitle": "篩選授權屬性",
+    "licenseType": "授權類型",
+    "current": "目前",
+    "cloudPricing": "雲端定價",
+    "upgradeLicense": "升級授權",
+    "noMatches": "找不到相符項目",
+    "nodesValue_other": "{{count}} 個節點",
+    "memoryValue": "{{value}} GB 記憶體",
+    "features": {
+      "general": {
+        "eligibleForCommercialUse": "可用於商業用途",
+        "numberOfDatabases": "資料庫數量",
+        "singleDatabaseSize": "單一資料庫大小",
+        "managementStudio": "管理 Studio（GUI）"
+      },
+      "ai": {
+        "aiAgent": "AI Agent",
+        "aiAssistant": "AI 助理"
+      },
+      "clustering": {
+        "title": "叢集",
+        "maxClusterSize": "叢集規模上限",
+        "maxCores": "叢集核心數上限",
+        "maxMemory": "叢集記憶體使用上限",
+        "clusterDashboard": "叢集儀表板",
+        "clusterTransactions": "叢集交易",
+        "highlyAvailableTasks": "高可用性工作",
+        "dynamicDatabaseDistribution": "動態資料庫分佈"
+      },
+      "indexes": {
+        "title": "索引",
+        "staticAndAuto": "靜態和自動",
+        "staticPerDatabase": "每個資料庫的靜態索引數",
+        "staticPerCluster": "每個叢集的靜態索引數",
+        "autoPerDatabase": "每個資料庫的自動索引數",
+        "autoPerCluster": "每個叢集的自動索引數",
+        "javaScriptIndexes": "JavaScript 索引",
+        "countersIndexing": "計數器索引",
+        "compareExchangeIndexing": "Compare Exchange 索引",
+        "additionalAssemblies": "來自 NuGet 的其他組件",
+        "attachmentsSupport": "附件支援",
+        "rollingDeployment": "滾動索引部署",
+        "indexCleanup": "索引清除"
+      },
+      "sharding": {
+        "title": "分片",
+        "singleNode": "單節點分片",
+        "multiNode": "多節點分片",
+        "maxReplicationFactor": "最大複寫因數"
+      },
+      "timeSeries": {
+        "title": "時間序列",
+        "timeSeries": "時間序列",
+        "incremental": "增量時間序列",
+        "rollupsAndRetention": "降採樣與保留"
+      },
+      "monitoring": {
+        "title": "監控",
+        "clusterDashboard": "叢集儀表板",
+        "monitoringEndpoints": "監控端點"
+      },
+      "extensions": {
+        "title": "擴充功能",
+        "counters": "計數器",
+        "countersBulkInsert": "計數器 Bulk Insert",
+        "documentRevisions": "文件修訂",
+        "defaultRevisionsConfiguration": "預設修訂組態",
+        "maxRevisionsToKeep": "保留修訂的最大數量",
+        "maxRevisionsRetention": "修訂最長保留時間（天）",
+        "expirationAndRefresh": "文件過期與重新整理",
+        "minRefreshFrequency": "最低重新整理頻率（小時）",
+        "minExpirationFrequency": "最低過期檢查頻率（小時）",
+        "attachments": "附件",
+        "documentsCompression": "文件壓縮",
+        "tcpCompression": "TCP 壓縮"
+      },
+      "externalReplication": {
+        "title": "外部複寫",
+        "immediate": "即時",
+        "delayed": "延遲",
+        "filtered": "篩選",
+        "replicationSink": "Replication Sink",
+        "replicationHub": "Replication Hub"
+      },
+      "backups": {
+        "title": "備份",
+        "local": "本機",
+        "cloudAndRemote": "雲端與遠端",
+        "encrypted": "加密備份",
+        "snapshot": "快照備份",
+        "periodic": "定期備份"
+      },
+      "embeddingsGeneration": {
+        "title": "嵌入生成",
+        "embeddedModel": "內嵌模型",
+        "externalModels": "外部模型"
+      },
+      "integration": {
+        "title": "整合",
+        "postgreSqlProtocol": "PostgreSQL 通訊協定支援",
+        "etlToKafka": "ETL 到 Kafka",
+        "etlToRabbitMq": "ETL 到 RabbitMQ",
+        "etlToAzureQueueStorage": "ETL 到 Azure Queue Storage",
+        "etlToAmazonSqs": "ETL 到 Amazon SQS",
+        "kafkaSink": "Kafka Sink",
+        "rabbitMqSink": "RabbitMQ Sink",
+        "cdcSink": "CDC Sink",
+        "grafanaPlugin": "Grafana 資料外掛程式"
+      },
+      "security": {
+        "title": "安全",
+        "certificates": "憑證",
+        "readOnlyCertificates": "唯讀憑證",
+        "encryptionInTransit": "傳輸加密",
+        "storageEncryption": "儲存加密"
+      },
+      "subscriptions": {
+        "title": "訂閱",
+        "dataSubscriptions": "資料訂閱",
+        "concurrent": "並行資料訂閱",
+        "revisions": "訂閱中的修訂",
+        "perDatabase": "每個資料庫的訂閱數",
+        "perCluster": "每個叢集的訂閱數"
+      },
+      "serverWide": {
+        "title": "伺服器層級",
+        "backups": "備份",
+        "externalReplications": "外部複寫",
+        "customSorters": "自訂排序器",
+        "customAnalyzers": "自訂分析器"
+      },
+      "settings": {
+        "title": "設定",
+        "dataArchival": "資料封存",
+        "customSorters": "自訂排序器",
+        "customSortersPerDatabase": "每個資料庫的自訂排序器數",
+        "customSortersPerCluster": "每個叢集的自訂排序器數",
+        "customAnalyzers": "自訂分析器",
+        "customAnalyzersPerDatabase": "每個資料庫的自訂分析器數",
+        "customAnalyzersPerCluster": "每個叢集的自訂分析器數",
+        "clientConfiguration": "用戶端組態",
+        "studioConfiguration": "Studio 組態",
+        "documentSchema": "文件 Schema",
+        "remoteAttachments": "遠端附件"
+      }
+    },
+    "showDifferences": "顯示差異",
+    "showAll": "顯示所有授權屬性",
+    "developerLicenseInfo": "我們為開發用途提供免費的 <a>Developer 授權 <icon/></a>"
+  },
+  "supportDetails": {
+    "connectionError": "請檢查與授權伺服器的連線。",
+    "supportCharacterAlt": "支援人員形象",
+    "supportAlt": "支援",
+    "youAreUsing": "目前使用",
+    "typeHeader_community": "免費 Community 支援",
+    "typeHeader_cloud": "雲端支援",
+    "typeHeader_extended": "Extended 支援",
+    "typeHeader_professional": "Professional 支援",
+    "typeHeader_production": "Production 支援",
+    "typeHeader_partial": "Partial 支援",
+    "communityForum": "透過社群論壇取得協助，並與其他使用者和 RavenDB 開發人員交流。",
+    "joinCommunity": "加入社群",
+    "elevateExperience": "提升使用體驗",
+    "supportCoverage": "RavenDB 支援服務全程為您提供保障。無論是簡單的問題，還是關鍵任務的緊急狀況，我們的核心開發人員都會全天候提供專業協助與建議。",
+    "whatYouGet": "您將獲得：",
+    "phoneAndEmail": "電話和電子郵件支援",
+    "coreDevelopersAccess": "直接聯絡 RavenDB 核心開發人員",
+    "upToTwoHourSla": "最長 2 小時 SLA",
+    "availability": "全天候 24/7 服務",
+    "upgradeYourSupport": "升級支援服務",
+    "nextBusinessDaySla": "下一個工作日 SLA",
+    "twoHourSla": "2 小時 SLA",
+    "requestSupport": "請求支援",
+    "termsAndConditions": "條款和條件",
+    "joinOurCommunity": "加入社群",
+    "getTwoHourSla": "取得 2 小時 SLA",
+    "hereForYou": "我們全天候 24/7 為您服務",
+    "upgradeToProduction": "升級到 Production"
+  },
+  "footer": {
+    "copyright": "版權所有 © 2009 - {{year}} RavenDB。保留所有權利。"
+  },
+  "changeLog": {
+    "whatsNewTitle": "新功能",
+    "changelogTitle": "變更日誌",
+    "versionPlaceholder": "版本",
+    "buildTitle": "{{version}} - {{date}}",
+    "buildTitle_new": "<strong><icon/>新</strong> - {{version}} - {{date}}",
+    "downgradeAllowedTooltip": "此更新允許切換回目前版本",
+    "downgradeNotAllowedTooltip": "此更新不允許切換回目前版本",
+    "canDowngrade": "可降級",
+    "cannotDowngrade": "無法降級",
+    "upgradeAllowedTooltip": "目前授權可升級到此版本",
+    "upgradeNotAllowedTooltip": "目前授權無法用於目標版本。更新前請聯絡我們，並先更新授權。",
+    "canUpgrade": "可升級",
+    "licenseUpgradeRequired": "需要先升級授權才能更新",
+    "close": "關閉",
+    "updateInstructions": "更新說明"
+  },
+  "requestSupport": {
+    "title": "請求支援",
+    "contactEmail": "聯絡電子郵件",
+    "emailPlaceholder": "電子郵件",
+    "supportId": "支援 ID",
+    "licenseId": "授權 ID",
+    "message": "訊息 <span>（選填）</span>",
+    "includeDebugPackage": "包含偵錯套件",
+    "includeAllDatabases": "包含所有資料庫",
+    "server": "伺服器",
+    "databases": "資料庫",
+    "logs": "日誌",
+    "close": "關閉",
+    "submit": "請求支援"
+  }
+}

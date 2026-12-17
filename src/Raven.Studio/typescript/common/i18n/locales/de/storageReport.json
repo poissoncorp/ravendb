@@ -1,0 +1,49 @@
+{
+    "basePathTitle": "Basispfad",
+    "documentCompression": {
+        "title": "Collections zur Komprimierung festlegen - zur Ansicht Dokumentkomprimierung wechseln",
+        "link": "Dokumentkomprimierung"
+    },
+    "compactDatabase": {
+        "title": "Diese Datenbank kompaktieren",
+        "button": "Datenbank kompaktieren"
+    },
+    "table": {
+        "type": "Typ",
+        "name": "Name",
+        "pages": "# Seiten",
+        "entries": "Einträge",
+        "dataAndJournals": "Daten + Journale",
+        "temporaryBuffers": "Temporäre Puffer",
+        "size": "Größe (∑ {{size}})",
+        "size_total": "Gesamtgröße (∑ {{size}})",
+        "percentOfTotal": "% gesamt",
+        "storedInJournalsDirectory": "Im Journal-Verzeichnis gespeichert"
+    },
+    "items": {
+        "datafile": "Datendatei",
+        "journals": "Journale",
+        "journal": "Journal #{{number}}",
+        "temporaryFiles": "Temporäre Dateien",
+        "tables": "Tabellen",
+        "trees": "Bäume",
+        "free": "Frei",
+        "preAllocatedBuffers": "Vorab allokierte Puffer",
+        "preAllocatedBuffersSpace": "Platz für vorab allokierte Puffer",
+        "structure": "Struktur",
+        "tableData": "Tabellendaten",
+        "indexes": "Indizes",
+        "groupedData": "Gruppierte Daten"
+    },
+    "size": {
+        "preAllocatedTitle": "{{allocatedSize}} verfügbar von {{originalSize}} reserviert",
+        "preAllocated": "{{allocatedSize}} (von {{originalSize}})",
+        "streamTitle": "Stream-Länge: {{length}} / Gesamtallokation: {{allocatedSize}}"
+    },
+    "tooltip": {
+        "name": "Name:",
+        "type": "Typ:",
+        "entries": "Einträge:",
+        "size": "Größe:"
+    }
+}

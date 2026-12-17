@@ -1,0 +1,8 @@
+{
+    "noNodesAvailable": "Le nœud responsable ne peut pas être sélectionné pour le moment : aucun nœud n'est disponible.",
+    "responsibleNode": "Nœud responsable",
+    "selectNode": "Sélectionner le nœud responsable",
+    "node": "Nœud {{nodeTag}}",
+    "pinNodeTitle": "Activer pour épingler le nœud sélectionné",
+    "pinNode": "Épingler le nœud"
+}

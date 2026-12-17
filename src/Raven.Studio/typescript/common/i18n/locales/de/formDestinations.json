@@ -1,0 +1,91 @@
+{
+    "destinations": "Ziele",
+    "types": {
+        "local": "Lokal"
+    },
+    "testCredentials": "Zugangsdaten testen",
+    "overrideViaScript": "Konfiguration über externes Skript überschreiben",
+    "remoteFolderName": "Name des Remote-Ordners",
+    "editor": {
+        "destination": "Ziel",
+        "apply": "Konfiguration übernehmen"
+    },
+    "panel": {
+        "stateEnabled": "Aktiviert",
+        "stateDisabled": "Deaktiviert",
+        "enable": "Aktivieren",
+        "disable": "Deaktivieren"
+    },
+    "script": {
+        "arguments": "Argumente",
+        "timeoutPlaceholder": "10000 (Standard)"
+    },
+    "local": {
+        "folderPath": "Ordnerpfad",
+        "backupDirectory": "Backup-Verzeichnis",
+        "nodeTag": "Knoten-Tag: <strong>{{nodeTag}}</strong>",
+        "path": "Pfad: <strong>{{path}}</strong>",
+        "freeSpace": "Freier Speicherplatz: <strong>{{freeSpace}}</strong>",
+        "unreachable": "(Pfad nicht erreichbar)"
+    },
+    "aws": {
+        "region": "Region",
+        "regionSelectPlaceholder": "AWS-Region auswählen",
+        "accessKey": "Zugriffsschlüssel",
+        "secretKey": "Geheimer Schlüssel",
+        "secretKeyPlaceholder": "Geheimen Schlüssel eingeben",
+        "sessionToken": "Sitzungstoken"
+    },
+    "s3": {
+        "provider": "Anbieter",
+        "customServerUrl": "Benutzerdefinierte Server-URL",
+        "forcePathStyle": "Path-Style erzwingen",
+        "forcePathStyleInfo": "Gibt an, ob für S3-Objekte URLs im Pfadstil erzwungen werden (z. B. <code>https://{Server-URL}/{Bucket-Name}</code> statt <code>https://{Bucket-Name}.{Server-URL}</code>)",
+        "disableChecksumInfo": "Deaktiviert die S3-Prüfsummenvalidierung beim Hochladen",
+        "bucketName": "Bucket-Name",
+        "storageClass": "Speicherklasse"
+    },
+    "glacier": {
+        "vaultName": "Vault-Name"
+    },
+    "azure": {
+        "accountName": "Kontoname",
+        "authentication": "Authentifizierung",
+        "accountKey": "Kontoschlüssel",
+        "accountKeyPlaceholder": "Kontoschlüssel eingeben",
+        "sasToken": "SAS-Token",
+        "sasTokenPlaceholder": "SAS-Token eingeben",
+        "storageContainer": "Speichercontainer"
+    },
+    "googleCloud": {
+        "showCredentials": "Zugangsdaten anzeigen",
+        "hideCredentials": "Zugangsdaten ausblenden",
+        "bucket": "Bucket",
+        "namingGuidelines": "Richtlinien für Bucket-Namen"
+    },
+    "ftp": {
+        "host": "Server-URL",
+        "username": "Benutzername",
+        "password": "Passwort",
+        "passwordPlaceholder": "Passwort eingeben",
+        "certificate": "Client-Zertifikat",
+        "selectFile": "Datei auswählen...",
+        "browse": "Durchsuchen"
+    },
+    "validation": {
+        "atLeastOneDestination": "Wählen Sie mindestens ein Ziel aus.",
+        "awsRegionDash": "Die AWS-Region muss einen Bindestrich „-“ enthalten und darf nicht damit beginnen oder enden",
+        "s3BucketStart": "Der Bucket-Name muss mit einem Buchstaben oder einer Ziffer beginnen",
+        "s3BucketEnd": "Der Bucket-Name muss mit einem Buchstaben oder einer Ziffer enden",
+        "s3BucketConsecutivePeriods": "Der Bucket-Name darf keine aufeinanderfolgenden Punkte enthalten",
+        "s3BucketIpAddress": "Der Bucket-Name darf nicht wie eine IP-Adresse formatiert sein (z. B. 192.168.5.4)",
+        "azureContainerStart": "Der Containername muss mit einem Buchstaben oder einer Ziffer beginnen",
+        "azureContainerEnd": "Der Containername muss mit einem Buchstaben oder einer Ziffer enden",
+        "azureContainerConsecutiveDashes": "Aufeinanderfolgende Bindestriche sind in Containernamen nicht erlaubt",
+        "googleBucketLength": "Der Bucket-Name muss 3 bis 63 Zeichen lang sein. Namen mit Punkten dürfen bis zu 222 Zeichen lang sein, aber jeder durch Punkte getrennte Teil darf höchstens 63 Zeichen lang sein",
+        "googleBucketAllowedCharacters": "Der Bucket-Name darf nur Kleinbuchstaben, Ziffern, Bindestriche (-), Unterstriche (_) und Punkte (.) enthalten",
+        "googleBucketStart": "Der Bucket-Name muss mit einem Buchstaben oder einer Ziffer beginnen",
+        "googleBucketEnd": "Der Bucket-Name muss mit einem Buchstaben oder einer Ziffer enden",
+        "glacierVaultAllowedCharacters": "Erlaubt sind a-z, A-Z, 0-9, „_“ (Unterstrich), „-“ (Bindestrich) und „.“ (Punkt)"
+    }
+}

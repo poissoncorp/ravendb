@@ -1,0 +1,33 @@
+{
+    "close": "Schließen",
+    "samples": {
+        "title": "Beispielskripte",
+        "assignCollection": "Collection zuweisen und Dokument speichern",
+        "mapAndPut": "Dokument zuordnen und speichern",
+        "copyTitle": "Codebeispiel kopieren",
+        "copied": "Das Beispiel wurde in die Zwischenablage kopiert."
+    },
+    "methods": {
+        "title": "Methodensignaturen",
+        "intro": "Im Skript können folgende Funktionen verwendet werden:",
+        "fullList": "Die vollständige Liste finden Sie in der RavenDB-Onlinedokumentation."
+    },
+    "functions": {
+        "documents": "Dokumente:",
+        "load": "lädt ein Dokument anhand seiner ID",
+        "put": "speichert ein Dokument mit dem angegebenen Namen und den angegebenen Daten",
+        "del": "löscht ein Dokument anhand seiner ID",
+        "counters": "Zähler:",
+        "counter": "ruft den Wert eines Zählers anhand des Dokuments bzw. der Dokument-ID ab",
+        "incrementCounter": "erhöht einen Zähler anhand des Dokuments bzw. der Dokument-ID",
+        "deleteCounter": "löscht einen Zähler anhand des Dokuments bzw. der Dokument-ID",
+        "timeSeries": "Zeitreihen:",
+        "timeSeriesGet": "ruft Einträge einer Zeitreihe ab",
+        "timeSeriesAppend": "fügt einer Zeitreihe einen neuen Eintrag hinzu",
+        "timeSeriesDelete": "löscht Einträge aus einer Zeitreihe",
+        "general": "Allgemein:",
+        "output": "gibt beim Testen Debug-Informationen aus",
+        "docsTitle": "Zur Dokumentation der Skriptfunktionen",
+        "syntaxTutorial": "Syntax-Tutorial"
+    }
+}

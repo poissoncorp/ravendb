@@ -1,0 +1,644 @@
+{
+    "title": "Debug-Paket-Analyzer",
+    "description": "Das Paket untersuchen, um das Problem Ihres Servers zu finden",
+    "packageSummary": {
+        "created": "Erstellt: {{created}}",
+        "reset": "Zurücksetzen"
+    },
+    "analysisInProgress": "Analyse läuft",
+    "notAvailable": "k. A.",
+    "yes": "Ja",
+    "no": "Nein",
+    "nodeName": "Knoten {{nodeTag}}",
+    "taskTypes": {
+        "externalReplication": "Externe Replikation",
+        "replicationHub": "Replication Hub",
+        "replicationSink": "Replication Sink",
+        "queueEtl": "Queue-ETL",
+        "queueSink": "Queue Sink",
+        "azureQueueStorageEtl": "Azure-Queue-Storage-ETL",
+        "amazonSqsEtl": "Amazon-SQS-ETL",
+        "kafkaSink": "Kafka Sink",
+        "rabbitMqSink": "RabbitMQ Sink",
+        "azureServiceBusSink": "Azure Service Bus Sink",
+        "cdcSink": "CDC Sink",
+        "backup": "Backup",
+        "subscription": "Subscription",
+        "embeddingsGeneration": "Embeddings-Generierung",
+        "genAi": "GenAI"
+    },
+    "analysisError": {
+        "title": "Das Debug-Paket konnte nicht analysiert werden",
+        "unknownError": "Beim Analysieren des Debug-Pakets ist ein unbekannter Fehler aufgetreten.",
+        "notAnalyzable": "Das Paket konnte nicht analysiert werden. Es ist möglicherweise beschädigt oder wird nicht unterstützt.",
+        "tryAnotherPackage": "Anderes Paket versuchen",
+        "exceptionDetails_show": "Details zur Exception anzeigen",
+        "exceptionDetails_hide": "Details zur Exception ausblenden"
+    },
+    "analysisView": {
+        "navigation": "Navigation der Analyse",
+        "expandAllNodeRows": "Alle Knotenzeilen ausklappen",
+        "scopes": {
+            "cluster": "Cluster",
+            "node": "Knoten",
+            "database": "Datenbank"
+        },
+        "selectNode": "Knoten auswählen",
+        "nodeIssuesTitle": "Probleme des ausgewählten Knotens",
+        "selectDatabase": "Datenbank auswählen",
+        "databaseIssuesTitle": "Probleme der ausgewählten Datenbank",
+        "singleNodeDatabase": "Diese Datenbank hat nur auf einem Knoten Daten",
+        "sections": {
+            "analysisErrors": "Analysefehler",
+            "analysisResults": "Analyseergebnisse",
+            "clusterOverview": "Cluster-Übersicht",
+            "resourceUsage": "Ressourcennutzung",
+            "databasesOverview": "Datenbankübersicht",
+            "storagePerDatabase": "Speicher pro Datenbank",
+            "indexingPerNode": "Indizierung pro Knoten",
+            "ongoingTasks": "Laufende Tasks",
+            "clusterDebug": "Cluster-Debug",
+            "clusterObserverDecisions": "Entscheidungen des Cluster-Observers",
+            "nodeOverview": "Knotenübersicht",
+            "performanceMetrics": "Leistungsmetriken"
+        },
+        "noDatabases": "Im Paket wurden keine Datenbanken gefunden"
+    },
+    "analysisErrors": {
+        "title": "Der Analyzer konnte einen Teil des Pakets nicht verarbeiten",
+        "failed_one": "{{count}} Komponente konnte nicht analysiert werden, einige Ergebnisse sind möglicherweise unvollständig.",
+        "failed_other": "{{count}} Komponenten konnten nicht analysiert werden, einige Ergebnisse sind möglicherweise unvollständig.",
+        "details_show": "Details anzeigen",
+        "details_hide": "Details ausblenden",
+        "columns": {
+            "node": "Knoten",
+            "component": "Komponente",
+            "severity": "Schweregrad",
+            "message": "Nachricht"
+        },
+        "severity_Error": "Fehler",
+        "severity_Warning": "Warnung",
+        "severity_Info": "Info",
+        "severity_None": "Keiner",
+        "viewException": "Exception anzeigen",
+        "exceptionTitle": "{{component}} auf Knoten {{nodeTag}}"
+    },
+    "analysisVerdict": {
+        "needsAttention": "Handlungsbedarf",
+        "reviewRecommended": "Prüfung empfohlen",
+        "informational": "Zur Information",
+        "healthy": "Unauffällig",
+        "noIssues": "In diesem Paket wurden keine Probleme gefunden",
+        "errors_one": "{{count}} Fehler",
+        "errors_other": "{{count}} Fehler",
+        "warnings_one": "{{count}} Warnung",
+        "warnings_other": "{{count}} Warnungen",
+        "info_one": "{{count}} Info",
+        "info_other": "{{count}} Infos",
+        "findings_one": "{{count}} Befund: {{details}}",
+        "findings_other": "{{count}} Befunde: {{details}}"
+    },
+    "analysisResults": {
+        "title": "Analyseergebnisse",
+        "filterByCategory": "Nach Problemkategorie filtern",
+        "filterByScope": "Nach Geltungsbereich filtern",
+        "all": "Alle",
+        "category_General": "Allgemein",
+        "category_Cluster": "Cluster",
+        "category_Server": "Server",
+        "category_Database": "Datenbank",
+        "category_Indexes": "Indizes",
+        "category_None": "Keine",
+        "scopes": {
+            "clusterWide": "Clusterweit",
+            "node": "Knoten",
+            "database": "Datenbank"
+        },
+        "empty": "Keine Analyseergebnisse entsprechen den ausgewählten Filtern",
+        "group_error": "Fehler",
+        "group_warning": "Warnungen",
+        "group_info": "Info-Alerts",
+        "group_misc": "Sonstige",
+        "showAll_error_one": "Fehler anzeigen ({{count}})",
+        "showAll_error_other": "Fehler anzeigen ({{count}})",
+        "showAll_warning_one": "Warnungen anzeigen ({{count}})",
+        "showAll_warning_other": "Warnungen anzeigen ({{count}})",
+        "showAll_info_one": "Info-Alerts anzeigen ({{count}})",
+        "showAll_info_other": "Info-Alerts anzeigen ({{count}})",
+        "showAll_misc_one": "Sonstige anzeigen ({{count}})",
+        "showAll_misc_other": "Sonstige anzeigen ({{count}})",
+        "showLess": "Weniger anzeigen",
+        "recommendedAction": "Empfohlene Maßnahme:",
+        "showMore": "Mehr anzeigen",
+        "clusterWide": "Clusterweit"
+    },
+    "clusterOverview": {
+        "title": "Cluster-Übersicht",
+        "empty": "Das Paket enthält keine Daten zur Cluster-Übersicht",
+        "stats": {
+            "nodesStatus": "Status der Knoten",
+            "nodesStatusValue": "{{online}}/{{total}} online",
+            "leaderNode": "Leader-Knoten",
+            "clusterUptime": "Cluster-Uptime",
+            "totalDatabases": "Datenbanken insgesamt",
+            "licenseTier": "Lizenzstufe"
+        },
+        "columns": {
+            "nodeTag": "Node-Tag",
+            "role": "Rolle",
+            "type": "Typ",
+            "os": "Betriebssystem",
+            "serverVersion": "Serverversion",
+            "uptime": "Uptime"
+        },
+        "roles": {
+            "offline": "Offline",
+            "leader": "Leader",
+            "follower": "Follower",
+            "candidate": "Candidate",
+            "passive": "Passive"
+        }
+    },
+    "resourceUsage": {
+        "title": "Ressourcennutzung",
+        "empty": "Das Paket enthält keine Ressourcendaten",
+        "columns": {
+            "node": "Knoten",
+            "processCpu": "Prozess-CPU",
+            "machineCpu": "Rechner-CPU",
+            "cores": "Kerne",
+            "workingSet": "Working Set",
+            "availableMemory": "Verfügbarer Arbeitsspeicher",
+            "dirtyMemory": "Dirty Memory",
+            "lastGc": "Letzte GC",
+            "gcPause": "GC-Pause"
+        },
+        "gcGeneration": "Gen. {{generation}}"
+    },
+    "nodeTable": {
+        "collapse": "Einklappen",
+        "expand": "Ausklappen",
+        "valuesDiffer": "Die Daten unterscheiden sich zwischen den Knoten, Details durch Ausklappen anzeigen"
+    },
+    "databasesOverview": {
+        "title": "Datenbankübersicht",
+        "summary": {
+            "total_one": "insgesamt",
+            "total_other": "insgesamt",
+            "online_one": "online",
+            "online_other": "online",
+            "disabled_one": "deaktiviert",
+            "disabled_other": "deaktiviert"
+        },
+        "empty": "Im Paket wurden keine Datenbanken gefunden",
+        "columns": {
+            "database": "Datenbank",
+            "node": "Knoten",
+            "documents": "Dokumente",
+            "indexes": "Indizes",
+            "indexingErrors": "Indizierungsfehler",
+            "ongoingTasks": "Laufende Tasks",
+            "replicationFactor": "Replikationsfaktor",
+            "state": "Status"
+        },
+        "partiallyOnline": "{{online}}/{{total}} online",
+        "disabled": "Deaktiviert",
+        "online": "Online"
+    },
+    "storagePerDatabase": {
+        "title": "Speicher pro Datenbank",
+        "empty": "Das Paket enthält keine Speicherdaten",
+        "columns": {
+            "database": "Datenbank",
+            "node": "Knoten",
+            "data": "Daten",
+            "temp": "Temporär",
+            "total": "Gesamt"
+        }
+    },
+    "indexingPerNode": {
+        "title": "Indizierung pro Knoten",
+        "empty": "Das Paket enthält keine Indizierungsdaten",
+        "columns": {
+            "node": "Knoten",
+            "indexed": "Indiziert/s",
+            "mapped": "Gemappt/s",
+            "reduced": "Reduziert/s"
+        }
+    },
+    "ongoingTasks": {
+        "title": "Laufende Tasks",
+        "empty": "Das Paket enthält keine laufenden Tasks",
+        "columns": {
+            "task": "Task",
+            "node": "Knoten",
+            "count": "Anzahl"
+        }
+    },
+    "clusterRaftDebug": {
+        "loading": "Raft-Log des Clusters wird geladen...",
+        "empty": "Das Paket enthält kein Raft-Log des Clusters",
+        "title": "Cluster-Debug",
+        "nodeName": "Knoten {{nodeTag}}",
+        "summary": {
+            "title": "Zusammenfassung",
+            "rolePhase": "Rolle / Phase",
+            "rolePhaseInfoRole": "Die Rolle des Knotens:<br/>(<i>Leader, Follower, Candidate oder Passive</i>).",
+            "rolePhaseInfoPhase": "Follower zeigen zusätzlich ihre aktuelle Phase an:<br/>(<i>Initial, Negotiation, Snapshot oder Steady</i>).",
+            "progress": "Fortschritt",
+            "progressInfo": "Anteil der auf dem Knoten committeten Raft-Befehle an der Gesamtzahl im Log, in Prozent.",
+            "progressDetails": "Index des ersten Eintrags: <strong>{{firstEntryIndex}}</strong><br/>Index des letzten Commits: <strong>{{commitIndex}}</strong><br/>Index des letzten Logeintrags: <strong>{{lastLogEntryIndex}}</strong>",
+            "queueSize": "Warteschlangengröße",
+            "queueSizeInfo": "Anzahl der Raft-Befehle, die auf dem Knoten noch committet werden müssen.",
+            "lastCommitIndex": "Index des letzten Commits",
+            "lastCommitIndexInfo": "Der Index des letzten Raft-Befehls, der auf dem Knoten committet wurde.",
+            "noCommitsWarning": "<prefix><icon/>Warnung:</prefix><span> Seit über 2 Minuten keine Commits</span>",
+            "lastCommittedDate": "Zeitpunkt des letzten Commits",
+            "lastCommittedDateInfo": "Der Zeitpunkt, zu dem der letzte Raft-Befehl auf dem Knoten committet wurde.",
+            "lastAppendDate": "Zeitpunkt des letzten Anhängens",
+            "lastAppendDateInfo": "Der Zeitpunkt, zu dem der letzte Befehl an das Raft-Log angehängt wurde.",
+            "localVersion": "Lokale Version",
+            "localVersionInfoCommands": "Jeder Raft-Befehl hat eine ID-Nummer (nicht den Logindex). Neuere RavenDB-Versionen können Befehle mit höheren Versionsnummern einführen, die Knoten mit älteren Versionen nicht kennen.",
+            "localVersionInfoValue": "Dieser Wert zeigt die höchste Versionsnummer eines Raft-Befehls, die dem Knoten bekannt ist.",
+            "connection": "Verbindung",
+            "connectionInfo": "Der Verbindungsstatus des Knotens zu den anderen Knoten im Cluster.",
+            "criticalError": "Kritischer Cluster-Fehler",
+            "criticalErrorPill": "Kritischer Fehler"
+        },
+        "logEntries": {
+            "title": "Logeinträge",
+            "empty": "Für diesen Knoten wurden keine Logeinträge erfasst",
+            "captured_all": "{{captured}} erfasst / {{total}} gesamt",
+            "captured_truncated": "{{captured}} erfasst / {{total}} gesamt (die letzten {{limit}} werden angezeigt)",
+            "columns": {
+                "index": "Index",
+                "commandType": "Befehlstyp",
+                "created": "Erstellt",
+                "size": "Größe",
+                "term": "Term",
+                "status": "Status"
+            },
+            "statusCommitted": "Committet",
+            "statusAppended": "Angehängt"
+        }
+    },
+    "clusterObserverDecisions": {
+        "title": "Entscheidungen des Cluster-Observers",
+        "loading": "Entscheidungen des Cluster-Observers werden geladen...",
+        "empty": "Das Paket enthält keine Entscheidungen des Cluster-Observers",
+        "stats": {
+            "leaderNode": "Leader-Knoten",
+            "term": "Term",
+            "iteration": "Iteration",
+            "observer": "Observer",
+            "suspended": "Angehalten",
+            "running": "Läuft"
+        },
+        "log": {
+            "title": "Entscheidungslog",
+            "latestShown": "die letzten {{limit}} werden angezeigt",
+            "empty": "Für diesen Knoten wurden keine Entscheidungen des Observers erfasst",
+            "columns": {
+                "date": "Datum",
+                "database": "Datenbank",
+                "message": "Nachricht"
+            }
+        }
+    },
+    "databaseContext": {
+        "empty": "Das Paket enthält keine Daten für {{database}}",
+        "nodeHeading": "Knoten <pill/>",
+        "groups": {
+            "global": "Global",
+            "nodeScoped": "Pro Knoten"
+        },
+        "overview": {
+            "title": "Datenbankübersicht",
+            "empty": "Das Paket enthält keine Daten zur Datenbankübersicht",
+            "nodeStatus": "Knotenstatus",
+            "nodeStatusDisabled": "Deaktiviert",
+            "nodeStatusOnline": "Online",
+            "nodeStatusOffline": "Offline",
+            "documents": "Dokumente",
+            "indexes": "Indizes",
+            "indexingErrors": "Indizierungsfehler",
+            "ongoingTasks": "Laufende Tasks",
+            "alerts": "Alerts",
+            "performanceHints": "Leistungshinweise",
+            "lastBackup": "Letztes Backup",
+            "lastBackupNever": "Nie"
+        },
+        "storage": {
+            "title": "Speicherübersicht",
+            "dataSize": "Datengröße",
+            "tempSize": "Größe temporärer Daten",
+            "totalSize": "Gesamtgröße",
+            "empty": "Das Paket enthält keine Speicherdaten"
+        },
+        "sections": {
+            "statistics": "Statistiken",
+            "indexStats": "Indexstatistiken",
+            "indexingPerformance": "Indizierungsleistung",
+            "indexDefinitions": "Indexdefinitionen",
+            "indexErrors": "Indexfehler",
+            "ongoingTasks": "Laufende Tasks",
+            "settings": "Einstellungen"
+        }
+    },
+    "databaseStats": {
+        "title": "Statistiken",
+        "loading": "Statistiken für Knoten {{node}} werden geladen...",
+        "loadError": "Die Statistiken für Knoten {{node}} konnten nicht geladen werden. Möglicherweise enthält das Paket keine Statistiken für diese Datenbank oder der Bericht ist abgelaufen.",
+        "empty": "Keine Statistiken für {{database}} auf Knoten {{node}}",
+        "documents": "Dokumente",
+        "indexes": "Indizes",
+        "attachments": "Anhänge",
+        "revisions": "Revisionen",
+        "conflicts": "Konflikte",
+        "tombstones": "Tombstones",
+        "counters": "Zähler",
+        "timeSeriesSegments": "Zeitreihensegmente",
+        "sizeOnDisk": "Größe auf dem Datenträger",
+        "tempBuffers": "Temporäre Puffer",
+        "databaseId": "Datenbank-ID",
+        "lastIndexingTime": "Zeitpunkt der letzten Indizierung",
+        "never": "Nie",
+        "architecture": "Architektur",
+        "architecture64Bit": "64-Bit",
+        "architecture32Bit": "32-Bit",
+        "changeVector": "Change Vector",
+        "staleIndexes_one": "Veralteter Index ({{count}})",
+        "staleIndexes_other": "Veraltete Indizes ({{count}})"
+    },
+    "indexStats": {
+        "title": "Indexstatistiken",
+        "loading": "Indizes für Knoten {{node}} werden geladen...",
+        "loadError": "Die Indexstatistiken für Knoten {{node}} konnten nicht geladen werden. Möglicherweise enthält das Paket keine Indexdaten für diese Datenbank oder der Bericht ist abgelaufen.",
+        "empty": "Keine Indizes für {{database}} auf Knoten {{node}}",
+        "columns": {
+            "index": "Index",
+            "state": "Status",
+            "priority": "Priorität",
+            "type": "Typ",
+            "entries": "Einträge",
+            "errors": "Fehler",
+            "stale": "Veraltet",
+            "lockMode": "Sperrmodus"
+        },
+        "stale": "Veraltet",
+        "upToDate": "Aktuell",
+        "states": {
+            "error": "Fehler",
+            "disabled": "Deaktiviert",
+            "idle": "Inaktiv",
+            "normal": "Normal"
+        }
+    },
+    "indexingPerformance": {
+        "title": "Indizierungsleistung",
+        "description": "Öffnet die interaktive Zeitleiste der Indizierungsleistung aus dem Paket in der Ansicht „Indizierungsleistung“.",
+        "open": "In der Ansicht „Indizierungsleistung“ öffnen",
+        "databaseMissing": "Die Datenbank „{{database}}“ ist auf diesem Server nicht vorhanden. Erstellen Sie eine leere Datenbank mit dem Namen „{{database}}“, um ihre Zeitleiste der Indizierungsleistung zu öffnen."
+    },
+    "indexDefinitions": {
+        "title": "Indexdefinitionen",
+        "collapseAll": "Alle einklappen",
+        "expandAll": "Alle ausklappen",
+        "loading": "Indexdefinitionen für Knoten {{node}} werden geladen...",
+        "loadError": "Die Indexdefinitionen für Knoten {{node}} konnten nicht geladen werden. Möglicherweise enthält das Paket keine Indexdefinitionen für diese Datenbank oder der Bericht ist abgelaufen.",
+        "empty": "Keine Indexdefinitionen für {{database}} auf Knoten {{node}}",
+        "indexType": {
+            "map": "Indextyp: Map",
+            "mapReduce": "Indextyp: Map-Reduce",
+            "autoMap": "Indextyp: Auto-Map (von RavenDB automatisch erstellt)",
+            "autoMapReduce": "Indextyp: Auto-Map-Reduce (von RavenDB automatisch erstellt)",
+            "javaScriptMap": "Indextyp: Map (JavaScript)",
+            "javaScriptMapReduce": "Indextyp: Map-Reduce (JavaScript)",
+            "faulty": "Indextyp: Fehlerhaft - der Index befindet sich in einem Fehlerzustand"
+        },
+        "sourceType": {
+            "documentsTitle": "Quelltyp: Dokumente",
+            "documents": "Dokumente",
+            "timeSeriesTitle": "Quelltyp: Zeitreihen",
+            "timeSeries": "Zeitreihen",
+            "countersTitle": "Quelltyp: Zähler",
+            "counters": "Zähler"
+        },
+        "outputTo": "Ausgabe in {{collection}}",
+        "priorityTitle": "Planungspriorität des Index",
+        "priority": {
+            "low": "Niedrig",
+            "normal": "Normal",
+            "high": "Hoch"
+        },
+        "lockModeTitle": "Sperrmodus des Index",
+        "lockMode": {
+            "lockedIgnore": "Gesperrt (Ignorieren)",
+            "lockedError": "Gesperrt (Fehler)",
+            "unlocked": "Entsperrt"
+        },
+        "collapse": "Einklappen",
+        "expand": "Ausklappen",
+        "details": {
+            "referencesCollection": "Referenz-Collection",
+            "outputReferencePattern": "Muster der Ausgabereferenz",
+            "reduceOutputIndex": "Reduce-Ausgabeindex",
+            "deploymentMode": "Deployment-Modus",
+            "archivedData": "Archivierte Daten",
+            "compoundFields": "Verbundfelder",
+            "additionalAssemblies": "Zusätzliche Assemblies"
+        },
+        "map_single": "Map",
+        "map_numbered": "Map {{number}}",
+        "reduce": "Reduce",
+        "fields": {
+            "title_one": "Feld ({{count}})",
+            "title_other": "Felder ({{count}})",
+            "field": "Feld",
+            "indexing": "Indizierung",
+            "storage": "Speicherung",
+            "analyzer": "Analyzer",
+            "suggestions": "Vorschläge",
+            "termVector": "Term-Vektor"
+        },
+        "additionalSources": "Zusätzliche Quellen",
+        "configuration": "Konfiguration"
+    },
+    "indexErrors": {
+        "title": "Indexfehler",
+        "loadError": "Die Indexfehler für {{database}} auf Knoten {{node}} konnten nicht geladen werden. Möglicherweise ist der Analysebericht auf dem Server abgelaufen (laden Sie das Paket zur Prüfung erneut hoch) oder die Indexdaten dieser Datenbank wurden nicht erfasst.",
+        "empty": "Keine Indexfehler für {{database}} auf Knoten {{node}}"
+    },
+    "databaseOngoingTasks": {
+        "title": "Laufende Tasks",
+        "loading": "Laufende Tasks werden geladen...",
+        "empty": "Das Paket enthält keine laufenden Tasks für {{database}}",
+        "emptyOnNode": "Auf Knoten {{nodeTag}} laufen keine Tasks für {{database}}",
+        "summary": {
+            "onNode_one": "auf Knoten {{nodeTag}}",
+            "onNode_other": "auf Knoten {{nodeTag}}",
+            "total_one": "insgesamt",
+            "total_other": "insgesamt",
+            "active_one": "aktiv",
+            "active_other": "aktiv",
+            "disabled_one": "deaktiviert",
+            "disabled_other": "deaktiviert"
+        },
+        "columns": {
+            "task": "Task",
+            "name": "Name",
+            "responsibleNode": "Verantwortlicher Knoten",
+            "state": "Status"
+        },
+        "pinned": "(angeheftet)",
+        "notAssigned": "Nicht zugewiesen",
+        "states": {
+            "error": "Fehler",
+            "active": "Aktiv",
+            "disabled": "Deaktiviert",
+            "partiallyEnabled": "Teilweise aktiviert"
+        }
+    },
+    "databaseSettings": {
+        "title": "Einstellungen",
+        "showDefaults": "Standardwerte anzeigen",
+        "shownOfTotal": "{{shown}} von {{total}}",
+        "loading": "Konfiguration für Knoten {{node}} wird geladen...",
+        "loadError": "Die Konfiguration für Knoten {{node}} konnte nicht geladen werden. Möglicherweise enthält das Paket keine Einstellungen für diese Datenbank oder der Bericht ist abgelaufen.",
+        "empty": "Keine Konfigurationseinstellungen für {{database}} auf Knoten {{node}}",
+        "noCustomized": "Keine angepassten Einstellungen, alle haben ihren Standardwert",
+        "columns": {
+            "key": "Schlüssel",
+            "category": "Kategorie",
+            "origin": "Herkunft",
+            "effectiveValue": "Effektiver Wert"
+        },
+        "origins": {
+            "database": "Datenbank",
+            "server": "Server",
+            "default": "Standard"
+        },
+        "securedValue": "[geschützt]"
+    },
+    "nodeOverview": {
+        "title": "Knotenübersicht",
+        "nodeHeading": "Knoten <pill/>",
+        "nodeStatus": "Knotenstatus",
+        "online": "Online",
+        "state": "Status",
+        "type": "Typ",
+        "os": "Betriebssystem",
+        "serverVersion": "Serverversion",
+        "uptime": "Uptime"
+    },
+    "performanceMetrics": {
+        "title": "Leistungsmetriken",
+        "tabs": {
+            "cpu": "CPU",
+            "memory": "Arbeitsspeicher",
+            "gc": "GC",
+            "network": "Netzwerk",
+            "threads": "Threads"
+        },
+        "openStackTraces": "In der Ansicht „Stacktraces“ öffnen",
+        "durationMs": "{{duration}} ms",
+        "cpu": {
+            "empty": "Das Paket enthält keine CPU-Daten",
+            "processCpu": "Prozess-CPU",
+            "machineCpu": "Rechner-CPU",
+            "averageCpu": "Durchschnittliche CPU",
+            "kernelTime": "Kernelzeit",
+            "cores": "Kerne",
+            "utilizedCores": "Genutzte Kerne",
+            "topCurrentThreads": "Threads mit der aktuell höchsten CPU-Auslastung",
+            "topOverallThreads": "Threads mit der insgesamt höchsten CPU-Auslastung",
+            "threadColumn": "Thread"
+        },
+        "memory": {
+            "empty": "Das Paket enthält keine Arbeitsspeicherdaten",
+            "workingSet": "Working Set",
+            "physicalMemory": "Physischer Arbeitsspeicher",
+            "availableMemory": "Verfügbarer Arbeitsspeicher",
+            "availableForProcessing": "Für die Verarbeitung verfügbar",
+            "dirtyMemory": "Dirty Memory",
+            "memoryMapped": "Memory-Mapped",
+            "columns": {
+                "metric": "Metrik",
+                "value": "Wert"
+            },
+            "metrics": {
+                "managedAllocations": "Verwaltete Allokationen",
+                "luceneManagedTermCache": "Verwaltete Lucene-Allokationen (Term-Cache)",
+                "unmanagedAllocations": "Nicht verwaltete Allokationen",
+                "encryptionBuffersInUse": "Verwendete Verschlüsselungspuffer",
+                "encryptionBuffersPool": "Pool der Verschlüsselungspuffer",
+                "encryptionLockedMemory": "Gesperrter Arbeitsspeicher der Verschlüsselung",
+                "luceneUnmanagedSorting": "Nicht verwaltete Lucene-Allokationen (Sortierung)",
+                "luceneUnmanagedTermCache": "Nicht verwaltete Lucene-Allokationen (Term-Cache)"
+            }
+        },
+        "gc": {
+            "empty": "Das Paket enthält keine GC-Daten",
+            "lastGeneration": "Generation der letzten GC",
+            "generation": "Gen. {{generation}}",
+            "gcIndex": "GC-Index",
+            "pauseTime": "Pausenzeit",
+            "totalHeapAfter": "Gesamter Heap danach",
+            "concurrent": "Gleichzeitig",
+            "compacted": "Komprimiert",
+            "heapByGeneration": "Heap nach Generation",
+            "columns": {
+                "generation": "Generation",
+                "sizeBefore": "Größe davor",
+                "sizeAfter": "Größe danach",
+                "fragmentationBefore": "Fragmentierung davor",
+                "fragmentationAfter": "Fragmentierung danach"
+            },
+            "largeObjectHeap": "Large Object Heap",
+            "pinnedObjectHeap": "Pinned Object Heap",
+            "pauseDurations": "Pausendauern: {{durations}}"
+        },
+        "network": {
+            "loading": "Netzwerkinformationen für Knoten {{nodeTag}} werden geladen...",
+            "loadError": "Die Netzwerkinformationen für Knoten {{nodeTag}} konnten nicht geladen werden. Möglicherweise ist der Analysebericht auf dem Server abgelaufen (laden Sie das Paket zur Prüfung erneut hoch) oder diese Daten wurden nicht erfasst.",
+            "empty": "Das Paket enthält keine Netzwerkdaten",
+            "activeTcpConnections": "Aktive TCP-Verbindungen",
+            "connectionStates": "Verbindungsstatus",
+            "tcpEmpty": "Das Paket enthält keine TCP-Verbindungsdaten",
+            "tcpColumns": {
+                "tcpState": "TCP-Status",
+                "connections": "Verbindungen",
+                "topRemoteEndpoints": "Häufigste Remote-Endpunkte"
+            },
+            "pingTitle": "Ping von Knoten zu Knoten (von Knoten {{nodeTag}})",
+            "pingEmpty": "Das Paket enthält keine Ping-Testdaten",
+            "pingColumns": {
+                "targetNode": "Zielknoten",
+                "setupAlive": "Setup-Alive",
+                "tcpPing": "TCP-Ping",
+                "status": "Status"
+            },
+            "pingError": "Fehler",
+            "pingOk": "OK"
+        },
+        "threads": {
+            "loading": "Threads für Knoten {{nodeTag}} werden geladen...",
+            "loadError": "Die Threads für Knoten {{nodeTag}} konnten nicht geladen werden. Möglicherweise ist der Analysebericht auf dem Server abgelaufen (laden Sie das Paket zur Prüfung erneut hoch) oder diese Daten wurden nicht erfasst.",
+            "empty": "Das Paket enthält keine Thread-Daten",
+            "processCpu": "Prozess-CPU",
+            "threadsCount": "Threads",
+            "dedicatedThreads": "Dedizierte Threads",
+            "activeCores": "Aktive Kerne",
+            "noThreads": "Das Paket enthält keine Threads",
+            "columns": {
+                "thread": "Thread",
+                "cpu": "CPU",
+                "state": "Status",
+                "processorTime": "Prozessorzeit",
+                "unmanagedAlloc": "Nicht verw. Alloz.",
+                "ioRead": "I/O Lesen",
+                "ioWrite": "I/O Schreiben"
+            }
+        }
+    }
+}

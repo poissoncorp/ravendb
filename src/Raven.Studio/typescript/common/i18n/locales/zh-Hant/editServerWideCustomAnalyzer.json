@@ -1,0 +1,9 @@
+{
+  "cancelTitle": "返回伺服器層級自訂分析器檢視",
+  "loadFromFileTitle": "從檔案上傳自訂分析器",
+  "heading_new": "新增伺服器層級自訂分析器",
+  "heading_edit": "編輯伺服器層級自訂分析器",
+  "nameLabel": "分析器名稱",
+  "namePlaceholder": "輸入伺服器層級分析器的名稱",
+  "codeLabel": "程式碼："
+}

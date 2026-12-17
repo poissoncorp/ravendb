@@ -1,0 +1,9 @@
+{
+  "title": "{{name}} 警告",
+  "intro": "偵測到以下警告，可能會影響 {{name}} 資料：",
+  "locationIn": "在 {{source}} 中的位置",
+  "description": "說明",
+  "goToWarningTitle": "前往 {{source}} 編輯器中的警告",
+  "location": "行：{{line}}，欄：{{column}}",
+  "saveAnyway": "仍然儲存"
+}

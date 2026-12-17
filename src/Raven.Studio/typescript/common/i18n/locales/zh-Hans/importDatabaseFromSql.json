@@ -1,0 +1,148 @@
+{
+  "sharded": {
+    "featureNotAvailable": "功能不可用",
+    "notAvailable": "<icon/> 分片数据库不支持将 SQL 数据库中的文档导入到当前 RavenDB 数据库"
+  },
+  "title": "将 SQL 数据库中的文档导入到当前 RavenDB 数据库",
+  "newImport": {
+    "title": "创建新的导入配置",
+    "databaseDriver": "SQL 数据库驱动程序",
+    "mySqlDataDeprecated": "此连接器已弃用，将改用 MySqlConnector。请将工厂更新为：MySqlConnector.MySqlConnectorFactory。",
+    "connectionString": "连接字符串",
+    "syntax": "语法",
+    "connectionStringTitle": {
+      "msSql": "SQL Server 的连接字符串",
+      "mySql": "MySQL 服务器的连接字符串",
+      "npgSql": "PostgreSQL 的连接字符串",
+      "oracle": "Oracle 数据库的连接字符串"
+    },
+    "connectionStringPlaceholder": {
+      "msSql": "输入 Microsoft SQL Server 的完整连接字符串",
+      "mySql": "输入 MySQL 服务器的完整连接字符串",
+      "npgSql": "输入 PostgreSQL 的完整连接字符串",
+      "oracle": "输入 Oracle 数据库的完整连接字符串"
+    },
+    "includeDatabaseName": "请在连接字符串中包含数据库名称。",
+    "advanced": "高级",
+    "createNewImport": "创建新导入",
+    "testConnectionTitle": "测试连接字符串的连接",
+    "testConnection": "测试连接"
+  },
+  "advancedOptions": {
+    "title": "高级选项",
+    "pascalCase": "将属性名转换为 <strong>PascalCase</strong>",
+    "trimSuffix": "删除属性名的后缀：",
+    "detectManyToMany": "检测<strong>多对多</strong>关系",
+    "includeUnsupported": "包含<strong>不支持的</strong>数据类型",
+    "specifySchemas": "指定要使用的 Schema <small>（以逗号分隔）</small>"
+  },
+  "testConnection": {
+    "success": "已成功连接到服务器",
+    "failed": "连接测试失败：{{error}}",
+    "details_hide": "隐藏详细信息",
+    "details_show": "显示详细信息"
+  },
+  "continueMigration": {
+    "title": "继续现有迁移",
+    "note": "注意：如果已导出迁移文件，请使用此选项",
+    "selectFile": "选择文件...",
+    "browse": "浏览",
+    "continueWithFile": "使用配置文件继续"
+  },
+  "errors": {
+    "parseJsonFailed": "无法解析 JSON 数据",
+    "invalidFileFormat": "SQL 迁移文件格式无效"
+  },
+  "migration": {
+    "selectAllTitle": "全选或全不选",
+    "migrate_other": "迁移 {{formattedCount}} 个表",
+    "migrate_partial_other": "迁移 {{formattedCount}} 个表（部分）",
+    "filterPlaceholder": "筛选",
+    "filterTitle": "筛选表（Alt+/）",
+    "exportConfiguration": "导出配置",
+    "fullScreen": "全屏模式",
+    "exitFullScreen": "退出全屏",
+    "settings": "设置"
+  },
+  "deselectAll": {
+    "title": "取消选择所有表",
+    "message": "为保持连接的完整性，所有操作为<strong>“link”</strong>的引用都将设为<strong>“skip”</strong>。<br/> 要继续吗？",
+    "confirm": "将引用设为“skip”并取消全选"
+  },
+  "table": {
+    "schema": "Schema",
+    "table": "表",
+    "collection": "集合",
+    "filteringEnabled": "已启用筛选",
+    "filtering": "筛选",
+    "transformEnabled": "已启用转换脚本",
+    "transform": "转换",
+    "showIncomingLinks": "显示传入链接",
+    "filterTransform": "筛选/转换",
+    "duplicateProperties": "此文档包含重复的属性名",
+    "documentId": "文档 ID："
+  },
+  "references": {
+    "primaryKey": "主键",
+    "oneToMany": "一对多关系",
+    "fromForeignKey": "来自外键",
+    "navigateToReverse": "转到 {{tableName}} 表中的反向引用",
+    "foreignKey": "外键",
+    "manyToOne": "多对一关系",
+    "fromPrimaryKey": "来自主键",
+    "inTable": "位于表",
+    "actions": {
+      "skip": "skip",
+      "link": "link",
+      "embed": "embed"
+    },
+    "sqlKeys": "SQL 键",
+    "skipSqlKeys": "跳过 @sql-keys",
+    "sqlKeysAsNestedProperty": "将 @sql-keys 放入嵌套的文档属性",
+    "sqlKeysInMetadata": "将 @sql-keys 放入文档元数据"
+  },
+  "hints": {
+    "tableNotIncluded": "当前未包含表 <strong>{{tableName}}</strong>。",
+    "includeTable": "创建链接之前，<button>请点击此处将 <strong>{{tableName}}</strong> 加入迁移</button><br />",
+    "tableSelected": "已选择表 {{tableName}}",
+    "incomingLinks_other": "此表有 <strong>{{count}}</strong> 个传入链接。",
+    "skipOrEmbed": "请先将它们全部<em><strong>跳过</strong></em>或<em><strong>嵌入</strong></em>，再继续。",
+    "viewIncomingLinks": "点击 <icon/> 按钮可查看传入链接",
+    "embeddedWithoutLinks": "表 <strong>{{tableName}}</strong> 没有传入链接，且已嵌入。",
+    "deselectSuggestion": "可以取消选择此表，以避免数据重复。",
+    "deselectTable": "取消选择 {{tableName}}",
+    "tableDeselected": "已取消选择表 {{tableName}}"
+  },
+  "pagination": {
+    "location": "第 {{page}} 页（表 {{start}}-{{end}}，共 {{total}} 个）",
+    "location_filtered": "第 {{page}} 页（表 {{start}}-{{end}}，共 {{total}} 个，已筛选）"
+  },
+  "editTransform": {
+    "sqlTable": "SQL 表：",
+    "filterRecords": "筛选源表记录",
+    "sqlQuery": "SQL 查询：",
+    "transformDocuments": "转换文档",
+    "transformScriptInfo": "转换脚本使用 JavaScript 编写",
+    "script": "脚本：",
+    "testMode": "测试模式：",
+    "useFirstRecord": "使用第一条匹配查询的记录",
+    "specifyPrimaryKeys": "指定要使用的主键值",
+    "test": "测试",
+    "testResultTitle": "文档：{{documentId}}"
+  },
+  "settings": {
+    "batchSize": "批次大小",
+    "batchSizePlaceholder": "迁移批次大小",
+    "binaryToAttachments": "将二进制列转换为附件",
+    "partialMigration": "部分迁移",
+    "partialMigrationDescription": "限制每个表的<br /> 最大文档数",
+    "maxRows": "最大处理行数",
+    "maxRowsDescription": "每个 SQL 表"
+  },
+  "referenceUsage": {
+    "title": "表的传入链接引用",
+    "referencePath": "引用路径",
+    "action": "操作"
+  },
+  "close": "关闭"
+}

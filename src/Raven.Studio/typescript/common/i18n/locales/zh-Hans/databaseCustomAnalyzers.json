@@ -1,0 +1,41 @@
+{
+  "title": "自定义分析器",
+  "addButton": "添加自定义分析器",
+  "addButtonLimitPopover_database": "数据库已达到每个数据库允许的自定义分析器数量上限。<br/>请删除未使用的分析器或<a>升级许可证</a>",
+  "addButtonLimitPopover_cluster": "集群已达到每个集群允许的自定义分析器数量上限。<br/>请删除未使用的分析器或<a>升级许可证</a>",
+  "databaseLimitAlert_limitReached": "数据库已达到许可证允许的每个数据库<strong>自定义分析器数量上限</strong><strong>（{{used}}/{{limit}}）</strong><br/>请删除未使用的分析器或<strong><a>升级许可证</a></strong>",
+  "databaseLimitAlert_closeToLimit": "数据库即将达到许可证允许的每个数据库<strong>自定义分析器数量上限</strong><strong>（{{used}}/{{limit}}）</strong><br/>请删除未使用的分析器或<strong><a>升级许可证</a></strong>",
+  "clusterLimitAlert_limitReached": "集群已达到许可证允许的每个集群<strong>自定义分析器数量上限</strong><strong>（{{used}}/{{limit}}）</strong><br/>请删除未使用的分析器或<strong><a>升级许可证</a></strong>",
+  "clusterLimitAlert_closeToLimit": "集群即将达到许可证允许的每个集群<strong>自定义分析器数量上限</strong><strong>（{{used}}/{{limit}}）</strong><br/>请删除未使用的分析器或<strong><a>升级许可证</a></strong>",
+  "databaseHeading": "数据库自定义分析器",
+  "serverWideHeading": "服务器级自定义分析器",
+  "serverWideLinkTitle": "转到服务器级视图进行编辑",
+  "loadError": "无法加载自定义分析器",
+  "empty": "未定义自定义分析器",
+  "serverWideEmpty": "未定义服务器级自定义分析器",
+  "item": {
+    "newNameFallback": "新分析器名称",
+    "overridesServerWide": "覆盖服务器级分析器",
+    "nameLabel": "名称",
+    "namePlaceholder": "输入分析器名称",
+    "loadFromFile": "从文件加载",
+    "saveButton": "保存更改",
+    "discardButton": "放弃"
+  },
+  "featureAvailability": {
+    "limitPerDatabase": "每个数据库的上限",
+    "limitPerCluster": "每个集群的上限",
+    "serverWide": "服务器级自定义分析器"
+  },
+  "about": {
+    "analyzers": "索引使用<strong>分析器</strong>将索引字段拆分为词元（词项）。<br/>分析器定义了字段的分词方式。<br/>查询索引时，这些词项用于定义搜索条件并筛选查询结果。",
+    "inThisView": "<strong>在此视图中</strong>，除 RavenDB 自带的分析器外，还可以添加自己的分析器。",
+    "databaseScopeItem": "在此处添加的自定义分析器只能由此数据库中的索引使用。",
+    "serverWideScopeItem": "所列的服务器级自定义分析器也可用于此数据库。",
+    "provideCode": "在编辑器中提供 <code>C#</code> 代码，或从文件上传。",
+    "nameItem": "分析器名称必须与代码中分析器的类名一致。",
+    "inheritItem": "继承自 <code>Lucene.Net.Analysis.Analyzer</code>",
+    "compilableItem": "代码必须可编译，并包含所有必要的 <code>using</code> 语句。",
+    "docsLink": "帮助文档 - 自定义分析器"
+  }
+}

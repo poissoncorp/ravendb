@@ -1,0 +1,96 @@
+{
+    "settings": {
+        "toggle": "設定",
+        "dynamicDistribution": "動態資料庫分佈",
+        "noLicenseWarning": "目前的授權不包含動態節點分佈功能。",
+        "encryptedWarning": "資料庫已加密時，無法使用動態資料庫分佈。",
+        "singleNodeWarning": "該群組中只有一個節點。"
+    },
+    "addShard": "新增分片",
+    "addNode": "新增節點",
+    "nodeGroup": {
+        "title": "資料庫群組"
+    },
+    "orchestrators": {
+        "title": "協調器",
+        "deleteConfirmTitle": "確定要刪除節點 <strong>{{nodeTag}}</strong> 上的協調器嗎？",
+        "remove": "移除"
+    },
+    "shardGroup": {
+        "title": "分片 #{{shardNumber}}"
+    },
+    "reorder": {
+        "reorderNodes": "調整節點順序",
+        "save": "儲存順序",
+        "shuffleOrder": "故障復原後<br/>隨機打亂節點順序",
+        "maintainOrder": "盡量維持節點順序"
+    },
+    "node": {
+        "promoteConfirmTitle": "確定要將節點 {{nodeTag}} 提升為 Member 嗎？",
+        "promoteTitle": "提升為 Member",
+        "promote": "提升",
+        "advanced": "進階",
+        "debugShard": "偵錯此分片",
+        "deleteFromGroup": "從群組中刪除",
+        "softDelete": "軟刪除",
+        "softDeleteDescription": "停止複寫，並在節點上保留資料庫檔案",
+        "hardDelete": "硬刪除",
+        "hardDeleteDescription": "停止複寫，並刪除節點上的資料庫檔案",
+        "deleteLocked": "由於已設定鎖定模式，無法從節點刪除資料庫"
+    },
+    "deletionInProgress": {
+        "title": "正在刪除",
+        "label": "刪除中"
+    },
+    "deleteModal": {
+        "lastNodeTitle": "確定要刪除資料庫 <strong>{{databaseName}}</strong> 嗎？",
+        "shardTitle_hard": "確定要從節點 <strong>{{nodeTag}}</strong> 硬刪除分片 <strong>#{{shardNumber}}</strong> 嗎？",
+        "shardTitle_soft": "確定要從節點 <strong>{{nodeTag}}</strong> 軟刪除分片 <strong>#{{shardNumber}}</strong> 嗎？",
+        "databaseTitle_hard": "確定要從節點 <strong>{{nodeTag}}</strong> 硬刪除資料庫 <strong>{{databaseName}}</strong> 嗎？",
+        "databaseTitle_soft": "確定要從節點 <strong>{{nodeTag}}</strong> 軟刪除資料庫 <strong>{{databaseName}}</strong> 嗎？",
+        "lastNodeDeletesDatabase": "節點 <strong>{{nodeTag}}</strong> 是該群組中的唯一節點，因此<strong>資料庫 {{databaseName}} 將從叢集中刪除。</strong>",
+        "lastNodeFilesDeleted": "資料庫檔案將從節點 {{nodeTag}} 刪除，且無法復原。",
+        "lastNodeFilesKept": "資料庫檔案將保留在節點 {{nodeTag}} 上。",
+        "leavesGroup": "節點 <strong>{{nodeTag}}</strong> 將退出該群組並停止複寫。",
+        "filesDeleted": "其資料庫檔案將從節點 {{nodeTag}} 刪除。",
+        "filesKept": "其資料庫檔案將保留在節點 {{nodeTag}} 上。",
+        "tombstonesWarning": "其他節點將不再為節點 {{nodeTag}} 保留墓碑。<strong>如果它帶著這些檔案重新加入，在此期間刪除的文件會保留在該節點上。</strong>",
+        "useHardDeleteInstead": "改用硬刪除",
+        "copyDataHint": "需要資料副本？請先<backup>備份</backup>或<export>匯出</export>。",
+        "typedConfirmLabel": "輸入 DELETE 以確認",
+        "requireTypedConfirm": "要求輸入文字確認",
+        "deleteButton_hard": "硬刪除",
+        "deleteButton_soft": "軟刪除",
+        "loadSettingsError": "無法載入 Studio 全域設定"
+    },
+    "nodeSelect": {
+        "nodeTag": "節點標籤",
+        "node": "節點 {{nodeTag}}",
+        "selectClusterNode": "選取叢集節點"
+    },
+    "addNodeDialog": {
+        "title": "向資料庫群組新增節點",
+        "mentorTooltip": "導師節點負責將資料複寫到新增的節點",
+        "setPreferredMentor": "設定偏好的導師節點",
+        "preferredMentor": "偏好的導師節點",
+        "selectPreferredMentor": "選取偏好的導師節點",
+        "encryptionConfiguration": "加密組態"
+    },
+    "addOrchestratorDialog": {
+        "title": "向資料庫群組新增協調器",
+        "addButton": "新增協調器"
+    },
+    "addShardDialog": {
+        "imageAlt": "分片",
+        "title": "新增分片",
+        "replicationConfiguration": "複寫組態",
+        "replicationFactorTooltip": "設定包含該資料庫的節點數量",
+        "replicationFactor": "複寫因數",
+        "replicationFactorPlaceholder": "輸入節點數量",
+        "manualMode": "手動設定節點配置",
+        "manualModeDescription": "從下方清單中選取複寫節點。",
+        "availableNodes": "可用節點",
+        "allClusterNodes": "所有叢集節點",
+        "addButton": "新增分片"
+    }
+}

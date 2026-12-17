@@ -1,0 +1,41 @@
+{
+  "title": "自訂分析器",
+  "addButton": "新增自訂分析器",
+  "addButtonLimitPopover_database": "資料庫已達到每個資料庫允許的自訂分析器數量上限。<br/>請刪除未使用的分析器或<a>升級授權</a>",
+  "addButtonLimitPopover_cluster": "叢集已達到每個叢集允許的自訂分析器數量上限。<br/>請刪除未使用的分析器或<a>升級授權</a>",
+  "databaseLimitAlert_limitReached": "資料庫已達到授權允許的每個資料庫<strong>自訂分析器數量上限</strong><strong>（{{used}}/{{limit}}）</strong><br/>請刪除未使用的分析器或<strong><a>升級授權</a></strong>",
+  "databaseLimitAlert_closeToLimit": "資料庫即將達到授權允許的每個資料庫<strong>自訂分析器數量上限</strong><strong>（{{used}}/{{limit}}）</strong><br/>請刪除未使用的分析器或<strong><a>升級授權</a></strong>",
+  "clusterLimitAlert_limitReached": "叢集已達到授權允許的每個叢集<strong>自訂分析器數量上限</strong><strong>（{{used}}/{{limit}}）</strong><br/>請刪除未使用的分析器或<strong><a>升級授權</a></strong>",
+  "clusterLimitAlert_closeToLimit": "叢集即將達到授權允許的每個叢集<strong>自訂分析器數量上限</strong><strong>（{{used}}/{{limit}}）</strong><br/>請刪除未使用的分析器或<strong><a>升級授權</a></strong>",
+  "databaseHeading": "資料庫自訂分析器",
+  "serverWideHeading": "伺服器層級自訂分析器",
+  "serverWideLinkTitle": "前往伺服器層級檢視進行編輯",
+  "loadError": "無法載入自訂分析器",
+  "empty": "未定義自訂分析器",
+  "serverWideEmpty": "未定義伺服器層級自訂分析器",
+  "item": {
+    "newNameFallback": "新分析器名稱",
+    "overridesServerWide": "覆寫伺服器層級分析器",
+    "nameLabel": "名稱",
+    "namePlaceholder": "輸入分析器名稱",
+    "loadFromFile": "從檔案載入",
+    "saveButton": "儲存變更",
+    "discardButton": "捨棄"
+  },
+  "featureAvailability": {
+    "limitPerDatabase": "每個資料庫的上限",
+    "limitPerCluster": "每個叢集的上限",
+    "serverWide": "伺服器層級自訂分析器"
+  },
+  "about": {
+    "analyzers": "索引使用<strong>分析器</strong>將索引欄位分割為詞元（詞彙）。<br/>分析器定義了欄位的分詞方式。<br/>查詢索引時，這些詞彙用於定義搜尋條件並篩選查詢結果。",
+    "inThisView": "<strong>在此檢視中</strong>，除了 RavenDB 內建的分析器外，您還可以新增自己的分析器。",
+    "databaseScopeItem": "在此處新增的自訂分析器只能由此資料庫中的索引使用。",
+    "serverWideScopeItem": "所列的伺服器層級自訂分析器也可用於此資料庫。",
+    "provideCode": "在編輯器中提供 <code>C#</code> 程式碼，或從檔案上傳。",
+    "nameItem": "分析器名稱必須與程式碼中分析器的類別名稱一致。",
+    "inheritItem": "繼承自 <code>Lucene.Net.Analysis.Analyzer</code>",
+    "compilableItem": "程式碼必須可編譯，並包含所有必要的 <code>using</code> 陳述式。",
+    "docsLink": "說明文件 - 自訂分析器"
+  }
+}

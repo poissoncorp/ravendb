@@ -1,0 +1,11 @@
+{
+    "cancelTitle": "Revenir à la vue des sorters personnalisés à l'échelle du serveur",
+    "loadFromFileTitle": "Téléverser un sorter personnalisé depuis un fichier",
+    "heading_new": "Nouveau sorter personnalisé à l'échelle du serveur",
+    "heading_edit": "Modifier le sorter personnalisé à l'échelle du serveur",
+    "testInfo": "Pour tester ce sorter à l'échelle du serveur, ouvrez la vue des sorters personnalisés dans une base de données",
+    "nameLabel": "Nom du sorter",
+    "namePlaceholder": "Saisissez un nom pour le sorter à l'échelle du serveur",
+    "codeLabel": "Code :",
+    "notFound": "Sorter personnalisé à l'échelle du serveur introuvable : {{name}}"
+}

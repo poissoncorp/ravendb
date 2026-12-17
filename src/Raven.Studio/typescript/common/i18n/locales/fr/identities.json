@@ -1,0 +1,33 @@
+{
+    "title": "Identités",
+    "addButton": "Ajouter une identité",
+    "loadError": "Erreur lors du chargement des identités",
+    "columns": {
+        "prefix": "Préfixe d'ID de document",
+        "latestValue": "Dernière valeur",
+        "edit": "Modifier",
+        "editTitle": "Modifier les paramètres de l'identité"
+    },
+    "modal": {
+        "title_new": "Ajouter une identité",
+        "title_edit": "Modifier l'identité",
+        "prefixLabel": "Préfixe",
+        "prefixPlaceholder": "Saisissez le préfixe d'ID de document",
+        "valueLabel": "Valeur",
+        "valuePlaceholder": "Saisissez la valeur de l'identité",
+        "separatorInfo": "Le séparateur d'identité effectif dans la configuration est :",
+        "nextDocumentInfo": "Le prochain document créé avec le préfixe « <strong>{{prefix}}|</strong> » aura l'ID : « <code>{{prefix}}{{separator}}{{nextValue}}</code> »",
+        "prefixExample": "<Prefix>",
+        "nextValueExample": "<Valeur + 1>",
+        "close": "Fermer",
+        "saveButton": "Enregistrer l'identité"
+    },
+    "about": {
+        "identity": "Une <strong>identité</strong> est un ID de document unique dans la base de données. Elle est générée par le serveur lorsqu'un suffixe barre verticale est ajouté à l'ID de document demandé lors de la création du document.",
+        "composition": "L'ID d'identité se compose du nom de la collection et d'un nombre incrémenté en continu à chaque création de document.",
+        "inThisView": "Cette vue affiche les <strong>dernières valeurs d'identité</strong> de toutes les collections de la base de données.<br/> Vous pouvez définir une nouvelle valeur ou mettre à jour une valeur existante pour une collection.",
+        "prefixColumn": "Colonne <strong>« Préfixe d'ID de document »</strong> :<br/>cette colonne affiche le nom de la collection pour laquelle une valeur d'identité a été définie sur le serveur.",
+        "latestValueColumn": "Colonne <strong>« Dernière valeur »</strong> :<br/>cette colonne affiche le dernier numéro d'identité défini sur le serveur pour chaque collection.<br/>Le prochain ID d'identité créé pour une collection utilisera ce dernier numéro incrémenté de 1 dans l'ID du document généré.",
+        "docsLink": "Documentation - Identités"
+    }
+}

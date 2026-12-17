@@ -1,0 +1,16 @@
+{
+  "nameLabel": "Nome",
+  "nameTitle": "Informe o nome que preferir para esta string de conexão",
+  "namePlaceholder": "Informe um nome para a string de conexão",
+  "databaseLabel": "Banco de dados",
+  "databasePlaceholder": "Informe o banco de dados da string de conexão",
+  "databaseTitle": "Banco de dados de destino",
+  "discoveryUrls": {
+    "label": "URLs de descoberta",
+    "placeholder": "Informe a URL de descoberta a adicionar",
+    "addButton": "Adicionar URL",
+    "testFailedTitle": "O teste de conexão falhou!",
+    "removeTitle": "Remover URL",
+    "testTitle": "Testar a conexão da URL"
+  }
+}

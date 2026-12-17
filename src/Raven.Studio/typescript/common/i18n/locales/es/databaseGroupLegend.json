@@ -1,0 +1,28 @@
+{
+    "taskType": {
+        "title": "TIPO DE TAREA",
+        "externalReplication": "Replicación externa",
+        "replicationHub": "Replication Hub",
+        "replicationSink": "Replication Sink",
+        "azureQueueStorageEtl": "ETL de Azure Queue Storage",
+        "amazonSqsEtl": "ETL de Amazon SQS",
+        "ai": "IA",
+        "periodicBackup": "Copia de seguridad periódica",
+        "subscription": "Suscripción",
+        "viewAllTitle": "Ir a la vista Tareas en curso para ver todas las tareas de la base de datos",
+        "viewAll": "Ver todas las tareas en curso"
+    },
+    "nodeType": {
+        "title": "TIPO DE NODO",
+        "member": "Member",
+        "promotable": "Promotable",
+        "rehab": "Rehab"
+    },
+    "connectionStatus": {
+        "title": "ESTADO DE LA CONEXIÓN",
+        "connection": "Conexión",
+        "partial": "Conexión parcial (ETL)",
+        "disabled": "Conexión deshabilitada",
+        "broken": "Conexión interrumpida"
+    }
+}

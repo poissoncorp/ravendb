@@ -1,0 +1,46 @@
+{
+    "customize": "Personalizar configuração e tarefas em andamento",
+    "ongoingTasks": {
+        "title": "Tarefas em andamento",
+        "periodicBackups": "Backups periódicos",
+        "externalReplications": "Replicações externas",
+        "ravenEtls": "ETLs do RavenDB",
+        "sqlEtls": "ETLs de SQL",
+        "snowflakeEtls": "ETLs do Snowflake",
+        "olapEtls": "ETLs de OLAP",
+        "elasticsearchEtls": "ETLs do Elasticsearch",
+        "queueEtls": "ETLs de filas (Kafka, RabbitMQ, Azure Queue Storage)",
+        "replicationHubs": "Replication Hubs",
+        "replicationSinks": "Replication Sinks",
+        "embeddingsGeneration": "Geração de embeddings",
+        "genAi": "GenAI",
+        "cdcSinks": "CDC Sinks",
+        "disabledByDefault": "As tarefas em andamento importadas serão desativadas por padrão."
+    },
+    "other": {
+        "title": "Outros",
+        "settings": "Configurações",
+        "conflictSolver": "Configuração do resolvedor de conflitos",
+        "clientConfiguration": "Configuração do cliente",
+        "revisions": "Configuração de revisões",
+        "documentRefresh": "Atualização de documentos",
+        "documentExpiration": "Expiração de documentos",
+        "documentsCompression": "Compressão de documentos",
+        "timeSeries": "Configuração de séries temporais",
+        "customSorters": "Sorters personalizados",
+        "customAnalyzers": "Analisadores personalizados",
+        "postgreSqlIntegration": "Integração com o PostgreSQL",
+        "aiAgents": "Agentes de IA",
+        "remoteAttachments": "Anexos remotos"
+    },
+    "connectionStrings": {
+        "title": "Strings de conexão",
+        "ravenDb": "Strings de conexão do RavenDB",
+        "sql": "Strings de conexão SQL",
+        "snowflake": "Strings de conexão do Snowflake",
+        "olap": "Strings de conexão OLAP",
+        "elasticsearch": "Strings de conexão do Elasticsearch",
+        "queue": "Strings de conexão de filas (Kafka, RabbitMQ, Azure Queue Storage)",
+        "ai": "Strings de conexão de IA"
+    }
+}

@@ -1,0 +1,96 @@
+{
+  "settings": {
+    "toggle": "設定",
+    "dynamicDistribution": "データベースの動的な分散",
+    "noLicenseWarning": "現在のライセンスには、ノードの動的な分散機能が含まれていません。",
+    "encryptedWarning": "データベースが暗号化されている場合、データベースの動的な分散は利用できません。",
+    "singleNodeWarning": "グループ内のノードは 1 つだけです。"
+  },
+  "addShard": "シャードを追加",
+  "addNode": "ノードを追加",
+  "nodeGroup": {
+    "title": "データベースグループ"
+  },
+  "orchestrators": {
+    "title": "オーケストレーター",
+    "deleteConfirmTitle": "ノード <strong>{{nodeTag}}</strong> からオーケストレーターを削除しますか？",
+    "remove": "削除"
+  },
+  "shardGroup": {
+    "title": "シャード #{{shardNumber}}"
+  },
+  "reorder": {
+    "reorderNodes": "ノードを並べ替え",
+    "save": "並び順を保存",
+    "shuffleOrder": "障害からの復旧後に<br/>ノードの順序をシャッフルする",
+    "maintainOrder": "ノードの順序を維持する"
+  },
+  "node": {
+    "promoteConfirmTitle": "ノード {{nodeTag}} を Member に昇格しますか？",
+    "promoteTitle": "Member に昇格します",
+    "promote": "昇格",
+    "advanced": "詳細設定",
+    "debugShard": "このシャードをデバッグ",
+    "deleteFromGroup": "グループから削除",
+    "softDelete": "ソフト削除",
+    "softDeleteDescription": "レプリケーションを停止し、ノード上のデータベースファイルは残します",
+    "hardDelete": "ハード削除",
+    "hardDeleteDescription": "レプリケーションを停止し、ノード上のデータベースファイルを削除します",
+    "deleteLocked": "ロックモードが設定されているため、ノードからデータベースを削除できません"
+  },
+  "deletionInProgress": {
+    "title": "削除中",
+    "label": "削除中"
+  },
+  "deleteModal": {
+    "lastNodeTitle": "データベース <strong>{{databaseName}}</strong> を削除しますか？",
+    "shardTitle_hard": "ノード <strong>{{nodeTag}}</strong> からシャード <strong>#{{shardNumber}}</strong> をハード削除しますか？",
+    "shardTitle_soft": "ノード <strong>{{nodeTag}}</strong> からシャード <strong>#{{shardNumber}}</strong> をソフト削除しますか？",
+    "databaseTitle_hard": "ノード <strong>{{nodeTag}}</strong> からデータベース <strong>{{databaseName}}</strong> をハード削除しますか？",
+    "databaseTitle_soft": "ノード <strong>{{nodeTag}}</strong> からデータベース <strong>{{databaseName}}</strong> をソフト削除しますか？",
+    "lastNodeDeletesDatabase": "ノード <strong>{{nodeTag}}</strong> はグループ内で唯一のノードのため、<strong>データベース {{databaseName}} はクラスターから削除されます。</strong>",
+    "lastNodeFilesDeleted": "ノード {{nodeTag}} からデータベースファイルを削除します。この操作は元に戻せません。",
+    "lastNodeFilesKept": "データベースファイルはノード {{nodeTag}} に残ります。",
+    "leavesGroup": "ノード <strong>{{nodeTag}}</strong> はグループから外れ、レプリケーションを停止します。",
+    "filesDeleted": "ノード {{nodeTag}} からデータベースファイルを削除します。",
+    "filesKept": "データベースファイルはノード {{nodeTag}} に残ります。",
+    "tombstonesWarning": "他のノードは、ノード {{nodeTag}} 向けのトゥームストーンの保持をやめます。<strong>このファイルを持ったままノードが再参加すると、その間に削除されたドキュメントがノードに残ります。</strong>",
+    "useHardDeleteInstead": "代わりにハード削除を使用",
+    "copyDataHint": "データのコピーが必要ですか？ 先に<backup>バックアップ</backup>または<export>エクスポート</export>してください。",
+    "typedConfirmLabel": "確認のため DELETE と入力してください",
+    "requireTypedConfirm": "入力による確認を必須にする",
+    "deleteButton_hard": "ハード削除",
+    "deleteButton_soft": "ソフト削除",
+    "loadSettingsError": "Studio のグローバル設定を読み込めませんでした"
+  },
+  "nodeSelect": {
+    "nodeTag": "ノードタグ",
+    "node": "ノード {{nodeTag}}",
+    "selectClusterNode": "クラスターノードを選択"
+  },
+  "addNodeDialog": {
+    "title": "データベースグループに新しいノードを追加",
+    "mentorTooltip": "メンターノードは、新しく追加されたノードへのデータのレプリケーションを担当します",
+    "setPreferredMentor": "優先するメンターノードを設定する",
+    "preferredMentor": "優先するメンター",
+    "selectPreferredMentor": "優先するメンターを選択",
+    "encryptionConfiguration": "暗号化の構成"
+  },
+  "addOrchestratorDialog": {
+    "title": "データベースグループに新しいオーケストレーターを追加",
+    "addButton": "オーケストレーターを追加"
+  },
+  "addShardDialog": {
+    "imageAlt": "シャード",
+    "title": "新しいシャードを追加",
+    "replicationConfiguration": "レプリケーションの構成",
+    "replicationFactorTooltip": "データベースを保持するノードの数を設定します",
+    "replicationFactor": "レプリケーション係数",
+    "replicationFactorPlaceholder": "ノード数を入力",
+    "manualMode": "ノードの配置を手動で設定する",
+    "manualModeDescription": "下のリストからレプリケーション先のノードを選択してください。",
+    "availableNodes": "利用可能なノード",
+    "allClusterNodes": "すべてのクラスターノード",
+    "addButton": "シャードを追加"
+  }
+}

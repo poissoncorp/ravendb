@@ -1,0 +1,97 @@
+{
+  "pause": "Pausar",
+  "resume": "Retomar",
+  "export": "Exportar",
+  "typesSelector": {
+    "nSelected": " tipos selecionados",
+    "allSelected": "Todos os tipos"
+  },
+  "sizeFilter": {
+    "requestSize": "Tamanho da requisição",
+    "responseSize": "Tamanho da resposta",
+    "minLabel": "Mín. (bytes)",
+    "minPlaceholder": "Mín.",
+    "maxLabel": "Máx. (bytes)",
+    "maxPlaceholder": "Máx."
+  },
+  "filterPlaceholder": "Filtrar",
+  "showErrorsOnly": "Mostrar somente erros",
+  "adminLogsInfo": "Para configurar o log do Traffic Watch, acesse a <a>tela de logs de administração</a>",
+  "stats": {
+    "button": "Estatísticas",
+    "general": "Geral",
+    "sourceIps": "IPs de origem",
+    "httpRequestsTitle": "Número de requisições HTTP <br> (incluindo web sockets)",
+    "httpRequests": "Requisições HTTP",
+    "tcpOperations": "Operações TCP",
+    "requestDuration": "Duração da requisição (HTTP)",
+    "requestDurationTitle": "Percentis da duração das requisições <br> (excluindo web sockets; calculados com base nos últimos 2048 itens)",
+    "responseSize": "Tamanho da resposta (HTTP)",
+    "responseSizeTitle": "Percentis do tamanho das respostas <br> (excluindo web sockets; calculados com base nos últimos 2048 itens)",
+    "average": "Média",
+    "minimum": "Mínimo",
+    "maximum": "Máximo",
+    "filteredData": "Exibindo estatísticas dos dados filtrados"
+  },
+  "monitoring": "Monitoramento (tail -f)",
+  "clear": "Limpar",
+  "columns": {
+    "timestamp": "Timestamp",
+    "source": "Origem",
+    "httpStatus": "Status HTTP",
+    "requestSize": "Tamanho da requisição",
+    "responseSize": "Tamanho da resposta",
+    "databaseName": "Nome do banco de dados",
+    "duration": "Duração",
+    "method": "Método",
+    "type": "Tipo",
+    "details": "Detalhes",
+    "tag": "Tag",
+    "customInfo": "Informações personalizadas",
+    "queryTimings": "Tempos da consulta",
+    "username": "Nome de usuário"
+  },
+  "durationMs": "{{duration}} ms",
+  "notAvailable": "n/d",
+  "tcpDetails_node": "{{operation}} do nó {{node}}",
+  "tcpDetails_version": "{{operation}} (versão {{version}})",
+  "tcpDetails_nodeAndVersion": "{{operation}} do nó {{node}} (versão {{version}})",
+  "openQueryTimings": "Abrir os tempos da consulta",
+  "runQuery": {
+    "button": "Executar consulta",
+    "button_multiple": "Executar consulta ...",
+    "queryName": "Consulta do Traffic Watch"
+  },
+  "sourceDetails": {
+    "source": "Origem:",
+    "proxy": "Proxy:",
+    "ssoUser": "Usuário de SSO:",
+    "certificate": "Certificado:",
+    "thumbprint": "Thumbprint:"
+  },
+  "sourceCopy": {
+    "source": "Origem: {{ip}}",
+    "proxy": "Proxy = {{ip}}",
+    "ssoUser": "Usuário de SSO = {{identity}}",
+    "certificateName": "Nome do certificado = {{name}}",
+    "certificateThumbprint": "Thumbprint do certificado = {{thumbprint}}"
+  },
+  "wellKnownAdminCertificate": "Certificado de administrador conhecido",
+  "empty": "Nenhuma entrada por enquanto.",
+  "paused": "O log do Traffic Watch está pausado",
+  "connecting": "Tentando conectar",
+  "bufferFull": "O buffer do log está cheio.",
+  "clearAllEntries": "Limpar todas as entradas.",
+  "queryTimingsDialog": {
+    "title": "Tempos da consulta",
+    "closeTitle": "Clique para fechar",
+    "logScale": "Usar escala logarítmica",
+    "close": "Fechar"
+  },
+  "queriesDialog": {
+    "title": "Executar consulta",
+    "cancelTitle": "Clique para cancelar",
+    "selectQuery": "Selecione uma consulta para executar:",
+    "runTitle": "Clique para executar a consulta"
+  }
+}

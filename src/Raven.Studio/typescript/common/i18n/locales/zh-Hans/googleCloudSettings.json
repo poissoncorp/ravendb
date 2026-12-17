@@ -1,0 +1,21 @@
+{
+  "bucket": "存储桶",
+  "bucketInfo": {
+    "storageName": "存储桶"
+  },
+  "remoteFolderName": "远程文件夹名称",
+  "credentialsJson": "Google 凭据 JSON",
+  "credentialsPlaceholder": "例如：\n{{example}}",
+  "viewCredentialsTitle": "查看凭据",
+  "showCredentials": "显示凭据",
+  "hideCredentials": "隐藏凭据",
+  "validation": {
+    "bucketNameLength": "存储桶名称必须包含 3 到 63 个字符。包含点号的名称最多可包含 222 个字符，但以点号分隔的每个部分不得超过 63 个字符",
+    "allowedCharacters": "存储桶名称只能包含小写字母、数字、短横线（-）、下划线（_）和点号（.）",
+    "bucketNameStartEnd": "存储桶名称必须以数字或字母开头和结尾",
+    "adjacentSpecialCharacters": "短横线、点号和下划线不能与另一个相邻",
+    "missingType": "Google 凭据 JSON 缺少 “type” 字段",
+    "missingPrivateKey": "Google 凭据 JSON 缺少 “private_key” 字段",
+    "missingClientEmail": "Google 凭据 JSON 缺少 “client_email” 字段"
+  }
+}

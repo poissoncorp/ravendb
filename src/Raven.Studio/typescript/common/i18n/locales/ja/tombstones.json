@@ -1,0 +1,46 @@
+{
+  "title": "トゥームストーン",
+  "loadFailed": "トゥームストーンを読み込めませんでした",
+  "forceCleanup": "強制クリーンアップ",
+  "forceCleanupConfirmTitle": "トゥームストーンを強制的にクリーンアップしますか？",
+  "alert": {
+    "schedule": "既定では、別途構成しない限り、サーバーが 5 分ごとにトゥームストーンのクリーンアップを実行するようスケジュールされています。",
+    "forceCleanup": "<strong>強制クリーンアップ</strong>をクリックすると、ただちに実行され、削除可能なトゥームストーンはすべて削除されます。"
+  },
+  "minimumEtags": {
+    "documents": "すべてのドキュメントの Etag の最小値",
+    "timeSeries": "すべての時系列の Etag の最小値",
+    "counters": "すべてのカウンターの Etag の最小値"
+  },
+  "loadingPlaceholder": "読み込み中のプレースホルダー",
+  "perCollection": {
+    "title": "コレクションごと - 削除できる Etag の最大値",
+    "collection": "コレクション",
+    "documentTask": "ドキュメントのタスク",
+    "documentEtag": "ドキュメントの Etag",
+    "timeSeriesTask": "時系列のタスク",
+    "timeSeriesEtag": "時系列の Etag",
+    "counterTask": "カウンターのタスク",
+    "counterEtag": "カウンターの Etag"
+  },
+  "perTask": {
+    "title": "タスクごと - 削除できる Etag の最大値",
+    "process": "プロセス",
+    "name": "名前",
+    "numberOfTombstonesLeft": "残りのトゥームストーン数",
+    "tombstoneTypes": "トゥームストーンの種類",
+    "tombstoneTypesDocuments": "ドキュメント: {{documents}}",
+    "tombstoneTypesAll": "ドキュメント: {{documents}}、時系列: {{timeSeries}}、カウンター: {{counters}}",
+    "collection": "コレクション",
+    "etag": "Etag",
+    "cleanupStatus": "クリーンアップの状態",
+    "blocking": "ブロック中",
+    "notBlocking": "ブロックなし"
+  },
+  "etag": {
+    "maxValue": "(最大値)",
+    "noneRemovableTitle": "削除できるトゥームストーンはありません",
+    "removableUpToTitle": "Etag が {{etag}} 以下のトゥームストーンを削除できます",
+    "anyRemovableTitle": "すべてのトゥームストーンを削除できます"
+  }
+}

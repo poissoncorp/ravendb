@@ -1,0 +1,105 @@
+{
+    "title": "AI Agent",
+    "shardedNotAvailable": "<icon/> 分片資料庫不支援 AI Agent",
+    "addNewAgent": "新增 Agent",
+    "filter": {
+        "label": "依名稱篩選",
+        "placeholder": "例如 CustomerServiceAgent",
+        "title": "篩選 Agent（Alt+/）"
+    },
+    "noAgentsFound": "找不到 Agent",
+    "card": {
+        "nameTitle": "AI Agent 名稱",
+        "disabled": "已停用",
+        "identifierTitle": "AI Agent ID",
+        "identifierCopied": "Agent ID 已複製到剪貼簿。",
+        "copyToClipboard": "複製到剪貼簿",
+        "startNewChat": "開始新聊天",
+        "generateClientCode": "產生用戶端程式碼",
+        "edit": "編輯",
+        "clone": "複製",
+        "enable": "啟用",
+        "disable": "停用",
+        "deleteConfirm": {
+            "title": "即將刪除 <strong>{{name}}</strong>",
+            "message": "此操作將永久刪除所有資料，且無法復原。<br/>如果確實要執行此操作，請確認，否則請取消。",
+            "confirmText": "刪除 Agent"
+        }
+    },
+    "generateCode": {
+        "title": "AI Agent 用戶端程式碼",
+        "loadError": "無法產生程式碼"
+    },
+    "linkedConversations": "關聯的對話",
+    "parameters": {
+        "title": "參數",
+        "sentToModel": "已傳送到模型",
+        "internalOnly": "僅限內部",
+        "heading": "開始聊天前，請為 Agent 參數提供值",
+        "headingInfo": "使用查詢工具時，Agent 會先將這些值插入查詢定義，再針對資料庫執行，藉此篩選資料，確保查詢只擷取允許範圍內的資料。",
+        "sendToModel": "傳送到模型",
+        "booleanTrue": "True",
+        "booleanFalse": "False",
+        "valuePlaceholder_withExample": "輸入 <{{name}}> 的值（例如 {{exampleValue}}）",
+        "valuePlaceholder_withoutExample": "輸入 <{{name}}> 的值",
+        "types": {
+            "string": "String",
+            "number": "Number",
+            "boolean": "Boolean",
+            "arrayOfString": "String[]",
+            "arrayOfNumber": "Number[]",
+            "arrayOfBoolean": "Boolean[]",
+            "any": "Any",
+            "null": "Null"
+        },
+        "validation": {
+            "invalidNumber": "值必須是有效的 Number 值",
+            "invalidBoolean": "值必須是有效的 Boolean 值",
+            "invalidArray": "值必須是有效的 {{label}} 值，例如 {{exampleValue}}"
+        }
+    },
+    "messages": {
+        "systemPrompt": "系統提示詞",
+        "downloadAttachment": "下載附件",
+        "promptNumber": "提示詞 #{{number}}",
+        "aiAgent": "AI Agent",
+        "tokensUsed": "已使用的 Token：{{tokens}}",
+        "showMore": "顯示更多",
+        "showLess": "顯示較少",
+        "actionToolResponse": "動作工具的回應：<strong>{{toolName}}</strong>",
+        "submitted": "已提交",
+        "actionResponseLabel": "完成 <strong>{{name}}</strong> 的動作後，請輸入回應",
+        "actionResponsePlaceholder": "完成所要求的動作後，向 LLM 提供自由文字回應，例如：\n問題已轉交支援團隊。",
+        "submit": "提交"
+    },
+    "transcript": {
+        "queryTool": "查詢工具：{{name}}",
+        "actionTool": "動作工具：{{name}}",
+        "subAgent": "子 Agent：{{name}}",
+        "tool": "工具：{{name}}",
+        "seeDetails": "查看詳細資料",
+        "description": "說明",
+        "query": "查詢",
+        "testQueryTitle": "按一下在 Studio 的查詢檢視中測試此查詢",
+        "testQuery": "測試查詢",
+        "queryToolResult": "查詢工具結果",
+        "subConversationCreated": "已建立子對話",
+        "openTestSubConversationTitle": "開啟目前測試執行傳回的子 Agent 記錄",
+        "conversationDetails": "對話詳細資料",
+        "subAgentFinalAnswer": "子 Agent 的最終回答",
+        "result": "結果",
+        "parametersFilledByLlm": "由 LLM 填寫的參數",
+        "parametersSchema": "參數 Schema",
+        "sampleParametersObject": "範例參數物件"
+    },
+    "about": {
+        "intro": "AI Agent 是由 LLM 驅動的自然語言<strong>對話助理</strong>。",
+        "conversations": "Agent 可以就資料與 LLM 進行對話。它能從資料庫擷取資訊來回答提示詞，並在需要時觸發特定動作。",
+        "thisView": "此檢視顯示所有已定義的 AI Agent。<br/> 可以新增 Agent，也可以編輯、刪除現有的 Agent，或將其複製作為起點。",
+        "startChat": "若要與 Agent 互動，<br/> 請按一下「開始新聊天」，直接在 Studio 中開始對話。",
+        "docsLink": "說明文件 - AI Agent 概觀"
+    },
+    "featureAvailability": {
+        "aiAgents": "AI Agent"
+    }
+}

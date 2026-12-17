@@ -1,0 +1,60 @@
+{
+    "sharded": {
+        "featureNotAvailable": "この機能は利用できません",
+        "notAvailable": "別の RavenDB サーバーからのデータ移行は、<icon/> シャーディングされたデータベースでは利用できません"
+    },
+    "title": "別の RavenDB サーバーからデータを移行",
+    "overwriteWarning": "注意: 移行すると、既存のドキュメントとインデックスが上書きされます。",
+    "serverUrl": {
+        "label": "サーバーの URL",
+        "placeholder": "移行元サーバーの URL"
+    },
+    "skipServerCertificateValidation": "サーバー証明書の検証をスキップする",
+    "serverVersion": "サーバーのバージョン",
+    "resourceType": {
+        "label": "リソースの種類",
+        "database": "データベース"
+    },
+    "resourceName": {
+        "label_database": "データベース名",
+        "label_fileSystem": "ファイルシステム名",
+        "placeholder_database": "移行元のデータベース名",
+        "placeholder_fileSystem": "移行元のファイルシステム名"
+    },
+    "authentication": {
+        "label": "認証方法",
+        "none": "なし",
+        "apiKey": "API キー",
+        "windowsCredentials": "Windows 資格情報",
+        "userName": "ユーザー名",
+        "password": "パスワード",
+        "domain": "ドメイン",
+        "basicOverUnsecuredHttp": "保護されていない HTTP での基本認証を有効にする"
+    },
+    "include": {
+        "documents": "ドキュメントを含める",
+        "legacyAttachments": "レガシーの添付ファイルを含める",
+        "attachments": "添付ファイルを含める",
+        "counters": "カウンターを含める",
+        "timeSeries": "時系列を含める",
+        "revisions": "リビジョンを含める",
+        "conflicts": "競合を含める",
+        "indexes": "インデックスを含める",
+        "indexHistory": "インデックスの履歴を含める",
+        "removeAnalyzers": "アナライザーを除外する",
+        "identities": "アイデンティティを含める",
+        "compareExchange": "Compare Exchange を含める",
+        "subscriptions": "サブスクリプションを含める",
+        "configuration": "構成と継続タスクを含める",
+        "customize": "カスタマイズ",
+        "ongoingTasksDisabled": "インポートされた継続タスクは、既定で無効になります。"
+    },
+    "advanced": {
+        "title": "詳細設定",
+        "useTransformScript": "変換スクリプトを使用する",
+        "transformScriptInfo": "変換スクリプトは JavaScript で記述します",
+        "disabledReason": "詳細設定は、有効な RavenDB サーバーの URL を入力すると利用できます",
+        "button": "詳細設定"
+    },
+    "migrate": "データベースを移行"
+}

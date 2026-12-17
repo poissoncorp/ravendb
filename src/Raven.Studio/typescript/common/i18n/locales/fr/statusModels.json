@@ -1,0 +1,38 @@
+{
+  "notAvailable": "n/d",
+  "bucket": {
+    "pendingRemovalTooltip": "Ce bucket est en cours de déplacement vers le shard n°{{ownerShard}}. La copie présente sur ce shard sera supprimée à la fin du resharding."
+  },
+  "ioStats": {
+    "indexesTrack": "Index",
+    "invalidFileFormat": "Format de fichier de statistiques d'E/S non valide",
+    "parseFailed": "Impossible d'analyser les données JSON",
+    "clearConfirm": {
+      "title": "Effacer les données du graphique ?",
+      "message": "Toutes les statistiques d'E/S collectées seront supprimées."
+    },
+    "meterType": {
+      "journalWrite": "Écriture du journal",
+      "dataFlush": "Flush des données Voron",
+      "dataSync": "Synchronisation des données Voron",
+      "compression": "Taux de compression"
+    },
+    "tooltip": {
+      "gapStartTime": "Début de l'intervalle :",
+      "gapDuration": "Durée de l'intervalle :",
+      "duration": "Durée :",
+      "size": "Taille :",
+      "sizeInBytes": "Taille (octets) :",
+      "allocatedSize": "Taille allouée :",
+      "allocatedSizeInBytes": "Taille allouée (octets) :",
+      "speed": "Vitesse :",
+      "originalSize": "Taille d'origine :",
+      "originalSizeInBytes": "Taille d'origine (octets) :",
+      "compressedSize": "Taille compressée :",
+      "compressedSizeInBytes": "Taille compressée (octets) :",
+      "compressionRatio": "Taux de compression :",
+      "compressionSpeed": "Vitesse de compression :",
+      "unknownSpeed": "inconnue"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+    "title": "AI 連接字串",
+    "addButton": "新增",
+    "addButtonTitle": "新增連接字串",
+    "empty": "沒有連接字串",
+    "loadError": "無法載入連接字串",
+    "about": {
+        "intro": "在此檢視中，可定義和管理 AI 模型服務的連接字串。",
+        "reuse": "每個連接字串指定連線至特定提供者所需的詳細資料，可在資料庫中的多個 <a>AI 工作</a>之間重複使用。",
+        "supportedProviders": "支援的提供者包括：",
+        "docsLink": "說明文件 - AI 連接字串"
+    },
+    "featureAvailability": {
+        "ai": "AI"
+    }
+}

@@ -1,0 +1,15 @@
+{
+  "filterPlaceholder": "Filtrar",
+  "summary": {
+    "files": "Arquivos mapeados em memória:",
+    "sizeOnDisk": "Tamanho em disco:",
+    "mappedSize": "Tamanho mapeado:"
+  },
+  "columns": {
+    "directory": "Diretório",
+    "fileName": "Nome do arquivo",
+    "fileSize": "Tamanho do arquivo",
+    "totalMapped": "Total mapeado"
+  },
+  "noEntries": "Nenhuma entrada encontrada."
+}

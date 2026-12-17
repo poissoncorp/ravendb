@@ -1,0 +1,46 @@
+{
+    "sharded": {
+        "featureNotAvailable": "Funktion nicht verfügbar",
+        "notAvailable": "Der Import von Dokumenten aus einer CSV-Datei in eine Collection ist bei <icon/> Datenbanken mit Sharding nicht verfügbar."
+    },
+    "title": "Dokumente aus einer CSV-Datei in eine Collection importieren",
+    "source": {
+        "title": "Quelle und Ziel festlegen",
+        "importFromFile": "Aus Datei importieren",
+        "selectFile": "Datei auswählen ...",
+        "browse": "Durchsuchen",
+        "headersRequired": "Die CSV-Datei muss Kopfzeilen enthalten.",
+        "columnsAsProperties": "Jede Spalte wird als Eigenschaft behandelt.",
+        "importToCollection": "In Collection importieren",
+        "collectionPlaceholder": "Collection-Namen eingeben (nur, wenn er nicht in der Datei steht)",
+        "collectionFromColumn": "Der Collection-Name wird aus der CSV-Spalte <strong>@metadata.@collection</strong> übernommen, sofern vorhanden.",
+        "collectionFromInput": "Andernfalls können Sie hier einen Collection-Namen eingeben.",
+        "collectionFromFileName": "Ohne Angabe wird der Collection-Name aus dem Namen der CSV-Datei abgeleitet."
+    },
+    "csvOptions": {
+        "title": "CSV-Optionen",
+        "fieldsDelimiter": "Feldtrennzeichen",
+        "delimiters": {
+            "comma": "Komma",
+            "semicolon": "Semikolon",
+            "tab": "Tabulator",
+            "space": "Leerzeichen"
+        },
+        "textQualifier": "Textbegrenzer",
+        "quoteChars": {
+            "doubleQuote": "Doppeltes Anführungszeichen",
+            "singleQuote": "Einfaches Anführungszeichen"
+        },
+        "whitespace": "Leerraum",
+        "trimOptions": {
+            "noTrimming": "Nicht kürzen",
+            "trimAroundFields": "Leerraum um Felder entfernen",
+            "trimInsideStrings": "Leerraum in Strings entfernen"
+        },
+        "allowComments": "Kommentare zulassen",
+        "commentCharacterPlaceholder": "Kommentarzeichen eingeben",
+        "commentCharacterInvalid": "Bitte geben Sie als Kommentarzeichen nur ein einzelnes Zeichen ein."
+    },
+    "importCollection": "Collection importieren",
+    "nextOperationIdFailed": "Die nächste Task-ID konnte nicht abgerufen werden."
+}

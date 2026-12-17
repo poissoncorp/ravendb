@@ -1,0 +1,14 @@
+{
+    "about": {
+        "intro": "Réduisez l'espace de stockage de la base de données en activant la compression des documents depuis cette vue.",
+        "canBeSetFor": "La compression des documents peut être définie pour :",
+        "documentsItem": "Les documents de toutes les collections ou de collections sélectionnées.",
+        "revisionsItem": "Les révisions de toutes les collections.",
+        "notApplied": "La compression ne s'applique pas aux pièces jointes, aux compteurs ni aux séries temporelles, uniquement au contenu des documents et des révisions.",
+        "triggeredWhen": "Lorsqu'elle est activée, la compression est déclenchée par le serveur dans l'un des cas suivants pour les collections configurées :",
+        "storingItem": "Enregistrement de nouveaux documents.",
+        "modifyingItem": "Modification et enregistrement de documents existants.",
+        "compactItem": "Lorsqu'une opération de compactage est lancée par l'API cliente, les documents existants sont compressés.",
+        "docsLink": "Documentation - Compression des documents"
+    }
+}

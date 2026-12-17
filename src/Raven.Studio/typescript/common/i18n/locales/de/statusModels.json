@@ -1,0 +1,38 @@
+{
+    "notAvailable": "k. A.",
+    "bucket": {
+        "pendingRemovalTooltip": "Dieser Bucket wird nach Shard #{{ownerShard}} verschoben. Die Kopie auf diesem Shard wird entfernt, sobald das Resharding abgeschlossen ist."
+    },
+    "ioStats": {
+        "indexesTrack": "Indizes",
+        "invalidFileFormat": "Ungültiges Format der I/O-Statistikdatei",
+        "parseFailed": "Die JSON-Daten konnten nicht geparst werden",
+        "clearConfirm": {
+            "title": "Diagrammdaten löschen",
+            "message": "Alle erfassten I/O-Statistiken verwerfen?"
+        },
+        "meterType": {
+            "journalWrite": "Journal-Schreibvorgang",
+            "dataFlush": "Voron-Datenflush",
+            "dataSync": "Voron-Datensynchronisierung",
+            "compression": "Komprimierungsrate"
+        },
+        "tooltip": {
+            "gapStartTime": "Beginn der Lücke:",
+            "gapDuration": "Dauer der Lücke:",
+            "duration": "Dauer:",
+            "size": "Größe:",
+            "sizeInBytes": "Größe (Bytes):",
+            "allocatedSize": "Allokierte Größe:",
+            "allocatedSizeInBytes": "Allokierte Größe (Bytes):",
+            "speed": "Geschwindigkeit:",
+            "originalSize": "Originalgröße:",
+            "originalSizeInBytes": "Originalgröße (Bytes):",
+            "compressedSize": "Komprimierte Größe:",
+            "compressedSizeInBytes": "Komprimierte Größe (Bytes):",
+            "compressionRatio": "Komprimierungsrate:",
+            "compressionSpeed": "Komprimierungsgeschwindigkeit:",
+            "unknownSpeed": "unbekannt"
+        }
+    }
+}

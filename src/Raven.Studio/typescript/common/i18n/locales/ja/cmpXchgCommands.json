@@ -1,0 +1,6 @@
+{
+ "deleteFailed": "Compare Exchange 項目を削除できませんでした",
+ "getItemFailed": "キー {{key}} の Compare Exchange 項目を取得できませんでした",
+ "getItemsFailed": "Compare Exchange 項目を取得できませんでした",
+ "saveFailed": "Compare Exchange 項目を保存できませんでした"
+}

@@ -1,0 +1,25 @@
+{
+  "filterPlaceholder": "Filtrar",
+  "term": "Término: {{term}}",
+  "export": "Exportar",
+  "suspendTitle": "El observador del clúster no tomará ninguna decisión",
+  "suspend": "Suspender observador del clúster",
+  "resume": "Reanudar observador del clúster",
+  "columns": {
+    "date": "Fecha",
+    "database": "Base de datos",
+    "message": "Mensaje"
+  },
+  "termChanged": "El término cambió. Los resultados están desactualizados.",
+  "termChangedRefresh": "Actualizar.",
+  "leaderOnly": "Las entradas del log del observador del clúster solo están disponibles en el nodo <strong>Leader</strong>.",
+  "noEntries": "No se encontraron entradas.",
+  "confirm": {
+    "title": "¿Seguro?",
+    "no": "No",
+    "suspend": "¿Suspender el observador del clúster?",
+    "suspendButton": "Sí, suspender",
+    "resume": "¿Reanudar el observador del clúster?",
+    "resumeButton": "Sí, reanudar"
+  }
+}

@@ -1,0 +1,46 @@
+{
+    "sharded": {
+        "featureNotAvailable": "Función no disponible",
+        "notAvailable": "La importación de documentos de un archivo CSV a una colección no está disponible en las bases de datos con sharding <icon/>"
+    },
+    "title": "Importar documentos de un archivo CSV a una colección",
+    "source": {
+        "title": "Definir origen y destino",
+        "importFromFile": "Importar desde archivo",
+        "selectFile": "Seleccionar archivo...",
+        "browse": "Examinar",
+        "headersRequired": "El archivo CSV debe contener encabezados.",
+        "columnsAsProperties": "Cada columna se tratará como una propiedad.",
+        "importToCollection": "Importar a la colección",
+        "collectionPlaceholder": "Escribe el nombre de la colección (solo si no existe en el archivo)",
+        "collectionFromColumn": "El nombre de la colección se tomará de la columna <strong>@metadata.@collection</strong> del archivo CSV, si existe.",
+        "collectionFromInput": "Si no, puedes escribir aquí el nombre de una colección.",
+        "collectionFromFileName": "Si no se indica, el nombre de la colección se tomará del nombre del archivo CSV."
+    },
+    "csvOptions": {
+        "title": "Opciones de CSV",
+        "fieldsDelimiter": "Delimitador de campos",
+        "delimiters": {
+            "comma": "Coma",
+            "semicolon": "Punto y coma",
+            "tab": "Tabulación",
+            "space": "Espacio"
+        },
+        "textQualifier": "Calificador de texto",
+        "quoteChars": {
+            "doubleQuote": "Comillas dobles",
+            "singleQuote": "Comillas simples"
+        },
+        "whitespace": "Espacios en blanco",
+        "trimOptions": {
+            "noTrimming": "Sin recortar",
+            "trimAroundFields": "Recortar los espacios alrededor de los campos",
+            "trimInsideStrings": "Recortar los espacios dentro de las cadenas"
+        },
+        "allowComments": "Permitir comentarios",
+        "commentCharacterPlaceholder": "Escribe el carácter de comentario",
+        "commentCharacterInvalid": "Escribe un solo carácter como carácter de comentario"
+    },
+    "importCollection": "Importar colección",
+    "nextOperationIdFailed": "No se pudo obtener el ID de la siguiente tarea."
+}

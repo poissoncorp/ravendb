@@ -1,0 +1,15 @@
+{
+  "title": "選擇強制作業",
+  "allNodes": {
+    "heading": "平行索引 - 所有節點",
+    "description": "所有節點上的索引部署將繼續以平行模式進行。",
+    "forceButton": "強制平行 - 全部"
+  },
+  "currentNode": {
+    "heading": "平行索引 - 僅目前節點",
+    "description": "僅此節點上的索引部署將與其他所有節點平行繼續。",
+    "otherNodesDescription": "所有其他節點上的索引部署將繼續以滾動模式進行。",
+    "forceButton": "強制平行 - 目前"
+  },
+  "close": "關閉"
+}

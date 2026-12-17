@@ -1,0 +1,117 @@
+{
+  "heading_new": "新建 Replication Sink",
+  "heading_edit": "编辑 Replication Sink",
+  "licenseRestricted": "当前许可证不支持此功能。<br /><a href='{{upgradeUrl}}' target='_blank'>升级方案</a>后即可使用。",
+  "cancelTitle": "返回持续任务视图",
+  "importConfigurationTitle": "从在 Hub 上创建的配置文件导入配置",
+  "importConfiguration": "从 Hub 导入配置",
+  "importConfigurationInvalid": "配置格式无效",
+  "importConfigurationParseFailed": "无法解析配置",
+  "task": {
+    "nameLabel": "Sink 任务名称",
+    "namePlaceholder": "输入 Sink 任务的描述性名称（可选）",
+    "hubNameLabel": "Hub 任务名称",
+    "hubNamePlaceholder": "输入 Replication Hub 任务名称",
+    "stateLabel": "任务状态",
+    "stateEnabled": "已启用",
+    "stateDisabled": "已禁用",
+    "responsibleNodeShardedTitle": "分片数据库不支持",
+    "responsibleNodeTitle": "开启后可为任务指定负责节点",
+    "responsibleNodeToggle": "指定负责节点",
+    "allowHubToSink": "允许从 Hub 复制到 Sink",
+    "allowSinkToHub": "允许从 Sink 复制到 Hub"
+  },
+  "connectionString": {
+    "createNew": "新建 RavenDB 连接字符串",
+    "label": "连接字符串",
+    "noneDefinedTitle": "尚未定义连接字符串",
+    "select": "选择连接字符串",
+    "destinationDb": "目标数据库：",
+    "noneDefinedYet": "尚未定义连接字符串"
+  },
+  "testConnection": {
+    "success": "已成功连接到节点",
+    "failed": "连接测试失败！",
+    "hideDetails": "隐藏详细信息",
+    "showDetails": "显示详细信息",
+    "aboutError": "关于此错误",
+    "endpoints": "每个 RavenDB 服务器都有 HTTP 和 TCP 两个端点。HTTP 端点用于系统管理和客户端与服务器之间的 REST 请求，TCP 端点用于服务器之间的通信和客户端与服务器之间的高级通信。",
+    "tcpAfterHttp": "只有 HTTP 连接成功后，才会测试 TCP 端点的连接。",
+    "tcpFailed": "当前服务器似乎可以通过 HTTP 连接到目标服务器，但无法通过 TCP 连接。",
+    "httpFailed": "当前服务器似乎无法通过 HTTP 连接到目标节点。",
+    "verify": "请确认：",
+    "urlCorrect": "URL 正确无误",
+    "serversRunning": "RavenDB 和目标机器均已启动并正常运行",
+    "noFirewall": "两台机器上的防火墙设置均未阻止访问该 URL",
+    "noNetworkIssues": "没有网络配置阻止通信"
+  },
+  "access": {
+    "heading": "复制访问",
+    "nameLabel": "访问名称",
+    "namePlaceholder": "输入复制访问的名称"
+  },
+  "certificate": {
+    "sourceLabel": "证书来源",
+    "sourceTitle": "选择证书来源",
+    "provideOwn": "使用自己的证书",
+    "useServer": "使用服务器证书",
+    "info": {
+      "authenticate": "该证书用于在连接到 Hub 时对 Sink 进行身份验证。",
+      "keys": "Sink 同时保存<strong>公钥和私钥</strong>。",
+      "matchingKey": "Hub 任务必须包含与之匹配的公钥。"
+    },
+    "download": "下载",
+    "downloadInfo": {
+      "serverCertificates": "将集群的服务器证书下载为 *.pfx 文件。",
+      "publicKeysOnly": "仅下载公钥。"
+    },
+    "fileLabel": "证书文件",
+    "filePlaceholder": "上传 *.pfx 文件，或从 Hub 导入配置",
+    "browse": "浏览",
+    "passphraseLabel": "证书密码短语",
+    "label": "证书",
+    "thumbprintTitle": "证书指纹",
+    "removeTitle": "删除证书",
+    "validFrom": "生效时间",
+    "expiration": "到期时间"
+  },
+  "paths": {
+    "heading": "按 ID 路径筛选要复制的文档",
+    "hubToSinkLabel": "从 Hub 到 Sink",
+    "hubToSinkInfo": {
+      "allowed": "这些 ID 路径决定了 <strong>Sink 允许 Hub 发送哪些文档</strong>。",
+      "hubDefinition": "只有这些路径在 Hub 任务定义中也被允许时，文档才会从 Hub 发送。"
+    },
+    "placeholder": "输入文档 ID 路径。使用 <path>/* 表示所有子路径。",
+    "addPath": "添加路径",
+    "removeTitle": "删除前缀路径",
+    "useForBothDirections": "双向使用上述路径（<i>Hub 到 Sink</i>）",
+    "sinkToHubLabel": "从 Sink 到 Hub",
+    "sinkToHubInfo": {
+      "allowed": "这些 ID 路径决定了<strong>允许从此 Sink 向 Hub 发送哪些文档</strong>。",
+      "hubDefinition": "只有这些路径在 Hub 任务定义中也被允许时，文档才会发送到 Hub。"
+    },
+    "allChildPathsInfo": "要发送某路径下的所有文档，请使用 <code>&lt;path&gt;/*</code> 或 <code>&lt;path&gt;-*</code>",
+    "sameAsHubToSink": "与 <i>Hub 到 Sink</i> 相同"
+  },
+  "about": {
+    "definition": "定义 <strong>Replication Sink</strong> 任务，在此数据库与位于另一个 RavenDB 集群中的中央 Replication Hub 之间建立通信通道。",
+    "initiatedBySink": "与 Hub 的连接始终由 Sink 发起。",
+    "multipleSinks": "多个 Sink 可以连接到同一个 Replication Hub。",
+    "bidirectional": "数据复制可以是双向的。",
+    "replicatedData": "仅复制文档及其相关数据（附件、修订、计数器和时间序列）。",
+    "secureServer": "在安全服务器上运行时：",
+    "replicationAccess": "<strong>复制访问</strong>：<br/>在 Sink 任务上设置复制访问定义，其中的证书供 Sink 任务进行身份验证并与 Replication Hub 建立连接。",
+    "filteredReplication": "<strong>筛选复制</strong>：<br/>在访问定义中，可以按 ID 路径筛选要复制的文档。",
+    "sinkToHub": "<strong>从 Sink 到 Hub 的复制</strong>仅在安全服务器上可用。",
+    "taskDefinition": "任务定义包括：",
+    "connectionString": "指向 Replication Hub 的连接字符串。",
+    "direction": "复制方向设置。",
+    "accessDefinition": "复制访问定义。",
+    "responsibleNode": "可以指定负责处理此任务的节点。",
+    "docsLink": "帮助文档 - Replication Sink"
+  },
+  "featureAvailability": {
+    "replicationSink": "Replication Sink"
+  }
+}

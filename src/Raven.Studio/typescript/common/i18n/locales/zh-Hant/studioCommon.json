@@ -1,0 +1,47 @@
+{
+  "unknownRoute": {
+    "title": "未知的路由",
+    "message": "路由 {{route}} 不存在，正在重新導向..."
+  },
+  "copyToClipboardFailed": "無法複製到剪貼簿",
+  "downloadFailed": "無法下載檔案",
+  "imageDownloadFailed": "無法下載圖片！",
+  "showDetails": "顯示詳細資料",
+  "certificate": {
+    "noPrivateKey": "所提供的憑證檔案不包含私密金鑰。請提供包含私密金鑰的 PFX 檔案。",
+    "multipleCertificates": "檔案包含多個憑證。請擷取並上傳單一憑證。"
+  },
+  "validation": {
+    "invalidUrl": "URL 格式應為：「http(s)://hostName」",
+    "invalidAddress": "請輸入有效的位址",
+    "invalidAddress_ipv4": "請輸入有效的 IPv4 位址",
+    "invalidAddress_ipv6": "請輸入有效的 IPv6 位址",
+    "invalidAddress_ip": "請輸入有效的 IP 位址",
+    "addressWithPort": "請輸入不含連接埠號碼的位址",
+    "addressWithPort_ipv4": "請輸入不含連接埠號碼的 IPv4 位址",
+    "addressWithPort_ipv6": "請輸入不含連接埠號碼的 IPv6 位址",
+    "addressWithPort_ip": "請輸入不含連接埠號碼的 IP 位址",
+    "numberOrNaN": "請輸入數字或 NaN",
+    "base64": "Base64 字串無效。",
+    "license": "授權格式無效"
+  },
+  "duration": {
+    "years_other": "{{formattedCount}} 年",
+    "months_other": "{{formattedCount}} 個月",
+    "days_other": "{{formattedCount}} 天",
+    "hours_other": "{{formattedCount}} 小時",
+    "minutes_other": "{{formattedCount}} 分鐘",
+    "seconds_other": "{{formattedCount}} 秒",
+    "lessThanMinute": "不到 1 分鐘",
+    "relative_future": "{{duration}}後",
+    "relative_past": "{{duration}}前"
+  },
+  "location": {
+    "shardOnNode": "節點 {{nodeTag}} 上的分片 #{{shardNumber}}",
+    "node": "節點 {{nodeTag}}"
+  },
+  "timings": {
+    "total": "總計",
+    "duration": "{{duration}} ms"
+  }
+}

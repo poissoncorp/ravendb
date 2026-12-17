@@ -1,0 +1,27 @@
+{
+  "documents": {
+    "title": "文档",
+    "showDocuments": "显示文档",
+    "id": "ID",
+    "putDocument": "写入文档"
+  },
+  "counters": {
+    "title": "计数器",
+    "name": "名称",
+    "valueBefore": "修改前的值",
+    "noValueBefore": "<None>",
+    "valueAfter": "修改后的值",
+    "created": "<已创建计数器>"
+  },
+  "timeSeries": {
+    "title": "时间序列",
+    "showValues": "显示值",
+    "name": "名称",
+    "entryTag": "条目标签",
+    "noTag": "<None>",
+    "timestamp": "时间戳",
+    "valuesAppended": "追加的值",
+    "created": "<已创建时间序列>"
+  },
+  "empty": "无可用数据"
+}

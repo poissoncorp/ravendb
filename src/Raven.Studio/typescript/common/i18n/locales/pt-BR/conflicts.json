@@ -1,0 +1,24 @@
+{
+  "pickDocument": "Escolha um documento em conflito para resolver",
+  "resolvingConflictFor": "Resolvendo o conflito de: {{documentId}}",
+  "showDetails": "Mostrar detalhes",
+  "hideDetails": "Ocultar detalhes",
+  "useThis": "Usar este",
+  "useThisTitle": "Clique para resolver com este documento",
+  "copyDocumentTitle": "Copiar documento",
+  "documentSize": "Tamanho do documento",
+  "documentSizeUnknown": "não é possível calcular",
+  "changeVector": "Change Vector:",
+  "documentRemoved": "O documento foi removido.",
+  "resolveAndSave": "Resolver e salvar",
+  "noConflicts": "Nenhum conflito encontrado.",
+  "documentCopied": "O documento foi copiado para a área de transferência",
+  "conflictMarkersPresent": "O documento contém marcadores de conflito",
+  "documentNotFound": "Não foi possível encontrar o documento em conflito: {{documentId}}. O conflito talvez já tenha sido resolvido.",
+  "loadFailed": "Não foi possível carregar o conflito",
+  "columns": {
+    "document": "Documento",
+    "conflictsPerDocument": "Conflitos por documento",
+    "lastModified": "Última modificação"
+  }
+}

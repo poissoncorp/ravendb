@@ -1,0 +1,15 @@
+{
+  "filterPlaceholder": "篩選",
+  "summary": {
+    "files": "記憶體對應檔案：",
+    "sizeOnDisk": "磁碟大小：",
+    "mappedSize": "對應大小："
+  },
+  "columns": {
+    "directory": "目錄",
+    "fileName": "檔案名",
+    "fileSize": "檔案大小",
+    "totalMapped": "對應總量"
+  },
+  "noEntries": "未找到項目。"
+}

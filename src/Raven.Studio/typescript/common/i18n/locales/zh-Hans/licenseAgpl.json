@@ -1,0 +1,10 @@
+{
+    "restrictionsApplied": "已应用以下限制：",
+    "licensedUnder": "服务器采用 <a>AGPLv3</a> 许可",
+    "cpuLimit": "最多 3 个 CPU 核心",
+    "ramLimit": "最多 6 GB 内存",
+    "availableUntil": "Studio 可使用至 <strong>{{date}} UTC <icon/></strong>",
+    "availableUntilTooltip": "Studio 可使用至 {{utcDate}} UTC，即本地时间 {{localDate}}。",
+    "getLicense": "获取许可证",
+    "register": "注册"
+}

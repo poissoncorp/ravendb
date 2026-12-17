@@ -1,0 +1,54 @@
+{
+    "databaseSwitcher": {
+        "noDatabaseSelected": "未选择数据库",
+        "disabled": "已禁用",
+        "environment": {
+            "production": "生产",
+            "testing": "测试",
+            "development": "开发"
+        }
+    },
+    "search": {
+        "placeholder_cmd": "按 ⌘ + K 搜索",
+        "placeholder_ctrl": "按 Ctrl + K 搜索",
+        "askAiAbout": "询问 AI：{{query}}",
+        "askAi": "询问 AI",
+        "activeDatabase": "当前数据库",
+        "noActiveDatabase": "没有当前数据库<br/>请从选择器中选择数据库，或输入数据库名称",
+        "searchDatabase": "搜索 <b>{{name}}</b><br/>输入内容以在此数据库中查找",
+        "noMatches": "在 <b>{{name}}</b> 中未找到与 <b>{{query}}</b> 匹配的结果",
+        "refineSearch": "请优化搜索条件，或询问 AI",
+        "groups": {
+            "collections": "集合",
+            "documents": "文档",
+            "revisions": "修订",
+            "indexes": "索引",
+            "tasks": "任务",
+            "settings": "设置",
+            "stats": "统计",
+            "aiHub": "AI 中心"
+        },
+        "switchActiveDatabase": "切换当前数据库",
+        "databaseSearchTerms": {
+            "db": "db",
+            "database": "数据库",
+            "activeDatabase": "当前数据库",
+            "selectDatabase": "选择数据库"
+        },
+        "server": "服务器",
+        "legend": {
+            "moveUp": "上移",
+            "moveDown": "下移",
+            "moveRight": "右移",
+            "moveLeft": "左移",
+            "select": "选择",
+            "close": "关闭",
+            "keys": {
+                "alt": "ALT",
+                "enter": "Enter",
+                "esc": "Esc",
+                "ctrl": "Ctrl"
+            }
+        }
+    }
+}

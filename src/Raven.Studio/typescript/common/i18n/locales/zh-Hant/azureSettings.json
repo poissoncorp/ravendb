@@ -1,0 +1,19 @@
+{
+  "storageContainer": "儲存體容器",
+  "storageContainerInfo": {
+    "storageName": "儲存體容器"
+  },
+  "remoteFolderName": "遠端資料夾名稱",
+  "accountName": "帳戶名稱",
+  "authentication": "驗證",
+  "accountKey": "帳戶金鑰",
+  "sasToken": "SAS 權杖",
+  "viewHiddenCharactersTitle": "顯示隱藏的字元",
+  "hideCharactersTitle": "隱藏字元",
+  "validation": {
+    "containerNameLength": "容器名稱長度應為 3 到 63 個字元",
+    "allowedCharacters": "允許的字元：小寫字母、數字和連字號",
+    "containerNameStartEnd": "容器名稱必須以字母或數字開頭和結尾",
+    "consecutiveDashes": "容器名稱中不允許連續的連字號"
+  }
+}

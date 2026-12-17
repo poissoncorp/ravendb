@@ -1,0 +1,10 @@
+{
+  "title": "トランザクションコマンドのリプレイ",
+  "databaseName": "データベース名",
+  "selectDatabase": "データベースを選択",
+  "inputFile": "入力ファイル",
+  "selectFile": "ファイルを選択...",
+  "browse": "参照",
+  "startReplay": "リプレイを開始",
+  "nextTaskIdFailed": "次のタスク ID を取得できませんでした。"
+}

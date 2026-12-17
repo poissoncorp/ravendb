@@ -1,0 +1,8 @@
+{
+    "exec": "Exec",
+    "execPlaceholder": "Chemin de l'exécutable",
+    "arguments": "Arguments",
+    "argumentsPlaceholder": "Arguments de ligne de commande transmis à l'exécutable",
+    "timeout": "Timeout",
+    "msAddon": "ms"
+}

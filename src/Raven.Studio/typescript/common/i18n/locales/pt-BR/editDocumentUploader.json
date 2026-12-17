@@ -1,0 +1,10 @@
+{
+  "overwrite": {
+    "title_one": "Substituir o anexo existente?",
+    "title_other": "Substituir os anexos existentes?",
+    "title_many": "Substituir os anexos existentes?",
+    "message": "O documento já contém: {{names}}. Ao substituir, o conteúdo atual é trocado; ao ignorar, apenas os arquivos novos são enviados.",
+    "skip": "Não, ignorar os existentes",
+    "confirm": "Sim, substituir"
+  }
+}

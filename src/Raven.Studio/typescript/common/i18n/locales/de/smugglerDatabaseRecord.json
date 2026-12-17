@@ -1,0 +1,46 @@
+{
+    "customize": "Konfiguration und laufende Tasks anpassen",
+    "ongoingTasks": {
+        "title": "Laufende Tasks",
+        "periodicBackups": "Periodische Backups",
+        "externalReplications": "Externe Replikationen",
+        "ravenEtls": "RavenDB-ETL-Tasks",
+        "sqlEtls": "SQL-ETL-Tasks",
+        "snowflakeEtls": "Snowflake-ETL-Tasks",
+        "olapEtls": "OLAP-ETL-Tasks",
+        "elasticsearchEtls": "Elasticsearch-ETL-Tasks",
+        "queueEtls": "Queue-ETL-Tasks (Kafka, RabbitMQ, Azure Queue Storage)",
+        "replicationHubs": "Replication Hubs",
+        "replicationSinks": "Replication Sinks",
+        "embeddingsGeneration": "Embeddings-Generierung",
+        "genAi": "GenAI",
+        "cdcSinks": "CDC Sinks",
+        "disabledByDefault": "Importierte laufende Tasks sind standardmäßig deaktiviert."
+    },
+    "other": {
+        "title": "Sonstiges",
+        "settings": "Einstellungen",
+        "conflictSolver": "Konfiguration der Konfliktlösung",
+        "clientConfiguration": "Client-Konfiguration",
+        "revisions": "Revisionskonfiguration",
+        "documentRefresh": "Dokumentaktualisierung",
+        "documentExpiration": "Dokumentablauf",
+        "documentsCompression": "Dokumentkomprimierung",
+        "timeSeries": "Zeitreihenkonfiguration",
+        "customSorters": "Benutzerdefinierte Sorter",
+        "customAnalyzers": "Benutzerdefinierte Analyzer",
+        "postgreSqlIntegration": "PostgreSQL-Integration",
+        "aiAgents": "KI-Agenten",
+        "remoteAttachments": "Remote-Anhänge"
+    },
+    "connectionStrings": {
+        "title": "Connection-Strings",
+        "ravenDb": "RavenDB-Connection-Strings",
+        "sql": "SQL-Connection-Strings",
+        "snowflake": "Snowflake-Connection-Strings",
+        "olap": "OLAP-Connection-Strings",
+        "elasticsearch": "Elasticsearch-Connection-Strings",
+        "queue": "Queue-Connection-Strings (Kafka, RabbitMQ, Azure Queue Storage)",
+        "ai": "KI-Connection-Strings"
+    }
+}

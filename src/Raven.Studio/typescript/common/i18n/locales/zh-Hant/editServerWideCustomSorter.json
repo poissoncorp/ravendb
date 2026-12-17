@@ -1,0 +1,11 @@
+{
+  "cancelTitle": "返回伺服器層級自訂排序器檢視",
+  "loadFromFileTitle": "從檔案上傳自訂排序器",
+  "heading_new": "新增伺服器層級自訂排序器",
+  "heading_edit": "編輯伺服器層級自訂排序器",
+  "testInfo": "要測試此伺服器層級排序器，請前往資料庫中的自訂排序器檢視",
+  "nameLabel": "排序器名稱",
+  "namePlaceholder": "輸入伺服器層級排序器的名稱",
+  "codeLabel": "程式碼：",
+  "notFound": "未找到名為 {{name}} 的伺服器層級自訂排序器"
+}

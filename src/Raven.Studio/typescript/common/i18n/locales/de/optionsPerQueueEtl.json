@@ -1,0 +1,16 @@
+{
+    "topic": {
+        "title": "Optionen pro Topic",
+        "addOptions": "Topic-Optionen hinzufügen",
+        "namePlaceholder": "Topic-Name",
+        "removeTitle": "Diese Topic-Option entfernen"
+    },
+    "queue": {
+        "title": "Optionen pro Queue",
+        "addOptions": "Queue-Optionen hinzufügen",
+        "namePlaceholder": "Queue-Name",
+        "removeTitle": "Diese Queue-Option entfernen"
+    },
+    "noOptions": "Es sind keine Queue-Optionen definiert.",
+    "deleteProcessedDocuments": "Verarbeitete Dokumente löschen"
+}

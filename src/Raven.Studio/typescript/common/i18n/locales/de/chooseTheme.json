@@ -1,0 +1,10 @@
+{
+  "close": "Schließen",
+  "title": "Design der Oberfläche festlegen:",
+  "themes": {
+    "dark": "Dunkel",
+    "classic": "Klassisch",
+    "blue": "Blau",
+    "light": "Hell"
+  }
+}

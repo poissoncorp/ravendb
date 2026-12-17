@@ -1,0 +1,17 @@
+{
+  "addNodeSucceeded": "ノード {{nodeTag}} を追加しました",
+  "addNodeFailed": "データベースグループにノードを追加できませんでした",
+  "addNodeToShardSucceeded": "ノード {{nodeTag}} をシャード {{databaseName}} に追加しました",
+  "addNodeToShardFailed": "シャードにノードを追加できませんでした",
+  "addOrchestratorSucceeded": "ノード {{nodeTag}} を {{databaseName}} のオーケストレーターとして追加しました",
+  "addOrchestratorFailed": "データベースグループにオーケストレーターを追加できませんでした",
+  "addShardSucceeded": "新しいシャードを作成しました",
+  "addShardFailed": "新しいシャードを作成できませんでした",
+  "promoteNodeFailed": "ノード {{nodeTag}} を昇格できませんでした",
+  "reorderNodesSucceeded": "ノードの順序を保存しました",
+  "reorderNodesFailed": "ノードの順序を変更できませんでした",
+  "startReshardingFailed": "リシャーディング操作を開始できませんでした",
+  "dynamicDistributionToggled_on": "データベースの動的な分散を有効にしました",
+  "dynamicDistributionToggled_off": "データベースの動的な分散を無効にしました",
+  "dynamicDistributionToggleFailed": "データベースの分散モードを切り替えられませんでした"
+}

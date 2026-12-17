@@ -1,0 +1,9 @@
+{
+    "title": "Sélectionner un chemin",
+    "computer": "Ordinateur",
+    "goBack": "Retour",
+    "loadError": "Impossible de charger les chemins",
+    "noResults": "Aucun résultat trouvé",
+    "pathLabel": "Chemin",
+    "select": "Sélectionner"
+}

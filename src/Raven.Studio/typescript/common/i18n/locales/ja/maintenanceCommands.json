@@ -1,0 +1,19 @@
+{
+  "adminJsScriptSucceeded": "スクリプトを実行しました",
+  "adminJsScriptFailed": "スクリプトの実行に失敗しました",
+  "fetchStackTracesFailed": "スタックトレースを取得できませんでした",
+  "nodeStackTracesNotFound": "指定したノードのスタックトレースが見つかりませんでした。",
+  "getAdminLogsConfigurationFailed": "管理者ログの設定を取得できませんでした",
+  "getEventListenerConfigurationFailed": "イベントリスナーの設定を取得できませんでした",
+  "getServerSettingsFailed": "サーバー設定を読み込めませんでした",
+  "fetchThreadStackTraceFailed": "スレッド {{threadId}} のスタックトレースを取得できませんでした",
+  "getTrafficWatchConfigurationFailed": "Traffic Watch ログの設定を取得できませんでした",
+  "removeDebugPackageAnalysisFailed": "デバッグパッケージの分析結果を削除できませんでした",
+  "saveAdminLogsConfigurationSucceeded": "管理者ログの設定を保存しました",
+  "saveAdminLogsConfigurationFailed": "管理者ログの設定を保存できませんでした",
+  "saveEventListenerConfigurationSucceeded": "イベントリスナーの設定を保存しました",
+  "saveEventListenerConfigurationFailed": "イベントリスナーの設定を保存できませんでした",
+  "saveTrafficWatchConfigurationSucceeded": "Traffic Watch ログの設定を保存しました",
+  "saveTrafficWatchConfigurationFailed": "Traffic Watch ログの設定を保存できませんでした",
+  "analyzeDebugPackageFailed": "デバッグパッケージを分析できませんでした"
+}

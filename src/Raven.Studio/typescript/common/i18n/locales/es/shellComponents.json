@@ -1,0 +1,38 @@
+{
+  "aiAssistant": {
+    "giveConsentFailed": "No se pudo dar el consentimiento al asistente de IA. {{reason}}"
+  },
+  "validation": {
+    "required": "Obligatorio",
+    "invalidNumber": "Introduce un número válido",
+    "invalidText": "Introduce un texto válido",
+    "invalidValue": "Introduce un valor válido",
+    "invalidUrl": "Introduce una URL válida",
+    "invalidEmail": "Introduce un correo electrónico válido",
+    "exactLength_one": "Introduce exactamente {{count}} carácter",
+    "exactLength_many": "Introduce exactamente {{count}} caracteres",
+    "exactLength_other": "Introduce exactamente {{count}} caracteres",
+    "minLength_one": "Introduce al menos {{count}} carácter",
+    "minLength_many": "Introduce al menos {{count}} caracteres",
+    "minLength_other": "Introduce al menos {{count}} caracteres",
+    "maxLength_one": "El texto no debe superar {{count}} carácter",
+    "maxLength_many": "El texto no debe superar {{count}} caracteres",
+    "maxLength_other": "El texto no debe superar {{count}} caracteres",
+    "trim": "Quita los espacios en blanco",
+    "integer": "Introduce un número entero",
+    "positive": "Introduce un número positivo",
+    "minNumber": "El valor debe ser mayor o igual que {{min}}",
+    "maxNumber": "El valor debe ser menor o igual que {{max}}",
+    "minDate": "El valor debe ser {{min}} o posterior",
+    "maxDate": "El valor debe ser {{max}} o anterior",
+    "minItems_one": "La lista debe contener al menos {{count}} elemento",
+    "minItems_many": "La lista debe contener al menos {{count}} elementos",
+    "minItems_other": "La lista debe contener al menos {{count}} elementos",
+    "maxItems_one": "La lista debe contener como máximo {{count}} elemento",
+    "maxItems_many": "La lista debe contener como máximo {{count}} elementos",
+    "maxItems_other": "La lista debe contener como máximo {{count}} elementos",
+    "invalidBase64": "Introduce una cadena base64 válida",
+    "invalidIpv4": "Introduce una dirección IPv4 válida",
+    "invalidPhone": "Introduce un número de teléfono válido"
+  }
+}

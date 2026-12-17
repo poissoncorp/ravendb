@@ -1,0 +1,19 @@
+{
+    "vaultName": "ボールト名",
+    "vaultInfo": {
+        "storageName": "ボールト",
+        "targetOperationBackup": "バックアップ"
+    },
+    "remoteFolderName": "リモートフォルダー名",
+    "region": "リージョン",
+    "regionPlaceholder": "AWS リージョンを選択",
+    "accessKey": "アクセスキー",
+    "secretKey": "シークレットキー",
+    "sessionToken": "セッショントークン",
+    "viewHiddenCharactersTitle": "非表示の文字を表示",
+    "hideCharactersTitle": "文字を非表示",
+    "validation": {
+        "vaultNameLength": "ボールト名は 1 文字以上 255 文字以内で入力してください",
+        "allowedCharacters": "使用できる文字は a-z、A-Z、0-9、「_」（アンダースコア）、「-」（ハイフン）、「.」（ピリオド）です"
+    }
+}

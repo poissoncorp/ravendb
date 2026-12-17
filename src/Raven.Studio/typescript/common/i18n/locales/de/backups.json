@@ -1,0 +1,40 @@
+{
+  "restoreDatabase": {
+    "title": "Neue Datenbank aus einem Backup erstellen",
+    "button": "Datenbank aus Backup wiederherstellen"
+  },
+  "about": {
+    "backups": "<strong>Backups</strong> speichern Ihre Daten zu einem bestimmten Zeitpunkt und ermöglichen es, die Datenbank auf diesen Stand zurückzusetzen.",
+    "viewEnablesCreating": "In dieser Ansicht können Sie Folgendes erstellen:",
+    "manualBackup": "<strong>Manuelles Backup</strong><br/>Erstellt ein einmaliges Backup dieser Datenbank.",
+    "periodicBackups": "<strong>Regelmäßige Backups</strong><br/>Definiert einen laufenden Task, der für diese Datenbank nach dem festgelegten Zeitplan automatisch regelmäßige Backups erstellt.",
+    "docsLink": "Dokumentation - Backups"
+  },
+  "manualBackup": {
+    "heading": "Manuelles Backup",
+    "createTitle": "Die Datenbank jetzt sichern",
+    "create": "Backup erstellen",
+    "loadError": "Die Daten konnten nicht geladen werden: {{message}}",
+    "empty": "Kein manuelles Backup erstellt",
+    "neverBackedUp": "Nie gesichert",
+    "recentBackup": "Letztes Backup",
+    "type": "Typ",
+    "backupType_Backup": "Backup",
+    "backupType_Snapshot": "Snapshot",
+    "destinations": "Ziele",
+    "destinationLocal": "Lokal",
+    "noDestinations": "Keine Ziele definiert",
+    "encrypted": "Das Backup ist verschlüsselt",
+    "notEncrypted": "Das Backup ist nicht verschlüsselt",
+    "nodeTitle": "Cluster-Knoten, der dieses Backup erstellt hat"
+  },
+  "periodicBackup": {
+    "serverWideTasksTitle": "Zur Ansicht der serverweiten Tasks wechseln",
+    "serverWideTasksLink": "Zur Ansicht der serverweiten Tasks",
+    "heading_one": "Regelmäßiges Backup ({{count}})",
+    "heading_other": "Regelmäßige Backups ({{count}})",
+    "createTitle": "Laufenden Task für regelmäßige Backups erstellen",
+    "create": "Regelmäßiges Backup erstellen",
+    "empty": "Keine Tasks für regelmäßige Backups erstellt"
+  }
+}

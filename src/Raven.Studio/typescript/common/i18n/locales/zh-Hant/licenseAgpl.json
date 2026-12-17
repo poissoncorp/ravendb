@@ -1,0 +1,10 @@
+{
+    "restrictionsApplied": "已套用以下限制：",
+    "licensedUnder": "伺服器採用 <a>AGPLv3</a> 授權",
+    "cpuLimit": "最多 3 個 CPU 核心",
+    "ramLimit": "最多 6 GB 記憶體",
+    "availableUntil": "Studio 可使用至 <strong>{{date}} UTC <icon/></strong>",
+    "availableUntilTooltip": "Studio 可使用至 {{utcDate}} UTC，即本機時間 {{localDate}}。",
+    "getLicense": "取得授權",
+    "register": "註冊"
+}

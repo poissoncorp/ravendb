@@ -1,0 +1,626 @@
+{
+  "title": "偵錯套件分析器",
+  "description": "檢查偵錯套件，找出伺服器存在的問題",
+  "packageSummary": {
+    "created": "建立於 {{created}}",
+    "reset": "重設"
+  },
+  "analysisInProgress": "正在分析",
+  "notAvailable": "不適用",
+  "yes": "是",
+  "no": "否",
+  "nodeName": "節點 {{nodeTag}}",
+  "taskTypes": {
+    "externalReplication": "外部複寫",
+    "replicationHub": "Replication Hub",
+    "replicationSink": "Replication Sink",
+    "queueEtl": "佇列 ETL",
+    "queueSink": "佇列 Sink",
+    "azureQueueStorageEtl": "Azure Queue Storage ETL",
+    "amazonSqsEtl": "Amazon SQS ETL",
+    "kafkaSink": "Kafka Sink",
+    "rabbitMqSink": "RabbitMQ Sink",
+    "azureServiceBusSink": "Azure Service Bus Sink",
+    "cdcSink": "CDC Sink",
+    "backup": "備份",
+    "subscription": "訂閱",
+    "embeddingsGeneration": "嵌入生成",
+    "genAi": "GenAI"
+  },
+  "analysisError": {
+    "title": "無法分析偵錯套件",
+    "unknownError": "分析偵錯套件時發生未知錯誤。",
+    "notAnalyzable": "無法分析此套件，它可能已損壞或不受支援。",
+    "tryAnotherPackage": "嘗試其他套件",
+    "exceptionDetails_show": "顯範例外詳細資訊",
+    "exceptionDetails_hide": "隱藏例外詳細資訊"
+  },
+  "analysisView": {
+    "navigation": "分析導覽",
+    "expandAllNodeRows": "展開所有節點列",
+    "scopes": {
+      "cluster": "叢集",
+      "node": "節點",
+      "database": "資料庫"
+    },
+    "selectNode": "選取節點",
+    "nodeIssuesTitle": "所選節點的問題",
+    "selectDatabase": "選取資料庫",
+    "databaseIssuesTitle": "所選資料庫的問題",
+    "singleNodeDatabase": "此資料庫的資料僅位於一個節點上",
+    "sections": {
+      "analysisErrors": "分析錯誤",
+      "analysisResults": "分析結果",
+      "clusterOverview": "叢集概觀",
+      "resourceUsage": "資源使用情況",
+      "databasesOverview": "資料庫概觀",
+      "storagePerDatabase": "各資料庫的儲存空間",
+      "indexingPerNode": "各節點的索引編製",
+      "ongoingTasks": "持續性工作",
+      "clusterDebug": "叢集偵錯",
+      "clusterObserverDecisions": "叢集觀察者決策",
+      "nodeOverview": "節點概觀",
+      "performanceMetrics": "效能指標"
+    },
+    "noDatabases": "偵錯套件中沒有資料庫"
+  },
+  "analysisErrors": {
+    "title": "分析器無法處理偵錯套件的一部分",
+    "failed_other": "{{count}} 個元件分析失敗，部分結果可能不完整。",
+    "details_show": "顯示詳細資訊",
+    "details_hide": "隱藏詳細資訊",
+    "columns": {
+      "node": "節點",
+      "component": "元件",
+      "severity": "嚴重程度",
+      "message": "訊息"
+    },
+    "severity_Error": "錯誤",
+    "severity_Warning": "警告",
+    "severity_Info": "資訊",
+    "severity_None": "無",
+    "viewException": "檢視例外",
+    "exceptionTitle": "節點 {{nodeTag}} 上的 {{component}}"
+  },
+  "analysisVerdict": {
+    "needsAttention": "需要關注",
+    "reviewRecommended": "建議檢查",
+    "informational": "僅供參考",
+    "healthy": "正常",
+    "noIssues": "此偵錯套件中未發現問題",
+    "errors_other": "{{count}} 個錯誤",
+    "warnings_other": "{{count}} 個警告",
+    "info_other": "{{count}} 筆資訊",
+    "findings_other": "{{count}} 項發現：{{details}}"
+  },
+  "analysisResults": {
+    "title": "分析結果",
+    "filterByCategory": "依問題類別篩選",
+    "filterByScope": "依範圍篩選",
+    "all": "全部",
+    "category_General": "一般",
+    "category_Cluster": "叢集",
+    "category_Server": "伺服器",
+    "category_Database": "資料庫",
+    "category_Indexes": "索引",
+    "category_None": "無",
+    "scopes": {
+      "clusterWide": "叢集範圍",
+      "node": "節點",
+      "database": "資料庫"
+    },
+    "empty": "沒有符合所選篩選條件的分析結果",
+    "group_error": "錯誤",
+    "group_warning": "警告",
+    "group_info": "資訊警示",
+    "group_misc": "其他",
+    "showAll_error_other": "顯示全部 {{count}} 個錯誤",
+    "showAll_warning_other": "顯示全部 {{count}} 個警告",
+    "showAll_info_other": "顯示全部 {{count}} 筆資訊警示",
+    "showAll_misc_other": "顯示全部 {{count}} 項其他",
+    "showLess": "收合",
+    "recommendedAction": "建議操作：",
+    "showMore": "展開",
+    "clusterWide": "叢集範圍"
+  },
+  "clusterOverview": {
+    "title": "叢集概觀",
+    "empty": "偵錯套件中沒有叢集概觀資料",
+    "stats": {
+      "nodesStatus": "節點狀態",
+      "nodesStatusValue": "{{online}}/{{total}} 線上",
+      "leaderNode": "Leader 節點",
+      "clusterUptime": "叢集運作時間",
+      "totalDatabases": "資料庫總數",
+      "licenseTier": "授權層級"
+    },
+    "columns": {
+      "nodeTag": "節點標籤",
+      "role": "角色",
+      "type": "類型",
+      "os": "作業系統",
+      "serverVersion": "伺服器版本",
+      "uptime": "運作時間"
+    },
+    "roles": {
+      "offline": "離線",
+      "leader": "Leader",
+      "follower": "Follower",
+      "candidate": "Candidate",
+      "passive": "Passive"
+    }
+  },
+  "resourceUsage": {
+    "title": "資源使用情況",
+    "empty": "偵錯套件中沒有資源資料",
+    "columns": {
+      "node": "節點",
+      "processCpu": "處理序 CPU",
+      "machineCpu": "機器 CPU",
+      "cores": "核心",
+      "workingSet": "工作集",
+      "availableMemory": "可用記憶體",
+      "dirtyMemory": "髒記憶體",
+      "lastGc": "最近一次 GC",
+      "gcPause": "GC 暫停"
+    },
+    "gcGeneration": "第 {{generation}} 代"
+  },
+  "nodeTable": {
+    "collapse": "收合",
+    "expand": "展開",
+    "valuesDiffer": "各節點的資料不同，展開檢視詳細資訊"
+  },
+  "databasesOverview": {
+    "title": "資料庫概觀",
+    "summary": {
+      "total_other": "總計",
+      "online_other": "線上",
+      "disabled_other": "已停用"
+    },
+    "empty": "偵錯套件中沒有資料庫",
+    "columns": {
+      "database": "資料庫",
+      "node": "節點",
+      "documents": "文件",
+      "indexes": "索引",
+      "indexingErrors": "索引錯誤",
+      "ongoingTasks": "持續性工作",
+      "replicationFactor": "複寫因數",
+      "state": "狀態"
+    },
+    "partiallyOnline": "{{online}}/{{total}} 線上",
+    "disabled": "已停用",
+    "online": "線上"
+  },
+  "storagePerDatabase": {
+    "title": "各資料庫的儲存空間",
+    "empty": "偵錯套件中沒有儲存資料",
+    "columns": {
+      "database": "資料庫",
+      "node": "節點",
+      "data": "資料",
+      "temp": "暫存",
+      "total": "總計"
+    }
+  },
+  "indexingPerNode": {
+    "title": "各節點的索引編製",
+    "empty": "偵錯套件中沒有索引資料",
+    "columns": {
+      "node": "節點",
+      "indexed": "已索引/秒",
+      "mapped": "已 Map/秒",
+      "reduced": "已 Reduce/秒"
+    }
+  },
+  "ongoingTasks": {
+    "title": "持續性工作",
+    "empty": "偵錯套件中沒有持續性工作",
+    "columns": {
+      "task": "工作",
+      "node": "節點",
+      "count": "數量"
+    }
+  },
+  "clusterRaftDebug": {
+    "loading": "正在載入叢集 Raft 日誌...",
+    "empty": "偵錯套件中沒有叢集 Raft 日誌",
+    "title": "叢集偵錯",
+    "nodeName": "節點 {{nodeTag}}",
+    "summary": {
+      "title": "摘要",
+      "rolePhase": "角色 / 階段",
+      "rolePhaseInfoRole": "節點的角色：<br/>（<i>Leader、Follower、Candidate 或 Passive</i>）。",
+      "rolePhaseInfoPhase": "Follower 還會顯示其目前階段：<br/>（<i>Initial、Negotiation、Snapshot 或 Steady</i>）。",
+      "progress": "進度",
+      "progressInfo": "節點上已提交的 Raft 命令佔日誌中命令總數的百分比。",
+      "progressDetails": "首個項目索引：<strong>{{firstEntryIndex}}</strong><br/>最後提交索引：<strong>{{commitIndex}}</strong><br/>最後日誌項目索引：<strong>{{lastLogEntryIndex}}</strong>",
+      "queueSize": "佇列大小",
+      "queueSizeInfo": "節點上尚待提交的 Raft 命令數量。",
+      "lastCommitIndex": "最後提交索引",
+      "lastCommitIndexInfo": "節點上最後一條已提交的 Raft 命令的索引。",
+      "noCommitsWarning": "<prefix><icon/>警告：</prefix><span>超過 2 分鐘沒有提交</span>",
+      "lastCommittedDate": "最後提交時間",
+      "lastCommittedDateInfo": "節點上最後一條 Raft 命令的提交時間。",
+      "lastAppendDate": "最後附加時間",
+      "lastAppendDateInfo": "最後一條命令附加到 Raft 日誌的時間。",
+      "localVersion": "本機版本",
+      "localVersionInfoCommands": "每條 Raft 命令都有一個 ID 編號（不是日誌索引）。較新的 RavenDB 版本可能引入版本號更高的命令，執行舊版本的節點無法識別這些命令。",
+      "localVersionInfoValue": "此值表示該節點已知的最高 Raft 命令版本號。",
+      "connection": "連線",
+      "connectionInfo": "節點與叢集中其他節點的連線狀態。",
+      "criticalError": "叢集嚴重錯誤",
+      "criticalErrorPill": "嚴重錯誤"
+    },
+    "logEntries": {
+      "title": "日誌項目",
+      "empty": "未擷取此節點的日誌項目",
+      "captured_all": "已擷取 {{captured}} / 共 {{total}}",
+      "captured_truncated": "已擷取 {{captured}} / 共 {{total}}（顯示最近 {{limit}} 筆）",
+      "columns": {
+        "index": "索引",
+        "commandType": "命令類型",
+        "created": "建立時間",
+        "size": "大小",
+        "term": "任期",
+        "status": "狀態"
+      },
+      "statusCommitted": "已提交",
+      "statusAppended": "已附加"
+    }
+  },
+  "clusterObserverDecisions": {
+    "title": "叢集觀察者決策",
+    "loading": "正在載入叢集觀察者決策...",
+    "empty": "偵錯套件中沒有叢集觀察者決策",
+    "stats": {
+      "leaderNode": "Leader 節點",
+      "term": "任期",
+      "iteration": "迭代",
+      "observer": "觀察者",
+      "suspended": "已暫停",
+      "running": "執行中"
+    },
+    "log": {
+      "title": "決策日誌",
+      "latestShown": "顯示最近 {{limit}} 筆",
+      "empty": "未擷取此節點的觀察者決策",
+      "columns": {
+        "date": "日期",
+        "database": "資料庫",
+        "message": "訊息"
+      }
+    }
+  },
+  "databaseContext": {
+    "empty": "偵錯套件中沒有 {{database}} 的資料",
+    "nodeHeading": "節點 <pill/>",
+    "groups": {
+      "global": "全域",
+      "nodeScoped": "節點範圍"
+    },
+    "overview": {
+      "title": "資料庫概觀",
+      "empty": "偵錯套件中沒有資料庫概觀資料",
+      "nodeStatus": "節點狀態",
+      "nodeStatusDisabled": "已停用",
+      "nodeStatusOnline": "線上",
+      "nodeStatusOffline": "離線",
+      "documents": "文件",
+      "indexes": "索引",
+      "indexingErrors": "索引錯誤",
+      "ongoingTasks": "持續性工作",
+      "alerts": "警示",
+      "performanceHints": "效能提示",
+      "lastBackup": "上次備份",
+      "lastBackupNever": "從未"
+    },
+    "storage": {
+      "title": "儲存概觀",
+      "dataSize": "資料大小",
+      "tempSize": "暫存大小",
+      "totalSize": "總大小",
+      "empty": "偵錯套件中沒有儲存資料"
+    },
+    "sections": {
+      "statistics": "統計資訊",
+      "indexStats": "索引統計資訊",
+      "indexingPerformance": "索引效能",
+      "indexDefinitions": "索引定義",
+      "indexErrors": "索引錯誤",
+      "ongoingTasks": "持續性工作",
+      "settings": "設定"
+    }
+  },
+  "databaseStats": {
+    "title": "統計資訊",
+    "loading": "正在載入節點 {{node}} 的統計資訊...",
+    "loadError": "無法載入節點 {{node}} 的統計資訊。偵錯套件可能不包含此資料庫的統計資訊，或報告已過期。",
+    "empty": "沒有節點 {{node}} 上 {{database}} 的統計資訊",
+    "documents": "文件",
+    "indexes": "索引",
+    "attachments": "附件",
+    "revisions": "修訂",
+    "conflicts": "衝突",
+    "tombstones": "墓碑",
+    "counters": "計數器",
+    "timeSeriesSegments": "時間序列區段",
+    "sizeOnDisk": "磁碟大小",
+    "tempBuffers": "暫存緩衝區",
+    "databaseId": "資料庫 ID",
+    "lastIndexingTime": "上次索引時間",
+    "never": "從未",
+    "architecture": "架構",
+    "architecture64Bit": "64 位元",
+    "architecture32Bit": "32 位元",
+    "changeVector": "Change Vector",
+    "staleIndexes_other": "過時索引（{{count}}）"
+  },
+  "indexStats": {
+    "title": "索引統計資訊",
+    "loading": "正在載入節點 {{node}} 的索引...",
+    "loadError": "無法載入節點 {{node}} 的索引統計資訊。偵錯套件可能不包含此資料庫的索引資料，或報告已過期。",
+    "empty": "沒有節點 {{node}} 上 {{database}} 的索引",
+    "columns": {
+      "index": "索引",
+      "state": "狀態",
+      "priority": "優先順序",
+      "type": "類型",
+      "entries": "項目",
+      "errors": "錯誤",
+      "stale": "過時",
+      "lockMode": "鎖定模式"
+    },
+    "stale": "過時",
+    "upToDate": "最新",
+    "states": {
+      "error": "錯誤",
+      "disabled": "已停用",
+      "idle": "閒置",
+      "normal": "正常"
+    }
+  },
+  "indexingPerformance": {
+    "title": "索引效能",
+    "description": "在索引效能檢視器中開啟偵錯套件中的互動式索引效能時間軸。",
+    "open": "在索引效能檢視器中開啟",
+    "databaseMissing": "此伺服器上不存在資料庫「{{database}}」。請建立名為「{{database}}」的空資料庫，以開啟其索引效能時間軸。"
+  },
+  "indexDefinitions": {
+    "title": "索引定義",
+    "collapseAll": "全部收合",
+    "expandAll": "全部展開",
+    "loading": "正在載入節點 {{node}} 的索引定義...",
+    "loadError": "無法載入節點 {{node}} 的索引定義。偵錯套件可能不包含此資料庫的索引定義，或報告已過期。",
+    "empty": "沒有節點 {{node}} 上 {{database}} 的索引定義",
+    "indexType": {
+      "map": "索引類型：Map",
+      "mapReduce": "索引類型：Map-Reduce",
+      "autoMap": "索引類型：Auto Map（由 RavenDB 自動建立）",
+      "autoMapReduce": "索引類型：Auto Map-Reduce（由 RavenDB 自動建立）",
+      "javaScriptMap": "索引類型：Map（JavaScript）",
+      "javaScriptMapReduce": "索引類型：Map-Reduce（JavaScript）",
+      "faulty": "索引類型：故障，索引處於錯誤狀態"
+    },
+    "sourceType": {
+      "documentsTitle": "來源類型：文件",
+      "documents": "文件",
+      "timeSeriesTitle": "來源類型：時間序列",
+      "timeSeries": "時間序列",
+      "countersTitle": "來源類型：計數器",
+      "counters": "計數器"
+    },
+    "outputTo": "輸出到 {{collection}}",
+    "priorityTitle": "索引排程優先順序",
+    "priority": {
+      "low": "低",
+      "normal": "正常",
+      "high": "高"
+    },
+    "lockModeTitle": "索引鎖定模式",
+    "lockMode": {
+      "lockedIgnore": "已鎖定（忽略）",
+      "lockedError": "已鎖定（錯誤）",
+      "unlocked": "未鎖定"
+    },
+    "collapse": "收合",
+    "expand": "展開",
+    "details": {
+      "referencesCollection": "參考集合",
+      "outputReferencePattern": "輸出參考模式",
+      "reduceOutputIndex": "Reduce 輸出索引",
+      "deploymentMode": "部署模式",
+      "archivedData": "已封存資料",
+      "compoundFields": "複合欄位",
+      "additionalAssemblies": "其他組件"
+    },
+    "map_single": "Map",
+    "map_numbered": "Map {{number}}",
+    "reduce": "Reduce",
+    "fields": {
+      "title_other": "欄位（{{count}}）",
+      "field": "欄位",
+      "indexing": "索引",
+      "storage": "儲存",
+      "analyzer": "分析器",
+      "suggestions": "建議",
+      "termVector": "詞彙向量"
+    },
+    "additionalSources": "其他來源",
+    "configuration": "組態"
+  },
+  "indexErrors": {
+    "title": "索引錯誤",
+    "loadError": "無法載入節點 {{node}} 上 {{database}} 的索引錯誤。分析報告可能已在伺服器上過期（請重新上傳偵錯套件以檢查），或未擷取此資料庫的索引資料。",
+    "empty": "沒有節點 {{node}} 上 {{database}} 的索引錯誤"
+  },
+  "databaseOngoingTasks": {
+    "title": "持續性工作",
+    "loading": "正在載入持續性工作...",
+    "empty": "偵錯套件中沒有 {{database}} 的持續性工作",
+    "emptyOnNode": "節點 {{nodeTag}} 上沒有執行 {{database}} 的持續性工作",
+    "summary": {
+      "onNode_other": "位於節點 {{nodeTag}}",
+      "total_other": "總計",
+      "active_other": "使用中",
+      "disabled_other": "已停用"
+    },
+    "columns": {
+      "task": "工作",
+      "name": "名稱",
+      "responsibleNode": "負責節點",
+      "state": "狀態"
+    },
+    "pinned": "（已固定）",
+    "notAssigned": "未指派",
+    "states": {
+      "error": "錯誤",
+      "active": "使用中",
+      "disabled": "已停用",
+      "partiallyEnabled": "部分啟用"
+    }
+  },
+  "databaseSettings": {
+    "title": "設定",
+    "showDefaults": "顯示預設值",
+    "shownOfTotal": "{{shown}} / {{total}}",
+    "loading": "正在載入節點 {{node}} 的組態...",
+    "loadError": "無法載入節點 {{node}} 的組態。偵錯套件可能不包含此資料庫的設定，或報告已過期。",
+    "empty": "沒有節點 {{node}} 上 {{database}} 的組態設定",
+    "noCustomized": "沒有自訂設定，全部為預設值",
+    "columns": {
+      "key": "鍵",
+      "category": "類別",
+      "origin": "來源",
+      "effectiveValue": "有效值"
+    },
+    "origins": {
+      "database": "資料庫",
+      "server": "伺服器",
+      "default": "預設"
+    },
+    "securedValue": "[已保護]"
+  },
+  "nodeOverview": {
+    "title": "節點概觀",
+    "nodeHeading": "節點 <pill/>",
+    "nodeStatus": "節點狀態",
+    "online": "線上",
+    "state": "狀態",
+    "type": "類型",
+    "os": "作業系統",
+    "serverVersion": "伺服器版本",
+    "uptime": "運作時間"
+  },
+  "performanceMetrics": {
+    "title": "效能指標",
+    "tabs": {
+      "cpu": "CPU",
+      "memory": "記憶體",
+      "gc": "GC",
+      "network": "網路",
+      "threads": "執行緒"
+    },
+    "openStackTraces": "在堆疊追蹤檢視器中開啟",
+    "durationMs": "{{duration}} 毫秒",
+    "cpu": {
+      "empty": "偵錯套件中沒有 CPU 資料",
+      "processCpu": "處理序 CPU",
+      "machineCpu": "機器 CPU",
+      "averageCpu": "平均 CPU",
+      "kernelTime": "核心時間",
+      "cores": "核心",
+      "utilizedCores": "已使用的核心",
+      "topCurrentThreads": "目前 CPU 使用率最高的執行緒",
+      "topOverallThreads": "總體 CPU 使用率最高的執行緒",
+      "threadColumn": "執行緒"
+    },
+    "memory": {
+      "empty": "偵錯套件中沒有記憶體資料",
+      "workingSet": "工作集",
+      "physicalMemory": "實體記憶體",
+      "availableMemory": "可用記憶體",
+      "availableForProcessing": "可用於處理",
+      "dirtyMemory": "髒記憶體",
+      "memoryMapped": "記憶體對應",
+      "columns": {
+        "metric": "指標",
+        "value": "值"
+      },
+      "metrics": {
+        "managedAllocations": "受控配置",
+        "luceneManagedTermCache": "Lucene 受控配置（詞彙快取）",
+        "unmanagedAllocations": "非受控配置",
+        "encryptionBuffersInUse": "使用中的加密緩衝區",
+        "encryptionBuffersPool": "加密緩衝池",
+        "encryptionLockedMemory": "加密鎖定記憶體",
+        "luceneUnmanagedSorting": "Lucene 非受控配置（排序）",
+        "luceneUnmanagedTermCache": "Lucene 非受控配置（詞彙快取）"
+      }
+    },
+    "gc": {
+      "empty": "偵錯套件中沒有 GC 資料",
+      "lastGeneration": "最近一次 GC 世代",
+      "generation": "第 {{generation}} 代",
+      "gcIndex": "GC 索引",
+      "pauseTime": "暫停時間",
+      "totalHeapAfter": "回收後堆積總量",
+      "concurrent": "並行",
+      "compacted": "已壓實",
+      "heapByGeneration": "依世代的堆積",
+      "columns": {
+        "generation": "世代",
+        "sizeBefore": "回收前大小",
+        "sizeAfter": "回收後大小",
+        "fragmentationBefore": "回收前片段化",
+        "fragmentationAfter": "回收後片段化"
+      },
+      "largeObjectHeap": "大型物件堆積",
+      "pinnedObjectHeap": "固定物件堆積",
+      "pauseDurations": "暫停時間：{{durations}}"
+    },
+    "network": {
+      "loading": "正在載入節點 {{nodeTag}} 的網路資訊...",
+      "loadError": "無法載入節點 {{nodeTag}} 的網路資訊。分析報告可能已在伺服器上過期（請重新上傳偵錯套件以檢查），或未擷取此資料。",
+      "empty": "偵錯套件中沒有網路資料",
+      "activeTcpConnections": "使用中的 TCP 連線",
+      "connectionStates": "連線狀態",
+      "tcpEmpty": "偵錯套件中沒有 TCP 連線資料",
+      "tcpColumns": {
+        "tcpState": "TCP 狀態",
+        "connections": "連線數",
+        "topRemoteEndpoints": "主要遠端端點"
+      },
+      "pingTitle": "節點間 Ping（來自節點 {{nodeTag}}）",
+      "pingEmpty": "偵錯套件中沒有 Ping 測試資料",
+      "pingColumns": {
+        "targetNode": "目標節點",
+        "setupAlive": "Setup-alive",
+        "tcpPing": "TCP Ping",
+        "status": "狀態"
+      },
+      "pingError": "錯誤",
+      "pingOk": "正常"
+    },
+    "threads": {
+      "loading": "正在載入節點 {{nodeTag}} 的執行緒...",
+      "loadError": "無法載入節點 {{nodeTag}} 的執行緒。分析報告可能已在伺服器上過期（請重新上傳偵錯套件以檢查），或未擷取此資料。",
+      "empty": "偵錯套件中沒有執行緒資料",
+      "processCpu": "處理序 CPU",
+      "threadsCount": "執行緒",
+      "dedicatedThreads": "專屬執行緒",
+      "activeCores": "使用中的核心",
+      "noThreads": "偵錯套件中沒有執行緒",
+      "columns": {
+        "thread": "執行緒",
+        "cpu": "CPU",
+        "state": "狀態",
+        "processorTime": "處理器時間",
+        "unmanagedAlloc": "非受控配置",
+        "ioRead": "IO 讀取",
+        "ioWrite": "IO 寫入"
+      }
+    }
+  }
+}

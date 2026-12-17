@@ -1,0 +1,17 @@
+{
+    "title": "Transaktionsbefehle aufzeichnen",
+    "warning": "WARNUNG! Wenn Sie nicht genau wissen, was Sie tun: Das Aufzeichnen von Transaktionsbefehlen <strong>kann die Serverleistung beeinträchtigen!</strong>",
+    "databaseName": "Datenbankname",
+    "selectDatabase": "Datenbank auswählen",
+    "outputFilePath": "Pfad der Ausgabedatei",
+    "outputFilePathPlaceholder": "Vollständigen Dateipfad zum Speichern der Aufzeichnung eingeben",
+    "startRecording": "Aufzeichnung starten",
+    "recordings": {
+        "title": "Aufzeichnungen von Transaktionsbefehlen:",
+        "status": "Status",
+        "database": "Datenbank",
+        "completed": "Abgeschlossen",
+        "running": "Läuft",
+        "stop": "Beenden"
+    }
+}

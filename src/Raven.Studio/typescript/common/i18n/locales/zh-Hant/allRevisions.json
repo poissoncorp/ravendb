@@ -1,0 +1,51 @@
+{
+  "revisionsItemsName": "修訂",
+  "removeButton": "移除修訂",
+  "removeSelectedButton_other": "移除 {{count}} 個修訂",
+  "deleteConfirm": {
+    "title_other": "確定要刪除所選的 <strong>({{count}})</strong> 個修訂嗎？",
+    "message": "此操作無法復原。<br/>移除的修訂將無法還原。"
+  },
+  "removeSuccess_other": "已移除 {{count}} 個修訂",
+  "filters": {
+    "collectionLabel": "依集合篩選",
+    "collectionPlaceholder": "選取集合",
+    "typeLabel": "依類型篩選",
+    "types": {
+      "all": "全部",
+      "regular": "一般",
+      "deleted": "已刪除"
+    },
+    "typePopovers": {
+      "all": "顯示所有修訂。",
+      "regular": "僅顯示建立或修改文件時產生的修訂。",
+      "deleted": "僅顯示刪除文件時產生的「刪除修訂」。"
+    }
+  },
+  "pagination": {
+    "label": "分頁",
+    "title": "分頁顯示修訂，而不是捲動瀏覽"
+  },
+  "smallSampleWarning_other": "表格僅顯示部分結果。同時選取了集合和「全部」以外的類型時，只能看到前 {{count}} 筆結果。",
+  "columns": {
+    "id": "Id",
+    "collection": "集合",
+    "etag": "Etag",
+    "lastModified": "上次修改時間",
+    "flags": "旗標",
+    "shardNumber": "分片編號",
+    "deleteRevisionPopover": "「刪除修訂」只能在<br/><a>修訂資源回收筒檢視</a>中刪除"
+  },
+  "about": {
+    "intro": "此檢視顯示資料庫中每個文件的所有修訂。<br/>可以依<strong>集合</strong>或<strong>類型</strong>篩選修訂：",
+    "regularHeading": "<strong>一般修訂</strong>：",
+    "regularCreated": "每次修改文件時，都會為其建立一個一般修訂。",
+    "regularDeletable": "這些修訂可以直接在此檢視中刪除。<br/>修訂移除後，將不再保留在資料庫中，也不會在此檢視中列出。",
+    "deletedHeading": "<strong>已刪除的修訂</strong>：",
+    "deletedCreated": "刪除文件時，會為其建立一個「刪除修訂」。這些修訂也會在修訂資源回收筒檢視中列出。",
+    "deletedDeletableFrom": "「刪除修訂」可以透過以下方式刪除：",
+    "revisionsBinItem": "<a>修訂資源回收筒檢視</a>",
+    "binCleanerItem": "或使用<a>修訂資源回收筒清理器</a>設定自動刪除",
+    "caution": "刪除修訂時請謹慎，此操作無法復原。"
+  }
+}

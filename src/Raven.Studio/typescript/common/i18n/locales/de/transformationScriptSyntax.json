@@ -1,0 +1,48 @@
+{
+  "close": "Schließen",
+  "copySampleTitle": "Codebeispiel kopieren",
+  "sampleCopied": "Das Beispiel wurde in die Zwischenablage kopiert.",
+  "raven": {
+    "title": "Beispiele für RavenDB-ETL-Transformationsskripte",
+    "simple": "Einfaches Transformationsskript",
+    "counters": "Transformationsskript mit benutzerdefinierter Logik für Zähler",
+    "deletions": "Transformationsskript mit benutzerdefinierter Logik für das Löschen von Dokumenten"
+  },
+  "sql": {
+    "title": "Beispiel für ein SQL-ETL-Transformationsskript"
+  },
+  "snowflake": {
+    "title": "Beispiel für ein Snowflake-ETL-Transformationsskript"
+  },
+  "elasticsearch": {
+    "title": "Beispiel für ein Elasticsearch-ETL-Transformationsskript"
+  },
+  "olap": {
+    "title": "Beispiele für OLAP-ETL-Transformationsskripte",
+    "withPartitions": "Transformation mit Partitionen",
+    "withoutPartitions": "Transformation ohne Partitionen",
+    "partitionWithKey": "Partition mit Schlüssel",
+    "customPartition": "Partition mit benutzerdefinierter Partition"
+  },
+  "kafka": {
+    "title": "Beispiel für ein Kafka-ETL-Transformationsskript"
+  },
+  "rabbitMq": {
+    "title": "Beispiel für ein RabbitMQ-ETL-Transformationsskript",
+    "example": "Beispiel",
+    "loadToOption": "Option <em>loadTo</em>",
+    "targetExchange": "Ziel-Exchange",
+    "routingKey": "Routing Key",
+    "emptyDefault": "leer (Standard)"
+  },
+  "azureQueueStorage": {
+    "title": "Beispiel für ein Azure-Queue-Storage-ETL-Transformationsskript"
+  },
+  "amazonSqs": {
+    "title": "Beispiel für ein Amazon-SQS-ETL-Transformationsskript"
+  },
+  "embeddings": {
+    "title": "Beispiel für ein Skript zur Embeddings-Generierung",
+    "text": "Text"
+  }
+}

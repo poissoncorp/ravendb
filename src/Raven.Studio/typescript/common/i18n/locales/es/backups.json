@@ -1,0 +1,41 @@
+{
+  "restoreDatabase": {
+    "title": "Ir a la creación de una base de datos nueva a partir de una copia de seguridad",
+    "button": "Restaurar una base de datos desde una copia de seguridad"
+  },
+  "about": {
+    "backups": "Las <strong>copias de seguridad</strong> guardan tus datos en un momento concreto y permiten restaurar la base de datos a ese punto.",
+    "viewEnablesCreating": "Esta vista permite crear:",
+    "manualBackup": "<strong>Copia de seguridad manual</strong><br/>Crea una copia de seguridad puntual de esta base de datos.",
+    "periodicBackups": "<strong>Copias de seguridad periódicas</strong><br/>Define una tarea en curso que cree automáticamente copias de seguridad periódicas de esta base de datos según la programación definida.",
+    "docsLink": "Documentación - Copias de seguridad"
+  },
+  "manualBackup": {
+    "heading": "Copia de seguridad manual",
+    "createTitle": "Crear ahora una copia de seguridad de la base de datos",
+    "create": "Crear copia de seguridad",
+    "loadError": "No se pudieron cargar los datos: {{message}}",
+    "empty": "No se ha creado ninguna copia de seguridad manual",
+    "neverBackedUp": "Nunca se ha hecho una copia de seguridad",
+    "recentBackup": "Copia de seguridad reciente",
+    "type": "Tipo",
+    "backupType_Backup": "Copia de seguridad",
+    "backupType_Snapshot": "Instantánea",
+    "destinations": "Destinos",
+    "destinationLocal": "Local",
+    "noDestinations": "No se ha definido ningún destino",
+    "encrypted": "La copia de seguridad está cifrada",
+    "notEncrypted": "La copia de seguridad no está cifrada",
+    "nodeTitle": "Nodo del clúster que creó esta copia de seguridad"
+  },
+  "periodicBackup": {
+    "serverWideTasksTitle": "Ir a la vista de tareas a nivel de servidor",
+    "serverWideTasksLink": "Ir a la vista de tareas a nivel de servidor",
+    "heading_one": "Copia de seguridad periódica ({{count}})",
+    "heading_many": "Copias de seguridad periódicas ({{count}})",
+    "heading_other": "Copias de seguridad periódicas ({{count}})",
+    "createTitle": "Crear una tarea en curso de copia de seguridad periódica",
+    "create": "Crear copia de seguridad periódica",
+    "empty": "No se ha creado ninguna tarea de copia de seguridad periódica"
+  }
+}

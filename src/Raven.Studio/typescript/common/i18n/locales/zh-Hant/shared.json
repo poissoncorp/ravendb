@@ -1,0 +1,143 @@
+{
+  "responsibleNode": {
+    "preferredNodeTitle": "使用者為此工作偏好的節點",
+    "temporaryNodeTitle": "暫時負責此工作的叢集節點",
+    "hubNodeTitle": "為此 Sink 工作提供服務的 Hub 節點",
+    "clusterNodeTitle": "負責此工作的叢集節點",
+    "noNodeTitle": "目前沒有節點處理此工作",
+    "notAvailable": "不適用"
+  },
+  "taskNameTitle": "工作名稱：{{name}}",
+  "status": {
+    "taskState_Enabled": "已啟用",
+    "taskState_Disabled": "已停用",
+    "taskState_PartiallyEnabled": "部分啟用",
+    "taskState_None": "無",
+    "enable": "啟用",
+    "disable": "停用"
+  },
+  "actions": {
+    "detailsTitle": "按一下以檢視詳細資料",
+    "editTitle": "編輯工作",
+    "deleteTitle": "刪除工作"
+  },
+  "connectionString": {
+    "label": "連接字串",
+    "nameTitle": "連接字串名稱",
+    "notDefined": "此連接字串未定義。"
+  },
+  "destinationUrl": "目的地 URL",
+  "replicationMode": {
+    "both": "Hub 到 Sink 和 Sink 到 Hub",
+    "hubToSink": "Hub 到 Sink",
+    "sinkToHub": "Sink 到 Hub"
+  },
+  "emptyScriptsWarning": "以下指令碼未符合任何文件：{{scripts}}",
+  "operationConfirm": {
+    "title_enable": "即將<strong>啟用</strong>以下工作",
+    "title_disable": "即將<strong>停用</strong>以下工作",
+    "title_delete": "即將<strong>刪除</strong>以下工作",
+    "skipping_enable": "將略過已啟用的工作",
+    "skipping_disable": "將略過已停用的工作",
+    "disablingWarning_other": "請注意，<strong>停用</strong>工作會導致墓碑持續累積，直到重新啟用或刪除工作，從而增加磁碟空間占用。",
+    "disablingWarningWithSubscriptions": "請注意，<strong>停用</strong>所選工作（<strong>訂閱</strong>工作除外）會導致墓碑持續累積，直到重新啟用或刪除這些工作，從而增加磁碟空間占用。此警告不適用於訂閱工作。",
+    "submit_enable": "啟用",
+    "submit_disable": "停用",
+    "submit_delete": "刪除"
+  },
+  "operations": {
+    "toggleSuccess_enabled_other": "工作已啟用。",
+    "toggleSuccess_disabled_other": "工作已停用。",
+    "deleteSuccess_other": "工作已刪除。"
+  },
+  "addTask": {
+    "noMatch": "沒有符合篩選條件的工作",
+    "subscriptionLimit_cluster": "叢集已達到每個叢集允許的訂閱數量上限。",
+    "subscriptionLimit_database": "資料庫已達到每個資料庫允許的訂閱數量上限。",
+    "shardingNotSupported": "此工作不支援分片",
+    "categories": {
+      "ai": "AI",
+      "replication": "複寫",
+      "backups": "備份",
+      "subscriptions": "訂閱",
+      "etlHeader": "ETL（RavenDB ⇛ 目的地）",
+      "sink": "Sink",
+      "sinkHeader": "Sink（來源 ⇛ RavenDB）"
+    },
+    "tasks": {
+      "genAi": {
+        "title": "GenAI",
+        "description": "使用 LLM 分析並豐富文件。"
+      },
+      "embeddingsGeneration": {
+        "title": "嵌入生成",
+        "description": "根據文件內容自動產生嵌入。"
+      },
+      "externalReplication": {
+        "title": "外部複寫",
+        "description": "在另一個叢集的 RavenDB 資料庫中建立此資料庫的即時副本。"
+      },
+      "replicationHub": {
+        "title": "Replication Hub",
+        "description": "將文件複寫到不同叢集中其他 RavenDB 資料庫的多個 Replication Sink 工作，和/或從這些工作複寫文件。"
+      },
+      "replicationSink": {
+        "title": "Replication Sink",
+        "description": "連線到另一個 RavenDB 叢集中的中央 Replication Hub 以接收文件，也可以反向複寫。"
+      },
+      "periodicBackup": {
+        "title": "定期備份",
+        "description": "依設定的排程定期建立資料庫的備份或快照。"
+      },
+      "subscription": {
+        "title": "訂閱",
+        "description": "將符合預先定義查詢的文件分批傳送給用戶端處理。"
+      },
+      "ravenEtl": {
+        "description": "擷取並轉換所選的資料庫文件，然後寫入另一個 RavenDB 資料庫。"
+      },
+      "elasticSearchEtl": {
+        "description": "擷取並轉換所選文件中的資料，然後傳輸到 Elasticsearch 目的地。"
+      },
+      "kafkaEtl": {
+        "description": "擷取並轉換所選文件中的資料，然後傳送到 Kafka Topic。"
+      },
+      "sqlEtl": {
+        "description": "擷取並轉換所選文件中的資料，然後寫入關聯式資料庫。"
+      },
+      "snowflakeEtl": {
+        "description": "擷取並轉換所選文件中的資料，然後寫入 Snowflake 資料庫。"
+      },
+      "olapEtl": {
+        "description": "擷取並轉換所選文件中的資料，然後以 Parquet 檔案的形式匯出到指定的目的地。"
+      },
+      "rabbitMqEtl": {
+        "description": "擷取並轉換所選文件中的資料，然後傳送到 RabbitMQ Exchange。"
+      },
+      "azureQueueStorageEtl": {
+        "title": "Azure Queue Storage ETL",
+        "description": "擷取並轉換所選文件中的資料，然後傳送到 Azure Queue Storage。"
+      },
+      "amazonSqsEtl": {
+        "title": "Amazon SQS ETL",
+        "description": "擷取並轉換所選文件中的資料，然後傳送到 Amazon SQS 佇列。"
+      },
+      "kafkaSink": {
+        "title": "Kafka Sink",
+        "description": "接收並處理來自 Kafka Topic 的 JSON 訊息，以建立或刪除文件。"
+      },
+      "rabbitMqSink": {
+        "title": "RabbitMQ Sink",
+        "description": "接收並處理來自 RabbitMQ 佇列的 JSON 訊息，以建立或刪除文件。"
+      },
+      "azureServiceBusSink": {
+        "title": "Azure Service Bus Sink",
+        "description": "接收並處理來自 Azure Service Bus 佇列的 JSON 訊息，以建立或刪除文件。"
+      },
+      "cdcSink": {
+        "title": "CDC Sink",
+        "description": "接收關聯式資料庫的變更資料擷取串流，並將插入、更新和刪除作業套用到 RavenDB 中的文件。"
+      }
+    }
+  }
+}

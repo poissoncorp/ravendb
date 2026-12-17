@@ -1,0 +1,81 @@
+{
+    "heading_new": "Nouvelle tâche de sauvegarde à l'échelle du serveur",
+    "heading_edit": "Modifier la tâche de sauvegarde à l'échelle du serveur",
+    "licenseRestrictedTooltip": "Votre licence ne prend pas en charge cette fonctionnalité.<br /><a>Changez d'offre</a> pour y accéder.",
+    "cancelTitle": "Revenir à la vue des tâches à l'échelle du serveur",
+    "taskName": "Nom de la tâche",
+    "taskNamePlaceholder": "Saisissez un nom pour la tâche de sauvegarde à l'échelle du serveur",
+    "taskState": "État de la tâche",
+    "stateEnabled": "Activée",
+    "stateDisabled": "Désactivée",
+    "backupUploadMode": "Mode de téléversement de la sauvegarde",
+    "backupType": "Type de sauvegarde",
+    "backupTypePlaceholder": "Sélectionner un type de sauvegarde...",
+    "snapshotNotSupportedInSharded": "Le snapshot n'est pas pris en charge dans les <icon/> bases de données avec sharding",
+    "compressionAlgorithm": "Algorithme de compression",
+    "compressionLevel": "Niveau de compression",
+    "responsibleNodeTitle": "Activez pour définir un nœud responsable de la tâche",
+    "setResponsibleNode": "Définir un nœud responsable",
+    "excludeIndexesTitle": "Sauvegarder uniquement les définitions des index. Les index seront reconstruits à partir de ces définitions lors de la restauration.",
+    "excludeIndexes": "Exclure les données des index",
+    "excludeDatabases": {
+        "title": "Sélectionnez les bases de données à exclure de la sauvegarde à l'échelle du serveur",
+        "label": "Exclure des bases de données",
+        "placeholder": "Sélectionnez (ou saisissez) une base de données à exclure",
+        "add": "Ajouter la base de données",
+        "excludedHeading": "Bases de données exclues :",
+        "removeTitle": "Retirer la base de données",
+        "shardedTitle": "Le snapshot n'est pas pris en charge dans les bases de données avec sharding. Les bases de données avec sharding, existantes et nouvelles, seront exclues de cette tâche.",
+        "shardedExcluded": "Toutes les bases de données avec sharding listées ci-dessous sont <strong>automatiquement exclues</strong> car le snapshot n'est pas pris en charge"
+    },
+    "schedule": {
+        "heading": "Planification",
+        "full": "Complète",
+        "enableFull": "Activer la sauvegarde complète",
+        "incremental": "Incrémentielle",
+        "enableIncremental": "Activer la sauvegarde incrémentielle"
+    },
+    "retention": {
+        "heading": "Politique de rétention",
+        "limitByAge": "Limiter le nombre de sauvegardes selon leur ancienneté",
+        "minimumRetentionTime": "Durée de rétention minimale"
+    },
+    "encryption": {
+        "heading": "Chiffrement",
+        "encryptBackup": "Chiffrer la sauvegarde",
+        "allowUnencrypted": "Autoriser une sauvegarde non chiffrée pour une base de données chiffrée",
+        "currentKey": "Clé de chiffrement actuelle",
+        "currentKeyTitle": "Cette clé est actuellement utilisée",
+        "changeKey": "Changer la clé de chiffrement",
+        "keyConfigurationHeading": "Configuration de la clé de chiffrement",
+        "selectNewKeyHeading": "Sélectionner une nouvelle clé de chiffrement",
+        "keyUsageNote": "La clé de chiffrement définie dans cette section n'est utilisée que si la base de données sauvegardée <strong>n'est pas chiffrée</strong>.<br/>Si la base de données sauvegardée est <strong>chiffrée</strong>, la sauvegarde utilise la clé de la base de données elle-même."
+    },
+    "destinationDisabled": "La destination a été désactivée par l'administrateur",
+    "popovers": {
+        "bucketRequired": "Le bucket doit être créé manuellement pour que cette sauvegarde à l'échelle du serveur fonctionne.",
+        "storageContainerRequired": "Le conteneur de stockage doit être créé manuellement pour que cette sauvegarde à l'échelle du serveur fonctionne.",
+        "vaultRequired": "Le vault doit être créé manuellement pour que cette sauvegarde à l'échelle du serveur fonctionne.",
+        "testCredentials": "Vous pouvez utiliser le bouton « Tester les identifiants » pour vérifier son existence.",
+        "bucketNamingGuidelines": "Conventions de nommage des buckets"
+    },
+    "about": {
+        "serverWideTask": "La définition d'une <strong>tâche de sauvegarde à l'échelle du serveur</strong> crée une tâche de sauvegarde périodique en cours pour chaque base de données de votre cluster.",
+        "excludeItem": "Vous pouvez sélectionner des bases de données à exclure de la tâche.",
+        "configurationsItem": "Les paramètres de la tâche à l'échelle du serveur sont appliqués à la tâche de sauvegarde en cours créée pour chaque base de données.",
+        "configurationOptions": "Options de configuration disponibles :",
+        "backupTypeItem": "Personnalisez le type de sauvegarde (sauvegarde ou snapshot)",
+        "backupKindsItem": "Sélectionnez des sauvegardes complètes et/ou incrémentielles",
+        "retentionItem": "Définissez la durée de rétention des sauvegardes",
+        "destinationsItem": "Indiquez les destinations où seront stockés les fichiers de sauvegarde",
+        "encryptionItem": "Choisissez le chiffrement des données sauvegardées pour renforcer leur sécurité",
+        "inAddition": "De plus :",
+        "responsibleNodeItem": "Vous pouvez définir un nœud responsable de cette tâche.",
+        "disablingItem": "La désactivation de cette tâche désactive les tâches correspondantes de chaque base de données.",
+        "docsLink": "Documentation - Tâche de sauvegarde à l'échelle du serveur"
+    },
+    "featureAvailability": {
+        "serverWideBackups": "Sauvegardes à l'échelle du serveur",
+        "snapshotBackups": "Sauvegardes snapshot"
+    }
+}

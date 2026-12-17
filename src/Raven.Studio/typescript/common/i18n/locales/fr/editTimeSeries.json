@@ -1,0 +1,215 @@
+{
+    "zone_local": "Locale",
+    "zone_utc": "UTC",
+    "dateWithZone_local": "{{date}} (locale)",
+    "dateWithZone_utc": "{{date}}Z (UTC)",
+    "valueNumber": "Valeur n° {{index}}",
+    "aggregation": {
+        "first": "Premier",
+        "last": "Dernier",
+        "min": "Min",
+        "max": "Max",
+        "sum": "Somme",
+        "count": "Nombre"
+    },
+    "header": {
+        "goToDocument": "Accéder au document : {{documentId}}",
+        "timeSeriesLabel": "Série temporelle",
+        "rawData": "Il s'agit de données brutes",
+        "rawDataInfo": {
+            "rawData": "Les données ci-dessous sont des <strong>données brutes de série temporelle</strong>. Les entrées peuvent être modifiées.",
+            "aggregation": "Les données brutes peuvent être agrégées par période, selon la configuration de la vue <a>Paramètres des séries temporelles</a>."
+        },
+        "rollupData": "Données générées par les <a>politiques de séries temporelles</a>",
+        "rollupInfo": {
+            "notRawData": "Les données ci-dessous ne sont pas des données brutes.",
+            "rolledUp": "Chaque entrée est un <strong>rollup</strong> calculé pour une <strong>période précise</strong> définie par une <a>politique de série temporelle</a>.",
+            "availability": "Les rollups ne sont disponibles qu'une fois la période d'agrégation définie par la politique écoulée."
+        },
+        "moreThanFiveValues": "Les entrées de cette série temporelle ont plus de 5 valeurs. Aucune donnée ne sera générée par les <a>politiques de rollup.</a>"
+    },
+    "toolbar": {
+        "creatingNew": "<création en cours>",
+        "newEntryTitle": "Ajouter une entrée à la série temporelle {{name}}",
+        "newEntry": "Nouvelle entrée",
+        "toggleDropdown": "Afficher ou masquer la liste déroulante",
+        "addTimeSeries": "Ajouter une série temporelle",
+        "deleteButton_all": "Tout supprimer",
+        "deleteButton_range": "Supprimer la plage",
+        "deleteButton_selection": "Supprimer la sélection",
+        "timezoneTitle": "Fuseau horaire utilisé pour afficher les timestamps ci-dessous",
+        "timezone": "Fuseau horaire :",
+        "utcTitle": "Afficher les timestamps en UTC (tels que stockés)",
+        "localTitle": "Afficher les timestamps dans le fuseau horaire local de votre navigateur",
+        "filter": "Filtrer",
+        "plot": "Graphique",
+        "plotRawTitle": "Tracer la série temporelle en données brutes (sans regroupement)",
+        "plotRaw": "Données brutes",
+        "plotGrouped": {
+            "secondsTitle": "Tracer la série temporelle regroupée par seconde",
+            "seconds": "Regroupée par seconde",
+            "minutesTitle": "Tracer la série temporelle regroupée par minute",
+            "minutes": "Regroupée par minute",
+            "hoursTitle": "Tracer la série temporelle regroupée par heure",
+            "hours": "Regroupée par heure",
+            "daysTitle": "Tracer la série temporelle regroupée par jour",
+            "days": "Regroupée par jour",
+            "monthsTitle": "Tracer la série temporelle regroupée par mois",
+            "months": "Regroupée par mois",
+            "quartersTitle": "Tracer la série temporelle regroupée par trimestre",
+            "quarters": "Regroupée par trimestre",
+            "yearsTitle": "Tracer la série temporelle regroupée par année",
+            "years": "Regroupée par année"
+        },
+        "plotQueryName": "Série temporelle : {{name}} (ID du document : {{documentId}})"
+    },
+    "grid": {
+        "edit": "Modifier",
+        "editTitle": "Modifier l'élément",
+        "date_local": "Date (locale)",
+        "date_utc": "Date (UTC)",
+        "aggregatedValueNumber": "{{aggregation}} (valeur n° {{index}})",
+        "notAvailable": "n/d",
+        "tag": "Tag",
+        "empty": "Aucune entrée pour le moment."
+    },
+    "notFound": "Série temporelle introuvable : {{name}}",
+    "unableToFind": "Impossible de trouver la série temporelle nommée : {{name}}",
+    "deletedValues": "Valeurs de la série temporelle supprimées",
+    "filterBadge": {
+        "between_local": "Entre {{start}} - {{end}} (locale)",
+        "between_utc": "Entre {{start}} - {{end}} (UTC)",
+        "before_local": "Avant {{end}} (locale)",
+        "before_utc": "Avant {{end}} (UTC)",
+        "after_local": "Après {{start}} (locale)",
+        "after_utc": "Après {{start}} (UTC)",
+        "editTitle": "Modifier le filtre",
+        "clearTitle": "Effacer le filtre"
+    },
+    "filterModal": {
+        "title": "Filtrer la série temporelle",
+        "description": "Filtrer les points de données survenus entre les timestamps de début et de fin indiqués.",
+        "completeRange": "Complétez la plage pour appliquer le filtre.",
+        "apply": "Appliquer le filtre"
+    },
+    "rangePicker": {
+        "presets": {
+            "today": "Aujourd'hui",
+            "last3Days": "3 derniers jours",
+            "last7Days": "7 derniers jours",
+            "thisWeek": "Cette semaine",
+            "thisMonth": "Ce mois-ci",
+            "lastYear": "L'année dernière",
+            "untilToday": "Jusqu'à aujourd'hui",
+            "until3DaysAgo": "Jusqu'à il y a 3 jours",
+            "until7DaysAgo": "Jusqu'à il y a 7 jours",
+            "until30DaysAgo": "Jusqu'à il y a 30 jours",
+            "untilStartOfWeek": "Jusqu'au début de la semaine",
+            "untilStartOfMonth": "Jusqu'au début du mois",
+            "untilStartOfYear": "Jusqu'au début de l'année",
+            "sinceToday": "Depuis aujourd'hui",
+            "since3DaysAgo": "Depuis il y a 3 jours",
+            "since7DaysAgo": "Depuis il y a 7 jours",
+            "since30DaysAgo": "Depuis il y a 30 jours",
+            "sinceStartOfWeek": "Depuis le début de la semaine",
+            "sinceStartOfMonth": "Depuis le début du mois",
+            "sinceStartOfYear": "Depuis le début de l'année"
+        },
+        "timezone": "Fuseau horaire",
+        "mode": {
+            "between": "Entre",
+            "before": "Avant",
+            "after": "Après"
+        },
+        "startDate": "Date de début",
+        "endDate": "Date de fin",
+        "date": "Date",
+        "time": "Heure",
+        "endBeforeStart": "La date de fin doit être postérieure ou égale à la date de début.",
+        "summary": {
+            "between_local": "Inclut toutes les entrées entre le <strong>{{start}}</strong> et le <strong>{{end}}</strong> (heure locale).",
+            "between_utc": "Inclut toutes les entrées entre le <strong>{{start}}</strong> et le <strong>{{end}}</strong> (UTC).",
+            "before_local": "Inclut toutes les entrées antérieures au <strong>{{end}}</strong> (heure locale).",
+            "before_utc": "Inclut toutes les entrées antérieures au <strong>{{end}}</strong> (UTC).",
+            "after_local": "Inclut toutes les entrées postérieures au <strong>{{start}}</strong> (heure locale).",
+            "after_utc": "Inclut toutes les entrées postérieures au <strong>{{start}}</strong> (UTC)."
+        }
+    },
+    "datePicker": {
+        "previousMonth": "Mois précédent",
+        "month": "Mois",
+        "year": "Année",
+        "nextMonth": "Mois suivant"
+    },
+    "timePicker": {
+        "hour": "Heure",
+        "minute": "Min",
+        "second": "Sec",
+        "now": "Maintenant",
+        "apply": "Appliquer"
+    },
+    "deleteRangeModal": {
+        "title": "Supprimer la plage",
+        "description": "Supprimer définitivement tous les points de données de la plage indiquée dans <strong>{{name}}</strong>. Cette action est irréversible.",
+        "checkingCount": "Vérification du nombre d'entrées dans cette plage…",
+        "countFailed": "Impossible de déterminer le nombre d'entrées dans cette plage. Vous pouvez quand même supprimer, mais le nombre est inconnu.",
+        "emptyRange": "Aucune entrée dans cette plage : il n'y a rien à supprimer.",
+        "willBeDeleted_one": "<strong>{{formattedCount}} entrée</strong> sera supprimée.",
+        "willBeDeleted_many": "<strong>{{formattedCount}} entrées</strong> seront supprimées.",
+        "willBeDeleted_other": "<strong>{{formattedCount}} entrées</strong> seront supprimées.",
+        "tooManyToCount": "Cette plage contient trop d'entrées pour être comptées ici.",
+        "deleting": {
+            "between_local": "Vous supprimez les entrées du {{start}} au {{end}} (heure locale), bornes incluses.",
+            "between_utc": "Vous supprimez les entrées du {{start}} au {{end}} (UTC), bornes incluses.",
+            "upTo_local": "Vous supprimez toutes les entrées jusqu'au {{end}} inclus (heure locale).",
+            "upTo_utc": "Vous supprimez toutes les entrées jusqu'au {{end}} inclus (UTC).",
+            "from_local": "Vous supprimez toutes les entrées à partir du {{start}} (heure locale).",
+            "from_utc": "Vous supprimez toutes les entrées à partir du {{start}} (UTC).",
+            "all": "Vous supprimez toutes les entrées."
+        },
+        "narrowRange": "Réduisez la plage pour obtenir un nombre exact.",
+        "cannotBeUndone": "Cette action est irréversible.",
+        "completeRange": "Complétez la plage pour supprimer.",
+        "noEntries": "Aucune entrée dans cette plage.",
+        "deletingProgress": "Suppression…",
+        "deleteButton": "Supprimer la plage",
+        "deleteCount_one": "Supprimer {{formattedCount}} entrée",
+        "deleteCount_many": "Supprimer {{formattedCount}} entrées",
+        "deleteCount_other": "Supprimer {{formattedCount}} entrées"
+    },
+    "deleteDialog": {
+        "title": "Supprimer des entrées de série temporelle",
+        "deletingAll": "Vous supprimez <strong>toutes</strong> les entrées de la série temporelle <strong>{{name}}</strong>.",
+        "deletingSelection_one": "Vous supprimez <strong>{{formattedCount}}</strong> entrée de la série temporelle <strong>{{name}}</strong>.",
+        "deletingSelection_many": "Vous supprimez <strong>{{formattedCount}}</strong> entrées de la série temporelle <strong>{{name}}</strong>.",
+        "deletingSelection_other": "Vous supprimez <strong>{{formattedCount}}</strong> entrées de la série temporelle <strong>{{name}}</strong>."
+    },
+    "entry": {
+        "documentId": "ID du document",
+        "createIncremental": "Créer une série temporelle incrémentielle",
+        "incrementalInfo": {
+            "incremental": "Les <strong>séries temporelles incrémentielles</strong> permettent d'incrémenter ou de décrémenter des valeurs d'un delta.<br/>Le contenu total de la valeur est le contenu fusionné de tous les nœuds.",
+            "regular": "Avec les <strong>séries temporelles classiques</strong>, une valeur modifiée remplace la valeur actuelle."
+        },
+        "seriesName": "Nom de la série",
+        "seriesNamePlaceholder_incremental": "INC:Nom de la série temporelle",
+        "seriesNamePlaceholder_regular": "Nom de la série temporelle",
+        "timestamp": "Timestamp",
+        "timestampPlaceholder": "Saisissez le timestamp",
+        "localAddon": "(locale)",
+        "invalidDate": "Date non valide",
+        "tag": "Tag",
+        "tagPlaceholder": "Saisissez le tag (facultatif)",
+        "showValuesPerNode": "Afficher les valeurs par nœud",
+        "values": "Valeurs",
+        "removeValue": "Supprimer la valeur",
+        "totalValue": "Valeur totale",
+        "incrementBy": "Incrémenter de",
+        "node": "Nœud {{nodeTag}}",
+        "databaseId": "ID de la base de données : {{databaseId}}",
+        "addValue": "Ajouter une valeur",
+        "rollupNote": "Remarque : les valeurs de cette série temporelle résultent d'une politique de rollup prédéfinie.",
+        "rollupImpact": "La modification ou la suppression d'une valeur peut avoir un impact sur d'autres agrégations et requêtes.",
+        "tooManyValues": "Attention : les rollups ne sont pas créés pour une série temporelle dont une entrée a plus de 5 valeurs."
+    }
+}

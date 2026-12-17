@@ -1,0 +1,10 @@
+{
+    "heading_new": "Neuer benutzerdefinierter Sorter",
+    "heading_edit": "Benutzerdefinierten Sorter bearbeiten",
+    "cancelTitle": "Zurück zur Ansicht Benutzerdefinierte Sorter",
+    "loadFromFileTitle": "Benutzerdefinierten Sorter aus Datei hochladen",
+    "nameLabel": "Name des Sorters",
+    "namePlaceholder": "Namen des Sorters eingeben",
+    "codeLabel": "Code:",
+    "notFound": "Kein benutzerdefinierter Sorter mit diesem Namen gefunden: {{name}}"
+}

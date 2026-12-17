@@ -1,0 +1,151 @@
+{
+    "sharded": {
+        "featureNotAvailable": "この機能は利用できません",
+        "notAvailable": "SQL データベースから現在の RavenDB データベースへのドキュメントのインポートは、<icon/> シャーディングされたデータベースでは利用できません"
+    },
+    "title": "SQL データベースから現在の RavenDB データベースにドキュメントをインポート",
+    "newImport": {
+        "title": "新しいインポート構成を作成",
+        "databaseDriver": "SQL データベースのドライバー",
+        "mySqlDataDeprecated": "このコネクタは非推奨です。代わりに MySqlConnector が使用されます。ファクトリを MySqlConnector.MySqlConnectorFactory に更新してください。",
+        "connectionString": "接続文字列",
+        "syntax": "構文",
+        "connectionStringTitle": {
+            "msSql": "SQL Server の接続文字列",
+            "mySql": "MySQL サーバーの接続文字列",
+            "npgSql": "PostgreSQL の接続文字列",
+            "oracle": "Oracle Database の接続文字列"
+        },
+        "connectionStringPlaceholder": {
+            "msSql": "Microsoft SQL Server の完全な接続文字列を入力",
+            "mySql": "MySQL サーバーの完全な接続文字列を入力",
+            "npgSql": "PostgreSQL の完全な接続文字列を入力",
+            "oracle": "Oracle Database の完全な接続文字列を入力"
+        },
+        "includeDatabaseName": "接続文字列にデータベース名を含めてください。",
+        "advanced": "詳細設定",
+        "createNewImport": "新しいインポートを作成",
+        "testConnectionTitle": "接続文字列の接続をテストします",
+        "testConnection": "接続をテスト"
+    },
+    "advancedOptions": {
+        "title": "詳細オプション",
+        "pascalCase": "プロパティ名を <strong>PascalCase</strong> に変換する",
+        "trimSuffix": "プロパティ名から末尾の文字列を削除する:",
+        "detectManyToMany": "<strong>多対多</strong>のリレーションシップを検出する",
+        "includeUnsupported": "<strong>未対応</strong>のデータ型を含める",
+        "specifySchemas": "使用するスキーマを指定 <small>（カンマ区切り）</small>"
+    },
+    "testConnection": {
+        "success": "サーバーに接続しました",
+        "failed": "接続テストに失敗しました: {{error}}",
+        "details_hide": "詳細を非表示",
+        "details_show": "詳細を表示"
+    },
+    "continueMigration": {
+        "title": "既存の移行を続行",
+        "note": "注意: 移行ファイルをエクスポート済みの場合は、このオプションを使用します",
+        "selectFile": "ファイルを選択...",
+        "browse": "参照",
+        "continueWithFile": "構成ファイルを使って続行"
+    },
+    "errors": {
+        "parseJsonFailed": "JSON データを解析できませんでした",
+        "invalidFileFormat": "SQL 移行ファイルの形式が正しくありません"
+    },
+    "migration": {
+        "selectAllTitle": "すべて選択または選択解除",
+        "migrate_one": "{{formattedCount}} 個のテーブルを移行",
+        "migrate_other": "{{formattedCount}} 個のテーブルを移行",
+        "migrate_partial_one": "{{formattedCount}} 個のテーブルを移行（一部）",
+        "migrate_partial_other": "{{formattedCount}} 個のテーブルを移行（一部）",
+        "filterPlaceholder": "フィルター",
+        "filterTitle": "テーブルを絞り込み (Alt+/)",
+        "exportConfiguration": "構成をエクスポート",
+        "fullScreen": "全画面表示",
+        "exitFullScreen": "全画面表示を終了",
+        "settings": "設定"
+    },
+    "deselectAll": {
+        "title": "すべてのテーブルの選択を解除",
+        "message": "接続の整合性を保つため、アクションが<strong>「リンク」</strong>のすべての参照は<strong>「スキップ」</strong>に設定されます。<br/>続行しますか？",
+        "confirm": "参照を「スキップ」にして、すべて選択解除"
+    },
+    "table": {
+        "schema": "スキーマ",
+        "table": "テーブル",
+        "collection": "コレクション",
+        "filteringEnabled": "フィルターが有効です",
+        "filtering": "フィルター",
+        "transformEnabled": "変換スクリプトが有効です",
+        "transform": "変換",
+        "showIncomingLinks": "受信リンクを表示",
+        "filterTransform": "フィルター / 変換",
+        "duplicateProperties": "このドキュメントには重複したプロパティ名があります",
+        "documentId": "ドキュメント ID:"
+    },
+    "references": {
+        "primaryKey": "主キー",
+        "oneToMany": "一対多のリレーション",
+        "fromForeignKey": "外部キーから",
+        "navigateToReverse": "{{tableName}} テーブルの逆方向の参照に移動",
+        "foreignKey": "外部キー",
+        "manyToOne": "多対一のリレーション",
+        "fromPrimaryKey": "主キーから",
+        "inTable": "テーブル内",
+        "actions": {
+            "skip": "スキップ",
+            "link": "リンク",
+            "embed": "埋め込み"
+        },
+        "sqlKeys": "SQL キー",
+        "skipSqlKeys": "@sql-keys をスキップ",
+        "sqlKeysAsNestedProperty": "@sql-keys をドキュメントのネストされたプロパティに格納",
+        "sqlKeysInMetadata": "@sql-keys をドキュメントのメタデータに格納"
+    },
+    "hints": {
+        "tableNotIncluded": "<strong>{{tableName}}</strong> テーブルは現在含まれていません。",
+        "includeTable": "<button><strong>{{tableName}}</strong> を移行に含める</button><br />（リンクを作成する前に）",
+        "tableSelected": "テーブル {{tableName}} を選択しました",
+        "incomingLinks_one": "このテーブルには <strong>{{count}}</strong> 件の受信リンクがあります。",
+        "incomingLinks_other": "このテーブルには <strong>{{count}}</strong> 件の受信リンクがあります。",
+        "skipOrEmbed": "続行する前に、すべてを<em><strong>スキップ</strong></em>または<em><strong>埋め込み</strong></em>にしてください。",
+        "viewIncomingLinks": "<icon/> ボタンをクリックすると、受信リンクを表示できます",
+        "embeddedWithoutLinks": "テーブル <strong>{{tableName}}</strong> には受信リンクがなく、埋め込みになっています。",
+        "deselectSuggestion": "データの重複を避けるため、このテーブルの選択を解除できる可能性があります。",
+        "deselectTable": "{{tableName}} の選択を解除",
+        "tableDeselected": "テーブル {{tableName}} の選択を解除しました"
+    },
+    "pagination": {
+        "location": "{{page}} ページ目（テーブル {{start}}-{{end}} / 全 {{total}} 件）",
+        "location_filtered": "{{page}} ページ目（テーブル {{start}}-{{end}} / 全 {{total}} 件、フィルター適用中）"
+    },
+    "editTransform": {
+        "sqlTable": "SQL テーブル:",
+        "filterRecords": "ソーステーブルのレコードを絞り込む",
+        "sqlQuery": "SQL クエリ:",
+        "transformDocuments": "ドキュメントを変換する",
+        "transformScriptInfo": "変換スクリプトは JavaScript で記述します",
+        "script": "スクリプト:",
+        "testMode": "テストモード:",
+        "useFirstRecord": "クエリに一致する最初のレコードを使用",
+        "specifyPrimaryKeys": "使用する主キーの値を指定",
+        "test": "テスト",
+        "testResultTitle": "ドキュメント: {{documentId}}"
+    },
+    "settings": {
+        "batchSize": "バッチサイズ",
+        "batchSizePlaceholder": "移行のバッチサイズ",
+        "binaryToAttachments": "バイナリのカラムを添付ファイルに変換する",
+        "partialMigration": "部分的な移行",
+        "partialMigrationDescription": "テーブルごとのドキュメント数の<br />上限を設定します",
+        "maxRows": "処理する最大行数",
+        "maxRowsDescription": "SQL テーブルごと"
+    },
+    "referenceUsage": {
+        "title": "テーブルへの受信リンク参照",
+        "referencePath": "参照パス",
+        "action": "アクション"
+    },
+    "close": "閉じる"
+}

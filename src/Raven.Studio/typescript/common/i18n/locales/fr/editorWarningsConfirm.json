@@ -1,0 +1,9 @@
+{
+    "title": "Avertissements de {{name}}",
+    "intro": "Les avertissements détectés ci-dessous peuvent affecter les données de {{name}} :",
+    "locationIn": "Emplacement dans {{source}}",
+    "description": "Description",
+    "goToWarningTitle": "Accéder à l'avertissement dans l'éditeur {{source}}",
+    "location": "Ligne : {{line}}, colonne : {{column}}",
+    "saveAnyway": "Enregistrer quand même"
+}

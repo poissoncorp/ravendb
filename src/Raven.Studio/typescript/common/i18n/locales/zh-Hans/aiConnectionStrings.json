@@ -1,0 +1,16 @@
+{
+  "title": "AI 连接字符串",
+  "addButton": "添加",
+  "addButtonTitle": "添加连接字符串",
+  "empty": "没有连接字符串",
+  "loadError": "无法加载连接字符串",
+  "about": {
+    "intro": "在此视图中，可定义和管理 AI 模型服务的连接字符串。",
+    "reuse": "每个连接字符串指定连接特定提供商所需的详细信息，可在数据库中的多个 <a>AI 任务</a>之间复用。",
+    "supportedProviders": "支持的提供商包括：",
+    "docsLink": "帮助文档 - AI 连接字符串"
+  },
+  "featureAvailability": {
+    "ai": "AI"
+  }
+}

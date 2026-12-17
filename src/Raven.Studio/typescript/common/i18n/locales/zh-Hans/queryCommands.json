@@ -1,0 +1,6 @@
+{
+  "killFailed": "无法终止查询",
+  "errorQueryingIndex": "查询索引时出错",
+  "indexNotFound": "未找到索引",
+  "incorrectSyntax": "查询命令语法不正确"
+}

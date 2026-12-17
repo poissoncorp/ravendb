@@ -1,0 +1,30 @@
+{
+    "certificate": {
+        "cnRequired": "证书必须至少包含一个 CN 或使用者可选名称。"
+    },
+    "continueSetup": {
+        "invalidNodesConfiguration": "zip 文件中的节点配置无效"
+    },
+    "domain": {
+        "invalidCharacters": "域名只能包含 A-Z、a-z、0-9 和 '-'",
+        "invalidHyphen": "域名不能以 '-' 开头或结尾",
+        "taken": "域名已被占用。"
+    },
+    "ip": {
+        "localhostOnDocker": "在 Docker 中运行时不允许使用 localhost IP 地址",
+        "urlNotAllowed": "请输入有效的 IP 地址或主机名，而不是 URL"
+    },
+    "node": {
+        "reservedTag": "该标签为保留标签。",
+        "upperCaseTag": "节点标签只能包含大写字母。",
+        "externalIpRequired": "地址包含主机名或 0.0.0.0 时，必须填写此字段",
+        "hostnameRequired": "必填",
+        "ipRequired": "请为此节点至少指定一个 IP"
+    },
+    "setup": {
+        "packageText_zipOnly": "安装向导只会为外部安装创建安装包，不会修改当前服务器。",
+        "packageText_unsecured": "安装向导将设置当前服务器。仅在配置了多个节点时才会创建安装包。",
+        "packageText_secure": "安装向导将创建安装包，并设置当前服务器。",
+        "nodeRequired": "至少需要一个节点"
+    }
+}

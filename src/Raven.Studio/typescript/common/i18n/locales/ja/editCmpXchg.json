@@ -1,0 +1,54 @@
+{
+ "clone": "複製",
+ "atomicGuardWarning": "この Compare Exchange 項目は <strong>Atomic Guard</strong> として使用されています (プレフィックス <code>rvn-atomic/</code> で識別されます)。<br />手動で編集すると、ドキュメントの同時実行の保証が損なわれる可能性があります。<br />詳細は <a href='{{url}}' target='_blank'>Atomic Guard のヘルプ</a>を参照してください。",
+ "externalChange": "値が Studio の外部で変更されました。",
+ "clickToRefresh": "ここをクリックして更新します。",
+ "reloadConfirm": "Compare Exchange 項目を再読み込みしますか？",
+ "key": {
+  "label": "キー",
+  "info": "データベース内で一意の識別子です",
+  "placeholder": "Compare Exchange キーを入力",
+  "backslashNotAllowed": "キーにバックスラッシュは使用できません",
+  "atomicGuardPrefixReserved": "プレフィックス「rvn-atomic/」は Atomic Guard 用に RavenDB が予約しています"
+ },
+ "value": {
+  "label": "値",
+  "info": "キーに関連付けられた値です。"
+ },
+ "anyJsonInfo": "数値、文字列、配列、または有効な JSON オブジェクトを指定できます。",
+ "metadata": {
+  "label": "メタデータ",
+  "info": "メタデータはキーに関連付けられます。ドキュメントのメタデータと同様です。",
+  "expirationInfo": "<strong>Compare Exchange 項目の有効期限</strong>の設定に使用できます。",
+  "expiresFieldInfo": "<i>@expires</i> フィールドを設定すると、有効期限を予約できます。",
+  "expiresExample": "例: <code>{{example}}</code>",
+  "add": "メタデータを追加",
+  "removeTitle": "Compare Exchange 項目からメタデータを削除"
+ },
+ "raftIndex": {
+  "label": "Raft インデックス",
+  "versionInfo": "Raft インデックスは <strong>Compare Exchange 項目のバージョン</strong>を示します。",
+  "concurrencyInfo": "同時実行制御に使われます。"
+ },
+ "editor": {
+  "copyTitle": "メタデータをクリップボードにコピー",
+  "copy": "コピー",
+  "format": "整形",
+  "expand": "展開",
+  "collapse": "折りたたむ",
+  "toggleNewLines": "改行の表示を切り替え",
+  "copied_Value": "値をクリップボードにコピーしました",
+  "copied_Metadata": "メタデータをクリップボードにコピーしました",
+  "formatFailed": "JSON を整形できませんでした",
+  "invalidJson_Value": "値の内容が有効な JSON 式ではありません",
+  "invalidJson_Metadata": "メタデータの内容が有効な JSON 式ではありません"
+ },
+ "saveSucceeded": "キー {{key}} の Compare Exchange 項目を保存しました",
+ "saveFailed": "Compare Exchange 項目を保存できませんでした。保存はインデックス {{index}} で呼び出されましたが、キー {{key}} のインデックスは {{currentIndex}} です。",
+ "deleteConfirm": {
+  "title_single": "Compare Exchange 項目を削除しますか？",
+  "title_multiple": "Compare Exchange 項目を削除しますか？",
+  "subTitle": "次のキーの Compare Exchange 項目を削除します:",
+  "subTitleMultiple_other": "次のキーの <strong>{{count}}</strong> 件の Compare Exchange 項目を削除します:"
+ }
+}

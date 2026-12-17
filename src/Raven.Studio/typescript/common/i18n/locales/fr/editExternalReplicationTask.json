@@ -1,0 +1,56 @@
+{
+    "licenseRestricted": "Votre licence ne prend pas en charge cette fonctionnalité.<br /><a href='{{upgradeUrl}}' target='_blank'>Passez à une offre supérieure</a> pour y accéder.",
+    "heading_new": "Nouvelle réplication externe",
+    "heading_edit": "Modifier la réplication externe",
+    "cancelTitle": "Revenir à la vue des tâches en cours",
+    "taskName": "Nom de la tâche",
+    "taskNamePlaceholder": "Saisissez un nom descriptif pour la tâche de réplication (facultatif)",
+    "taskState": "État de la tâche",
+    "stateEnabled": "Activée",
+    "stateDisabled": "Désactivée",
+    "delayTimeTitle": "Activez pour définir un délai pour la tâche",
+    "setDelayTime": "Définir un délai de réplication",
+    "delayTime": "Délai",
+    "responsibleNodeTitle": "Activez pour définir un nœud responsable pour la tâche",
+    "responsibleNodeNotSupportedSharded": "Non pris en charge dans les bases de données avec sharding",
+    "setResponsibleNode": "Définir un nœud responsable",
+    "createNewConnectionString": "Créer une chaîne de connexion RavenDB",
+    "connectionString": {
+        "label": "Chaîne de connexion",
+        "noneDefinedTitle": "Aucune chaîne de connexion n'a été définie",
+        "select": "Sélectionner une chaîne de connexion",
+        "destinationDb": "Base de données de destination :",
+        "noneDefinedYet": "Aucune chaîne de connexion n'a encore été définie"
+    },
+    "testConnection": {
+        "success": "Connexion au nœud établie",
+        "failed": "Échec du test de connexion !",
+        "details_hide": "masquer les détails",
+        "details_show": "afficher les détails",
+        "aboutError": "À propos de cette erreur",
+        "endpoints": "Chaque serveur RavenDB expose un endpoint HTTP et un endpoint TCP. Le premier sert à l'administration du système et aux requêtes REST des clients, le second aux communications entre serveurs et aux communications client-serveur avancées.",
+        "tcpAfterHttp": "Le test de connexion ne vérifie l'endpoint TCP qu'après une connexion HTTP réussie.",
+        "httpSucceeded": "Le serveur actuel a pu se connecter au serveur voulu via HTTP, mais n'a pas réussi à s'y connecter via TCP.",
+        "httpFailed": "Le serveur actuel n'a pas pu se connecter au nœud voulu via HTTP.",
+        "pleaseVerify": "Vérifiez que :",
+        "urlCorrect": "L'URL est correcte",
+        "machinesRunning": "RavenDB et la machine cible sont tous deux en cours d'exécution",
+        "noFirewall": "Aucun paramètre de pare-feu, sur l'une ou l'autre machine, ne bloque l'accès à cette URL",
+        "noNetworkConfig": "Aucune configuration réseau n'empêche la communication"
+    },
+    "about": {
+        "task": "Planifiez une tâche de <strong>réplication externe</strong> pour disposer d'une copie en direct de vos données dans une autre base de données RavenDB, située dans un autre cluster.",
+        "failoverItem": "Cette copie peut servir de solution de basculement si le cluster source est indisponible.",
+        "whatIsReplicated": "Ce qui est répliqué :",
+        "documentsItem": "Les documents et leurs données associées (pièces jointes, révisions, compteurs, séries temporelles) sont répliqués.",
+        "clusterItemsItem": "Les éléments du serveur et du cluster (p. ex. index, identités, éléments Compare Exchange, définitions des tâches en cours, etc.) ne sont pas répliqués.",
+        "taskDefinition": "La définition de la tâche comprend :",
+        "connectionStringItem": "Une chaîne de connexion vers la base de données de destination, contenant les URL des serveurs du cluster cible.",
+        "delayItem": "Un délai facultatif pour la réplication des données.",
+        "responsibleNodeItem": "Un nœud responsable de cette tâche peut être défini.",
+        "docsLink": "Documentation - Réplication externe"
+    },
+    "featureAvailability": {
+        "externalReplication": "Réplication externe"
+    }
+}

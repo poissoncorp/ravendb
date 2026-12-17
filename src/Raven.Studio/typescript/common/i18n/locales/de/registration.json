@@ -1,0 +1,47 @@
+{
+  "title": {
+    "register": "Lizenz registrieren",
+    "replace": "Lizenz ersetzen",
+    "expired": "Lizenz abgelaufen",
+    "renew": "Lizenz verlängern"
+  },
+  "close": "Schließen",
+  "currentLicenseId": "Aktuelle Lizenz-ID",
+  "daysLeftToRegister_one": "Noch <strong class=\"text-warning\">{{count}}</strong> Tag für die Registrierung",
+  "daysLeftToRegister_other": "Noch <strong class=\"text-warning\">{{count}}</strong> Tage für die Registrierung",
+  "error": {
+    "invalid": "Ungültige Lizenz",
+    "invalidWithMessage": "Ungültige Lizenz: {{message}}",
+    "expired": "Die Lizenz ist abgelaufen.",
+    "expiredOn": "Die Lizenz ist am {{date}} UTC {{icon}} abgelaufen."
+  },
+  "selectOption": "Wählen Sie eine der folgenden Optionen aus:",
+  "renew": {
+    "title": "Lizenz verlängern",
+    "description": "Klicken Sie, um die aktuelle Lizenz zu verlängern.<br>Das Ablaufdatum der Lizenz wird verschoben.",
+    "sent": "Die verlängerte Lizenz wurde gesendet an: <strong class=\"text-info\">{{email}}</strong><br/>Das neue Ablaufdatum ist: <strong class=\"text-info\">{{date}}</strong>",
+    "buttonTitle_sent": "Die verlängerte Lizenz finden Sie in Ihrem E-Mail-Postfach.",
+    "buttonTitle_notSent": "Lizenz verlängern",
+    "button": "Verlängern"
+  },
+  "forceUpdate": {
+    "title": "Aktualisierung erzwingen",
+    "description": "Klicken Sie, um das für Sie festgelegte neue Ablaufdatum zu übernehmen.",
+    "buttonTitle": "Neues Ablaufdatum übernehmen",
+    "button": "Erzwingen"
+  },
+  "submitLicense": {
+    "title": "Lizenz übermitteln",
+    "pasteRenewedKey": "Fügen Sie den verlängerten Lizenzschlüssel aus der E-Mail ein und klicken Sie auf „Übermitteln“.",
+    "obtainNewLicense": "<strong><a target=\"_blank\" href=\"{{url}}\">Neue Lizenz erwerben.</a></strong><br>Sie haben bereits eine? Fügen Sie Ihren Lizenzschlüssel unten ein und klicken Sie auf „Übermitteln“.",
+    "pasteKeyAfterRenew": "Fügen Sie hier den verlängerten Lizenzschlüssel ein, den Sie nach dem Klick auf „Verlängern“ per E-Mail erhalten.",
+    "licenseKeyPlaceholder": "z. B.\n{{sample}}"
+  },
+  "connectionToLicenseServer": "Verbindung zum Lizenzserver:",
+  "licenseServerUnreachable": "Der RavenDB-Lizenzserver unter <code>api.ravendb.net</code> ist nicht erreichbar.<br>{{exception}}",
+  "checkConnectionTitle": "Verbindung prüfen",
+  "submitTitle": "Neue Lizenz übermitteln",
+  "submit": "Übermitteln",
+  "dismissForOneDay": "Für 1 Tag ausblenden",
+  "licenseRegistered": "Ihre Lizenz wurde registriert. Vielen Dank, dass Sie sich für RavenDB entschieden haben."
+}

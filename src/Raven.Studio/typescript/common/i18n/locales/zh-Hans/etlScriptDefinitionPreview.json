@@ -1,0 +1,13 @@
+{
+  "title": "ETL 脚本定义预览",
+  "taskType": "任务类型：",
+  "taskName": "任务名称：",
+  "transformationName": "转换名称：",
+  "collections": "集合：",
+  "collectionsTitle": "被转换的集合",
+  "allCollections": "所有集合",
+  "transformationScript": "转换脚本：",
+  "noTransformScript": "尚未定义转换脚本，文档将不经修改直接发送。",
+  "transformScript": "转换脚本：",
+  "close": "关闭"
+}

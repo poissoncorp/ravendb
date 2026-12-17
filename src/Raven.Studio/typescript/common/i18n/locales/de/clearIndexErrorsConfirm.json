@@ -1,0 +1,13 @@
+{
+  "title_all": "Fehler ALLER Indizes löschen?",
+  "title_single": "Indexfehler löschen?",
+  "title_multiple": "Indexfehler löschen?",
+  "subTitle_all": "Die Fehler werden für ALLE Indizes gelöscht",
+  "subTitle_single": "Sie löschen die Fehler dieses Index:",
+  "subTitleMultiple_one": "Sie löschen die Fehler von <strong>{{count}}</strong> Index:",
+  "subTitleMultiple_other": "Sie löschen die Fehler von <strong>{{count}}</strong> Indizes:",
+  "errorStateInfo": "Die aktuellen Indexierungsfehler werden gelöscht,<br />ein Index im Zustand „Fehler“ wird dadurch jedoch nicht in den Zustand „Normal“ zurückversetzt.",
+  "clearButton": "Indexfehler löschen",
+  "clearSucceeded": "Die Indexierungsfehler wurden gelöscht.",
+  "clearFailed": "Die Indexfehler konnten nicht gelöscht werden ({{failed}} von {{total}} fehlgeschlagen)."
+}

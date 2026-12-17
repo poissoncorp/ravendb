@@ -1,0 +1,9 @@
+{
+    "heading_new": "Neuer benutzerdefinierter Analyzer",
+    "heading_edit": "Benutzerdefinierten Analyzer bearbeiten",
+    "cancelTitle": "Zurück zur Ansicht Benutzerdefinierte Analyzer",
+    "loadFromFileTitle": "Benutzerdefinierten Analyzer aus Datei hochladen",
+    "nameLabel": "Name des Analyzers",
+    "namePlaceholder": "Namen des Analyzers eingeben",
+    "codeLabel": "Code:"
+}

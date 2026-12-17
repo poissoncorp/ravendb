@@ -1,0 +1,77 @@
+{
+  "heading_new": "Novo RabbitMQ Sink",
+  "heading_edit": "Editar RabbitMQ Sink",
+  "licenseRestricted": "Sua licença atual não oferece suporte a este recurso.<br /><a href='{{upgradeUrl}}' target='_blank'>Faça upgrade do plano</a> para ter acesso.",
+  "cancelTitle": "Voltar para a tela de tarefas em andamento",
+  "taskName": "Nome da tarefa",
+  "taskNamePlaceholder": "Informe um nome descritivo para a tarefa de RabbitMQ Sink (opcional)",
+  "taskState": "Estado da tarefa",
+  "stateEnabled": "Ativada",
+  "stateDisabled": "Desativada",
+  "responsibleNodeTitle": "Ative para definir um nó responsável pela tarefa",
+  "responsibleNodeNotSupportedSharded": "Sem suporte em bancos de dados com sharding",
+  "setResponsibleNode": "Definir nó responsável",
+  "createNewConnectionString": "Criar uma nova string de conexão do RabbitMQ",
+  "connectionString": {
+    "label": "String de conexão",
+    "noneDefinedTitle": "Nenhuma string de conexão foi definida",
+    "select": "Selecione uma string de conexão",
+    "noneDefinedYet": "Nenhuma string de conexão foi definida ainda"
+  },
+  "testConnection": {
+    "title": "Testar a conexão da nova string de conexão",
+    "button": "Testar conexão",
+    "success": "Conexão com o servidor RabbitMQ estabelecida",
+    "failed": "O teste de conexão falhou.",
+    "details_hide": "ocultar detalhes",
+    "details_show": "mostrar detalhes"
+  },
+  "scripts": {
+    "heading": "Scripts",
+    "add": "Adicionar script",
+    "empty": "Nenhum script foi definido.",
+    "nameTitle": "Nome do script",
+    "queues": "Filas:",
+    "queuesTitle": "Filas de origem",
+    "editTitle": "Editar script",
+    "deleteTitle": "Excluir script"
+  },
+  "editScript": {
+    "name": "Nome:",
+    "namePlaceholder": "Informe o nome do script",
+    "script": "Script:",
+    "syntax": "Sintaxe",
+    "queuePlaceholder": "Informe o nome da fila",
+    "addQueue": "Adicionar fila",
+    "queuesSelected": "Nomes das filas de origem:",
+    "removeQueueTitle": "Remover fila",
+    "saveTitle_add": "Adicionar este script",
+    "saveTitle_update": "Atualizar este script",
+    "add": "Adicionar",
+    "update": "Atualizar",
+    "openTestAreaTitle": "Clique para abrir a área de teste",
+    "testScript": "Testar script"
+  },
+  "test": {
+    "message": "Mensagem:",
+    "jsonFormat": "(formato JSON)",
+    "test": "Testar",
+    "closeTestArea": "Fechar área de teste",
+    "hint": "Informe a <strong>mensagem</strong> usada no teste e clique em <strong>Testar</strong>",
+    "put": "Gravados",
+    "loaded": "Carregados",
+    "deleted": "Excluídos",
+    "debugOutput": "Saída de depuração"
+  },
+  "about": {
+    "task": "Defina uma tarefa em andamento de <strong>RabbitMQ Sink</strong> para consumir e processar as mensagens recebidas de filas do RabbitMQ.",
+    "scripts": "Adicione um ou mais <strong>scripts</strong> que carregam, gravam (Put) ou excluem documentos no RavenDB com base nas mensagens recebidas:",
+    "taskDefinitionItem": "Na definição da tarefa:<br/>defina a string de conexão.",
+    "scriptDefinitionItem": "Na definição do script:<br/>defina a fila do RabbitMQ em que o script se inscreverá.<br/>É possível testar o script para ver os documentos resultantes.",
+    "jsonItem": "As mensagens recebidas devem estar somente em JSON.",
+    "notIdle": "Um banco de dados com uma tarefa de RabbitMQ Sink definida NÃO ficará inativo,<br/>o que garante o processamento contínuo das mensagens recebidas."
+  },
+  "featureAvailability": {
+    "rabbitMqSink": "RabbitMQ Sink"
+  }
+}

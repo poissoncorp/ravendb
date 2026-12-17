@@ -1,0 +1,11 @@
+{
+    "timeElapsed": "已用時間：",
+    "index": "索引：",
+    "processed": "已處理：",
+    "processingSpeed": "處理速度：",
+    "docsPerSecond": "{{speed}} 個文件/秒",
+    "estimatedTimeLeft": "預計剩餘時間：",
+    "query": "查詢：",
+    "operationFailed": "作業失敗！",
+    "copyErrorMessage": "複製錯誤訊息"
+}

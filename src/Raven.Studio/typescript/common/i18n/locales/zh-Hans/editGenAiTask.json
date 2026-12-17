@@ -1,0 +1,363 @@
+{
+  "about": {
+    "intro": "可配置 <strong>GenAI 任务</strong>，使用 <strong>LLM</strong> 分析并丰富文档。<br/>任务可根据 AI 生成的内容自动更新现有文档或创建新文档。",
+    "configurationIncludes": "任务配置包括：",
+    "aiServiceAndModel": "<strong>AI 服务和模型：</strong><br/>选择一个<a>连接字符串</a>，它定义要连接的 AI 提供商和模型。",
+    "defineModelInput": "定义模型输入：",
+    "contextObjects": "<strong>上下文对象</strong><br/>提供脚本，为源集合中的每个文档创建上下文对象。这些对象将作为模型的输入对象。",
+    "prompt": "<strong>提示词</strong><br/>定义发送给模型的指令。<br/>它将应用于每个上下文对象。",
+    "jsonSchema": "<strong>JSON Schema</strong><br/>指定模型应生成的输出对象的预期格式。<br/>每个输入的上下文对象都会返回一个输出对象。",
+    "handleModelOutput": "<strong>处理模型输出：</strong><br/>提供“更新脚本”，用于处理模型返回的每个输出对象。<br/>可根据生成的结果修改现有文档，或按需创建新文档。",
+    "testing": "<strong>测试：</strong><br/>可在任何阶段使用任意源文档测试任务定义。<br/>使用 Playground 提供自定义上下文对象和/或模型输出，<br/>在保存任务前预览完整流程。",
+    "ongoingProcessing": "<strong>持续处理：</strong><br/>任务启用后，所选集合中的任何文档发生修改，<br/>都会触发任务从模型获取内容并应用更新脚本。",
+    "overviewDocsLink": "帮助文档 - GenAI 任务概述",
+    "createTaskDocsLink": "帮助文档 - 创建 GenAI 任务"
+  },
+  "featureAvailability": {
+    "genAi": "GenAI"
+  },
+  "steps": {
+    "progress_other": "已完成 {{count}}/{{total}} 步",
+    "basic": "配置基本设置",
+    "context": "生成上下文对象",
+    "modelInput": "定义提示词和 JSON Schema",
+    "updateScript": "提供更新脚本",
+    "summary": "检查任务配置"
+  },
+  "footer": {
+    "cancelTitle": "取消配置并返回任务列表。",
+    "back": "上一步",
+    "next": "下一步"
+  },
+  "basic": {
+    "title": "配置 GenAI 任务的基本设置",
+    "intro": "配置 GenAI 任务，使用 LLM 分析并丰富文档。<br/>此步骤中定义的连接字符串将用于连接所选模型。",
+    "taskName": "任务名称",
+    "taskNamePlaceholder": "我的任务",
+    "identifier": "标识符",
+    "identifierInfo": "任务的唯一标识符。<br/>在源文档元数据中用于保存一个哈希数组，其中每个唯一哈希对应一次模型请求。<br/><br/>未指定时，将根据任务名称自动生成。",
+    "regenerateIdentifierTitle": "点击根据任务名称生成标识符",
+    "regenerateIdentifier": "重新生成",
+    "taskState": "任务状态",
+    "stateEnabled": "已启用",
+    "stateDisabled": "已禁用",
+    "encryptedDatabase": "数据库 <strong>{{databaseName}}</strong> 已加密",
+    "allowNonEncryptedChannel": "允许在未加密的通信通道上运行任务",
+    "maxConcurrency": "最大并发数",
+    "maxConcurrencyInfo": "同时发送给模型的最大请求数（默认：{{defaultMaxConcurrency}}）。<br/>每个请求包含：一个上下文对象、提示词和 JSON Schema。",
+    "useStartingPoint": "使用指定的起点",
+    "sendDocumentsFrom": "发送文档的起点",
+    "startingPointBeginningOfTime": "最早时间",
+    "startingPointLatestDocument": "最新文档",
+    "changeVectorPlaceholder": "输入 Change Vector，从该位置开始发送文档",
+    "nextBatchStartingPoint": "下一批的起点<small>（只读）</small>",
+    "testConnectionInfo": "测试与指定连接字符串的连接。",
+    "selectConnectionToTest": "请选择要测试的连接字符串。",
+    "testConnection": "测试连接"
+  },
+  "context": {
+    "title": "生成上下文对象",
+    "intro": "此步骤中生成的上下文对象将作为模型的输入。<br/>每个上下文对象会与下一步中定义的提示词和 JSON Schema 一起，在单独的请求中发送。<br/>可使用 Playground，在示例文档上测试上下文生成脚本。",
+    "sourceCollection": "源集合",
+    "sourceCollectionInfo": "选择作为任务文档来源的集合。",
+    "script": "上下文生成脚本",
+    "scriptInfo": "在此脚本中使用 <code>ai.genContext</code>，从源文档生成<strong>上下文对象</strong>。<br/>每个上下文对象将作为单独的输入传给模型。",
+    "testDisabledNoDocument": "要测试上下文生成脚本，请在 Playground 中选择或提供示例文档。",
+    "testInfo": "点击在示例文档上测试上下文生成脚本。<br/>生成的上下文对象将显示在结果窗格中。",
+    "test": "测试上下文",
+    "testFailed": "无法创建上下文对象"
+  },
+  "model": {
+    "title": "定义提示词和 JSON Schema",
+    "intro": "此步骤中定义的提示词和 Schema，将与上一步生成的每个上下文对象一起作为模型的输入。<br/>可使用 Playground，测试模型对该输入的输出。",
+    "prompt": "提示词",
+    "promptInfo": "定义发送给模型的指令。<br/>它将应用于上一步生成的每个上下文对象。",
+    "aiAssistSuccess": "AI 已根据你的输入和前面步骤的信息优化了提示词。",
+    "queryToolsTitle": "定义查询工具",
+    "queryToolsInfo": "定义 LLM 可用于从数据库检索数据的查询。<br/><br/>这些查询由智能体在后台执行，LLM 不会直接访问数据库。",
+    "queryTools": "查询工具",
+    "addQueryTool": "添加查询工具",
+    "enableTracing": "启用对话文档",
+    "enableTracingInfo": "开启后，GenAI 任务、LLM 与后台运行的智能体之间的内部交互（包括查询调用和响应）将作为对话文档存储在 <code>@conversations</code> 集合中。<br/><br/>文档 ID 将以 GenAI 任务 ID 为前缀。",
+    "setTracingExpiration": "设置对话文档的过期时间",
+    "setTracingExpirationInfo": "开启后可设置对话文档的保留时长。",
+    "testDisabledNoContexts": "要测试模型输出，请先在上一步生成上下文对象，或在编辑模式下在此输入自定义上下文对象。",
+    "testInfo": "点击使用组合输入（上下文对象、提示词和 Schema）测试模型输出。<br/>生成的输出对象将显示在结果窗格中。",
+    "test": "测试模型"
+  },
+  "queryTool": {
+    "title": "配置查询工具",
+    "toolName": "工具名称",
+    "toolNamePlaceholder": "例如 GetOrdersByCountryAndCompany",
+    "description": "描述",
+    "descriptionPlaceholder": "在此描述中，向 LLM 说明应在何时触发此查询。\n示例 1：使用此查询从数据库中检索按目的国家和公司过滤的 Order 文档。\n示例 2：使用此查询对与客户订单中商品相似的产品执行语义搜索。",
+    "query": "查询",
+    "queryInfo": "定义 LLM 可用于从数据库检索数据的查询。<br/><br/>可使用上一步定义的上下文对象中作为属性公开的参数来过滤查询。如果查询使用了上下文对象中未定义的参数，则必须在下方的“示例参数对象”中手动声明。",
+    "testQueryTitle": "点击在 Studio 的查询视图中测试此查询",
+    "testQuery": "测试查询",
+    "queryPlaceholder": "// 输入将针对数据库运行的查询。\n// 可以查询现有的静态索引，也可以使用动态查询。例如：\n// 示例 1：from \"Orders\" where ShipTo.Country == $country\" and Company == $company\"\n// 示例 2：from \"Products\" where vector.search(embedding.text(Name), $searchTerm, $similarityLevel)\n\n// 使用参数（如 $country）时，如果它已在上下文对象（来自上一步）中定义为属性，\n// 其值将取自生成的上下文。\n// 否则，必须在下方的“示例参数对象”部分手动定义该参数。",
+    "sampleObjectLabel": "示例参数对象",
+    "sampleObjectInfo": "提供一个 JSON 对象，定义 LLM 请求智能体执行此查询工具时应提供的参数。<br/><br/>此对象不会直接发送给模型，RavenDB 会用它生成 JSON Schema，再将该 Schema 发送给模型。",
+    "sampleObjectPlaceholder": "{\n    // \"ParamName\": \"给 LLM 的指令\",\n    // ... \n    // \"ParamName\" 是查询中需要 LLM 提供值的参数名称。\n    // 值（\"给 LLM 的指令\"）是自然语言指令，告诉 LLM 在此字段中应提供什么值。\n}\n点击 (?) 图标可查看示例。",
+    "parametersSchemaLabel": "参数 JSON Schema",
+    "advancedSettings": "高级设置",
+    "allowModelQueries": "允许模型查询",
+    "allowModelQueriesInfo": "为 True 时，模型可根据自己的判断按需执行此查询。<br/><br/>为 False 时，模型不能调用此查询（除非作为初始上下文的一部分执行）。<br/><br/>为“默认”时，使用服务器默认值。",
+    "selectTrueOrFalse": "选择 True 或 False",
+    "defaultPlaceholder": "默认",
+    "trueOption": "True",
+    "falseOption": "False",
+    "override": "覆盖",
+    "addToInitialContext": "添加到初始上下文",
+    "addToInitialContextInfo": "为 True 时，将在构建初始上下文时执行查询，并将结果提供给模型。<br/><br/>为 False 时，不会为初始上下文执行该查询。<br/><br/>为“默认”时，使用服务器默认值。"
+  },
+  "update": {
+    "title": "提供更新脚本",
+    "intro": "此步骤中提供的“更新脚本”将根据模型输出对象的内容修改源文档。<br/>可使用 Playground，在示例源文档上测试脚本的效果。",
+    "updateScript": "更新脚本",
+    "updateScriptInfo": "提供脚本，根据模型的响应更新源文档。<br/>在脚本中可引用 <code>$input</code>（上下文对象）和 <code>$output</code>（模型的响应对象）。",
+    "testDisabledNoDocument": "要测试更新脚本，请在 Playground 中选择或提供示例文档。",
+    "testDisabledNoContexts": "要测试更新脚本，请先在“生成上下文对象”步骤中生成上下文对象，或在编辑模式下输入自定义上下文对象。",
+    "testDisabledNoModelOutputs": "要测试更新脚本，请先在上一步生成模型输出对象，或在编辑模式下在此输入自定义输出对象。",
+    "testDisabledCountMismatch": "要测试更新脚本，上下文对象与模型输出对象的数量必须相同。",
+    "testInfo": "点击测试更新脚本。<br/>更新后的示例源文档将显示在结果窗格中。",
+    "test": "测试更新脚本"
+  },
+  "playground": {
+    "title": "Playground",
+    "titleInfo": "使用 Playground 选择或输入示例内容，以测试此配置步骤的结果。",
+    "expand": "展开",
+    "collapse": "折叠",
+    "documentTab": "文档",
+    "documentTabInactiveInfo": "所选文档对此步骤的测试没有影响。<br/><br/>测试使用上下文对象（在上一个 Playground 步骤中生成，或在此自定义）以及提示词和 JSON Schema。",
+    "contextTab": "上下文输入",
+    "modelOutputTab": "模型输出",
+    "modelOutputTabInactiveInfo": "此配置不会为当前步骤提供任何额外的上下文。",
+    "editMode": "编辑模式",
+    "editModeInfo": "在“编辑模式”下，可随意修改 Playground 中的内容。<br/>请注意，在此模式下对内容所做的任何更改都不会保存到原始元素。",
+    "editModeConfirm": {
+      "title": "即将进入 Playground 编辑模式",
+      "message": "在 Playground 编辑模式下，可随意修改所选内容。<br/>请注意，在此模式下对内容所做的任何更改都不会保存到原始元素。",
+      "confirm": "进入编辑模式"
+    },
+    "documentInfo": "在此 Playground 区域，可选择文档来测试上下文生成脚本的结果，并查看生成的上下文对象。<br/>可选择现有文档，也可手动输入新文档（编辑模式）。",
+    "selectDocument": "从源集合中选择文档",
+    "selectDocumentPlaceholder": "例如 Posts/01",
+    "enterDocumentManually": "或手动输入文档",
+    "selectedDocument": "已选文档：<strong>{{documentId}}</strong>",
+    "resetSelection": "重置选择",
+    "contextInfo": "此 Playground 区域显示上一步生成的上下文对象。<br/>也可在编辑模式下手动输入自定义上下文对象。<br/>然后可根据组合输入（上下文对象，以及此步骤中定义的提示词和 Schema）测试模型的响应。",
+    "forceReprocess": "强制重新处理",
+    "forceReprocessInfo": "启用后，即使示例文档和上下文对象（来自 Playground）以及提示词和 JSON Schema（来自任务定义）都没有变化，点击“测试模型”也会向模型发送测试请求。",
+    "addContextObject": "添加上下文对象",
+    "modelOutputInfo": "此 Playground 区域显示上一步生成的模型输出对象。<br/>也可在编辑模式下手动输入自定义输出对象。<br/>然后可测试“更新脚本”对第一个 Playground 步骤中所选文档的影响。",
+    "addOutputObject": "添加输出对象"
+  },
+  "testResults": {
+    "contextTitle": "上下文测试结果",
+    "rerun": "重新运行测试",
+    "close": "关闭",
+    "noResults": "无结果",
+    "modelTitle": "模型测试结果",
+    "tokensUsed": "已用 Token：{{tokens}}",
+    "updateScriptTitle": "更新脚本测试结果",
+    "testResult": "测试结果",
+    "splitView": "拆分视图",
+    "originalDocument": "原始文档",
+    "modifiedDocument": "修改后的文档"
+  },
+  "objectList": {
+    "empty": "空列表",
+    "contextObjectId": "上下文对象 ID",
+    "modelOutputObjectId": "模型输出对象 ID",
+    "modelOutputCached": "模型输出已缓存。可<button>启用“强制重新处理”</button>后再次测试，查看结果。"
+  },
+  "reasoning": {
+    "title": "推理",
+    "role_system": "角色：system",
+    "role_user": "角色：user",
+    "role_assistant": "角色：assistant",
+    "toolCall": "工具调用：{{name}}",
+    "parametersFilledByLlm": "LLM 填写的参数",
+    "results_other": "结果：{{count}}"
+  },
+  "attachments": {
+    "title": "附件",
+    "seeAttachments_other": "查看附件（{{formattedCount}}）",
+    "someNotFound": "部分附件未找到。",
+    "columns": {
+      "name": "名称",
+      "source": "来源",
+      "type": "类型",
+      "data": "数据"
+    }
+  },
+  "summary": {
+    "title": "检查任务配置",
+    "intro": "此步骤汇总了任务配置。<br/>保存任务前，请检查所有设置。",
+    "edit": "编辑",
+    "basicSettings": "基本设置",
+    "taskName": "任务名称",
+    "taskState": "任务状态",
+    "responsibleNode": "负责节点",
+    "connectionString": "连接字符串",
+    "maxConcurrency": "最大并发数",
+    "contextInput": "上下文输入",
+    "sourceCollection": "源集合",
+    "contextGenerationScript": "上下文生成脚本",
+    "promptAndSchema": "提示词和 Schema",
+    "prompt": "提示词",
+    "sampleObject": "示例对象",
+    "jsonSchema": "JSON Schema",
+    "queryTools": "查询工具",
+    "conversationDocuments": "对话文档",
+    "enabled": "已启用",
+    "disabled": "已禁用",
+    "conversationDocumentsExpiration": "对话文档过期时间",
+    "documentUpdate": "文档更新",
+    "updateScript": "更新脚本",
+    "reprocessAll": "重新处理所有文档",
+    "reprocessAllInfo": "启用后，任务将尝试重新处理源集合中的所有文档。<br/><br/>注意：如果文档元数据中的哈希与当前任务配置生成的哈希完全一致，则不会重新处理该文档。",
+    "back": "返回",
+    "show": "显示",
+    "collapse": "折叠"
+  },
+  "samples": {
+    "samplePromptTab": "示例提示词",
+    "sampleObjectTab": "示例对象",
+    "sampleSchemaTab": "示例 Schema",
+    "contextScript": {
+      "generateTitle": "生成上下文对象",
+      "generateDescription": "遍历源文档，为每一项生成一个上下文对象。",
+      "attachmentsTitle": "带附件",
+      "attachmentsDescription": "将文档附件（图像、文本文件）附加到生成的上下文对象。"
+    },
+    "prompt": {
+      "spamDetectionTitle": "垃圾内容检测提示词"
+    },
+    "sampleObject": {
+      "responseTitle": "示例响应对象",
+      "responseDescription": "模型应返回的对象的结构。"
+    },
+    "updateScript": {
+      "updateSourceTitle": "更新源文档",
+      "updateSourceDescription": "根据模型输出采取行动：删除垃圾评论，并将它们归档到单独的集合中。"
+    },
+    "jsonSchema": {
+      "title": "示例 JSON Schema",
+      "description": "将发送给模型的 Schema，描述预期的响应对象。"
+    },
+    "queryParameters": {
+      "queryTitle": "查询参数",
+      "queryDescription": "告诉 LLM 每个查询参数应提供什么值。",
+      "vectorSearchTitle": "向量搜索参数",
+      "vectorSearchDescription": "语义搜索查询的参数。",
+      "noParametersTitle": "无参数",
+      "noParametersDescription": "查询不带参数时，使用空对象。"
+    },
+    "queryParametersSchema": {
+      "title": "参数 JSON Schema",
+      "description": "根据示例参数对象生成的 Schema。"
+    }
+  },
+  "methods": {
+    "contextObjects": {
+      "category": "上下文对象",
+      "genContext": "根据传入的 <code>ctx</code> 对象生成一个上下文对象。每个上下文对象都会作为单独的请求发送给模型，因此每个希望模型处理的项调用一次。<code>ctx</code> 必须是普通对象，不要传入 <code>null</code> 或数组。返回该上下文项，因此可以在其后链式附加附件。<strong>仅限上下文生成脚本。</strong>",
+      "withText": "将 <code>data</code> 作为 <code>text/plain</code> 附加到上下文对象。返回该上下文项，因此可以链式调用。<code>data</code> 必须是字符串或 <code>null</code>。<strong>仅限上下文生成脚本。</strong>",
+      "withPng": "将 <code>data</code> 作为 <code>image/png</code> 附加。可使用 <code>loadAttachment()</code> 返回的附件引用、Base64 编码的字符串或 <code>null</code>。用于向支持视觉的模型发送图像。<strong>仅限上下文生成脚本。</strong>",
+      "withJpeg": "将 <code>data</code> 作为 <code>image/jpeg</code> 附加。直接提供的字符串必须是 Base64 编码。<strong>仅限上下文生成脚本。</strong>",
+      "withWebp": "将 <code>data</code> 作为 <code>image/webp</code> 附加。直接提供的字符串必须是 Base64 编码。<strong>仅限上下文生成脚本。</strong>",
+      "withGif": "将 <code>data</code> 作为 <code>image/gif</code> 附加。直接提供的字符串必须是 Base64 编码。<strong>仅限上下文生成脚本。</strong>",
+      "withPdf": "将 <code>data</code> 作为 <code>application/pdf</code> 附加。直接提供的字符串必须是 Base64 编码。适合将整个文档发送给模型，而不必先提取文本。<strong>仅限上下文生成脚本。</strong>"
+    },
+    "scriptInput": {
+      "category": "脚本输入",
+      "sourceDocument": "源文档。在上下文生成脚本中，它是用来构建上下文对象的文档；在更新脚本中，它是正在修改的文档，对它所做的任何更改都会被保存。",
+      "input": "产生此模型响应的上下文对象，即传给 <code>ai.genContext()</code> 的内容。可用它将响应对应回文档中的相应部分。<strong>仅限更新脚本。</strong>",
+      "output": "模型的响应，已解析为符合上一步所定义 JSON Schema 的对象。<strong>仅限更新脚本。</strong>"
+    },
+    "attachments": {
+      "category": "源文档附件",
+      "loadAttachment": "加载源文档的附件，以便传给某个 <code>AIContextItem</code> 附件方法。在 GenAI 任务中，缺失的附件会解析为空附件而不是抛出异常，因此附件为可选时，请先用 <code>hasAttachment()</code> 检查。<strong>仅限上下文生成脚本。</strong>",
+      "hasAttachment": "返回源文档是否有此名称的附件。比较时不区分大小写。<strong>仅限上下文生成脚本。</strong>",
+      "getAttachments": "返回源文档的附件元数据（<code>Name</code>、<code>ContentType</code>、<code>Hash</code>、<code>Size</code>），没有附件时返回空数组。不接受参数。<strong>仅限上下文生成脚本。</strong>",
+      "getRevisionsCount": "返回源文档的修订数量。不接受参数。<strong>仅限上下文生成脚本。</strong>"
+    },
+    "documents": {
+      "category": "文档操作",
+      "id": "返回文档对象的 ID。对源文档使用 <code>id(this)</code>，也可传入脚本中可用的任何文档变量，例如 <code>load()</code> 返回的文档。",
+      "getMetadata": "返回文档的元数据，例如 <code>@id</code>、<code>@collection</code>、<code>@last-modified</code>。",
+      "lastModified": "以 JavaScript 毫秒数（自 Unix 纪元起，UTC）返回文档的最后修改时间。",
+      "load": "按 ID 加载相关文档，以便使用其字段。传入 ID 数组可一次加载多个文档。文档不存在时返回 <code>undefined</code>。",
+      "loadPath": "加载由另一个文档中的路径所引用的文档，例如 <code>\"Comments[].AuthorId\"</code>。",
+      "cmpxchg": "返回存储在 Compare Exchange 键下的值，不存在时返回 <code>null</code>。",
+      "put": "创建或覆盖文档，并返回其 ID。传入以 <code>/</code> 结尾的 ID，可获得由服务器生成的标识符。<strong>仅限更新脚本</strong>：上下文生成脚本以只读方式运行，调用会抛出 <em>\"Cannot make modifications in readonly context\"</em>。",
+      "del": "删除文档，并返回该文档是否存在。<strong>仅限更新脚本</strong>：上下文生成脚本以只读方式运行，调用会抛出 <em>\"Cannot make modifications in readonly context\"</em>。",
+      "archiveAt": "安排文档在指定的 UTC 时间归档。<strong>仅限更新脚本。</strong>"
+    },
+    "counters": {
+      "category": "计数器操作（在 GenAI 脚本中只读）",
+      "getCounters": "返回源文档的计数器名称（从其元数据中读取），没有计数器时返回空数组。不接受参数。<strong>仅限上下文生成脚本。</strong>",
+      "hasCounter": "返回源文档是否有此名称的计数器。<strong>仅限上下文生成脚本。</strong>",
+      "counter": "返回计数器的值，计数器不存在时返回 <code>null</code>。两种脚本中均可用。",
+      "counterRaw": "返回计数器在各节点上的值，而不是汇总后的总数。两种脚本中均可用。"
+    },
+    "timeSeries": {
+      "category": "时间序列（在 GenAI 脚本中只读）",
+      "getTimeSeries": "返回源文档的时间序列名称（从其元数据中读取）。文档没有时间序列时返回 <code>false</code>。不接受参数。<strong>仅限上下文生成脚本。</strong>",
+      "hasTimeSeries": "返回源文档是否有此名称的时间序列。<strong>仅限上下文生成脚本。</strong>",
+      "getEntries": "返回时间序列条目，可选择限定范围。两种脚本中均可用。",
+      "getStats": "返回时间序列的 <code>Start</code>、<code>End</code> 和 <code>Count</code> 统计信息。两种脚本中均可用。"
+    },
+    "strings": {
+      "category": "字符串处理",
+      "startsWith": "返回字符串是否以给定前缀开头，不区分大小写。",
+      "endsWith": "返回字符串是否以给定后缀结尾，不区分大小写。",
+      "regex": "返回字符串是否匹配正则表达式。在服务器端计算，超时时间可配置。",
+      "format": "将字符串中的 <code>{0}</code>、<code>{1}</code> 等占位符替换为给定的参数。"
+    },
+    "arraysAndObjects": {
+      "category": "数组和对象",
+      "map": "将对象或数组的每个值投影为一个数组。调用 <code>mapFunction</code> 时传入 <code>(value, key)</code>，可选的 <code>context</code> 将成为其 <code>this</code>。"
+    },
+    "math": {
+      "category": "数学运算",
+      "min": "按 RavenDB 的比较规则，返回两个值中较小的一个。",
+      "max": "按 RavenDB 的比较规则，返回两个值中较大的一个。"
+    },
+    "spatial": {
+      "category": "空间",
+      "distance": "返回两点之间的大圆距离。<code>units</code> 可以是 <code>\"kilometers\"</code>、<code>\"miles\"</code> 或 <code>\"cartesian\"</code>，最后一个返回普通的笛卡尔距离。"
+    },
+    "conversion": {
+      "category": "转换和日期",
+      "scalarToRawString": "按存储的原样读取字段，不经过 RavenDB 的自动类型转换，适用于希望原样传给模型的日期字符串。",
+      "convertJsTimeToTimeSpanString": "将以毫秒为单位的时长转换为 .NET <code>TimeSpan</code> 字符串，例如 <code>\"00:05:00\"</code>。",
+      "convertToTimeSpanString": "根据刻度数或各个时间分量生成 .NET <code>TimeSpan</code> 字符串。",
+      "compareDates": "比较两个日期或将其相减。<code>operationType</code> 可以是 <code>\"Subtract\"</code>、<code>\"GreaterThan\"</code>、<code>\"GreaterThanOrEqual\"</code>、<code>\"LessThan\"</code>、<code>\"LessThanOrEqual\"</code>、<code>\"Equal\"</code> 或 <code>\"NotEqual\"</code>。",
+      "toStringWithFormat": "使用可选的 .NET 格式字符串和区域性设置，格式化日期、数字、布尔值或日期字符串，例如 <code>\"yyyy-MM-dd\"</code>。第二个参数可以是格式，也可以是区域性设置。"
+    },
+    "crypto": {
+      "category": "加密方法",
+      "randomUuid": "返回随机的 RFC 4122 版本 4 UUID。",
+      "getRandomValues": "用加密强度的随机值填充给定的类型化数组，并返回该数组。",
+      "getRandomValuesBase64": "返回指定数量的随机字节，以 Base64 编码。",
+      "digest": "返回 <code>data</code> 的 Base64 哈希。<code>algorithm</code> 可以是 <code>\"SHA-256\"</code>、<code>\"SHA-384\"</code> 或 <code>\"SHA-512\"</code>。异步的 <code>crypto.subtle.digest</code> 不可用。",
+      "sign": "使用 <code>key</code> 返回 <code>data</code> 的 Base64 HMAC 签名。",
+      "verify": "验证由 <code>crypto.sign</code> 生成的 Base64 HMAC 签名。",
+      "encryptAesGcm": "使用 AES-GCM 加密 <code>data</code>，并返回 Base64 密文。异步的 <code>crypto.subtle.encrypt</code> 不可用。",
+      "decryptAesGcm": "解密 AES-GCM 密文。<code>outputType</code> 可以是 <code>\"string\"</code>、<code>\"raw\"</code> 或 <code>\"buffer\"</code>。"
+    },
+    "debugging": {
+      "category": "调试",
+      "output": "将消息写入测试输出。可与<strong>测试上下文</strong>或 Playground 配合使用，查看脚本的执行情况。"
+    }
+  },
+  "validation": {
+    "sampleObjectOrSchemaRequired": "必须提供“示例响应对象”或“JSON Schema”",
+    "schemaRegenerationRequired": "示例对象已修改。请重新生成 JSON Schema，使其与新的示例对象结构一致",
+    "toolNameFormat": "工具名称只能包含字母、数字、下划线和连字符",
+    "toolNameUnique": "工具名称必须唯一"
+  }
+}

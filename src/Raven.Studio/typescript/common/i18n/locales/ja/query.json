@@ -1,0 +1,233 @@
+{
+  "title": "クエリ",
+  "syntax": "構文",
+  "asteriskWarning": "クエリに <strong>*.*</strong> が含まれています。<strong>*:*</strong> の間違いではありませんか？",
+  "runFailed": "クエリを実行できませんでした",
+  "durationMs": "{{duration}} ms",
+  "durationBelowOneMs": "<1 ms",
+  "save": {
+    "namePlaceholder": "クエリ名",
+    "buttonTitle": "指定した名前でクエリを保存",
+    "saveEllipsis": "保存...",
+    "alreadyExists": "クエリ {{name}} はすでに存在します",
+    "overwriteQuestion": "既存のクエリを上書きしますか？",
+    "no": "いいえ",
+    "overwrite": "上書き",
+    "saved": "クエリを保存しました"
+  },
+  "savedQueries": {
+    "loadTitle": "保存したクエリを読み込む",
+    "button": "クエリを読み込む",
+    "preview": "クエリのプレビュー",
+    "name": "名前:",
+    "load": "読み込む",
+    "select": "クエリを選択",
+    "filterPlaceholder": "フィルター",
+    "filterTitle": "保存したクエリを名前でフィルター",
+    "deleteTitle": "クエリ",
+    "deleteConfirm": "クエリ「{{name}}」を削除しますか？",
+    "recentQuery": "最近のクエリ",
+    "recentQueryFor": "最近のクエリ ({{name}})"
+  },
+  "settings": {
+    "title": "設定",
+    "cacheEnabled": "キャッシュを有効にする",
+    "disableAutoIndex": "新しい自動インデックスを作成しない",
+    "storedFieldsOnly": "保存されたインデックスフィールドのみ表示する",
+    "rawEntries_documents": "一致するドキュメントではなく、インデックスの生のエントリを表示する",
+    "rawEntries_results": "インデックスの結果ではなく、インデックスの生のエントリを表示する",
+    "ignoreLimit": "インデックスのクエリサイズの上限を無視する",
+    "projectionBehavior": "プロジェクションの動作"
+  },
+  "abort": {
+    "button": "クエリを中止",
+    "confirmTitle": "クエリを中止しますか？",
+    "confirmMessage": "実行中のクエリを中止しますか？"
+  },
+  "results": {
+    "title": "結果",
+    "rawOutputTitle": "生の出力を表示",
+    "noResults": "結果が見つかりませんでした。",
+    "noStoredFields": "インデックス <strong>{{name}}</strong> には保存されたフィールドがありません。",
+    "indexEntryPreview": "インデックスエントリのプレビュー",
+    "staleIndex": "インデックスがステイルです。一部の結果が表示されていない可能性があります。",
+    "dataChanged": "データが変更されました。結果に重複や最新でないエントリが含まれている可能性があります。",
+    "refresh": "更新",
+    "fanOutWarning": "RQL で <code>DISTINCT</code> または Fanout インデックスと一緒に <code>LIMIT</code> や <code>OFFSET</code> を使用すると、ページングが予期しない結果になることがあります。<a href=\"{{url}}\" target=\"_blank\">詳細を見る</a>"
+  },
+  "spatial": {
+    "showingFirst_other": "最初の {{formattedCount}} 件の結果を地図に表示しています。",
+    "loadMore": "さらに読み込む",
+    "loadFailed": "空間検索の結果を取得できませんでした。",
+    "reload": "再読み込み",
+    "streetsMap": "道路地図",
+    "topographyMap": "地形図",
+    "popupDocument": "ドキュメント: {{id}}",
+    "pointFields": "ポイントフィールド:",
+    "polygons": "ポリゴン",
+    "circles": "円",
+    "attribution": "© {{link}} の貢献者"
+  },
+  "index": {
+    "dropdown": "インデックス「{{name}}」",
+    "allDocuments": "すべてのドキュメント",
+    "view": "インデックスを表示",
+    "edit": "インデックスを編集",
+    "explainTitle": "このインデックスがクエリに使用された理由を表示します",
+    "explain": "このインデックスが使用された理由を表示",
+    "explainUnavailable": "動的インデックスでのみ利用できます",
+    "termsTitle": "インデックスのタームへ移動",
+    "terms": "インデックスのタームを表示",
+    "performanceTitle": "インデックスのパフォーマンスへ移動",
+    "performance": "インデックスのパフォーマンス",
+    "visualizer": "MapReduce ビジュアライザー",
+    "visualizerUnavailable": "Map-Reduce インデックスでのみ利用できます",
+    "notFound": "インデックスが見つかりませんでした",
+    "notFoundOrRecentQuery": "インデックスまたは最近のクエリが見つかりませんでした: {{name}}"
+  },
+  "summary": {
+    "collection": "コレクション",
+    "usedToGetResults_cached": "を使用して、キャッシュされた結果を <strong>{{duration}}</strong> で取得しました",
+    "usedToGetResults_fresh": "を使用して、結果を <strong>{{duration}}</strong> で取得しました",
+    "storedFieldsOnly": "。<strong>保存されたインデックスフィールド</strong>のみを表示しています。",
+    "rawIndexEntries": "。<strong>インデックスの生のエントリ</strong>を表示しています。",
+    "timingsInfo": "<a target=\"_blank\" href=\"{{url}}\">クエリのタイミング</a>を含めると、タイミングの詳細を表示できます"
+  },
+  "deleteDocuments": {
+    "buttonTitle": "クエリに一致するすべてのドキュメントを削除",
+    "button": "ドキュメントを削除",
+    "unselectItems": "ドキュメントを削除する前に、すべての項目の選択を解除してください",
+    "mapIndexesOnly": "Map インデックス (カウンターや時系列に定義されていないもの) でのみ利用できます",
+    "dialogTitle": "クエリに一致するドキュメントを削除しますか？",
+    "noDocumentsTitle": "削除するドキュメントがありません",
+    "deleting": "削除対象:",
+    "documentsFrom_other": "件のドキュメント、取得元:",
+    "matchingQuery": "これらのドキュメントは次のクエリに一致します:",
+    "noMatchingDocuments": "次のクエリに一致するドキュメントはありません:",
+    "success": "ドキュメントを削除しました",
+    "failed": "ドキュメントを削除できませんでした: {{message}}"
+  },
+  "stats": {
+    "buttonTitle": "クエリの統計を表示",
+    "button": "統計",
+    "title": "クエリの統計",
+    "totalResults": "結果の合計:",
+    "status": "状態",
+    "stale": "ステイル",
+    "upToDate": "最新",
+    "duration": "所要時間:",
+    "index": "インデックス:",
+    "etag": "ETag:",
+    "close": "閉じる"
+  },
+  "export": {
+    "buttonTitle": "クエリ結果を CSV/JSON としてエクスポート",
+    "button": "ファイルにエクスポート",
+    "format": "形式",
+    "columns": "列",
+    "allColumns": "すべて",
+    "visibleColumns": "表示中のもの",
+    "export": "エクスポート"
+  },
+  "display": {
+    "buttonTitle": "結果に表示するドキュメントのフィールドを選択",
+    "button": "表示",
+    "collapseResults": "結果を折りたたむ",
+    "expandResults": "結果を展開"
+  },
+  "plot": {
+    "selectionLabel": "選択範囲",
+    "buttonTitle": "時系列データをプロット",
+    "button": "時系列をプロット"
+  },
+  "tabs": {
+    "results": "結果",
+    "spatialMap": "空間マップ",
+    "includesRevisions": "Includes (リビジョン)",
+    "includes": "Includes ({{name}})",
+    "explanations": "説明",
+    "queryPlan": "クエリプラン",
+    "highlight": "Highlight ({{fieldName}})",
+    "timings": "タイミング"
+  },
+  "explanations": {
+    "columns": {
+      "show": "表示",
+      "showTitle": "詳細な説明を表示",
+      "id": "ID",
+      "explanation": "説明"
+    },
+    "detailsTitle": "説明: {{id}}"
+  },
+  "revisions": {
+    "columns": {
+      "show": "表示",
+      "showTitle": "リビジョンのプレビューを表示",
+      "revision": "リビジョン",
+      "sourceDocument": "ソースドキュメント",
+      "lastModified": "最終更新日時",
+      "changeVector": "Change Vector"
+    },
+    "detailsTitle": "リビジョン項目"
+  },
+  "plan": {
+    "range": "範囲: {{low}} ; {{high}}",
+    "boosting": "Boosting:",
+    "boostFactor": "(係数: {{factor}})",
+    "boostingTitle_true": "Boosting: 有効",
+    "boostingTitle_false": "Boosting: 無効",
+    "boostingTitleWithFactor_true": "Boosting: 有効 (係数: {{factor}})",
+    "boostingTitleWithFactor_false": "Boosting: 無効 (係数: {{factor}})",
+    "count": "件数: {{value}}",
+    "countApproximate": "件数: 約 {{value}}",
+    "countUnknown": "件数: <unknown>",
+    "field": "フィールド:",
+    "comparer": "比較子 #{{index}}:",
+    "comparerOrder_ascending": "順序: 昇順",
+    "comparerOrder_descending": "順序: 降順",
+    "fieldType": "フィールドの型: {{fieldType}}",
+    "iteratorDirection_backward": "イテレーターの方向: 後方",
+    "iteratorDirection_forward": "イテレーターの方向: 前方",
+    "order_ascending": "順序: 昇順",
+    "order_descending": "順序: 降順",
+    "operationType": "操作の種類: {{operationName}}"
+  },
+  "timings": {
+    "useLogScale": "対数目盛を使用",
+    "cached": "キャッシュされたタイミングを使用中"
+  },
+  "timeSeries": {
+    "tab": "時系列 - {{documentId}}",
+    "tabDocuments_other": "時系列 - {{count}} 件のドキュメント",
+    "graphFor": "時系列グラフ:",
+    "tableFor": "時系列テーブル:",
+    "connectPoints": "ポイントを結ぶ",
+    "legend": "凡例",
+    "valueName": "値 #{{number}}",
+    "localTimeZone": "すべての日時はローカルのタイムゾーンで表示されます"
+  },
+  "explain": {
+    "title": "動的クエリの説明",
+    "indexUsed": "使用されたインデックス:",
+    "otherCandidates": "その他の候補:",
+    "indexName": "インデックス名",
+    "rejectionReason": "除外された理由",
+    "noOtherCandidates": "このクエリを処理できる他の候補はありませんでした。",
+    "ok": "OK"
+  },
+  "syntaxDialog": {
+    "close": "閉じる",
+    "title": "クエリのサンプル",
+    "documentationTitle": "RQL のドキュメントへ移動",
+    "tutorial": "RQL チュートリアル",
+    "copyTitle": "コードサンプルをコピー",
+    "copied": "サンプルをクリップボードにコピーしました",
+    "samples": {
+      "simpleCollectionQuery": "シンプルなコレクションのクエリ",
+      "javaScriptSelect": "JavaScript の select を使用",
+      "groupBy": "グループ化",
+      "queryingIndex": "インデックスへのクエリ",
+      "vectorSearch": "ベクトル検索"
+    }
+  }
+}

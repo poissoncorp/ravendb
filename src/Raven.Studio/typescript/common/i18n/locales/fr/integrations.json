@@ -1,0 +1,49 @@
+{
+  "notAvailableSharded": "Les intégrations ne sont pas disponibles pour les bases de données avec sharding <icon/>",
+  "title": "Intégrations",
+  "postgreSqlHeading": "Identifiants du protocole PostgreSQL",
+  "addNew": {
+    "licenseRestricted": "Votre licence ne permet pas d'ajouter de nouveaux identifiants.",
+    "noPermissions": "Vous n'avez pas les droits nécessaires pour ajouter de nouveaux identifiants.",
+    "title": "Ajouter de nouveaux identifiants",
+    "button": "Ajouter"
+  },
+  "list": {
+    "loadError": "Impossible de charger les identifiants",
+    "empty": "Aucun identifiant défini"
+  },
+  "item": {
+    "deleteConfirmTitle": "Supprimer les identifiants ?",
+    "deleteConfirmMessage": "Vous allez supprimer les identifiants PostgreSQL de l'utilisateur : {{username}}",
+    "newName": "Nouveaux identifiants",
+    "save": "Enregistrer les identifiants",
+    "discardTitle": "Annuler les modifications",
+    "discard": "Annuler",
+    "deleteTitle": "Supprimer les identifiants",
+    "usernameLabel": "Nom d'utilisateur",
+    "usernamePlaceholder": "Saisissez votre nom d'utilisateur",
+    "passwordLabel": "Mot de passe",
+    "passwordPlaceholder": "Saisissez votre mot de passe",
+    "generatePasswordTitle": "Générer un mot de passe aléatoire",
+    "generatePassword": "Générer un mot de passe",
+    "copyTitle": "Copier dans le presse-papiers",
+    "passwordCopied": "Le mot de passe a été copié dans le presse-papiers."
+  },
+  "alerts": {
+    "licenseUpgradeRequired": "Pour utiliser cette fonctionnalité, votre licence doit inclure l'une des fonctionnalités suivantes : intégration PostgreSQL ou Power BI.",
+    "licensingOptions": "Options de licence",
+    "postgreSqlNotEnabled": "La prise en charge de PostgreSQL doit être activée explicitement dans votre fichier <code>settings.json</code>. En savoir plus <a>ici</a>."
+  },
+  "about": {
+    "credentials": "Cette vue permet de définir les identifiants que les clients tiers doivent fournir pour se connecter à RavenDB.",
+    "secureServer": "Les clients doivent fournir ces identifiants uniquement lorsque RavenDB est installé en tant que serveur sécurisé.",
+    "postgreSqlSupport": "Prise en charge de PostgreSQL :",
+    "postgreSqlProtocol": "RavenDB implémente le protocole PostgreSQL, ce qui permet aux clients compatibles PostgreSQL (p. ex. Power BI) de récupérer les données d'une base de données RavenDB.",
+    "verifyLicense": "Vérifiez que votre licence prend en charge le protocole PostgreSQL.<br/>La prise en charge du protocole PostgreSQL doit aussi être activée explicitement dans les paramètres de RavenDB.",
+    "docsLink": "Documentation - Intégrations"
+  },
+  "featureAvailability": {
+    "postgreSql": "PostgreSQL",
+    "powerBi": "Power BI"
+  }
+}

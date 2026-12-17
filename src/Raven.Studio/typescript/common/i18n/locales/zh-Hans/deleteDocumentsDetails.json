@@ -1,0 +1,13 @@
+{
+    "timeElapsed": "已用时间：",
+    "typeLabel": "不适用：",
+    "typeLabel_collection": "集合：",
+    "typeLabel_index": "索引：",
+    "processed": "已处理：",
+    "processingSpeed": "处理速度：",
+    "docsPerSecond": "{{speed}} 个文档/秒",
+    "estimatedTimeLeft": "预计剩余时间：",
+    "query": "查询：",
+    "operationFailed": "操作失败！",
+    "copyErrorMessage": "复制错误消息"
+}

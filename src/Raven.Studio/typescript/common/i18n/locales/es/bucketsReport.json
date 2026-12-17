@@ -1,0 +1,35 @@
+{
+  "bucketName": "Bucket: {{bucket}}",
+  "tooltip": {
+    "range": "Rango:",
+    "documentsCount": "Número de documentos:",
+    "bucketsCount": "Número de buckets:",
+    "shards": "Shards:",
+    "shard": "n.º {{shardNumber}}",
+    "shard_pendingRemoval": "n.º {{shardNumber}} (pendiente de quitar)",
+    "size": "Tamaño:"
+  },
+  "table": {
+    "range": "Rango",
+    "bucketsCount": "Número de buckets no vacíos",
+    "documentsCount": "Número de documentos",
+    "shards": "Shards",
+    "size": "Tamaño (∑ {{total}})",
+    "totalPercentage": "% del total",
+    "actions": "Acciones",
+    "pendingRemoval": "pendiente de quitar",
+    "moveTo": "Mover a",
+    "moveToShard": "Shard n.º {{shardNumber}}"
+  },
+  "resharding": {
+    "title": "Confirmar el resharding",
+    "question_bucket": "¿Mover el bucket {{from}} al shard n.º {{shardNumber}}?",
+    "question_range": "¿Mover el rango [{{from}} - {{to}}] al shard n.º {{shardNumber}}?",
+    "start": "Iniciar resharding"
+  },
+  "bucketContents": {
+    "title": "Elementos almacenados en este bucket:",
+    "itemColumn": "Elemento"
+  },
+  "empty": "La lista de buckets está vacía"
+}

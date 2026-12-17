@@ -1,0 +1,10 @@
+{
+    "close": "關閉",
+    "title": "設定佈景主題：",
+    "themes": {
+        "dark": "深色",
+        "classic": "經典",
+        "blue": "藍色",
+        "light": "淺色"
+    }
+}

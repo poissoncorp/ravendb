@@ -1,0 +1,293 @@
+{
+  "emptyState": {
+    "noWidgets": "尚未添加小组件",
+    "goAheadAndClick": "请点击",
+    "here": "此处",
+    "toAdd": "添加小组件"
+  },
+  "addWidgetTitle": "向看板添加小组件",
+  "addWidget": {
+    "close": "关闭",
+    "title": "添加小组件",
+    "alreadyAdded": "已添加",
+    "addAll": "全部添加",
+    "widgets": {
+      "welcome": "欢迎页",
+      "license": "许可证信息",
+      "clusterOverview": "集群概览",
+      "storage": "存储",
+      "cpu": "CPU",
+      "memory": "内存",
+      "indexing": "索引",
+      "ioStats": "IO 统计信息",
+      "traffic": "流量",
+      "databaseIndexing": "各数据库的索引",
+      "databaseTraffic": "各数据库的流量",
+      "databaseStorage": "各数据库的存储",
+      "databaseOverview": "数据库概览",
+      "ongoingTasks": "持续任务",
+      "gc": "GC",
+      "databaseNotifications": "数据库通知"
+    }
+  },
+  "widget": {
+    "openSettings": "打开小组件设置",
+    "remove": "从看板移除小组件",
+    "minimize": "最小化小组件",
+    "maximize": "最大化小组件",
+    "noData": "无数据",
+    "createDatabase": "创建数据库",
+    "databaseColumn": "数据库",
+    "chartTime": "时间："
+  },
+  "welcome": {
+    "title": "开始使用",
+    "intro": {
+      "welcome": "欢迎使用 RavenDB。",
+      "overview": "在这里可以查看整个集群的概览。",
+      "getStarted": "请按以下步骤开始："
+    },
+    "createDatabaseAlt": "创建新数据库",
+    "create": "创建",
+    "newDatabase": "新数据库",
+    "setupClusterAlt": "设置集群",
+    "setupCluster": "设置集群",
+    "connectAlt": "连接到数据库",
+    "learnHowTo": "了解如何",
+    "connectClient": "将客户端连接到数据库",
+    "searchIndexAlt": "搜索/索引",
+    "learnMoreAbout": "进一步了解",
+    "querying": "查询",
+    "and": "和",
+    "indexes": "索引",
+    "hide": "隐藏此小组件"
+  },
+  "clusterOverview": {
+    "title": "集群概览",
+    "connecting": "正在连接...",
+    "nodeStates": {
+      "leader": "Leader",
+      "leaderElect": "LeaderElect",
+      "follower": "Follower",
+      "candidate": "Candidate",
+      "passive": "Passive"
+    },
+    "nodeTypes": {
+      "member": "Member",
+      "promotable": "Promotable",
+      "watcher": "Watcher"
+    },
+    "open": "打开",
+    "startTimeTitle": "启动时间：{{startTime}}",
+    "uptime": "运行时间：",
+    "fewSeconds": "几秒",
+    "serverVersionTitle": "服务器版本",
+    "version": "版本："
+  },
+  "cpu": {
+    "title": "CPU",
+    "ravendbUsage": "RavenDB CPU 使用率",
+    "machineUsage": "机器 CPU 使用率"
+  },
+  "memory": {
+    "title": "内存",
+    "ravendbUsage": "RavenDB 内存使用量",
+    "managedAllocations": "托管内存分配",
+    "unmanagedAllocations": "非托管内存分配",
+    "luceneManagedTermCache": "Lucene 词项缓存的托管内存分配",
+    "luceneUnmanagedTermCache": "Lucene 词项缓存的非托管内存分配",
+    "luceneUnmanagedSorting": "Lucene 排序的非托管内存分配",
+    "encryptionBuffersInUse": "使用中的加密缓冲区",
+    "encryptionBuffersPool": "加密缓冲池",
+    "dirtyMemory": "脏内存",
+    "memoryMapped": "内存映射",
+    "machineUsage": "机器内存使用量",
+    "swap": "交换空间",
+    "swapInUseTitle": "已使用的交换空间",
+    "totalSwapTitle": "交换空间总量",
+    "available": "可用",
+    "availableForProcessing": "可用于处理"
+  },
+  "indexing": {
+    "title": "索引",
+    "mapIndexes": "Map 索引",
+    "indexedItemsPerSecond": "已索引项数/秒",
+    "mapReduceIndexes": "Map-Reduce 索引",
+    "mappedItemsPerSecond": "已 Map 项数/秒",
+    "reducedEntriesPerSecond": "已 Reduce 的 Map 条目数/秒"
+  },
+  "ioStats": {
+    "title": "IO 统计信息",
+    "iops": "IOPS",
+    "throughput": "吞吐量",
+    "diskQueue": "磁盘队列",
+    "settings": {
+      "title": "IO 统计信息小组件设置",
+      "splitGraphs": "为以下项分别显示读取和写入图表："
+    }
+  },
+  "storage": {
+    "title": "存储",
+    "ravenDataTitle": "RavenDB 数据占用",
+    "tempBuffersTitle": "RavenDB 临时缓冲区占用",
+    "usedTitle": "已用存储",
+    "freeTitle": "可用存储",
+    "totalTitle": "存储总容量",
+    "settings": {
+      "title": "存储小组件设置",
+      "scaleDriveSizeTitle": "开启后显示缩放后的大小",
+      "scaleDriveSize": "缩放驱动器大小"
+    }
+  },
+  "traffic": {
+    "title": "流量",
+    "requestsPerSecond": "请求数/秒",
+    "avgRequestTime": "平均请求时间",
+    "ms": "毫秒",
+    "writesPerSecond": "写入数/秒",
+    "items": "项",
+    "documents": "文档",
+    "attachments": "附件",
+    "counters": "计数器",
+    "timeSeries": "时间序列",
+    "dataWrittenPerSecond": "写入数据量/秒"
+  },
+  "license": {
+    "title": "许可证",
+    "licenseType": "许可证类型",
+    "updatesExpiration": "更新到期时间",
+    "licenseExpiration": "许可证到期时间",
+    "cloudAutoRenew": "云许可证会自动续订",
+    "supportType": "支持类型",
+    "serverCertificateExpiration": "服务器证书到期时间",
+    "details": "许可证详细信息"
+  },
+  "gc": {
+    "title": "GC",
+    "totalHeapSizeAfterGc": "GC 后的堆总大小",
+    "pinnedTitle": "数据已固定。点击任意图表可取消固定",
+    "gcKind": "GC 类型",
+    "concurrent": "并发",
+    "compacted": "已压实",
+    "generation": "代",
+    "generationsHeading": "各代（GC 前 → GC 后）",
+    "legend": {
+      "gen0": "Gen0",
+      "gen1": "Gen1",
+      "gen2": "Gen2",
+      "lohTitle": "大对象堆",
+      "loh": "LOH",
+      "pohTitle": "固定对象堆",
+      "poh": "POH"
+    },
+    "pauses": "GC 暂停",
+    "pauseTimePercent": "暂停时间占比",
+    "backgroundPausesTitle": "后台 GC 有两次暂停",
+    "pause": "暂停",
+    "pauseWarning": "GC 暂停时间占比超过 5% 可能带来一定延迟，但通常仍可控，性能尚可接受。",
+    "pauseDanger": "GC 暂停时间占比超过 10% 通常表示存在性能问题。用户可能会感到明显的延迟，尤其是在 GC 暂停时间较长或较频繁时。"
+  },
+  "databaseIndexing": {
+    "title": "各数据库的索引",
+    "targetDescription": "索引性能视图",
+    "columns": {
+      "indexedPerSecond": "已索引/秒",
+      "indexedPerSecondTitle": "每秒已索引项数",
+      "mappedPerSecond": "已 Map/秒",
+      "mappedPerSecondTitle": "每秒已 Map 项数",
+      "reducedPerSecond": "已 Reduce/秒",
+      "reducedPerSecondTitle": "每秒已 Reduce 的 Map 条目数"
+    }
+  },
+  "databaseTraffic": {
+    "title": "各数据库的流量",
+    "targetDescription": "Traffic Watch 视图",
+    "columns": {
+      "requestsPerSecond": "请求数/秒",
+      "requestsPerSecondTitle": "每秒对节点发出的请求数",
+      "writesPerSecond": "写入数/秒",
+      "writesPerSecondTitle": "节点每秒写入的项数",
+      "dataWrittenPerSecond": "写入数据量/秒",
+      "dataWrittenPerSecondTitle": "节点每秒写入的字节数",
+      "avgRequestTime": "平均请求时间",
+      "avgRequestTimeTitle": "平均请求时间",
+      "avgRequestTimeValue": "{{duration}} 毫秒"
+    }
+  },
+  "databaseStorage": {
+    "title": "各数据库的存储",
+    "targetDescription": "存储报告视图",
+    "columns": {
+      "data": "数据",
+      "dataTitle": "数据文件的存储占用",
+      "temp": "临时",
+      "tempTitle": "临时文件的存储占用",
+      "total": "总计",
+      "totalTitle": "所有文件的存储占用（数据 + 临时）"
+    }
+  },
+  "databaseOverview": {
+    "title": "数据库概览",
+    "summary": {
+      "total": "总计",
+      "online": "在线",
+      "offline": "离线",
+      "disabled": "已禁用"
+    },
+    "targetDescription": "文档视图",
+    "columns": {
+      "documents": "文档",
+      "alerts": "告警",
+      "indexes": "索引",
+      "indexingErrors": "索引错误",
+      "ongoingTasks": "持续任务",
+      "backups": "备份",
+      "state": "状态"
+    }
+  },
+  "ongoingTasks": {
+    "title": "持续任务",
+    "taskTypes": {
+      "replication": "外部复制",
+      "replicationHub": "Replication Hub",
+      "replicationSink": "Replication Sink",
+      "azureQueueStorageEtl": "Azure Queue Storage ETL",
+      "amazonSqsEtl": "Amazon SQS ETL",
+      "embeddingsGeneration": "嵌入生成",
+      "genAi": "GenAI",
+      "kafkaSink": "Kafka Sink",
+      "rabbitMqSink": "RabbitMQ Sink",
+      "azureServiceBusSink": "Azure Service Bus Sink",
+      "backup": "备份",
+      "subscription": "订阅",
+      "cdcSink": "CDC Sink"
+    },
+    "taskTitle": "{{name}} 任务",
+    "countTitle_other": "共 {{count}} 个 {{taskType}} 任务",
+    "columns": {
+      "task": "任务",
+      "taskTitle": "任务类型",
+      "count": "数量",
+      "countTitle": "任务数量",
+      "databaseLinkTitle": "数据库 {{database}} 的持续任务",
+      "nodesTitle": "运行任务的节点",
+      "nodeLinkTitle": "数据库 {{database}} 在节点 {{nodeTag}} 上的持续任务"
+    }
+  },
+  "databaseNotifications": {
+    "title": "数据库通知",
+    "summary": {
+      "total": "总计 <span>{{total}}</span>",
+      "alerts": "告警 <span>{{alerts}}</span>",
+      "performanceHints": "性能提示 <span>{{hints}}</span>"
+    },
+    "columns": {
+      "node": "节点",
+      "expandAllNodes": "展开所有节点",
+      "expandNode": "展开节点",
+      "alerts": "告警",
+      "performanceHints": "性能提示"
+    },
+    "onlineOnlyInfo": "此列表只显示当前在线的数据库，不显示离线数据库。"
+  }
+}

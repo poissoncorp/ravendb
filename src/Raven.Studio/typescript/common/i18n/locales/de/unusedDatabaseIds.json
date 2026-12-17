@@ -1,0 +1,35 @@
+{
+    "title": "Nicht verwendete Datenbank-IDs",
+    "copied": "Vektor {{id}} wurde in die Zwischenablage kopiert",
+    "usedIds": {
+        "heading": "Verwendete IDs",
+        "copyTitle": "ID kopieren",
+        "nodeTitle": "Knoten {{nodeTag}}",
+        "shardTitle": "Shard {{shardNumber}}"
+    },
+    "unusedIds": {
+        "heading": "Nicht verwendete IDs",
+        "removeAll": "Alle entfernen",
+        "removeAllTitle": "Alle nicht verwendeten IDs aus der Liste entfernen",
+        "info": "Die nicht verwendeten Datenbank-IDs werden nicht in den Change Vector aufgenommen, der für ein neues oder geändertes Dokument erzeugt wird",
+        "placeholder": "Hinzuzufügende Datenbank-ID eingeben",
+        "addButton": "ID hinzufügen",
+        "addButtonTitle": "ID zur Liste hinzufügen",
+        "empty": "Es wurden keine nicht verwendeten IDs hinzugefügt",
+        "copyTitle": "In die Zwischenablage kopieren",
+        "removeTitle": "Entfernen"
+    },
+    "potentialIds": {
+        "heading": "IDs, die zur Liste hinzugefügt werden können",
+        "addAll": "Alle hinzufügen",
+        "addAllTitle": "Alle potenziell nicht verwendeten IDs zur Liste hinzufügen",
+        "alreadyAdded": "Diese ID wurde bereits zur Liste hinzugefügt",
+        "copyTitle": "ID kopieren"
+    },
+    "about": {
+        "usedIdsItem": "Jede Datenbankinstanz im Cluster hat eine eigene Datenbank-ID (aufgeführt unter „<strong>Verwendete IDs</strong>“).<br/> Aus diesen IDs wird der Change Vector gebildet, der für jedes in der Datenbank erstellte oder geänderte Dokument erzeugt wird.",
+        "scenariosItem": "In manchen Szenarien, etwa bei der Wiederherstellung einer Datenbank aus einem Snapshot oder beim Empfang von Daten einer Quelldatenbank über einen Task für externe Replikation, werden die Change Vectors der eingehenden Dokumente, die die IDs der Quelldatenbank enthalten, dem Change Vector der Zieldatenbank hinzugefügt.",
+        "unusedIdsItem": "Damit diese Datenbank-IDs, die in der aktuellen Datenbank nicht mehr relevant sind, nicht verwendet werden,<br/> fügen Sie sie der Liste „<strong>Nicht verwendete IDs</strong>“ hinzu. Sie fließen dann nicht mehr in neue Change Vectors ein.",
+        "noteItem": "Hinweis:<br/> Fügen Sie dieser Liste keine Datenbank-IDs hinzu, die derzeit von anderen Knoten der Datenbankgruppe verwendet werden."
+    }
+}

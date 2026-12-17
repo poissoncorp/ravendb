@@ -1,0 +1,43 @@
+{
+    "title": "Collecter les informations de débogage",
+    "description": "Générez un package de diagnostic complet pour faciliter le dépannage et la résolution des problèmes.",
+    "downloadCluster": "Télécharger le package de tout le cluster",
+    "downloadServer": "Télécharger pour le serveur actuel uniquement",
+    "abort": "Annuler",
+    "packageAnalyzer": "Analyseur de package de débogage",
+    "selectAll": "Tout sélectionner",
+    "dataSource": {
+        "heading": "Sélectionner la source de données",
+        "includeServer": "Inclure le serveur",
+        "includeDatabases": "Inclure les bases de données",
+        "includeLogs": "Inclure les logs"
+    },
+    "databases": {
+        "heading": "Sélectionner les bases de données",
+        "exportAll": "Exporter toutes les bases de données",
+        "customize": "Personnaliser l'exportation",
+        "searchPlaceholder": "Rechercher une base de données",
+        "nameColumn": "Nom de la base de données",
+        "empty": "Aucune base de données trouvée",
+        "required": "Obligatoire"
+    },
+    "icons": {
+        "replication": "Réplication",
+        "performance": "Performance",
+        "io": "E/S",
+        "storage": "Stockage",
+        "memory": "Mémoire",
+        "other": "Autre"
+    },
+    "abortConfirm": {
+        "title": "Annuler la création ?",
+        "message": "Annuler la création du package ?"
+    },
+    "leaveConfirm": {
+        "title": "Annuler la création du package de débogage",
+        "message": "Quitter cette page annulera la création du package.<br>Comment souhaitez-vous continuer ?",
+        "stay": "Rester sur cette page",
+        "leave": "Quitter et annuler"
+    },
+    "nextOperationIdError": "Impossible d'obtenir l'ID de la tâche suivante."
+}

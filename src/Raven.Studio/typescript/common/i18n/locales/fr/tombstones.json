@@ -1,0 +1,46 @@
+{
+  "title": "Tombstones",
+  "loadFailed": "Impossible de charger les tombstones",
+  "forceCleanup": "Forcer le nettoyage",
+  "forceCleanupConfirmTitle": "Forcer le nettoyage des tombstones ?",
+  "alert": {
+    "schedule": "Par défaut, le serveur planifie le nettoyage des tombstones toutes les 5 minutes, sauf configuration contraire.",
+    "forceCleanup": "Au clic sur <strong>Forcer le nettoyage</strong>, l'action est exécutée immédiatement : tout tombstone pouvant être supprimé sera supprimé."
+  },
+  "minimumEtags": {
+    "documents": "Etag minimal de tous les documents",
+    "timeSeries": "Etag minimal de toutes les séries temporelles",
+    "counters": "Etag minimal de tous les compteurs"
+  },
+  "loadingPlaceholder": "Chargement...",
+  "perCollection": {
+    "title": "Par collection : Etags maximaux pouvant être supprimés",
+    "collection": "Collection",
+    "documentTask": "Tâche des documents",
+    "documentEtag": "Etag des documents",
+    "timeSeriesTask": "Tâche des séries temporelles",
+    "timeSeriesEtag": "Etag des séries temporelles",
+    "counterTask": "Tâche des compteurs",
+    "counterEtag": "Etag des compteurs"
+  },
+  "perTask": {
+    "title": "Par tâche : Etag maximal pouvant être supprimé",
+    "process": "Processus",
+    "name": "Nom",
+    "numberOfTombstonesLeft": "Nombre de tombstones restants",
+    "tombstoneTypes": "Types de tombstones",
+    "tombstoneTypesDocuments": "Documents : {{documents}}",
+    "tombstoneTypesAll": "Documents : {{documents}}, séries temporelles : {{timeSeries}}, compteurs : {{counters}}",
+    "collection": "Collection",
+    "etag": "Etag",
+    "cleanupStatus": "État du nettoyage",
+    "blocking": "Bloquant",
+    "notBlocking": "Non bloquant"
+  },
+  "etag": {
+    "maxValue": "(valeur max.)",
+    "noneRemovableTitle": "Aucun tombstone ne peut être supprimé",
+    "removableUpToTitle": "Les tombstones des Etags <= {{etag}} peuvent être supprimées",
+    "anyRemovableTitle": "Tout tombstone peut être supprimé"
+  }
+}

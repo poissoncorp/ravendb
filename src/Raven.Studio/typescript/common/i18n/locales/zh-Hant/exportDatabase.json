@@ -1,0 +1,62 @@
+{
+  "title": "將資料庫匯出為 .ravendbdump 檔案",
+  "fileNameLabel": "目的地檔案名稱：",
+  "documents": {
+    "title": "文件和擴充資料：",
+    "includeDocuments": "包含文件",
+    "includeAttachments": "包含附件",
+    "includeCounters": "包含計數器",
+    "includeTimeSeries": "包含時間序列",
+    "includeRevisions": "包含修訂",
+    "includeArtificialDocuments": "包含人工文件",
+    "includeArchivedDocuments": "包含已封存文件",
+    "includeConflicts": "包含衝突",
+    "includeTimeSeriesDeletedRanges": "包含時間序列已刪除範圍"
+  },
+  "clusterEntities": {
+    "title": "叢集實體：",
+    "includeIndexes": "包含索引",
+    "includeIndexHistory": "包含索引歷程記錄",
+    "removeAnalyzers": "移除分析器",
+    "includeIdentities": "包含識別值",
+    "includeCompareExchange": "包含 Compare Exchange",
+    "includeSubscriptions": "包含訂閱",
+    "includeConfiguration": "包含組態和持續性工作",
+    "customize": "自訂",
+    "ongoingTasksDisabledInfo": "匯入的持續性工作預設為停用狀態。"
+  },
+  "encryptExportedFile": "加密匯出的檔案",
+  "advanced": {
+    "title": "進階",
+    "exportAllCollections": "匯出所有集合",
+    "noCollections": "沒有可用的集合",
+    "selectCollections": "選取集合：",
+    "filterPlaceholder": "篩選",
+    "useTransformScript": "使用轉換指令碼",
+    "transformScriptInfo": "轉換指令碼以 JavaScript 撰寫",
+    "skipCorruptedData": "略過損毀的資料",
+    "skipCorruptedDataInfo": {
+      "checked": "<strong>勾選</strong>：遇到損毀的資料時繼續匯出，並在報告中記錄錯誤。",
+      "unchecked": "<strong>未勾選</strong>：遇到損毀的資料時停止匯出。"
+    },
+    "setMaxReadOpsPerSecond": "設定每秒最大讀取作業數",
+    "maxReadOpsPerSecondPlaceholder": "每秒最大讀取作業數",
+    "compressionAlgorithm": "壓縮演算法：",
+    "compressionAlgorithmDefault": "預設",
+    "commandType": "匯出命令 - {{commandType}}",
+    "copyCommandTitle": "將匯出命令複製到剪貼簿",
+    "commandCopied": "匯出命令已複製到剪貼簿。"
+  },
+  "warning": {
+    "exportingWithoutDocuments": "注意：匯出 {{items}} 資料時未包含文件。",
+    "documentsNeeded": "將匯出的檔案匯入到其他資料庫時需要這些文件。"
+  },
+  "toggleAdvanced_open": "進階",
+  "toggleAdvanced_close": "關閉進階設定",
+  "exportDatabase": "匯出資料庫",
+  "errors": {
+    "invalidOptions": "匯出選項無效",
+    "nextOperationIdFailed": "無法取得下一個作業 ID。",
+    "exportFailed": "無法匯出資料庫：{{message}}"
+  }
+}

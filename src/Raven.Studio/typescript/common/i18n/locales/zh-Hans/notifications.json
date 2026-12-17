@@ -1,0 +1,35 @@
+{
+    "attachmentUpload": {
+        "title": "附件上传",
+        "uploading": "正在为文档“{{documentId}}”上传“{{fileName}}”",
+        "uploaded": "文件“{{fileName}}”（大小：{{size}}）已上传到文档“{{documentId}}”"
+    },
+    "bulkInsert": {
+        "title": "批量插入",
+        "completed_other": "已向数据库 {{databaseName}} 完成 {{formattedCount}} 次批量插入。",
+        "itemsInserted_other": "已插入 {{formattedCount}} 项。",
+        "failed_other": "向数据库 {{databaseName}} 的 {{formattedCount}} 次批量插入已结束，但出现错误。"
+    },
+    "deleteByQuery": {
+        "title": "按查询删除",
+        "completed_other": "已完成 {{formattedCount}} 个操作。",
+        "failed_other": "{{formattedCount}} 个操作已结束，但出现错误。"
+    },
+    "updateByQuery": {
+        "title": "按查询更新",
+        "completed_other": "已完成 {{formattedCount}} 个操作。",
+        "failed_other": "{{formattedCount}} 个操作已结束，但出现错误。"
+    },
+    "abortConfirm": {
+        "title": "确定吗？",
+        "attachmentUpload": "确定要中止附件上传吗？",
+        "operation": "确定要中止当前操作吗？"
+    },
+    "operationCanceled": "操作已取消",
+    "postpone": {
+        "oneHour": "1 小时",
+        "sixHours": "6 小时",
+        "oneDay": "1 天",
+        "oneWeek": "1 周"
+    }
+}

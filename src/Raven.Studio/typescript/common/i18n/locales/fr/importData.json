@@ -1,0 +1,261 @@
+{
+    "options": {
+        "title": "Importer des données",
+        "description": "Choisissez l'option d'importation qui répond le mieux à vos besoins.",
+        "file": {
+            "title": "Depuis un fichier (.ravendbdump)",
+            "description": "Restaurez une base de données complète, avec ses documents, ses index et ses paramètres, à partir d'un seul fichier de sauvegarde .ravendbdump."
+        },
+        "ravenDb": {
+            "title": "Depuis un serveur RavenDB",
+            "description": "Migrez les collections, documents et index de votre choix directement depuis une autre instance active de serveur RavenDB."
+        },
+        "csv": {
+            "title": "Depuis un fichier CSV",
+            "description": "Importez des documents dans une collection nouvelle ou existante en associant les colonnes d'un fichier CSV aux propriétés des documents."
+        },
+        "sql": {
+            "title": "Depuis SQL",
+            "description": "Migrez les données d'une base de données SQL à l'aide d'une chaîne de connexion et d'un script personnalisé qui transforme les tables en documents."
+        },
+        "noSql": {
+            "title": "Depuis NoSQL",
+            "description": "Importez des documents depuis Azure Cosmos DB."
+        }
+    },
+    "sections": {
+        "selectFile": "Sélectionner le fichier à importer",
+        "dataToImport": "Données à importer",
+        "collectionsToImport": "Collections à importer",
+        "documentsAndExtensions": "Documents et extensions",
+        "configurationToImport": "Configuration à importer",
+        "databaseEntities": "Entités de la base de données",
+        "databaseSettings": "Paramètres de la base de données",
+        "importProcessingAndSecurity": "Traitement et sécurité de l'importation"
+    },
+    "includeRequired": "Remarque : au moins une option « Inclure » doit être cochée.",
+    "toggleAll_select": "Tout sélectionner",
+    "toggleAll_deselect": "Tout désélectionner",
+    "close": "Fermer",
+    "migrate": {
+        "title": "Migrer des données depuis un autre serveur RavenDB",
+        "overwriteNote": "Remarque : la migration écrasera tous les documents et index existants.",
+        "migrateButton": "Migrer la base de données",
+        "serverUrl": "URL du serveur",
+        "skipCertificateValidation": "Ignorer la validation du certificat du serveur",
+        "serverVersion": "Version du serveur",
+        "resourceType": "Type de ressource",
+        "resourceTypeDatabase": "Base de données",
+        "authenticationMethod": "Méthode d'authentification",
+        "authentication": {
+            "none": "Aucun",
+            "apiKey": "Clé API",
+            "windows": "Identifiants Windows"
+        },
+        "userName": "Nom d'utilisateur",
+        "password": "Mot de passe",
+        "domain": "Domaine",
+        "apiKey": "Clé API",
+        "enableBasicAuthentication": "Activer l'authentification de base sur HTTP non sécurisé",
+        "resourceName_database": "Nom de la base de données",
+        "resourceName_fileSystem": "Nom du système de fichiers",
+        "unauthorized": "Accès non autorisé au serveur, saisissez vos identifiants",
+        "versionNotAvailable": "N/D"
+    },
+    "importFile": {
+        "title": "Importer des données depuis un fichier .ravendbdump",
+        "overwriteNote": "Remarque : l'importation écrasera tous les documents et index existants.",
+        "importButton": "Importer la base de données",
+        "commandButton": "Utiliser la commande d'importation",
+        "uploadInProgressTitle": "Téléversement en cours",
+        "uploadInProgressMessage": "Patientez jusqu'à la fin du téléversement.",
+        "ok": "OK",
+        "invalidOptions": "Options d'importation non valides",
+        "nextTaskIdError": "Impossible d'obtenir l'ID de la tâche suivante.",
+        "commandModal": {
+            "title": "Commande d'importation",
+            "description": "Sélectionnez votre shell et copiez la commande pour importer le dump de la base de données."
+        },
+        "backupFile": "Le fichier sélectionné est un <strong>fichier de sauvegarde RavenDB</strong>. Utilisez l'option <strong>Restaurer</strong> (sous Créer une nouvelle base de données) pour restaurer les données d'un fichier de sauvegarde RavenDB.",
+        "licenseRestrictions": {
+            "title": "Certaines données risquent de ne pas être importées",
+            "description": "Votre licence n'inclut pas les fonctionnalités suivantes. Les données correspondantes de ce fichier seront ignorées automatiquement."
+        },
+        "otherRestrictions": {
+            "title": "Certaines données ne peuvent pas être importées",
+            "description": "Les fonctionnalités suivantes ne sont pas disponibles pour cette base de données ou pour votre certificat. Les données correspondantes de ce fichier seront ignorées automatiquement."
+        },
+        "minPeriod": {
+            "title": "Fréquence limitée par votre licence",
+            "description": "Votre licence limite la fréquence des paramètres suivants. Si ce fichier contient une fréquence plus courte, l'importation entière échouera. Désactivez un paramètre pour l'exclure de l'importation."
+        },
+        "collections": {
+            "title": "Choisir les collections à importer",
+            "importAll": "Importer toutes les collections",
+            "customize": "Personnaliser les collections importées",
+            "inputLabel": "Collections à importer",
+            "add": "Ajouter",
+            "collectionName": "Nom de la collection",
+            "remove": "Retirer la collection",
+            "nameRequired": "Saisissez un nom de collection"
+        },
+        "itemsWithoutDocuments": "Vous importez des données sans inclure les documents. Données concernées : {{items}}. Les documents seront nécessaires pour importer ce fichier exporté dans une autre base de données.",
+        "optimizationAndSecurity": "Optimisation et sécurité de l'importation",
+        "setMaxReadOps": "Définir le nombre maximal d'opérations de lecture par seconde",
+        "maxReadOpsPlaceholder": "Nombre maximal d'opérations de lecture par seconde",
+        "isEncrypted": "Le fichier importé est chiffré",
+        "encryptionKeyPlaceholder": "Clé",
+        "encryptionKeyHint": "Clé de chiffrement (encodage Base64)",
+        "validation": {
+            "fileRequired": "Sélectionnez un fichier à importer",
+            "snapshotFile": "Le fichier sélectionné est un fichier snapshot RavenDB et ne peut pas être importé. Utilisez l'option « Restaurer » (sous Créer une nouvelle base de données) pour restaurer les données d'un fichier snapshot RavenDB."
+        }
+    },
+    "documents": {
+        "title": "Sélectionner les documents et extensions",
+        "toggles": {
+            "isIncludeDocuments": "Inclure les documents",
+            "isIncludeAttachments": "Inclure les pièces jointes",
+            "isIncludeCounters": "Inclure les compteurs",
+            "isIncludeRevisions": "Inclure les révisions",
+            "isIncludeTimeSeries": "Inclure les séries temporelles",
+            "isIncludeTimeSeriesDeletedRanges": "Inclure les plages supprimées des séries temporelles",
+            "isIncludeLegacyAttachments": "Inclure les anciennes pièces jointes",
+            "isIncludeDocumentsTombstones": "Inclure les tombstones des documents",
+            "isIncludeArtificialDocuments": "Inclure les documents artificiels",
+            "isIncludeArchivedDocuments": "Inclure les documents archivés",
+            "isIncludeExpiredDocuments": "Inclure les documents expirés",
+            "isIncludeConflicts": "Inclure les conflits",
+            "isIncludeCompareExchange": "Inclure les éléments Compare Exchange",
+            "isIncludeCompareExchangeTombstones": "Inclure les tombstones Compare Exchange",
+            "isIncludeSubscriptions": "Inclure les abonnements"
+        },
+        "artificialDocumentsInfo": "L'importation de documents artificiels peut provoquer une erreur d'importation des index Map-Reduce avec OutputReduceToCollection.",
+        "archivedDocuments": "Documents archivés",
+        "itemsWithoutDocuments": {
+            "counters": "Compteurs",
+            "timeSeries": "Séries temporelles",
+            "revisions": "Révisions"
+        }
+    },
+    "configuration": {
+        "databaseEntities": "Sélectionner les entités de la base de données",
+        "includeIndexes": "Inclure les index",
+        "includeIndexHistory": "Inclure l'historique des index",
+        "removeAnalyzers": "Supprimer les analyseurs",
+        "includeIdentities": "Inclure les identités",
+        "includeTasks": "Inclure les chaînes de connexion et les tâches en cours",
+        "customizeTasks_customize": "Personnaliser",
+        "customizeTasks_reset": "Rétablir par défaut",
+        "ongoingTasks": "Tâches en cours",
+        "selectAllOngoingTasks": "Sélectionner toutes les tâches en cours",
+        "connectionStrings": "Chaînes de connexion",
+        "selectAllConnectionStrings": "Sélectionner toutes les chaînes de connexion",
+        "tasksDisabledInfo": "Les tâches en cours importées seront désactivées par défaut.",
+        "missingConnectionString": "Cette tâche est sélectionnée sans sa chaîne de connexion. Elle sera importée, mais ne s'exécutera pas tant qu'aucune chaîne de connexion correspondante n'existe dans cette base de données.",
+        "databaseSettings": "Sélectionner les paramètres de la base de données",
+        "importAllSettings": "Importer tous les paramètres",
+        "customizeSettings": "Personnaliser",
+        "settingName": "Nom du paramètre",
+        "selectAllDatabaseSettings": "Sélectionner tous les paramètres de la base de données"
+    },
+    "databaseSettings": {
+        "settings": "Paramètres",
+        "conflictSolverConfig": "Configuration du résolveur de conflits",
+        "client": "Configuration du client",
+        "revisions": "Configuration des révisions",
+        "refresh": "Actualisation des documents",
+        "expiration": "Expiration des documents",
+        "documentsCompression": "Compression des documents",
+        "schemaValidation": "Schéma des documents",
+        "dataArchival": "Archivage des données",
+        "timeSeries": "Configuration des séries temporelles",
+        "sorters": "Sorters personnalisés",
+        "analyzers": "Analyseurs personnalisés",
+        "postgreSqlIntegration": "Intégration PostgreSQL"
+    },
+    "ongoingTasks": {
+        "periodicBackups": "Sauvegardes périodiques",
+        "externalReplications": "Réplications externes",
+        "ravenEtls": "ETL RavenDB",
+        "sqlEtls": "ETL SQL",
+        "snowflakeEtls": "ETL Snowflake",
+        "olapEtls": "ETL OLAP",
+        "elasticSearchEtls": "ETL Elasticsearch",
+        "queueEtls": "ETL de file d'attente (Kafka, RabbitMQ, Azure Queue Storage, Amazon SQS)",
+        "hubReplications": "Replication Hub",
+        "sinkReplications": "Replication Sink",
+        "embeddingsGeneration": "Génération d'embeddings",
+        "genAi": "GenAI",
+        "cdcSinks": "CDC Sink",
+        "aiAgents": "Agents IA",
+        "remoteAttachments": "Pièces jointes distantes"
+    },
+    "connectionStrings": {
+        "ravenConnectionStrings": "Chaînes de connexion RavenDB",
+        "sqlConnectionStrings": "Chaînes de connexion SQL",
+        "snowflakeConnectionStrings": "Chaînes de connexion Snowflake",
+        "olapConnectionStrings": "Chaînes de connexion OLAP",
+        "elasticSearchConnectionStrings": "Chaînes de connexion Elasticsearch",
+        "queueConnectionStrings": "Chaînes de connexion de file d'attente (Kafka, RabbitMQ, Azure Queue Storage, Amazon SQS)",
+        "aiConnectionStrings": "Chaînes de connexion IA"
+    },
+    "restrictions": {
+        "tooltip_license": "Cette fonctionnalité n'est pas incluse dans votre licence, les données correspondantes ne seront pas importées : {{label}}",
+        "tooltip_sharding": "Fonctionnalité non prise en charge dans les bases de données avec sharding, les données correspondantes ne seront pas importées : {{label}}",
+        "tooltip_access": "Votre certificat n'accorde pas les autorisations suffisantes pour importer : {{label}}"
+    },
+    "transformScript": {
+        "title": "Transformation et intégrité des données",
+        "useScript": "Utiliser un script de transformation",
+        "info": "Les scripts de transformation sont écrits en JavaScript",
+        "required": "Un script de transformation est requis lorsque l'option est activée",
+        "invalidJavaScript": "JavaScript non valide : {{message}}"
+    },
+    "resultModal": {
+        "title_import": "Importation de la base de données",
+        "date": "Date",
+        "duration": "Durée",
+        "status": "Statut",
+        "shardProgress": "Le rapport ne contient que la progression du shard n° {{shardNumber}}. Le rapport complet sera disponible une fois l'opération terminée pour tous les shards.",
+        "columns": {
+            "status": "Statut",
+            "read": "Lecture",
+            "skipped": "Ignoré",
+            "errors": "Erreurs"
+        },
+        "datesInUtc": "Toutes les dates sont en UTC",
+        "details_show": "Afficher les détails",
+        "details_hide": "Masquer les détails",
+        "operationStatus": {
+            "completed": "Terminé",
+            "failed": "Échec",
+            "canceled": "Annulée",
+            "inProgress": "En cours"
+        },
+        "rows": {
+            "databaseRecord": "Database Record",
+            "documents": "Documents",
+            "attachments": "Pièces jointes",
+            "counters": "Compteurs",
+            "timeSeries": "Séries temporelles",
+            "tombstones": "Tombstones",
+            "revisions": "Révisions",
+            "conflicts": "Conflits",
+            "indexes": "Index",
+            "identities": "Identités",
+            "compareExchange": "Compare Exchange",
+            "compareExchangeTombstones": "Tombstones Compare Exchange",
+            "subscriptions": "Abonnements",
+            "timeSeriesDeletedRanges": "Plages supprimées des séries temporelles"
+        },
+        "rowStatus": {
+            "skipped": "Ignoré",
+            "processedWithErrors": "Traité avec des erreurs",
+            "processed": "Traité",
+            "processing": "En cours de traitement",
+            "pending": "En attente",
+            "notProcessed": "Non traité"
+        }
+    }
+}

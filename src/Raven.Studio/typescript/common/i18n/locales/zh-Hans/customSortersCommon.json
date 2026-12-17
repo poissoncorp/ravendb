@@ -1,0 +1,8 @@
+{
+    "deleteConfirm": "即将<span>删除</span>以下自定义排序器：",
+    "deleteConfirm_serverWide": "即将<span>删除</span>以下服务器级自定义排序器：",
+    "validation": {
+        "nameTaken": "已存在同名排序器",
+        "classNameMismatch": "类名必须与上方的排序器名称相同"
+    }
+}

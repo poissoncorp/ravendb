@@ -1,0 +1,365 @@
+{
+  "heading_new": "新建索引",
+  "heading_edit": "编辑索引",
+  "toolbar": {
+    "cancelTitle": "返回索引列表",
+    "clone": "克隆",
+    "cloneTitle": "克隆此索引",
+    "cloneTitle_databaseLimitReached": "数据库已达到许可证允许的每个数据库静态索引数量上限。",
+    "cloneTitle_clusterLimitReached": "集群已达到许可证允许的每个集群静态索引数量上限。",
+    "copyCSharp": "复制 C#",
+    "copyCSharpTitle": "复制索引的 C# 代码",
+    "cSharpDefinitionTitle": "C# 索引定义",
+    "query": "查询",
+    "queryTitle": "查询索引",
+    "terms": "词项",
+    "termsTitle": "转到索引词项",
+    "advanced": "高级",
+    "dump": "转储",
+    "dumpTitle": "转储原始 Lucene 索引文件",
+    "optimize": "优化",
+    "optimizeTitle": "优化 Lucene 索引文件",
+    "convertToStatic": "转换为静态索引",
+    "convertToStaticTitle": "转换为静态索引",
+    "deleteIndexTitle": "删除索引：{{name}}",
+    "deleteThisIndexTitle": "删除此索引"
+  },
+  "history": {
+    "button": "索引历史记录",
+    "viewHistoryTitle": "查看此索引的历史记录",
+    "viewClonedFromHistoryTitle": "查看克隆来源索引的历史记录",
+    "creationTime": "索引创建时间",
+    "utc": "UTC：",
+    "relative": "相对时间：",
+    "clickToLoad": "点击加载此索引版本",
+    "loadIndex": "加载索引",
+    "loadIndexTitle": "加载此索引版本的完整定义",
+    "toggleDropdown": "切换下拉菜单",
+    "loadMapAndReduce": "仅加载 Map 和 Reduce",
+    "loadMapAndReduceTitle": "仅加载 Map 和 Reduce 方法",
+    "definitionPreview": "索引定义预览",
+    "createdBy": "创建者：",
+    "rollingDeploymentStats": "滚动部署统计信息",
+    "columns": {
+      "node": "节点",
+      "started": "开始时间",
+      "finished": "完成时间",
+      "duration": "持续时间"
+    },
+    "notAvailable": "不适用"
+  },
+  "messages": {
+    "loadIndexFailed": "无法加载索引 {{indexName}}",
+    "indexNotFound": "找不到索引 {{indexName}}"
+  },
+  "mergeSuggestion": "这是一个新索引的建议，它将合并以下索引：<br />{{indexes}}。<br />保存前请检查索引定义。<br />保存后，下一个对话框将列出可以删除的原始索引。",
+  "indexName": {
+    "title": "索引名称",
+    "placeholder": "输入索引名称",
+    "alreadyUsed": "该名称已被现有索引使用。"
+  },
+  "deploymentMode": {
+    "title": "部署模式",
+    "databaseDefault_rolling": "数据库默认值（滚动，一次一个节点）",
+    "databaseDefault_parallel": "数据库默认值（并行，所有节点同时）",
+    "rolling": "滚动（一次一个节点）",
+    "parallel": "并行（所有节点同时）"
+  },
+  "syntax": "语法",
+  "format": "格式",
+  "maps": {
+    "title": "Map",
+    "removeTitle": "从索引中移除此 Map",
+    "add": "添加 Map"
+  },
+  "reduce": {
+    "title": "Reduce",
+    "removeTitle": "从索引中移除 Reduce 函数",
+    "add": "添加 Reduce",
+    "outputToCollection": "将 Reduce 结果输出到集合",
+    "outputToCollectionInfo": "Reduce 结果将保存为文档，并创建在所提供名称的集合下。",
+    "collectionNamePlaceholder": "输入 Reduce 结果集合的名称",
+    "createReferences": "创建指向结果集合的引用",
+    "createReferencesInfo": {
+      "referenceCollection": "将创建一个<i>引用集合</i>，其中的文档引用上述 <i>Reduce 结果集合</i>。",
+      "customize": "可以在下方自定义集合名称和引用文档的 ID 模式。"
+    },
+    "referencePattern": "引用文档 ID 模式",
+    "referencePatternPlaceholder": "输入引用文档 ID 的模式",
+    "referencePatternInfo": {
+      "usage": "输入的<strong>模式</strong>用于创建引用集合中文档的 ID。",
+      "example": "模式中可以任意组合索引字段和固定文本。<br>例如 <strong>{{example}}</strong>"
+    },
+    "referenceCollectionName": "引用文档集合名称",
+    "referenceCollectionNamePlaceholder": "输入引用文档集合的名称（可选）",
+    "referenceCollectionNameInfo": {
+      "enterName": "输入引用文档集合的名称。",
+      "defaultName": "<strong>默认名称</strong>为：<strong>{{defaultName}}。</strong>"
+    }
+  },
+  "tabs": {
+    "fields": "字段",
+    "configuration": "配置",
+    "archivedData": "已归档数据",
+    "additionalAssemblies": "附加程序集",
+    "additionalSources": "附加源文件",
+    "schemaDefinitions": "Schema 定义"
+  },
+  "fields": {
+    "addField": "添加字段",
+    "addCompoundField": "添加复合字段",
+    "compoundFieldsCoraxOnly": "复合字段仅适用于 Corax 搜索引擎。",
+    "vectorSearchCoraxOnly": "向量搜索仅适用于 Corax 搜索引擎。",
+    "changeToCorax": "改用 Corax",
+    "changedToCorax": "索引搜索引擎已改为 Corax",
+    "addDefaultFieldOptions": "添加默认字段选项",
+    "duplicateNames": "字段名称有重复",
+    "compoundFieldsIgnored": "使用 <code>Lucene</code> 搜索引擎时，所有已定义的<code>复合字段</code>都将被忽略。",
+    "compoundFields": "复合字段",
+    "empty": "尚未添加字段"
+  },
+  "compoundField": {
+    "firstFieldPlaceholder": "第一个字段名称",
+    "secondFieldPlaceholder": "第二个字段名称"
+  },
+  "fieldOptions": {
+    "defaultFieldOptions": "默认字段选项",
+    "fieldNamePlaceholder": "字段名称",
+    "switchToRegularTitle": "点击切换回常规字段配置",
+    "setVectorPropertiesTitle": "点击设置向量字段的属性",
+    "configureVectorField": "配置向量字段",
+    "advanced": "高级",
+    "removeTitle": "从索引中移除此字段",
+    "store": "存储",
+    "storeInfo": {
+      "title": "请确认是否需要在索引中存储该字段：",
+      "notNecessary": "查询索引时，按字段筛选<strong>无需存储该字段</strong>。",
+      "fullTextSearch": "不存储字段也可以进行全文搜索。",
+      "onlyWhen": "<strong>仅在以下情况存储字段</strong>：需要在索引期间计算某个值，<br>并在查询时用于投影。",
+      "disadvantage": "缺点：",
+      "indexSizeIncrease": "索引的磁盘占用会增加（字段值存储在索引中）。",
+      "advantage": "优点：",
+      "fetchedFromIndex": "值直接从索引中获取（而不是从文档存储中获取）。",
+      "tutorial": "存储教程"
+    },
+    "yes": "是",
+    "no": "否",
+    "fullTextSearch": "全文搜索",
+    "highlighting": "高亮",
+    "suggestions": "建议",
+    "spatial": "空间",
+    "type": "类型",
+    "strategy": "策略",
+    "radiusUnits": "半径单位",
+    "minX": "最小 X",
+    "minY": "最小 Y",
+    "maxTreeLevel": "最大树层级",
+    "maxX": "最大 X",
+    "maxY": "最大 Y",
+    "precisionTitle": "精度",
+    "precision": "精度：",
+    "termVector": "TermVector",
+    "indexing": "索引",
+    "indexingNotDefinedTitle": "未定义索引方式。由于已定义分析器，默认使用搜索",
+    "analyzer": "分析器"
+  },
+  "vectorField": {
+    "dimensions": "维度",
+    "dimensionsPlaceholder": "源嵌入的维度数",
+    "candidatesForIndexing": "索引候选数",
+    "candidatesForIndexingPlaceholder": "候选数",
+    "edges": "边数",
+    "edgesPlaceholder": "边的数量",
+    "destinationEmbeddingType": "目标嵌入类型",
+    "sourceEmbeddingType": "源嵌入类型"
+  },
+  "configuration": {
+    "add": "添加自定义索引配置",
+    "inheritSearchEngine": "继承（{{engine}}）",
+    "keyPlaceholder": "索引配置键",
+    "unknownKeyTitle": "无法识别的单索引配置选项，服务器可能会忽略。",
+    "ignoredOnEncryptedTitle": "在加密数据库上会被忽略。\n加密数据库不支持 HNSW 节点缓存，因此向量查询会从磁盘读取 HNSW 图。",
+    "valuePlaceholder": "值",
+    "removeTitle": "移除此自定义配置"
+  },
+  "archivedData": {
+    "defaultBehaviorInfo": "已归档数据默认的索引行为取决于索引的数据源：",
+    "dataSource": "数据源：",
+    "defaultIndexingBehavior": "默认索引行为：",
+    "documents": "文档",
+    "counters": "计数器",
+    "timeSeries": "时间序列",
+    "excludeArchivedDocuments": "排除已归档文档",
+    "includeArchivedDocuments": "包含已归档文档",
+    "queryingInfo": "查询索引时，结果仅基于已建立索引的文档中的数据。",
+    "processingBehavior": "处理行为",
+    "behavior": {
+      "default": "默认",
+      "archivedOnly": "仅已归档",
+      "includeArchived": "包含已归档",
+      "excludeArchived": "排除已归档"
+    },
+    "behaviorDescription": {
+      "archivedOnly": "=> 仅包含已归档文档",
+      "includeArchived": "=> 同时包含已归档和未归档的文档",
+      "excludeArchived": "=> 仅包含未归档文档"
+    }
+  },
+  "additionalAssemblies": {
+    "add": "添加程序集",
+    "source": "程序集来源",
+    "sourceTitle": "选择程序集来源类型",
+    "serverRuntime": "服务器运行时",
+    "path": "路径",
+    "assemblyName": "程序集名称",
+    "assemblyNamePlaceholder": "输入程序集名称",
+    "assemblyPath": "程序集路径",
+    "assemblyPathPlaceholder": "输入程序集路径",
+    "packageName": "包名称",
+    "packageNamePlaceholder": "输入包名称",
+    "packageVersion": "包版本",
+    "packageVersionPlaceholder": "输入包版本",
+    "useDefaultPackageSource": "使用默认包源 URL",
+    "packageSourceUrl": "包源 URL",
+    "packageSourceUrlPlaceholder": "输入包源 URL",
+    "usings": "Using 指令",
+    "namespacePlaceholder": "输入命名空间（例如 System.Net）",
+    "addNamespace": "添加命名空间",
+    "removeNamespaceTitle": "移除命名空间",
+    "removeTitle": "删除此附加程序集信息",
+    "empty": "尚未添加附加程序集"
+  },
+  "additionalSources": {
+    "upload": "上传源文件",
+    "downloadTitle": "下载此文件",
+    "removeTitle": "移除此条目",
+    "clickToView": "点击源文件可查看",
+    "empty": "尚未上传附加源文件"
+  },
+  "schemaDefinitions": {
+    "add": "添加 Schema 定义",
+    "selectCollectionLabel": "选择 Schema 定义对应的集合",
+    "selectCollection": "选择集合",
+    "formatTitle": "格式化 JSON",
+    "removeTitle": "删除此 Schema 定义",
+    "empty": "尚未添加 Schema 定义"
+  },
+  "test": {
+    "title": "测试索引",
+    "scanLimit": "扫描上限",
+    "scanLimitPlaceholder": "设置要处理的文档数量上限",
+    "scanLimitTitle": "设置要处理的文档数量（默认 10,000）",
+    "timeLimit": "时间限制",
+    "timeLimitPlaceholder": "设置操作超时时间（默认：15）",
+    "timeLimitTitle": "设置操作超时时间",
+    "seconds": "秒",
+    "run": "运行测试",
+    "runTitle": "使用当前设置运行测试",
+    "toggleResultsTitle": "显示/隐藏测试结果",
+    "query": "查询",
+    "queryPlaceholder": "输入转换脚本",
+    "display": "显示",
+    "results": "结果",
+    "indexEntries": "索引条目",
+    "mapResults": "Map 结果",
+    "reduceResults": "Reduce 结果",
+    "noResults": "没有测试结果。"
+  },
+  "autoIndex": {
+    "index": "索引",
+    "mapReduce": "Map-Reduce",
+    "map": "Map",
+    "collection": "集合",
+    "groupBy": "分组依据",
+    "reduceKey": "Reduce 键",
+    "indexFields": "索引字段",
+    "noAggregationFields": "没有聚合字段",
+    "search": "搜索",
+    "highlighting": "高亮",
+    "exact": "精确",
+    "vectorSearch": "向量搜索",
+    "spatial": "空间"
+  },
+  "about": {
+    "intro": "在此视图中创建新索引或编辑现有索引。<br/>保存索引后，将立即开始建立索引。",
+    "indexTypes": "可以创建多种索引类型：<br/>Map / Multi-Map / Map-Reduce / Multi-Map-Reduce",
+    "deploymentMode": "选择索引的部署模式：<br/>并行 / 滚动",
+    "fields": "可以为以下功能配置索引字段：<br/>全文搜索、高亮、建议、空间查询，<br/>以及存储索引字段。",
+    "configuration": "自定义索引配置：<br/>例如选择索引引擎：Corax / Lucene",
+    "additionalSources": "添加附加程序集和源文件，通过引用其他文件中的类和方法来增强索引函数。",
+    "test": "保存索引之前，可以在此视图中对其进行测试。",
+    "history": "编辑现有索引时可查看索引历史记录，<br/>其中显示最新的索引版本。",
+    "docsLink": "帮助文档 - 索引视图"
+  },
+  "featureAvailability": {
+    "additionalAssembliesFromNuGet": "来自 NuGet 的附加程序集"
+  },
+  "dialog": {
+    "close": "关闭",
+    "closeTitle": "关闭此对话框"
+  },
+  "syntaxSamples": {
+    "exampleHeading": "<strong>{{language}} </strong>示例",
+    "copyTitle": "复制代码示例",
+    "copied": "示例已复制到剪贴板"
+  },
+  "mapSyntax": {
+    "title": "索引的 Map 函数",
+    "description": "Map 函数会投影出用于搜索或供 Reduce 函数分组的字段。<br/>使用 Multi-Map 时，每个 Map 函数应投影<strong>相同的</strong>字段集合。",
+    "examplesInfo": "以下示例为位于美国的公司数据编制索引。",
+    "exampleHeading": "<strong>{{language}} </strong>Map 示例"
+  },
+  "mapReduceSyntax": {
+    "title": "索引的 Reduce 函数",
+    "description": "Reduce 函数会根据指定字段对 Map 阶段的结果分组，并对其值求和。<br/>Map 和 Reduce 函数的输出必须具有<strong>相同的</strong>结构。",
+    "examplesInfo": "以下 Map-Reduce 索引定义示例，针对单价大于 10 且未停产的产品，按供应商和类别索引总收入。",
+    "exampleHeading": "<strong>{{language}} </strong>Map-Reduce 示例："
+  },
+  "additionalSyntax": {
+    "title": "附加源文件与程序集",
+    "externalCode": "索引的 Map 和 Reduce 方法可以引用外部源文件中的代码。",
+    "uploadRequired": "为使索引能够编译，必须将相关源文件上传到索引定义中。",
+    "whereToAdd": "可以在<strong>附加源文件选项卡</strong>中上传附加源文件。<br/>引用的附加程序集可以在<strong>附加程序集选项卡</strong>中添加（仅限 C#）。",
+    "toUse": "使用方法：",
+    "addPackage": "在附加程序集选项卡中添加 <strong>DocumentFormat.OpenXml</strong> NuGet 包。",
+    "uploadSource": "在附加源文件选项卡中上传源文件。"
+  },
+  "dump": {
+    "title": "转储索引",
+    "directoryPath": "目录路径",
+    "directoryPathPlaceholder": "输入用于转储原始索引文件的文件夹路径",
+    "context": "上下文",
+    "dumpFiles": "转储索引文件"
+  },
+  "optimize": {
+    "title": "优化索引",
+    "removeUnnecessaryData": "优化过程会移除索引中不必要的数据，并将其重写为更优的形式。",
+    "indexDisabled": "优化期间，索引将被禁用。",
+    "noReindexing": "优化索引不会触发重新索引。",
+    "optimizeFiles": "优化索引文件"
+  },
+  "convertToStatic": {
+    "title": "转换为静态索引",
+    "createTitle": "创建静态索引",
+    "create": "创建新的静态索引",
+    "downloadJsonTitle": "将静态索引下载为 JSON",
+    "downloadJson": "下载 JSON",
+    "downloadCsharpTitle": "将静态索引下载为 C# 类",
+    "downloadCsharp": "下载 C# 类"
+  },
+  "deleteConfirm": {
+    "title_single": "确定要删除索引吗？",
+    "title_multiple": "确定要删除这些索引吗？",
+    "subTitle": "即将删除索引：",
+    "subTitleMultiple_other": "即将删除 <strong>{{count}}</strong> 个索引：",
+    "reduceResultsCollections": "（Reduce 结果集合：{{collection}}、{{referenceCollection}}）",
+    "reduceResultsCollection": "（Reduce 结果集合：{{collection}}）",
+    "skippingLocked": "将跳过已锁定的索引：",
+    "warning": {
+      "collectionsCreated": "索引已创建“Reduce 结果集合”。",
+      "note": "<strong>注意</strong>：<br/>点击“删除”将移除索引，但不会移除 Reduce 结果集合。需要手动删除这些集合中的文档。",
+      "important": "<strong>重要</strong>：<br/>在集群中运行时，必须在<strong>每个节点上分别</strong>删除这些文档，因为文档的删除不会在节点之间复制。"
+    },
+    "success_other": "已删除 {{count}} 个索引"
+  }
+}

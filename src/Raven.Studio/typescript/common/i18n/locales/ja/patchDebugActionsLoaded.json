@@ -1,0 +1,25 @@
+{
+ "documents": {
+  "title": "ドキュメント",
+  "id": "ID",
+  "notFound": "<ドキュメントが見つかりません>"
+ },
+ "counters": {
+  "title": "カウンター",
+  "name": "名前",
+  "notFound": "<カウンターが見つかりません>",
+  "value": "値"
+ },
+ "timeSeries": {
+  "title": "時系列",
+  "showValues": "値を表示",
+  "name": "名前",
+  "noEntries": "<エントリが見つかりません>",
+  "entryTag": "エントリのタグ",
+  "noTag": "<None>",
+  "timeStamp": "タイムスタンプ",
+  "values": "値",
+  "type": "種類"
+ },
+ "empty": "データがありません"
+}

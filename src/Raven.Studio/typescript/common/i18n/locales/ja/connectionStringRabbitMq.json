@@ -1,0 +1,7 @@
+{
+  "nameLabel": "名前",
+  "nameTitle": "この接続文字列の名前を自由に入力してください",
+  "namePlaceholder": "接続文字列の名前を入力",
+  "connectionStringLabel": "接続文字列",
+  "connectionStringPlaceholder": "RabbitMQ の接続文字列を入力"
+}

@@ -1,0 +1,42 @@
+{
+  "attachmentUpload": {
+    "title": "Anhang-Upload",
+    "uploading": "'{{fileName}}' wird für das Dokument '{{documentId}}' hochgeladen",
+    "uploaded": "Die Datei '{{fileName}}' (Größe: {{size}}) wurde in das Dokument '{{documentId}}' hochgeladen."
+  },
+  "bulkInsert": {
+    "title": "Bulk-Inserts",
+    "completed_one": "{{formattedCount}} Bulk-Insert in die Datenbank {{databaseName}} wurde abgeschlossen.",
+    "completed_other": "{{formattedCount}} Bulk-Inserts in die Datenbank {{databaseName}} wurden abgeschlossen.",
+    "itemsInserted_one": "{{formattedCount}} Element wurde eingefügt.",
+    "itemsInserted_other": "{{formattedCount}} Elemente wurden eingefügt.",
+    "failed_one": "{{formattedCount}} Bulk-Insert in die Datenbank {{databaseName}} wurde mit einem Fehler abgeschlossen.",
+    "failed_other": "{{formattedCount}} Bulk-Inserts in die Datenbank {{databaseName}} wurden mit einem Fehler abgeschlossen."
+  },
+  "deleteByQuery": {
+    "title": "Löschen per Abfrage",
+    "completed_one": "{{formattedCount}} Vorgang wurde abgeschlossen.",
+    "completed_other": "{{formattedCount}} Vorgänge wurden abgeschlossen.",
+    "failed_one": "{{formattedCount}} Vorgang wurde mit einem Fehler abgeschlossen.",
+    "failed_other": "{{formattedCount}} Vorgänge wurden mit einem Fehler abgeschlossen."
+  },
+  "updateByQuery": {
+    "title": "Aktualisieren per Abfrage",
+    "completed_one": "{{formattedCount}} Vorgang wurde abgeschlossen.",
+    "completed_other": "{{formattedCount}} Vorgänge wurden abgeschlossen.",
+    "failed_one": "{{formattedCount}} Vorgang wurde mit einem Fehler abgeschlossen.",
+    "failed_other": "{{formattedCount}} Vorgänge wurden mit einem Fehler abgeschlossen."
+  },
+  "abortConfirm": {
+    "title": "Sind Sie sicher?",
+    "attachmentUpload": "Möchten Sie den Upload des Anhangs abbrechen?",
+    "operation": "Möchten Sie den aktuellen Vorgang abbrechen?"
+  },
+  "operationCanceled": "Der Vorgang wurde abgebrochen.",
+  "postpone": {
+    "oneHour": "1 Stunde",
+    "sixHours": "6 Stunden",
+    "oneDay": "1 Tag",
+    "oneWeek": "1 Woche"
+  }
+}

@@ -1,0 +1,387 @@
+{
+  "page": {
+    "newDatabase": "新建数据库",
+    "hideFilteringOptions": "隐藏筛选选项",
+    "showFilteringOptions": "显示筛选选项"
+  },
+  "filter": {
+    "byName": "按名称筛选",
+    "namePlaceholder": "例如 database1",
+    "nameTitle": "筛选数据库（Alt+/）",
+    "byState": "按状态筛选",
+    "all": "全部",
+    "states": {
+      "online": "在线",
+      "offline": "离线",
+      "errored": "出错",
+      "disabled": "已禁用",
+      "local": "本地（节点 {{nodeTag}}）",
+      "remote": "远程"
+    }
+  },
+  "noDatabases": {
+    "title": "尚未创建数据库",
+    "actions": "<createButton>创建新数据库</createButton> <separator>或</separator> <restoreButton>从备份还原</restoreButton>"
+  },
+  "state": {
+    "loading": "正在加载...",
+    "partiallyOnline": "在线（{{online}}/{{total}}）",
+    "error": "错误",
+    "offline": "离线",
+    "disabled": "已禁用",
+    "online": "在线"
+  },
+  "encryptedTitle": "此数据库已加密",
+  "notEncryptedTitle": "此数据库未加密",
+  "changeLockModeConfirm": "确定要更改锁定模式吗？",
+  "actions": {
+    "enable": "启用",
+    "disable": "禁用",
+    "resumeIndexing": "恢复索引",
+    "pauseIndexing": "暂停索引直到重启",
+    "disableIndexing": "禁用索引",
+    "enableIndexing": "启用索引",
+    "restartDatabase": "重启数据库",
+    "compactDatabase": "压实数据库"
+  },
+  "accessLevel": {
+    "admin": "Admin 访问权限",
+    "readWrite": "读/写访问权限",
+    "read": "只读访问权限"
+  },
+  "panel": {
+    "disabledTitle": "数据库已禁用",
+    "manageGroupTitle": "管理数据库组",
+    "manageGroup": "管理组",
+    "deleteTitle": "移除数据库",
+    "deleteLockedTitle": "由于设置了锁定模式，无法删除数据库",
+    "allowDeleteTitle": "允许删除数据库",
+    "allowDelete": "允许删除数据库",
+    "preventDeleteTitle": "禁止删除数据库。应用程序尝试删除数据库时不会抛出错误。",
+    "preventDelete": "禁止删除数据库",
+    "preventDeleteWithErrorTitle": "禁止删除数据库。应用程序尝试删除数据库时会抛出错误。",
+    "preventDeleteWithError": "禁止删除数据库（报错）"
+  },
+  "topology": {
+    "orchestrators": "协调器",
+    "nodes": "节点",
+    "deletionInProgress": "正在删除"
+  },
+  "selection": {
+    "selectAllTitle": "全选或全不选",
+    "selectAll": "全选",
+    "selectedCount_other": "已选择 <strong>{{count}}</strong> 项",
+    "setStateTitle": "设置所选数据库的状态（启用/禁用）",
+    "setState": "设置状态",
+    "setLockModeTitle": "设置所选数据库的删除锁定模式",
+    "setLockMode": "设置删除锁定模式",
+    "allowDeleteTitle": "允许删除所选数据库",
+    "allowDelete": "允许删除数据库",
+    "preventDeleteTitle": "禁止删除所选数据库。应用程序尝试删除时不会抛出错误。",
+    "preventDelete": "禁止删除数据库",
+    "preventDeleteWithErrorTitle": "禁止删除所选数据库。应用程序尝试删除时会抛出错误。",
+    "preventDeleteWithError": "禁止删除数据库（报错）"
+  },
+  "properties": {
+    "expandDetailsTitle": "展开分布详细信息",
+    "collapseDetailsTitle": "折叠分布详细信息",
+    "backupsTitle": "点击转到备份视图",
+    "tasksErrorsTitle": "任务错误。点击查看任务错误。",
+    "tasksErrors_other": "{{count}} 个任务错误",
+    "indexingErrorsTitle": "索引错误。点击查看索引错误。",
+    "indexingErrors_other": "{{count}} 个索引错误",
+    "indexingPausedTitle": "索引已暂停。点击查看索引列表。",
+    "indexingPaused": "索引已暂停",
+    "indexingDisabledTitle": "索引已禁用",
+    "indexingDisabled": "索引已禁用",
+    "alertsTitle": "点击在通知中心查看告警",
+    "alerts": "告警",
+    "alertsCount_other": "{{count}} 条告警",
+    "performanceHintsTitle": "点击在通知中心查看性能提示",
+    "performanceHints": "性能提示",
+    "performanceHintsCount_other": "{{count}} 条性能提示",
+    "loadErrors": "数据库存在加载错误！"
+  },
+  "distribution": {
+    "node": "节点",
+    "documents": "文档",
+    "taskErrors": "任务错误",
+    "indexingErrors": "索引错误",
+    "indexingStatus": "索引状态",
+    "alerts": "告警",
+    "performanceHints": "性能提示",
+    "sizeOnDisk": "磁盘占用",
+    "uptime": "运行时间",
+    "indexingStatusValue_Disabled": "已禁用",
+    "indexingStatusValue_Paused": "已暂停",
+    "indexingStatusValue_Pending": "待处理",
+    "indexingStatusValue_Running": "运行中"
+  },
+  "loadError": {
+    "message": "无法加载数据库：{{error}}",
+    "label": "加载错误"
+  },
+  "sizeOnDisk": {
+    "tooltip": "数据：<strong>{{data}}</strong><br/>临时：<strong>{{temp}}</strong><br/>总计：<strong>{{total}}</strong>"
+  },
+  "notificationsPopover": {
+    "local": "本地",
+    "remote": "远程",
+    "alertsCount_other": "<strong>{{count}}</strong> 条告警",
+    "seeAlerts_other": "查看告警",
+    "hintsCount_other": "<strong>{{count}}</strong> 条提示",
+    "seeHints_other": "查看提示",
+    "openNode": "打开节点"
+  },
+  "createDatabase": {
+    "steps": {
+      "databaseName": "数据库名称",
+      "encryption": "加密",
+      "replicationAndSharding": "复制与分片",
+      "manualNodeSelection": "手动选择节点",
+      "shardingPrefixes": "分片前缀",
+      "dataDirectory": "数据目录"
+    },
+    "title": "创建新数据库",
+    "databaseNamePlaceholder": "数据库名称",
+    "encryptAtRest": "静态加密",
+    "encryptionInfo": "数据将在存储引擎层使用 <code>XChaCha20-Poly1305</code> 认证加密算法进行加密。",
+    "encryptionUnavailable": "当前许可证不包含<strong><icon/> 存储加密</strong>。",
+    "authenticationOff": {
+      "title": "身份验证已关闭",
+      "encryptionRequirement": "只有启用身份验证并定义了服务器证书后，才能使用<strong>静态加密</strong>。",
+      "moreInfo": "更多信息请前往<a>证书页面。</a>"
+    },
+    "encryptionKeyNotSaved": "请确认已保存加密密钥",
+    "encryptionKeyText": "数据库“{{databaseName}}”的加密密钥：{{encryptionKey}}\r\n\r\n此密钥用于加密 RavenDB 数据库，还原数据库时必须提供。\r\n请将它保存在私密、安全的地方，它将不会再次显示！",
+    "restoreFromBackup": "从备份还原",
+    "back": "上一步",
+    "next": "下一步",
+    "finish": "完成",
+    "quickCreateDisabledReason": "请在<strong>{{step}}</strong>步骤中勾选<strong>“我已保存加密密钥”</strong>",
+    "quickCreate": {
+      "title": "快速创建（Ctrl + Enter）",
+      "button": "快速创建",
+      "encryption": "加密",
+      "replication": "复制",
+      "sharding": "分片",
+      "manualNodeSelection": "手动选择节点",
+      "on": "开",
+      "off": "关",
+      "path_default": "<strong>默认</strong>路径",
+      "path_custom": "<strong>自定义</strong>路径"
+    },
+    "replicationAndSharding": {
+      "imageAlt": "分片",
+      "intro": "数据库复制可以提高数据可用性、增强可扩展性，并改进灾难恢复能力。",
+      "shardingInfo": "<strong><shardingIcon/> 分片</strong>是一种数据库分区技术，它将大型数据库拆分为更小、更易管理的部分，称为<strong><shardIcon/>分片</strong>。",
+      "shardingBenefits": "每个分片包含一部分数据，并且可以存储在单独的服务器上，从而实现<strong>水平扩展并提升性能</strong>。",
+      "learnMore": "了解详情",
+      "whatIsSharding": "什么是分片？",
+      "addMoreNodes": "在<a>管理集群</a>视图中添加更多<strong><icon/> 实例节点</strong>",
+      "availableNodes": "可用节点：",
+      "replicationFactorLicenseLimit": "当前许可证不允许分片数据库的复制因子高于 <strong>{{limit}}</strong>。",
+      "enableSharding": "启用<strong><icon/> 分片</strong>",
+      "singleNodeOnly": "只有 1 个可用节点。请在<a>管理集群</a>视图中添加更多节点以启用复制。",
+      "replicationFactor": "复制因子",
+      "numberOfShards": "分片数量",
+      "prefixesForShards": "为分片添加<strong>前缀</strong><br/><small>通过为文档 ID 定义前缀<br/>来管理文档分布</small>",
+      "shardsSummary_other": "数据将划分为 <strong>{{count}}<icon/> 个分片</strong>。",
+      "eachShardReplicationSummary_other": "每个分片将复制到 <strong>{{count}} <icon/> 个节点</strong>。",
+      "dataReplicationSummary_other": "数据将复制到 <strong>{{count}} <icon/> 个节点</strong>。",
+      "noReplicationSummary": "数据不会被复制。",
+      "dynamicDistributionLicense": "当前许可证不包含<strong>动态数据库分布功能</strong>。",
+      "dynamicDistribution": "允许动态数据库分布<br/><small>节点故障时保持复制因子</small>",
+      "bootstrapCluster": "请先<a>引导集群</a>。",
+      "manualReplicationRequiredForEncryption": "已启用加密且集群中有多个节点，因此需要手动选择节点。",
+      "manualReplication": "手动设置复制节点<br/><small>在下一步从列表中选择节点</small>"
+    },
+    "manualNodeSelection": {
+      "title": "手动选择节点",
+      "replica": "副本 <strong>{{number}}</strong>",
+      "nodesTitle_orchestrator": "协调器节点",
+      "nodesTitle_available": "可用节点",
+      "minimum": "至少 1 个",
+      "selectAllTitle": "全选或全不选",
+      "nodeTitle": "节点 {{nodeTag}}",
+      "none": "无"
+    },
+    "shardingPrefixes": {
+      "title": "分片前缀",
+      "prefixPlaceholder": "前缀",
+      "addPrefix": "添加前缀"
+    },
+    "dataDirectory": {
+      "useServerDirectory": "使用服务器目录",
+      "selectorTitle": "选择数据库目录",
+      "placeholder": "输入数据库目录",
+      "nodeTag": "节点标签",
+      "path": "路径",
+      "freeSpace": "可用空间",
+      "totalSpace": "总空间",
+      "pathUnreachable": "路径无法访问"
+    },
+    "validation": {
+      "atLeastOneReplica": "每个分片至少需要一个副本",
+      "invalidShardTopology": "分片拓扑无效：副本必须位于不同的节点上",
+      "prefixInvalidEnding": "前缀必须以“/”或“-”字符结尾",
+      "prefixNotUnique": "前缀必须唯一（不区分大小写）",
+      "selectAtLeastOneShard": "请至少选择一个分片",
+      "pathForbiddenCharacters": "路径不能包含以下任何字符：* ? \" < > |",
+      "nameForbidden": "不允许使用此名称！",
+      "pathIllegalPrefix": "路径无效！RavenDB 中的路径不能以“appdrive:”、“~”或“$home”开头",
+      "encryptionKeyNotSaved": "必须保存加密密钥",
+      "databaseExists": "数据库已存在"
+    }
+  },
+  "createFromBackup": {
+    "steps": {
+      "databaseType": "数据库类型",
+      "backupSource": "备份来源"
+    },
+    "createNewDatabase": "创建新数据库",
+    "basicInfo": {
+      "title": "从备份还原",
+      "regularDatabase": "常规数据库",
+      "shardedDatabase": "分片数据库"
+    },
+    "source": {
+      "imageAlt": "备份来源",
+      "title": "备份来源",
+      "localServerDirectory": "本地服务器目录",
+      "remoteFolderName": "远程文件夹名称 <small>（可选）</small>",
+      "remoteFolderNamePlaceholder": "输入远程文件夹名称",
+      "local": {
+        "directoryPath": "目录路径",
+        "directorySelectorTitle": "选择备份目录路径",
+        "directoryPlaceholder": "输入备份目录路径"
+      },
+      "ravenCloud": {
+        "linkLabel": "备份链接",
+        "linkHelpLogin": "登录 <code>RavenDB Cloud 账户</code>",
+        "linkHelpBackups": "转到<code>备份</code>视图",
+        "linkHelpSelect": "选择所需的实例和备份文件",
+        "linkHelpGenerate": "点击<code>生成备份链接</code>",
+        "linkPlaceholder": "输入在 RavenDB Cloud 中生成的备份链接",
+        "linkExpiresIn": "链接将在以下时间后过期：",
+        "linkExpired": "链接已过期"
+      },
+      "amazonS3": {
+        "useCustomHost": "使用自定义 S3 主机",
+        "forcePathStyle": "强制路径样式",
+        "forcePathStyleInfo": "是否对 S3 对象强制使用路径样式 URL（例如 <code>https://{Server-URL}/{Bucket-Name}</code>，而不是 <code>https://{Bucket-Name}.{Server-URL}</code>）",
+        "customServerUrl": "自定义服务器 URL",
+        "customServerUrlPlaceholder": "输入自定义服务器 URL",
+        "accessKey": "Access Key",
+        "accessKeyPlaceholder": "输入 Access Key",
+        "secretKey": "Secret Key",
+        "secretKeyPlaceholder": "输入 Secret Key",
+        "sessionToken": "会话令牌<br/><small>（可选）</small>",
+        "sessionTokenPlaceholder": "输入会话令牌",
+        "awsRegion": "AWS 区域",
+        "awsRegion_optional": "AWS 区域<br/><small>（可选）</small>",
+        "awsRegionPlaceholder": "输入 AWS 区域",
+        "awsRegionSelectPlaceholder": "选择 AWS 区域（或输入新的区域）",
+        "bucketName": "存储桶名称",
+        "bucketNamePlaceholder": "输入存储桶名称",
+        "remoteFolderName": "远程文件夹名称<br/><small>（可选）</small>"
+      },
+      "azure": {
+        "accountName": "账户名称",
+        "accountNamePlaceholder": "输入 Azure 存储账户名称",
+        "sasToken": "SAS 令牌",
+        "sasTokenPlaceholder": "输入 Azure 存储 SAS 令牌",
+        "accountKey": "账户密钥",
+        "accountKeyPlaceholder": "输入 Azure 存储账户密钥",
+        "container": "容器",
+        "containerPlaceholder": "输入 Azure 存储容器名称"
+      },
+      "googleCloud": {
+        "bucketName": "存储桶名称",
+        "bucketNamePlaceholder": "输入 Google Cloud Storage 存储桶名称",
+        "credentials": "Google 凭据",
+        "credentialsPlaceholder": "例如：\n{{example}}",
+        "remoteFolderNamePlaceholder": "输入远程文件夹名称"
+      },
+      "restorePoint": {
+        "label": "还原点",
+        "addShardRestorePoint": "添加分片还原点",
+        "placeholderLoading": "选择还原点",
+        "placeholder_other": "选择还原点（{{count}} 个选项）",
+        "backupTypeHeader": "备份类型",
+        "encryptedHeader": "已加密",
+        "nodeTagHeader": "节点标签",
+        "filesToRestoreHeader": "待还原文件",
+        "unknownDatabase": "未知数据库",
+        "backupType_full": "完整",
+        "backupType_incremental": "增量",
+        "backupType_snapshot": "快照",
+        "backupType_incrementalSnapshot": "增量快照",
+        "optionLabel_full": "{{dateTime}}，完整备份",
+        "optionLabel_incremental": "{{dateTime}}，增量备份",
+        "optionLabel_snapshot": "{{dateTime}}，快照备份",
+        "optionLabel_incrementalSnapshot": "{{dateTime}}，增量快照备份",
+        "oneNodeMustBeLocal": "所选节点中至少有一个必须是本地节点"
+      },
+      "encryptionKey": "备份加密密钥 <small>（Base64 编码）</small>",
+      "encryptionKeyPlaceholder": "输入备份加密密钥",
+      "disableOngoingTasks": "还原后禁用持续任务",
+      "skipIndexes": "跳过索引",
+      "setMaxReadOpsPerSecond": "设置每秒最大读取操作数",
+      "maxReadOpsPerSecondInfo": "此设置用于限制还原操作对数据库性能的影响。",
+      "maxReadOpsPerSecondPlaceholder": "输入每秒最大读取操作数",
+      "encryptedSnapshotInfo": "还原已加密的快照时，只需在上方的“备份加密密钥”字段中输入密钥",
+      "snapshotNotEncrypted": "快照未加密"
+    }
+  },
+  "compactDialog": {
+    "title": "压实数据库 <strong>{{name}}</strong>",
+    "close": "关闭",
+    "shard": "分片",
+    "selectShard": "- 选择分片 -",
+    "compactDocuments": "压实文档",
+    "compactAllIndexesTitle": "取消勾选可选择特定索引",
+    "compactAllIndexes": "压实所有索引",
+    "skipOptimizeIndexesTitle": "勾选后跳过 Lucene 索引的优化",
+    "skipOptimizeIndexes": "跳过索引优化",
+    "noIndexes": "没有可用的索引",
+    "selectIndexes": "选择索引：",
+    "selectedIndexes_other": "（已选择 {{formattedCount}} 项）",
+    "filterPlaceholder": "筛选索引",
+    "selectAll": "全选",
+    "offlineWarning": "<strong class=\"text-warning\">压实</strong>期间，数据库将处于离线状态。",
+    "offlineOnNodeWarning": "压实期间，数据库在此节点上将处于离线状态：{{nodeTag}}",
+    "compressionWarning": "只有为相关集合设置了“文档压缩”，现有文档才会被<strong class=\"text-warning\">压缩</strong>。",
+    "compact": "压实"
+  },
+  "toggleDatabaseConfirm": {
+    "title": "确认切换数据库状态",
+    "disablingSingle": "将禁用",
+    "enablingSingle": "将启用",
+    "disablingMany_other": "将禁用 <strong>{{count}}</strong> 个数据库",
+    "enablingMany_other": "将启用 <strong>{{count}}</strong> 个数据库"
+  },
+  "toggleIndexingConfirm": {
+    "title": "确认切换索引状态",
+    "intro_disable": "将禁用此数据库上的所有索引。",
+    "intro_enable": "将启用此数据库上的所有索引。",
+    "reloadWarning": "点击<strong class=\"text-warning\">禁用</strong>后，必须重新加载数据库，此索引配置才会生效。<br/>如果不重新加载，更改将不会生效（尽管已写入数据库记录）。",
+    "reloadWaysHeading": "有两种方式可以重新加载数据库：",
+    "reloadByToggling": "在 Studio 的数据库视图中先禁用再启用该数据库。<br/>这会立即在集群的所有节点上重新加载数据库。",
+    "reloadByRestarting": "在所有节点上重启 RavenDB。<br/>数据库设置配置将在每个重启的节点上生效。"
+  },
+  "restartConfirm": {
+    "title": "确定要重启 <db><icon/>{{dbName}}</db> 吗？",
+    "title_onNode": "确定要在节点 <node><nodeIcon/> <strong>{{nodeTag}}</strong></node> 上重启 <db><icon/>{{dbName}}</db> 吗？",
+    "selectContext": "选择重启范围：",
+    "restart": "重启"
+  },
+  "globalIndexingConfirm": {
+    "pauseTitle": "即将暂停索引直到重启",
+    "pauseDescription": "确定要暂停索引直到服务器重启吗？这将影响现有索引，以及此期间在此数据库中创建的所有新索引。",
+    "resumeTitle": "即将恢复索引",
+    "selectContext": "选择范围",
+    "pause": "暂停",
+    "resume": "恢复"
+  }
+}

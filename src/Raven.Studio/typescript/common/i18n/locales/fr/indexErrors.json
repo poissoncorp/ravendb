@@ -1,0 +1,69 @@
+{
+    "title": "Erreurs d'index",
+    "about": {
+        "intro": "Une erreur d'indexation peut survenir si la fonction d'indexation est mal formée ou si les données du document sont corrompues ou manquantes. Lorsque le taux d'erreurs dépasse un certain seuil, l'état de l'index passe à <i>Erreur</i> et il n'est plus possible de l'interroger.",
+        "listIntro": "Cette vue répertorie les erreurs d'index actuelles pour tous les index de tous les nœuds du cluster :",
+        "filterItem": "<strong>Filtrer les index affichés</strong><br/>Vous pouvez filtrer la liste des index affichés par index ou par action.<br/>L'action désigne l'étape du processus d'indexation où l'erreur s'est produite, par exemple <i>map</i>, <i>reduce</i> ou <i>analyzer</i>.",
+        "deleteItem": "<strong>Supprimer les erreurs</strong><br/>Vous pouvez supprimer les erreurs des index sélectionnés.<br/>La suppression ne retire que les erreurs : l'état de l'index ne change pas. Il reste à l'état <b>Erreur</b> et ne repasse pas à l'état <b>Normal</b>."
+    },
+    "filter": {
+        "indexesTitle": "Sélectionner les index à afficher",
+        "actionsTitle": "Sélectionner les index à afficher par action",
+        "selected_indexes": "Index sélectionnés ({{selectedCount}})",
+        "selected_actions": "Actions sélectionnées ({{selectedCount}})",
+        "allSelected_indexes": "Tous les index sélectionnés",
+        "allSelected_actions": "Toutes les actions sélectionnées",
+        "noItems_indexes": "Aucun index avec des erreurs d'indexation",
+        "noItems_actions": "Aucune action avec des erreurs d'indexation"
+    },
+    "panel": {
+        "status": {
+            "error": "Erreur",
+            "loading": "Chargement",
+            "errors": "Erreurs",
+            "ok": "OK"
+        },
+        "expandDetails": "Développer les détails des erreurs",
+        "collapseDetails": "Réduire les détails des erreurs",
+        "deleteErrorsTitle": "Cliquer pour supprimer les erreurs des index sélectionnés",
+        "deleteErrors": "Supprimer les erreurs",
+        "totalCount": "Nombre total",
+        "errorsCount_one": "{{count}} erreur",
+        "errorsCount_many": "{{count}} erreurs",
+        "errorsCount_other": "{{count}} erreurs",
+        "utc": "UTC : ",
+        "relative": "Relatif : ",
+        "mostRecent": "Plus récente",
+        "loadError": "Erreur lors du chargement des erreurs d'index"
+    },
+    "columns": {
+        "show": "Afficher",
+        "indexName": "Nom de l'index",
+        "documentId": "ID du document",
+        "date": "Date",
+        "action": "Action",
+        "error": "Erreur",
+        "showErrorDetails": "Afficher les détails de l'erreur"
+    },
+    "sheet": {
+        "title": "Détails de l'erreur d'indexation",
+        "indexName": "Nom de l'index",
+        "documentId": "ID du document",
+        "date": "Date",
+        "action": "Action",
+        "close": "Fermer"
+    },
+    "deleteModal": {
+        "title": "Supprimer les erreurs de <nodeIcon/> <strong>{{nodeTag}}</strong> ?",
+        "title_shard": "Supprimer les erreurs de <nodeIcon/> <strong>{{nodeTag}}</strong> <shardIcon/> <strong>#{{shardNumber}}</strong> ?",
+        "allIndexes": "Les erreurs seront supprimées pour <strong>TOUS</strong> les index. <br/>Pour supprimer les erreurs d'<b>index précis</b>, sélectionnez-les dans la liste déroulante.",
+        "selectedIndexes_one": "Vous supprimez les erreurs de <b>{{count}}</b> index :",
+        "selectedIndexes_many": "Vous supprimez les erreurs de <b>{{count}}</b> index :",
+        "selectedIndexes_other": "Vous supprimez les erreurs de <b>{{count}}</b> index :",
+        "info": "Les erreurs d'indexation actuelles seront effacées, mais un index à l'état <b>Erreur</b> ne repassera pas à l'état <b>Normal</b>.",
+        "typeToConfirm": "Saisissez DELETE pour confirmer",
+        "requireTypedConfirmation": "Exiger une confirmation saisie",
+        "loadSettingsFailed": "Impossible de charger les paramètres globaux de Studio",
+        "success": "Erreurs d'index effacées pour : {{location}}"
+    }
+}

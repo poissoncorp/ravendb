@@ -1,0 +1,11 @@
+{
+    "changeScopeTitle": "表示するシャードを選択",
+    "selector": {
+        "close": "閉じる",
+        "imageAlt": "シャード",
+        "title": "シャードを選択",
+        "singleShardOnly": "この画面で表示できるのは、1 つのシャードのデータのみです。",
+        "selectShard": "表示するシャードを選択してください:",
+        "view": "表示"
+    }
+}

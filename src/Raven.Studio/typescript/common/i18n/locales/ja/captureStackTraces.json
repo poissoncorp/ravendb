@@ -1,0 +1,22 @@
+{
+  "captureFor": "スタックトレースの取得対象:",
+  "scope": {
+    "server": "現在のサーバーのみ",
+    "cluster": "クラスター全体"
+  },
+  "capture": "取得",
+  "exportTitle": "現在のスタックトレースをファイルにエクスポートします",
+  "export": "エクスポート",
+  "import": "インポート",
+  "importTitle": "ファイルからスタックトレースをインポートします",
+  "showFor": "スタックトレースの表示対象:",
+  "node": "ノード {{nodeTag}} ({{nodeUrl}})",
+  "unknownUrl": "<不明な URL>",
+  "loadFromPackageFailed": "デバッグパッケージからスタックトレースを読み込めませんでした: {{error}}",
+  "threads_other": "スレッド",
+  "cpu": "CPU",
+  "copyStackTitle": "スタックをクリップボードにコピーします",
+  "stackTraceNotAvailable": "スタックトレースはありません",
+  "threadIdsAndMore_other": "[{{firstId}},{{secondId}} 他 {{count}} 件] {{threadName}}",
+  "stackCopied": "スタックトレースをクリップボードにコピーしました"
+}

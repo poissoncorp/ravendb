@@ -1,0 +1,13 @@
+{
+  "concernsFeatureStart": "¿Tu opinión se refiere a la función",
+  "concernsFeatureEnd": "?",
+  "yes": "Sí",
+  "no": "No, es otra cosa",
+  "likeIt": "Me gusta",
+  "couldBeBetter": "Podría mejorar",
+  "namePlaceholder": "Nombre",
+  "emailPlaceholder": "Correo electrónico",
+  "messagePlaceholder": "Mensaje",
+  "bugTracker": "Seguimiento de errores",
+  "send": "Enviar"
+}

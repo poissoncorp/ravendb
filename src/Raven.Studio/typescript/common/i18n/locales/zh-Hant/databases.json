@@ -1,0 +1,387 @@
+{
+  "page": {
+    "newDatabase": "新增資料庫",
+    "hideFilteringOptions": "隱藏篩選選項",
+    "showFilteringOptions": "顯示篩選選項"
+  },
+  "filter": {
+    "byName": "依名稱篩選",
+    "namePlaceholder": "例如 database1",
+    "nameTitle": "篩選資料庫（Alt+/）",
+    "byState": "依狀態篩選",
+    "all": "全部",
+    "states": {
+      "online": "線上",
+      "offline": "離線",
+      "errored": "發生錯誤",
+      "disabled": "已停用",
+      "local": "本機（節點 {{nodeTag}}）",
+      "remote": "遠端"
+    }
+  },
+  "noDatabases": {
+    "title": "尚未建立資料庫",
+    "actions": "<createButton>建立新資料庫</createButton> <separator>或</separator> <restoreButton>從備份還原</restoreButton>"
+  },
+  "state": {
+    "loading": "載入中...",
+    "partiallyOnline": "線上（{{online}}/{{total}}）",
+    "error": "錯誤",
+    "offline": "離線",
+    "disabled": "已停用",
+    "online": "線上"
+  },
+  "encryptedTitle": "此資料庫已加密",
+  "notEncryptedTitle": "此資料庫未加密",
+  "changeLockModeConfirm": "確定要變更鎖定模式嗎？",
+  "actions": {
+    "enable": "啟用",
+    "disable": "停用",
+    "resumeIndexing": "繼續索引",
+    "pauseIndexing": "暫停索引直到重新啟動",
+    "disableIndexing": "停用索引",
+    "enableIndexing": "啟用索引",
+    "restartDatabase": "重新啟動資料庫",
+    "compactDatabase": "壓實資料庫"
+  },
+  "accessLevel": {
+    "admin": "Admin 存取權限",
+    "readWrite": "讀取/寫入存取權限",
+    "read": "唯讀存取權限"
+  },
+  "panel": {
+    "disabledTitle": "資料庫已停用",
+    "manageGroupTitle": "管理資料庫群組",
+    "manageGroup": "管理群組",
+    "deleteTitle": "移除資料庫",
+    "deleteLockedTitle": "由於設定了鎖定模式，無法刪除資料庫",
+    "allowDeleteTitle": "允許刪除資料庫",
+    "allowDelete": "允許刪除資料庫",
+    "preventDeleteTitle": "禁止刪除資料庫。應用程式嘗試刪除資料庫時不會擲回錯誤。",
+    "preventDelete": "禁止刪除資料庫",
+    "preventDeleteWithErrorTitle": "禁止刪除資料庫。應用程式嘗試刪除資料庫時會擲回錯誤。",
+    "preventDeleteWithError": "禁止刪除資料庫（錯誤）"
+  },
+  "topology": {
+    "orchestrators": "協調器",
+    "nodes": "節點",
+    "deletionInProgress": "刪除中"
+  },
+  "selection": {
+    "selectAllTitle": "全選或全不選",
+    "selectAll": "全選",
+    "selectedCount_other": "已選取 <strong>{{count}}</strong> 項",
+    "setStateTitle": "設定所選資料庫的狀態（啟用/停用）",
+    "setState": "設定狀態",
+    "setLockModeTitle": "設定所選資料庫的刪除鎖定模式",
+    "setLockMode": "設定刪除鎖定模式",
+    "allowDeleteTitle": "允許刪除所選資料庫",
+    "allowDelete": "允許刪除資料庫",
+    "preventDeleteTitle": "禁止刪除所選資料庫。應用程式嘗試刪除時不會擲回錯誤。",
+    "preventDelete": "禁止刪除資料庫",
+    "preventDeleteWithErrorTitle": "禁止刪除所選資料庫。應用程式嘗試刪除時會擲回錯誤。",
+    "preventDeleteWithError": "禁止刪除資料庫（錯誤）"
+  },
+  "properties": {
+    "expandDetailsTitle": "展開分佈詳細資料",
+    "collapseDetailsTitle": "摺疊分佈詳細資料",
+    "backupsTitle": "按一下以前往備份檢視",
+    "tasksErrorsTitle": "工作錯誤。按一下以查看工作錯誤。",
+    "tasksErrors_other": "{{count}} 個工作錯誤",
+    "indexingErrorsTitle": "索引錯誤。按一下以查看索引錯誤。",
+    "indexingErrors_other": "{{count}} 個索引錯誤",
+    "indexingPausedTitle": "索引已暫停。按一下以查看索引清單。",
+    "indexingPaused": "索引已暫停",
+    "indexingDisabledTitle": "索引已停用",
+    "indexingDisabled": "索引已停用",
+    "alertsTitle": "按一下以在通知中心查看警示",
+    "alerts": "警示",
+    "alertsCount_other": "{{count}} 則警示",
+    "performanceHintsTitle": "按一下以在通知中心查看效能提示",
+    "performanceHints": "效能提示",
+    "performanceHintsCount_other": "{{count}} 則效能提示",
+    "loadErrors": "資料庫發生載入錯誤！"
+  },
+  "distribution": {
+    "node": "節點",
+    "documents": "文件",
+    "taskErrors": "工作錯誤",
+    "indexingErrors": "索引錯誤",
+    "indexingStatus": "索引狀態",
+    "alerts": "警示",
+    "performanceHints": "效能提示",
+    "sizeOnDisk": "磁碟佔用",
+    "uptime": "運作時間",
+    "indexingStatusValue_Disabled": "已停用",
+    "indexingStatusValue_Paused": "已暫停",
+    "indexingStatusValue_Pending": "待處理",
+    "indexingStatusValue_Running": "執行中"
+  },
+  "loadError": {
+    "message": "無法載入資料庫：{{error}}",
+    "label": "載入錯誤"
+  },
+  "sizeOnDisk": {
+    "tooltip": "資料：<strong>{{data}}</strong><br/>暫存：<strong>{{temp}}</strong><br/>總計：<strong>{{total}}</strong>"
+  },
+  "notificationsPopover": {
+    "local": "本機",
+    "remote": "遠端",
+    "alertsCount_other": "<strong>{{count}}</strong> 則警示",
+    "seeAlerts_other": "查看警示",
+    "hintsCount_other": "<strong>{{count}}</strong> 則提示",
+    "seeHints_other": "查看提示",
+    "openNode": "開啟節點"
+  },
+  "createDatabase": {
+    "steps": {
+      "databaseName": "資料庫名稱",
+      "encryption": "加密",
+      "replicationAndSharding": "複寫與分片",
+      "manualNodeSelection": "手動選取節點",
+      "shardingPrefixes": "分片前綴",
+      "dataDirectory": "資料目錄"
+    },
+    "title": "建立新資料庫",
+    "databaseNamePlaceholder": "資料庫名稱",
+    "encryptAtRest": "待用加密",
+    "encryptionInfo": "資料將在儲存引擎層使用 <code>XChaCha20-Poly1305</code> 驗證加密演算法進行加密。",
+    "encryptionUnavailable": "目前的授權不包含<strong><icon/> 儲存空間加密</strong>。",
+    "authenticationOff": {
+      "title": "驗證已關閉",
+      "encryptionRequirement": "只有啟用驗證並定義了伺服器憑證後，才能使用<strong>待用加密</strong>。",
+      "moreInfo": "詳細資訊請前往<a>憑證頁面。</a>"
+    },
+    "encryptionKeyNotSaved": "請確認已儲存加密金鑰",
+    "encryptionKeyText": "資料庫「{{databaseName}}」的加密金鑰：{{encryptionKey}}\r\n\r\n此金鑰用於加密 RavenDB 資料庫，還原資料庫時必須提供。\r\n請將它保存在私密且安全的地方，之後將無法再次取得！",
+    "restoreFromBackup": "從備份還原",
+    "back": "上一步",
+    "next": "下一步",
+    "finish": "完成",
+    "quickCreateDisabledReason": "請在<strong>{{step}}</strong>步驟中勾選<strong>「我已儲存加密金鑰」</strong>",
+    "quickCreate": {
+      "title": "快速建立（Ctrl + Enter）",
+      "button": "快速建立",
+      "encryption": "加密",
+      "replication": "複寫",
+      "sharding": "分片",
+      "manualNodeSelection": "手動選取節點",
+      "on": "開",
+      "off": "關",
+      "path_default": "<strong>預設</strong>路徑",
+      "path_custom": "<strong>自訂</strong>路徑"
+    },
+    "replicationAndSharding": {
+      "imageAlt": "分片",
+      "intro": "資料庫複寫可以提高資料可用性、增強延展性，並改善災難復原能力。",
+      "shardingInfo": "<strong><shardingIcon/> 分片</strong>是一種資料庫分割技術，它將大型資料庫拆分為更小、更易於管理的部分，稱為<strong><shardIcon/>分片</strong>。",
+      "shardingBenefits": "每個分片包含一部分資料，並且可以儲存在獨立的伺服器上，從而實現<strong>水平擴充並提升效能</strong>。",
+      "learnMore": "深入了解",
+      "whatIsSharding": "什麼是分片？",
+      "addMoreNodes": "在<a>管理叢集</a>檢視中新增更多<strong><icon/> 執行個體節點</strong>",
+      "availableNodes": "可用節點：",
+      "replicationFactorLicenseLimit": "目前的授權不允許分片資料庫的複寫因數高於 <strong>{{limit}}</strong>。",
+      "enableSharding": "啟用<strong><icon/> 分片</strong>",
+      "singleNodeOnly": "只有 1 個可用節點。請在<a>管理叢集</a>檢視中新增更多節點以啟用複寫。",
+      "replicationFactor": "複寫因數",
+      "numberOfShards": "分片數量",
+      "prefixesForShards": "為分片新增<strong>前綴</strong><br/><small>透過為文件 ID 定義前綴<br/>來管理文件分佈</small>",
+      "shardsSummary_other": "資料將劃分為 <strong>{{count}}<icon/> 個分片</strong>。",
+      "eachShardReplicationSummary_other": "每個分片將複寫到 <strong>{{count}} <icon/> 個節點</strong>。",
+      "dataReplicationSummary_other": "資料將複寫到 <strong>{{count}} <icon/> 個節點</strong>。",
+      "noReplicationSummary": "資料不會被複寫。",
+      "dynamicDistributionLicense": "目前的授權不包含<strong>動態資料庫分佈功能</strong>。",
+      "dynamicDistribution": "允許動態資料庫分佈<br/><small>節點故障時維持複寫因數</small>",
+      "bootstrapCluster": "請先 <a>Bootstrap 叢集</a>。",
+      "manualReplicationRequiredForEncryption": "已啟用加密且叢集中有多個節點，因此需要手動選取節點。",
+      "manualReplication": "手動設定複寫節點<br/><small>在下一步從清單中選取節點</small>"
+    },
+    "manualNodeSelection": {
+      "title": "手動選取節點",
+      "replica": "副本 <strong>{{number}}</strong>",
+      "nodesTitle_orchestrator": "協調器節點",
+      "nodesTitle_available": "可用節點",
+      "minimum": "至少 1 個",
+      "selectAllTitle": "全選或全不選",
+      "nodeTitle": "節點 {{nodeTag}}",
+      "none": "無"
+    },
+    "shardingPrefixes": {
+      "title": "分片前綴",
+      "prefixPlaceholder": "前綴",
+      "addPrefix": "新增前綴"
+    },
+    "dataDirectory": {
+      "useServerDirectory": "使用伺服器目錄",
+      "selectorTitle": "選取資料庫目錄",
+      "placeholder": "輸入資料庫目錄",
+      "nodeTag": "節點標籤",
+      "path": "路徑",
+      "freeSpace": "可用空間",
+      "totalSpace": "總空間",
+      "pathUnreachable": "無法存取路徑"
+    },
+    "validation": {
+      "atLeastOneReplica": "每個分片至少需要一個副本",
+      "invalidShardTopology": "分片拓撲無效：副本必須位於不同的節點上",
+      "prefixInvalidEnding": "前綴必須以「/」或「-」字元結尾",
+      "prefixNotUnique": "前綴必須是唯一的（不區分大小寫）",
+      "selectAtLeastOneShard": "請至少選取一個分片",
+      "pathForbiddenCharacters": "路徑不能包含下列任何字元：* ? \" < > |",
+      "nameForbidden": "不允許使用此名稱！",
+      "pathIllegalPrefix": "路徑無效！RavenDB 中的路徑不能以「appdrive:」、「~」或「$home」開頭",
+      "encryptionKeyNotSaved": "必須儲存加密金鑰",
+      "databaseExists": "資料庫已存在"
+    }
+  },
+  "createFromBackup": {
+    "steps": {
+      "databaseType": "資料庫類型",
+      "backupSource": "備份來源"
+    },
+    "createNewDatabase": "建立新資料庫",
+    "basicInfo": {
+      "title": "從備份還原",
+      "regularDatabase": "一般資料庫",
+      "shardedDatabase": "分片資料庫"
+    },
+    "source": {
+      "imageAlt": "備份來源",
+      "title": "備份來源",
+      "localServerDirectory": "本機伺服器目錄",
+      "remoteFolderName": "遠端資料夾名稱 <small>（選填）</small>",
+      "remoteFolderNamePlaceholder": "輸入遠端資料夾名稱",
+      "local": {
+        "directoryPath": "目錄路徑",
+        "directorySelectorTitle": "選取備份目錄路徑",
+        "directoryPlaceholder": "輸入備份目錄路徑"
+      },
+      "ravenCloud": {
+        "linkLabel": "備份連結",
+        "linkHelpLogin": "登入 <code>RavenDB Cloud 帳戶</code>",
+        "linkHelpBackups": "前往<code>備份</code>檢視",
+        "linkHelpSelect": "選取所需的執行個體和備份檔案",
+        "linkHelpGenerate": "按一下<code>產生備份連結</code>",
+        "linkPlaceholder": "輸入在 RavenDB Cloud 中產生的備份連結",
+        "linkExpiresIn": "連結將在下列時間後到期：",
+        "linkExpired": "連結已到期"
+      },
+      "amazonS3": {
+        "useCustomHost": "使用自訂 S3 主機",
+        "forcePathStyle": "強制路徑樣式",
+        "forcePathStyleInfo": "是否對 S3 物件強制使用路徑樣式 URL（例如 <code>https://{Server-URL}/{Bucket-Name}</code>，而非 <code>https://{Bucket-Name}.{Server-URL}</code>）",
+        "customServerUrl": "自訂伺服器 URL",
+        "customServerUrlPlaceholder": "輸入自訂伺服器 URL",
+        "accessKey": "Access Key",
+        "accessKeyPlaceholder": "輸入 Access Key",
+        "secretKey": "Secret Key",
+        "secretKeyPlaceholder": "輸入 Secret Key",
+        "sessionToken": "Session Token<br/><small>（選填）</small>",
+        "sessionTokenPlaceholder": "輸入 Session Token",
+        "awsRegion": "AWS 區域",
+        "awsRegion_optional": "AWS 區域<br/><small>（選填）</small>",
+        "awsRegionPlaceholder": "輸入 AWS 區域",
+        "awsRegionSelectPlaceholder": "選取 AWS 區域（或輸入新的區域）",
+        "bucketName": "Bucket 名稱",
+        "bucketNamePlaceholder": "輸入 Bucket 名稱",
+        "remoteFolderName": "遠端資料夾名稱<br/><small>（選填）</small>"
+      },
+      "azure": {
+        "accountName": "帳戶名稱",
+        "accountNamePlaceholder": "輸入 Azure 儲存體帳戶名稱",
+        "sasToken": "SAS 權杖",
+        "sasTokenPlaceholder": "輸入 Azure 儲存體 SAS 權杖",
+        "accountKey": "帳戶金鑰",
+        "accountKeyPlaceholder": "輸入 Azure 儲存體帳戶金鑰",
+        "container": "容器",
+        "containerPlaceholder": "輸入 Azure 儲存體容器名稱"
+      },
+      "googleCloud": {
+        "bucketName": "Bucket 名稱",
+        "bucketNamePlaceholder": "輸入 Google Cloud Storage Bucket 名稱",
+        "credentials": "Google 認證資訊",
+        "credentialsPlaceholder": "例如：\n{{example}}",
+        "remoteFolderNamePlaceholder": "輸入遠端資料夾名稱"
+      },
+      "restorePoint": {
+        "label": "還原點",
+        "addShardRestorePoint": "新增分片還原點",
+        "placeholderLoading": "選取還原點",
+        "placeholder_other": "選取還原點（{{count}} 個選項）",
+        "backupTypeHeader": "備份類型",
+        "encryptedHeader": "已加密",
+        "nodeTagHeader": "節點標籤",
+        "filesToRestoreHeader": "待還原檔案",
+        "unknownDatabase": "未知的資料庫",
+        "backupType_full": "完整",
+        "backupType_incremental": "增量",
+        "backupType_snapshot": "快照",
+        "backupType_incrementalSnapshot": "增量快照",
+        "optionLabel_full": "{{dateTime}}，完整備份",
+        "optionLabel_incremental": "{{dateTime}}，增量備份",
+        "optionLabel_snapshot": "{{dateTime}}，快照備份",
+        "optionLabel_incrementalSnapshot": "{{dateTime}}，增量快照備份",
+        "oneNodeMustBeLocal": "所選節點中至少有一個必須是本機節點"
+      },
+      "encryptionKey": "備份加密金鑰 <small>（Base64 編碼）</small>",
+      "encryptionKeyPlaceholder": "輸入備份加密金鑰",
+      "disableOngoingTasks": "還原後停用持續性工作",
+      "skipIndexes": "略過索引",
+      "setMaxReadOpsPerSecond": "設定每秒最大讀取作業數",
+      "maxReadOpsPerSecondInfo": "此設定用於限制還原作業對資料庫效能的影響。",
+      "maxReadOpsPerSecondPlaceholder": "輸入每秒最大讀取作業數",
+      "encryptedSnapshotInfo": "還原已加密的快照時，只需在上方的「備份加密金鑰」欄位中輸入金鑰",
+      "snapshotNotEncrypted": "快照未加密"
+    }
+  },
+  "compactDialog": {
+    "title": "壓實資料庫 <strong>{{name}}</strong>",
+    "close": "關閉",
+    "shard": "分片",
+    "selectShard": "- 選取分片 -",
+    "compactDocuments": "壓實文件",
+    "compactAllIndexesTitle": "取消勾選可選取特定索引",
+    "compactAllIndexes": "壓實所有索引",
+    "skipOptimizeIndexesTitle": "勾選後略過 Lucene 索引的最佳化",
+    "skipOptimizeIndexes": "略過索引最佳化",
+    "noIndexes": "沒有可用的索引",
+    "selectIndexes": "選取索引：",
+    "selectedIndexes_other": "（已選取 {{formattedCount}} 項）",
+    "filterPlaceholder": "篩選索引",
+    "selectAll": "全選",
+    "offlineWarning": "<strong class=\"text-warning\">壓實</strong>期間，資料庫將處於離線狀態。",
+    "offlineOnNodeWarning": "壓實期間，資料庫在此節點上將處於離線狀態：{{nodeTag}}",
+    "compressionWarning": "只有為相關集合設定了「文件壓縮」，現有文件才會被<strong class=\"text-warning\">壓縮</strong>。",
+    "compact": "壓實"
+  },
+  "toggleDatabaseConfirm": {
+    "title": "確認切換資料庫狀態",
+    "disablingSingle": "即將停用",
+    "enablingSingle": "即將啟用",
+    "disablingMany_other": "即將停用 <strong>{{count}}</strong> 個資料庫",
+    "enablingMany_other": "即將啟用 <strong>{{count}}</strong> 個資料庫"
+  },
+  "toggleIndexingConfirm": {
+    "title": "確認切換索引狀態",
+    "intro_disable": "即將停用此資料庫上的所有索引。",
+    "intro_enable": "即將啟用此資料庫上的所有索引。",
+    "reloadWarning": "按一下<strong class=\"text-warning\">停用</strong>後，必須重新載入資料庫，此索引組態才會生效。<br/>如果不重新載入，變更將不會生效（儘管已寫入資料庫記錄）。",
+    "reloadWaysHeading": "有兩種方式可以重新載入資料庫：",
+    "reloadByToggling": "在 Studio 的資料庫檢視中先停用再啟用該資料庫。<br/>這會立即在叢集的所有節點上重新載入資料庫。",
+    "reloadByRestarting": "在所有節點上重新啟動 RavenDB。<br/>資料庫設定組態將在每個重新啟動的節點上生效。"
+  },
+  "restartConfirm": {
+    "title": "確定要重新啟動 <db><icon/>{{dbName}}</db> 嗎？",
+    "title_onNode": "確定要在節點 <node><nodeIcon/> <strong>{{nodeTag}}</strong></node> 上重新啟動 <db><icon/>{{dbName}}</db> 嗎？",
+    "selectContext": "選取重新啟動範圍：",
+    "restart": "重新啟動"
+  },
+  "globalIndexingConfirm": {
+    "pauseTitle": "即將暫停索引直到重新啟動",
+    "pauseDescription": "確定要暫停索引直到伺服器重新啟動嗎？這將影響現有索引，以及此期間在此資料庫中建立的所有新索引。",
+    "resumeTitle": "即將繼續索引",
+    "selectContext": "選取範圍",
+    "pause": "暫停",
+    "resume": "繼續"
+  }
+}

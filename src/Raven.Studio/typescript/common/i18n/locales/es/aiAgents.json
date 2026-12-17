@@ -1,0 +1,105 @@
+{
+  "title": "Agentes de IA",
+  "shardedNotAvailable": "Los agentes de IA no están disponibles para las bases de datos con sharding <icon/>",
+  "addNewAgent": "Agregar agente",
+  "filter": {
+    "label": "Filtrar por nombre",
+    "placeholder": "p. ej., CustomerServiceAgent",
+    "title": "Filtrar agentes (Alt+/)"
+  },
+  "noAgentsFound": "No se encontraron agentes",
+  "card": {
+    "nameTitle": "Nombre del agente de IA",
+    "disabled": "Deshabilitado",
+    "identifierTitle": "Identificador del agente de IA",
+    "identifierCopied": "Se copió el identificador del agente al portapapeles.",
+    "copyToClipboard": "Copiar al portapapeles",
+    "startNewChat": "Iniciar chat nuevo",
+    "generateClientCode": "Generar código de cliente",
+    "edit": "Editar",
+    "clone": "Clonar",
+    "enable": "Habilitar",
+    "disable": "Deshabilitar",
+    "deleteConfirm": {
+      "title": "Vas a eliminar <strong>{{name}}</strong>",
+      "message": "Esta acción eliminará de forma permanente todos los datos y no se puede deshacer.<br/>Si es lo que quieres hacer, confirma tu elección; si no, cancela.",
+      "confirmText": "Eliminar agente"
+    }
+  },
+  "generateCode": {
+    "title": "Código de cliente del agente de IA",
+    "loadError": "No se pudo generar el código"
+  },
+  "linkedConversations": "Conversaciones vinculadas",
+  "parameters": {
+    "title": "Parámetros",
+    "sentToModel": "Enviado al modelo",
+    "internalOnly": "Solo interno",
+    "heading": "Indica los valores de los parámetros del agente antes de iniciar el chat",
+    "headingInfo": "Cuando se usa una herramienta de consulta, el agente inserta estos valores en la definición de la consulta antes de ejecutarla en la base de datos, de modo que filtra los datos y garantiza que la consulta solo obtenga datos dentro del ámbito permitido.",
+    "sendToModel": "Enviar al modelo",
+    "booleanTrue": "Verdadero",
+    "booleanFalse": "Falso",
+    "valuePlaceholder_withExample": "Escribe un valor para <{{name}}> (p. ej., {{exampleValue}})",
+    "valuePlaceholder_withoutExample": "Escribe un valor para <{{name}}>",
+    "types": {
+      "string": "String",
+      "number": "Number",
+      "boolean": "Boolean",
+      "arrayOfString": "String[]",
+      "arrayOfNumber": "Number[]",
+      "arrayOfBoolean": "Boolean[]",
+      "any": "Any",
+      "null": "Null"
+    },
+    "validation": {
+      "invalidNumber": "El valor debe ser un Number válido",
+      "invalidBoolean": "El valor debe ser un Boolean válido",
+      "invalidArray": "El valor debe ser un {{label}} válido, p. ej., {{exampleValue}}"
+    }
+  },
+  "messages": {
+    "systemPrompt": "Prompt del sistema",
+    "downloadAttachment": "Descargar archivo adjunto",
+    "promptNumber": "Prompt n.º {{number}}",
+    "aiAgent": "Agente de IA",
+    "tokensUsed": "Tokens usados: {{tokens}}",
+    "showMore": "Mostrar más",
+    "showLess": "Mostrar menos",
+    "actionToolResponse": "Respuesta de la herramienta de acción: <strong>{{toolName}}</strong>",
+    "submitted": "Enviado",
+    "actionResponseLabel": "Escribe una respuesta tras completar la acción de <strong>{{name}}</strong>",
+    "actionResponsePlaceholder": "Escribe una respuesta de texto libre para el LLM tras completar la acción solicitada, por ejemplo:\nLa incidencia se ha reenviado al equipo de soporte.",
+    "submit": "Enviar"
+  },
+  "transcript": {
+    "queryTool": "Herramienta de consulta: {{name}}",
+    "actionTool": "Herramienta de acción: {{name}}",
+    "subAgent": "Subagente: {{name}}",
+    "tool": "Herramienta: {{name}}",
+    "seeDetails": "Ver detalles",
+    "description": "Descripción",
+    "query": "Consulta",
+    "testQueryTitle": "Haz clic para probar esta consulta en la vista de consultas de Studio",
+    "testQuery": "Probar consulta",
+    "queryToolResult": "Resultado de la herramienta de consulta",
+    "subConversationCreated": "Subconversación creada",
+    "openTestSubConversationTitle": "Abrir la transcripción del subagente devuelta por la ejecución de prueba actual",
+    "conversationDetails": "Detalles de la conversación",
+    "subAgentFinalAnswer": "Respuesta final del subagente",
+    "result": "Resultado",
+    "parametersFilledByLlm": "Parámetros rellenados por el LLM",
+    "parametersSchema": "Esquema de parámetros",
+    "sampleParametersObject": "Objeto de parámetros de ejemplo"
+  },
+  "about": {
+    "intro": "Un agente de IA es un <strong>asistente conversacional</strong> en lenguaje natural basado en un LLM.",
+    "conversations": "El agente permite mantener conversaciones con un LLM sobre tus datos. Puede obtener información de tu base de datos para responder a los prompts y desencadenar acciones concretas cuando hace falta.",
+    "thisView": "Esta vista muestra todos los agentes de IA definidos.<br/> Puedes agregar agentes nuevos, y editar, eliminar o clonar uno existente para usarlo como punto de partida.",
+    "startChat": "Para interactuar con un agente,<br/> haz clic en \"Iniciar chat nuevo\" y empieza una conversación directamente desde Studio.",
+    "docsLink": "Documentación - Introducción a los agentes de IA"
+  },
+  "featureAvailability": {
+    "aiAgents": "Agentes de IA"
+  }
+}
