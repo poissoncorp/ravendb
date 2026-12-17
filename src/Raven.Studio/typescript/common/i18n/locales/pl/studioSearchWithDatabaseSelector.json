@@ -1,0 +1,54 @@
+{
+    "databaseSwitcher": {
+        "noDatabaseSelected": "Nie wybrano bazy danych",
+        "disabled": "Wyłączona",
+        "environment": {
+            "production": "Prod",
+            "testing": "Test",
+            "development": "Dev"
+        }
+    },
+    "search": {
+        "placeholder_cmd": "Użyj ⌘ + K, aby wyszukać",
+        "placeholder_ctrl": "Użyj Ctrl + K, aby wyszukać",
+        "askAiAbout": "Zapytaj AI o {{query}}",
+        "askAi": "Zapytaj AI",
+        "activeDatabase": "Aktywna baza danych",
+        "noActiveDatabase": "Brak aktywnej bazy danych<br/>Wybierz bazę danych w selektorze lub wpisz jej nazwę",
+        "searchDatabase": "Szukaj w bazie danych <b>{{name}}</b><br/>Wpisz tekst, aby znaleźć wyniki w tej bazie danych",
+        "noMatches": "Brak wyników dla <b>{{query}}</b> w bazie danych <b>{{name}}</b>",
+        "refineSearch": "Zawęź wyszukiwanie lub zapytaj AI",
+        "groups": {
+            "collections": "Kolekcje",
+            "documents": "Dokumenty",
+            "revisions": "Rewizje",
+            "indexes": "Indeksy",
+            "tasks": "Zadania",
+            "settings": "Ustawienia",
+            "stats": "Statystyki",
+            "aiHub": "Centrum AI"
+        },
+        "switchActiveDatabase": "Przełącz aktywną bazę danych",
+        "databaseSearchTerms": {
+            "db": "db",
+            "database": "Baza danych",
+            "activeDatabase": "Aktywna baza danych",
+            "selectDatabase": "Wybierz bazę danych"
+        },
+        "server": "Serwer",
+        "legend": {
+            "moveUp": "W górę",
+            "moveDown": "W dół",
+            "moveRight": "W prawo",
+            "moveLeft": "W lewo",
+            "select": "Wybierz",
+            "close": "Zamknij",
+            "keys": {
+                "alt": "ALT",
+                "enter": "Enter",
+                "esc": "Esc",
+                "ctrl": "Ctrl"
+            }
+        }
+    }
+}

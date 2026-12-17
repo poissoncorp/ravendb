@@ -1,0 +1,378 @@
+{
+  "licenseLimits": {
+    "staticCluster_limitReached": "Klaster osiągnął <strong>maksymalną liczbę indeksów statycznych</strong> dozwoloną w klastrze przez Twoją licencję <strong>({{used}}/{{limit}})</strong>. Usuń nieużywane indeksy lub <strong><a>ulepsz licencję</a></strong>",
+    "staticCluster_closeToLimit": "Klaster zbliża się do <strong>maksymalnej liczby indeksów statycznych</strong> dozwolonej w klastrze przez Twoją licencję <strong>({{used}}/{{limit}})</strong>. Usuń nieużywane indeksy lub <strong><a>ulepsz licencję</a></strong>",
+    "autoCluster_limitReached": "Klaster osiągnął <strong>maksymalną liczbę indeksów automatycznych</strong> dozwoloną w klastrze przez Twoją licencję <strong>({{used}}/{{limit}})</strong>. Usuń nieużywane indeksy lub <strong><a>ulepsz licencję</a></strong>",
+    "autoCluster_closeToLimit": "Klaster zbliża się do <strong>maksymalnej liczby indeksów automatycznych</strong> dozwolonej w klastrze przez Twoją licencję <strong>({{used}}/{{limit}})</strong>. Usuń nieużywane indeksy lub <strong><a>ulepsz licencję</a></strong>",
+    "staticDatabase_limitReached": "Baza danych osiągnęła <strong>maksymalną liczbę indeksów statycznych</strong> dozwoloną w bazie danych przez Twoją licencję <strong>({{used}}/{{limit}})</strong>. Usuń nieużywane indeksy lub <strong><a>ulepsz licencję</a></strong>",
+    "staticDatabase_closeToLimit": "Baza danych zbliża się do <strong>maksymalnej liczby indeksów statycznych</strong> dozwolonej w bazie danych przez Twoją licencję <strong>({{used}}/{{limit}})</strong>. Usuń nieużywane indeksy lub <strong><a>ulepsz licencję</a></strong>",
+    "autoDatabase_limitReached": "Baza danych osiągnęła <strong>maksymalną liczbę indeksów automatycznych</strong> dozwoloną w bazie danych przez Twoją licencję <strong>({{used}}/{{limit}})</strong>. Usuń nieużywane indeksy lub <strong><a>ulepsz licencję</a></strong>",
+    "autoDatabase_closeToLimit": "Baza danych zbliża się do <strong>maksymalnej liczby indeksów automatycznych</strong> dozwolonej w bazie danych przez Twoją licencję <strong>({{used}}/{{limit}})</strong>. Usuń nieużywane indeksy lub <strong><a>ulepsz licencję</a></strong>"
+  },
+  "page": {
+    "newIndexLimit_cluster": "Klaster osiągnął maksymalną liczbę indeksów statycznych dozwoloną w klastrze przez Twoją licencję.<br/>Usuń nieużywane indeksy lub <strong><a>ulepsz licencję</a></strong>",
+    "newIndexLimit_database": "Baza danych osiągnęła maksymalną liczbę indeksów statycznych dozwoloną w bazie danych przez Twoją licencję.<br/>Usuń nieużywane indeksy lub <strong><a>ulepsz licencję</a></strong>",
+    "newIndex": "Nowy indeks",
+    "importIndexesTitle": "Importuj indeksy z pliku",
+    "importIndexes": "Importuj indeksy",
+    "resumeIndexing": "Wznów indeksowanie",
+    "pauseIndexing": "Wstrzymaj indeksowanie",
+    "collectionTitle": "Kolekcja: {{name}}"
+  },
+  "about": {
+    "intro": "W tym widoku zarządzasz wszystkimi indeksami w bazie danych.<br/>Indeksy są pogrupowane według powiązanych kolekcji.",
+    "detailedInfo": "<strong>Szczegółowe informacje</strong> o każdym indeksie obejmują m.in.:<br/>typ indeksu i źródło danych, jego aktualny stan, status nieaktualności, liczbę wpisów indeksu itd.",
+    "variousActions": "<strong>Dostępne operacje</strong> to m.in.:<br/>utworzenie nowego indeksu, modyfikacja istniejącego, usunięcie, restart, wyłączenie lub wstrzymanie indeksowania, ustawienie priorytetu indeksu i inne.",
+    "overviewDocsLink": "Dokumentacja - Przegląd indeksów",
+    "listDocsLink": "Dokumentacja - Widok listy indeksów"
+  },
+  "featureAvailability": {
+    "autoPerCluster": "Limit indeksów automatycznych w klastrze",
+    "staticPerCluster": "Limit indeksów statycznych w klastrze",
+    "autoPerDatabase": "Limit indeksów automatycznych w bazie danych",
+    "staticPerDatabase": "Limit indeksów statycznych w bazie danych"
+  },
+  "empty": {
+    "title": "Dla tej bazy danych nie utworzono żadnych indeksów.",
+    "createNewIndex": "Utwórz nowy indeks",
+    "importIndexes": "Importuj indeksy"
+  },
+  "filter": {
+    "nameLabel": "Filtruj według nazwy",
+    "namePlaceholder": "np. Orders/ByCompany/*",
+    "nameTitle": "Filtruj indeksy",
+    "stateLabel": "Filtruj według stanu",
+    "stateAll": "Wszystkie",
+    "state": {
+      "normal": "Normalny",
+      "errorOrFaulty": "Błąd lub uszkodzony",
+      "stale": "Nieaktualny",
+      "paused": "Wstrzymany",
+      "disabled": "Wyłączony",
+      "idle": "Bezczynny"
+    },
+    "typeLabel": "Filtruj według typu",
+    "type": {
+      "static": "Statyczny",
+      "auto": "Automatyczny"
+    },
+    "staticLicenseLimit_one": "Licencja pozwala na {{count}} indeks statyczny",
+    "staticLicenseLimit_few": "Licencja pozwala na {{count}} indeksy statyczne",
+    "staticLicenseLimit_many": "Licencja pozwala na {{count}} indeksów statycznych",
+    "staticLicenseLimit_other": "Licencja pozwala na {{count}} indeksu statycznego",
+    "autoLicenseLimit_one": "Licencja pozwala na {{count}} indeks automatyczny",
+    "autoLicenseLimit_few": "Licencja pozwala na {{count}} indeksy automatyczne",
+    "autoLicenseLimit_many": "Licencja pozwala na {{count}} indeksów automatycznych",
+    "autoLicenseLimit_other": "Licencja pozwala na {{count}} indeksu automatycznego",
+    "engineLabel": "Filtruj według silników",
+    "sortAndGroupLabel": "Sortowanie i grupowanie",
+    "sortByLabel": "Sortuj według",
+    "sortBy": {
+      "name": "Nazwy",
+      "creationTime": "Czasu utworzenia",
+      "lastIndexingTime": "Czasu ostatniego indeksowania",
+      "lastQueryingTime": "Czasu ostatniego zapytania"
+    },
+    "sortDirectionLabel": "Kierunek sortowania",
+    "sortDirection": {
+      "ascending": "Rosnąco",
+      "descending": "Malejąco"
+    },
+    "groupByLabel": "Grupuj według",
+    "groupBy": {
+      "collection": "Kolekcji",
+      "none": "Bez grupowania"
+    },
+    "autoRefreshInfo": "Automatycznie odświeża listę indeksów.<br/>Lista może migotać.",
+    "autoRefresh_on": "Automatyczne odświeżanie jest włączone",
+    "autoRefresh_off": "Automatyczne odświeżanie jest wyłączone"
+  },
+  "selection": {
+    "selectAllTitle": "Zaznacz wszystkie lub odznacz wszystkie",
+    "selectAll": "Zaznacz wszystkie",
+    "selected_one": "Zaznaczono <strong>{{count}}</strong>",
+    "selected_few": "Zaznaczono <strong>{{count}}</strong>",
+    "selected_many": "Zaznaczono <strong>{{count}}</strong>",
+    "selected_other": "Zaznaczono <strong>{{count}}</strong>",
+    "export_one": "Eksportuj indeks",
+    "export_few": "Eksportuj indeksy",
+    "export_many": "Eksportuj indeksy",
+    "export_other": "Eksportuj indeksy",
+    "setStateTitle": "Ustaw stan indeksowania wybranych indeksów",
+    "setState": "Ustaw stan indeksowania",
+    "setLockModeTitle": "Ustaw tryb blokady wybranych indeksów",
+    "setLockMode": "Ustaw tryb blokady",
+    "unlockTitle": "Odblokuj wybrane indeksy",
+    "lockTitle": "Zablokuj wybrane indeksy",
+    "lockErrorTitle": "Zablokuj (błąd) wybrane indeksy"
+  },
+  "actions": {
+    "startIndexing": "Uruchom indeksowanie",
+    "disableIndexing": "Wyłącz indeksowanie",
+    "pauseIndexing": "Wstrzymaj indeksowanie do restartu",
+    "unlock": "Odblokuj",
+    "lock": "Zablokuj",
+    "lockError": "Zablokuj (błąd)",
+    "openFaulty": "Otwórz uszkodzony indeks"
+  },
+  "resetButton": {
+    "inPlaceTitle": "Zresetuj indeks w miejscu",
+    "inPlace": "Resetuj w miejscu",
+    "sideBySideTitle": "Zresetuj indeks side by side",
+    "sideBySide": "Resetuj side by side"
+  },
+  "panel": {
+    "priority": {
+      "normal": "Normalny priorytet",
+      "low": "Niski priorytet",
+      "high": "Wysoki priorytet",
+      "lowTitle": "Niski",
+      "normalTitle": "Normalny",
+      "highTitle": "Wysoki"
+    },
+    "lockMode": {
+      "unlocked": "Odblokowany",
+      "locked": "Zablokowany",
+      "lockedError": "Zablokowany (błąd)",
+      "unlockTitle": "Odblokowany: indeks można zmieniać; aplikacje mogą go modyfikować, np. przez IndexCreation.CreateIndexes().",
+      "lockTitle": "Zablokowany: indeksu nie można zmieniać; aplikacje nie mogą go modyfikować. Programowe próby zmiany indeksu zostaną zignorowane.",
+      "lockErrorTitle": "Zablokowany + błąd: indeksu nie można zmieniać; aplikacje nie mogą go modyfikować. Próba zmiany indeksu przez aplikację zakończy się błędem."
+    },
+    "setState": "Ustaw stan",
+    "pauseIndexingTitle": "Wstrzymaj do restartu",
+    "query": "Zapytanie",
+    "terms": "Termy",
+    "editTitle": "Edytuj indeks",
+    "viewTitle": "Pokaż indeks",
+    "exportTitle": "Eksportuj indeks",
+    "deleteTitle": "Usuń indeks",
+    "resetDisabledReason": {
+      "replacement": "Indeksu zastępczego nie można resetować side by side",
+      "autoIndex": "Indeksu automatycznego nie można resetować side by side",
+      "mapReduceOutput": "Reset side by side nie jest obsługiwany dla indeksów map-reduce z wynikiem redukcji zapisywanym do kolekcji"
+    },
+    "expandDetailsTitle": "Rozwiń szczegóły dystrybucji",
+    "collapseDetailsTitle": "Zwiń szczegóły dystrybucji",
+    "reduceResultsCollection": "Wyniki redukcji są zapisywane w kolekcji:<br/><strong>{{collection}}</strong>",
+    "referencingDocumentsCollection": "Dokumenty odwołujące się są zapisywane w kolekcji:<br/><strong>{{collection}}</strong>",
+    "oldBadge": "STARY",
+    "newBadge": "NOWY",
+    "source": {
+      "countersTitle": "Źródło indeksu: liczniki",
+      "counters": "Liczniki",
+      "timeSeriesTitle": "Źródło indeksu: szeregi czasowe",
+      "timeSeries": "Szeregi czasowe",
+      "documentsTitle": "Źródło indeksu: dokumenty",
+      "documents": "Dokumenty"
+    },
+    "entries": "Wpisy",
+    "errorsTitle": "Pokaż błędy indeksowania",
+    "errors": "Błędy",
+    "referencedCollectionsTitle": "Kolekcje, do których odwołuje się indeks"
+  },
+  "sideBySide": {
+    "title": "Side by side",
+    "swapNowTitle": "Kliknij, aby zastąpić bieżącą definicję indeksu indeksem zastępczym",
+    "swapNow": "Zamień teraz"
+  },
+  "distribution": {
+    "legend": {
+      "node": "Węzeł",
+      "entries": "Wpisy",
+      "errors": "Błędy",
+      "indexed": "Zindeksowano",
+      "queried": "Odpytano",
+      "state": "Stan"
+    },
+    "total": "Razem",
+    "notAvailable": "brak",
+    "timeAgo": "{{duration}} temu",
+    "created": "Utworzono:",
+    "state": {
+      "loadErrors": "Błędy wczytywania",
+      "someLoadErrors": "Część z błędami wczytywania",
+      "faulty": "Uszkodzony",
+      "someFaulty": "Część uszkodzona",
+      "errors": "Błędy",
+      "someErrored": "Część z błędami",
+      "disabled": "Wyłączony",
+      "someDisabled": "Część wyłączona",
+      "paused": "Wstrzymany",
+      "somePaused": "Część wstrzymana",
+      "pending": "Oczekujący",
+      "somePending": "Część oczekująca",
+      "running": "Działa",
+      "idle": "Bezczynny",
+      "upToDate": "Aktualny"
+    },
+    "progress": {
+      "loadError": "Błąd wczytywania",
+      "faulty": "Uszkodzony",
+      "error": "Błąd",
+      "idle": "Bezczynny",
+      "upToDate": "aktualny"
+    },
+    "idleInfo": "Indeks automatyczny przechodzi w stan bezczynności (Idle), gdy różnica między czasem jego ostatniego zapytania a czasem ostatniego zapytania do bazy danych (przez dowolny inny indeks) przekroczy konfigurowalny próg (domyślnie 30 min).<br/><br/>W stanie bezczynności indeks nie jest uznawany za wyłączony i nadal indeksuje odpowiednie dane. Jeśli pozostanie bezczynny, zostanie usunięty po konfigurowalnym czasie (domyślnie 72 godz.).",
+    "idleDocsLink": "Dokumentacja - Stany indeksów"
+  },
+  "indexStatus": {
+    "disabled": "Wyłączony",
+    "paused": "Wstrzymany",
+    "running": "Działa",
+    "pending": "Oczekujący"
+  },
+  "tooltip": {
+    "loadError": "Nie udało się wczytać stanu indeksu",
+    "copyToClipboard": "Kopiuj do schowka",
+    "errorCopied": "Komunikat błędu został skopiowany do schowka",
+    "pill": {
+      "faulty": "Uszkodzony",
+      "error": "Błąd",
+      "paused": "Wstrzymany",
+      "disabled": "Wyłączony",
+      "idle": "Bezczynny",
+      "normal": "Normalny"
+    },
+    "entries_one": "{{entries}} wpis",
+    "entries_few": "{{entries}} wpisy",
+    "entries_many": "{{entries}} wpisów",
+    "entries_other": "{{entries}} wpisu",
+    "errors_one": "{{errors}} błąd",
+    "errors_few": "{{errors}} błędy",
+    "errors_many": "{{errors}} błędów",
+    "errors_other": "{{errors}} błędu",
+    "timeLeft": {
+      "updating": "Aktualizowanie...",
+      "overallProgress": "Postęp ogólny",
+      "completed": "Indeksowanie zakończone",
+      "estimated": "Szacowany pozostały czas: {{duration}}",
+      "estimatedWithRate": "Szacowany pozostały czas: {{duration}} ({{rate}} / s)",
+      "finalizing": "Przetworzono wszystkie dokumenty i znaczniki tombstone, trwa kończenie",
+      "indexIs_disabled": "Indeks jest wyłączony",
+      "indexIs_paused": "Indeks jest wstrzymany"
+    },
+    "showStalenessReason": "pokaż powód nieaktualności",
+    "upToDate": "Aktualny",
+    "progress": {
+      "documents": "dokumenty",
+      "tombstones": "tombstones",
+      "deletedTimeSeries": "usunięte szeregi czasowe"
+    }
+  },
+  "bulkConfirm": {
+    "title_pause": "Wstrzymać indeksowanie?",
+    "title_disable": "Wyłączyć indeksowanie?",
+    "title_start": "Uruchomić indeksowanie?",
+    "toDisable": "Indeksy do <strong>wyłączenia</strong>",
+    "skippingDisabled": "Pomijane indeksy już wyłączone",
+    "toPause": "Indeksy do <strong>wstrzymania</strong>",
+    "skippingPausedOrDisabled": "Pomijane indeksy już wstrzymane lub wyłączone",
+    "toEnable": "Indeksy do <strong>włączenia</strong>",
+    "toResume": "Indeksy do <strong>wznowienia</strong>",
+    "selectContext": "Wybierz kontekst",
+    "confirm_pause": "Wstrzymaj",
+    "confirm_disable": "Wyłącz",
+    "confirm_start": "Uruchom"
+  },
+  "lockModeConfirm": {
+    "title_unlock": "<strong>Odblokować</strong> wybrane indeksy?",
+    "title_lockedIgnore": "<strong>Zablokować (ignoruj)</strong> wybrane indeksy?",
+    "title_lockedError": "<strong>Zablokować (błąd)</strong> wybrane indeksy?",
+    "indexesTo_unlock": "Indeksy do <strong>odblokowania</strong>",
+    "indexesTo_lockedIgnore": "Indeksy do <strong>zablokowania (ignoruj)</strong>",
+    "indexesTo_lockedError": "Indeksy do <strong>zablokowania (błąd)</strong>",
+    "staticOnly": "Tryb blokady zostanie ustawiony tylko dla indeksów statycznych, nie dotyczy on indeksów automatycznych."
+  },
+  "deleteConfirm": {
+    "title_one": "Usunąć indeks?",
+    "title_few": "Usunąć indeksy?",
+    "title_many": "Usunąć indeksy?",
+    "title_other": "Usunąć indeksy?"
+  },
+  "openFaultyConfirm": {
+    "title": "Otworzyć uszkodzony indeks <strong>{{name}}</strong>?",
+    "confirm": "Otwórz"
+  },
+  "resetConfirm": {
+    "title": "Zresetować indeksy?",
+    "indexesToReset": "Indeksy do <strong>zresetowania</strong>",
+    "sideBySideWarning_autoIndexes": "Indeksów automatycznych nie można resetować side by side, więc zostaną pominięte.",
+    "sideBySideWarning_replacements": "Indeksów zastępczych nie można resetować side by side, więc zostaną pominięte.",
+    "sideBySideWarning_autoIndexesAndReplacements": "Indeksów automatycznych i zastępczych nie można resetować side by side, więc zostaną pominięte.",
+    "removeData_selectedContext": "<strong>Reset</strong> usunie wszystkie istniejące zindeksowane dane z wybranego kontekstu.",
+    "removeData_node": "<strong>Reset</strong> usunie wszystkie istniejące zindeksowane dane z węzła {{nodeTag}}.",
+    "reindexInfo": "Wszystkie elementy pasujące do definicji indeksu zostaną zindeksowane ponownie.",
+    "mode_inPlace": "<strong>Tryb resetu: </strong>w miejscu",
+    "mode_sideBySide": "<strong>Tryb resetu: </strong>side by side",
+    "selectContext": "Wybierz kontekst",
+    "confirm": "Resetuj"
+  },
+  "swapConfirm": {
+    "title": "Zaraz <span>zamienisz</span> następujący indeks",
+    "info": "Kliknięcie <strong>Zamień teraz</strong> natychmiast zastąpi bieżącą definicję indeksu indeksem zastępczym.",
+    "selectContext": "Wybierz kontekst",
+    "confirm": "Zamień teraz"
+  },
+  "migration": {
+    "csharpRequiresAdmin": "Utworzenie indeksu C# wymaga dostępu administratora bazy danych",
+    "indexLanguage_csharp": "indeks C#",
+    "indexLanguage_javaScript": "indeks JavaScript"
+  },
+  "export": {
+    "title_one": "Zaraz <span>wyeksportujesz</span> wybrany indeks <span>({{count}})</span>",
+    "title_few": "Zaraz <span>wyeksportujesz</span> wybrane indeksy <span>({{count}})</span>",
+    "title_many": "Zaraz <span>wyeksportujesz</span> wybrane indeksy <span>({{count}})</span>",
+    "title_other": "Zaraz <span>wyeksportujesz</span> wybrane indeksy <span>({{count}})</span>",
+    "toDatabase": "Do bazy danych",
+    "toFile": "Do pliku",
+    "destinationPlaceholder": "Wybierz docelową bazę danych",
+    "autoIndexesSkipped": "Wszystkie wybrane indeksy automatyczne zostaną pominięte",
+    "overwriteInfo": "Po zakończeniu eksportu wszystkie indeksy powodujące konflikt w docelowej bazie danych zostaną nadpisane",
+    "submitTitle": "Eksportuj indeksy",
+    "submit_database": "Eksportuj indeksy do bazy danych",
+    "submit_file": "Eksportuj indeksy do pliku"
+  },
+  "import": {
+    "title": "Zaraz <span>zaimportujesz</span> indeksy",
+    "fromDatabase": "Z bazy danych",
+    "fromFile": "Z pliku",
+    "originPlaceholder": "Wybierz źródłową bazę danych",
+    "loadFileError": "Nie udało się wczytać pliku",
+    "empty": "Nie znaleziono indeksów.<br/>Wybierz bazę danych lub plik z indeksami.",
+    "autoIndexesSkipped": "Wszystkie indeksy automatyczne zostaną pominięte",
+    "overwriteInfo": "Po zakończeniu importu wszystkie indeksy powodujące konflikt zostaną nadpisane",
+    "submitTitle": "Importuj indeksy",
+    "submit_database": "Importuj indeksy z bazy danych",
+    "submit_file": "Importuj indeksy z pliku"
+  },
+  "globalIndexing": {
+    "pauseTitle": "Wstrzymaj indeksowanie WSZYSTKICH indeksów do restartu - węzeł lokalny",
+    "pause": "Wstrzymaj indeksowanie do restartu - węzeł lokalny",
+    "resumeTitle": "Wznów indeksowanie",
+    "resume": "Wznów indeksowanie"
+  },
+  "messages": {
+    "globalStatusLoadError": "Nie udało się wczytać globalnego stanu indeksowania dla węzła {{nodeTag}}",
+    "disabled_one": "Wyłączono indeks.",
+    "disabled_few": "Wyłączono indeksy.",
+    "disabled_many": "Wyłączono indeksy.",
+    "disabled_other": "Wyłączono indeksy.",
+    "paused_one": "Wstrzymano indeks.",
+    "paused_few": "Wstrzymano indeksy.",
+    "paused_many": "Wstrzymano indeksy.",
+    "paused_other": "Wstrzymano indeksy.",
+    "started_one": "Uruchomiono indeks.",
+    "started_few": "Uruchomiono indeksy.",
+    "started_many": "Uruchomiono indeksy.",
+    "started_other": "Uruchomiono indeksy.",
+    "lockModeSet_unlock": "Ustawiono tryb blokady: odblokowany",
+    "lockModeSet_lockedIgnore": "Ustawiono tryb blokady: zablokowany (ignoruj)",
+    "lockModeSet_lockedError": "Ustawiono tryb blokady: zablokowany (błąd)",
+    "deleted_one": "Usunięto {{count}} indeks",
+    "deleted_few": "Usunięto {{count}} indeksy",
+    "deleted_many": "Usunięto {{count}} indeksów",
+    "deleted_other": "Usunięto {{count}} indeksu",
+    "restarted": "Indeks {{name}} został zrestartowany.",
+    "replaced": "Indeks {{name}} został zastąpiony."
+  }
+}

@@ -31,11 +31,13 @@ import {
     EtlPanelProgressItem,
     TaskPanelToggleButton,
 } from "./EtlPanelComponents";
+import { useStudioTranslation } from "hooks/useStudioTranslation";
 
 type OlapEtlPanelProps = EtlPanelBaseProps<OngoingTaskOlapEtlInfo>;
 
 export function OlapEtlPanel(props: OlapEtlPanelProps) {
     const { data, toggleSelection, isSelected, onTaskOperation, isDeleting, isTogglingState, etlStats } = props;
+    const t = useStudioTranslation("ongoingTasks");
 
     const { forCurrentDatabase } = useAppUrls();
     const editUrl = forCurrentDatabase.editOlapEtl(data.shared.taskId)();
@@ -100,11 +102,19 @@ export function OlapEtlPanel(props: OlapEtlPanelProps) {
                     databaseName={databaseName}
                 />
                 {data.shared.destinations.map((dst) => (
-                    <RichPanelDetailItem data-testid="destination" label="Destination" key={dst} title={dst}>
+                    <RichPanelDetailItem
+                        data-testid="destination"
+                        label={t("taskDetails.destination")}
+                        key={dst}
+                        title={dst}
+                    >
                         <div className="detail-item-value-truncate">{dst}</div>
                     </RichPanelDetailItem>
                 ))}
-                <RichPanelDetailItem label="Destination Description" title={data.shared.destinationDescription}>
+                <RichPanelDetailItem
+                    label={t("taskDetails.destinationDescription")}
+                    title={data.shared.destinationDescription}
+                >
                     <div className="detail-item-value-truncate">{data.shared.destinationDescription}</div>
                 </RichPanelDetailItem>
                 <EtlPanelHealthBadge taskHealth={taskHealth} />

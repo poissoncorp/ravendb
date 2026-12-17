@@ -1,0 +1,12 @@
+{
+  "title": "Dodaj nowy węzeł do sharda",
+  "nodeTag": "Tag węzła",
+  "node": "Węzeł {{nodeTag}}",
+  "selectClusterNode": "Wybierz węzeł klastra",
+  "mentorTooltip": "Węzeł-mentor odpowiada za replikację danych do nowo dodanego węzła",
+  "setPreferredMentor": "Ustaw preferowany węzeł-mentor",
+  "preferredMentor": "Preferowany mentor",
+  "selectPreferredMentor": "Wybierz preferowanego mentora",
+  "encryptionConfiguration": "Konfiguracja szyfrowania",
+  "addNode": "Dodaj węzeł"
+}

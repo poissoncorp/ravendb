@@ -1,0 +1,59 @@
+{
+  "title": "Sortery",
+  "shardedNotAvailable": "Sortery nie są dostępne dla baz danych z shardingiem <icon/>",
+  "addButton": "Dodaj sorter",
+  "addButtonLimitPopover_database": "Baza danych osiągnęła maksymalną liczbę sorterów dozwoloną dla bazy danych.<br/> Usuń nieużywane sortery lub <a>zmień licencję na wyższą</a>",
+  "addButtonLimitPopover_cluster": "Klaster osiągnął maksymalną liczbę sorterów dozwoloną dla klastra.<br/> Usuń nieużywane sortery lub <a>zmień licencję na wyższą</a>",
+  "databaseLimitAlert_limitReached": "Baza danych osiągnęła <strong>maksymalną liczbę sorterów</strong> dozwoloną dla bazy danych przez Twoją licencję <strong>({{used}}/{{limit}})</strong><br/> Usuń nieużywane sortery lub <strong><a>zmień licencję na wyższą</a></strong>",
+  "databaseLimitAlert_closeToLimit": "Baza danych zbliża się do <strong>maksymalnej liczby sorterów</strong> dozwolonej dla bazy danych przez Twoją licencję <strong>({{used}}/{{limit}})</strong><br/> Usuń nieużywane sortery lub <strong><a>zmień licencję na wyższą</a></strong>",
+  "clusterLimitAlert_limitReached": "Klaster osiągnął <strong>maksymalną liczbę sorterów</strong> dozwoloną dla klastra przez Twoją licencję <strong>({{used}}/{{limit}})</strong><br/> Usuń nieużywane sortery lub <strong><a>zmień licencję na wyższą</a></strong>",
+  "clusterLimitAlert_closeToLimit": "Klaster zbliża się do <strong>maksymalnej liczby sorterów</strong> dozwolonej dla klastra przez Twoją licencję <strong>({{used}}/{{limit}})</strong><br/> Usuń nieużywane sortery lub <strong><a>zmień licencję na wyższą</a></strong>",
+  "databaseHeading": "Sortery bazy danych",
+  "serverWideHeading": "Sortery dla całego serwera",
+  "serverWideLinkTitle": "Przejdź do widoku sorterów dla całego serwera",
+  "loadError": "Nie udało się wczytać sorterów",
+  "empty": "Nie zdefiniowano sorterów",
+  "serverWideEmpty": "Nie zdefiniowano sorterów dla całego serwera",
+  "item": {
+    "newNameFallback": "Nazwa nowego sortera",
+    "overridesServerWide": "Ten sorter bazy danych zastępuje sorter serwera o tej samej nazwie.",
+    "testDisabledPopover": "Aby przetestować, najpierw wyjdź z trybu edycji",
+    "exitTestTitle": "Wyjdź z trybu testu",
+    "testTitle": "Testuj sorter",
+    "saveButton": "Zapisz zmiany",
+    "discardButton": "Odrzuć",
+    "editDisabledPopover": "Aby edytować, najpierw wyjdź z trybu testu",
+    "editTitle": "Edytuj sorter",
+    "deleteTitle": "Usuń sorter",
+    "nameLabel": "Nazwa",
+    "namePlaceholder": "Wpisz nazwę sortera",
+    "loadFromFile": "Wczytaj z pliku"
+  },
+  "test": {
+    "runButton": "Uruchom test",
+    "rqlLabel": "Wpisz zapytanie RQL do testu:",
+    "resultsHeading": "Wyniki testu",
+    "resultsLimit": "Wyświetlane jest maksymalnie 128 wyników",
+    "resultsTab": "Wyniki",
+    "diagnosticsTab": "Diagnostyka",
+    "messageColumn": "Komunikat"
+  },
+  "featureAvailability": {
+    "limitPerDatabase": "Limit na bazę danych",
+    "limitPerCluster": "Limit na klaster",
+    "serverWide": "Sortery dla całego serwera"
+  },
+  "about": {
+    "intro": "<strong>Sorter</strong> pozwala określić, w jakiej kolejności dokumenty będą uporządkowane w wynikach zapytań,<br/> zgodnie z Twoimi wymaganiami.",
+    "inThisView": "<strong>W tym widoku</strong> możesz dodawać własne sortery:",
+    "databaseScopeItem": "Sortery dodane tutaj można stosować tylko w zapytaniach do tej bazy danych.",
+    "serverWideScopeItem": "Wymienione sortery dla całego serwera można też stosować w tej bazie danych.",
+    "testItem": "Sortery można przetestować w tym widoku na przykładowym zapytaniu.",
+    "coraxItem": "Uwaga: sortery nie są obsługiwane w zapytaniach do indeksów Corax.",
+    "provideCode": "Podaj kod <code>C#</code> w edytorze lub wczytaj go z pliku:",
+    "nameItem": "Nazwa sortera musi być taka sama jak nazwa klasy sortera w Twoim kodzie.",
+    "inheritItem": "Dziedzicz po <code>Lucene.Net.Search.FieldComparator</code>",
+    "compilableItem": "Kod musi się kompilować i zawierać wszystkie potrzebne instrukcje <code>using</code>.",
+    "docsLink": "Dokumentacja - Sortery"
+  }
+}

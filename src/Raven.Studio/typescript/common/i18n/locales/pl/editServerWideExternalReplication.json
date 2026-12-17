@@ -1,0 +1,61 @@
+{
+    "licenseRestricted": "Twoja obecna licencja nie obsługuje tej funkcji.<br /><a href='{{upgradeUrl}}' target='_blank'>Zmień plan</a>, aby uzyskać dostęp.",
+    "heading_new": "Nowa replikacja zewnętrzna całego serwera",
+    "heading_edit": "Edycja replikacji zewnętrznej całego serwera",
+    "cancelTitle": "Wróć do widoku zadań całego serwera",
+    "taskName": "Nazwa zadania",
+    "taskNamePlaceholder": "Wpisz nazwę zadania replikacji całego serwera (opcjonalnie)",
+    "taskState": "Stan zadania",
+    "stateEnabled": "Włączone",
+    "stateDisabled": "Wyłączone",
+    "delayTimeTitle": "Ustaw opóźnienie dla zadania",
+    "setDelayTime": "Ustaw opóźnienie replikacji",
+    "delayTime": "Opóźnienie",
+    "responsibleNodeTitle": "Włącz, aby ustawić węzeł odpowiedzialny za zadanie",
+    "setResponsibleNode": "Ustaw węzeł odpowiedzialny",
+    "excludeDatabases": {
+        "title": "Wybierz bazy danych do wykluczenia z replikacji zewnętrznej całego serwera",
+        "label": "Wyklucz bazy danych",
+        "placeholder": "Wybierz (lub wpisz) bazę danych do wykluczenia",
+        "add": "Dodaj bazę danych",
+        "excludedHeading": "Wykluczone bazy danych:",
+        "removeTitle": "Usuń bazę danych"
+    },
+    "connectionString": {
+        "label": "Connection string",
+        "createdPerDatabase": "Dla każdej bazy danych connection string zostanie utworzony automatycznie.",
+        "sourceNameAsDestination": "Jako docelowa baza danych zostanie użyta nazwa bazy źródłowej.",
+        "discoveryUrls": "Adresy URL wykrywania",
+        "discoveryUrlPlaceholder": "Wpisz adres URL wykrywania do dodania",
+        "addUrl": "Dodaj adres URL",
+        "removeUrlTitle": "Usuń adres URL",
+        "testUrlTitle": "Przetestuj połączenie z adresem URL"
+    },
+    "testConnection": {
+        "success": "Połączono z węzłem",
+        "failed": "Test połączenia nie powiódł się!",
+        "details_hide": "ukryj szczegóły",
+        "details_show": "pokaż szczegóły",
+        "aboutError": "O tym błędzie",
+        "endpoints": "Każdy serwer RavenDB ma endpointy HTTP i TCP. Pierwszy służy do zarządzania systemem i żądań REST klient-serwer, a drugi do komunikacji między serwerami oraz zaawansowanej komunikacji klient-serwer.",
+        "tcpAfterHttp": "Endpoint TCP jest testowany dopiero po udanym połączeniu HTTP.",
+        "httpSucceeded": "Wygląda na to, że bieżący serwer połączył się z docelowym serwerem przez HTTP, ale nie udało się połączyć z nim przez TCP.",
+        "httpFailed": "Wygląda na to, że bieżący serwer nie mógł połączyć się z docelowym węzłem przez HTTP.",
+        "pleaseVerify": "Sprawdź, czy:",
+        "urlCorrect": "adres URL jest poprawny",
+        "machinesRunning": "RavenDB i maszyna docelowa są uruchomione",
+        "noFirewall": "żadne ustawienia firewalla na żadnej z maszyn nie blokują tego adresu URL",
+        "noNetworkConfig": "żadna konfiguracja sieci nie uniemożliwia komunikacji"
+    },
+    "about": {
+        "serverWideTask": "Zdefiniowanie <strong>zadania replikacji zewnętrznej całego serwera</strong> utworzy zadanie ciągłe replikacji zewnętrznej dla każdej bazy danych w klastrze.",
+        "excludeItem": "Możesz wskazać bazy danych, które mają zostać wykluczone z zadania.",
+        "configurationsItem": "Konfiguracja ustawiona w zadaniu całego serwera zostanie zastosowana do odpowiedniego zadania ciągłego tworzonego dla każdej bazy danych.",
+        "connectionString": "<strong>Connection string</strong> używany w zadaniu każdej bazy danych będzie się składać z:",
+        "discoveryUrlsItem": "podanych tutaj adresów URL wykrywania,",
+        "databaseNameItem": "nazwy docelowej bazy danych, która będzie taka sama jak nazwa źródłowej bazy danych."
+    },
+    "featureAvailability": {
+        "serverWideExternalReplication": "Replikacja zewnętrzna całego serwera"
+    }
+}

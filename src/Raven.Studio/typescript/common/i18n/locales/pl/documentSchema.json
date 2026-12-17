@@ -1,0 +1,165 @@
+{
+    "title": "Schemat dokumentu",
+    "selectActions": {
+        "selectAllTitle": "Zaznacz wszystko lub nic",
+        "selectAll": "Zaznacz wszystko",
+        "selected_one": "Zaznaczono: <strong>{{count}}</strong>",
+        "selected_few": "Zaznaczono: <strong>{{count}}</strong>",
+        "selected_many": "Zaznaczono: <strong>{{count}}</strong>",
+        "selected_other": "Zaznaczono: <strong>{{count}}</strong>",
+        "runTest": "Uruchom test",
+        "setStateTitle": "Ustaw stan (włączony/wyłączony) wybranych schematów dokumentów",
+        "setState": "Ustaw stan",
+        "playgroundTitle": "Otwórz Playground, aby testować przykładowe schematy na istniejących dokumentach",
+        "playground": "Playground schematów",
+        "globalToggle_enable": "Włącz walidację schematów",
+        "globalToggle_disable": "Wyłącz walidację schematów"
+    },
+    "globalConfirm": {
+        "title_enable": "Włączyć walidację schematów globalnie?",
+        "title_disable": "Wyłączyć walidację schematów globalnie?",
+        "message_enable": "Walidacja schematów zostanie <b>włączona globalnie</b> dla wszystkich kolekcji w bazie danych. Dokumenty będą weryfikowane względem zdefiniowanych dla nich schematów. Jeśli walidacja jest <b>wyłączona indywidualnie</b> dla danego schematu, trzeba ją <b>włączyć ręcznie</b>. Ustawienie globalne nie zastępuje konfiguracji poszczególnych schematów.",
+        "message_disable": "Walidacja schematów zostanie wyłączona dla wszystkich kolekcji w bazie danych. Dokumenty nie będą już weryfikowane względem swoich schematów."
+    },
+    "filter": {
+        "collectionLabel": "Filtruj według kolekcji",
+        "collectionPlaceholder": "Wszystkie kolekcje",
+        "stateLabel": "Filtruj według stanu",
+        "all": "Wszystkie"
+    },
+    "status": {
+        "enabled": "Włączony",
+        "disabled": "Wyłączony"
+    },
+    "actions": {
+        "enable": "Włącz",
+        "disable": "Wyłącz"
+    },
+    "list": {
+        "addNewTitle": "Kliknij, aby dodać nowy schemat dla kolekcji",
+        "addNew": "Dodaj",
+        "heading": "Schematy dokumentów dla poszczególnych kolekcji",
+        "headingInfo": "Definiuj schematy JSON dla każdej kolekcji i zarządzaj nimi",
+        "loadError": "Nie udało się wczytać schematów dokumentów. Spróbuj ponownie później.",
+        "empty": "Brak schematów dokumentów dla poszczególnych kolekcji."
+    },
+    "item": {
+        "testUnsavedPopover": "Aby przetestować schemat na istniejących dokumentach, najpierw go zapisz.",
+        "testTitle": "Kliknij, aby przetestować ten schemat na istniejących dokumentach",
+        "saveTitle": "Zapisz zmiany w tym schemacie",
+        "editTitle": "Edytuj ten schemat",
+        "discardTitle": "Odrzuć zmiany w tym schemacie",
+        "discard": "Odrzuć",
+        "deleteTitle": "Usuń ten schemat",
+        "readOnlyLabel": "Schemat dokumentu (tylko do odczytu)",
+        "collectionLabel": "Kolekcja",
+        "collectionPlaceholder": "Wybierz kolekcję (lub wpisz nową)",
+        "schemaLabel": "Schemat dokumentu",
+        "schemaInfo": "Edytuj schemat JSON dla dokumentów w kolekcji",
+        "newTitle": "Nowy schemat kolekcji"
+    },
+    "validation": {
+        "collectionExists": "Schemat dla tej kolekcji już istnieje",
+        "invalidJson": "Nieprawidłowy JSON",
+        "notJsonSchema": "JSON nie jest zgodny ze specyfikacją JSON Schema",
+        "missingPropertiesOrType": "Schemat musi definiować właściwość „properties” lub „type”",
+        "invalidJsonSchema": "Nieprawidłowy JSON Schema: {{message}}"
+    },
+    "deleteModal": {
+        "titleBulk_one": "Usunąć schematy dla <b>{{count}}</b> kolekcji?",
+        "titleBulk_few": "Usunąć schematy dla <b>{{count}}</b> kolekcji?",
+        "titleBulk_many": "Usunąć schematy dla <b>{{count}}</b> kolekcji?",
+        "titleBulk_other": "Usunąć schematy dla <b>{{count}}</b> kolekcji?",
+        "title": "Usunąć schemat dla <b>{{name}}</b>?",
+        "messageBulk": "Schematy JSON wybranych kolekcji zostaną trwale usunięte. Tej operacji nie można cofnąć.",
+        "message": "Schemat JSON dla kolekcji {{name}} zostanie trwale usunięty. Tej operacji nie można cofnąć.",
+        "confirmQuestion": "Kontynuować?",
+        "close": "Zamknij",
+        "deleteSchema": "Usuń schemat",
+        "deleteSchemas": "Usuń schematy"
+    },
+    "operationConfirm": {
+        "enableTitle": "Za chwilę <strong>włączysz</strong> następujące schematy dokumentów",
+        "enableSkipping": "Schematy, które są już włączone, zostaną pominięte",
+        "disableTitle": "Za chwilę <strong>wyłączysz</strong> następujące schematy dokumentów",
+        "disableSkipping": "Schematy, które są już wyłączone, zostaną pominięte"
+    },
+    "about": {
+        "defineSchema": "W tym widoku możesz zdefiniować <strong>schemat JSON dla każdej kolekcji</strong> w standardowym <a>formacie JSON Schema</a>.",
+        "enforced": "Walidacja dokumentów według zdefiniowanego schematu jest <strong>wymuszana</strong> w następujących sytuacjach:",
+        "enforcedSession": "Wstawianie dokumentów przez <i>sesję</i> i przez <i>bulk insert</i> - nieprawidłowe dokumenty są odrzucane.",
+        "enforcedPatch": "Wstawianie dokumentów przez <i>patch by query</i> - operacja zatrzymuje się po napotkaniu nieprawidłowego dokumentu.",
+        "enforcedImport": "Import bazy danych - nieprawidłowe dokumenty są pomijane.",
+        "enforcedEtl": "Zadanie ETL w RavenDB - jeśli zadanie generuje dokumenty nieprawidłowe dla docelowej bazy danych, cały batch jest odrzucany, a zadanie ponawia próby, dopóki problem nie zostanie rozwiązany.",
+        "bypassed": "Walidacja jest <strong>pomijana</strong> w następujących sytuacjach:",
+        "bypassedInternalReplication": "Replikacja wewnętrzna",
+        "bypassedExternalReplication": "Replikacja zewnętrzna",
+        "bypassedRestore": "Przywracanie bazy danych z kopii zapasowej",
+        "keywords": "RavenDB waliduje większość standardowych słów kluczowych JSON Schema, <strong>z wyjątkiem</strong>:",
+        "keywordsUnevaluated": "Słowo kluczowe <code>unevaluatedProperties</code> nie jest walidowane.",
+        "keywordsRecursive": "Odwołania rekurencyjne nie są obsługiwane.",
+        "enableDisable": "Po zdefiniowaniu schematów możesz w tym widoku włączać i wyłączać walidację schematów osobno dla każdej kolekcji lub globalnie dla wszystkich kolekcji.",
+        "revisionsNote": "Uwaga: nie można przywracać dokumentów do poprzednich rewizji, jeśli dla ich kolekcji zdefiniowano i włączono schemat walidacji.",
+        "playground": "Aby przetestować schemat JSON bez zapisywania, użyj <strong>Playground schematów</strong>."
+    },
+    "featureAvailability": {
+        "schemaValidation": "Walidacja schematów"
+    },
+    "syntaxHelp": "Przykładowy schemat dokumentu z kolekcji <code>Employees</code>:",
+    "playground": {
+        "title": "Playground schematów dokumentów",
+        "intro": "Szybko twórz schematy i testuj je na swoich dokumentach, nie zmieniając zapisanych definicji schematów.<br/> Playground schematów to tymczasowa przestrzeń robocza, w której możesz bezpiecznie próbować schematów.",
+        "runTest": "Uruchom test",
+        "addNew": "Dodaj",
+        "heading": "Przykładowe schematy dokumentów dla poszczególnych kolekcji",
+        "headingInfo": "Zdefiniuj przykładowe schematy do przetestowania na istniejących dokumentach",
+        "sampleName": "Przykładowy schemat dokumentu {{number}}",
+        "collectionLabel": "Kolekcja",
+        "collectionPlaceholder": "Wybierz kolekcję",
+        "schemaLabel": "Schemat dokumentu",
+        "schemaInfo": "Wpisz schemat JSON, który ma zostać przetestowany na wybranej kolekcji. Nie zostanie zapisany i nie zmieni istniejących definicji schematów.",
+        "about": {
+            "test": "W Playground możesz sprawdzić, jak Twoje dokumenty przechodzą walidację względem przykładowych schematów JSON.",
+            "safe": "To bezpieczna, tymczasowa przestrzeń robocza. Nie zmienia ona istniejących dokumentów ani zapisanych definicji schematów.",
+            "steps": "Zdefiniuj jeden lub więcej przykładowych schematów dla każdej kolekcji, uruchom test i przejrzyj znalezione błędy walidacji."
+        }
+    },
+    "validationTest": {
+        "title": "Test schematu walidacji",
+        "running": "Trwa test schematu walidacji...",
+        "documentsTested_one": "Przetestowano {{validated}} z {{count}} dokumentu",
+        "documentsTested_few": "Przetestowano {{validated}} z {{count}} dokumentów",
+        "documentsTested_many": "Przetestowano {{validated}} z {{count}} dokumentów",
+        "documentsTested_other": "Przetestowano {{validated}} z {{count}} dokumentu",
+        "unexpectedError": "Podczas walidacji wystąpił nieoczekiwany błąd.",
+        "aboutToTest": "Za chwilę przetestujesz dokumenty względem przykładowego schematu dla następujących kolekcji:",
+        "invalidFound_one": "Na podstawie przykładowych schematów znaleziono <b>{{count}} nieprawidłowy dokument</b>.",
+        "invalidFound_few": "Na podstawie przykładowych schematów znaleziono <b>{{count}} nieprawidłowe dokumenty</b>.",
+        "invalidFound_many": "Na podstawie przykładowych schematów znaleziono <b>{{count}} nieprawidłowych dokumentów</b>.",
+        "invalidFound_other": "Na podstawie przykładowych schematów znaleziono <b>{{count}} nieprawidłowego dokumentu</b>.",
+        "allValid": "<success><icon/><b>Wszystkie dokumenty przeszły walidację</b></success> względem przykładowych schematów. Nie znaleziono błędów.",
+        "collectionAllValid": "Wszystkie prawidłowe",
+        "collectionInvalid_one": "Nieprawidłowe: {{count}}",
+        "collectionInvalid_few": "Nieprawidłowe: {{count}}",
+        "collectionInvalid_many": "Nieprawidłowe: {{count}}",
+        "collectionInvalid_other": "Nieprawidłowe: {{count}}",
+        "outOfDocuments_one": "(z {{count}} dokumentu)",
+        "outOfDocuments_few": "(z {{count}} dokumentów)",
+        "outOfDocuments_many": "(z {{count}} dokumentów)",
+        "outOfDocuments_other": "(z {{count}} dokumentu)",
+        "documentCount_one": "({{count}}) dokument",
+        "documentCount_few": "({{count}}) dokumenty",
+        "documentCount_many": "({{count}}) dokumentów",
+        "documentCount_other": "({{count}}) dokumentu",
+        "testSettings": "Ustawienia testu",
+        "testSettingsInfo": "Określ maksymalną liczbę dokumentów i czas działania - pozostaw puste, aby nie ograniczać.",
+        "maxDocumentsLabel": "Maksymalna liczba dokumentów do przeskanowania (na kolekcję)",
+        "maxDocumentsAddon": "dokumentów",
+        "maxErrorsLabel": "Maksymalna liczba zwracanych komunikatów o błędach (na kolekcję)",
+        "maxErrorsAddon": "błędów",
+        "unlimitedPlaceholder": "np. 1000 (domyślnie: bez limitu)",
+        "abort": "Przerwij operację",
+        "runTest": "Uruchom test",
+        "errorMessageColumn": "Komunikat o błędzie"
+    }
+}

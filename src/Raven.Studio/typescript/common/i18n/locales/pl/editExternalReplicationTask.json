@@ -1,0 +1,56 @@
+{
+    "licenseRestricted": "Twoja licencja nie obejmuje tej funkcji.<br /><a href='{{upgradeUrl}}' target='_blank'>Przejdź na wyższy plan</a>, aby uzyskać dostęp.",
+    "heading_new": "Nowa replikacja zewnętrzna",
+    "heading_edit": "Edycja replikacji zewnętrznej",
+    "cancelTitle": "Wróć do widoku zadań ciągłych",
+    "taskName": "Nazwa zadania",
+    "taskNamePlaceholder": "Wpisz opisową nazwę zadania replikacji (opcjonalnie)",
+    "taskState": "Stan zadania",
+    "stateEnabled": "Włączone",
+    "stateDisabled": "Wyłączone",
+    "delayTimeTitle": "Włącz, aby ustawić opóźnienie zadania",
+    "setDelayTime": "Ustaw opóźnienie replikacji",
+    "delayTime": "Opóźnienie",
+    "responsibleNodeTitle": "Włącz, aby ustawić węzeł odpowiedzialny za zadanie",
+    "responsibleNodeNotSupportedSharded": "Nieobsługiwane w bazach danych z shardingiem",
+    "setResponsibleNode": "Ustaw węzeł odpowiedzialny",
+    "createNewConnectionString": "Utwórz nowy connection string RavenDB",
+    "connectionString": {
+        "label": "Connection string",
+        "noneDefinedTitle": "Nie zdefiniowano connection stringów",
+        "select": "Wybierz connection string",
+        "destinationDb": "Docelowa baza danych:",
+        "noneDefinedYet": "Nie zdefiniowano jeszcze connection stringów"
+    },
+    "testConnection": {
+        "success": "Połączono z węzłem",
+        "failed": "Test połączenia nie powiódł się!",
+        "details_hide": "ukryj szczegóły",
+        "details_show": "pokaż szczegóły",
+        "aboutError": "O tym błędzie",
+        "endpoints": "Każdy serwer RavenDB ma endpointy HTTP i TCP. Pierwszy służy do zarządzania systemem i żądań REST klient-serwer, drugi do komunikacji między serwerami oraz zaawansowanej komunikacji klient-serwer.",
+        "tcpAfterHttp": "Endpoint TCP jest testowany dopiero po udanym połączeniu przez HTTP.",
+        "httpSucceeded": "Wygląda na to, że bieżący serwer połączył się z serwerem docelowym przez HTTP, ale nie udało się nawiązać połączenia przez TCP.",
+        "httpFailed": "Wygląda na to, że bieżący serwer nie mógł połączyć się z węzłem docelowym przez HTTP.",
+        "pleaseVerify": "Sprawdź, czy:",
+        "urlCorrect": "adres URL jest poprawny",
+        "machinesRunning": "RavenDB i maszyna docelowa są uruchomione",
+        "noFirewall": "ustawienia firewalla na żadnej z maszyn nie blokują tego adresu URL",
+        "noNetworkConfig": "żadna konfiguracja sieci nie uniemożliwia komunikacji"
+    },
+    "about": {
+        "task": "Dodaj zadanie ciągłe <strong>replikacji zewnętrznej</strong>, aby mieć na żywo replikę danych w innej bazie RavenDB w innym klastrze.",
+        "failoverItem": "Replika może posłużyć do przełączenia awaryjnego, gdy klaster źródłowy przestanie działać.",
+        "whatIsReplicated": "Co jest replikowane:",
+        "documentsItem": "Replikowane są dokumenty i powiązane z nimi dane (załączniki, rewizje, liczniki, szeregi czasowe).",
+        "clusterItemsItem": "Elementy na poziomie serwera i klastra (np. indeksy, wartości identity, elementy Compare Exchange, definicje zadań ciągłych itd.) NIE są replikowane.",
+        "taskDefinition": "Definicja zadania obejmuje:",
+        "connectionStringItem": "Connection string z bazą docelową, zawierający adresy URL serwerów klastra docelowego.",
+        "delayItem": "Opcjonalne opóźnienie replikacji danych.",
+        "responsibleNodeItem": "Można ustawić węzeł odpowiedzialny za to zadanie.",
+        "docsLink": "Dokumentacja - Replikacja zewnętrzna"
+    },
+    "featureAvailability": {
+        "externalReplication": "Replikacja zewnętrzna"
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "title": "Konfiguracja Studio",
+    "loadError": "Nie udało się wczytać konfiguracji Studio",
+    "serverWideLink": "Przejdź do konfiguracji Studio dla całego serwera",
+    "serverWideLinkTitle": "Przejdź do widoku konfiguracji Studio dla całego serwera",
+    "environment": {
+        "label": "Środowisko bazy danych",
+        "tagInfo": "Oznacz Studio <strong>tagiem</strong> wskazującym środowisko bazy danych.",
+        "noEffectInfo": "Nie wpływa to na żadne ustawienia ani funkcje."
+    },
+    "autoIndexes": {
+        "disableSwitch": "Wyłącz tworzenie nowych indeksów automatycznych",
+        "dynamicQueryInfo": "Włącz, aby wyłączyć tworzenie nowych indeksów automatycznych podczas <strong>zapytania dynamicznego</strong>.",
+        "existingIndexInfo": "Wyniki zapytania będą zwracane tylko wtedy, gdy istnieje już pasujący indeks automatyczny."
+    },
+    "about": {
+        "scope": "To jest widok <strong>konfiguracji Studio bazy danych</strong>.<br/>Dostępne opcje konfiguracji dotyczą tylko tej bazy danych.",
+        "docsLink": "Dokumentacja - Konfiguracja Studio"
+    }
+}

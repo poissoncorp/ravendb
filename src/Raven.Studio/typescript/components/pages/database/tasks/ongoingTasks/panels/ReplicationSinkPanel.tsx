@@ -31,6 +31,7 @@ import { Icon } from "components/common/Icon";
 import { ReplicationSummaryItems } from "components/pages/database/tasks/ongoingTasks/partials/ReplicationSummaryItems";
 import { DetailsToggleProps, TaskPanelToggleButton } from "./EtlPanelComponents";
 import { ReplicationCursorDetailItem } from "components/pages/database/tasks/ongoingTasks/partials/ReplicationCursorDetailItem";
+import { useStudioTranslation } from "hooks/useStudioTranslation";
 
 type ReplicationSinkPanelProps = BaseOngoingTaskPanelProps<OngoingTaskReplicationSinkInfo>;
 
@@ -55,6 +56,7 @@ function Summary(props: ReplicationSinkPanelProps & DetailsToggleProps) {
 
 function Settings(props: ReplicationSinkPanelProps & { canEdit: boolean }) {
     const { data, canEdit } = props;
+    const t = useStudioTranslation("ongoingTasks");
     const connectionStringDefined = !!data.shared.destinationDatabase;
     const databaseName = useAppSelector(databaseSelectors.activeDatabaseName);
 
@@ -62,7 +64,7 @@ function Settings(props: ReplicationSinkPanelProps & { canEdit: boolean }) {
 
     return (
         <RichPanelDetails>
-            {mode && <RichPanelDetailItem label="Mode">{mode}</RichPanelDetailItem>}
+            {mode && <RichPanelDetailItem label={t("replicationSink.mode")}>{mode}</RichPanelDetailItem>}
             <ConnectionStringItem
                 connectionStringDefined={connectionStringDefined}
                 canEdit={canEdit}
@@ -70,22 +72,23 @@ function Settings(props: ReplicationSinkPanelProps & { canEdit: boolean }) {
                 connectionStringType="Raven"
                 databaseName={databaseName}
             />
-            <DestinationUrlItem destinationUrl={data.shared.destinationUrl} label="Actual Hub URL" />
+            <DestinationUrlItem destinationUrl={data.shared.destinationUrl} label={t("replicationSink.actualHubUrl")} />
 
             {data.shared.topologyDiscoveryUrls.map((url) => (
-                <RichPanelDetailItem label="Topology Discovery URL" key={url}>
+                <RichPanelDetailItem label={t("replicationSink.topologyDiscoveryUrl")} key={url}>
                     {url}
                 </RichPanelDetailItem>
             ))}
 
-            <ReplicationCursorDetailItem label="Hub Cursor" cursor={data.shared.hubCursor} />
-            <ReplicationCursorDetailItem label="Sink Cursor" cursor={data.shared.sinkCursor} />
+            <ReplicationCursorDetailItem label={t("replicationSink.hubCursor")} cursor={data.shared.hubCursor} />
+            <ReplicationCursorDetailItem label={t("replicationSink.sinkCursor")} cursor={data.shared.sinkCursor} />
         </RichPanelDetails>
     );
 }
 
 export function ReplicationSinkPanel(props: ReplicationSinkPanelProps) {
     const { data, toggleSelection, isSelected, onTaskOperation, isDeleting, isTogglingState } = props;
+    const t = useStudioTranslation("ongoingTasks");
 
     const hasDatabaseAdminAccess = useAppSelector(accessManagerSelectors.getHasDatabaseAdminAccess)();
     const canEdit = hasDatabaseAdminAccess && !data.shared.serverWide;
@@ -113,7 +116,7 @@ export function ReplicationSinkPanel(props: ReplicationSinkPanelProps) {
                 <RichPanelActions>
                     <span>
                         <Icon icon="pull-replication-agent" />
-                        Replication Sink
+                        {t("taskType.replicationSink")}
                     </span>
                     <OngoingTaskResponsibleNode task={data} />
                     <OngoingTaskStatus

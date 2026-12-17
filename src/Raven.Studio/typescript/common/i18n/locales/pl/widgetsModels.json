@@ -1,0 +1,52 @@
+{
+  "noData": "Brak danych",
+  "connecting": "Łączenie...",
+  "notAvailable": "n/d",
+  "cpuUsage": {
+    "utilizedCores_one": "{{utilized}}/{{count}} rdzeń",
+    "utilizedCores_few": "{{utilized}}/{{count}} rdzenie",
+    "utilizedCores_many": "{{utilized}}/{{count}} rdzeni",
+    "utilizedCores_other": "{{utilized}}/{{count}} rdzenia",
+    "utilizedCoresNoData": "-/- rdzeni",
+    "cores_one": "{{count}} rdzeń",
+    "cores_few": "{{count}} rdzenie",
+    "cores_many": "{{count}} rdzeni",
+    "cores_other": "{{count}} rdzenia",
+    "coresNoData": "- rdzeni"
+  },
+  "memoryUsage": {
+    "extremelyLowMemoryMode": "Tryb skrajnie małej ilości pamięci",
+    "lowMemoryMode": "Tryb małej ilości pamięci"
+  },
+  "gcInfo": {
+    "heapFragmentation": "Fragmentacja sterty",
+    "largeObjectHeap": "Large Object Heap",
+    "pinnedObjectHeap": "Pinned Object Heap",
+    "pauseMinutes": "{{duration}} min",
+    "pauseMs": "{{duration}} ms"
+  },
+  "databaseOverview": {
+    "erroredIndexes_one": "{{value}} indeks z błędem",
+    "erroredIndexes_few": "{{value}} indeksy z błędem",
+    "erroredIndexes_many": "{{value}} indeksów z błędem",
+    "erroredIndexes_other": "{{value}} indeksu z błędem",
+    "indexingErrors_one": "{{value}} błąd indeksowania",
+    "indexingErrors_few": "{{value}} błędy indeksowania",
+    "indexingErrors_many": "{{value}} błędów indeksowania",
+    "indexingErrors_other": "{{value}} błędu indeksowania",
+    "alerts_one": "{{value}} alert",
+    "alerts_few": "{{value}} alerty",
+    "alerts_many": "{{value}} alertów",
+    "alerts_other": "{{value}} alertu",
+    "performanceHints_one": "{{value}} wskazówka dotycząca wydajności",
+    "performanceHints_few": "{{value}} wskazówki dotyczące wydajności",
+    "performanceHints_many": "{{value}} wskazówek dotyczących wydajności",
+    "performanceHints_other": "{{value}} wskazówki dotyczącej wydajności",
+    "noBackupTask": "Brak zdefiniowanego zadania kopii zapasowej",
+    "neverBackedUp": "Brak kopii zapasowej",
+    "backupCreated": "Utworzono kopię zapasową",
+    "disabled": "Wyłączona",
+    "offline": "Offline",
+    "online": "Online"
+  }
+}

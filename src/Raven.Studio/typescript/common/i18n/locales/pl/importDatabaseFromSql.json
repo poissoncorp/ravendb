@@ -1,0 +1,157 @@
+{
+    "sharded": {
+        "featureNotAvailable": "Funkcja niedostępna",
+        "notAvailable": "Importowanie dokumentów z bazy SQL do bieżącej bazy danych RavenDB nie jest dostępne dla <icon/> baz danych z shardingiem"
+    },
+    "title": "Importuj dokumenty z bazy SQL do bieżącej bazy danych RavenDB",
+    "newImport": {
+        "title": "Utwórz nową konfigurację importu",
+        "databaseDriver": "Sterownik bazy danych SQL",
+        "mySqlDataDeprecated": "Ten konektor jest przestarzały. Zamiast niego zostanie użyty MySqlConnector. Zmień fabrykę na: MySqlConnector.MySqlConnectorFactory.",
+        "connectionString": "Connection string",
+        "syntax": "Składnia",
+        "connectionStringTitle": {
+            "msSql": "Connection string do serwera SQL",
+            "mySql": "Connection string do serwera MySQL",
+            "npgSql": "Connection string z PostgreSQL",
+            "oracle": "Connection string z bazą danych Oracle"
+        },
+        "connectionStringPlaceholder": {
+            "msSql": "Wpisz pełny connection string z Microsoft SQL Server",
+            "mySql": "Wpisz pełny connection string do serwera MySQL",
+            "npgSql": "Wpisz pełny connection string z PostgreSQL",
+            "oracle": "Wpisz pełny connection string z bazą danych Oracle"
+        },
+        "includeDatabaseName": "Dodaj nazwę bazy danych do connection stringu.",
+        "advanced": "Zaawansowane",
+        "createNewImport": "Utwórz nowy import",
+        "testConnectionTitle": "Przetestuj połączenie z użyciem tego connection stringu",
+        "testConnection": "Testuj połączenie"
+    },
+    "advancedOptions": {
+        "title": "Opcje zaawansowane",
+        "pascalCase": "Konwertuj nazwy właściwości na <strong>PascalCase</strong>",
+        "trimSuffix": "Przytnij sufiks z nazw właściwości:",
+        "detectManyToMany": "Wykrywaj relacje <strong>wiele-do-wielu</strong>",
+        "includeUnsupported": "Uwzględniaj <strong>nieobsługiwane</strong> typy danych",
+        "specifySchemas": "Podaj schematy do użycia <small>(oddzielone przecinkami)</small>"
+    },
+    "testConnection": {
+        "success": "Połączono z serwerem",
+        "failed": "Test połączenia nie powiódł się: {{error}}",
+        "details_hide": "ukryj szczegóły",
+        "details_show": "pokaż szczegóły"
+    },
+    "continueMigration": {
+        "title": "Kontynuuj istniejącą migrację",
+        "note": "Uwaga: użyj tej opcji, jeśli masz wyeksportowany plik migracji",
+        "selectFile": "Wybierz plik...",
+        "browse": "Przeglądaj",
+        "continueWithFile": "Kontynuuj z użyciem pliku konfiguracji"
+    },
+    "errors": {
+        "parseJsonFailed": "Nie udało się przetworzyć danych JSON",
+        "invalidFileFormat": "Nieprawidłowy format pliku migracji SQL"
+    },
+    "migration": {
+        "selectAllTitle": "Zaznacz wszystko lub nic",
+        "migrate_one": "Migruj {{formattedCount}} tabelę",
+        "migrate_few": "Migruj {{formattedCount}} tabele",
+        "migrate_many": "Migruj {{formattedCount}} tabel",
+        "migrate_other": "Migruj {{formattedCount}} tabeli",
+        "migrate_partial_one": "Migruj {{formattedCount}} tabelę (częściowo)",
+        "migrate_partial_few": "Migruj {{formattedCount}} tabele (częściowo)",
+        "migrate_partial_many": "Migruj {{formattedCount}} tabel (częściowo)",
+        "migrate_partial_other": "Migruj {{formattedCount}} tabeli (częściowo)",
+        "filterPlaceholder": "Filtruj",
+        "filterTitle": "Filtruj tabele (Alt+/)",
+        "exportConfiguration": "Eksportuj konfigurację",
+        "fullScreen": "Tryb pełnoekranowy",
+        "exitFullScreen": "Zamknij pełny ekran",
+        "settings": "Ustawienia"
+    },
+    "deselectAll": {
+        "title": "Odznaczyć wszystkie tabele?",
+        "message": "Aby zachować spójność powiązań, wszystkie referencje z akcją <strong>„link”</strong> zostaną zmienione na <strong>„skip”</strong>.<br/> Kontynuować?",
+        "confirm": "Tak, ustaw „skip” i odznacz wszystko"
+    },
+    "table": {
+        "schema": "Schemat",
+        "table": "Tabela",
+        "collection": "Kolekcja",
+        "filteringEnabled": "Filtrowanie jest włączone",
+        "filtering": "filtrowanie",
+        "transformEnabled": "Skrypt transformacji jest włączony",
+        "transform": "transformacja",
+        "showIncomingLinks": "Pokaż powiązania przychodzące",
+        "filterTransform": "Filtrowanie / transformacja",
+        "duplicateProperties": "Ten dokument zawiera zduplikowane nazwy właściwości",
+        "documentId": "Identyfikator dokumentu:"
+    },
+    "references": {
+        "primaryKey": "klucz główny",
+        "oneToMany": "relacja jeden-do-wielu",
+        "fromForeignKey": "z klucza obcego",
+        "navigateToReverse": "Przejdź do odwrotnej referencji w tabeli {{tableName}}",
+        "foreignKey": "klucz obcy",
+        "manyToOne": "relacja wiele-do-jednego",
+        "fromPrimaryKey": "z klucza głównego",
+        "inTable": "w tabeli",
+        "actions": {
+            "skip": "skip",
+            "link": "link",
+            "embed": "embed"
+        },
+        "sqlKeys": "Klucze SQL",
+        "skipSqlKeys": "Pomiń @sql-keys",
+        "sqlKeysAsNestedProperty": "Umieść @sql-keys jako zagnieżdżoną właściwość dokumentu",
+        "sqlKeysInMetadata": "Umieść @sql-keys w metadanych dokumentu"
+    },
+    "hints": {
+        "tableNotIncluded": "Tabela <strong>{{tableName}}</strong> nie jest obecnie uwzględniona.",
+        "includeTable": "<button>Kliknij tutaj, aby dodać tabelę <strong>{{tableName}}</strong> do migracji</button><br /> przed utworzeniem powiązania",
+        "tableSelected": "Zaznaczono tabelę {{tableName}}",
+        "incomingLinks_one": "Ta tabela ma <strong>{{count}}</strong> powiązanie przychodzące.",
+        "incomingLinks_few": "Ta tabela ma <strong>{{count}}</strong> powiązania przychodzące.",
+        "incomingLinks_many": "Ta tabela ma <strong>{{count}}</strong> powiązań przychodzących.",
+        "incomingLinks_other": "Ta tabela ma <strong>{{count}}</strong> powiązania przychodzącego.",
+        "skipOrEmbed": "Przed kontynuowaniem ustaw dla wszystkich z nich <em><strong>skip</strong></em> lub <em><strong>embed</strong></em>.",
+        "viewIncomingLinks": "Powiązania przychodzące zobaczysz po kliknięciu przycisku <icon/>",
+        "embeddedWithoutLinks": "Tabela <strong>{{tableName}}</strong> nie ma powiązań przychodzących i jest osadzona.",
+        "deselectSuggestion": "Prawdopodobnie możesz odznaczyć tę tabelę, aby uniknąć duplikowania danych.",
+        "deselectTable": "Odznacz tabelę {{tableName}}",
+        "tableDeselected": "Odznaczono tabelę {{tableName}}"
+    },
+    "pagination": {
+        "location": "Strona {{page}} (tabele {{start}}-{{end}} z {{total}})",
+        "location_filtered": "Strona {{page}} (tabele {{start}}-{{end}} z {{total}} - po filtrowaniu)"
+    },
+    "editTransform": {
+        "sqlTable": "Tabela SQL:",
+        "filterRecords": "Filtruj rekordy tabeli źródłowej",
+        "sqlQuery": "Zapytanie SQL:",
+        "transformDocuments": "Przekształcaj dokumenty",
+        "transformScriptInfo": "Skrypty transformacji są pisane w JavaScript",
+        "script": "Skrypt:",
+        "testMode": "Tryb testu:",
+        "useFirstRecord": "Użyj pierwszego rekordu pasującego do zapytania",
+        "specifyPrimaryKeys": "Podaj wartości kluczy głównych do użycia",
+        "test": "Testuj",
+        "testResultTitle": "Dokument: {{documentId}}"
+    },
+    "settings": {
+        "batchSize": "Rozmiar batcha",
+        "batchSizePlaceholder": "Rozmiar batcha migracji",
+        "binaryToAttachments": "Konwertuj kolumny binarne na załączniki",
+        "partialMigration": "Migracja częściowa",
+        "partialMigrationDescription": "ogranicza maksymalną liczbę dokumentów<br /> na każdą tabelę",
+        "maxRows": "Maksymalna liczba przetwarzanych wierszy",
+        "maxRowsDescription": "na tabelę SQL"
+    },
+    "referenceUsage": {
+        "title": "Referencje przychodzące dla tabeli",
+        "referencePath": "Ścieżka referencji",
+        "action": "Akcja"
+    },
+    "close": "Zamknij"
+}

@@ -1,0 +1,12 @@
+{
+    "title": "Uwierzytelnianie dwuskładnikowe",
+    "certificateName": "Nazwa certyfikatu:",
+    "enterCode": "Wpisz 6-cyfrowy kod uwierzytelniający wygenerowany przez aplikację",
+    "additionalSettings": "Dodatkowe ustawienia sesji",
+    "sessionDuration": "Czas trwania sesji",
+    "minutes": "minut",
+    "accessClearance": "Poziom uprawnień",
+    "trustBrowser": "Ufaj tylko tej przeglądarce",
+    "trustAllClients": "Ufaj wszystkim klientom",
+    "proceed": "Kontynuuj"
+}

@@ -1,0 +1,65 @@
+{
+    "unknownRoute": {
+        "title": "Nieznana trasa",
+        "message": "Trasa {{route}} nie istnieje, przekierowywanie..."
+    },
+    "copyToClipboardFailed": "Nie udało się skopiować do schowka",
+    "downloadFailed": "Nie udało się pobrać pliku",
+    "imageDownloadFailed": "Nie udało się pobrać obrazu!",
+    "showDetails": "pokaż szczegóły",
+    "certificate": {
+        "noPrivateKey": "Podany plik certyfikatu nie zawiera klucza prywatnego. Podaj plik PFX z kluczem prywatnym.",
+        "multipleCertificates": "Plik zawiera wiele certyfikatów. Wyodrębnij jeden certyfikat i prześlij go."
+    },
+    "validation": {
+        "invalidUrl": "Oczekiwany format adresu URL: 'http(s)://hostName'",
+        "invalidAddress": "Wpisz poprawny adres",
+        "invalidAddress_ipv4": "Wpisz poprawny adres IPv4",
+        "invalidAddress_ipv6": "Wpisz poprawny adres IPv6",
+        "invalidAddress_ip": "Wpisz poprawny adres IP",
+        "addressWithPort": "Wpisz adres bez numeru portu",
+        "addressWithPort_ipv4": "Wpisz adres IPv4 bez numeru portu",
+        "addressWithPort_ipv6": "Wpisz adres IPv6 bez numeru portu",
+        "addressWithPort_ip": "Wpisz adres IP bez numeru portu",
+        "numberOrNaN": "Wpisz liczbę lub NaN",
+        "base64": "Nieprawidłowy ciąg base64.",
+        "license": "Nieprawidłowy format licencji"
+    },
+    "duration": {
+        "years_one": "{{formattedCount}} rok",
+        "years_few": "{{formattedCount}} lata",
+        "years_many": "{{formattedCount}} lat",
+        "years_other": "{{formattedCount}} roku",
+        "months_one": "{{formattedCount}} miesiąc",
+        "months_few": "{{formattedCount}} miesiące",
+        "months_many": "{{formattedCount}} miesięcy",
+        "months_other": "{{formattedCount}} miesiąca",
+        "days_one": "{{formattedCount}} dzień",
+        "days_few": "{{formattedCount}} dni",
+        "days_many": "{{formattedCount}} dni",
+        "days_other": "{{formattedCount}} dnia",
+        "hours_one": "{{formattedCount}} godzina",
+        "hours_few": "{{formattedCount}} godziny",
+        "hours_many": "{{formattedCount}} godzin",
+        "hours_other": "{{formattedCount}} godziny",
+        "minutes_one": "{{formattedCount}} minuta",
+        "minutes_few": "{{formattedCount}} minuty",
+        "minutes_many": "{{formattedCount}} minut",
+        "minutes_other": "{{formattedCount}} minuty",
+        "seconds_one": "{{formattedCount}} sekunda",
+        "seconds_few": "{{formattedCount}} sekundy",
+        "seconds_many": "{{formattedCount}} sekund",
+        "seconds_other": "{{formattedCount}} sekundy",
+        "lessThanMinute": "mniej niż minutę",
+        "relative_future": "za {{duration}}",
+        "relative_past": "{{duration}} temu"
+    },
+    "location": {
+        "shardOnNode": "Shard #{{shardNumber}} na węźle {{nodeTag}}",
+        "node": "Węzeł {{nodeTag}}"
+    },
+    "timings": {
+        "total": "Łącznie",
+        "duration": "{{duration}} ms"
+    }
+}

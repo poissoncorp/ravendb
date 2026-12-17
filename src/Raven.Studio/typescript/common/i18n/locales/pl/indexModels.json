@@ -1,0 +1,50 @@
+{
+    "autoComplete": {
+        "suggestion": "podpowiedź",
+        "methodicalSyntaxNotSupported": "Składnia metodowa nie jest obsługiwana"
+    },
+    "definition": {
+        "reduceEmpty": "Funkcja reduce jest pusta",
+        "referenceCollectionSameAsOutput": "Nazwa kolekcji referencyjnej nie może być taka sama jak nazwa kolekcji wyjściowej redukcji."
+    },
+    "fieldOptions": {
+        "yes": "Tak",
+        "no": "Nie",
+        "inherit": "Dziedzicz ({{value}})",
+        "termVector": {
+            "no": "Nie",
+            "withOffsets": "Z przesunięciami",
+            "withPositions": "Z pozycjami",
+            "withPositionsAndOffsets": "Z pozycjami i przesunięciami",
+            "yes": "Tak"
+        },
+        "indexing": {
+            "default": "Domyślnie",
+            "no": "Nie",
+            "exact": "Exact",
+            "search": "Search",
+            "searchImplied": "Search (domyślnie wynikające)"
+        },
+        "analyzer": {
+            "usedWithExact": "Analizator {{analyzer}} jest używany przy wyborze opcji Indexing.Exact. Aby ustawić inny analizator, najpierw wybierz opcję „Indexing.Search”.",
+            "usedWithDefault": "Analizator {{analyzer}} jest używany przy wyborze opcji Indexing.Default. Aby ustawić inny analizator, najpierw wybierz opcję „Indexing.Search”.",
+            "searchImplied": "Nie można edytować analizatora, gdy wynika on z opcji Search"
+        },
+        "indexOrStore": "Opcje „Indexing” i „Store” nie mogą mieć jednocześnie wartości „No”. Pole musi być indeksowane lub przechowywane."
+    },
+    "spatial": {
+        "precisionAtEquator_kilometers": "Dokładność na równiku; X: {{x}}, Y: {{y}} km",
+        "precisionAtEquator_miles": "Dokładność na równiku; X: {{x}}, Y: {{y}} mil",
+        "precision": "Dokładność; X: {{x}}, Y: {{y}}"
+    },
+    "vector": {
+        "invalidDestinationType": "Docelowy typ embeddingu jest nieprawidłowy dla wybranego źródłowego typu embeddingu.",
+        "dimensionsSetByEmbedder": "Wymiary są ustawiane wewnętrznie przez embedder.",
+        "dimensionsPositive": "Liczba wymiarów wektora musi być dodatnia.",
+        "edgesPositive": "Liczba krawędzi musi być dodatnia.",
+        "candidatesPositive": "Liczba węzłów kandydujących musi być dodatnia."
+    },
+    "testIndex": {
+        "entryPreview": "Podgląd wpisu"
+    }
+}

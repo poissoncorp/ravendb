@@ -1,0 +1,19 @@
+{
+  "storageContainer": "Kontener magazynu",
+  "storageContainerInfo": {
+    "storageName": "Kontener magazynu"
+  },
+  "remoteFolderName": "Nazwa folderu zdalnego",
+  "accountName": "Nazwa konta",
+  "authentication": "Uwierzytelnianie",
+  "accountKey": "Klucz konta",
+  "sasToken": "Token SAS",
+  "viewHiddenCharactersTitle": "Pokaż ukryte znaki",
+  "hideCharactersTitle": "Ukryj znaki",
+  "validation": {
+    "containerNameLength": "Nazwa kontenera musi mieć od 3 do 63 znaków",
+    "allowedCharacters": "Dozwolone znaki: małe litery, cyfry i myślniki",
+    "containerNameStartEnd": "Nazwa kontenera musi zaczynać się i kończyć literą lub cyfrą",
+    "consecutiveDashes": "Nazwa kontenera nie może zawierać kolejnych myślników"
+  }
+}

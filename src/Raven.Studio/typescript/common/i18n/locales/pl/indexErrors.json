@@ -1,0 +1,71 @@
+{
+    "title": "Błędy indeksów",
+    "about": {
+        "intro": "Błąd indeksowania może wystąpić, gdy funkcja indeksująca jest niepoprawna albo dane dokumentu są uszkodzone lub ich brakuje. Gdy liczba błędów przekroczy określony próg, indeks otrzymuje stan <i>Error</i> i nie można go odpytywać.",
+        "listIntro": "Ten widok pokazuje bieżące błędy wszystkich indeksów na wszystkich węzłach klastra:",
+        "filterItem": "<strong>Filtrowanie indeksów</strong><br/>Listę wyświetlanych indeksów możesz filtrować według indeksów lub akcji.<br/>Akcja oznacza etap indeksowania, na którym wystąpił błąd, np. <i>map</i>, <i>reduce</i> lub <i>analyzer</i>.",
+        "deleteItem": "<strong>Usuwanie błędów</strong><br/>Możesz usunąć błędy wybranych indeksów.<br/>Usunięcie błędów nie zmienia stanu indeksu: pozostanie w stanie <b>Błąd</b> i nie wróci do stanu <b>Normalny</b>."
+    },
+    "filter": {
+        "indexesTitle": "Wybierz indeksy do wyświetlenia",
+        "actionsTitle": "Wybierz indeksy do wyświetlenia według akcji",
+        "selected_indexes": "Wybrane indeksy ({{selectedCount}})",
+        "selected_actions": "Wybrane akcje ({{selectedCount}})",
+        "allSelected_indexes": "Wybrano wszystkie indeksy",
+        "allSelected_actions": "Wybrano wszystkie akcje",
+        "noItems_indexes": "Brak indeksów z błędami indeksowania",
+        "noItems_actions": "Brak akcji z błędami indeksowania"
+    },
+    "panel": {
+        "status": {
+            "error": "Błąd",
+            "loading": "Wczytywanie",
+            "errors": "Błędy",
+            "ok": "OK"
+        },
+        "expandDetails": "Rozwiń szczegóły błędów",
+        "collapseDetails": "Zwiń szczegóły błędów",
+        "deleteErrorsTitle": "Kliknij, aby usunąć błędy wybranych indeksów",
+        "deleteErrors": "Usuń błędy",
+        "totalCount": "Łączna liczba",
+        "errorsCount_one": "{{count}} błąd",
+        "errorsCount_few": "{{count}} błędy",
+        "errorsCount_many": "{{count}} błędów",
+        "errorsCount_other": "{{count}} błędu",
+        "utc": "UTC: ",
+        "relative": "Względnie: ",
+        "mostRecent": "Najnowszy",
+        "loadError": "Nie udało się wczytać błędów indeksowania"
+    },
+    "columns": {
+        "show": "Pokaż",
+        "indexName": "Nazwa indeksu",
+        "documentId": "ID dokumentu",
+        "date": "Data",
+        "action": "Akcja",
+        "error": "Błąd",
+        "showErrorDetails": "Pokaż szczegóły błędu"
+    },
+    "sheet": {
+        "title": "Szczegóły błędu indeksowania",
+        "indexName": "Nazwa indeksu",
+        "documentId": "ID dokumentu",
+        "date": "Data",
+        "action": "Akcja",
+        "close": "Zamknij"
+    },
+    "deleteModal": {
+        "title": "Usunąć błędy dla <nodeIcon/> <strong>{{nodeTag}}</strong>?",
+        "title_shard": "Usunąć błędy dla <nodeIcon/> <strong>{{nodeTag}}</strong> <shardIcon/> <strong>#{{shardNumber}}</strong>?",
+        "allIndexes": "Błędy zostaną usunięte dla <strong>WSZYSTKICH</strong> indeksów. <br/>Aby usunąć błędy <b>wybranych indeksów</b>, zaznacz je na liście rozwijanej.",
+        "selectedIndexes_one": "Usuwasz błędy indeksów (<b>{{count}}</b>):",
+        "selectedIndexes_few": "Usuwasz błędy indeksów (<b>{{count}}</b>):",
+        "selectedIndexes_many": "Usuwasz błędy indeksów (<b>{{count}}</b>):",
+        "selectedIndexes_other": "Usuwasz błędy indeksów (<b>{{count}}</b>):",
+        "info": "Bieżące błędy indeksowania zostaną wyczyszczone, ale indeks w stanie <b>Błąd</b> nie wróci do stanu <b>Normalny</b>.",
+        "typeToConfirm": "Wpisz DELETE, aby potwierdzić",
+        "requireTypedConfirmation": "Wymagaj wpisania potwierdzenia",
+        "loadSettingsFailed": "Nie udało się wczytać globalnych ustawień Studio",
+        "success": "Wyczyszczono błędy indeksów dla: {{location}}"
+    }
+}

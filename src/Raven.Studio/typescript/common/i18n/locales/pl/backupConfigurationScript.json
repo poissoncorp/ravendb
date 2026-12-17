@@ -1,0 +1,8 @@
+{
+    "exec": "Plik wykonywalny",
+    "execPlaceholder": "Ścieżka do pliku wykonywalnego",
+    "arguments": "Argumenty",
+    "argumentsPlaceholder": "Argumenty wiersza poleceń przekazywane do pliku wykonywalnego",
+    "timeout": "Timeout",
+    "msAddon": "ms"
+}

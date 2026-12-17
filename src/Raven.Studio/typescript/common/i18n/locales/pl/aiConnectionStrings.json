@@ -1,0 +1,16 @@
+{
+    "title": "Connection stringi AI",
+    "addButton": "Dodaj",
+    "addButtonTitle": "Dodaj nowy connection string",
+    "empty": "Brak connection stringów",
+    "loadError": "Nie udało się wczytać connection stringów",
+    "about": {
+        "intro": "Ten widok pozwala definiować connection stringi z usługami modeli AI i nimi zarządzać.",
+        "reuse": "Każdy connection string określa szczegóły potrzebne do połączenia z danym dostawcą i może być używany w wielu <a>zadaniach AI</a> w bazie danych.",
+        "supportedProviders": "Obsługiwani dostawcy:",
+        "docsLink": "Dokumentacja - Connection stringi AI"
+    },
+    "featureAvailability": {
+        "ai": "AI"
+    }
+}

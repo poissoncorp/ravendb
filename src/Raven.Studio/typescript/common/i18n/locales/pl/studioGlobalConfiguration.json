@@ -22,6 +22,11 @@
         "info": "Wybierz czcionkę używaną do wyświetlania <strong>kodu</strong> w całym Studio, w tym w edytorach kodu i przykładach."
     },
     "fontPreview": "Podgląd",
+    "fontPreviewColumns": {
+        "name": "Nazwa",
+        "active": "Aktywny",
+        "city": "Miasto"
+    },
     "collapseDocsSwitch": "Zwijaj dokumenty przy otwieraniu",
     "usageStatsSwitch": "Pomóż ulepszać Studio, zbierając anonimowe statystyki użycia",
     "about": {

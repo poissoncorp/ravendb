@@ -1,0 +1,35 @@
+{
+    "title": "Nieużywane identyfikatory baz danych",
+    "copied": "Skopiowano identyfikator {{id}} do schowka",
+    "usedIds": {
+        "heading": "Używane identyfikatory",
+        "copyTitle": "Kopiuj identyfikator",
+        "nodeTitle": "Węzeł {{nodeTag}}",
+        "shardTitle": "Shard {{shardNumber}}"
+    },
+    "unusedIds": {
+        "heading": "Nieużywane identyfikatory",
+        "removeAll": "Usuń wszystkie",
+        "removeAllTitle": "Usuń wszystkie nieużywane identyfikatory z listy",
+        "info": "Nieużywane identyfikatory baz danych nie będą używane w wartości Change Vector generowanej dla nowego lub zmodyfikowanego dokumentu",
+        "placeholder": "Wpisz identyfikator bazy danych do dodania",
+        "addButton": "Dodaj identyfikator",
+        "addButtonTitle": "Dodaj identyfikator do listy",
+        "empty": "Nie dodano nieużywanych identyfikatorów",
+        "copyTitle": "Kopiuj do schowka",
+        "removeTitle": "Usuń"
+    },
+    "potentialIds": {
+        "heading": "Identyfikatory, które można dodać do listy",
+        "addAll": "Dodaj wszystkie",
+        "addAllTitle": "Dodaj wszystkie potencjalnie nieużywane identyfikatory do listy",
+        "alreadyAdded": "Ten identyfikator został już dodany do listy",
+        "copyTitle": "Kopiuj identyfikator"
+    },
+    "about": {
+        "usedIdsItem": "Każda instancja bazy danych w klastrze ma własny identyfikator bazy danych (widoczny w sekcji „<strong>Używane identyfikatory</strong>”).<br/> Identyfikatory te służą do tworzenia wartości Change Vector generowanej dla każdego dokumentu tworzonego lub modyfikowanego w bazie danych.",
+        "scenariosItem": "W niektórych scenariuszach, takich jak przywracanie bazy danych ze snapshotu albo odbieranie danych z bazy źródłowej przez zadanie replikacji zewnętrznej, wartości Change Vector przychodzących dokumentów, zawierające identyfikatory bazy źródłowej, są dodawane do wartości Change Vector bazy docelowej.",
+        "unusedIdsItem": "Aby uniknąć używania identyfikatorów baz danych, które nie są już istotne w bieżącej bazie danych,<br/> dodaj je do listy „<strong>Nieużywane identyfikatory</strong>”, aby nie były używane podczas tworzenia nowych wartości Change Vector.",
+        "noteItem": "Uwaga:<br/> Nie dodawaj do tej listy identyfikatorów baz danych, które są obecnie używane przez inne węzły w grupie bazy danych."
+    }
+}

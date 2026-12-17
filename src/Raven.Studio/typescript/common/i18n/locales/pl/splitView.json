@@ -1,0 +1,11 @@
+{
+    "navigation": {
+        "previous": "Poprzedni",
+        "next": "Następny"
+    },
+    "unsavedChanges": {
+        "title": "Niezapisane zmiany",
+        "message": "Masz niezapisane zmiany. Odrzucić je?",
+        "confirm": "Odrzuć"
+    }
+}

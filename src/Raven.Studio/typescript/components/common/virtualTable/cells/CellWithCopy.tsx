@@ -9,6 +9,7 @@ import { CSSProperties, PropsWithChildren, ReactNode, useState } from "react";
 import { UseAsyncReturn, useAsyncCallback } from "react-async-hook";
 import Button from "react-bootstrap/Button";
 import Popover from "react-bootstrap/Popover";
+import { useStudioTranslation } from "components/hooks/useStudioTranslation";
 
 interface CellWithCopyProps extends PropsWithChildren {
     value: unknown;
@@ -74,10 +75,11 @@ function CellWithCopyPreview({
     previewLanguage,
     additionalButtons,
 }: Pick<CellWithCopyProps, "value" | "previewCode" | "previewLanguage" | "additionalButtons">) {
+    const t = useStudioTranslation("virtualTable");
     const previewBody = previewCode ?? JSON.stringify(value, null, 4);
 
     const handleCopyToClipboard = () => {
-        copyToClipboard.copy(previewBody, "Item has been copied to clipboard");
+        copyToClipboard.copy(previewBody, t("cells.itemCopied"));
     };
 
     return (
@@ -91,9 +93,9 @@ function CellWithCopyPreview({
             >
                 <Code language={previewLanguage} code={previewBody} isActionsHidden />
             </pre>
-            <span className="small-label">Actions</span>
+            <span className="small-label">{t("cells.actions")}</span>
             <div className="d-flex gap-2">
-                <Button onClick={handleCopyToClipboard} size="sm" title="Copy to clipboard">
+                <Button onClick={handleCopyToClipboard} size="sm" title={t("cells.copyToClipboard")}>
                     <Icon icon="copy" margin="m-0" />
                 </Button>
                 {additionalButtons}
@@ -110,6 +112,7 @@ function CellWithCopyResolvedPreview({
     CellWithCopyProps,
     "previewLanguage" | "additionalButtons"
 >) {
+    const t = useStudioTranslation("virtualTable");
     const { status, result } = asyncResolvePreviewValue;
 
     if (status === "error") {
@@ -121,7 +124,7 @@ function CellWithCopyResolvedPreview({
     }
 
     if (result === undefined) {
-        return <span className="text-muted">The value no longer exists</span>;
+        return <span className="text-muted">{t("cells.valueMissing")}</span>;
     }
 
     return (

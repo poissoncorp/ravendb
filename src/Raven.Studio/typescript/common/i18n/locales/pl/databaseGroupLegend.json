@@ -1,0 +1,28 @@
+{
+    "taskType": {
+        "title": "TYP ZADANIA",
+        "externalReplication": "Replikacja zewnętrzna",
+        "replicationHub": "Replication Hub",
+        "replicationSink": "Replication Sink",
+        "azureQueueStorageEtl": "Azure Queue Storage ETL",
+        "amazonSqsEtl": "Amazon SQS ETL",
+        "ai": "AI",
+        "periodicBackup": "Okresowa kopia zapasowa",
+        "subscription": "Subskrypcja",
+        "viewAllTitle": "Przejdź do widoku zadań ciągłych, aby zobaczyć wszystkie zadania bazy danych",
+        "viewAll": "Zobacz wszystkie zadania ciągłe"
+    },
+    "nodeType": {
+        "title": "TYP WĘZŁA",
+        "member": "Member",
+        "promotable": "Promotable",
+        "rehab": "Rehab"
+    },
+    "connectionStatus": {
+        "title": "STAN POŁĄCZENIA",
+        "connection": "Połączenie",
+        "partial": "Połączenie częściowe (ETL)",
+        "disabled": "Połączenie wyłączone",
+        "broken": "Połączenie przerwane"
+    }
+}

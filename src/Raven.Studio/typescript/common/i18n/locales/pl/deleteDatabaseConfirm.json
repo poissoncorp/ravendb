@@ -1,0 +1,39 @@
+{
+  "title_one": "Usuwasz {{count}} bazę danych",
+  "title_few": "Usuwasz {{count}} bazy danych",
+  "title_many": "Usuwasz {{count}} baz danych",
+  "title_other": "Usuwasz {{count}} bazy danych",
+  "encrypted": "Ta baza danych jest zaszyfrowana",
+  "notEncrypted": "Ta baza danych nie jest zaszyfrowana",
+  "selectOption": "Wybierz poniżej sposób usunięcia",
+  "appliesToAll": "Wybrana opcja zostanie zastosowana do wszystkich usuwanych baz danych",
+  "deletedFromAllNodes": "Baza danych zostanie usunięta ze wszystkich węzłów klastra.",
+  "keepFiles": {
+    "title": "Usuń i zachowaj pliki",
+    "filesUntouched": "Pliki fizyczne pozostaną na dysku bez zmian.",
+    "exportAdvice": "Jeśli potrzebujesz tych danych, wyeksportuj je przed usunięciem.",
+    "dataNotRecovered": "Dane <i>konfiguracji bazy danych, wartości identity i Compare Exchange</i> nie zostaną odzyskane, jeśli baza danych zostanie w przyszłości dodana ponownie. {{exportAdvice}}",
+    "secretKeyDeleted_one": "<i>Klucz tajny</i> zaszyfrowanej bazy danych zostanie usunięty.<br/>{{exportKey}}<br/><code>./rvn offline-operation get-key &lt;path-to-database-dir&gt;</code>",
+    "secretKeyDeleted_few": "<i>Klucze tajne</i> zaszyfrowanych baz danych zostaną usunięte.<br/>{{exportKey}}<br/><code>./rvn offline-operation get-key &lt;path-to-database-dir&gt;</code>",
+    "secretKeyDeleted_many": "<i>Klucze tajne</i> zaszyfrowanych baz danych zostaną usunięte.<br/>{{exportKey}}<br/><code>./rvn offline-operation get-key &lt;path-to-database-dir&gt;</code>",
+    "secretKeyDeleted_other": "<i>Klucze tajne</i> zaszyfrowanych baz danych zostaną usunięte.<br/>{{exportKey}}<br/><code>./rvn offline-operation get-key &lt;path-to-database-dir&gt;</code>",
+    "exportKeyWithRvn": "Aby go wyeksportować, użyj narzędzia rvn:",
+    "exportButton": "Eksportuj dane",
+    "exportButtonTitle": "Przejdź do widoku eksportu bazy danych",
+    "keepFilesButton": "Usuń i zachowaj pliki",
+    "keepFilesButtonTitle": "Usuń bazę danych i zachowaj jej pliki fizyczne na dysku"
+  },
+  "deleteAll": {
+    "title": "Usuń wszystkie dane",
+    "filesDeleted": "Wszystkie pliki na dysku zostaną usunięte.",
+    "cannotBeUndone": "Tej operacji nie można cofnąć.",
+    "button": "Usuń wszystkie dane",
+    "buttonTitle": "Usuń wszystkie pliki na dysku"
+  },
+  "manageGroup": {
+    "singleNodeHint": "Aby usunąć bazę danych tylko z jednego węzła (lub kilku węzłów), przejdź do widoku",
+    "link": "Zarządzaj grupą bazy danych",
+    "linkTitle": "Przejdź do widoku zarządzania grupą bazy danych"
+  },
+  "cancelTitle": "Anuluj usuwanie"
+}

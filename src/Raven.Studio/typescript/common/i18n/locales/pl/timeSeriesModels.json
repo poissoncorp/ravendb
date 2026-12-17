@@ -1,0 +1,22 @@
+{
+  "entry": {
+    "title_new": "Nowy wpis szeregu czasowego",
+    "title_edit": "Edycja wpisu szeregu czasowego",
+    "title_newIncremental": "Nowy wpis szeregu czasowego - przyrostowy",
+    "title_editIncremental": "Edycja wpisu szeregu czasowego - przyrostowy",
+    "title_newRollup": "Nowy wpis szeregu czasowego - rollup",
+    "title_editRollup": "Edycja wpisu szeregu czasowego - rollup",
+    "title_newIncrementalRollup": "Nowy wpis szeregu czasowego - przyrostowy - rollup",
+    "title_editIncrementalRollup": "Edycja wpisu szeregu czasowego - przyrostowy - rollup",
+    "maxRollupValuesReached": "Osiągnięto maksymalną liczbę wartości rollup ({{limit}}).",
+    "maxValuesReached": "Osiągnięto maksymalną liczbę wartości ({{limit}})."
+  },
+  "validation": {
+    "nameContainsAt": "Nazwa szeregu czasowego nie może zawierać znaku „@”. Ten znak jest zarezerwowany dla rollupów szeregów czasowych.",
+    "incrementalPrefixRequired": "Nazwa przyrostowego szeregu czasowego musi zaczynać się od prefiksu: „{{prefix}}”",
+    "regularPrefixNotAllowed": "Nazwa zwykłego szeregu czasowego nie może zaczynać się od prefiksu: „{{prefix}}”",
+    "invalidDate": "Wpisz poprawną datę",
+    "valueRequired": "Wymagana jest co najmniej jedna wartość",
+    "rollupValueRequired": "Wymagana jest co najmniej jedna wartość rollup"
+  }
+}

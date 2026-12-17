@@ -1,0 +1,49 @@
+{
+    "title": {
+        "register": "Rejestracja licencji",
+        "replace": "Wymiana licencji",
+        "expired": "Licencja wygasła",
+        "renew": "Odnowienie licencji"
+    },
+    "close": "Zamknij",
+    "currentLicenseId": "ID bieżącej licencji",
+    "daysLeftToRegister_one": "Do rejestracji pozostał <strong class=\"text-warning\">{{count}}</strong> dzień",
+    "daysLeftToRegister_few": "Do rejestracji pozostały <strong class=\"text-warning\">{{count}}</strong> dni",
+    "daysLeftToRegister_many": "Do rejestracji pozostało <strong class=\"text-warning\">{{count}}</strong> dni",
+    "daysLeftToRegister_other": "Do rejestracji pozostało <strong class=\"text-warning\">{{count}}</strong> dnia",
+    "error": {
+        "invalid": "Nieprawidłowa licencja",
+        "invalidWithMessage": "Nieprawidłowa licencja: {{message}}",
+        "expired": "Licencja wygasła",
+        "expiredOn": "Licencja wygasła dnia {{date}} UTC {{icon}}"
+    },
+    "selectOption": "Wybierz jedną z poniższych opcji:",
+    "renew": {
+        "title": "Odnowienie licencji",
+        "description": "Kliknij, aby odnowić bieżącą licencję.<br>Data wygaśnięcia licencji zostanie przedłużona.",
+        "sent": "Odnowiona licencja została wysłana na adres: <strong class=\"text-info\">{{email}}</strong><br/>Nowa data wygaśnięcia: <strong class=\"text-info\">{{date}}</strong>",
+        "buttonTitle_sent": "Sprawdź pocztę, aby znaleźć odnowioną licencję",
+        "buttonTitle_notSent": "Kliknij, aby odnowić licencję",
+        "button": "Odnów"
+    },
+    "forceUpdate": {
+        "title": "Wymuś aktualizację",
+        "description": "Kliknij, aby zastosować nową datę wygaśnięcia ustawioną dla tej licencji.",
+        "buttonTitle": "Kliknij, aby zastosować nową datę wygaśnięcia",
+        "button": "Wymuś"
+    },
+    "submitLicense": {
+        "title": "Prześlij licencję",
+        "pasteRenewedKey": "Wklej odnowiony klucz licencji otrzymany e-mailem i kliknij Prześlij.",
+        "obtainNewLicense": "Kliknij tutaj, aby <strong><a target=\"_blank\" href=\"{{url}}\">uzyskać nową licencję.</a></strong><br>Masz już licencję? Wklej poniżej klucz licencji i kliknij Prześlij.",
+        "pasteKeyAfterRenew": "Wklej tutaj odnowiony klucz licencji, który otrzymasz e-mailem po kliknięciu Odnów.",
+        "licenseKeyPlaceholder": "np.\n{{sample}}"
+    },
+    "connectionToLicenseServer": "Połączenie z serwerem licencji:",
+    "licenseServerUnreachable": "Nie można połączyć się z serwerem licencji RavenDB pod adresem <code>api.ravendb.net</code><br>{{exception}}",
+    "checkConnectionTitle": "Kliknij, aby sprawdzić połączenie",
+    "submitTitle": "Kliknij, aby przesłać nową licencję",
+    "submit": "Prześlij",
+    "dismissForOneDay": "Odrzuć na 1 dzień",
+    "licenseRegistered": "Licencja została zarejestrowana. Dziękujemy za wybór RavenDB."
+}

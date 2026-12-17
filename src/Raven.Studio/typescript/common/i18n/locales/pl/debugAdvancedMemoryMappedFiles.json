@@ -1,0 +1,15 @@
+{
+    "filterPlaceholder": "Filtruj",
+    "summary": {
+        "files": "Pliki mapowane w pamięci:",
+        "sizeOnDisk": "Rozmiar na dysku:",
+        "mappedSize": "Rozmiar zmapowany:"
+    },
+    "columns": {
+        "directory": "Katalog",
+        "fileName": "Nazwa pliku",
+        "fileSize": "Rozmiar pliku",
+        "totalMapped": "Łącznie zmapowano"
+    },
+    "noEntries": "Nie znaleziono wpisów."
+}

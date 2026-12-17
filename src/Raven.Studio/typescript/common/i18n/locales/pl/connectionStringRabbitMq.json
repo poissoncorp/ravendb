@@ -1,0 +1,7 @@
+{
+  "nameLabel": "Nazwa",
+  "nameTitle": "Wpisz dowolną nazwę tego connection stringu",
+  "namePlaceholder": "Wpisz nazwę connection stringu",
+  "connectionStringLabel": "Connection string",
+  "connectionStringPlaceholder": "Wpisz connection string dla RabbitMQ"
+}

@@ -18,6 +18,8 @@ import EmbeddingsMaxConcurrentBatches from "./EmbeddingsMaxConcurrentBatchesFiel
 import { SelectOption } from "components/common/select/Select";
 import { useAsyncDebounce } from "components/hooks/useAsyncDebounce";
 import TemperatureField from "./TemperatureField";
+import { useStudioTranslation } from "hooks/useStudioTranslation";
+import type { StudioTranslate } from "common/i18n/resources";
 import PromptCacheField from "./PromptCacheField";
 import OptionalLabel from "components/common/OptionalLabel";
 import ChatApiField from "./ChatApiField";
@@ -26,6 +28,7 @@ import ReasoningEffortField from "./ReasoningEffortField";
 type FormData = ConnectionFormData<AiConnection>;
 
 export default function OllamaSettings({ isUsedByAnyTask }: { isUsedByAnyTask: boolean }) {
+    const t = useStudioTranslation("connectionStrings");
     const { control, trigger } = useFormContext<FormData>();
     const { tasksService } = useServices();
     const databaseName = useAppSelector(databaseSelectors.activeDatabaseName);
@@ -92,8 +95,8 @@ export default function OllamaSettings({ isUsedByAnyTask }: { isUsedByAnyTask: b
         <>
             <div className="mb-2">
                 <FormLabel>
-                    URI
-                    <PopoverWithHoverWrapper message="The Ollama API URI to use.">
+                    {t("ai.ollama.uriLabel")}
+                    <PopoverWithHoverWrapper message={t("ai.ollama.uriInfo")}>
                         <Icon icon="info" color="info" id="uri" margin="ms-1" />
                     </PopoverWithHoverWrapper>
                 </FormLabel>
@@ -118,8 +121,8 @@ export default function OllamaSettings({ isUsedByAnyTask }: { isUsedByAnyTask: b
             )}
             <div className="mb-2">
                 <FormLabel>
-                    Model
-                    <PopoverWithHoverWrapper message="The Ollama model to use.">
+                    {t("ai.modelLabel")}
+                    <PopoverWithHoverWrapper message={t("ai.ollama.modelInfo")}>
                         <Icon icon="info" color="info" id="model" margin="ms-1" />
                     </PopoverWithHoverWrapper>
                 </FormLabel>
@@ -127,7 +130,7 @@ export default function OllamaSettings({ isUsedByAnyTask }: { isUsedByAnyTask: b
                     control={control}
                     name="ollamaSettings.model"
                     isDisabled={isUsedByAnyTask}
-                    placeholder="Select a model or enter a new one (provide URI to see available models)"
+                    placeholder={t("ai.ollama.modelPlaceholder")}
                     options={asyncGetModelOptions.result ?? []}
                     isLoading={asyncGetModelOptions.loading}
                 />
@@ -137,7 +140,7 @@ export default function OllamaSettings({ isUsedByAnyTask }: { isUsedByAnyTask: b
             {formValues.modelType === "Chat" && (
                 <div className="mb-2">
                     <FormLabel>
-                        Thinking mode
+                        {t("ai.ollama.thinkingModeLabel")}
                         <PopoverWithHoverWrapper
                             message={
                                 <>
@@ -145,19 +148,16 @@ export default function OllamaSettings({ isUsedByAnyTask }: { isUsedByAnyTask: b
                                     when Chat API is set to Responses, on Ollama versions that support it.
                                     <ul className="mb-1">
                                         <li className="mt-1">
-                                            <strong>Enabled</strong>
-                                            <br />
+                                            <strong>Enabled</strong> <br />
                                             Request thinking for models that support it.
                                         </li>
                                         <li className="mt-1">
-                                            <strong>Disabled</strong>
-                                            <br />
+                                            <strong>Disabled</strong> <br />
                                             Request that thinking be turned off. Models that always think use their
                                             lowest supported level.
                                         </li>
                                         <li className="mt-1">
-                                            <strong>Default</strong>
-                                            <br />
+                                            <strong>Default</strong> <br />
                                             Leave Thinking mode unset. If Reasoning effort is also empty, Ollama uses
                                             the model default.
                                         </li>
@@ -174,7 +174,7 @@ export default function OllamaSettings({ isUsedByAnyTask }: { isUsedByAnyTask: b
                             <Icon icon="info" color="info" margin="ms-1" />
                         </PopoverWithHoverWrapper>
                     </FormLabel>
-                    <FormSelect control={control} name="ollamaSettings.think" options={thinkOptions} />
+                    <FormSelect control={control} name="ollamaSettings.think" options={getThinkOptions(t)} />
                 </div>
             )}
             <ReasoningEffortField baseName="ollamaSettings" />
@@ -189,7 +189,7 @@ export default function OllamaSettings({ isUsedByAnyTask }: { isUsedByAnyTask: b
                     onClick={asyncTest.execute}
                     isSpinning={asyncTest.loading}
                 >
-                    Test connection
+                    {t("form.testConnection")}
                 </ButtonWithSpinner>
             </div>
             {asyncTest.result && <ConnectionTestResult testResult={asyncTest.result} />}
@@ -197,8 +197,10 @@ export default function OllamaSettings({ isUsedByAnyTask }: { isUsedByAnyTask: b
     );
 }
 
-const thinkOptions: SelectOption<boolean>[] = [
-    { label: "Default", value: null },
-    { label: "Enabled", value: true },
-    { label: "Disabled", value: false },
-];
+function getThinkOptions(t: StudioTranslate<"connectionStrings">): SelectOption<boolean>[] {
+    return [
+        { label: t("ai.ollama.thinkDefault"), value: null },
+        { label: t("ai.ollama.thinkEnabled"), value: true },
+        { label: t("ai.ollama.thinkDisabled"), value: false },
+    ];
+}

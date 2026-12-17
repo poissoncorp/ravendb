@@ -1,0 +1,17 @@
+{
+  "addNodeSucceeded": "Dodano węzeł {{nodeTag}}",
+  "addNodeFailed": "Nie udało się dodać węzła do grupy baz danych",
+  "addNodeToShardSucceeded": "Dodano węzeł {{nodeTag}} do sharda {{databaseName}}",
+  "addNodeToShardFailed": "Nie udało się dodać węzła do sharda",
+  "addOrchestratorSucceeded": "Dodano węzeł {{nodeTag}} jako orkiestratora do {{databaseName}}",
+  "addOrchestratorFailed": "Nie udało się dodać orkiestratora do grupy baz danych",
+  "addShardSucceeded": "Utworzono nowy shard",
+  "addShardFailed": "Nie udało się utworzyć nowego sharda",
+  "promoteNodeFailed": "Nie udało się awansować węzła {{nodeTag}}",
+  "reorderNodesSucceeded": "Zapisano kolejność węzłów",
+  "reorderNodesFailed": "Nie udało się zmienić kolejności węzłów",
+  "startReshardingFailed": "Nie udało się rozpocząć operacji reshardingu",
+  "dynamicDistributionToggled_on": "Włączono dynamiczną dystrybucję bazy danych",
+  "dynamicDistributionToggled_off": "Wyłączono dynamiczną dystrybucję bazy danych",
+  "dynamicDistributionToggleFailed": "Nie udało się przełączyć trybu dystrybucji bazy danych"
+}

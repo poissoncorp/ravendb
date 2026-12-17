@@ -1,0 +1,38 @@
+{
+  "addNewItem": "Dodaj nowy element",
+  "deleteButton": "Usuń",
+  "deleteButton_all": "Usuń (wszystkie)",
+  "deleteButton_selected": "Usuń ({{selectedCount}})",
+  "deleteAllConfirm": {
+    "title": "Usunąć WSZYSTKIE elementy Compare Exchange?",
+    "message": "Zaraz zostaną usunięte <strong>WSZYSTKIE</strong> elementy Compare Exchange.",
+    "message_filtered": "Zaraz zostaną usunięte <strong>WSZYSTKIE</strong> elementy Compare Exchange pasujące do bieżącego filtra.",
+    "confirmButton": "Usuń wszystkie"
+  },
+  "deleteConfirm": {
+    "title_one": "Usunąć {{formattedCount}} element Compare Exchange?",
+    "title_few": "Usunąć {{formattedCount}} elementy Compare Exchange?",
+    "title_many": "Usunąć {{formattedCount}} elementów Compare Exchange?",
+    "title_other": "Usunąć {{formattedCount}} elementu Compare Exchange?"
+  },
+  "columns": {
+    "key": "Klucz Compare Exchange",
+    "keyFilterPlaceholder": "Klucz zaczyna się od...",
+    "value": "Wartość",
+    "metadata": "Metadane",
+    "raftIndex": "Indeks Raft"
+  },
+  "about": {
+    "heading": "O tym widoku",
+    "description": "Dowiedz się więcej o tej funkcji",
+    "intro": "Elementy <strong>Compare Exchange</strong> to pary klucz/wartość dostępne w całym klastrze, które zapewniają atomowe operacje compare-exchange w całej grupie baz danych.",
+    "consistency": "Ich wartości są spójne w całej bazie danych dzięki algorytmowi konsensusu Raft.",
+    "inThisView": "Ten widok pokazuje wszystkie elementy Compare Exchange.",
+    "keyColumn": "Kolumna <strong>„Klucz Compare Exchange”</strong>:<br/>Unikalny klucz elementu. Kliknij klucz, aby edytować element.",
+    "valueColumn": "Kolumna <strong>„Wartość”</strong>:<br/>Wartość zapisana pod tym kluczem.",
+    "metadataColumn": "Kolumna <strong>„Metadane”</strong>:<br/>Opcjonalne metadane powiązane z elementem.",
+    "raftIndexColumn": "Kolumna <strong>„Indeks Raft”</strong>:<br/>Wersja elementu nadana przez konsensus klastra. Służy do kontroli współbieżności.",
+    "actions": "Możesz dodać nowy element, filtrować elementy według prefiksu klucza i sortować wczytane wiersze.<br/>Możesz też zaznaczać i usuwać elementy. Zaznaczenie wszystkich usunie wszystkie elementy pasujące do bieżącego filtra.",
+    "docsLink": "Docs - Compare Exchange"
+  }
+}

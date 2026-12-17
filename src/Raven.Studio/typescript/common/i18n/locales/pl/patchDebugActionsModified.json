@@ -1,0 +1,27 @@
+{
+  "documents": {
+    "title": "Dokumenty",
+    "showDocuments": "Pokaż dokumenty",
+    "id": "ID",
+    "putDocument": "Zapisany dokument"
+  },
+  "counters": {
+    "title": "Liczniki",
+    "name": "Nazwa",
+    "valueBefore": "Wartość przed",
+    "noValueBefore": "<None>",
+    "valueAfter": "Wartość po",
+    "created": "<Utworzono licznik>"
+  },
+  "timeSeries": {
+    "title": "Szeregi czasowe",
+    "showValues": "Pokaż wartości",
+    "name": "Nazwa",
+    "entryTag": "Tag wpisu",
+    "noTag": "<None>",
+    "timestamp": "Timestamp",
+    "valuesAppended": "Dołączone wartości",
+    "created": "<Utworzono szereg czasowy>"
+  },
+  "empty": "Brak danych"
+}

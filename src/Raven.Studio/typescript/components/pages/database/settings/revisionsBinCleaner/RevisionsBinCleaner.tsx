@@ -33,11 +33,14 @@ import {
 import { Icon } from "components/common/Icon";
 import PopoverWithHoverWrapper from "components/common/PopoverWithHoverWrapper";
 import Form from "react-bootstrap/Form";
+import { useStudioTranslation } from "hooks/useStudioTranslation";
 
 export default function RevisionsBinCleaner() {
     const databaseName = useAppSelector(databaseSelectors.activeDatabaseName);
     const { databasesService } = useServices();
     const hasDatabaseAdminAccess = useAppSelector(accessManagerSelectors.getHasDatabaseAdminAccess)();
+    const t = useStudioTranslation("revisionsBinCleaner");
+    const commonT = useStudioTranslation("common");
 
     const asyncGetRevisionsBinCleanerConfiguration = useAsyncCallback<RevisionsBinCleanerFormData>(async () =>
         revisionsBinCleanerUtils.mapToFormData(await databasesService.getRevisionsBinCleanerConfiguration(databaseName))
@@ -90,12 +93,7 @@ export default function RevisionsBinCleaner() {
     }
 
     if (asyncGetRevisionsBinCleanerConfiguration.status === "error") {
-        return (
-            <LoadError
-                error="Unable to load revisions bin cleaner"
-                refresh={asyncGetRevisionsBinCleanerConfiguration.execute}
-            />
-        );
+        return <LoadError error={t("loadError")} refresh={asyncGetRevisionsBinCleanerConfiguration.execute} />;
     }
 
     return (
@@ -104,7 +102,7 @@ export default function RevisionsBinCleaner() {
                 <Row className="gy-sm">
                     <Col>
                         <Form onSubmit={handleSubmit(handleSave)} autoComplete="off">
-                            <AboutViewHeading title="Revisions Bin Cleaner" icon="revisions-bin" />
+                            <AboutViewHeading title={t("title")} icon="revisions-bin" />
                             <AccessPopover accessRequired="DatabaseAdmin">
                                 <ButtonWithSpinner
                                     type="submit"
@@ -114,7 +112,7 @@ export default function RevisionsBinCleaner() {
                                     disabled={!hasDatabaseAdminAccess || !formState.isDirty}
                                     isSpinning={formState.isSubmitting}
                                 >
-                                    Save
+                                    {commonT("save")}
                                 </ButtonWithSpinner>
                             </AccessPopover>
                             <Col>
@@ -127,7 +125,7 @@ export default function RevisionsBinCleaner() {
                                                 control={control}
                                                 afterChange={resetSettingsOnToggle}
                                             >
-                                                Enable Revisions Bin Cleaner
+                                                {t("enableSwitch")}
                                             </FormSwitch>
                                         </FormGroup>
                                         <FormGroup className="d-flex gap-2 align-items-center">
@@ -142,11 +140,11 @@ export default function RevisionsBinCleaner() {
                                                     !formValues.isRevisionsBinCleanerEnabled
                                                 }
                                             >
-                                                Set minimum entries age to keep
+                                                {t("minimumAgeSwitch")}
                                             </FormSwitch>
                                             {formValues.isRevisionsBinCleanerEnabled &&
                                                 !formValues.isMinimumEntriesAgeToKeepEnabled && (
-                                                    <PopoverWithHoverWrapper message="All items in the Revisions Bin will be deleted when 'Set minimum entries age to keep' is toggled off.">
+                                                    <PopoverWithHoverWrapper message={t("minimumAgeOffWarning")}>
                                                         <Icon margin="m-0" icon="warning" color="warning" />
                                                     </PopoverWithHoverWrapper>
                                                 )}

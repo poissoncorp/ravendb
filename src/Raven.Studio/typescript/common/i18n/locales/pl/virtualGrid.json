@@ -1,0 +1,48 @@
+{
+    "columns": {
+        "toggleSelection": "Przełącz zaznaczenie",
+        "preview": "Podgląd",
+        "previewTitle": "Pokaż podgląd elementu",
+        "node": "Węzeł",
+        "nodes": "Węzły",
+        "timeSeries": "Szeregi czasowe",
+        "documentFlags": "Flagi dokumentu"
+    },
+    "row": {
+        "loadError": "Nie udało się wczytać danych"
+    },
+    "cell": {
+        "error": "Błąd!",
+        "goToNode": "Przejdź na węzeł {{nodeTag}}: {{description}}"
+    },
+    "flags": {
+        "attachments": "Załączniki",
+        "revisions": "Rewizje",
+        "counters": "Liczniki",
+        "timeSeries": "Szeregi czasowe",
+        "archived": "Zarchiwizowane",
+        "shard": "Shard #"
+    },
+    "timeSeries": {
+        "iconTitle": "Szeregi czasowe",
+        "points": "Punkty",
+        "buckets": "Przedziały",
+        "dateRange": "Zakres dat",
+        "notAvailable": "brak",
+        "showValues": "Pokaż wartości szeregu czasowego",
+        "plotTitle": "Narysuj wykres szeregu czasowego",
+        "plotTitle_noData": "Brak danych do narysowania",
+        "plotTitle_groupedByTag": "Wykres jest dostępny tylko wtedy, gdy dane szeregu czasowego nie są pogrupowane według 'tag'"
+    },
+    "preview": {
+        "dateLabel_utc": "UTC:",
+        "dateLabel_local": "Lokalnie:",
+        "relative": "Względnie:",
+        "copyToClipboard": "Kopiuj do schowka",
+        "copied": "Skopiowano!",
+        "copiedMessage": "Element został skopiowany do schowka",
+        "documentTitle": "Podgląd dokumentu",
+        "documentIdTitle": "Dokument: {{id}}",
+        "documentIdTitle_sharded": "Dokument: {{id}} (shard #{{shardNumber}})"
+    }
+}

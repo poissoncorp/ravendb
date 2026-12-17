@@ -1,0 +1,14 @@
+{
+  "about": {
+    "intro": "Zmniejsz miejsce zajmowane przez bazę danych, włączając kompresję dokumentów w tym widoku.",
+    "canBeSetFor": "Kompresję dokumentów można ustawić dla:",
+    "documentsItem": "Dokumentów we wszystkich lub wybranych kolekcjach.",
+    "revisionsItem": "Rewizji we wszystkich kolekcjach.",
+    "notApplied": "Kompresja nie obejmuje załączników, liczników ani szeregów czasowych, tylko zawartość dokumentów i rewizji.",
+    "triggeredWhen": "Po włączeniu serwer uruchomi kompresję, gdy dla skonfigurowanych kolekcji wystąpi jedno z poniższych zdarzeń:",
+    "storingItem": "Zapisanie nowych dokumentów.",
+    "modifyingItem": "Zmodyfikowanie i zapisanie istniejących dokumentów.",
+    "compactItem": "Gdy API klienta zainicjuje operację kompaktowania, istniejące dokumenty zostaną skompresowane.",
+    "docsLink": "Dokumentacja - Kompresja dokumentów"
+  }
+}

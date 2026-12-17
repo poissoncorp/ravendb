@@ -1,0 +1,41 @@
+{
+  "title": "Własne analizatory",
+  "addButton": "Dodaj własny analizator",
+  "addButtonLimitPopover_database": "Baza danych osiągnęła maksymalną liczbę własnych analizatorów dozwoloną dla bazy danych.<br/>Usuń nieużywane analizatory lub <a>zmień licencję na wyższą</a>",
+  "addButtonLimitPopover_cluster": "Klaster osiągnął maksymalną liczbę własnych analizatorów dozwoloną dla klastra.<br/>Usuń nieużywane analizatory lub <a>zmień licencję na wyższą</a>",
+  "databaseLimitAlert_limitReached": "Baza danych osiągnęła <strong>maksymalną liczbę własnych analizatorów</strong> dozwoloną dla bazy danych przez Twoją licencję <strong>({{used}}/{{limit}})</strong><br/>Usuń nieużywane analizatory lub <strong><a>zmień licencję na wyższą</a></strong>",
+  "databaseLimitAlert_closeToLimit": "Baza danych zbliża się do <strong>maksymalnej liczby własnych analizatorów</strong> dozwolonej dla bazy danych przez Twoją licencję <strong>({{used}}/{{limit}})</strong><br/>Usuń nieużywane analizatory lub <strong><a>zmień licencję na wyższą</a></strong>",
+  "clusterLimitAlert_limitReached": "Klaster osiągnął <strong>maksymalną liczbę własnych analizatorów</strong> dozwoloną dla klastra przez Twoją licencję <strong>({{used}}/{{limit}})</strong><br/>Usuń nieużywane analizatory lub <strong><a>zmień licencję na wyższą</a></strong>",
+  "clusterLimitAlert_closeToLimit": "Klaster zbliża się do <strong>maksymalnej liczby własnych analizatorów</strong> dozwolonej dla klastra przez Twoją licencję <strong>({{used}}/{{limit}})</strong><br/>Usuń nieużywane analizatory lub <strong><a>zmień licencję na wyższą</a></strong>",
+  "databaseHeading": "Własne analizatory bazy danych",
+  "serverWideHeading": "Własne analizatory dla całego serwera",
+  "serverWideLinkTitle": "Przejdź do widoku dla całego serwera, aby edytować",
+  "loadError": "Nie udało się wczytać własnych analizatorów",
+  "empty": "Nie zdefiniowano własnych analizatorów",
+  "serverWideEmpty": "Nie zdefiniowano własnych analizatorów dla całego serwera",
+  "item": {
+    "newNameFallback": "Nazwa nowego analizatora",
+    "overridesServerWide": "Zastępuje analizator serwera",
+    "nameLabel": "Nazwa",
+    "namePlaceholder": "Wpisz nazwę analizatora",
+    "loadFromFile": "Wczytaj z pliku",
+    "saveButton": "Zapisz zmiany",
+    "discardButton": "Odrzuć"
+  },
+  "featureAvailability": {
+    "limitPerDatabase": "Limit na bazę danych",
+    "limitPerCluster": "Limit na klaster",
+    "serverWide": "Własne analizatory dla całego serwera"
+  },
+  "about": {
+    "analyzers": "<strong>Analizatory</strong> są używane przez indeksy do dzielenia pól indeksu na tokeny (termy).<br/>Analizator określa, jak pole jest dzielone na tokeny.<br/>Przy zapytaniach do indeksu te termy służą do definiowania kryteriów wyszukiwania i filtrowania wyników.",
+    "inThisView": "<strong>W tym widoku</strong> możesz dodawać własne analizatory obok istniejących analizatorów dostarczanych z RavenDB.",
+    "databaseScopeItem": "Własne analizatory dodane tutaj mogą być używane tylko przez indeksy tej bazy danych.",
+    "serverWideScopeItem": "Wymienione własne analizatory dla całego serwera można też stosować w tej bazie danych.",
+    "provideCode": "Podaj kod <code>C#</code> w edytorze lub wczytaj go z pliku.",
+    "nameItem": "Nazwa analizatora musi być taka sama jak nazwa klasy analizatora w Twoim kodzie.",
+    "inheritItem": "Dziedzicz po <code>Lucene.Net.Analysis.Analyzer</code>",
+    "compilableItem": "Kod musi się kompilować i zawierać wszystkie potrzebne instrukcje <code>using</code>.",
+    "docsLink": "Dokumentacja - Własne analizatory"
+  }
+}

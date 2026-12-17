@@ -4,6 +4,7 @@ import Code from "components/common/Code";
 import copyToClipboard from "common/copyToClipboard";
 import React from "react";
 import Modal from "components/common/Modal";
+import { useStudioTranslation } from "hooks/useStudioTranslation";
 import useBoolean from "components/hooks/useBoolean";
 import { RichPanelDetailItem } from "components/common/RichPanel";
 
@@ -15,6 +16,7 @@ interface ErrorModalProps {
 
 export function ErrorModal(props: ErrorModalProps) {
     const { toggleErrorModal, error, heading = "Error" } = props;
+    const t = useStudioTranslation("ongoingTasks");
     return (
         <Modal size="xl" show onHide={toggleErrorModal} contentClassName="modal-border bulge-danger">
             <Modal.Header className="hstack gap-1 mb-4" onCloseClick={toggleErrorModal}>
@@ -27,9 +29,9 @@ export function ErrorModal(props: ErrorModalProps) {
                     <Button
                         className="rounded-pill"
                         variant="primary"
-                        onClick={() => copyToClipboard.copy(error, "Copied error message to clipboard")}
+                        onClick={() => copyToClipboard.copy(error, t("errorModal.copied"))}
                     >
-                        <Icon icon="copy" /> <span>Copy to clipboard</span>
+                        <Icon icon="copy" /> <span>{t("copyToClipboard")}</span>
                     </Button>
                 </div>
             </Modal.Body>

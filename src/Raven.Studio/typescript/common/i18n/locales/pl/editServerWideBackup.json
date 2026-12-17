@@ -1,0 +1,81 @@
+{
+    "heading_new": "Nowe zadanie kopii zapasowej całego serwera",
+    "heading_edit": "Edycja zadania kopii zapasowej całego serwera",
+    "licenseRestrictedTooltip": "Twoja obecna licencja nie obsługuje tej funkcji.<br /><a>Zmień plan</a>, aby uzyskać dostęp.",
+    "cancelTitle": "Wróć do widoku zadań całego serwera",
+    "taskName": "Nazwa zadania",
+    "taskNamePlaceholder": "Wpisz nazwę zadania kopii zapasowej całego serwera",
+    "taskState": "Stan zadania",
+    "stateEnabled": "Włączone",
+    "stateDisabled": "Wyłączone",
+    "backupUploadMode": "Tryb przesyłania kopii zapasowej",
+    "backupType": "Typ kopii zapasowej",
+    "backupTypePlaceholder": "Wybierz typ kopii zapasowej..",
+    "snapshotNotSupportedInSharded": "Snapshoty nie są obsługiwane w <icon/> bazach danych z shardingiem",
+    "compressionAlgorithm": "Algorytm kompresji",
+    "compressionLevel": "Poziom kompresji",
+    "responsibleNodeTitle": "Włącz, aby ustawić węzeł odpowiedzialny za zadanie",
+    "setResponsibleNode": "Ustaw węzeł odpowiedzialny",
+    "excludeIndexesTitle": "Kopia zapasowa obejmie tylko definicje indeksów. Przy przywracaniu indeksy zostaną odbudowane na ich podstawie.",
+    "excludeIndexes": "Wyklucz dane indeksów",
+    "excludeDatabases": {
+        "title": "Wybierz bazy danych do wykluczenia z kopii zapasowej całego serwera",
+        "label": "Wyklucz bazy danych",
+        "placeholder": "Wybierz (lub wpisz) bazę danych do wykluczenia",
+        "add": "Dodaj bazę danych",
+        "excludedHeading": "Wykluczone bazy danych:",
+        "removeTitle": "Usuń bazę danych",
+        "shardedTitle": "Snapshoty nie są obsługiwane w bazach danych z shardingiem. Istniejące i nowe bazy danych z shardingiem zostaną wykluczone z tego zadania.",
+        "shardedExcluded": "Wszystkie poniższe bazy danych z shardingiem są <strong>automatycznie wykluczone</strong>, ponieważ snapshoty nie są obsługiwane"
+    },
+    "schedule": {
+        "heading": "Harmonogram",
+        "full": "Pełna",
+        "enableFull": "Włącz pełną kopię zapasową",
+        "incremental": "Przyrostowa",
+        "enableIncremental": "Włącz przyrostową kopię zapasową"
+    },
+    "retention": {
+        "heading": "Polityka retencji",
+        "limitByAge": "Ogranicz liczbę kopii zapasowych według wieku",
+        "minimumRetentionTime": "Minimalny czas retencji"
+    },
+    "encryption": {
+        "heading": "Szyfrowanie",
+        "encryptBackup": "Szyfruj kopię zapasową",
+        "allowUnencrypted": "Zezwól na niezaszyfrowaną kopię zapasową zaszyfrowanej bazy danych",
+        "currentKey": "Bieżący klucz szyfrowania",
+        "currentKeyTitle": "Ten klucz jest aktualnie używany",
+        "changeKey": "Zmień klucz szyfrowania",
+        "keyConfigurationHeading": "Konfiguracja klucza szyfrowania",
+        "selectNewKeyHeading": "Wybierz nowy klucz szyfrowania",
+        "keyUsageNote": "Klucz szyfrowania zdefiniowany w tej sekcji będzie używany tylko wtedy, gdy baza danych objęta kopią zapasową <strong>nie jest zaszyfrowana</strong>.<br/>Jeśli baza danych objęta kopią zapasową jest <strong>zaszyfrowana</strong>, kopia zapasowa użyje klucza samej bazy danych."
+    },
+    "destinationDisabled": "Miejsce docelowe zostało wyłączone przez administratora",
+    "popovers": {
+        "bucketRequired": "Aby ta kopia zapasowa całego serwera działała, trzeba ręcznie utworzyć bucket.",
+        "storageContainerRequired": "Aby ta kopia zapasowa całego serwera działała, trzeba ręcznie utworzyć kontener magazynu.",
+        "vaultRequired": "Aby ta kopia zapasowa całego serwera działała, trzeba ręcznie utworzyć vault.",
+        "testCredentials": "Możesz użyć przycisku „Przetestuj poświadczenia”, aby sprawdzić, czy istnieje.",
+        "bucketNamingGuidelines": "Wytyczne nazewnictwa bucketów"
+    },
+    "about": {
+        "serverWideTask": "Zdefiniowanie <strong>zadania kopii zapasowej całego serwera</strong> utworzy zadanie ciągłe okresowej kopii zapasowej dla każdej bazy danych w klastrze.",
+        "excludeItem": "Możesz wskazać bazy danych, które mają zostać wykluczone z zadania.",
+        "configurationsItem": "Konfiguracja ustawiona w zadaniu całego serwera zostanie zastosowana do odpowiednich zadań ciągłych kopii zapasowej tworzonych dla poszczególnych baz danych.",
+        "configurationOptions": "Dostępne opcje konfiguracji:",
+        "backupTypeItem": "Typ kopii zapasowej (kopia zapasowa lub snapshot)",
+        "backupKindsItem": "Pełne i/lub przyrostowe kopie zapasowe",
+        "retentionItem": "Okres retencji kopii zapasowych",
+        "destinationsItem": "Miejsca docelowe, w których będą zapisywane pliki kopii zapasowych",
+        "encryptionItem": "Szyfrowanie danych kopii zapasowej dla lepszej ochrony danych",
+        "inAddition": "Dodatkowo:",
+        "responsibleNodeItem": "Możesz ustawić węzeł odpowiedzialny za obsługę tego zadania.",
+        "disablingItem": "Wyłączenie tego zadania wyłączy odpowiadające mu zadania w poszczególnych bazach danych.",
+        "docsLink": "Dokumentacja - zadanie kopii zapasowej całego serwera"
+    },
+    "featureAvailability": {
+        "serverWideBackups": "Kopie zapasowe całego serwera",
+        "snapshotBackups": "Kopie zapasowe typu snapshot"
+    }
+}

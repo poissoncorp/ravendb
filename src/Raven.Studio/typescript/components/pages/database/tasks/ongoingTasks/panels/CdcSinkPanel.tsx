@@ -42,6 +42,8 @@ import {
     getTaskErrorCountByLocation,
 } from "components/pages/database/tasks/ongoingTasks/panels/etlPanelUtils";
 import { TaskErrorsWithLocation } from "components/pages/database/tasks/tasksErrors/utils/tasksErrorsUtils";
+import { useStudioTranslation } from "hooks/useStudioTranslation";
+import type { StudioTranslate } from "common/i18n/resources";
 
 type CdcSinkPanelProps = BaseOngoingTaskPanelProps<OngoingTaskCdcSinkInfo> & {
     taskErrors?: TaskErrorsWithLocation[];
@@ -49,13 +51,14 @@ type CdcSinkPanelProps = BaseOngoingTaskPanelProps<OngoingTaskCdcSinkInfo> & {
 
 function Details(props: CdcSinkPanelProps & DetailsToggleProps & { canEdit: boolean }) {
     const { data, canEdit, detailsVisible, toggleDetails } = props;
+    const t = useStudioTranslation("ongoingTasks");
     const databaseName = useAppSelector(databaseSelectors.activeDatabaseName);
     const { appUrl } = useAppUrls();
 
-    const lastBatchTime = formatDate(data.shared.lastBatchTime);
-    const lastActivityTime = formatDate(data.shared.lastActivityTime);
-    const secondsSinceLastBatch = formatSeconds(data.shared.secondsSinceLastBatch);
-    const secondsSinceLastActivity = formatSeconds(data.shared.secondsSinceLastActivity);
+    const lastBatchTime = formatDate(t, data.shared.lastBatchTime);
+    const lastActivityTime = formatDate(t, data.shared.lastActivityTime);
+    const secondsSinceLastBatch = formatSeconds(t, data.shared.secondsSinceLastBatch);
+    const secondsSinceLastActivity = formatSeconds(t, data.shared.secondsSinceLastActivity);
     const configuration = data.shared.configuration;
     const tables = configuration?.Tables ?? [];
     const enabledTables = tables.filter((x) => !x.Disabled).length;
@@ -127,6 +130,7 @@ function Details(props: CdcSinkPanelProps & DetailsToggleProps & { canEdit: bool
 
 export function CdcSinkPanel(props: CdcSinkPanelProps) {
     const { data, toggleSelection, isSelected, onTaskOperation, isDeleting, isTogglingState } = props;
+    const t = useStudioTranslation("ongoingTasks");
 
     const hasDatabaseAdminAccess = useAppSelector(accessManagerSelectors.getHasDatabaseAdminAccess)();
     const { forCurrentDatabase } = useAppUrls();
@@ -154,7 +158,7 @@ export function CdcSinkPanel(props: CdcSinkPanelProps) {
                 <RichPanelActions>
                     <span>
                         <Icon icon="cdc-sink" />
-                        CDC Sink
+                        {t("taskType.cdcSink")}
                     </span>
                     <OngoingTaskResponsibleNode task={data} />
                     <OngoingTaskStatus
@@ -177,10 +181,10 @@ export function CdcSinkPanel(props: CdcSinkPanelProps) {
     );
 }
 
-function formatDate(date?: string): string {
-    return date ? moment.utc(date).local().format(genUtils.dateFormat) : "N/A";
+function formatDate(t: StudioTranslate<"ongoingTasks">, date?: string): string {
+    return date ? moment.utc(date).local().format(genUtils.dateFormat) : t("notAvailable");
 }
 
-function formatSeconds(seconds?: number): string {
-    return seconds != null ? genUtils.formatDuration(moment.duration(seconds, "seconds"), true, 2) : "N/A";
+function formatSeconds(t: StudioTranslate<"ongoingTasks">, seconds?: number): string {
+    return seconds != null ? genUtils.formatDuration(moment.duration(seconds, "seconds"), true, 2) : t("notAvailable");
 }

@@ -1,0 +1,8 @@
+{
+    "title": "Umowa licencyjna użytkownika końcowego RavenDB",
+    "studioVersion": "Wersja Studio",
+    "serverVersion": "Wersja serwera",
+    "unknownRoute": "Nieznana trasa",
+    "routeDoesNotExist": "Trasa {{route}} nie istnieje, trwa przekierowanie...",
+    "failedToLoadModule": "Nie udało się wczytać modułu trasy!"
+}

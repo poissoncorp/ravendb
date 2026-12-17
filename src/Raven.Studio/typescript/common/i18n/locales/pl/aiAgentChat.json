@@ -1,0 +1,59 @@
+{
+    "titleFallback": "Agent AI",
+    "loadError": "Nie udało się wczytać konfiguracji",
+    "tokensUsed": "Użyte tokeny: {{tokens}}",
+    "disabledBadge": "Wyłączony",
+    "about": {
+        "chatView": "Ten widok czatu pozwala rozmawiać z agentem: wysyłasz prompty użytkownika, które trafiają do LLM, i otrzymujesz jego odpowiedzi.",
+        "tools": "W razie potrzeby LLM może polecić agentowi wywołanie zdefiniowanych narzędzi - aby uruchomić zapytania i pobrać dane z bazy danych albo wykonać określone akcje.",
+        "interaction": "Możesz zobaczyć pełną interakcję między agentem a LLM, w tym wywołania narzędzi uruchomione w trakcie rozmowy. Przełączaj się między widokiem czatu a formatem danych surowych, aby sprawdzić, jak obsługiwane jest każde żądanie użytkownika.",
+        "storage": "Sesja czatu jest zapisywana w osobnym dokumencie w kolekcji <code>@conversations</code>."
+    },
+    "newChat": "Nowy czat",
+    "newChatTitle": "Kliknij, aby rozpocząć nowy czat z LLM przy użyciu tego agenta",
+    "editDocument": "Edytuj dokument",
+    "editConfiguration": "Edytuj konfigurację",
+    "rawData": "Dane surowe",
+    "rawDataTitle": "Włącz, aby wyświetlić komunikację czatu w formacie danych surowych",
+    "persistence": {
+        "heading": "Zdefiniuj identyfikator lub prefiks rozmowy i wygasanie",
+        "headingInfo": "Rozmowy czatu są przechowywane jako dokumenty w kolekcji <code>@conversations</code>.<br/><br/>Skonfiguruj prefiks identyfikatora dokumentu oraz to, czy dokumenty mają wygasać po określonym czasie.",
+        "idPrefixLabel": "Identyfikator lub prefiks rozmowy",
+        "idPrefixInfo": "Prefiks używany w identyfikatorze dokumentu każdego zapisanego czatu utworzonego z tym agentem.",
+        "idPrefixPlaceholder": "np. Chats/",
+        "enableExpiration": "Włącz wygasanie dokumentów",
+        "setExpiration": "Ustaw wygasanie",
+        "setExpirationInfo": "Włącz, aby automatycznie usuwać dokumenty rozmów po określonym czasie.<br/>Po wyłączeniu dokumenty te będą przechowywane bezterminowo."
+    },
+    "documentUpdated": "Ten dokument został zaktualizowany. Aby zobaczyć najnowszą wersję na czacie, <button>kliknij tutaj i odśwież</button>.",
+    "documentDeleted": "Ten dokument został usunięty, <a>kliknij tutaj, aby zobaczyć ostatnie rozmowy</a>.",
+    "attachments": {
+        "dropzoneIconsAlt": "Ikony plików",
+        "dropzoneTitle": "Upuść pliki, aby dodać je do rozmowy",
+        "supportedTypes": "Obsługiwane typy: {{types}}",
+        "unsupportedFileType": "Nieobsługiwany typ pliku: {{files}}",
+        "removeTitle": "Usuń załącznik",
+        "addTitle": "Dodaj załączniki",
+        "chooseLocation": "Wybierz lokalizację",
+        "localFiles": "Pliki lokalne",
+        "documentAttachments": "Załączniki dokumentów",
+        "documentId": "Identyfikator dokumentu",
+        "documentIdPlaceholder": "Wpisz prefiks identyfikatora dokumentu",
+        "noDocuments": "Nie znaleziono dokumentów",
+        "addToPrompt": "Dodaj do promptu",
+        "loadError": "Nie udało się wczytać załączników",
+        "noAttachments": "Nie znaleziono załączników",
+        "selectAtLeastOne": "Wybierz co najmniej jeden załącznik"
+    },
+    "prompt": {
+        "placeholder": "Zapytaj agenta o cokolwiek",
+        "required_one": "Prompt jest wymagany",
+        "required_few": "Prompty są wymagane",
+        "required_many": "Prompty są wymagane",
+        "required_other": "Prompty są wymagane",
+        "position": "{{current}} z {{total}}",
+        "addTitle": "Dodaj prompt",
+        "addAnother": "Dodaj kolejny prompt",
+        "remove": "Usuń prompt"
+    }
+}

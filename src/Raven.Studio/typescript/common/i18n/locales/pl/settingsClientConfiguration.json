@@ -1,0 +1,18 @@
+{
+    "serverWideLinkTitle": "Przejdź do widoku konfiguracji klienta dla całego serwera",
+    "serverWideLink": "Przejdź do konfiguracji klienta dla całego serwera",
+    "overrideServer": "Zastąp konfigurację serwera",
+    "columns": {
+        "database": "Konfiguracja bazy danych",
+        "serverLinkTitle": "Przejdź do konfiguracji klienta dla całego serwera",
+        "server": "Konfiguracja serwera",
+        "effective": "Konfiguracja efektywna"
+    },
+    "identityPartsSeparator": "Separator części identyfikatora",
+    "maxRequestsPerSession": "Maksymalna liczba żądań na sesję",
+    "maxRequestsPerSessionPlaceholder": "Wpisz liczbę żądań",
+    "useSessionContext": "Użyj kontekstu sesji do równoważenia obciążenia",
+    "seed": "Seed",
+    "seedPlaceholder": "Wpisz liczbę",
+    "readBalanceBehavior": "Zachowanie równoważenia odczytów"
+}

@@ -33,7 +33,7 @@ describe("globalSettings", () => {
     it("falls back to en when nothing valid is stored", () => {
         expect(globalSettings.readStoredLanguage()).toBe("en");
 
-        localStorage.setItem(globalSettings.storageKey, JSON.stringify({ language: JSON.stringify("de") }));
+        localStorage.setItem(globalSettings.storageKey, JSON.stringify({ language: JSON.stringify("xx") }));
 
         expect(globalSettings.readStoredLanguage()).toBe("en");
 

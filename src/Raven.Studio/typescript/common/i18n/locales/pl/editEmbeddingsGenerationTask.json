@@ -1,0 +1,97 @@
+{
+  "heading_new": "Nowe generowanie embeddingów",
+  "heading_edit": "Edycja generowania embeddingów",
+  "about": {
+    "intro": "W tym widoku skonfigurujesz zadanie ciągłe, które generuje embeddingi z treści Twoich dokumentów za pomocą usługi AI.<br/>Wygenerowane embeddingi są zapisywane w osobnej kolekcji i mogą być używane do wyszukiwania wektorowego.",
+    "configurationIncludes": "Konfiguracja obejmuje:",
+    "destination": "<strong>Docelową usługę AI:</strong><br/>Wybierz <a>connection string</a>, aby określić usługę AI i model.",
+    "sourceData": "<strong>Dane źródłowe:</strong><br/>Wybierz kolekcję źródłową. Pobieraj tekst bezpośrednio z właściwości dokumentów albo przekształcaj go skryptem. Zdefiniuj metodę dzielenia treści na fragmenty.",
+    "quantization": "<strong>Metodę kwantyzacji:</strong><br/>Wybierz format zapisu wygenerowanych embeddingów.",
+    "expiration": "<strong>Wygasanie embeddingów:</strong><br/>Ustaw, jak długo wygenerowane embeddingi są przechowywane w bazie danych.",
+    "queryTime": "<strong>Ustawienia czasu zapytania:</strong><br/>Embeddingi są generowane również dla fraz wyszukiwania używanych w zapytaniach wyszukiwania wektorowego. Skonfiguruj dzielenie na fragmenty i wygasanie cache dla tych embeddingów.",
+    "ongoingProcessing": "<strong>Przetwarzanie ciągłe:</strong><br/>Gdy dokument w wybranej kolekcji zostanie zmodyfikowany, zadanie uruchamia się, aby pobrać zaktualizowany tekst i wygenerować jego embeddingi od nowa.",
+    "overviewDocsLink": "Dokumentacja - Generowanie embeddingów: przegląd",
+    "taskDocsLink": "Dokumentacja - Zadanie generowania embeddingów",
+    "chunkingDocsLink": "Dokumentacja - Metody dzielenia na fragmenty i tokeny",
+    "quantizationDocsLink": "Dokumentacja - Opcje kwantyzacji"
+  },
+  "featureAvailability": {
+    "embeddedModel": "Model wbudowany",
+    "externalModels": "Modele zewnętrzne"
+  },
+  "task": {
+    "nameLabel": "Nazwa zadania",
+    "namePlaceholder": "Wpisz opisową nazwę zadania AI",
+    "identifierLabel": "Identyfikator",
+    "identifierInfo": "Unikalny identyfikator używany w ścieżkach dokumentów.<br/>Jeśli go nie podasz, zostanie wygenerowany automatycznie z nazwy zadania.",
+    "identifierPlaceholder": "Wpisz identyfikator (opcjonalnie)",
+    "regenerateIdentifierTitle": "Kliknij, aby wygenerować identyfikator z nazwy zadania",
+    "regenerateIdentifier": "Generuj ponownie",
+    "stateLabel": "Stan zadania",
+    "stateEnabled": "Włączone",
+    "stateDisabled": "Wyłączone",
+    "encryptedDatabase": "Uwaga: baza danych <strong>{{databaseName}}</strong> jest zaszyfrowana",
+    "allowNonEncryptedChannel": "Zezwól na zadanie przez niezaszyfrowany kanał komunikacji",
+    "responsibleNodeShardedTitle": "Nieobsługiwane w bazach danych z shardingiem",
+    "responsibleNodeTitle": "Włącz, aby ustawić węzeł odpowiedzialny za zadanie",
+    "responsibleNodeToggle": "Ustaw węzeł odpowiedzialny",
+    "connectionStringLabel": "Connection string",
+    "selectConnectionString": "Wybierz connection string",
+    "createConnectionString": "Utwórz nowy connection string z AI"
+  },
+  "testConnection": {
+    "title": "Przetestuj połączenie z usługą AI",
+    "button": "Testuj połączenie",
+    "connectionStringNotFound": "Nie znaleziono connection stringu",
+    "connectionStringNotFoundTitle": "Ostrzeżenie",
+    "success": "Połączono z serwerem",
+    "failed": "Test połączenia nie powiódł się: {{error}}",
+    "hideDetails": "ukryj szczegóły",
+    "showDetails": "pokaż szczegóły"
+  },
+  "documentExpiration": {
+    "enable": "Włącz wygasanie dokumentów",
+    "info": "Embeddingi utworzone przez to zadanie będą przechowywane w cache.<br/>Aby wygasały i były usuwane po określonym czasie, włącz „wygasanie dokumentów”."
+  },
+  "source": {
+    "collectionLabel": "Kolekcja",
+    "collectionPlaceholder": "Wybierz (lub wpisz) kolekcję",
+    "embeddingsSourceLabel": "Źródło embeddingów",
+    "selectEmbeddingsSource": "Wybierz źródło embeddingów",
+    "script": "Skrypt",
+    "paths": "Ścieżki",
+    "pathConfigurations": "Konfiguracje ścieżek",
+    "sourceTextPath": "Ścieżka tekstu źródłowego",
+    "sourceTextPathPlaceholder": "Wpisz ścieżkę tekstu źródłowego",
+    "addPathConfiguration": "Dodaj konfigurację ścieżki",
+    "pathColumn": "Ścieżka",
+    "removePathTitle": "Usuń ścieżkę",
+    "scriptLabel": "Skrypt",
+    "syntax": "Składnia"
+  },
+  "chunking": {
+    "chunkingMethod": "Metoda dzielenia na fragmenty",
+    "chunkingMethodInfo": "Wybrana metoda dzielenia na fragmenty będzie używana domyślnie, gdy skrypt nie określa konkretnej metody.",
+    "maxTokensPerChunk": "Maks. liczba tokenów na fragment",
+    "overlapTokens": "Tokeny nakładania",
+    "defaultPlaceholder": "Domyślnie: {{value}}",
+    "defaultValueInfo": "Ta wartość będzie używana domyślnie, gdy skrypt nie ustawia konkretnej wartości.",
+    "overlapTokensApplicability": "Dotyczy tylko metody dzielenia na fragmenty<br/><em>„Zwykły tekst: podział na akapity”</em> lub <em>„Markdown: podział na akapity”</em>."
+  },
+  "quantization": {
+    "label": "Kwantyzacja",
+    "info": "Wybierz format przechowywania wektorów embeddingów generowanych przez model AI:",
+    "single": "<code>Single</code> - bez kwantyzacji.<br/>32-bitowa wartość zmiennoprzecinkowa na wymiar.<br/>Daje najdokładniejszą reprezentację wektora.",
+    "int8": "<code>Int8</code> - 8-bitowa wartość całkowita na wymiar.<br/>Zmniejsza rozmiar danych ok. 4 razy.<br/>Zapewnia dobrą wydajność przy umiarkowanej utracie dokładności.",
+    "binary": "<code>Binary</code> - 1 bit na wymiar.<br/>Minimalizuje zużycie miejsca i umożliwia bardzo szybkie wyszukiwanie, ale z bardzo dużą utratą dokładności. Odpowiednia, gdy wystarcza przybliżone podobieństwo."
+  },
+  "cacheExpiration": {
+    "label": "Wygasanie cache embeddingów",
+    "info": "Ustaw, jak długo wygenerowane embeddingi będą przechowywane w bazie danych."
+  },
+  "regenerateEmbeddings": "Wygeneruj embeddingi ponownie dla wszystkich dokumentów",
+  "querying": {
+    "title": "Zapytania",
+    "info": "Przy zapytaniu wyszukiwania wektorowego embeddingi są generowane również z podanej <strong>frazy wyszukiwania</strong>, aby porównać je z zapisanymi wektorami.<br/>Poniższe opcje dotyczą frazy wyszukiwania użytej w zapytaniu."
+  }
+}

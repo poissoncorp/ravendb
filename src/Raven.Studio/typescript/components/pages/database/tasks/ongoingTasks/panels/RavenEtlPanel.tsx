@@ -32,11 +32,13 @@ import {
     EtlPanelProgressItem,
     TaskPanelToggleButton,
 } from "./EtlPanelComponents";
+import { useStudioTranslation } from "hooks/useStudioTranslation";
 
 type RavenEtlPanelProps = EtlPanelBaseProps<OngoingTaskRavenEtlInfo>;
 
 export function RavenEtlPanel(props: RavenEtlPanelProps) {
     const { data, toggleSelection, isSelected, onTaskOperation, isDeleting, isTogglingState, etlStats } = props;
+    const t = useStudioTranslation("ongoingTasks");
 
     const { forCurrentDatabase } = useAppUrls();
     const editUrl = forCurrentDatabase.editRavenEtl(data.shared.taskId)();
@@ -101,12 +103,15 @@ export function RavenEtlPanel(props: RavenEtlPanelProps) {
                     connectionStringType="Raven"
                     databaseName={databaseName}
                 />
-                <RichPanelDetailItem label="Destination Database" title={data.shared.destinationDatabase}>
+                <RichPanelDetailItem
+                    label={t("taskDetails.destinationDatabase")}
+                    title={data.shared.destinationDatabase}
+                >
                     <div className="detail-item-value-truncate">{data.shared.destinationDatabase}</div>
                 </RichPanelDetailItem>
                 <DestinationUrlItem destinationUrl={data.shared.destinationUrl} />
                 <RichPanelDetailItem
-                    label="Topology Discovery URLs"
+                    label={t("taskDetails.topologyDiscoveryUrls")}
                     title={data.shared.topologyDiscoveryUrls.join(", ")}
                 >
                     <div className="detail-item-value-truncate">{data.shared.topologyDiscoveryUrls.join(", ")}</div>

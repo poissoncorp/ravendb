@@ -1,0 +1,105 @@
+{
+    "title": "Agenci AI",
+    "shardedNotAvailable": "Agenci AI nie są dostępni dla baz danych <icon/> z shardingiem",
+    "addNewAgent": "Dodaj nowego agenta",
+    "filter": {
+        "label": "Filtruj według nazwy",
+        "placeholder": "np. CustomerServiceAgent",
+        "title": "Filtruj agentów (Alt+/)"
+    },
+    "noAgentsFound": "Nie znaleziono agentów",
+    "card": {
+        "nameTitle": "Nazwa agenta AI",
+        "disabled": "Wyłączony",
+        "identifierTitle": "Identyfikator agenta AI",
+        "identifierCopied": "Identyfikator agenta został skopiowany do schowka.",
+        "copyToClipboard": "Kopiuj do schowka",
+        "startNewChat": "Rozpocznij nowy czat",
+        "generateClientCode": "Wygeneruj kod klienta",
+        "edit": "Edytuj",
+        "clone": "Klonuj",
+        "enable": "Włącz",
+        "disable": "Wyłącz",
+        "deleteConfirm": {
+            "title": "Za chwilę usuniesz agenta <strong>{{name}}</strong>",
+            "message": "Ta operacja trwale usunie wszystkie dane i nie można jej cofnąć.<br/>Jeśli to właśnie chcesz zrobić, potwierdź wybór albo anuluj.",
+            "confirmText": "Usuń agenta"
+        }
+    },
+    "generateCode": {
+        "title": "Kod klienta agenta AI",
+        "loadError": "Nie udało się wygenerować kodu"
+    },
+    "linkedConversations": "Powiązane rozmowy",
+    "parameters": {
+        "title": "Parametry",
+        "sentToModel": "Wysyłany do modelu",
+        "internalOnly": "Tylko wewnętrzny",
+        "heading": "Podaj wartości parametrów agenta przed rozpoczęciem czatu",
+        "headingInfo": "Gdy używane jest narzędzie zapytania, agent wstawi te wartości do definicji zapytania przed wykonaniem go na bazie danych, filtrując dane i zapewniając, że zapytanie pobierze tylko dane w dozwolonym zakresie.",
+        "sendToModel": "Wyślij do modelu",
+        "booleanTrue": "Prawda",
+        "booleanFalse": "Fałsz",
+        "valuePlaceholder_withExample": "Wpisz wartość dla <{{name}}> (np. {{exampleValue}})",
+        "valuePlaceholder_withoutExample": "Wpisz wartość dla <{{name}}> ",
+        "types": {
+            "string": "String",
+            "number": "Number",
+            "boolean": "Boolean",
+            "arrayOfString": "String[]",
+            "arrayOfNumber": "Number[]",
+            "arrayOfBoolean": "Boolean[]",
+            "any": "Any",
+            "null": "Null"
+        },
+        "validation": {
+            "invalidNumber": "Wartość musi być prawidłową wartością typu Number",
+            "invalidBoolean": "Wartość musi być prawidłową wartością typu Boolean",
+            "invalidArray": "Wartość musi być prawidłową wartością typu {{label}}, np. {{exampleValue}}"
+        }
+    },
+    "messages": {
+        "systemPrompt": "Prompt systemowy",
+        "downloadAttachment": "Pobierz załącznik",
+        "promptNumber": "Prompt #{{number}}",
+        "aiAgent": "Agent AI",
+        "tokensUsed": "Użyte tokeny: {{tokens}}",
+        "showMore": "Pokaż więcej",
+        "showLess": "Pokaż mniej",
+        "actionToolResponse": "Odpowiedź z narzędzia akcji: <strong>{{toolName}}</strong>",
+        "submitted": "Wysłano",
+        "actionResponseLabel": "Wpisz odpowiedź po wykonaniu akcji dla: <strong>{{name}}</strong>",
+        "actionResponsePlaceholder": "Podaj odpowiedź w dowolnej formie dla LLM po wykonaniu żądanej akcji, np.:\nProblem został przekazany zespołowi wsparcia.",
+        "submit": "Wyślij"
+    },
+    "transcript": {
+        "queryTool": "Narzędzie zapytania: {{name}}",
+        "actionTool": "Narzędzie akcji: {{name}}",
+        "subAgent": "Subagent: {{name}}",
+        "tool": "Narzędzie: {{name}}",
+        "seeDetails": "Zobacz szczegóły",
+        "description": "Opis",
+        "query": "Zapytanie",
+        "testQueryTitle": "Kliknij, aby przetestować to zapytanie w widoku zapytań Studio",
+        "testQuery": "Przetestuj zapytanie",
+        "queryToolResult": "Wynik narzędzia zapytania",
+        "subConversationCreated": "Utworzono podrozmowę",
+        "openTestSubConversationTitle": "Otwórz transkrypt subagenta zwrócony przez bieżące uruchomienie testowe",
+        "conversationDetails": "Szczegóły rozmowy",
+        "subAgentFinalAnswer": "Ostateczna odpowiedź subagenta",
+        "result": "Wynik",
+        "parametersFilledByLlm": "Parametry wypełnione przez LLM",
+        "parametersSchema": "Schemat parametrów",
+        "sampleParametersObject": "Przykładowy obiekt parametrów"
+    },
+    "about": {
+        "intro": "Agent AI to <strong>asystent konwersacyjny</strong> działający w języku naturalnym, oparty na LLM.",
+        "conversations": "Agent umożliwia rozmowy z LLM o Twoich danych. Może pobierać informacje z bazy danych, aby odpowiadać na prompty, i w razie potrzeby wywoływać określone akcje.",
+        "thisView": "Ten widok pokazuje wszystkich zdefiniowanych agentów AI.<br/> Możesz dodawać nowych agentów, edytować i usuwać istniejących albo klonować któregoś jako punkt wyjścia.",
+        "startChat": "Aby porozmawiać z agentem,<br/> kliknij „Rozpocznij nowy czat” i zacznij rozmowę bezpośrednio w Studio.",
+        "docsLink": "Dokumentacja - Przegląd agentów AI"
+    },
+    "featureAvailability": {
+        "aiAgents": "Agenci AI"
+    }
+}

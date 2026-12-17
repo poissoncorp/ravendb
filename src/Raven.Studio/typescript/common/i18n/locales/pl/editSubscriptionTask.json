@@ -1,0 +1,104 @@
+{
+    "heading_new": "Nowa subskrypcja",
+    "heading_edit": "Edycja subskrypcji",
+    "clone": "Klonuj",
+    "cloneTitle": "Klonuj tę subskrypcję",
+    "cloneTitle_databaseLimitReached": "Baza danych osiągnęła maksymalną liczbę subskrypcji na bazę danych dozwoloną przez Twoją licencję.",
+    "cloneTitle_clusterLimitReached": "Klaster osiągnął maksymalną liczbę subskrypcji na klaster dozwoloną przez Twoją licencję.",
+    "cancelTitle": "Wróć do widoku zadań ciągłych",
+    "testTitle": "Przetestuj definicję tej subskrypcji",
+    "testSubscription": "Testuj subskrypcję",
+    "closeTestAreaTitle": "Zamknij obszar testowy",
+    "closeTestArea": "Zamknij obszar testowy",
+    "close": "Zamknij",
+    "syntax": "Składnia",
+    "task": {
+        "liveConnectionTitle": "Uwaga: połączenie klienta zostanie rozłączone po zapisaniu!",
+        "liveConnectionWarning": "Ostrzeżenie: edytujesz aktywne połączenie subskrypcji . . .",
+        "nameLabel": "Nazwa zadania",
+        "namePlaceholder": "Wpisz opisową nazwę zadania subskrypcji (opcjonalnie)",
+        "nameTitle": "Uwaga: jeśli nie podasz nazwy, serwer utworzy ją za Ciebie",
+        "stateLabel": "Stan zadania",
+        "stateEnabled": "Włączone",
+        "stateDisabled": "Wyłączone",
+        "queryLabel": "RQL subskrypcji:",
+        "queryPlaceholder": "Wpisz skrypt transformacji",
+        "revisionsLicense": "<strong>Twoja obecna licencja nie obsługuje przetwarzania rewizji dokumentów przez to zadanie subskrypcji</strong>.<br/>Wykorzystaj pełny potencjał <subscriptionIcon/> subskrypcji, <a href='{{upgradeUrl}}' target='_blank'>zmieniając</a> plan."
+    },
+    "archived": {
+        "label": "Przetwarzanie zarchiwizowanych danych",
+        "default": "Domyślnie",
+        "excludeArchived": "Pomijaj zarchiwizowane",
+        "includeArchived": "Uwzględniaj zarchiwizowane",
+        "archivedOnly": "Tylko zarchiwizowane",
+        "availableOptions": "Dostępne opcje:",
+        "archivedOnlyInfo": "<strong>Tylko zarchiwizowane</strong><br />Przetwarzane będą wyłącznie zarchiwizowane dokumenty.",
+        "excludeArchivedInfo": "<strong>Pomijaj zarchiwizowane</strong> (zachowanie domyślne)<br />Przetwarzane będą wyłącznie dokumenty niezarchiwizowane.",
+        "includeArchivedInfo": "<strong>Uwzględniaj zarchiwizowane</strong><br />Przetwarzane będą zarówno dokumenty zarchiwizowane, jak i niezarchiwizowane."
+    },
+    "startingPoint": {
+        "toggleTitle": "Włącz, aby ustawić punkt początkowy, od którego będą wysyłane dokumenty",
+        "toggle": "Użyj zdefiniowanego punktu początkowego",
+        "label": "Wysyłaj dokumenty od:",
+        "title": "Ustaw punkt początkowy zadania subskrypcji",
+        "beginningOfTimeTitle": "Dokumenty będą wysyłane od pierwszego dokumentu w kolekcji",
+        "beginningOfTime": "Początek czasu",
+        "latestDocumentTitle": "Dokumenty będą wysyłane od najnowszego dokumentu w kolekcji",
+        "latestDocument": "Najnowszy dokument",
+        "changeVectorTitle": "Dokumenty będą wysyłane od dokumentu powiązanego z podaną wartością Change Vector",
+        "changeVector": "Change Vector",
+        "notAvailableSharded": "(niedostępne w bazie danych z shardingiem)",
+        "changeVectorLabel": "Change Vector:",
+        "changeVectorPlaceholder": "Wpisz wartość Change Vector, od której mają być wysyłane dokumenty"
+    },
+    "responsibleNode": {
+        "shardedTitle": "Nieobsługiwane w bazach danych z shardingiem",
+        "title": "Włącz, aby ustawić węzeł odpowiedzialny za zadanie",
+        "toggle": "Ustaw węzeł odpowiedzialny"
+    },
+    "nextBatch": {
+        "title": "Ta wartość Change Vector jest punktem początkowym następnego batcha",
+        "label": "Punkt początkowy następnego batcha:"
+    },
+    "test": {
+        "heading": "Testowanie subskrypcji",
+        "resultsLimit": "Limit wyników",
+        "resultsLimitHint": "Ustaw liczbę dokumentów do pobrania",
+        "runTitle": "Uruchom test z bieżącymi ustawieniami",
+        "run": "Uruchom test",
+        "timeLimit": "Limit czasu",
+        "timeLimitPlaceholder": "Ustaw timeout operacji (domyślnie: 15)",
+        "timeLimitTitle": "Ustaw timeout operacji",
+        "seconds": "sekund",
+        "display": "Wyświetl",
+        "results": "Wyniki",
+        "includes": "Dołączone ({{name}})",
+        "noResults": "Brak wyników dla zdefiniowanej subskrypcji."
+    },
+    "rqlSyntax": {
+        "heading": "Przykładowy RQL subskrypcji",
+        "allDocuments": "Subskrypcja wszystkich dokumentów w kolekcji:",
+        "projection": "Subskrypcja projekcji (częściowych danych) dokumentów:",
+        "filter": "Subskrypcja filtrująca dokumenty:",
+        "revisions": "Subskrypcja rewizji dokumentów:",
+        "copyTitle": "Kopiuj przykładowy kod",
+        "copied": "Przykład został skopiowany do schowka",
+        "note": "<strong>Uwaga</strong>: w klauzuli <code>select</code> można używać tylko notacji literału obiektowego.",
+        "moreExamples": "Więcej przykładów znajdziesz w dokumentacji:",
+        "creationExamplesLink": "Przykłady tworzenia subskrypcji",
+        "revisionsSupportLink": "Obsługa rewizji w subskrypcjach"
+    },
+    "about": {
+        "defineQuery": "Zdefiniuj w tym widoku <strong>zapytanie subskrypcji</strong>, aby utworzyć na serwerze RavenDB zadanie subskrypcji, którą mogą subskrybować klienci.",
+        "matchingDocuments": "Gdy klient otworzy połączenie z tym zadaniem, serwer wyśle mu do przetworzenia wszystkie dokumenty <strong>pasujące do zdefiniowanego zapytania</strong>.",
+        "ongoingProcess": "To <strong>proces ciągły</strong>: za każdym razem, gdy nowy lub zaktualizowany dokument pasuje do zapytania subskrypcji, zostanie on również wysłany do klienta.",
+        "batches": "Dokumenty są wysyłane do klienta w <strong>batchach</strong>.<br/>Klient przetwarza batch i otrzymuje następny dopiero po potwierdzeniu jego przetworzenia.",
+        "startingPoint": "Można skonfigurować <strong>punkt początkowy</strong>, od którego wysyłane są pasujące dokumenty.",
+        "testQuery": "W tym widoku możesz <strong>przetestować zapytanie subskrypcji</strong> i obejrzeć przykładowe dokumenty, które zostaną wysłane do klienta.",
+        "docsLink": "Dokumentacja - zadanie subskrypcji"
+    },
+    "featureAvailability": {
+        "concurrentDataSubscriptions": "Współbieżne subskrypcje danych",
+        "subscriptionsRevisions": "Rewizje w subskrypcjach"
+    }
+}

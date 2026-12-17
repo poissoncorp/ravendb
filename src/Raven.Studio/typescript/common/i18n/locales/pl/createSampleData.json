@@ -1,0 +1,16 @@
+{
+  "intro": "Ta operacja wypełnia bazę danych różnymi kolekcjami, dokumentami .json, indeksami oraz rozszerzeniami dokumentów, takimi jak szeregi czasowe, liczniki, załączniki i rewizje.",
+  "docsInfo": "<a>Dokumentacja RavenDB</a> zawiera wiele przykładów opartych na tych przykładowych danych. To prosty i skuteczny sposób, aby poznać funkcje RavenDB i poeksperymentować z danymi.",
+  "createButton_idle": "Utwórz przykładowe dane",
+  "createButton_success": "Utworzono przykładowe dane",
+  "requiresEmptyDatabase": "Wymaga pustej bazy danych",
+  "goToDocuments": "Przejdź do dokumentów",
+  "codeSample": {
+    "toggle_show": "Pokaż klasy C#",
+    "toggle_hide": "Ukryj klasy C#",
+    "title": "Kod C# przykładowych danych",
+    "copy": "Kopiuj klasy C#",
+    "copied": "Skopiowano klasy C# do schowka.",
+    "loadError": "Nie udało się wczytać klas przykładowych danych"
+  }
+}

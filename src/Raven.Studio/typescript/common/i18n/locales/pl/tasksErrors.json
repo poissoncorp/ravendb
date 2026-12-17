@@ -1,0 +1,148 @@
+{
+  "title": "Błędy zadań",
+  "description": "Analizuj błędy zadań i sprawdzaj ich szczegóły.",
+  "empty": "Twoje zadania ciągłe działają bez zakłóceń. W tym widoku możesz monitorować i rozwiązywać ewentualne błędy zadań.",
+  "tasksWithErrors_one": "<b>{{count}}</b> zadanie z błędami",
+  "tasksWithErrors_few": "<b>{{count}}</b> zadania z błędami",
+  "tasksWithErrors_many": "<b>{{count}}</b> zadań z błędami",
+  "tasksWithErrors_other": "<b>{{count}}</b> zadania z błędami",
+  "pillGroup": {
+    "tasks_one": "<b>{{count}}</b> zadanie",
+    "tasks_few": "<b>{{count}}</b> zadania",
+    "tasks_many": "<b>{{count}}</b> zadań",
+    "tasks_other": "<b>{{count}}</b> zadania",
+    "errors_one": "<b> {{count}}</b> błąd",
+    "errors_few": "<b> {{count}}</b> błędy",
+    "errors_many": "<b> {{count}}</b> błędów",
+    "errors_other": "<b> {{count}}</b> błędu"
+  },
+  "filters": {
+    "searchLabel": "Filtruj według nazwy zadania lub skryptu",
+    "searchPlaceholder": "np. MyPeriodicBackupTask",
+    "searchTitle": "Filtruj zadania ciągłe",
+    "nodeLabel": "Filtruj według węzła",
+    "nodeOption": "Węzeł {{tag}}",
+    "shardLabel": "Filtruj według sharda",
+    "shardOption": "Shard #{{number}}",
+    "taskTypeLabel": "Filtruj według typu zadania",
+    "taskTypes": {
+      "azureQueueStorageEtl": "Azure Queue Storage ETL",
+      "elasticSearchEtl": "Elasticsearch ETL",
+      "amazonSqsEtl": "Amazon SQS ETL",
+      "embeddingsGeneration": "Generowanie embeddingów",
+      "genAi": "GenAI",
+      "cdcSink": "CDC Sink"
+    },
+    "healthLabel": "Filtruj według kondycji zadania",
+    "groupByLabel": "Grupuj według",
+    "groupByTask": "Zadania",
+    "groupByNone": "Brak"
+  },
+  "columns": {
+    "show": "Pokaż",
+    "taskType": "Typ zadania",
+    "task": "Zadanie",
+    "errorType": "Typ błędu",
+    "errorStep": "Etap błędu",
+    "date": "Data",
+    "node": "Węzeł",
+    "shard": "Shard",
+    "document": "Dokument",
+    "affectedDocuments": "Dotknięte dokumenty",
+    "currentTaskHealth": "Aktualna kondycja zadania",
+    "content": "Treść",
+    "error": "Błąd"
+  },
+  "table": {
+    "noMatch": "Żadne zadania nie pasują do bieżących filtrów.",
+    "deleteAllErrors": "Usuń wszystkie błędy"
+  },
+  "panel": {
+    "deleteErrors": "Usuń błędy",
+    "toggleDetailsTitle": "Kliknij, aby zobaczyć szczegóły",
+    "errors": "Błędy",
+    "scripts": "Skrypty",
+    "nodePopover": "Węzeł, na którym to zadanie jest aktualnie uruchomione",
+    "shardPopover": "Shard, na którym to zadanie jest aktualnie uruchomione"
+  },
+  "details": {
+    "title": "Szczegóły błędu zadania",
+    "taskName": "Nazwa zadania lub skryptu",
+    "taskType": "Typ zadania",
+    "errorType": "Typ błędu",
+    "errorStep": "Etap błędu",
+    "documentId": "ID dokumentu",
+    "affectedDocuments": "Dotknięte dokumenty",
+    "date": "Data",
+    "currentTaskHealth": "Aktualna kondycja zadania",
+    "localization": "Lokalizacja"
+  },
+  "errorType": {
+    "item": "Błąd elementu",
+    "process": "Błąd procesu"
+  },
+  "errorTypePopover": {
+    "item": "Błąd, który wystąpił podczas przetwarzania pojedynczego dokumentu. Dokument został pominięty, a zadanie przetwarza pozostałe dokumenty.",
+    "process": "Błąd, który wystąpił na poziomie batcha i może dotyczyć wielu dokumentów z tego batcha."
+  },
+  "errorStep": {
+    "transformation": "Transformacja",
+    "load": "Ładowanie",
+    "configuration": "Konfiguracja",
+    "extraction": "Ekstrakcja",
+    "modelInference": "Wnioskowanie modelu",
+    "persistence": "Zapis",
+    "unknown": "Nieznany"
+  },
+  "health": {
+    "healthy": "Dobra",
+    "impaired": "Pogorszona",
+    "failed": "Zła",
+    "unknown": "Nieznana"
+  },
+  "healthPopover": {
+    "healthy": "Kondycja tego zadania jest dobra: nie ma błędów albo ich odsetek jest niski.",
+    "impaired": "To zadanie wymaga Twojej uwagi, ponieważ odsetek błędów wzrósł.",
+    "failed": "To zadanie wymaga Twojej uwagi, ponieważ odsetek błędów jest wysoki."
+  },
+  "deleteModal": {
+    "taskTitle": "Usunąć wszystkie błędy zadania {{taskName}}?",
+    "allTitle": "Usunąć wszystkie błędy?",
+    "taskDescription_one": "Usuniesz wszystkie <b>{{count}} błąd</b> zadania <b>{{taskName}}</b>.",
+    "taskDescription_few": "Usuniesz wszystkie <b>{{count}} błędy</b> zadania <b>{{taskName}}</b>.",
+    "taskDescription_many": "Usuniesz wszystkie <b>{{count}} błędów</b> zadania <b>{{taskName}}</b>.",
+    "taskDescription_other": "Usuniesz wszystkie <b>{{count}} błędu</b> zadania <b>{{taskName}}</b>.",
+    "errorStateInfo": "Usunięcie bieżących błędów nie przywróci zadania ze stanu <b>Błąd</b> do stanu <b>Normalny</b>.",
+    "allDescription_one": "Usuniesz błędy z <b>{{count}}</b> zadania.",
+    "allDescription_few": "Usuniesz błędy z <b>{{count}}</b> zadań.",
+    "allDescription_many": "Usuniesz błędy z <b>{{count}}</b> zadań.",
+    "allDescription_other": "Usuniesz błędy z <b>{{count}}</b> zadania.",
+    "typeToConfirm": "Wpisz DELETE, aby potwierdzić",
+    "requireTypedConfirmation": "Wymagaj wpisania potwierdzenia",
+    "deleted": "Błędy zadań zostały usunięte.",
+    "deleteFailed": "Nie udało się usunąć błędów zadań.",
+    "loadSettingsFailed": "Nie udało się wczytać globalnych ustawień Studio"
+  },
+  "about": {
+    "intro": "Ten widok pokazuje ostatnie błędy zadań ciągłych, w tym <strong>zadań ETL</strong> (RavenDB, SQL, OLAP, Elasticsearch, Kafka, RabbitMQ, Azure Queue Storage, Amazon SQS, Snowflake), <strong>zadań AI</strong> (generowanie embeddingów, GenAI) oraz <strong>CDC Sink</strong>.",
+    "errorTypesHeading": "Typy błędów",
+    "itemError": "<strong>Błąd elementu</strong> - błąd, który wystąpił podczas przetwarzania pojedynczego dokumentu. Dokument został pominięty, a zadanie przetwarzało pozostałe dokumenty.",
+    "processError": "<strong>Błąd procesu</strong> - błąd, który wystąpił podczas przetwarzania batcha i może dotyczyć wielu dokumentów.",
+    "errorStepsHeading": "Etapy błędów",
+    "transformationStep": "<strong>Transformacja</strong> - błąd podczas wykonywania skryptu transformacji.",
+    "loadStep": "<strong>Ładowanie</strong> - błąd podczas ładowania danych do miejsca docelowego.",
+    "modelInferenceStep": "<strong>Wnioskowanie modelu</strong> - błąd podczas komunikacji z modelem AI (tylko zadania AI).",
+    "persistenceStep": "<strong>Zapis</strong> - błąd podczas zapisywania wyników z powrotem w bazie danych (tylko zadania AI).",
+    "configurationStep": "<strong>Konfiguracja</strong> - błąd związany z konfiguracją zadania.",
+    "taskHealthHeading": "Kondycja zadania",
+    "healthStatus": "Każde zadanie ma status kondycji oparty na niedawnym odsetku błędów<br/>(obliczanym wykładniczo ważoną średnią kroczącą):",
+    "healthy": "<strong>Dobra</strong> - brak błędów albo niski odsetek błędów.",
+    "impaired": "<strong>Pogorszona</strong> - zwiększony odsetek błędów, który wymaga uwagi.",
+    "failed": "<strong>Zła</strong> - wysoki odsetek błędów, który wymaga natychmiastowej uwagi.",
+    "healthRecovery": "Status kondycji wraca do normy automatycznie, gdy kolejne batche kończą się powodzeniem.",
+    "errorStorageHeading": "Przechowywanie błędów",
+    "storageLimit": "Błędy są zapisywane na dysku. Dla każdego zadania przechowywanych jest maksymalnie 500 błędów elementów i 500 błędów procesu. Po osiągnięciu tego limitu starsze błędy są usuwane automatycznie.",
+    "manualDelete": "Bieżące błędy zadań możesz usunąć ręcznie.<br/>Usunięcie błędów nie przywróci jednak zadania ze stanu Błąd do stanu Normalny. Kondycja zadania będzie wracać do normy stopniowo, gdy kolejne batche kończą się powodzeniem.",
+    "docsLink": "Dokumentacja - Przegląd błędów zadań"
+  }
+}

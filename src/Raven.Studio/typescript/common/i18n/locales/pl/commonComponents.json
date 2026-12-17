@@ -1,0 +1,202 @@
+{
+    "copyToClipboard": "Kopiuj do schowka",
+    "showLess": "Pokaż mniej",
+    "optional": "(opcjonalnie)",
+    "activeDatabaseGuard": {
+        "noLongerAvailable": "Baza danych <strong>{{databaseName}}</strong> nie jest już dostępna"
+    },
+    "aiTokensUsage": {
+        "prompt": "Tokeny promptu",
+        "completion": "Tokeny odpowiedzi",
+        "reasoning": "Tokeny reasoning",
+        "cached": "Tokeny z cache",
+        "total": "Łącznie użytych tokenów"
+    },
+    "selection": {
+        "title": "Zaznacz wszystko lub nic",
+        "selectAll": "Zaznacz wszystko",
+        "deselectAll": "Odznacz wszystko",
+        "resetSelection": "Przywróć zaznaczenie"
+    },
+    "code": {
+        "language": {
+            "plaintext": "Zwykły tekst",
+            "markup": "Znaczniki",
+            "clike": "C-like"
+        },
+        "disableWrapping": "Wyłącz zawijanie wierszy",
+        "enableWrapping": "Włącz zawijanie wierszy",
+        "wrap": "Zawijaj",
+        "copied": "Skopiowano do schowka",
+        "copy": "Kopiuj",
+        "runQuery": "Uruchom zapytanie",
+        "changeDatabase": {
+            "title": "Zmienić aktywną bazę danych?",
+            "message": "To zapytanie jest przeznaczone dla bazy danych <strong>{{databaseName}}</strong>.<br/><br/>Kliknięcie „Zmień i uruchom” przełączy aktywną bazę danych na <strong>{{databaseName}}</strong> i wykona zapytanie.",
+            "confirm": "Zmień i uruchom"
+        }
+    },
+    "confirmDialog": {
+        "yes": "Tak"
+    },
+    "counterBadge": {
+        "licenseLimit": "Limit licencji: <strong>{{limit}}</strong>"
+    },
+    "databaseGroup": {
+        "status": {
+            "active": "Aktywny",
+            "error": "Błąd",
+            "catchingUp": "Nadrabia zaległości"
+        },
+        "responsibleNodeTitle": "Węzeł grupy bazy danych odpowiedzialny za doprowadzenie tego węzła do aktualności",
+        "error": "Błąd",
+        "errorDetailsTitle": "Kliknij, aby zobaczyć szczegóły błędu",
+        "errorDetails": "Szczegóły błędu",
+        "errorDialogTitle": "Szczegóły błędu dla węzła {{nodeTag}}"
+    },
+    "dialog": {
+        "close": "Zamknij"
+    },
+    "durationPicker": {
+        "days": "Dni",
+        "hours": "Godziny",
+        "minutes": "Minuty",
+        "seconds": "Sekundy"
+    },
+    "expandableList": {
+        "showMore_one": "Pokaż jeszcze {{count}}",
+        "showMore_few": "Pokaż jeszcze {{count}}",
+        "showMore_many": "Pokaż jeszcze {{count}}",
+        "showMore_other": "Pokaż jeszcze {{count}}"
+    },
+    "featureNotAvailable": {
+        "badge": "Funkcja niedostępna",
+        "inYourLicense": "Twoja bieżąca licencja nie obsługuje tej funkcji.<br/><a>Zmień plan na wyższy</a>, aby z niej korzystać."
+    },
+    "fileDropzone": {
+        "dropHere_single": "Upuść plik tutaj",
+        "dropHere_multiple": "Upuść pliki tutaj",
+        "tooManyFiles_one": "Maksymalna liczba przesyłanych plików: {{count}}",
+        "tooManyFiles_few": "Maksymalna liczba przesyłanych plików: {{count}}",
+        "tooManyFiles_many": "Maksymalna liczba przesyłanych plików: {{count}}",
+        "tooManyFiles_other": "Maksymalna liczba przesyłanych plików: {{count}}",
+        "unsupportedFiles": "Obsługiwane są tylko pliki {{extensions}}",
+        "tryAgain": "Spróbuj ponownie",
+        "dropOrBrowse_single": "Upuść plik tutaj lub <link>kliknij, aby przeglądać</link>",
+        "dropOrBrowse_multiple": "Upuść pliki tutaj lub <link>kliknij, aby przeglądać</link>",
+        "andMore_one": "i jeszcze {{count}}",
+        "andMore_few": "i jeszcze {{count}}",
+        "andMore_many": "i jeszcze {{count}}",
+        "andMore_other": "i jeszcze {{count}}",
+        "changeFile": "Zmień plik"
+    },
+    "fileUpload": {
+        "heading": "Załączniki",
+        "uploading": "Przesyłanie {{position}} z {{total}}",
+        "bytesProgress": "{{loaded}} z {{total}}",
+        "uploadedCount_one": "Przesłano: {{count}}",
+        "uploadedCount_few": "Przesłano: {{count}}",
+        "uploadedCount_many": "Przesłano: {{count}}",
+        "uploadedCount_other": "Przesłano: {{count}}",
+        "failedCount_one": "Niepowodzenia: {{count}}",
+        "failedCount_few": "Niepowodzenia: {{count}}",
+        "failedCount_many": "Niepowodzenia: {{count}}",
+        "failedCount_other": "Niepowodzenia: {{count}}",
+        "skippedCount_one": "Pominięto: {{count}}",
+        "skippedCount_few": "Pominięto: {{count}}",
+        "skippedCount_many": "Pominięto: {{count}}",
+        "skippedCount_other": "Pominięto: {{count}}",
+        "cancelledCount_one": "Anulowano: {{count}}",
+        "cancelledCount_few": "Anulowano: {{count}}",
+        "cancelledCount_many": "Anulowano: {{count}}",
+        "cancelledCount_other": "Anulowano: {{count}}",
+        "filesSummary_one": "{{formattedCount}} plik • {{size}}",
+        "filesSummary_few": "{{formattedCount}} pliki • {{size}}",
+        "filesSummary_many": "{{formattedCount}} plików • {{size}}",
+        "filesSummary_other": "{{formattedCount}} pliku • {{size}}",
+        "clearAll": "Wyczyść wszystko",
+        "remove": "Usuń {{name}}",
+        "cancelUpload": "Anuluj przesyłanie: {{name}}",
+        "uploadProgress": "Postęp przesyłania: {{name}}",
+        "status": {
+            "uploaded": "Przesłano",
+            "failed": "Niepowodzenie",
+            "cancelled": "Anulowano",
+            "skipped": "Pominięto, załącznik już istnieje"
+        },
+        "showAll_one": "Pokaż wszystkie pliki ({{count}})",
+        "showAll_few": "Pokaż wszystkie pliki ({{count}})",
+        "showAll_many": "Pokaż wszystkie pliki ({{count}})",
+        "showAll_other": "Pokaż wszystkie pliki ({{count}})"
+    },
+    "form": {
+        "hidePassword": "Ukryj hasło",
+        "showPassword": "Pokaż hasło",
+        "enterPath": "Wpisz ścieżkę"
+    },
+    "formCollectionsSelect": {
+        "selectedCollections": "Wybrane kolekcje",
+        "allCollections": "Wszystkie kolekcje",
+        "placeholder_creatable": "Wybierz kolekcję (lub wpisz nową kolekcję)",
+        "placeholder_existing": "Wybierz kolekcję",
+        "addAll": "Dodaj wszystkie",
+        "removeAll": "Usuń wszystkie",
+        "empty": "Nie wybrano żadnych kolekcji"
+    },
+    "formEncryption": {
+        "imageAlt": "Szyfrowanie",
+        "title": "Szyfrowanie danych w spoczynku",
+        "keyLabel": "Klucz (kodowanie Base64)",
+        "regenerateKey": "Wygeneruj klucz ponownie",
+        "copied": "Dane klucza szyfrowania zostały skopiowane do schowka",
+        "download": "Pobierz klucz szyfrowania",
+        "print": "Wydrukuj klucz szyfrowania",
+        "saveWarning": "Zapisz klucz w bezpiecznym miejscu. Nie będzie ponownie dostępny. Utrata tego klucza może oznaczać utratę dostępu do danych",
+        "qrCodeInfo": "To jest klucz szyfrowania w formacie kodu QR, który ułatwia skopiowanie go na urządzenie mobilne.",
+        "whatsThis": "co to jest?",
+        "savedConfirmation": "Klucz szyfrowania jest zapisany",
+        "invalidKey": "Klucz szyfrowania jest nieprawidłowy"
+    },
+    "licenseRestrictedBadge": {
+        "productionPlan": "Dostępne w planie Production",
+        "professionalOrAbove": "Dostępne w licencji Professional i wyższych",
+        "enterprise": "Dostępne w licencji Enterprise",
+        "enterpriseAi": "Dostępne w licencji RavenDB AI"
+    },
+    "licenseRestrictedMessage": {
+        "licensingOptions": "Opcje licencjonowania"
+    },
+    "loadError": {
+        "title": "Błąd wczytywania danych"
+    },
+    "loadingView": {
+        "loading": "Wczytywanie"
+    },
+    "locationDistribution": {
+        "seeDetails": "Zobacz szczegóły"
+    },
+    "locationSpecificDetails": {
+        "shard": "SHARD",
+        "shardAlt": "Numer sharda",
+        "node": "WĘZEŁ",
+        "nodeAlt": "Tag węzła"
+    },
+    "location": {
+        "node": "Węzeł {{nodeTag}}",
+        "orchestrator": "Orkiestrator",
+        "shard": "Shard {{shardNumber}}"
+    },
+    "namedProgress": {
+        "title_completed": "Przetworzono wszystko ({{processed}})",
+        "title_inProgress": "Przetworzono {{processed}} z {{total}} (pozostało: {{remaining}})"
+    },
+    "runScriptButton": {
+        "keys": {
+            "ctrl": "ctrl",
+            "enter": "enter"
+        }
+    },
+    "splashScreen": {
+        "loading": "Wczytywanie..."
+    }
+}

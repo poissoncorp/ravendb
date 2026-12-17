@@ -1,0 +1,33 @@
+{
+    "close": "Zamknij",
+    "samples": {
+        "title": "Przykładowe skrypty",
+        "assignCollection": "Przypisz kolekcję i zapisz dokument",
+        "mapAndPut": "Zmapuj i zapisz dokument",
+        "copyTitle": "Kopiuj przykładowy kod",
+        "copied": "Przykład został skopiowany do schowka"
+    },
+    "methods": {
+        "title": "Sygnatury metod",
+        "intro": "W skrypcie można używać następujących funkcji:",
+        "fullList": "Pełną listę znajdziesz w dokumentacji online RavenDB."
+    },
+    "functions": {
+        "documents": "Dokumenty:",
+        "load": "wczytuje dokument według identyfikatora",
+        "put": "zapisuje dokument o podanej nazwie i danych",
+        "del": "usuwa dokument według identyfikatora",
+        "counters": "Liczniki:",
+        "counter": "pobiera wartość licznika według dokumentu lub identyfikatora dokumentu",
+        "incrementCounter": "zwiększa licznik według dokumentu lub identyfikatora dokumentu",
+        "deleteCounter": "usuwa licznik według dokumentu lub identyfikatora dokumentu",
+        "timeSeries": "Szeregi czasowe:",
+        "timeSeriesGet": "pobiera wpisy szeregu czasowego",
+        "timeSeriesAppend": "dodaje nowy wpis do szeregu czasowego",
+        "timeSeriesDelete": "usuwa wpisy z szeregu czasowego",
+        "general": "Ogólne:",
+        "output": "wypisuje informacje debugowania podczas testowania",
+        "docsTitle": "Przejdź do dokumentacji funkcji skryptów",
+        "syntaxTutorial": "Samouczek składni"
+    }
+}

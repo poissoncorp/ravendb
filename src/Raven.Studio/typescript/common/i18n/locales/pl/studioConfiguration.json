@@ -1,0 +1,9 @@
+{
+    "environments": {
+        "none": "Brak",
+        "development": "Deweloperskie",
+        "testing": "Testowe",
+        "production": "Produkcyjne"
+    },
+    "defaultFont": "Domyślna"
+}

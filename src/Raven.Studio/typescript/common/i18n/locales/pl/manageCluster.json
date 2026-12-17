@@ -1,0 +1,96 @@
+{
+    "addNode": "Dodaj węzeł do klastra",
+    "bootstrapTitle": "Kliknij, aby zainicjalizować klaster",
+    "bootstrap": "Zainicjalizuj klaster",
+    "cores": {
+        "available": "Dostępne rdzenie:",
+        "assigned": "Przydzielone:",
+        "assignedTitle": "Łączna liczba przydzielonych rdzeni CPU",
+        "licensed": "Licencjonowane:",
+        "licensedTitle": "Łączna liczba rdzeni objętych licencją",
+        "cluster": "Klaster",
+        "clusterTitle": "Łączna liczba rdzeni w klastrze"
+    },
+    "term": "Kadencja:",
+    "passive": {
+        "state": "Uruchomiony serwer jest w <strong>stanie pasywnym</strong> i nie należy jeszcze do klastra.",
+        "bootstrapOptions": "Aby <strong>zainicjalizować klaster</strong>, możesz zrobić jedno z poniższych:",
+        "createDatabase": "Utwórz nową bazę danych",
+        "bootstrapCluster": "Zainicjalizuj klaster (zobacz przycisk powyżej)",
+        "addNode": "Dodaj kolejny węzeł (zobacz przycisk powyżej), dzięki czemu oba węzły będą należeć do klastra",
+        "registerLicense": "Zarejestruj licencję (jeśli jeszcze nie jest zarejestrowana) w <a target='_blank' href='{{aboutViewUrl}}'>widoku „O programie”</a>"
+    },
+    "node": {
+        "tag": "TAG",
+        "name": "Węzeł {{nodeTag}}",
+        "type": "TYP",
+        "promoteTitle": "Awansuj węzeł Watcher do roli Member lub Promotable",
+        "promote": "Awansuj",
+        "demoteTitle": "Zdegraduj węzeł klastra do roli Watcher",
+        "demote": "Zdegraduj",
+        "operations": "Operacje",
+        "toggleDropdown": "Rozwiń menu",
+        "reassignCores": "Zmień przydział rdzeni",
+        "stepDown": "Wycofaj węzeł Leader",
+        "forceTimeout": "Wymuś timeout",
+        "removeTitle": "Usuń węzeł z klastra",
+        "address": "ADRES",
+        "cores": "RDZENIE",
+        "assignedCoresLimitTitle": "Limit przydzielonych rdzeni CPU",
+        "totalCoresTitle": "Łączna liczba rdzeni CPU",
+        "memory": "PAMIĘĆ",
+        "memoryInGb": "{{value}} GB",
+        "installedMemoryTitle": "Łączna ilość pamięci zainstalowanej na maszynie",
+        "version": "WERSJA",
+        "versionTitle": "Wersja serwera zainstalowana na tym węźle: {{version}}",
+        "os": "SYSTEM",
+        "error": "Błąd: {{error}}",
+        "showDetails": "Pokaż szczegóły",
+        "errorDetailsTitle": "Szczegóły błędu. Węzeł: {{nodeTag}}"
+    },
+    "confirm": {
+        "title": "Na pewno?",
+        "promote": "Awansować bieżący węzeł do roli Member lub Promotable?",
+        "promoteButton": "Tak, awansuj",
+        "demote": "Zdegradować bieżący węzeł do roli Watcher?",
+        "demoteButton": "Tak, zdegraduj",
+        "stepDown": "Wycofać bieżący węzeł Leader z roli?",
+        "stepDownButton": "Wycofaj",
+        "remove": "Usunąć {{serverUrl}} z klastra?",
+        "removeButton": "Usuń",
+        "forceTimeout": "Wymusić timeout oczekiwania na węzeł Leader?",
+        "forceTimeoutButton": "Tak, wymuś"
+    },
+    "topology": {
+        "title": "Topologia klastra",
+        "clusterDebugTitle": "Przejdź do widoku debugowania klastra",
+        "clusterDebug": "Debugowanie klastra",
+        "guideTitle": "Przejdź do dokumentacji widoku klastra",
+        "guide": "Przewodnik po klastrze"
+    },
+    "legend": {
+        "title": "LEGENDA:",
+        "nodeType": "TYP WĘZŁA",
+        "connectionStatus": "STATUS POŁĄCZENIA",
+        "activeConnection": "Połączenie aktywne",
+        "brokenConnection": "Połączenie przerwane"
+    },
+    "nodeTypes": {
+        "leader": "Leader",
+        "watcher": "Watcher",
+        "member": "Member",
+        "promotable": "Promotable"
+    },
+    "assignCores": {
+        "close": "Zamknij",
+        "title": "Wpisz liczbę rdzeni, których może używać węzeł {{nodeTag}}",
+        "maxCores": "Maksymalna liczba rdzeni:",
+        "maxCoresPlaceholder": "Maksymalna liczba używanych rdzeni",
+        "utilizedCores": "Używane rdzenie:",
+        "availableCores": "Dostępne rdzenie na węźle:",
+        "warning_one": "Z limitu licencji klastra zostanie pobrany maksymalnie {{count}} rdzeń",
+        "warning_few": "Z limitu licencji klastra zostaną pobrane maksymalnie {{count}} rdzenie",
+        "warning_many": "Z limitu licencji klastra zostanie pobranych maksymalnie {{count}} rdzeni",
+        "warning_other": "Z limitu licencji klastra zostanie pobrane maksymalnie {{count}} rdzenia"
+    }
+}

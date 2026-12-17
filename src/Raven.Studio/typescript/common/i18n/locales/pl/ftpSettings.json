@@ -1,0 +1,14 @@
+{
+    "host": "Host",
+    "userName": "Nazwa użytkownika",
+    "password": "Hasło",
+    "viewHiddenCharactersTitle": "Pokaż ukryte znaki",
+    "hideCharactersTitle": "Ukryj znaki",
+    "certificate": "Certyfikat",
+    "certificateLoaded": "<certificate>",
+    "selectFile": "Wybierz plik...",
+    "browse": "Przeglądaj",
+    "validation": {
+        "urlProtocol": "Adres URL musi zaczynać się od ftp:// lub ftps://"
+    }
+}

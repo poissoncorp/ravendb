@@ -1,0 +1,33 @@
+{
+  "title": "Identities",
+  "addButton": "Dodaj wartość identity",
+  "loadError": "Nie udało się wczytać wartości identity",
+  "columns": {
+    "prefix": "Prefiks ID dokumentu",
+    "latestValue": "Ostatnia wartość",
+    "edit": "Edytuj",
+    "editTitle": "Edytuj ustawienia wartości identity"
+  },
+  "modal": {
+    "title_new": "Dodaj wartość identity",
+    "title_edit": "Edycja wartości identity",
+    "prefixLabel": "Prefiks",
+    "prefixPlaceholder": "Wpisz prefiks ID dokumentu",
+    "valueLabel": "Wartość",
+    "valuePlaceholder": "Wpisz wartość identity",
+    "separatorInfo": "Obowiązujący separator wartości identity w konfiguracji to:",
+    "nextDocumentInfo": "Następny dokument utworzony z prefiksem „<strong>{{prefix}}|</strong>” otrzyma ID: „<code>{{prefix}}{{separator}}{{nextValue}}</code>”",
+    "prefixExample": "<Prefix>",
+    "nextValueExample": "<Wartość + 1>",
+    "close": "Zamknij",
+    "saveButton": "Zapisz wartość identity"
+  },
+  "about": {
+    "identity": "<strong>Wartość identity</strong> to unikalne ID dokumentu w bazie danych. Serwer generuje ją, gdy do żądanego ID dokumentu dodano przy tworzeniu sufiks z pionową kreską.",
+    "composition": "Identyfikator typu identity składa się z nazwy kolekcji i liczby, która rośnie przy każdym utworzeniu dokumentu.",
+    "inThisView": "Ten widok pokazuje <strong>ostatnie wartości identity</strong> dla wszystkich kolekcji w bazie danych.<br/> Możesz ustawić nową wartość lub zmienić istniejącą dla kolekcji.",
+    "prefixColumn": "Kolumna <strong>„Prefiks ID dokumentu”</strong>:<br/>Pokazuje nazwę kolekcji, dla której na serwerze ustawiono wartość identity.",
+    "latestValueColumn": "Kolumna <strong>„Ostatnia wartość”</strong>:<br/>Pokazuje ostatni numer identity ustawiony na serwerze dla każdej kolekcji.<br/>Następny ID utworzony dla kolekcji użyje ostatniego numeru zwiększonego o 1 jako wartości w wygenerowanym ID dokumentu.",
+    "docsLink": "Docs - Identities"
+  }
+}

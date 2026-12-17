@@ -1,0 +1,15 @@
+{
+  "title_all": "Usunąć błędy WSZYSTKICH indeksów?",
+  "title_single": "Usunąć błędy indeksu?",
+  "title_multiple": "Usunąć błędy indeksów?",
+  "subTitle_all": "Błędy zostaną usunięte dla WSZYSTKICH indeksów",
+  "subTitle_single": "Usuwasz błędy tego indeksu:",
+  "subTitleMultiple_one": "Usuwasz błędy <strong>{{count}}</strong> indeksu:",
+  "subTitleMultiple_few": "Usuwasz błędy <strong>{{count}}</strong> indeksów:",
+  "subTitleMultiple_many": "Usuwasz błędy <strong>{{count}}</strong> indeksów:",
+  "subTitleMultiple_other": "Usuwasz błędy <strong>{{count}}</strong> indeksów:",
+  "errorStateInfo": "Usunięcie bieżących błędów indeksowania nie zmienia stanu indeksu:<br />indeks w stanie „Error” nie wróci do stanu „Normal”.",
+  "clearButton": "Usuń błędy indeksów",
+  "clearSucceeded": "Usunięto błędy indeksowania.",
+  "clearFailed": "Nie udało się usunąć błędów indeksów (niepowodzenia: {{failed}} z {{total}})"
+}

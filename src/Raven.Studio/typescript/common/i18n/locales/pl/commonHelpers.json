@@ -1,0 +1,18 @@
+{
+    "confirm": {
+        "no": "Nie",
+        "yes": "Tak"
+    },
+    "documentFetchFailed": "Nie udało się pobrać dokumentu: {{id}}",
+    "progress": {
+        "overall": "Postęp całkowity",
+        "timeLeft": "Szacowany pozostały czas: {{duration}}",
+        "timeLeft_withRate": "Szacowany pozostały czas: {{duration}} ({{rate}} / s)",
+        "processedAll": "Przetworzono wszystko ({{total}})",
+        "processed": "Przetworzono {{processed}} z {{total}} (pozostało: {{left}})"
+    },
+    "sqlSyntax": {
+        "example": "Przykład: <code>{{connectionString}}</code>",
+        "moreExamples": "Więcej przykładów znajdziesz w <a>pełnym opisie składni</a>"
+    }
+}

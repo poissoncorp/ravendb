@@ -1,0 +1,10 @@
+{
+    "title": "Odtwarzanie poleceń transakcji",
+    "databaseName": "Nazwa bazy danych",
+    "selectDatabase": "Wybierz bazę danych",
+    "inputFile": "Plik wejściowy",
+    "selectFile": "Wybierz plik...",
+    "browse": "Przeglądaj",
+    "startReplay": "Rozpocznij odtwarzanie",
+    "nextTaskIdFailed": "Nie udało się pobrać identyfikatora następnego zadania."
+}

@@ -1,5 +1,18 @@
 {
     "heading": "Licencjonowanie",
     "description_plans": "Zobacz, które plany obejmują tę funkcję i inne ciekawe możliwości",
-    "description_quill": "Zobacz, jakie funkcje obejmuje ta licencja"
+    "description_quill": "Zobacz, jakie funkcje obejmuje ta licencja",
+    "modalTitle_plans": "Porównanie licencji",
+    "modalTitle_quill": "Funkcje licencji",
+    "developerLicenseInfo": "Jeśli tworzysz aplikację, możesz przetestować tę i wiele innych funkcji w ramach bezpłatnej <a>licencji Developer <icon/></a>",
+    "noLicense": "Nie wykryto licencji.<br/>Korzystasz z RavenDB na <strong>licencji AGPL v3</strong>.<br/>Obowiązują ograniczenia funkcji licencji Community.",
+    "developerInfo": "Licencja Developer udostępnia <strong>funkcje licencji Enterprise</strong>, ale <strong>nie można jej używać komercyjnie</strong>.",
+    "seeDetails": "Zobacz szczegóły",
+    "cloudOnDemand": "Tę funkcję możesz włączyć w portalu RavenDB Cloud lub po kontakcie z pomocą techniczną.",
+    "defaultValue": "Wartość domyślna dla Twojej licencji to {{value}}.",
+    "current": "Bieżąca",
+    "getLicense": "Uzyskaj licencję",
+    "close": "Zamknij",
+    "cloudPricing": "Cennik Cloud",
+    "seeFullComparison": "Zobacz pełne porównanie"
 }

@@ -1,0 +1,30 @@
+{
+    "title": "Sortery całego serwera",
+    "testInfo": "Aby przetestować sortery całego serwera, przejdź do widoku sorterów w wybranej bazie danych",
+    "addButton": "Dodaj sorter całego serwera",
+    "heading": "Sortery całego serwera",
+    "loadError": "Nie udało się wczytać sorterów",
+    "empty": "Nie zdefiniowano sorterów całego serwera",
+    "item": {
+        "newNameFallback": "Nazwa nowego sortera",
+        "saveButton": "Zapisz zmiany",
+        "discardButton": "Odrzuć",
+        "nameLabel": "Nazwa",
+        "namePlaceholder": "Wpisz nazwę sortera",
+        "loadFromFile": "Wczytaj z pliku"
+    },
+    "about": {
+        "sorters": "<strong>Sorter</strong> pozwala określić, w jakiej kolejności dokumenty będą uporządkowane w wynikach zapytania,<br/>zgodnie z Twoimi wymaganiami.",
+        "inThisView": "<strong>W tym widoku</strong> możesz dodawać własne sortery:",
+        "allDatabasesItem": "Sortery dodane tutaj można używać w zapytaniach we WSZYSTKICH bazach danych w klastrze.",
+        "coraxItem": "Uwaga: sortery nie są obsługiwane w zapytaniach do indeksów Corax.",
+        "provideCode": "Wpisz kod <code>C#</code> w edytorze lub wczytaj go z pliku:",
+        "nameItem": "Nazwa sortera musi być taka sama jak nazwa klasy sortera w kodzie.",
+        "inheritItem": "Dziedzicz po <code>Lucene.Net.Search.FieldComparator</code>",
+        "compilableItem": "Kod musi się kompilować i zawierać wszystkie potrzebne instrukcje <code>using</code>.",
+        "docsLink": "Dokumentacja - Sortery"
+    },
+    "featureAvailability": {
+        "serverWide": "Sortery całego serwera"
+    }
+}

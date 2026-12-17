@@ -1,0 +1,42 @@
+{
+  "restoreDatabase": {
+    "title": "Przejdź do tworzenia nowej bazy danych z kopii zapasowej",
+    "button": "Przywróć bazę danych z kopii zapasowej"
+  },
+  "about": {
+    "backups": "<strong>Kopie zapasowe</strong> zapisują Twoje dane w określonym momencie i pozwalają przywrócić bazę danych do tego momentu.",
+    "viewEnablesCreating": "Ten widok umożliwia utworzenie:",
+    "manualBackup": "<strong>Ręcznej kopii zapasowej</strong><br/>Jednorazowej kopii zapasowej tej bazy danych.",
+    "periodicBackups": "<strong>Okresowych kopii zapasowych</strong><br/>Zadania ciągłego, które automatycznie tworzy okresowe kopie zapasowe tej bazy danych według zdefiniowanego harmonogramu.",
+    "docsLink": "Dokumentacja - Kopie zapasowe"
+  },
+  "manualBackup": {
+    "heading": "Ręczna kopia zapasowa",
+    "createTitle": "Utwórz kopię zapasową bazy danych teraz",
+    "create": "Utwórz kopię zapasową",
+    "loadError": "Nie udało się wczytać danych: {{message}}",
+    "empty": "Nie utworzono ręcznej kopii zapasowej",
+    "neverBackedUp": "Brak kopii zapasowej",
+    "recentBackup": "Ostatnia kopia zapasowa",
+    "type": "Typ",
+    "backupType_Backup": "Kopia zapasowa",
+    "backupType_Snapshot": "Snapshot",
+    "destinations": "Miejsca docelowe",
+    "destinationLocal": "Lokalnie",
+    "noDestinations": "Nie zdefiniowano miejsc docelowych",
+    "encrypted": "Kopia zapasowa jest zaszyfrowana",
+    "notEncrypted": "Kopia zapasowa nie jest zaszyfrowana",
+    "nodeTitle": "Węzeł klastra, który utworzył tę kopię zapasową"
+  },
+  "periodicBackup": {
+    "serverWideTasksTitle": "Przejdź do widoku zadań ogólnoserwerowych",
+    "serverWideTasksLink": "Przejdź do widoku zadań ogólnoserwerowych",
+    "heading_one": "Okresowa kopia zapasowa ({{count}})",
+    "heading_few": "Okresowe kopie zapasowe ({{count}})",
+    "heading_many": "Okresowe kopie zapasowe ({{count}})",
+    "heading_other": "Okresowe kopie zapasowe ({{count}})",
+    "createTitle": "Utwórz ciągłe zadanie okresowej kopii zapasowej",
+    "create": "Utwórz okresową kopię zapasową",
+    "empty": "Nie utworzono zadań okresowych kopii zapasowych"
+  }
+}

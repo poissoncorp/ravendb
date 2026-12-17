@@ -1,0 +1,25 @@
+{
+    "filterPlaceholder": "Filtruj według nazwy indeksu lub zapytania",
+    "databasesSelector": {
+        "nSelected": " wybranych baz danych",
+        "allSelected": "Wszystkie bazy danych"
+    },
+    "monitoring": "Monitorowanie (tail -f)",
+    "columns": {
+        "abort": "Przerwij",
+        "abortTitle": "Przerwij to zapytanie",
+        "databaseName": "Nazwa bazy danych",
+        "indexName": "Nazwa indeksu",
+        "duration": "Czas trwania",
+        "streaming": "Strumieniowanie",
+        "query": "Zapytanie",
+        "details": "Szczegóły"
+    },
+    "durationMs": "{{duration}} ms",
+    "empty": "Brak uruchomionych zapytań.",
+    "abortConfirm": {
+        "title": "Przerwać zapytanie?",
+        "message": "Przerwać zapytanie dla indeksu: {{indexName}}?"
+    },
+    "aborting": "Przerywanie zapytania"
+}

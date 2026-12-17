@@ -1,0 +1,12 @@
+{
+    "toggleLabel_one": "{{title}} (aktywne: {{count}})",
+    "toggleLabel_few": "{{title}} (aktywne: {{count}})",
+    "toggleLabel_many": "{{title}} (aktywne: {{count}})",
+    "toggleLabel_other": "{{title}} (aktywne: {{count}})",
+    "title": "Filtry",
+    "clear": "Wyczyść",
+    "categoryActive": "(aktywne)",
+    "changeFilter": "Zmień filtr „{{category}}”",
+    "clearFilter": "Wyczyść filtr „{{category}}”",
+    "backToFilters": "Wróć do filtrów"
+}

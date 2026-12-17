@@ -1,0 +1,8 @@
+{
+    "deleteConfirm": "Zamierzasz <span>usunąć</span> następujący sorter:",
+    "deleteConfirm_serverWide": "Zamierzasz <span>usunąć</span> następujący sorter dla całego serwera:",
+    "validation": {
+        "nameTaken": "Sorter o tej nazwie już istnieje",
+        "classNameMismatch": "Nazwa klasy musi być taka sama jak nazwa sortera powyżej"
+    }
+}

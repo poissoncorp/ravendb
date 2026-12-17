@@ -1,0 +1,28 @@
+{
+    "filterPlaceholder": "Filtruj indeksy",
+    "filterTitle": "Filtruj indeksy (Alt+/)",
+    "expandTitle": "Rozwiń szczegóły statystyk IO indeksów",
+    "expand": "Rozwiń",
+    "collapseTitle": "Zwiń szczegóły statystyk IO indeksów",
+    "collapse": "Zwiń",
+    "exportTitle": "Eksportuj bieżący wykres statystyk IO do pliku",
+    "export": "Eksportuj",
+    "import": "Importuj",
+    "importTitle": "Importuj plik wykresu statystyk IO",
+    "legend": {
+        "compression": "Kompresja",
+        "journalWrite": "Zapis do journala",
+        "dataFlush": "Opróżnianie danych",
+        "dataSync": "Synchronizacja danych"
+    },
+    "bufferUsage": "Użycie bufora danych: {{usage}}%",
+    "bufferFull": "Bufor danych jest pełny, wyczyść dane wykresu, aby kontynuować",
+    "clearSelection": "Wyczyść zaznaczenie",
+    "closeImportTitle": "Wróć do aktualnie wybranego wykresu statystyk IO",
+    "closeImport": "Zamknij import ({{fileName}})",
+    "monitoring": "Monitorowanie (tail -f)",
+    "clearGraph": "Wyczyść wykres",
+    "noData": "Brak danych.",
+    "loading": "Wczytywanie ...",
+    "connecting": "Próba połączenia"
+}

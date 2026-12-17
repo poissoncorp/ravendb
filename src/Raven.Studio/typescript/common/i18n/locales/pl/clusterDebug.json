@@ -1,0 +1,84 @@
+{
+    "title": "Debugowanie klastra",
+    "about": {
+        "intro": "Ten widok pokazuje stan logu poleceń Raft i jego wpisy dla każdego węzła w klastrze.",
+        "summary": "<strong>Podsumowanie</strong>:<br/>Statystyki logu poleceń Raft dla każdego węzła oraz stan połączenia węzła z pozostałymi węzłami klastra.",
+        "logEntries": "<strong>Wpisy logu</strong>:<br/>Wszystkie wpisy logu każdego węzła. Każdy wpis to polecenie Raft dołączone do logu, wraz z jego statusem. Rozmiar 0 oznacza, że dla polecenia wykonano commit na węźle."
+    },
+    "globalInfo": {
+        "term": "Kadencja",
+        "clusterVersion": "Wersja klastra"
+    },
+    "node": "Węzeł {{nodeTag}}",
+    "currentNode": "Bieżący",
+    "summary": {
+        "heading": "Podsumowanie",
+        "rawJsonTitle": "Zobacz surowe informacje i wpisy logu Raft (JSON)",
+        "rolePhase": "Rola / faza",
+        "rolePhaseInfo": {
+            "role": "Rola węzła:<br/>(<i>Leader, Follower, Candidate lub Passive</i>).",
+            "phase": "Węzły Follower pokazują też bieżącą fazę:<br/>(<i>Initial, Negotiation, Snapshot lub Steady</i>)."
+        },
+        "unableToConnect": "Brak połączenia",
+        "connectionIssue": "Problem z połączeniem z węzłem <icon/> {{nodeTag}}",
+        "installingSnapshot": "{{role}} / Instalowanie snapshotu",
+        "viewDetails": "Pokaż szczegóły",
+        "snapshotDialogTitle": "Postęp instalacji snapshotu klastra dla węzła: {{nodeTag}}",
+        "progress": "Postęp",
+        "progressInfo": "Odsetek poleceń Raft, dla których wykonano commit na węźle, w stosunku do wszystkich poleceń w logu.",
+        "firstEntryIndex": "Indeks pierwszego wpisu: <strong>{{index}}</strong>",
+        "lastCommitIndexDetail": "Indeks ostatniego commita: <strong>{{index}}</strong>",
+        "lastLogEntryIndex": "Indeks ostatniego wpisu logu: <strong>{{index}}</strong>",
+        "queueSize": "Rozmiar kolejki",
+        "queueSizeInfo": "Liczba poleceń Raft, które czekają na commit na węźle.",
+        "lastCommitIndex": "Indeks ostatniego commita",
+        "lastCommitIndexInfo": "Indeks ostatniego polecenia Raft, dla którego wykonano commit na węźle.",
+        "warning": "Ostrzeżenie:",
+        "noCommits": "Brak commitów od ponad 2 minut",
+        "lastCommittedDate": "Data ostatniego commita",
+        "lastCommittedDateInfo": "Czas commita ostatniego polecenia Raft na węźle.",
+        "notAvailable": "b/d",
+        "lastAppendDate": "Data ostatniego dołączenia",
+        "lastAppendDateInfo": "Czas dołączenia ostatniego polecenia do logu Raft.",
+        "localVersion": "Wersja lokalna",
+        "localVersionInfo": {
+            "commandId": "Każde polecenie Raft ma przypisany numer identyfikacyjny (to nie jest indeks w logu). Nowsze wersje RavenDB mogą wprowadzać polecenia o wyższych numerach wersji, które są nieznane węzłom działającym na starszych wersjach.",
+            "highestVersion": "Ta wartość to najwyższy numer wersji polecenia Raft znany węzłowi."
+        },
+        "connection": "Połączenie",
+        "connectionInfo": "Stan połączenia węzła z pozostałymi węzłami klastra.",
+        "connectionDetailsTitle": "Kliknij, aby zobaczyć szczegóły połączenia",
+        "connectionDialogTitle": "Szczegóły połączenia",
+        "criticalError": "Błąd krytyczny klastra",
+        "viewError": "Pokaż błąd",
+        "goToNode": "Przejdź do węzła {{nodeTag}}, aby zobaczyć szczegóły błędu",
+        "criticalErrorNotFound": "Nie znaleziono alertu o błędzie krytycznym"
+    },
+    "snapshotInstallation": {
+        "time": "Czas",
+        "message": "Komunikat"
+    },
+    "entries": {
+        "heading": "Wpisy logu",
+        "columns": {
+            "preview": "Podgląd",
+            "previewTitle": "Pokaż podgląd wpisu",
+            "index": "Indeks",
+            "commandType": "Typ polecenia",
+            "created": "Utworzono",
+            "size": "Rozmiar",
+            "term": "Kadencja",
+            "status": "Status",
+            "statusCommitted": "Commit wykonany",
+            "statusAppended": "Dołączony",
+            "deleteTitle": "Usuń wpis logu"
+        },
+        "previewDialogTitle": "Wpis logu klastra",
+        "deleteConfirm": {
+            "title": "Usunąć wpis logu?",
+            "confirmText": "Rozumiem ryzyko, usuń",
+            "message": "Za chwilę zostanie usunięty wpis logu o indeksie <code>{{index}}</code>.",
+            "warning": "Usunięcie wpisu z logu poleceń Raft może prowadzić do niespójności danych i niestabilności klastra. Jeśli wszystkie węzły są połączone i nie ma błędów sieci, to polecenie Raft zostanie usunięte ze WSZYSTKICH węzłów klastra. Zachowaj ostrożność."
+        }
+    }
+}

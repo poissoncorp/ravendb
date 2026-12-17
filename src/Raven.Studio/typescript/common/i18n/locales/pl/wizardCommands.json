@@ -1,0 +1,13 @@
+{
+    "checkDomainAvailabilityFailed": "Nie udało się sprawdzić dostępności domeny",
+    "claimDomainFailed": "Nie udało się uzyskać informacji o domenie",
+    "configureClusterNodeFailed": "Nie udało się skonfigurować węzła klastra",
+    "extractNodesInfoFailed": "Nie udało się pobrać parametrów konfiguracji",
+    "finishSetupFailed": "Nie udało się zapisać konfiguracji",
+    "getIpsInfoFailed": "Nie udało się pobrać informacji o adresach IP",
+    "getSetupLocalNodeIpsFailed": "Nie udało się pobrać adresów IP węzłów konfiguracji",
+    "getSetupParametersFailed": "Nie udało się pobrać parametrów konfiguracji",
+    "listHostsForCertificateFailed": "Nie udało się pobrać nazw CN z certyfikatu",
+    "loadAgreementFailed": "Nie udało się wczytać umowy Let's Encrypt",
+    "registrationInfoFailed": "Nie udało się dokończyć rejestracji domeny"
+}

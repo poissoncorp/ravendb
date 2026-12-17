@@ -1,0 +1,19 @@
+{
+    "about": {
+        "intro": "W tym widoku możesz zarządzać zadaniami AI - <br/>tworzyć nowe, edytować istniejące lub usuwać je w razie potrzeby.",
+        "genAi": {
+            "heading": "<strong>Zadania GenAI</strong>:",
+            "enrichDocuments": "Używaj dużych modeli językowych (LLM) do analizowania i wzbogacania dokumentów.",
+            "updateDocuments": "Automatycznie aktualizuj dokumenty lub twórz nowe na podstawie treści wygenerowanej przez AI."
+        },
+        "embeddings": {
+            "heading": "<strong>Zadania generowania embeddingów</strong>:",
+            "extractText": "Wyodrębnij tekst z dokumentów,",
+            "generateEmbeddings": "Połącz się z usługą AI, aby wygenerować z tego tekstu embeddingi,",
+            "saveEmbeddings": "Zapisz wygenerowane embeddingi w osobnych kolekcjach w bazie danych.",
+            "vectorSearch": "Używaj embeddingów do wykonywania zapytań wyszukiwania wektorowego."
+        },
+        "genAiDocsLink": "Dokumentacja - Przegląd zadań GenAI",
+        "embeddingsDocsLink": "Dokumentacja - Przegląd generowania embeddingów"
+    }
+}

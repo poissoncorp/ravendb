@@ -1,0 +1,80 @@
+{
+    "title": "Szeregi czasowe",
+    "about": {
+        "intro": "W tym widoku możesz dodać <strong>konfigurację szeregów czasowych dla każdej kolekcji</strong>, aby łatwiej zarządzać dużą ilością gromadzonych danych szeregów czasowych.",
+        "configurablePerCollection": "Dla każdej kolekcji można skonfigurować:",
+        "rollupPolicies": "<strong>Zasady rollup</strong>:<br/>=> Zdefiniuj zasadę rollup, aby agregować dane szeregów czasowych do mniejszych, podsumowanych zbiorów danych zwanych <strong>rollupami</strong>. Każdy wpis w szeregu czasowym rollup jest podsumowaniem danych z określonego przedziału oryginalnego szeregu czasowego.<br/>=> Można zdefiniować wiele zasad rollup, z których każda agreguje poprzedni szereg rollup. Zmniejsza to szczegółowość danych surowych i może ułatwić analizę.<br/>=> Wpisy rollup nie są tworzone dla szeregów czasowych, których wpisy mają więcej niż 5 wartości (nawet jeśli zasada jest zdefiniowana).",
+        "retentionPeriods": "<strong>Okresy retencji</strong>:<br/>Okres retencji można zdefiniować zarówno dla surowych wpisów danych, jak i dla każdej zasady rollup. Wpisy szeregu czasowego starsze niż ten okres zostaną usunięte.",
+        "namedValues": "<strong>Nazwane wartości</strong>:<br/>Każdy wpis szeregu czasowego ma określony timestamp i zestaw do 32 wartości danych. Każdej wartości we wpisie można nadać znaczącą nazwę.",
+        "applying": "Stosowanie konfiguracji:",
+        "policyCheckFrequency": "Pamiętaj o ustawieniu <strong>częstotliwości sprawdzania zasad</strong>, ponieważ serwer wykonuje zdefiniowane zasady rollup i retencji tylko o zaplanowanych porach.",
+        "enableOrDisable": "Każdą konfigurację dla kolekcji można włączyć lub wyłączyć.",
+        "appliesToCollection": "Konfiguracja dotyczy wszystkich danych szeregów czasowych wszystkich dokumentów w danej kolekcji. Zawartość rollupów można zobaczyć w widoku dokumentu.",
+        "docsLink": "Dokumentacja - Szeregi czasowe"
+    },
+    "featureAvailability": {
+        "rollupsAndRetention": "Rollupy i retencja"
+    },
+    "toolbar": {
+        "selectAllTitle": "Zaznacz wszystko lub nic",
+        "selectionLabel": "Zaznaczenie",
+        "setStatus": "Ustaw status",
+        "toggleDropdown": "Przełącz listę rozwijaną",
+        "enableTitle": "Włącz konfigurację szeregów czasowych dla tej kolekcji",
+        "disableTitle": "Wyłącz konfigurację szeregów czasowych dla tej kolekcji",
+        "saveTitle": "Zapisz zmiany"
+    },
+    "enable": "Włącz",
+    "disable": "Wyłącz",
+    "policyCheckFrequency": "Częstotliwość sprawdzania zasad",
+    "empty": "Nie utworzono konfiguracji dla poszczególnych kolekcji.",
+    "addConfiguration": "Dodaj konfigurację dla kolekcji",
+    "pickItemToEdit": "Dodaj nową<br/>lub edytuj istniejącą",
+    "rawData": "Dane surowe",
+    "edit": {
+        "collectionLabel": "Kolekcja",
+        "collectionPlaceholder": "Wybierz kolekcję",
+        "enableRetention": "Włącz retencję",
+        "rollupPolicies": "Zasady rollup",
+        "policyNameLabel": "Nazwa zasady",
+        "policyNamePlaceholder": "Wpisz nazwę zasady",
+        "deletePolicyTitle": "Usuń tę zasadę",
+        "aggregationTimeLabel": "Czas agregacji",
+        "groupEvery": "Grupuj co:",
+        "addPolicy": "Dodaj zasadę",
+        "namedValues": "Nazwane wartości",
+        "timeSeriesNameLabel": "Nazwa szeregu czasowego",
+        "valuesNamesLabel": "Nazwy wartości",
+        "timeSeriesNamePlaceholder": "Wpisz nazwę szeregu czasowego",
+        "deleteEntryTitle": "Usuń ten wpis",
+        "valueNamePlaceholder": "Wpisz nazwę",
+        "addName": "Dodaj nazwę",
+        "addNamedValues": "Dodaj nazwane wartości",
+        "applyButton_add": "Dodaj",
+        "applyButton_update": "Aktualizuj",
+        "retentionTimeLabel": "Czas retencji",
+        "keepDataFor": "przechowuj dane przez:"
+    },
+    "rollupPoliciesInfo": {
+        "newTimeSeries": "Każda zdefiniowana zasada rollup tworzy <strong>nowy szereg czasowy</strong>.<br/>Jego nazwa ma postać <code>&lt;Raw-data-time-series-name&gt;@&lt;Rollup-policy-name&gt;</code>",
+        "entryValues": "Każdy wpis w takim automatycznie generowanym szeregu czasowym ma następujące wartości:<br/><i>First, Last, Min, Max, Sum, Count</i> (dla każdej oryginalnej wartości surowej)<br/>czyli dane zagregowane <strong>wyłącznie na podstawie przedziału agregacji zdefiniowanego w zasadzie!</strong>",
+        "inputData": "Dane generowane przez pierwszą zasadę rollup powstają z surowych danych szeregu czasowego.<br/>Dalej danymi wejściowymi każdej kolejnej zasady są dane wygenerowane przez poprzednią.",
+        "important": "<strong>Ważne</strong>:<br/>Wpisy rollup nie są tworzone dla szeregów czasowych, których wpisy mają więcej niż 5 wartości!<br/>(nawet jeśli zasada jest zdefiniowana)"
+    },
+    "namedValuesInfo": {
+        "associate": "<strong>Powiąż nazwy z wartościami szeregu czasowego</strong>.",
+        "defaultName": "Domyślną nazwą wartości jest jej pozycja (np. <code>Value #0</code>)<br/>Zamiast tego nazwy wartości można dostosować.",
+        "example": "<strong>Na przykład</strong>: jeśli szereg czasowy śledzi dane giełdowe,<br/>można przypisać nazwy: Otwarcie, Zamknięcie, Maksimum, Minimum, Wolumen."
+    },
+    "item": {
+        "state_enabled": "włączona",
+        "state_disabled": "wyłączona",
+        "editTitle": "Edytuj konfigurację",
+        "deleteTitle": "Usuń konfigurację",
+        "retention": "Retencja:",
+        "keepForever": "Przechowuj bezterminowo",
+        "aggregation": "Agregacja:",
+        "namedValues": "Nazwane wartości:"
+    },
+    "saved": "Konfiguracja szeregów czasowych została zapisana"
+}

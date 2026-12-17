@@ -1,0 +1,10 @@
+{
+    "close": "Zamknij",
+    "title": "Wybierz motyw interfejsu:",
+    "themes": {
+        "dark": "Ciemny",
+        "classic": "Klasyczny",
+        "blue": "Niebieski",
+        "light": "Jasny"
+    }
+}

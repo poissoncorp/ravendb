@@ -1,0 +1,45 @@
+{
+    "title": "Konfiguracja klienta dla całego serwera",
+    "loadError": "Nie udało się wczytać konfiguracji klienta dla całego serwera",
+    "identityPartsSeparator": {
+        "label": "Separator części identyfikatora",
+        "info": "Ustaw domyślny separator dla automatycznie generowanych identyfikatorów dokumentów (<i>Identity</i>, <i>HiLo</i> i <i>Server-side</i>).<br/>Możesz użyć dowolnego znaku oprócz <code>'|'</code> (pionowa kreska).",
+        "placeholder": "'/' (domyślnie)"
+    },
+    "maximumNumberOfRequests": {
+        "label": "Maksymalna liczba żądań na sesję",
+        "info": "Ustaw tę liczbę, aby ograniczyć liczbę żądań (<code>Reads</code> i <code>Writes</code>) na sesję w API klienta.",
+        "placeholder": "30 (domyślnie)"
+    },
+    "loadBalancing": {
+        "heading": "Równoważenie obciążenia żądań klienta",
+        "tutorialTitle": "Przejdź do dokumentacji",
+        "tutorialLink": "Samouczek o równoważeniu obciążenia"
+    },
+    "loadBalanceBehavior": {
+        "label": "Sposób równoważenia obciążenia",
+        "info": "Ustaw metodę równoważenia obciążenia dla żądań <strong>odczytu</strong> i <strong>zapisu</strong>.",
+        "noneItem": "<code>None</code><br/>Dla żądań <strong>odczytu</strong> węzeł docelowy klienta zależy od konfiguracji sposobu równoważenia odczytu.<br/>Żądania <strong>zapisu</strong> są wysyłane do węzła preferowanego.",
+        "sessionContextItem": "<code>Use session context</code><br/>Wszystkie żądania <strong>odczytu i zapisu</strong> sesji o tym samym kontekście są kierowane do tego samego węzła.<br/>Kontekst sesji jest haszowany z ciągu kontekstu (podawanego przez klienta) i opcjonalnej wartości seed."
+    },
+    "seed": {
+        "label": "Seed",
+        "info": "Opcjonalna wartość seed.<br/>Używana przy haszowaniu kontekstu sesji.",
+        "placeholder": "0 (domyślnie)"
+    },
+    "readBalanceBehavior": {
+        "label": "Sposób równoważenia odczytu",
+        "info": "Ustaw metodę równoważenia odczytu, której klient użyje przy dostępie do węzła w żądaniach <code>Read</code>.<br/>Żądania <code>Write</code> są wysyłane do węzła preferowanego."
+    },
+    "about": {
+        "thisView": "To jest widok <strong>konfiguracji klienta dla całego serwera</strong>.<br/>Dostępne opcje konfiguracji klienta obowiązują każdego klienta komunikującego się z dowolną bazą danych w klastrze.",
+        "perDatabase": "Te wartości można dostosować dla każdej bazy danych w widoku <strong>konfiguracji klienta dla bazy danych</strong>.",
+        "override": "Ustawienie konfiguracji klienta na serwerze z tego widoku <strong>zastąpi</strong> istniejące ustawienia klienta, które pierwotnie ustawił kod klienta.",
+        "nextRequest": "Gdy konfiguracja klienta na serwerze zostanie zmieniona, działający klient otrzyma zaktualizowane ustawienia przy następnym żądaniu do serwera.",
+        "dynamicControl": "Dzięki temu administratorzy mogą <strong>dynamicznie kontrolować zachowanie klienta</strong> nawet po jego uruchomieniu, np. na bieżąco zmieniać równoważenie obciążenia żądań klienta w odpowiedzi na zmieniające się zapotrzebowanie systemu.",
+        "docsLink": "Dokumentacja - Konfiguracja klienta"
+    },
+    "featureAvailability": {
+        "clientConfiguration": "Konfiguracja klienta"
+    }
+}

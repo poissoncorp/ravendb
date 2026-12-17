@@ -1,0 +1,57 @@
+{
+  "clone": "Klonuj",
+  "atomicGuardWarning": "Ten element Compare Exchange pełni rolę <strong>Atomic Guard</strong>, co wskazuje prefiks <code>rvn-atomic/</code>.<br />Ręczna edycja może naruszyć gwarancje współbieżności dokumentów.<br />Więcej w <a href='{{url}}' target='_blank'>dokumentacji Atomic Guard</a>.",
+  "externalChange": "Wartość została zmodyfikowana poza Studio.",
+  "clickToRefresh": "Kliknij tutaj, aby odświeżyć.",
+  "reloadConfirm": "Wczytać ponownie element Compare Exchange?",
+  "key": {
+    "label": "Klucz",
+    "info": "Unikalny identyfikator w bazie danych",
+    "placeholder": "Wpisz klucz Compare Exchange",
+    "backslashNotAllowed": "Klucz nie może zawierać ukośnika wstecznego",
+    "atomicGuardPrefixReserved": "Prefiks „rvn-atomic/” jest zarezerwowany przez RavenDB dla Atomic Guard"
+  },
+  "value": {
+    "label": "Wartość",
+    "info": "Wartość powiązana z kluczem."
+  },
+  "anyJsonInfo": "Może to być liczba, ciąg znaków, tablica lub dowolny poprawny obiekt JSON.",
+  "metadata": {
+    "label": "Metadane",
+    "info": "Metadane są powiązane z kluczem, podobnie jak metadane dokumentu.",
+    "expirationInfo": "Można ich użyć do ustawienia <strong>wygasania elementu Compare Exchange.</strong>",
+    "expiresFieldInfo": "Ustaw pole <i>@expires</i>, aby zaplanować wygaśnięcie.",
+    "expiresExample": "np. <code>{{example}}</code>",
+    "add": "Dodaj metadane",
+    "removeTitle": "Usuń metadane z elementu Compare Exchange"
+  },
+  "raftIndex": {
+    "label": "Indeks Raft",
+    "versionInfo": "Indeks Raft wskazuje <strong>wersję elementu Compare Exchange</strong>.",
+    "concurrencyInfo": "Służy do kontroli współbieżności."
+  },
+  "editor": {
+    "copyTitle": "Kopiuj metadane do schowka",
+    "copy": "Kopiuj",
+    "format": "Formatuj",
+    "expand": "Rozwiń",
+    "collapse": "Zwiń",
+    "toggleNewLines": "Przełącz nowe wiersze",
+    "copied_Value": "Wartość została skopiowana do schowka",
+    "copied_Metadata": "Metadane zostały skopiowane do schowka",
+    "formatFailed": "Nie udało się sformatować JSON",
+    "invalidJson_Value": "Zawartość wartości nie jest poprawnym wyrażeniem JSON",
+    "invalidJson_Metadata": "Zawartość metadanych nie jest poprawnym wyrażeniem JSON"
+  },
+  "saveSucceeded": "Zapisano element Compare Exchange o kluczu {{key}}",
+  "saveFailed": "Nie udało się zapisać elementu Compare Exchange. Zapis wywołano z indeksem: {{index}}, ale klucz: {{key}} ma indeks: {{currentIndex}}.",
+  "deleteConfirm": {
+    "title_single": "Usunąć element Compare Exchange?",
+    "title_multiple": "Usunąć elementy Compare Exchange?",
+    "subTitle": "Usuwasz element Compare Exchange o kluczu:",
+    "subTitleMultiple_one": "Usuwasz <strong>{{count}}</strong> element Compare Exchange o kluczu:",
+    "subTitleMultiple_few": "Usuwasz <strong>{{count}}</strong> elementy Compare Exchange o kluczach:",
+    "subTitleMultiple_many": "Usuwasz <strong>{{count}}</strong> elementów Compare Exchange o kluczach:",
+    "subTitleMultiple_other": "Usuwasz <strong>{{count}}</strong> elementu Compare Exchange o kluczach:"
+  }
+}

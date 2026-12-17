@@ -1,0 +1,29 @@
+{
+    "button": "Asystent AI",
+    "disabledInSettings": "Asystent AI jest wyłączony (Ai.Assistant.Disable).<br/>Można to zmienić w pliku settings.json.",
+    "window": {
+        "title": "Asystent AI",
+        "refining": "Trwa poprawianie tekstu... Poczekaj.",
+        "failed": "Nie udało się uzyskać pomocy. Spróbuj ponownie.",
+        "discard": "Odrzuć",
+        "accept": "Zaakceptuj"
+    },
+    "consent": {
+        "checking": "Sprawdzanie zgody... Poczekaj.",
+        "checkFailed": "Nie udało się sprawdzić zgody. <button>Spróbuj ponownie</button>",
+        "required": "Aby korzystać z wbudowanych funkcji AI, takich jak <em>Asystent AI</em>, musisz wyrazić zgodę. Do czasu jej udzielenia funkcja pozostanie niedostępna.",
+        "review": "Zapoznaj się ze zgodą"
+    },
+    "eula": {
+        "title": "Zacznij korzystać z Asystenta AI",
+        "description": "Wbudowany Asystent AI przyspiesza Twoją pracę. Aby włączyć tę funkcję, zapoznaj się z warunkami korzystania i zaakceptuj je.",
+        "accept": "Akceptuję <a>warunki korzystania z Asystenta AI w RavenDB</a>",
+        "agree": "Zgadzam się i włączam"
+    },
+    "errors": {
+        "failedToCheckConsent": "Nie udało się sprawdzić zgody. Spróbuj ponownie.",
+        "invalidCredentials": "Nieprawidłowa licencja. Użyj innej licencji.",
+        "invalidData": "Nieprawidłowe dane. Sprawdź dane i spróbuj ponownie.",
+        "outOfTokens": "Wykorzystano wszystkie tokeny Asystenta AI w tym miesiącu. Limit tokenów zostanie odnowiony na początku następnego miesiąca."
+    }
+}

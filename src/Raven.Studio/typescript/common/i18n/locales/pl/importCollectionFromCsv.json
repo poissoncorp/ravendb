@@ -1,0 +1,46 @@
+{
+    "sharded": {
+        "featureNotAvailable": "Funkcja niedostępna",
+        "notAvailable": "Importowanie dokumentów z pliku CSV do kolekcji nie jest dostępne dla <icon/> baz danych z shardingiem"
+    },
+    "title": "Importuj dokumenty z pliku CSV do kolekcji",
+    "source": {
+        "title": "Określ źródło i miejsce docelowe",
+        "importFromFile": "Importuj z pliku",
+        "selectFile": "Wybierz plik...",
+        "browse": "Przeglądaj",
+        "headersRequired": "Plik CSV musi zawierać nagłówki.",
+        "columnsAsProperties": "Każda kolumna zostanie potraktowana jako właściwość.",
+        "importToCollection": "Importuj do kolekcji",
+        "collectionPlaceholder": "Wpisz nazwę kolekcji (tylko jeśli nie ma jej w pliku)",
+        "collectionFromColumn": "Nazwa kolekcji zostanie pobrana z kolumny <strong>@metadata.@collection</strong> pliku CSV, jeśli taka istnieje.",
+        "collectionFromInput": "W przeciwnym razie możesz wpisać nazwę kolekcji tutaj.",
+        "collectionFromFileName": "Jeśli jej nie podasz, nazwa kolekcji zostanie utworzona z nazwy pliku CSV."
+    },
+    "csvOptions": {
+        "title": "Opcje CSV",
+        "fieldsDelimiter": "Separator pól",
+        "delimiters": {
+            "comma": "Przecinek",
+            "semicolon": "Średnik",
+            "tab": "Tabulator",
+            "space": "Spacja"
+        },
+        "textQualifier": "Kwalifikator tekstu",
+        "quoteChars": {
+            "doubleQuote": "Cudzysłów podwójny",
+            "singleQuote": "Cudzysłów pojedynczy"
+        },
+        "whitespace": "Białe znaki",
+        "trimOptions": {
+            "noTrimming": "Bez przycinania",
+            "trimAroundFields": "Przytnij białe znaki wokół pól",
+            "trimInsideStrings": "Przytnij białe znaki wewnątrz ciągów"
+        },
+        "allowComments": "Zezwalaj na komentarze",
+        "commentCharacterPlaceholder": "Wpisz znak komentarza",
+        "commentCharacterInvalid": "Znak komentarza musi być pojedynczym znakiem"
+    },
+    "importCollection": "Importuj kolekcję",
+    "nextOperationIdFailed": "Nie udało się pobrać identyfikatora następnego zadania."
+}

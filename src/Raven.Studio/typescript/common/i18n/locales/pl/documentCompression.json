@@ -1,0 +1,16 @@
+{
+  "title": "Kompresja dokumentów",
+  "loadError": "Nie udało się wczytać konfiguracji kompresji dokumentów",
+  "storageReportLink": "Raport magazynu",
+  "compressedDocuments": "Dokumenty, które zostaną skompresowane:",
+  "newDocumentsItem_all": "Nowe dokumenty tworzone we wszystkich kolekcjach",
+  "newDocumentsItem_selected": "Nowe dokumenty tworzone w wybranych kolekcjach",
+  "modifiedDocumentsItem_all": "Istniejące dokumenty, które są modyfikowane i zapisywane we wszystkich kolekcjach",
+  "modifiedDocumentsItem_selected": "Istniejące dokumenty, które są modyfikowane i zapisywane w wybranych kolekcjach",
+  "compressRevisionsSwitch": "Kompresuj rewizje dla wszystkich kolekcji",
+  "about": {
+    "storageItem": "Włącz kompresję dokumentów, aby przechowywać dane wydajniej.<br/>Zajmowane miejsce zmniejszy algorytm kompresji zstd.",
+    "scopeItem": "Kompresję dokumentów można ustawić dla wszystkich kolekcji, wybranych kolekcji i wszystkich rewizji.",
+    "docsLink": "Dokumentacja - Kompresja dokumentów"
+  }
+}

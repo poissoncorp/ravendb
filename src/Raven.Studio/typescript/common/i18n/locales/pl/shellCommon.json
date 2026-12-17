@@ -1,0 +1,29 @@
+{
+    "accessLevel": {
+        "clusterAdminOrNode": "Administrator klastra/węzeł",
+        "operator": "Operator",
+        "admin": "Administrator",
+        "readWrite": "Odczyt i zapis",
+        "readOnly": "Tylko odczyt"
+    },
+    "disableReason": {
+        "insufficientSecurityClearance": "Niewystarczające uprawnienia",
+        "insufficientDatabaseAccess": "Niewystarczający dostęp do bazy danych",
+        "required": "Wymagane: <strong>{{accessLevel}}</strong>"
+    },
+    "activeDatabase": {
+        "disabled": "Baza danych {{databaseName}} została wyłączona",
+        "notRelevant": "Baza danych {{databaseName}} nie dotyczy już tego węzła"
+    },
+    "activation": {
+        "disabledTitle": "Baza danych '{{databaseName}}' jest wyłączona!",
+        "disabledDetails": "Gdy baza danych jest wyłączona, żadna z jej sekcji nie jest dostępna.",
+        "notRelevantTitle": "Baza danych '{{databaseName}}' nie dotyczy tego węzła!",
+        "notRelevantDetails": "Gdy baza danych nie dotyczy tego węzła, żadna z jej sekcji nie jest dostępna.",
+        "notFound": "Baza danych {{databaseName}} nie istnieje!"
+    },
+    "logout": {
+        "title": "Wylogować?",
+        "confirmation": "Sesja zostanie zakończona."
+    }
+}

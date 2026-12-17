@@ -1,0 +1,32 @@
+{
+    "addNodeSucceeded": "Węzeł został dodany do klastra",
+    "addNodeFailed": "Nie udało się dodać węzła do klastra",
+    "bootstrapSucceeded": "Zakończono inicjalizację klastra. ",
+    "bootstrapFailed": "Nie udało się zainicjalizować klastra",
+    "demoteNodeFailed": "Nie udało się zdegradować węzła",
+    "forceTimeoutSucceeded": "Wymuszono timeout",
+    "forceTimeoutFailed": "Nie udało się wymusić timeoutu",
+    "getLogEntryFailed": "Nie udało się pobrać wpisu logu klastra",
+    "getObserverDecisionsFailed": "Nie udało się pobrać wpisów logu obserwatora klastra",
+    "leaderStepDownFailed": "Nie udało się wycofać bieżącego węzła Leader z roli",
+    "promoteNodeFailed": "Nie udało się awansować węzła",
+    "removeLogEntrySucceeded": "Wpis logu klastra został usunięty",
+    "removeLogEntryFailed": "Nie udało się usunąć wpisu logu z klastra",
+    "setLicenseLimitsFailed": "Nie udało się ustawić nowych limitów licencji",
+    "setLicenseLimitsSucceeded": "Nowy limit licencji został ustawiony",
+    "testFailed": {
+        "ai": "Nie udało się przetestować połączenia AI",
+        "amazonSqs": "Nie udało się przetestować połączenia z serwerem Amazon SQS",
+        "azureQueueStorage": "Nie udało się przetestować połączenia z serwerem Azure Queue Storage",
+        "azureServiceBus": "Nie udało się przetestować połączenia z serwerem Azure Service Bus",
+        "clusterNode": "Nie udało się przetestować połączenia",
+        "elasticSearch": "Nie udało się przetestować połączenia z Elasticsearch",
+        "kafka": "Nie udało się przetestować połączenia z serwerem Kafka",
+        "rabbitMq": "Nie udało się przetestować połączenia z serwerem RabbitMQ",
+        "snowflake": "Nie udało się przetestować połączenia z Snowflake",
+        "sql": "Nie udało się przetestować połączenia SQL"
+    },
+    "observerToggled_suspended": "Obserwator klastra został wstrzymany",
+    "observerToggled_resumed": "Obserwator klastra został wznowiony",
+    "toggleObserverFailed": "Nie udało się zmienić stanu obserwatora klastra"
+}

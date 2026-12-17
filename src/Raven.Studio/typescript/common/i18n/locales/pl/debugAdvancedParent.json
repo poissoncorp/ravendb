@@ -1,0 +1,10 @@
+{
+    "tabs": {
+        "threadsRuntime": "Informacje o wątkach w czasie wykonania",
+        "memoryMappedFiles": "Pliki mapowane w pamięci",
+        "observerLog": "Log obserwatora klastra",
+        "clusterDebug": "Debugowanie klastra",
+        "recordTransactionCommands": "Nagrywanie poleceń transakcji",
+        "replayTransactionCommands": "Odtwarzanie poleceń transakcji"
+    }
+}

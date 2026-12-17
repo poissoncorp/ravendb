@@ -1,0 +1,27 @@
+{
+    "title": "Analizatory całego serwera",
+    "addButton": "Dodaj analizator całego serwera",
+    "heading": "Analizatory całego serwera",
+    "loadError": "Nie udało się wczytać analizatorów",
+    "empty": "Nie zdefiniowano analizatorów całego serwera",
+    "item": {
+        "newNameFallback": "Nazwa nowego analizatora",
+        "saveButton": "Zapisz zmiany",
+        "discardButton": "Odrzuć",
+        "nameLabel": "Nazwa",
+        "namePlaceholder": "Wpisz nazwę analizatora",
+        "loadFromFile": "Wczytaj z pliku"
+    },
+    "about": {
+        "analyzers": "<strong>Analizatory</strong> służą indeksom do dzielenia pól indeksu na tokeny (termy).<br/>Analizator określa, jak pole jest tokenizowane.<br/>Przy odpytywaniu indeksu te termy służą do określania kryteriów wyszukiwania i filtrowania wyników zapytania.",
+        "inThisView": "<strong>W tym widoku</strong> możesz dodawać własne analizatory, oprócz tych, które są dostarczane z RavenDB. Analizatory dodane tutaj mogą być używane przez indeksy we WSZYSTKICH bazach danych w klastrze.",
+        "provideCode": "Wpisz kod <code>C#</code> w edytorze lub wczytaj go z pliku.",
+        "nameItem": "Nazwa analizatora musi być taka sama jak nazwa klasy analizatora w kodzie.",
+        "inheritItem": "Dziedzicz po <code>Lucene.Net.Analysis.Analyzer</code>",
+        "compilableItem": "Kod musi się kompilować i zawierać wszystkie potrzebne instrukcje <code>using</code>.",
+        "docsLink": "Dokumentacja - Analizatory"
+    },
+    "featureAvailability": {
+        "serverWide": "Analizatory całego serwera"
+    }
+}

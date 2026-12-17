@@ -1,0 +1,25 @@
+{
+    "tombstonesCleanup": {
+        "nothingToCleanup": "Brak znaczników tombstone do wyczyszczenia",
+        "success_one": "Wyczyszczono {{formattedCount}} znacznik tombstone",
+        "success_few": "Wyczyszczono {{formattedCount}} znaczniki tombstone",
+        "success_many": "Wyczyszczono {{formattedCount}} znaczników tombstone",
+        "success_other": "Wyczyszczono {{formattedCount}} znacznika tombstone",
+        "failed": "Nie udało się wyczyścić znaczników tombstone"
+    },
+    "loadBucketFailed": "Nie udało się wczytać bucketu",
+    "loadBucketsReportFailed": "Nie udało się wczytać raportu bucketów",
+    "loadMemoryStatsFailed": "Nie udało się wczytać statystyk pamięci",
+    "loadThreadsRuntimeInfoFailed": "Nie udało się wczytać informacji o wątkach środowiska uruchomieniowego",
+    "loadDetailedStorageReportFailed": "Nie udało się wczytać szczegółowego raportu magazynu",
+    "loadStorageReportFailed": "Nie udało się wczytać raportu magazynu",
+    "loadTombstonesStateFailed": "Nie udało się pobrać stanu znaczników tombstone",
+    "promoteNodeFailed": "Nie udało się awansować węzła {{nodeTag}}",
+    "transactionsRecording": {
+        "started": "Rozpoczęto nagrywanie poleceń transakcji dla bazy danych: {{databaseName}}",
+        "startFailed": "Nie udało się rozpocząć nagrywania poleceń transakcji",
+        "stopped": "Zatrzymano nagrywanie poleceń transakcji",
+        "stopFailed": "Nie udało się zatrzymać nagrywania poleceń transakcji"
+    },
+    "replayTransactionsFailed": "Nie udało się odtworzyć poleceń transakcji"
+}

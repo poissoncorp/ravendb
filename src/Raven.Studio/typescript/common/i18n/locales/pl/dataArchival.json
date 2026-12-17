@@ -1,0 +1,21 @@
+{
+  "title": "Archiwizacja danych",
+  "loadError": "Nie udało się wczytać konfiguracji archiwizacji danych",
+  "saveSuccess": "Konfiguracja archiwizacji danych została zapisana",
+  "enableSwitch": "Włącz archiwizację danych",
+  "customFrequencySwitch": "Ustaw własną częstotliwość archiwizacji",
+  "frequencyPlaceholder": "Domyślnie ({{seconds}})",
+  "secondsAddon": "sekund",
+  "maxItemsSwitch": "Ustaw maksymalną liczbę dokumentów przetwarzanych w jednym przebiegu",
+  "itemsAddon": "dokumentów",
+  "about": {
+    "intro": "Gdy <strong>archiwizacja danych</strong> jest włączona:",
+    "scanItem": "Serwer skanuje bazę danych z zadaną <strong>częstotliwością</strong> w poszukiwaniu dokumentów do zarchiwizowania.",
+    "metadataItem": "Każdy dokument z właściwością <code>@archive-at</code> w metadanych, której czas minął w momencie skanowania, zostanie zarchiwizowany:",
+    "compressedItem": "Zarchiwizowany dokument zostanie skompresowany",
+    "replacedItem": "Właściwość <code>@archive-at</code> w metadanych zostanie zastąpiona przez: <code>@archived: true</code>",
+    "indexingItem": "Dla każdego indeksu i subskrypcji możesz skonfigurować, czy zarchiwizowane dokumenty mają być uwzględniane w procesach indeksowania i subskrypcji",
+    "exampleLabel": "Przykład dokumentu zaplanowanego do archiwizacji:",
+    "docsLink": "Dokumentacja - Archiwizacja danych - Przegląd"
+  }
+}

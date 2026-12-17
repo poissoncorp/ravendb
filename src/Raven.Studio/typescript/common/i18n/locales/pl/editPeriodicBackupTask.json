@@ -1,0 +1,85 @@
+{
+    "about": {
+        "periodic": {
+            "intro": "Zdefiniuj zadanie ciągłe, które będzie automatycznie tworzyć okresowe kopie zapasowe tej bazy danych zgodnie z <strong>harmonogramem</strong>.",
+            "backupKindsItem": "Wybierz pełne lub przyrostowe kopie zapasowe (albo obie)",
+            "retentionItem": "Ustaw okres retencji kopii zapasowych",
+            "destinationsItem": "Wskaż miejsca docelowe, w których będą przechowywane pliki kopii zapasowych",
+            "inAddition": "Ponadto:",
+            "taskStateItem": "Zadanie można w razie potrzeby wyłączyć",
+            "responsibleNodeItem": "Możesz ustawić węzeł odpowiedzialny za to zadanie"
+        },
+        "manual": {
+            "intro": "Utwórz jednorazową kopię zapasową tej bazy danych.",
+            "adHocItem": "Doraźna kopia zapasowa może być niezbędna przed aktualizacją lub zawsze, gdy potrzebna jest kopia poza harmonogramem.",
+            "noRetentionItem": "Dla tej kopii zapasowej nie zdefiniowano okresu retencji, więc nie zostanie automatycznie usunięta.",
+            "destinationsItem": "Wskaż miejsca docelowe, w których będzie przechowywany plik kopii zapasowej"
+        },
+        "configurationOptions": "Dostępne opcje konfiguracji:",
+        "backupTypeItem": "Dostosuj typ kopii zapasowej (kopia zapasowa lub snapshot)",
+        "encryptionItem": "Włącz szyfrowanie danych kopii zapasowej, aby zwiększyć ich bezpieczeństwo",
+        "docsLink": "Dokumentacja - Kopie zapasowe"
+    },
+    "featureAvailability": {
+        "periodic": {
+            "periodicBackups": "Okresowe kopie zapasowe",
+            "snapshotBackups": "Kopie zapasowe typu snapshot"
+        },
+        "manual": {
+            "encryption": "Szyfrowanie",
+            "remoteDestinations": "Zdalne miejsca docelowe",
+            "snapshotBackups": "Kopie zapasowe typu snapshot"
+        }
+    },
+    "licenseRestricted": "Twoja licencja nie obejmuje tej funkcji.<br /><a href='{{upgradeUrl}}' target='_blank'>Przejdź na wyższy plan</a>, aby uzyskać dostęp.",
+    "backupNow": "Utwórz kopię zapasową teraz",
+    "task": {
+        "nameLabel": "Nazwa zadania",
+        "namePlaceholder": "Wpisz opisową nazwę zadania kopii zapasowej (opcjonalnie)",
+        "stateLabel": "Stan zadania",
+        "stateEnabled": "Włączone",
+        "stateDisabled": "Wyłączone",
+        "backupUploadMode": "Tryb przesyłania kopii zapasowej",
+        "backupType": "Typ kopii zapasowej",
+        "backupTypePlaceholder": "Wybierz typ kopii zapasowej..",
+        "backupTypeOption_backup": "Kopia zapasowa",
+        "backupTypeOption_snapshot": "Snapshot",
+        "snapshotNotSupportedInSharded": "Snapshot nie jest obsługiwany w <icon/> bazach danych z shardingiem",
+        "compressionAlgorithm": "Algorytm kompresji",
+        "compressionLevel": "Poziom kompresji",
+        "responsibleNodeShardedTitle": "Nieobsługiwane w bazach danych z shardingiem",
+        "responsibleNodeTitle": "Włącz, aby ustawić węzeł odpowiedzialny za zadanie",
+        "responsibleNodeToggle": "Ustaw węzeł odpowiedzialny",
+        "maxReadOpsTitle": "To ustawienie ogranicza wpływ operacji kopii zapasowej na wydajność bazy danych.",
+        "maxReadOpsToggle": "Ustaw maksymalną liczbę operacji odczytu na sekundę",
+        "maxReadOpsLabel": "Maksymalna liczba operacji odczytu na sekundę",
+        "maxReadOpsPlaceholder": "Wpisz maksymalną liczbę operacji odczytu na sekundę",
+        "excludeIndexesTitle": "Kopiowane są tylko definicje indeksów. Indeksy zostaną odbudowane z tych definicji podczas przywracania.",
+        "excludeIndexes": "Pomiń dane indeksów"
+    },
+    "schedule": {
+        "heading": "Harmonogram",
+        "full": "Pełna",
+        "enableFull": "Włącz pełną kopię zapasową",
+        "incremental": "Przyrostowa",
+        "enableIncremental": "Włącz przyrostową kopię zapasową"
+    },
+    "retention": {
+        "heading": "Polityka retencji",
+        "limitByAge": "Ogranicz liczbę kopii zapasowych według wieku",
+        "minimumRetentionTime": "Minimalny czas retencji"
+    },
+    "encryption": {
+        "heading": "Szyfrowanie",
+        "encryptBackup": "Szyfruj kopię zapasową",
+        "allowUnencrypted": "Zezwalaj na niezaszyfrowaną kopię zapasową zaszyfrowanej bazy danych",
+        "modeLabel": "Tryb szyfrowania",
+        "modePlaceholder": "Wybierz typ klucza szyfrowania..",
+        "currentKey": "Bieżący klucz szyfrowania",
+        "currentKeyTitle": "Ten klucz jest obecnie używany",
+        "changeKey": "Zmień klucz szyfrowania",
+        "keyConfigurationHeading": "Konfiguracja klucza szyfrowania",
+        "selectNewKeyHeading": "Wybierz nowy klucz szyfrowania"
+    },
+    "destinationDisabled": "Miejsce docelowe zostało wyłączone przez administratora"
+}

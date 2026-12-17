@@ -1,0 +1,155 @@
+{
+    "responsibleNode": {
+        "preferredNodeTitle": "Węzeł preferowany przez użytkownika dla tego zadania",
+        "temporaryNodeTitle": "Węzeł klastra tymczasowo odpowiedzialny za to zadanie",
+        "hubNodeTitle": "Węzeł Hub obsługujący to zadanie Sink",
+        "clusterNodeTitle": "Węzeł klastra odpowiedzialny za to zadanie",
+        "noNodeTitle": "Żaden węzeł nie obsługuje obecnie tego zadania",
+        "notAvailable": "n/d"
+    },
+    "taskNameTitle": "Nazwa zadania: {{name}}",
+    "status": {
+        "taskState_Enabled": "Włączone",
+        "taskState_Disabled": "Wyłączone",
+        "taskState_PartiallyEnabled": "Częściowo włączone",
+        "taskState_None": "Brak",
+        "enable": "Włącz",
+        "disable": "Wyłącz"
+    },
+    "actions": {
+        "detailsTitle": "Kliknij, aby zobaczyć szczegóły",
+        "editTitle": "Edytuj zadanie",
+        "deleteTitle": "Usuń zadanie"
+    },
+    "connectionString": {
+        "label": "Connection string",
+        "nameTitle": "Nazwa connection stringu",
+        "notDefined": "Ten connection string nie jest zdefiniowany."
+    },
+    "destinationUrl": "Docelowy adres URL",
+    "replicationMode": {
+        "both": "Z Hub do Sink i z Sink do Hub",
+        "hubToSink": "Z Hub do Sink",
+        "sinkToHub": "Z Sink do Hub"
+    },
+    "emptyScriptsWarning": "Poniższe skrypty nie pasują do żadnych dokumentów: {{scripts}}",
+    "operationConfirm": {
+        "title_enable": "Zaraz <strong>włączysz</strong> poniższe zadania",
+        "title_disable": "Zaraz <strong>wyłączysz</strong> poniższe zadania",
+        "title_delete": "Zaraz <strong>usuniesz</strong> poniższe zadania",
+        "skipping_enable": "Zadania już włączone zostaną pominięte",
+        "skipping_disable": "Zadania już wyłączone zostaną pominięte",
+        "disablingWarning_one": "Uwaga: <strong>wyłączenie</strong> tego zadania spowoduje ciągłe gromadzenie znaczników tombstone, dopóki nie zostanie ono ponownie włączone lub usunięte, co zwiększy zajętość miejsca na dysku.",
+        "disablingWarning_few": "Uwaga: <strong>wyłączenie</strong> tych zadań spowoduje ciągłe gromadzenie znaczników tombstone, dopóki nie zostaną one ponownie włączone lub usunięte, co zwiększy zajętość miejsca na dysku.",
+        "disablingWarning_many": "Uwaga: <strong>wyłączenie</strong> tych zadań spowoduje ciągłe gromadzenie znaczników tombstone, dopóki nie zostaną one ponownie włączone lub usunięte, co zwiększy zajętość miejsca na dysku.",
+        "disablingWarning_other": "Uwaga: <strong>wyłączenie</strong> tych zadań spowoduje ciągłe gromadzenie znaczników tombstone, dopóki nie zostaną one ponownie włączone lub usunięte, co zwiększy zajętość miejsca na dysku.",
+        "disablingWarningWithSubscriptions": "Uwaga: <strong>wyłączenie</strong> wybranych zadań (z wyjątkiem zadań <strong>subskrypcji</strong>) spowoduje ciągłe gromadzenie znaczników tombstone, dopóki nie zostaną one ponownie włączone lub usunięte, co zwiększy zajętość miejsca na dysku. To ostrzeżenie nie dotyczy zadań subskrypcji.",
+        "submit_enable": "Włącz",
+        "submit_disable": "Wyłącz",
+        "submit_delete": "Usuń"
+    },
+    "operations": {
+        "toggleSuccess_enabled_one": "Zadanie zostało włączone.",
+        "toggleSuccess_enabled_few": "Zadania zostały włączone.",
+        "toggleSuccess_enabled_many": "Zadania zostały włączone.",
+        "toggleSuccess_enabled_other": "Zadania zostały włączone.",
+        "toggleSuccess_disabled_one": "Zadanie zostało wyłączone.",
+        "toggleSuccess_disabled_few": "Zadania zostały wyłączone.",
+        "toggleSuccess_disabled_many": "Zadania zostały wyłączone.",
+        "toggleSuccess_disabled_other": "Zadania zostały wyłączone.",
+        "deleteSuccess_one": "Zadanie zostało usunięte.",
+        "deleteSuccess_few": "Zadania zostały usunięte.",
+        "deleteSuccess_many": "Zadania zostały usunięte.",
+        "deleteSuccess_other": "Zadania zostały usunięte."
+    },
+    "addTask": {
+        "noMatch": "Żadne zadania nie pasują do kryteriów filtrowania",
+        "subscriptionLimit_cluster": "Klaster osiągnął maksymalną liczbę subskrypcji dozwoloną na klaster.",
+        "subscriptionLimit_database": "Baza danych osiągnęła maksymalną liczbę subskrypcji dozwoloną na bazę danych.",
+        "shardingNotSupported": "Sharding nie jest obsługiwany dla tego zadania",
+        "categories": {
+            "ai": "AI",
+            "replication": "Replikacja",
+            "backups": "Kopie zapasowe",
+            "subscriptions": "Subskrypcje",
+            "etlHeader": "ETL (RavenDB ⇛ CEL)",
+            "sink": "Sink",
+            "sinkHeader": "Sink (ŹRÓDŁO ⇛ RavenDB)"
+        },
+        "tasks": {
+            "genAi": {
+                "title": "GenAI",
+                "description": "Analizuj i wzbogacaj swoje dokumenty za pomocą modelu LLM."
+            },
+            "embeddingsGeneration": {
+                "title": "Generowanie embeddingów",
+                "description": "Automatycznie generuj embeddingi na podstawie treści dokumentów."
+            },
+            "externalReplication": {
+                "title": "Replikacja zewnętrzna",
+                "description": "Utwórz na bieżąco aktualizowaną replikę swojej bazy danych w innej bazie danych RavenDB w innym klastrze."
+            },
+            "replicationHub": {
+                "title": "Replication Hub",
+                "description": "Replikuj dokumenty do wielu zadań Replication Sink w innych bazach danych RavenDB w różnych klastrach lub z nich."
+            },
+            "replicationSink": {
+                "title": "Replication Sink",
+                "description": "Połącz się z centralnym Replication Hub w innym klastrze RavenDB, aby odbierać dokumenty, a opcjonalnie także replikować je z powrotem."
+            },
+            "periodicBackup": {
+                "title": "Okresowa kopia zapasowa",
+                "description": "Twórz okresowe kopie zapasowe lub snapshoty bazy danych według zdefiniowanego harmonogramu."
+            },
+            "subscription": {
+                "title": "Subskrypcja",
+                "description": "Wysyłaj do klienta do przetworzenia batche dokumentów pasujących do predefiniowanego zapytania."
+            },
+            "ravenEtl": {
+                "description": "Pobieraj i przekształcaj wybrane dokumenty bazy danych oraz zapisuj je w innej bazie danych RavenDB."
+            },
+            "elasticSearchEtl": {
+                "description": "Pobieraj i przekształcaj dane z wybranych dokumentów oraz przesyłaj je do Elasticsearch."
+            },
+            "kafkaEtl": {
+                "description": "Pobieraj i przekształcaj dane z wybranych dokumentów oraz wysyłaj je do topików Kafka."
+            },
+            "sqlEtl": {
+                "description": "Pobieraj i przekształcaj dane z wybranych dokumentów oraz zapisuj je w relacyjnej bazie danych."
+            },
+            "snowflakeEtl": {
+                "description": "Pobieraj i przekształcaj dane z wybranych dokumentów oraz zapisuj je w bazie danych Snowflake."
+            },
+            "olapEtl": {
+                "description": "Pobieraj i przekształcaj dane z wybranych dokumentów oraz eksportuj je jako pliki Parquet do wskazanego miejsca docelowego."
+            },
+            "rabbitMqEtl": {
+                "description": "Pobieraj i przekształcaj dane z wybranych dokumentów oraz wysyłaj je do exchange RabbitMQ."
+            },
+            "azureQueueStorageEtl": {
+                "title": "Azure Queue Storage ETL",
+                "description": "Pobieraj i przekształcaj dane z wybranych dokumentów oraz wysyłaj je do Azure Queue Storage."
+            },
+            "amazonSqsEtl": {
+                "title": "Amazon SQS ETL",
+                "description": "Pobieraj i przekształcaj dane z wybranych dokumentów oraz wysyłaj je do kolejek Amazon SQS."
+            },
+            "kafkaSink": {
+                "title": "Kafka Sink",
+                "description": "Odbieraj i przetwarzaj przychodzące komunikaty JSON z topików Kafka, aby tworzyć lub usuwać dokumenty."
+            },
+            "rabbitMqSink": {
+                "title": "RabbitMQ Sink",
+                "description": "Odbieraj i przetwarzaj przychodzące komunikaty JSON z kolejek RabbitMQ, aby tworzyć lub usuwać dokumenty."
+            },
+            "azureServiceBusSink": {
+                "title": "Azure Service Bus Sink",
+                "description": "Odbieraj i przetwarzaj przychodzące komunikaty JSON z kolejek Azure Service Bus, aby tworzyć lub usuwać dokumenty."
+            },
+            "cdcSink": {
+                "title": "CDC Sink",
+                "description": "Odbieraj strumienie Change Data Capture z relacyjnych baz danych i stosuj wstawienia, aktualizacje oraz usunięcia w dokumentach RavenDB."
+            }
+        }
+    }
+}

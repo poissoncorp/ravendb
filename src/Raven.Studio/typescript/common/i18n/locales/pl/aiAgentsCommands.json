@@ -1,0 +1,11 @@
+{
+    "deleteSucceeded": "Usunięto agenta AI {{agentId}}",
+    "deleteFailed": "Nie udało się usunąć agenta AI",
+    "generateCodeFailed": "Nie udało się wygenerować kodu dla agenta AI",
+    "getOneFailed": "Nie udało się pobrać agenta AI o identyfikatorze: {{agentId}}",
+    "getAllFailed": "Nie udało się pobrać agentów AI",
+    "unknownError": "Nieznany błąd",
+    "runFailed": "Nie udało się uruchomić agenta AI",
+    "saveFailed": "Nie udało się zapisać agenta AI",
+    "testFailed": "Nie udało się przetestować agenta AI"
+}

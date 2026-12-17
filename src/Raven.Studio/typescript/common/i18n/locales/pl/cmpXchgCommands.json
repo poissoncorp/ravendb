@@ -1,0 +1,6 @@
+{
+  "deleteFailed": "Nie udało się usunąć elementu Compare Exchange",
+  "getItemFailed": "Nie udało się pobrać elementu Compare Exchange o kluczu: {{key}}",
+  "getItemsFailed": "Nie udało się pobrać elementów Compare Exchange",
+  "saveFailed": "Nie udało się zapisać elementu Compare Exchange"
+}

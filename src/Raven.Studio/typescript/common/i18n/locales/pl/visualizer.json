@@ -1,0 +1,38 @@
+{
+  "noIndexSelected": "Wybierz indeks",
+  "noIndexes": "Brak dostępnych indeksów",
+  "mapIndexesNotAvailable": "Indeksy Map nie są dostępne w wizualizatorze „MapReduce”.",
+  "documentIdPlaceholder": "ID dokumentu",
+  "back": "Wstecz",
+  "reduceTreeForKey": "Drzewo redukcji dla klucza:",
+  "instructions": {
+    "selectIndex": "Wybierz indeks.",
+    "enterDocumentIds": "Wpisz ID dokumentów.",
+    "selectArea": "Zaznacz interesujący obszar, przeciągając myszą. Przybliżaj kółkiem myszy.",
+    "clickTree": "Kliknij drzewo, aby zobaczyć szczegóły MapReduce."
+  },
+  "previousTree": "Przejdź do poprzedniego drzewa Map-Reduce",
+  "nextTree": "Przejdź do następnego drzewa Map-Reduce",
+  "removeDocument": {
+    "title": "Usunąć dokument z analizy?",
+    "message": "Usunąć dokument {{name}} z analizy?",
+    "cancel": "Nie",
+    "confirm": "Tak, usuń"
+  },
+  "details": {
+    "nestedSection": "SEKCJA\nZAGNIEŻDŻONA",
+    "leafsCollapsed_one": "Zwinięto {{count}} liść",
+    "leafsCollapsed_few": "Zwinięto {{count}} liście",
+    "leafsCollapsed_many": "Zwinięto {{count}} liści",
+    "leafsCollapsed_other": "Zwinięto {{count}} liścia",
+    "entries": "Wpisy:",
+    "aggregation": "Agregacja:"
+  },
+  "treeExplorer": {
+    "title": "Wpisy strony MapReduce",
+    "aggregationResult": "Wynik agregacji",
+    "entries": "Wpisy ({{entriesCount}})",
+    "sourceDocument": "Dokument źródłowy",
+    "close": "Zamknij"
+  }
+}

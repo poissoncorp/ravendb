@@ -1,0 +1,63 @@
+{
+  "revisionsItemsName": "rewizji",
+  "removeButton": "Usuń rewizje",
+  "removeSelectedButton_one": "Usuń {{count}} rewizję",
+  "removeSelectedButton_few": "Usuń {{count}} rewizje",
+  "removeSelectedButton_many": "Usuń {{count}} rewizji",
+  "removeSelectedButton_other": "Usuń {{count}} rewizji",
+  "deleteConfirm": {
+    "title_one": "Usunąć wybrane rewizje <strong>({{count}})</strong>?",
+    "title_few": "Usunąć wybrane rewizje <strong>({{count}})</strong>?",
+    "title_many": "Usunąć wybrane rewizje <strong>({{count}})</strong>?",
+    "title_other": "Usunąć wybrane rewizje <strong>({{count}})</strong>?",
+    "message": "Tej operacji nie można cofnąć. <br/>Usuniętych rewizji nie da się odzyskać."
+  },
+  "removeSuccess_one": "Usunięto {{count}} rewizję",
+  "removeSuccess_few": "Usunięto {{count}} rewizje",
+  "removeSuccess_many": "Usunięto {{count}} rewizji",
+  "removeSuccess_other": "Usunięto {{count}} rewizji",
+  "filters": {
+    "collectionLabel": "Filtruj według kolekcji",
+    "collectionPlaceholder": "Wybierz kolekcję",
+    "typeLabel": "Filtruj według typu",
+    "types": {
+      "all": "Wszystkie",
+      "regular": "Zwykłe",
+      "deleted": "Usunięte"
+    },
+    "typePopovers": {
+      "all": "Wyświetl wszystkie rewizje.",
+      "regular": "Wyświetl tylko rewizje utworzone przy tworzeniu lub modyfikacji dokumentu.",
+      "deleted": "Wyświetl tylko elementy „Delete Revision”, utworzone przy usunięciu dokumentu."
+    }
+  },
+  "pagination": {
+    "label": "Paginacja",
+    "title": "Pokaż rewizje na kolejnych stronach zamiast przewijania"
+  },
+  "smallSampleWarning_one": "Tabela pokazuje tylko część wyników. Gdy wybrano jednocześnie kolekcję i typ inny niż „Wszystkie”, widoczny jest tylko pierwszy {{count}} wynik.",
+  "smallSampleWarning_few": "Tabela pokazuje tylko część wyników. Gdy wybrano jednocześnie kolekcję i typ inny niż „Wszystkie”, widoczne są tylko pierwsze {{count}} wyniki.",
+  "smallSampleWarning_many": "Tabela pokazuje tylko część wyników. Gdy wybrano jednocześnie kolekcję i typ inny niż „Wszystkie”, widocznych jest tylko pierwszych {{count}} wyników.",
+  "smallSampleWarning_other": "Tabela pokazuje tylko część wyników. Gdy wybrano jednocześnie kolekcję i typ inny niż „Wszystkie”, widocznych jest tylko pierwszych {{count}} wyników.",
+  "columns": {
+    "id": "Id",
+    "collection": "Kolekcja",
+    "etag": "Etag",
+    "lastModified": "Ostatnia modyfikacja",
+    "flags": "Flagi",
+    "shardNumber": "Numer sharda",
+    "deleteRevisionPopover": "Element „Delete Revision” można usunąć tylko w widoku<br/><a>Kosz rewizji</a>"
+  },
+  "about": {
+    "intro": "Ten widok pokazuje WSZYSTKIE rewizje każdego dokumentu w bazie danych.<br/>Rewizje można filtrować według <strong>kolekcji</strong> lub <strong>typu</strong>:",
+    "regularHeading": "<strong>Zwykłe rewizje</strong>:",
+    "regularCreated": "Zwykła rewizja jest tworzona przy każdej modyfikacji dokumentu.",
+    "regularDeletable": "Te rewizje można usunąć bezpośrednio w tym widoku.<br/> Usunięta rewizja nie jest już dostępna w bazie danych i nie jest wyświetlana w tym widoku.",
+    "deletedHeading": "<strong>Usunięte rewizje</strong>:",
+    "deletedCreated": "Element „Delete Revision” jest tworzony przy usunięciu dokumentu. Takie rewizje są też wyświetlane w widoku Kosz rewizji.",
+    "deletedDeletableFrom": "Elementy „Delete Revision” można usunąć:",
+    "revisionsBinItem": "w widoku <a>Kosz rewizji</a>",
+    "binCleanerItem": "lub ustawić automatyczne usuwanie w <a>Czyszczeniu kosza rewizji</a>",
+    "caution": "Zachowaj ostrożność przy usuwaniu rewizji: tej operacji nie można cofnąć."
+  }
+}

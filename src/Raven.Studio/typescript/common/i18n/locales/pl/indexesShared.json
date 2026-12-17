@@ -1,0 +1,14 @@
+{
+  "deleteConfirm": {
+    "intro_one": "Usuwasz indeks:",
+    "intro_few": "Usuwasz <strong>{{count}}</strong> indeksy:",
+    "intro_many": "Usuwasz <strong>{{count}}</strong> indeksów:",
+    "intro_other": "Usuwasz <strong>{{count}}</strong> indeksu:",
+    "reduceResultsCollections": "(Reduce Results Collections: {{reduceOutputCollection}})",
+    "reduceResultsCollections_withReference": "(Reduce Results Collections: {{reduceOutputCollection}}, {{referenceCollection}})",
+    "skippingLocked": "Pomijane zablokowane indeksy:",
+    "reduceResultsWarning": "Indeksy utworzyły kolekcje wyników redukcji (Reduce Results Collections).",
+    "reduceResultsNote": "<strong>Uwaga</strong>:<br/>Kliknięcie „Usuń” usunie indeksy, ale nie kolekcje wyników redukcji. Dokumenty z tych kolekcji musisz usunąć ręcznie.",
+    "reduceResultsImportant": "<strong>Ważne</strong>:<br/>W klastrze te dokumenty trzeba usunąć <strong>osobno na każdym węźle</strong>, ponieważ ich usunięcie nie jest replikowane między węzłami."
+  }
+}

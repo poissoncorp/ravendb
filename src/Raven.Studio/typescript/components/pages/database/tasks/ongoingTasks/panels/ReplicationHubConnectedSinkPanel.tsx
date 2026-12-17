@@ -18,6 +18,7 @@ import {
 import { Icon } from "components/common/Icon";
 import Button from "react-bootstrap/Button";
 import Collapse from "react-bootstrap/Collapse";
+import { useStudioTranslation } from "hooks/useStudioTranslation";
 
 interface ReplicationHubConnectedSinkPanelProps {
     data: OngoingTaskReplicationHubInfo;
@@ -27,20 +28,25 @@ interface ReplicationHubConnectedSinkPanelProps {
 
 export function ReplicationHubConnectedSinkPanel(props: ReplicationHubConnectedSinkPanelProps) {
     const { data, isExpanded, toggleExpanded } = props;
+    const t = useStudioTranslation("ongoingTasks");
+
     const visibleNodes = getVisibleNodes(data);
 
     return (
         <RichPanel className="well">
             <RichPanelHeader>
                 <RichPanelInfo>
-                    <RichPanelName size="sm" title={"Sink database: " + data.shared.destinationDatabase}>
+                    <RichPanelName
+                        size="sm"
+                        title={t("connectedSink.nameTitle", { database: data.shared.destinationDatabase })}
+                    >
                         {data.shared.destinationDatabase}
                     </RichPanelName>
                 </RichPanelInfo>
                 <RichPanelActions>
                     <span>
                         <Icon icon="pull-replication-agent" />
-                        Replication Sink
+                        {t("taskType.replicationSink")}
                     </span>
                     <OngoingTaskResponsibleNode task={data} />
                 </RichPanelActions>
@@ -50,13 +56,19 @@ export function ReplicationHubConnectedSinkPanel(props: ReplicationHubConnectedS
                     <Button
                         variant="secondary"
                         onClick={toggleExpanded}
-                        title={`${isExpanded ? "Collapse" : "Expand"} distribution details for ${data.shared.destinationDatabase}`}
+                        title={t("connectedSink.toggleDetailsTitle", {
+                            context: isExpanded ? "collapse" : "expand",
+                            database: data.shared.destinationDatabase,
+                        })}
                         className="btn-toggle-panel rounded-pill"
                     >
                         <Icon icon={isExpanded ? "fold" : "unfold"} margin="m-0" />
                     </Button>
                 </RichPanelDetailItem>
-                <DestinationUrlItem destinationUrl={data.shared.destinationUrl} label="Actual Sink URL" />
+                <DestinationUrlItem
+                    destinationUrl={data.shared.destinationUrl}
+                    label={t("connectedSink.actualSinkUrl")}
+                />
                 {visibleNodes.length > 0 && (
                     <RichPanelDetailItem>
                         <ReplicationTaskSummaryProgress task={data} nodesInfo={visibleNodes} />

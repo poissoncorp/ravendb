@@ -1,0 +1,33 @@
+{
+    "forcePathStyle": "Wymuś styl ścieżek",
+    "forcePathStyleTitle": "Określa, czy wymuszać adresy URL w stylu ścieżek dla obiektów S3 (np. https://{Server-URL}/{Bucket-Name} zamiast https://{Bucket-Name}.{Server-URL})",
+    "disableChecksumValidation": "Wyłącz weryfikację sum kontrolnych",
+    "disableChecksumValidationTitle": "Wyłącza weryfikację sum kontrolnych S3 przy przesyłaniu",
+    "customServerUrl": "Własny adres URL serwera",
+    "bucketName": "Nazwa bucketu",
+    "bucketInfo": {
+        "storageName": "Bucket",
+        "targetOperationBackup": "Kopia zapasowa"
+    },
+    "remoteFolderName": "Nazwa folderu zdalnego",
+    "storageClass": "Klasa magazynu",
+    "storageClassTitle": "Wybierz klasę magazynu",
+    "region": "Region",
+    "regionPlaceholder": "Wybierz region AWS",
+    "accessKey": "Klucz dostępu",
+    "applicationKeyId": "Identyfikator klucza aplikacji",
+    "secretKey": "Klucz tajny",
+    "applicationKey": "Klucz aplikacji",
+    "sessionToken": "Token sesji",
+    "viewHiddenCharactersTitle": "Pokaż ukryte znaki",
+    "hideCharactersTitle": "Ukryj znaki",
+    "validation": {
+        "bucketNameLength": "Nazwa bucketu musi mieć od 3 do 63 znaków",
+        "allowedCharacters": "Dozwolone znaki to małe litery, cyfry, kropki i myślniki",
+        "bucketNameStart": "Nazwa bucketu musi zaczynać się cyfrą lub literą",
+        "bucketNameEnd": "Nazwa bucketu musi kończyć się cyfrą lub literą",
+        "consecutivePeriods": "Nazwa bucketu nie może zawierać kolejnych kropek",
+        "dashesNextToPeriods": "Nazwa bucketu nie może zawierać myślników obok kropek (np. \" -.\" i/lub \".-\")",
+        "ipAddress": "Nazwa bucketu nie może mieć formatu adresu IP (np. 192.168.5.4)"
+    }
+}

@@ -1,0 +1,96 @@
+{
+    "settings": {
+        "toggle": "Ustawienia",
+        "dynamicDistribution": "Dynamiczna dystrybucja bazy danych",
+        "noLicenseWarning": "Obecna licencja nie obejmuje funkcji dynamicznej dystrybucji węzłów.",
+        "encryptedWarning": "Dynamiczna dystrybucja bazy danych nie jest dostępna, gdy baza danych jest szyfrowana.",
+        "singleNodeWarning": "W grupie jest tylko jeden węzeł."
+    },
+    "addShard": "Dodaj shard",
+    "addNode": "Dodaj węzeł",
+    "nodeGroup": {
+        "title": "Grupa bazy danych"
+    },
+    "orchestrators": {
+        "title": "Orkiestratory",
+        "deleteConfirmTitle": "Usunąć orkiestrator z węzła <strong>{{nodeTag}}</strong>?",
+        "remove": "Usuń"
+    },
+    "shardGroup": {
+        "title": "Shard #{{shardNumber}}"
+    },
+    "reorder": {
+        "reorderNodes": "Zmień kolejność węzłów",
+        "save": "Zapisz kolejność",
+        "shuffleOrder": "Losuj kolejność węzłów<br/>po powrocie węzła po awarii",
+        "maintainOrder": "Staraj się zachować kolejność węzłów"
+    },
+    "node": {
+        "promoteConfirmTitle": "Awansować węzeł {{nodeTag}} do roli Member?",
+        "promoteTitle": "Awansuj do roli Member",
+        "promote": "Awansuj",
+        "advanced": "Zaawansowane",
+        "debugShard": "Debuguj ten shard",
+        "deleteFromGroup": "Usuń z grupy",
+        "softDelete": "Miękkie usunięcie",
+        "softDeleteDescription": "Zatrzymaj replikację i zachowaj pliki bazy danych na węźle",
+        "hardDelete": "Twarde usunięcie",
+        "hardDeleteDescription": "Zatrzymaj replikację i usuń pliki bazy danych z węzła",
+        "deleteLocked": "Nie można usunąć bazy danych z węzła z powodu ustawionego trybu blokady"
+    },
+    "deletionInProgress": {
+        "title": "Trwa usuwanie",
+        "label": "Usuwanie"
+    },
+    "deleteModal": {
+        "lastNodeTitle": "Usunąć bazę danych <strong>{{databaseName}}</strong>?",
+        "shardTitle_hard": "Usunąć twardo shard <strong>#{{shardNumber}}</strong> z węzła <strong>{{nodeTag}}</strong>?",
+        "shardTitle_soft": "Usunąć miękko shard <strong>#{{shardNumber}}</strong> z węzła <strong>{{nodeTag}}</strong>?",
+        "databaseTitle_hard": "Usunąć twardo bazę danych <strong>{{databaseName}}</strong> z węzła <strong>{{nodeTag}}</strong>?",
+        "databaseTitle_soft": "Usunąć miękko bazę danych <strong>{{databaseName}}</strong> z węzła <strong>{{nodeTag}}</strong>?",
+        "lastNodeDeletesDatabase": "Węzeł <strong>{{nodeTag}}</strong> jest jedynym węzłem w grupie, więc <strong>baza danych {{databaseName}} zostanie usunięta z klastra.</strong>",
+        "lastNodeFilesDeleted": "Pliki bazy danych zostaną usunięte z węzła {{nodeTag}}. Tej operacji nie można cofnąć.",
+        "lastNodeFilesKept": "Pliki bazy danych pozostaną na węźle {{nodeTag}}.",
+        "leavesGroup": "Węzeł <strong>{{nodeTag}}</strong> opuści grupę i przestanie replikować dane.",
+        "filesDeleted": "Pliki bazy danych zostaną usunięte z węzła {{nodeTag}}.",
+        "filesKept": "Pliki bazy danych pozostaną na węźle {{nodeTag}}.",
+        "tombstonesWarning": "Pozostałe węzły przestaną przechowywać znaczniki tombstone dla węzła {{nodeTag}}. <strong>Jeśli węzeł dołączy ponownie z tymi plikami, dokumenty usunięte w międzyczasie pozostaną na nim.</strong>",
+        "useHardDeleteInstead": "Użyj twardego usunięcia",
+        "copyDataHint": "Potrzebujesz kopii danych? Najpierw <backup>utwórz kopię zapasową</backup> lub <export>wyeksportuj</export> dane.",
+        "typedConfirmLabel": "Wpisz DELETE, aby potwierdzić",
+        "requireTypedConfirm": "Wymagaj wpisania potwierdzenia",
+        "deleteButton_hard": "Usuń twardo",
+        "deleteButton_soft": "Usuń miękko",
+        "loadSettingsError": "Nie udało się wczytać ustawień globalnych Studio"
+    },
+    "nodeSelect": {
+        "nodeTag": "Tag węzła",
+        "node": "Węzeł {{nodeTag}}",
+        "selectClusterNode": "Wybierz węzeł klastra"
+    },
+    "addNodeDialog": {
+        "title": "Dodaj nowy węzeł do grupy bazy danych",
+        "mentorTooltip": "Węzeł mentor odpowiada za replikację danych do nowo dodanego węzła",
+        "setPreferredMentor": "Ustaw preferowany węzeł mentor",
+        "preferredMentor": "Preferowany mentor",
+        "selectPreferredMentor": "Wybierz preferowany węzeł mentor",
+        "encryptionConfiguration": "Konfiguracja szyfrowania"
+    },
+    "addOrchestratorDialog": {
+        "title": "Dodaj nowy orkiestrator do grupy bazy danych",
+        "addButton": "Dodaj orkiestrator"
+    },
+    "addShardDialog": {
+        "imageAlt": "Shard",
+        "title": "Dodaj nowy shard",
+        "replicationConfiguration": "Konfiguracja replikacji",
+        "replicationFactorTooltip": "Ustaw liczbę węzłów, które będą zawierać bazę danych",
+        "replicationFactor": "Współczynnik replikacji",
+        "replicationFactorPlaceholder": "Wpisz liczbę węzłów",
+        "manualMode": "Ustaw układ węzłów ręcznie",
+        "manualModeDescription": "Wybierz węzły replikacji z poniższej listy.",
+        "availableNodes": "Dostępne węzły",
+        "allClusterNodes": "Wszystkie węzły klastra",
+        "addButton": "Dodaj shard"
+    }
+}

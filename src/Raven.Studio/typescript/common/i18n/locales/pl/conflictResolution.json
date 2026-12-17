@@ -1,0 +1,45 @@
+{
+  "title": "Rozwiązywanie konfliktów",
+  "loadError": "Nie udało się wczytać konfiguracji rozwiązywania konfliktów",
+  "finishEditingHint": "Przed zapisaniem zakończ edycję wszystkich skryptów",
+  "addScriptButton": "Dodaj",
+  "addScriptTitle": "Dodaj nowy skrypt rozwiązywania konfliktów",
+  "scriptsHeading": "Skrypty dla kolekcji",
+  "noScripts": "Nie zdefiniowano skryptów",
+  "resolveToLatestSwitch": "Jeśli dla kolekcji nie zdefiniowano skryptu, rozwiąż konflikt do najnowszej wersji",
+  "script": {
+    "collectionNameFallback": "Nazwa kolekcji",
+    "notSaved": "Skrypt nie został jeszcze zapisany",
+    "lastModified": "Ostatnia modyfikacja",
+    "newMark": "(nowy)",
+    "collectionLabel": "Kolekcja",
+    "collectionPlaceholder": "Wybierz kolekcję (lub wpisz nową)",
+    "scriptLabel": "Skrypt",
+    "syntaxButton": "Składnia",
+    "submit_add": "Dodaj",
+    "submit_update": "Zaktualizuj",
+    "submitTitle_add": "Dodaj skrypt",
+    "submitTitle_update": "Zaktualizuj skrypt",
+    "discard": "Odrzuć",
+    "discardTitle": "Odrzuć zmiany",
+    "editTitle": "Edytuj ten skrypt",
+    "deleteTitle": "Usuń ten skrypt",
+    "hideTitle": "Ukryj ten skrypt",
+    "showTitle": "Pokaż ten skrypt",
+    "nameUsed": "Ta nazwa kolekcji jest już używana"
+  },
+  "syntax": {
+    "conflictedDocuments": "Dokumenty w konflikcie",
+    "script": "Skrypt",
+    "result": "Wynik rozwiązania konfliktu"
+  },
+  "about": {
+    "intro": "Ponieważ RavenDB przyjmuje zapisy na dowolnym węźle klastra,<br/> konflikt może wystąpić, gdy ten sam dokument jest równocześnie aktualizowany na dwóch różnych węzłach.",
+    "behavior": "W tym widoku możesz <strong>określić zachowanie serwera</strong> w razie konfliktu dokumentów.<br/>Po wykryciu konfliktu serwer spróbuje go rozwiązać w następujący sposób:",
+    "scriptItem": "Jeśli dla kolekcji zdefiniowano skrypt rozwiązujący (funkcję JavaScript),<br/> zostanie on użyty do rozwiązania konfliktu.<br/> Dostępne zmienne skryptu i przykłady znajdziesz w dokumentacji pod podanym linkiem.",
+    "noScriptItem": "W przeciwnym razie, gdy nie zdefiniowano skryptu:",
+    "latestOnItem": "Jeśli przełącznik „<strong>Rozwiąż do najnowszej wersji</strong>” jest włączony:<br/>serwer rozwiąże konflikt do najnowszej wersji dokumentu.",
+    "latestOffItem": "Jeśli przełącznik jest wyłączony:<br/> konflikt nie jest rozwiązywany automatycznie.<br/> Możesz rozwiązać go ręcznie w <a>widoku konfliktów</a> w Studio.",
+    "docsLink": "Dokumentacja - Rozwiązywanie konfliktów"
+  }
+}

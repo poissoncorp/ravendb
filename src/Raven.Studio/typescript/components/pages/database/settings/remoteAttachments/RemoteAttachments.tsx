@@ -40,8 +40,11 @@ import { ConditionalPopover } from "components/common/ConditionalPopover";
 import FeatureNotAvailableInYourLicensePopoverBody from "components/common/FeatureNotAvailableInYourLicensePopoverBody";
 import { getAccessRequiredMessage } from "components/utils/accessUtils";
 import classNames from "classnames";
+import { useStudioTranslation } from "hooks/useStudioTranslation";
 
 export default function RemoteAttachments() {
+    const t = useStudioTranslation("remoteAttachments");
+    const commonT = useStudioTranslation("common");
     const { reportEvent } = useEventsCollector();
     const databaseName = useAppSelector(databaseSelectors.activeDatabaseName);
     const hasDatabaseAdminAccess = useAppSelector(accessManagerSelectors.getHasDatabaseAdminAccess)();
@@ -90,7 +93,7 @@ export default function RemoteAttachments() {
     if (loadStatus === "failure") {
         return (
             <LoadError
-                error="Unable to load remote attachments"
+                error={t("loadError")}
                 refresh={async () => {
                     const dto = await dispatch(remoteAttachmentsActions.fetchRemoteAttachments(databaseName)).unwrap();
                     form.reset(remoteAttachmentsUtils.mapFromDto(dto));
@@ -106,7 +109,7 @@ export default function RemoteAttachments() {
                     <Row className="gy-sm">
                         <Col>
                             <AboutViewHeading
-                                title="Remote Attachments"
+                                title={t("title")}
                                 icon="remote-attachment"
                                 licenseBadgeText={hasRemoteAttachments ? null : "Enterprise"}
                             />
@@ -134,7 +137,7 @@ export default function RemoteAttachments() {
                                     icon="save"
                                     isSpinning={formState.isSubmitting}
                                 >
-                                    Save
+                                    {commonT("save")}
                                 </ButtonWithSpinner>
                             </ConditionalPopover>
                             <div className={hasRemoteAttachments ? "" : "item-disabled pe-none"}>
@@ -153,6 +156,8 @@ export default function RemoteAttachments() {
 }
 
 function DestinationsList() {
+    const t = useStudioTranslation("remoteAttachments");
+    const commonT = useStudioTranslation("common");
     const confirm = useConfirm();
     const dispatch = useAppDispatch();
     const destinations = useAppSelector(remoteAttachmentsSelectors.destinations);
@@ -164,9 +169,9 @@ function DestinationsList() {
         const confirmed = await confirm({
             icon: "remote-attachment",
             actionColor: "danger",
-            title: `You are about to delete the remote destination: '${id}'`,
-            message: "This action cannot be undone.",
-            confirmText: "Delete",
+            title: t("destinations.deleteConfirmTitle", { identifier: id }),
+            message: t("destinations.deleteConfirmMessage"),
+            confirmText: commonT("delete"),
         });
 
         if (confirmed) {
@@ -209,20 +214,20 @@ function DestinationsList() {
                             onClick={() => handleOpenSheet()}
                             variant="info"
                             className="rounded-pill"
-                            title="Click to define a new destination"
+                            title={t("destinations.addButtonTitle")}
                             disabled={!hasDatabaseAdminAccess}
                         >
                             <Icon icon="plus" size="sm" />
-                            Add new
+                            {t("destinations.addButton")}
                         </Button>
                     </ConditionalPopover>
                 }
                 count={destinationsTotal}
             >
                 <Icon icon="global" />
-                Destinations
+                {t("destinations.heading")}
             </HrHeader>
-            {destinations.length === 0 && <EmptySet>No destinations have been defined.</EmptySet>}
+            {destinations.length === 0 && <EmptySet>{t("destinations.empty")}</EmptySet>}
             <div className={classNames(!hasRemoteAttachments && "item-disabled pe-none")}>
                 {destinations.map((field, index) => (
                     <DestinationPanel
@@ -239,6 +244,7 @@ function DestinationsList() {
 }
 
 function RemoteAttachmentsSettingsCard() {
+    const t = useStudioTranslation("remoteAttachments");
     const { control, formState, setValue } = useFormContext<RemoteAttachmentsFormData>();
     const hasDatabaseAdminAccess = useAppSelector(accessManagerSelectors.getHasDatabaseAdminAccess)();
     const formValues = useWatch({ control });
@@ -264,7 +270,7 @@ function RemoteAttachmentsSettingsCard() {
                     disabled={!hasDatabaseAdminAccess || formState.isSubmitting}
                     afterChange={resetSettingsOnToggle}
                 >
-                    Enable Remote Attachments
+                    {t("settings.enable")}
                 </FormSwitch>
                 <FrequencyField
                     control={control}
@@ -279,7 +285,7 @@ function RemoteAttachmentsSettingsCard() {
                     disabled={isSettingsDisabled}
                     type="number"
                     defaultValueLabel="unlimited"
-                    addon="attachments"
+                    addon={t("settings.attachmentsUnit")}
                 />
                 <FormInputWithDefault
                     control={control}
@@ -288,7 +294,7 @@ function RemoteAttachmentsSettingsCard() {
                     disabled={isSettingsDisabled}
                     type="number"
                     defaultValueLabel="8"
-                    addon="attachments"
+                    addon={t("settings.attachmentsUnit")}
                 />
             </Card.Body>
         </Card>

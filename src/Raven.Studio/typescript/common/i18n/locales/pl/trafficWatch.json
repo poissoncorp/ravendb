@@ -1,0 +1,97 @@
+{
+    "pause": "Wstrzymaj",
+    "resume": "Wznów",
+    "export": "Eksportuj",
+    "typesSelector": {
+        "nSelected": " wybranych typów",
+        "allSelected": "Wszystkie typy"
+    },
+    "sizeFilter": {
+        "requestSize": "Rozmiar żądania",
+        "responseSize": "Rozmiar odpowiedzi",
+        "minLabel": "Min (bajty)",
+        "minPlaceholder": "Min",
+        "maxLabel": "Maks (bajty)",
+        "maxPlaceholder": "Maks"
+    },
+    "filterPlaceholder": "Filtruj",
+    "showErrorsOnly": "Pokaż tylko błędy",
+    "adminLogsInfo": "Aby ustawić logowanie Traffic Watch, przejdź do <a>widoku Logi administratora</a>",
+    "stats": {
+        "button": "Statystyki",
+        "general": "Ogólne",
+        "sourceIps": "Źródłowe adresy IP",
+        "httpRequestsTitle": "Liczba żądań HTTP <br> (w tym web socketów)",
+        "httpRequests": "Żądania HTTP",
+        "tcpOperations": "Operacje TCP",
+        "requestDuration": "Czas trwania żądania (HTTP)",
+        "requestDurationTitle": "Percentyle czasu trwania żądań <br> (bez web socketów - liczone na podstawie ostatnich 2048 wpisów)",
+        "responseSize": "Rozmiar odpowiedzi (HTTP)",
+        "responseSizeTitle": "Percentyle rozmiaru odpowiedzi <br> (bez web socketów - liczone na podstawie ostatnich 2048 wpisów)",
+        "average": "Średnia",
+        "minimum": "Minimum",
+        "maximum": "Maksimum",
+        "filteredData": "Statystyki dla przefiltrowanych danych"
+    },
+    "monitoring": "Monitorowanie (tail -f)",
+    "clear": "Wyczyść",
+    "columns": {
+        "timestamp": "Timestamp",
+        "source": "Źródło",
+        "httpStatus": "Status HTTP",
+        "requestSize": "Rozmiar żądania",
+        "responseSize": "Rozmiar odpowiedzi",
+        "databaseName": "Nazwa bazy danych",
+        "duration": "Czas trwania",
+        "method": "Metoda",
+        "type": "Typ",
+        "details": "Szczegóły",
+        "tag": "Tag",
+        "customInfo": "Informacje niestandardowe",
+        "queryTimings": "Czasy zapytania",
+        "username": "Nazwa użytkownika"
+    },
+    "durationMs": "{{duration}} ms",
+    "notAvailable": "b/d",
+    "tcpDetails_node": "{{operation}} z węzła {{node}}",
+    "tcpDetails_version": "{{operation}} (wersja {{version}})",
+    "tcpDetails_nodeAndVersion": "{{operation}} z węzła {{node}} (wersja {{version}})",
+    "openQueryTimings": "Otwórz czasy zapytania",
+    "runQuery": {
+        "button": "Uruchom zapytanie",
+        "button_multiple": "Uruchom zapytanie ...",
+        "queryName": "Zapytanie Traffic Watch"
+    },
+    "sourceDetails": {
+        "source": "Źródło:",
+        "proxy": "Proxy:",
+        "ssoUser": "Użytkownik SSO:",
+        "certificate": "Certyfikat:",
+        "thumbprint": "Odcisk palca:"
+    },
+    "sourceCopy": {
+        "source": "Źródło: {{ip}}",
+        "proxy": "Proxy = {{ip}}",
+        "ssoUser": "Użytkownik SSO = {{identity}}",
+        "certificateName": "Nazwa certyfikatu = {{name}}",
+        "certificateThumbprint": "Odcisk palca certyfikatu = {{thumbprint}}"
+    },
+    "wellKnownAdminCertificate": "Znany certyfikat administratora",
+    "empty": "Na razie brak wpisów.",
+    "paused": "Log Traffic Watch jest wstrzymany",
+    "connecting": "Próba połączenia",
+    "bufferFull": "Bufor logu jest pełny.",
+    "clearAllEntries": "Wyczyść wszystkie wpisy.",
+    "queryTimingsDialog": {
+        "title": "Czasy zapytania",
+        "closeTitle": "Kliknij, aby zamknąć",
+        "logScale": "Użyj skali logarytmicznej",
+        "close": "Zamknij"
+    },
+    "queriesDialog": {
+        "title": "Uruchom zapytanie",
+        "cancelTitle": "Kliknij, aby anulować",
+        "selectQuery": "Wybierz zapytanie do uruchomienia:",
+        "runTitle": "Kliknij, aby uruchomić zapytanie"
+    }
+}

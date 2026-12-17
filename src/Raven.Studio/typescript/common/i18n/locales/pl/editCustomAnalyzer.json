@@ -1,0 +1,9 @@
+{
+    "heading_new": "Nowy analizator",
+    "heading_edit": "Edycja analizatora",
+    "cancelTitle": "Wróć do listy analizatorów",
+    "loadFromFileTitle": "Wczytaj analizator z pliku",
+    "nameLabel": "Nazwa analizatora",
+    "namePlaceholder": "Wpisz nazwę analizatora",
+    "codeLabel": "Kod:"
+}

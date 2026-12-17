@@ -1,0 +1,10 @@
+{
+  "title": "Na pewno?",
+  "deleting": "Usuwanie",
+  "documentsCount_one": "({{formattedCount}} dokument)",
+  "documentsCount_few": "({{formattedCount}} dokumenty)",
+  "documentsCount_many": "({{formattedCount}} dokumentów)",
+  "documentsCount_other": "({{formattedCount}} dokumentu)",
+  "hiloNote": "Uwaga: dokumenty @hilo nie zostaną usunięte.",
+  "hiloHint": "Aby usunąć dokumenty @hilo, przejdź do kolekcji @hilo."
+}

@@ -1,0 +1,20 @@
+{
+    "title": "Miejsce docelowe",
+    "local": "Lokalnie",
+    "overrideViaScript": "Zastąp konfigurację zewnętrznym skryptem",
+    "backupDirectory": "Katalog kopii zapasowej",
+    "folderPathPlaceholder_relative": "Względna ścieżka kopii zapasowej",
+    "folderPathPlaceholder_full": "Pełna ścieżka katalogu kopii zapasowej",
+    "location": {
+        "heading": "Pliki kopii zapasowej zostaną utworzone w:",
+        "nodeTag": "Tag węzła:",
+        "path": "Ścieżka:",
+        "error": "Błąd:",
+        "freeDiskSpace": "Wolne miejsce na dysku:",
+        "total": "Razem:",
+        "pathUnreachable": "(ścieżka jest niedostępna)"
+    },
+    "useCustomS3Host": "Użyj własnego hosta S3",
+    "testCredentials": "Testuj poświadczenia",
+    "createdInPath": "Pliki kopii zapasowej zostaną utworzone w ścieżce:"
+}

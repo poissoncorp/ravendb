@@ -1,0 +1,50 @@
+{
+    "connectionString": {
+        "nameAlreadyUsed": "Nazwa connection stringu jest już używana"
+    },
+    "authenticationType": {
+        "basic": "Basic",
+        "connectionString": "Connection string",
+        "passwordless": "Bez hasła"
+    },
+    "azureQueueStorage": {
+        "requiredFields": "Zdefiniuj wszystkie wymagane pola: DefaultEndpointsProtocol, AccountName i AccountKey"
+    },
+    "elasticSearch": {
+        "auth": {
+            "none": "Brak uwierzytelniania",
+            "basic": "Basic",
+            "apiKey": "Klucz API",
+            "encodedApiKey": "Zakodowany klucz API",
+            "certificate": "Certyfikat"
+        },
+        "certificateNotUploaded": "Nie przesłano certyfikatu",
+        "uploadCertificateFailed": "Nie udało się przesłać certyfikatu",
+        "nodeUrlRequired": "Wymagany jest co najmniej jeden adres URL węzła Elasticsearch. Wpisz adres URL i kliknij Dodaj."
+    },
+    "kafka": {
+        "keyAndValueRequired": "Wymagane są klucz i wartość",
+        "bootstrapServerNoProtocol": "Serwer bootstrap nie może zaczynać się od http/https",
+        "bootstrapServersFormat": "Format powinien wyglądać tak: „hostA:portNumber,hostB:portNumber,...”",
+        "serverCertificateInfo": "Podczas używania certyfikatu serwera RavenDB zostaną dla Ciebie ustawione następujące <strong>opcje konfiguracji</strong>:"
+    },
+    "olap": {
+        "destinationRequired": "Wybierz co najmniej jedno miejsce docelowe"
+    },
+    "raven": {
+        "discoveryUrlRequired": "Wymagany jest co najmniej jeden adres URL wykrywania"
+    },
+    "sql": {
+        "deprecatedProvider": "PRZESTARZAŁE: {{provider}}",
+        "connectionStringPlaceholder": "Wpisz connection string",
+        "connectionStringForProviderPlaceholder": "Wpisz pełny connection string dla: {{provider}}"
+    },
+    "databaseSettings": {
+        "noDescription": "Brak opisu",
+        "databaseValueDeleted": "<Wartość bazy danych usunięta>",
+        "minValue": "Wpisz wartość większą lub równą {{min}}"
+    },
+    "discoveryUrl": {
+        "httpsNotSupported": "Łączenie z serwera niezabezpieczonego (http) z zabezpieczonym (https) nie jest obsługiwane."
+    }
+}

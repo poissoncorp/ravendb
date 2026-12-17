@@ -1,0 +1,20 @@
+{
+  "title": "Konsola JS administratora",
+  "warning": {
+    "title": "Ostrzeżenie",
+    "message": "Nie używaj konsoli, jeśli nie masz pewności, co robisz. Uruchomienie skryptu w konsoli administratora może spowodować awarię serwera, utratę danych lub inne nieodwracalne szkody."
+  },
+  "scriptTarget": "Cel skryptu",
+  "targets": {
+    "server": "Serwer",
+    "orchestrator": "{{name}} (orkiestrator)"
+  },
+  "accessibleVariable": "Dostępne w skrypcie pod zmienną <code>{{variable}}</code>",
+  "script": "Skrypt",
+  "scriptResult": "Wynik skryptu",
+  "about": {
+    "intro": "<strong>Konsola JS administratora</strong> to wyspecjalizowana funkcja, przeznaczona głównie do usuwania błędów serwera. Daje bezpośredni dostęp do systemu i pozwala uruchamiać skrypty realizujące złożone operacje na serwerze.",
+    "usage": "Służy przede wszystkim do zaawansowanej diagnostyki i naprawy, wykonywanych przez administratorów systemu lub pomoc techniczną RavenDB.",
+    "docsLink": "Dokumentacja - Konsola JS administratora"
+  }
+}

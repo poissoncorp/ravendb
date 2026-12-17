@@ -1,0 +1,23 @@
+{
+    "timeElapsed": "Czas trwania:",
+    "operationFailed": "Operacja nie powiodła się!",
+    "legend": {
+        "status": "stan",
+        "processed": "przetworzono",
+        "total": "łącznie"
+    },
+    "documents": "Dokumenty",
+    "stage": {
+        "processed": "Przetworzono",
+        "skipped": "Pominięto",
+        "processing": "Przetwarzanie",
+        "pending": "Oczekuje"
+    },
+    "trees": "drzewa",
+    "currentTree": "Bieżące drzewo: {{treeName}}",
+    "entries": "wpisy",
+    "hideDetails": "Ukryj szczegóły",
+    "showDetails": "Pokaż szczegóły",
+    "copyErrorMessage": "Kopiuj komunikat o błędzie",
+    "monitoring": "Monitorowanie (tail -f)"
+}

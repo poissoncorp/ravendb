@@ -1,0 +1,28 @@
+{
+  "captureFor": "Przechwyć stack trace'y dla:",
+  "scope": {
+    "server": "tylko bieżącego serwera",
+    "cluster": "całego klastra"
+  },
+  "capture": "Przechwyć",
+  "exportTitle": "Eksportuj bieżące stack trace'y do pliku",
+  "export": "Eksportuj",
+  "import": "Importuj",
+  "importTitle": "Importuj stack trace'y z pliku",
+  "showFor": "Pokaż stack trace'y dla:",
+  "node": "Węzeł {{nodeTag}} ({{nodeUrl}})",
+  "unknownUrl": "<Nieznany adres URL>",
+  "loadFromPackageFailed": "Nie udało się wczytać stack trace'ów z pakietu debugowania: {{error}}",
+  "threads_one": "WĄTEK",
+  "threads_few": "WĄTKI",
+  "threads_many": "WĄTKÓW",
+  "threads_other": "WĄTKI",
+  "cpu": "CPU",
+  "copyStackTitle": "Kopiuj stos do schowka",
+  "stackTraceNotAvailable": "Stack trace jest niedostępny",
+  "threadIdsAndMore_one": "[{{firstId}},{{secondId}} i {{count}} więcej] {{threadName}}",
+  "threadIdsAndMore_few": "[{{firstId}},{{secondId}} i {{count}} więcej] {{threadName}}",
+  "threadIdsAndMore_many": "[{{firstId}},{{secondId}} i {{count}} więcej] {{threadName}}",
+  "threadIdsAndMore_other": "[{{firstId}},{{secondId}} i {{count}} więcej] {{threadName}}",
+  "stackCopied": "Stack trace został skopiowany do schowka"
+}

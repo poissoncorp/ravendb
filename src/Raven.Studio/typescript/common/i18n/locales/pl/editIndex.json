@@ -1,0 +1,371 @@
+{
+    "heading_new": "Nowy indeks",
+    "heading_edit": "Edycja indeksu",
+    "toolbar": {
+        "cancelTitle": "Wróć do listy indeksów",
+        "clone": "Klonuj",
+        "cloneTitle": "Klonuj ten indeks",
+        "cloneTitle_databaseLimitReached": "Baza danych osiągnęła maksymalną liczbę indeksów statycznych dozwoloną przez licencję na bazę danych.",
+        "cloneTitle_clusterLimitReached": "Klaster osiągnął maksymalną liczbę indeksów statycznych dozwoloną przez licencję na klaster.",
+        "copyCSharp": "Kopiuj C#",
+        "copyCSharpTitle": "Kopiuj kod C# indeksu",
+        "cSharpDefinitionTitle": "Definicja indeksu w C#",
+        "query": "Zapytanie",
+        "queryTitle": "Odpytaj indeks",
+        "terms": "Termy",
+        "termsTitle": "Przejdź do termów indeksu",
+        "advanced": "Zaawansowane",
+        "dump": "Zrzut",
+        "dumpTitle": "Zrzuć surowe pliki indeksu Lucene",
+        "optimize": "Optymalizuj",
+        "optimizeTitle": "Optymalizuj pliki indeksu Lucene",
+        "convertToStatic": "Konwertuj na statyczny",
+        "convertToStaticTitle": "Konwertuj na indeks statyczny",
+        "deleteIndexTitle": "Usuń indeks: {{name}}",
+        "deleteThisIndexTitle": "Usuń ten indeks"
+    },
+    "history": {
+        "button": "Historia indeksu",
+        "viewHistoryTitle": "Pokaż historię tego indeksu",
+        "viewClonedFromHistoryTitle": "Pokaż historię indeksu, z którego sklonowano",
+        "creationTime": "Czas utworzenia indeksu",
+        "utc": "UTC:",
+        "relative": "Względnie:",
+        "clickToLoad": "Kliknij, aby wczytać tę rewizję indeksu",
+        "loadIndex": "Wczytaj indeks",
+        "loadIndexTitle": "Wczytaj pełną definicję tej rewizji indeksu",
+        "toggleDropdown": "Przełącz listę rozwijaną",
+        "loadMapAndReduce": "Wczytaj tylko Map i Reduce",
+        "loadMapAndReduceTitle": "Wczytaj tylko metody Map i Reduce",
+        "definitionPreview": "Podgląd definicji indeksu",
+        "createdBy": "Utworzone przez:",
+        "rollingDeploymentStats": "Statystyki wdrożenia Rolling",
+        "columns": {
+            "node": "Węzeł",
+            "started": "Rozpoczęto",
+            "finished": "Zakończono",
+            "duration": "Czas trwania"
+        },
+        "notAvailable": "brak"
+    },
+    "messages": {
+        "loadIndexFailed": "Nie udało się wczytać indeksu {{indexName}}",
+        "indexNotFound": "Nie znaleziono indeksu {{indexName}}"
+    },
+    "mergeSuggestion": "To propozycja nowego indeksu, który scali następujące indeksy:<br />{{indexes}}.<br />Przejrzyj definicję indeksu przed zapisaniem.<br />Po zapisaniu następne okno wypisze oryginalne indeksy, które można usunąć.",
+    "indexName": {
+        "title": "Nazwa indeksu",
+        "placeholder": "Wpisz nazwę indeksu",
+        "alreadyUsed": "Nazwa jest już używana przez istniejący indeks."
+    },
+    "deploymentMode": {
+        "title": "Tryb wdrożenia",
+        "databaseDefault_rolling": "Domyślnie dla bazy danych (rolling - po jednym węźle naraz)",
+        "databaseDefault_parallel": "Domyślnie dla bazy danych (równolegle - wszystkie węzły naraz)",
+        "rolling": "Rolling (po jednym węźle naraz)",
+        "parallel": "Równolegle (wszystkie węzły naraz)"
+    },
+    "syntax": "Składnia",
+    "format": "Format",
+    "maps": {
+        "title": "Mapy",
+        "removeTitle": "Usuń tę mapę z indeksu",
+        "add": "Dodaj mapę"
+    },
+    "reduce": {
+        "title": "Reduce",
+        "removeTitle": "Usuń funkcję Reduce z indeksu",
+        "add": "Dodaj funkcję Reduce",
+        "outputToCollection": "Zapisz wyniki Reduce w kolekcji",
+        "outputToCollectionInfo": "Wyniki Reduce zostaną zapisane w dokumentach tworzonych w kolekcji o podanej nazwie.",
+        "collectionNamePlaceholder": "Wpisz nazwę kolekcji wyników Reduce",
+        "createReferences": "Utwórz referencje do kolekcji wyników",
+        "createReferencesInfo": {
+            "referenceCollection": "Utworzona zostanie <i>kolekcja referencji</i> z dokumentami odwołującymi się do powyższej <i>kolekcji wyników Reduce</i>.",
+            "customize": "Nazwę kolekcji i wzorzec ID dokumentów referencyjnych można dostosować poniżej."
+        },
+        "referencePattern": "Wzorzec ID dokumentów referencyjnych",
+        "referencePatternPlaceholder": "Wpisz wzorzec ID dokumentów referencyjnych",
+        "referencePatternInfo": {
+            "usage": "<strong>Wpisany wzorzec</strong> służy do tworzenia ID dokumentów kolekcji referencji.",
+            "example": "Użyj dowolnej kombinacji pól indeksu i stałego tekstu we wzorcu.<br>Np. <strong>{{example}}</strong>"
+        },
+        "referenceCollectionName": "Nazwa kolekcji dokumentów referencyjnych",
+        "referenceCollectionNamePlaceholder": "Wpisz nazwę kolekcji dokumentów referencyjnych (opcjonalnie)",
+        "referenceCollectionNameInfo": {
+            "enterName": "Wpisz nazwę kolekcji dokumentów referencyjnych.",
+            "defaultName": "<strong>Nazwa domyślna</strong> to: <strong>{{defaultName}}.</strong>"
+        }
+    },
+    "tabs": {
+        "fields": "Pola",
+        "configuration": "Konfiguracja",
+        "archivedData": "Dane zarchiwizowane",
+        "additionalAssemblies": "Dodatkowe assembly",
+        "additionalSources": "Dodatkowe źródła",
+        "schemaDefinitions": "Definicje schematów"
+    },
+    "fields": {
+        "addField": "Dodaj pole",
+        "addCompoundField": "Dodaj pole złożone",
+        "compoundFieldsCoraxOnly": "Pola złożone są dostępne tylko dla silnika wyszukiwania Corax.",
+        "vectorSearchCoraxOnly": "Wyszukiwanie wektorowe jest dostępne tylko dla silnika wyszukiwania Corax.",
+        "changeToCorax": "Zmień na Corax",
+        "changedToCorax": "Zmieniono silnik wyszukiwania indeksu na Corax",
+        "addDefaultFieldOptions": "Dodaj domyślne opcje pól",
+        "duplicateNames": "Nazwy pól się powtarzają",
+        "compoundFieldsIgnored": "Wszystkie zdefiniowane <code>pola złożone</code> zostaną zignorowane dla silnika wyszukiwania <code>Lucene</code>.",
+        "compoundFields": "Pola złożone",
+        "empty": "Nie dodano pól"
+    },
+    "compoundField": {
+        "firstFieldPlaceholder": "Nazwa pierwszego pola",
+        "secondFieldPlaceholder": "Nazwa drugiego pola"
+    },
+    "fieldOptions": {
+        "defaultFieldOptions": "Domyślne opcje pól",
+        "fieldNamePlaceholder": "Nazwa pola",
+        "switchToRegularTitle": "Kliknij, aby wrócić do zwykłej konfiguracji pola",
+        "setVectorPropertiesTitle": "Kliknij, aby ustawić właściwości pola wektorowego",
+        "configureVectorField": "Konfiguruj pole wektorowe",
+        "advanced": "Zaawansowane",
+        "removeTitle": "Usuń to pole z indeksu",
+        "store": "Przechowywanie",
+        "storeInfo": {
+            "title": "Sprawdź, czy musisz przechowywać to pole w indeksie:",
+            "notNecessary": "<strong>Przechowywanie pola NIE jest konieczne</strong>, aby filtrować według tego pola podczas odpytywania indeksu.",
+            "fullTextSearch": "Wyszukiwanie pełnotekstowe jest dostępne także bez przechowywania pola.",
+            "onlyWhen": "<strong>Przechowuj pole tylko wtedy</strong>, gdy chcesz obliczyć wartość podczas indeksowania<br>i użyć jej w projekcji w czasie zapytania.",
+            "disadvantage": "Wada:",
+            "indexSizeIncrease": "Rozmiar indeksu na dysku wzrośnie (wartość pola jest przechowywana w indeksie).",
+            "advantage": "Zaleta:",
+            "fetchedFromIndex": "Wartość jest pobierana bezpośrednio z indeksu (zamiast z magazynu dokumentów).",
+            "tutorial": "Samouczek o przechowywaniu pól"
+        },
+        "yes": "Tak",
+        "no": "Nie",
+        "fullTextSearch": "Wyszukiwanie pełnotekstowe",
+        "highlighting": "Wyróżnianie",
+        "suggestions": "Sugestie",
+        "spatial": "Dane przestrzenne",
+        "type": "Typ",
+        "strategy": "Strategia",
+        "radiusUnits": "Jednostki promienia",
+        "minX": "Minimum X",
+        "minY": "Minimum Y",
+        "maxTreeLevel": "Maksymalny poziom drzewa",
+        "maxX": "Maksimum X",
+        "maxY": "Maksimum Y",
+        "precisionTitle": "Precyzja",
+        "precision": "Precyzja:",
+        "termVector": "TermVector",
+        "indexing": "Indeksowanie",
+        "indexingNotDefinedTitle": "Nie zdefiniowano indeksowania. Wyszukiwanie jest domyślne, ponieważ zdefiniowano analizator",
+        "analyzer": "Analizator"
+    },
+    "vectorField": {
+        "dimensions": "Wymiary",
+        "dimensionsPlaceholder": "Liczba wymiarów w źródłowych embeddingach",
+        "candidatesForIndexing": "Kandydaci do indeksowania",
+        "candidatesForIndexingPlaceholder": "Liczba kandydatów",
+        "edges": "Krawędzie",
+        "edgesPlaceholder": "Liczba krawędzi",
+        "destinationEmbeddingType": "Docelowy typ embeddingu",
+        "sourceEmbeddingType": "Źródłowy typ embeddingu"
+    },
+    "configuration": {
+        "add": "Dodaj własną konfigurację indeksowania",
+        "inheritSearchEngine": "Dziedzicz ({{engine}})",
+        "keyPlaceholder": "Klucz konfiguracji indeksowania",
+        "unknownKeyTitle": "Nierozpoznana opcja konfiguracji indeksu. Serwer może ją zignorować.",
+        "ignoredOnEncryptedTitle": "Ignorowane w zaszyfrowanych bazach danych.\nCache węzłów HNSW nie jest obsługiwany w zaszyfrowanych bazach danych, więc zapytania wektorowe odczytują graf HNSW z dysku.",
+        "valuePlaceholder": "Wartość",
+        "removeTitle": "Usuń tę własną konfigurację"
+    },
+    "archivedData": {
+        "defaultBehaviorInfo": "Domyślne zachowanie indeksowania danych zarchiwizowanych zależy od źródła danych indeksu:",
+        "dataSource": "Źródło danych:",
+        "defaultIndexingBehavior": "Domyślne zachowanie indeksowania:",
+        "documents": "Dokumenty",
+        "counters": "Liczniki",
+        "timeSeries": "Szeregi czasowe",
+        "excludeArchivedDocuments": "Wyklucz zarchiwizowane dokumenty",
+        "includeArchivedDocuments": "Uwzględnij zarchiwizowane dokumenty",
+        "queryingInfo": "Podczas odpytywania indeksu wyniki będą oparte tylko na danych z dokumentów uwzględnionych w procesie indeksowania.",
+        "processingBehavior": "Zachowanie przetwarzania",
+        "behavior": {
+            "default": "Domyślne",
+            "archivedOnly": "Tylko zarchiwizowane",
+            "includeArchived": "Uwzględnij zarchiwizowane",
+            "excludeArchived": "Wyklucz zarchiwizowane"
+        },
+        "behaviorDescription": {
+            "archivedOnly": "=> Zostaną uwzględnione tylko zarchiwizowane dokumenty",
+            "includeArchived": "=> Zostaną uwzględnione dokumenty zarchiwizowane i niezarchiwizowane",
+            "excludeArchived": "=> Zostaną uwzględnione tylko niezarchiwizowane dokumenty"
+        }
+    },
+    "additionalAssemblies": {
+        "add": "Dodaj assembly",
+        "source": "Źródło assembly",
+        "sourceTitle": "Wybierz typ źródła assembly",
+        "serverRuntime": "Środowisko uruchomieniowe serwera",
+        "path": "Ścieżka",
+        "assemblyName": "Nazwa assembly",
+        "assemblyNamePlaceholder": "Wpisz nazwę assembly",
+        "assemblyPath": "Ścieżka assembly",
+        "assemblyPathPlaceholder": "Wpisz ścieżkę do assembly",
+        "packageName": "Nazwa pakietu",
+        "packageNamePlaceholder": "Wpisz nazwę pakietu",
+        "packageVersion": "Wersja pakietu",
+        "packageVersionPlaceholder": "Wpisz wersję pakietu",
+        "useDefaultPackageSource": "Użyj domyślnego URL źródła pakietów",
+        "packageSourceUrl": "URL źródła pakietów",
+        "packageSourceUrlPlaceholder": "Wpisz URL źródła pakietów",
+        "usings": "Dyrektywy using",
+        "namespacePlaceholder": "Wpisz przestrzeń nazw (np. System.Net)",
+        "addNamespace": "Dodaj przestrzeń nazw",
+        "removeNamespaceTitle": "Usuń przestrzeń nazw",
+        "removeTitle": "Usuń informacje o tym dodatkowym assembly",
+        "empty": "Nie dodano dodatkowych assembly"
+    },
+    "additionalSources": {
+        "upload": "Prześlij plik źródłowy",
+        "downloadTitle": "Pobierz ten plik",
+        "removeTitle": "Usuń ten wpis",
+        "clickToView": "Kliknij plik źródłowy, aby go wyświetlić",
+        "empty": "Nie przesłano dodatkowych źródeł"
+    },
+    "schemaDefinitions": {
+        "add": "Dodaj nową definicję schematu",
+        "selectCollectionLabel": "Wybierz kolekcję dla definicji schematu",
+        "selectCollection": "Wybierz kolekcję",
+        "formatTitle": "Formatuj JSON",
+        "removeTitle": "Usuń tę definicję schematu",
+        "empty": "Nie dodano definicji schematów"
+    },
+    "test": {
+        "title": "Testowanie indeksu",
+        "scanLimit": "Limit skanowania",
+        "scanLimitPlaceholder": "Ustaw maksymalną liczbę dokumentów do przetworzenia",
+        "scanLimitTitle": "Ustaw liczbę dokumentów do przetworzenia (domyślnie 10 000)",
+        "timeLimit": "Limit czasu",
+        "timeLimitPlaceholder": "Ustaw timeout operacji (domyślnie: 15)",
+        "timeLimitTitle": "Ustaw timeout operacji",
+        "seconds": "sekund",
+        "run": "Uruchom test",
+        "runTitle": "Uruchom test z bieżącymi ustawieniami",
+        "toggleResultsTitle": "Pokaż lub ukryj wyniki testu",
+        "query": "Zapytanie",
+        "queryPlaceholder": "Wpisz skrypt transformacji",
+        "display": "Wyświetlanie",
+        "results": "Wyniki",
+        "indexEntries": "Wpisy indeksu",
+        "mapResults": "Wyniki Map",
+        "reduceResults": "Wyniki Reduce",
+        "noResults": "Brak wyników testu."
+    },
+    "autoIndex": {
+        "index": "Indeks",
+        "mapReduce": "Map-Reduce",
+        "map": "Map",
+        "collection": "Kolekcja",
+        "groupBy": "Grupuj według",
+        "reduceKey": "Klucz Reduce",
+        "indexFields": "Pola indeksu",
+        "noAggregationFields": "Brak pól agregacji",
+        "search": "Wyszukiwanie",
+        "highlighting": "Wyróżnianie",
+        "exact": "Dokładne",
+        "vectorSearch": "Wyszukiwanie wektorowe",
+        "spatial": "Dane przestrzenne"
+    },
+    "about": {
+        "intro": "W tym widoku możesz utworzyć nowy indeks lub edytować istniejący.<br/>Indeksowanie rozpocznie się natychmiast po zapisaniu indeksu.",
+        "indexTypes": "Możesz tworzyć różne typy indeksów:<br/>Map / Multi-Map / Map-Reduce / Multi-Map-Reduce",
+        "deploymentMode": "Wybierz tryb wdrożenia indeksu:<br/>równoległy / Rolling",
+        "fields": "Możesz skonfigurować pola indeksu pod kątem:<br/>wyszukiwania pełnotekstowego, wyróżniania, sugestii, zapytań przestrzennych<br/>oraz przechowywania pól indeksu.",
+        "configuration": "Dostosuj konfigurację indeksu:<br/>np. wybierz silnik indeksowania: Corax / Lucene",
+        "additionalSources": "Dodaj dodatkowe assembly i źródła, aby rozszerzyć funkcje indeksu przez odwołania do klas i metod z innych plików.",
+        "test": "Przed zapisaniem możesz przetestować indeks w tym widoku.",
+        "history": "Historia indeksu jest dostępna podczas edycji istniejącego indeksu<br/>i pokazuje najnowsze rewizje indeksu.",
+        "docsLink": "Docs - Widok indeksu"
+    },
+    "featureAvailability": {
+        "additionalAssembliesFromNuGet": "Dodatkowe assembly z NuGet"
+    },
+    "dialog": {
+        "close": "Zamknij",
+        "closeTitle": "Zamknij to okno"
+    },
+    "syntaxSamples": {
+        "exampleHeading": "<strong>Przykład w {{language}}</strong>",
+        "copyTitle": "Kopiuj przykład kodu",
+        "copied": "Przykład został skopiowany do schowka"
+    },
+    "mapSyntax": {
+        "title": "Funkcja Map indeksu",
+        "description": "Funkcja Map projektuje pola, według których wyszukuje się lub grupuje w funkcji Reduce.<br/>W indeksach Multi-Map każda funkcja Map powinna projektować <strong>ten sam</strong> zestaw pól.",
+        "examplesInfo": "Poniższe przykłady indeksują dane firm z USA.",
+        "exampleHeading": "<strong>Przykład funkcji Map w {{language}}</strong>"
+    },
+    "mapReduceSyntax": {
+        "title": "Funkcja Reduce indeksu",
+        "description": "Funkcja Reduce grupuje wyniki etapu Map według wskazanego pola i sumuje ich wartości.<br/>Wynik funkcji Map i Reduce musi mieć <strong>taką samą</strong> strukturę.",
+        "examplesInfo": "Poniższe przykłady definicji indeksu Map-Reduce indeksują łączny przychód na dostawcę i kategorię dla produktów o cenie jednostkowej > 10, które nie zostały wycofane.",
+        "exampleHeading": "<strong>Przykład Map-Reduce w {{language}}</strong>:"
+    },
+    "additionalSyntax": {
+        "title": "Dodatkowe źródła i assembly",
+        "externalCode": "Metody Map i Reduce indeksu mogą odwoływać się do kodu z zewnętrznych plików źródłowych.",
+        "uploadRequired": "Aby indeks się skompilował, odpowiednie źródła muszą zostać przesłane do definicji indeksu.",
+        "whereToAdd": "Dodatkowe pliki źródłowe możesz przesłać na karcie <strong>Dodatkowe źródła</strong>.<br/>Przywoływane dodatkowe assembly możesz dodać na karcie <strong>Dodatkowe assembly</strong> (tylko C#).",
+        "toUse": "Aby użyć:",
+        "addPackage": "Dodaj pakiet NuGet <strong>DocumentFormat.OpenXml</strong> na karcie Dodatkowe assembly.",
+        "uploadSource": "Prześlij plik źródłowy na karcie Dodatkowe źródła."
+    },
+    "dump": {
+        "title": "Zrzut indeksu",
+        "directoryPath": "Ścieżka katalogu",
+        "directoryPathPlaceholder": "Wpisz ścieżkę folderu dla zrzutu surowych plików indeksu",
+        "context": "Kontekst",
+        "dumpFiles": "Zrzuć pliki indeksu"
+    },
+    "optimize": {
+        "title": "Optymalizacja indeksu",
+        "removeUnnecessaryData": "Optymalizacja usunie z indeksu niepotrzebne dane i zapisze go ponownie w bardziej optymalnej postaci.",
+        "indexDisabled": "Na czas optymalizacji indeks zostanie wyłączony.",
+        "noReindexing": "Optymalizacja indeksu nie uruchamia ponownego indeksowania.",
+        "optimizeFiles": "Optymalizuj pliki indeksu"
+    },
+    "convertToStatic": {
+        "title": "Konwersja na indeks statyczny",
+        "createTitle": "Utwórz indeks statyczny",
+        "create": "Utwórz nowy indeks statyczny",
+        "downloadJsonTitle": "Pobierz indeks statyczny jako JSON",
+        "downloadJson": "Pobierz JSON",
+        "downloadCsharpTitle": "Pobierz indeks statyczny jako klasę C#",
+        "downloadCsharp": "Pobierz klasę C#"
+    },
+    "deleteConfirm": {
+        "title_single": "Usunąć indeks?",
+        "title_multiple": "Usunąć indeksy?",
+        "subTitle": "Usuwasz indeks:",
+        "subTitleMultiple_one": "Usuwasz <strong>{{count}}</strong> indeks:",
+        "subTitleMultiple_few": "Usuwasz <strong>{{count}}</strong> indeksy:",
+        "subTitleMultiple_many": "Usuwasz <strong>{{count}}</strong> indeksów:",
+        "subTitleMultiple_other": "Usuwasz <strong>{{count}}</strong> indeksów:",
+        "reduceResultsCollections": "(Kolekcje wyników Reduce: {{collection}}, {{referenceCollection}})",
+        "reduceResultsCollection": "(Kolekcja wyników Reduce: {{collection}})",
+        "skippingLocked": "Pomijane indeksy z blokadą:",
+        "warning": {
+            "collectionsCreated": "Kolekcje wyników Reduce zostały utworzone przez indeks lub indeksy.",
+            "note": "<strong>Uwaga</strong>:<br/>Kliknięcie „Usuń” usunie indeks lub indeksy, ale nie usunie kolekcji wyników Reduce. Dokumenty z tych kolekcji trzeba usunąć ręcznie.",
+            "important": "<strong>Ważne</strong>:<br/>W klastrze te dokumenty trzeba usunąć <strong>na każdym węźle osobno</strong>, ponieważ ich usunięcie nie jest replikowane między węzłami."
+        },
+        "success_one": "Usunięto {{count}} indeks",
+        "success_few": "Usunięto {{count}} indeksy",
+        "success_many": "Usunięto {{count}} indeksów",
+        "success_other": "Usunięto {{count}} indeksów"
+    }
+}

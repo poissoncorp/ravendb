@@ -1,0 +1,6 @@
+{
+  "killFailed": "Nie udało się przerwać zapytania",
+  "errorQueryingIndex": "Błąd podczas odpytywania indeksu",
+  "indexNotFound": "Nie znaleziono indeksu",
+  "incorrectSyntax": "Niepoprawna składnia polecenia zapytania"
+}

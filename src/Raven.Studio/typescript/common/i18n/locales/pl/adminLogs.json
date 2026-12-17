@@ -1,0 +1,156 @@
+{
+  "minLevel": "Poziom minimalny:",
+  "settings": "Ustawienia",
+  "download": "Pobierz",
+  "close": "Zamknij",
+  "viewLogs": {
+    "title": "Logi w tym widoku",
+    "paused": "Wstrzymano",
+    "bufferFullPopover": "Bufor logów jest pełny. Zwiększ jego rozmiar w „Ustawieniach wyświetlania” lub wyczyść wszystkie wpisy.",
+    "resumeTitle": "Kliknij, aby wznowić logowanie",
+    "pauseTitle": "Kliknij, aby wstrzymać logowanie",
+    "resume": "Wznów",
+    "pause": "Wstrzymaj",
+    "clear": "Wyczyść",
+    "monitorTitle": "Włącz lub wyłącz monitorowanie (tail -f)",
+    "monitor": "Monitoruj (tail -f)",
+    "export": "Eksportuj"
+  },
+  "diskLogs": {
+    "title": "Logi na dysku"
+  },
+  "filterState": {
+    "active": "Są aktywne filtry",
+    "notActive": "Brak aktywnych filtrów"
+  },
+  "list": {
+    "searchPlaceholder": "Szukaj...",
+    "collapseAll": "Zwiń wszystko",
+    "expandAll": "Rozwiń wszystko",
+    "displaySettings": "Ustawienia wyświetlania",
+    "bufferFullAlert": "Bufor logów jest pełny. Zwiększ jego rozmiar w „Ustawieniach wyświetlania” lub <button>wyczyść wszystkie wpisy</button>.",
+    "fieldNames": {
+      "threadId": "ID wątku",
+      "nodeTag": "Tag węzła"
+    }
+  },
+  "tableValue": {
+    "null": "null",
+    "false": "false",
+    "true": "true"
+  },
+  "persistInfo": "Jeśli nie zostanie zapisany, poziom minimalny wróci do domyślnego po restarcie serwera.",
+  "persistMinLevel": "Zapisz poziom minimalny w <code>settings.json</code>",
+  "persistConfiguration": "Zapisz tę konfigurację w <code>settings.json</code>",
+  "defaultFilterAction": {
+    "label": "Domyślna akcja filtra",
+    "info": "Ta akcja <strong>nie obowiązuje</strong>, gdy nie zdefiniowano żadnych filtrów.<br/>Ta akcja <strong>obowiązuje</strong> w następujących przypadkach:",
+    "noMatchItem": "Gdy wpis logu nie pasuje do żadnego zdefiniowanego filtra.",
+    "neutralItem": "Gdy wpis logu pasuje do filtra z akcją <code>Neutral</code>, a żaden z kolejnych filtrów nie ma zastosowania."
+  },
+  "filters": {
+    "label": "Filtry",
+    "addButton": "Dodaj filtr"
+  },
+  "filterField": {
+    "minLevel": "Poziom minimalny",
+    "maxLevel": "Poziom maksymalny",
+    "action": "Akcja",
+    "actionInfo": {
+      "intro": "Wybrana akcja zostanie zastosowana do wszystkich wpisów logu spełniających reguły logowania filtra (warunek + poziom minimalny i maksymalny):",
+      "ignore": "<code>Ignore</code> - wpis logu nie zostanie zapisany.",
+      "ignoreFinal": "<code>IgnoreFinal</code> - wpis logu nie zostanie zapisany.<br/>Wszystkie kolejne filtry z takimi samymi regułami logowania jak ten filtr zostaną pominięte.",
+      "log": "<code>Log</code> - wpis logu zostanie zapisany.",
+      "logFinal": "<code>LogFinal</code> - wpis logu zostanie zapisany.<br/>Wszystkie kolejne filtry z takimi samymi regułami logowania jak ten filtr zostaną pominięte.",
+      "neutral": "<code>Neutral</code> - decyzja zostaje przekazana następnemu filtrowi pasującemu do wpisu logu. Jeśli żaden inny filtr nie pasuje, zostanie zastosowana „Domyślna akcja filtra”."
+    },
+    "condition": "Warunek",
+    "conditionInfo": {
+      "intro": "To wyrażenie zostanie sprawdzone dla wpisów logu.<br/>Przykłady:",
+      "database": "Wpisy logu dotyczące <strong>bazy danych „DB1”</strong>:",
+      "databaseWithException": "Wpisy logu dla <strong>bazy danych „DB2”</strong> z <strong>wyjątkiem</strong>:",
+      "index": "Wpisy logu powiązane z <strong>indeksem „MyIndex”</strong>:",
+      "logger": "Wpisy logu z określonego <strong>loggera</strong>:",
+      "length": "Wpisy logu przekraczające określoną długość:",
+      "learnMore": "Więcej o warunkach znajdziesz w:"
+    },
+    "minLevelDisabled": "Poziom minimalny nie może być wyższy niż maksymalny",
+    "maxLevelDisabled": "Poziom maksymalny nie może być niższy niż minimalny"
+  },
+  "diskDownload": {
+    "title": "Pobieranie - logi na dysku",
+    "startDatePlaceholder": "Wybierz datę początkową",
+    "localAddon": "czas lokalny",
+    "minimumDateTitle": "Zostanie użyta minimalna data końcowa",
+    "useMinimumDate": "Użyj minimalnej daty początkowej",
+    "endDatePlaceholder": "Wybierz datę końcową",
+    "maximumDateTitle": "Zostanie użyta maksymalna data końcowa",
+    "useMaximumDate": "Użyj maksymalnej daty końcowej",
+    "downloadStarted": "Pobieranie rozpocznie się za chwilę..."
+  },
+  "diskSettings": {
+    "title": "Ustawienia - logi na dysku",
+    "enable": "Włącz",
+    "selectAll": "Zaznacz wszystko",
+    "selectEventTypes": "Wybierz typy zdarzeń",
+    "msAddon": "ms",
+    "bytesAddon": "bajtów",
+    "readOnly": "Tylko do odczytu",
+    "readOnlyInfo": "Tych ustawień nie można tu edytować, ale można je skonfigurować w konfiguracji serwera.",
+    "readOnlyInfoSingle": "Tego ustawienia nie można tu edytować, ale można je skonfigurować w konfiguracji serwera.",
+    "currentMinLevel": "Bieżący poziom minimalny",
+    "table": {
+      "path": "Ścieżka",
+      "level": "Poziom",
+      "minLevel": "Poziom minimalny",
+      "archiveAboveSize": "Archiwizuj powyżej rozmiaru",
+      "maxArchivedDays": "Maksymalna liczba dni archiwum",
+      "maxArchivedFiles": "Maksymalna liczba plików archiwum",
+      "archiveFileCompression": "Kompresja plików archiwum"
+    },
+    "logs": {
+      "title": "Logi",
+      "heading": "Ustaw filtry i poziom minimalny",
+      "minLevelInfo": "Zapisywane będą tylko wpisy logu na tym poziomie lub wyższym, nawet jeśli filtr pasuje do wpisu z niższym poziomem."
+    },
+    "auditLogs": {
+      "title": "Logi audytu"
+    },
+    "microsoftLogs": {
+      "title": "Logi Microsoft",
+      "heading": "Ustaw poziom minimalny"
+    },
+    "trafficWatch": {
+      "title": "Traffic Watch",
+      "filterByChangeType": "Filtruj według typu zmiany",
+      "filterByStatusCode": "Filtruj według kodu statusu HTTP",
+      "selectStatusCodes": "Wybierz kody statusu",
+      "filterByDatabase": "Filtruj według bazy danych",
+      "selectDatabases": "Wybierz bazy danych",
+      "filterByHttpMethod": "Filtruj według metody HTTP",
+      "selectHttpMethods": "Wybierz metody HTTP",
+      "filterByCertificateThumbprint": "Filtruj według odcisku palca certyfikatu",
+      "certificateThumbprintPlaceholder": "Odcisk palca certyfikatu",
+      "addThumbprint": "Dodaj",
+      "minRequestSize": "Minimalny rozmiar żądania",
+      "minRequestDuration": "Minimalny czas trwania żądania",
+      "minDurationPlaceholder": "Minimalny czas trwania",
+      "minResponseSize": "Minimalny rozmiar odpowiedzi"
+    },
+    "eventListener": {
+      "title": "Nasłuchiwanie zdarzeń",
+      "eventTypes": "Typy zdarzeń",
+      "minDuration": "Minimalny czas trwania",
+      "minDurationPlaceholder": "Minimalny czas trwania w ms",
+      "allocationsLoggingInterval": "Interwał logowania alokacji",
+      "allocationsLoggingCount": "Liczba logowanych alokacji"
+    }
+  },
+  "displaySettings": {
+    "title": "Ustawienia - wyświetlanie",
+    "maxLogsCount": "Maksymalna liczba logów"
+  },
+  "viewSettings": {
+    "title": "Ustawienia - logi w tym widoku"
+  }
+}

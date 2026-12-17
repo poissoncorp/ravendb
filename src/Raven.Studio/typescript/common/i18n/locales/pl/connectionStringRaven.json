@@ -1,0 +1,16 @@
+{
+  "nameLabel": "Nazwa",
+  "nameTitle": "Wpisz dowolną nazwę tego connection stringu",
+  "namePlaceholder": "Wpisz nazwę connection stringu",
+  "databaseLabel": "Baza danych",
+  "databasePlaceholder": "Wpisz bazę danych dla connection stringu",
+  "databaseTitle": "Docelowa baza danych",
+  "discoveryUrls": {
+    "label": "Adresy URL wykrywania",
+    "placeholder": "Wpisz adres URL wykrywania do dodania",
+    "addButton": "Dodaj URL",
+    "testFailedTitle": "Test połączenia nie powiódł się!",
+    "removeTitle": "Usuń adres URL",
+    "testTitle": "Testuj połączenie z adresem URL"
+  }
+}

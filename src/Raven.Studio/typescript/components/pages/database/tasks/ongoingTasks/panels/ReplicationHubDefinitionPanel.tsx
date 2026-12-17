@@ -30,6 +30,7 @@ import { useAppSelector } from "components/store";
 import { Icon } from "components/common/Icon";
 import { DISCONNECTED_SINKS_HINT, ReplicationHubSinksHeader } from "../partials/ReplicationHubSinksHeader";
 import { getSinkKey, useReplicationHubSinks } from "../partials/useReplicationHubSinks";
+import { useStudioTranslation } from "hooks/useStudioTranslation";
 import { DetailsToggleProps, TaskPanelToggleButton } from "./EtlPanelComponents";
 
 interface ReplicationHubPanelProps extends BaseOngoingTaskPanelProps<OngoingTaskHubDefinitionInfo> {
@@ -113,6 +114,7 @@ function Settings(props: ReplicationHubPanelProps) {
 
 function Details(props: ReplicationHubPanelProps) {
     const { connectedSinks } = props;
+    const t = useStudioTranslation("ongoingTasks");
     const sinksState = useReplicationHubSinks(connectedSinks);
     const { visibleSinks, expandedSinkKeys, toggleSinkExpanded, toggleAllExpanded } = sinksState;
 
@@ -163,12 +165,12 @@ function Details(props: ReplicationHubPanelProps) {
                             />
                         );
                     })}
-                    {visibleSinks.length === 0 && <EmptySet>No sinks match the selected filters</EmptySet>}
+                    {visibleSinks.length === 0 && <EmptySet>{t("replicationHub.noMatchingSinks")}</EmptySet>}
                 </div>
             )}
             {connectedSinks.length === 0 && (
                 <div className="margin-left">
-                    <EmptySet>No sinks connected</EmptySet>
+                    <EmptySet>{t("replicationHub.noSinks")}</EmptySet>
                     <p className="small text-muted text-center mb-3">{DISCONNECTED_SINKS_HINT}</p>
                 </div>
             )}
@@ -178,6 +180,7 @@ function Details(props: ReplicationHubPanelProps) {
 
 export function ReplicationHubDefinitionPanel(props: ReplicationHubPanelProps) {
     const { data, toggleSelection, isSelected, onTaskOperation, isDeleting, isTogglingState } = props;
+    const t = useStudioTranslation("ongoingTasks");
 
     const hasDatabaseAdminAccess = useAppSelector(accessManagerSelectors.getHasDatabaseAdminAccess)();
 
@@ -204,7 +207,7 @@ export function ReplicationHubDefinitionPanel(props: ReplicationHubPanelProps) {
                 <RichPanelActions>
                     <span>
                         <Icon icon="pull-replication-hub" />
-                        Replication Hub
+                        {t("taskType.replicationHub")}
                     </span>
                     <OngoingTaskStatus
                         task={data}

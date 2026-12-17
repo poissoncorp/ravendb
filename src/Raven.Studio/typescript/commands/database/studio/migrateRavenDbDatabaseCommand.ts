@@ -1,6 +1,9 @@
 import commandBase = require("commands/commandBase");
 import database = require("models/resources/database");
 import endpoints = require("endpoints");
+import i18nModule = require("common/i18n/i18n");
+
+const t = i18nModule.createTranslator("studioCommands");
 
 class migrateRavenDbDatabaseCommand extends commandBase {
 
@@ -12,7 +15,7 @@ class migrateRavenDbDatabaseCommand extends commandBase {
         const url = endpoints.databases.smuggler.adminSmugglerMigrateRavendb;
         
         return this.post(url, JSON.stringify(this.dto), this.db)
-            .fail((response: JQueryXHR) => this.reportError("Failed to migrate database", response.responseText, response.statusText));
+            .fail((response: JQueryXHR) => this.reportError(t("migrateFailed"), response.responseText, response.statusText));
     }
 }
 

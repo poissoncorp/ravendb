@@ -1,0 +1,242 @@
+{
+  "title": "Zapytanie",
+  "syntax": "Składnia",
+  "asteriskWarning": "Zapytanie zawiera <strong>*.*</strong>. Czy chodziło o <strong>*:*</strong>?",
+  "runFailed": "Nie udało się uruchomić zapytania",
+  "durationMs": "{{duration}} ms",
+  "durationBelowOneMs": "<1 ms",
+  "save": {
+    "namePlaceholder": "Nazwa zapytania",
+    "buttonTitle": "Zapisz zapytanie pod podaną nazwą",
+    "saveEllipsis": "Zapisz...",
+    "alreadyExists": "Zapytanie {{name}} już istnieje",
+    "overwriteQuestion": "Nadpisać istniejące zapytanie?",
+    "no": "Nie",
+    "overwrite": "Nadpisz",
+    "saved": "Zapytanie zostało zapisane"
+  },
+  "savedQueries": {
+    "loadTitle": "Wczytaj zapisane zapytanie",
+    "button": "Wczytaj zapytanie",
+    "preview": "Podgląd zapytania",
+    "name": "Nazwa:",
+    "load": "Wczytaj",
+    "select": "Wybierz zapytanie",
+    "filterPlaceholder": "filtruj",
+    "filterTitle": "Filtruj zapisane zapytania według nazwy",
+    "deleteTitle": "Usunąć zapytanie?",
+    "deleteConfirm": "Usunąć zapytanie „{{name}}”?",
+    "recentQuery": "Ostatnie zapytanie",
+    "recentQueryFor": "Ostatnie zapytanie ({{name}})"
+  },
+  "settings": {
+    "title": "Ustawienia",
+    "cacheEnabled": "Cache włączony",
+    "disableAutoIndex": "Nie twórz nowego indeksu automatycznego",
+    "storedFieldsOnly": "Pokaż tylko przechowywane pola indeksu",
+    "rawEntries_documents": "Pokaż surowe wpisy indeksu zamiast pasujących dokumentów",
+    "rawEntries_results": "Pokaż surowe wpisy indeksu zamiast wyników indeksu",
+    "ignoreLimit": "Ignoruj limit rozmiaru zapytania do indeksu",
+    "projectionBehavior": "Zachowanie projekcji"
+  },
+  "abort": {
+    "button": "Przerwij zapytanie",
+    "confirmTitle": "Przerwać zapytanie?",
+    "confirmMessage": "Przerwać aktualnie wykonywane zapytanie?"
+  },
+  "results": {
+    "title": "Wyniki",
+    "rawOutputTitle": "Pokaż surowe dane wyjściowe",
+    "noResults": "Nie znaleziono wyników.",
+    "noStoredFields": "Indeks <strong>{{name}}</strong> nie zawiera żadnych przechowywanych pól.",
+    "indexEntryPreview": "Podgląd wpisu indeksu",
+    "staleIndex": "Indeks jest nieaktualny. Możliwe, że nie wyświetlono wszystkich wyników.",
+    "dataChanged": "Dane uległy zmianie. Wyniki mogą zawierać duplikaty lub nieaktualne wpisy.",
+    "refresh": "Odśwież.",
+    "fanOutWarning": "Użycie <code>LIMIT</code> lub <code>OFFSET</code> w RQL razem z <code>DISTINCT</code> lub indeksami Fanout może dać nieprzewidywalną paginację. <a href=\"{{url}}\" target=\"_blank\">Zobacz szczegóły.</a>"
+  },
+  "spatial": {
+    "showingFirst_one": "Na mapie pokazano pierwszy wynik: {{formattedCount}}.",
+    "showingFirst_few": "Na mapie pokazano pierwsze wyniki: {{formattedCount}}.",
+    "showingFirst_many": "Na mapie pokazano pierwsze wyniki: {{formattedCount}}.",
+    "showingFirst_other": "Na mapie pokazano pierwsze wyniki: {{formattedCount}}.",
+    "loadMore": "Wczytaj więcej.",
+    "loadFailed": "Nie udało się pobrać wyników przestrzennych.",
+    "reload": "Wczytaj ponownie.",
+    "streetsMap": "Mapa ulic",
+    "topographyMap": "Mapa topograficzna",
+    "popupDocument": "Dokument: {{id}}",
+    "pointFields": "Pola punktów:",
+    "polygons": "Wielokąty",
+    "circles": "Koła",
+    "attribution": "© {{link}} Contributors"
+  },
+  "index": {
+    "dropdown": "Indeks „{{name}}”",
+    "allDocuments": "Wszystkie dokumenty",
+    "view": "Pokaż indeks",
+    "edit": "Edytuj indeks",
+    "explainTitle": "Pokazuje, dlaczego do obsługi zapytania użyto danego indeksu",
+    "explain": "Wyjaśnij, dlaczego użyto tego indeksu",
+    "explainUnavailable": "Dostępne tylko dla indeksów dynamicznych",
+    "termsTitle": "Przejdź do termów indeksu",
+    "terms": "Pokaż termy indeksu",
+    "performanceTitle": "Przejdź do wydajności indeksu",
+    "performance": "Wydajność indeksu",
+    "visualizer": "Wizualizator MapReduce",
+    "visualizerUnavailable": "Dostępne tylko dla indeksów map-reduce",
+    "notFound": "Nie znaleziono indeksu",
+    "notFoundOrRecentQuery": "Nie znaleziono indeksu ani ostatniego zapytania: {{name}}"
+  },
+  "summary": {
+    "collection": "kolekcja",
+    "usedToGetResults_cached": "został użyty do pobrania wyników z cache w czasie <strong>{{duration}}</strong>",
+    "usedToGetResults_fresh": "został użyty do pobrania wyników w czasie <strong>{{duration}}</strong>",
+    "storedFieldsOnly": ". Pokazano tylko <strong>przechowywane pola indeksu</strong>.",
+    "rawIndexEntries": ". Pokazano <strong>surowe wpisy indeksu</strong>.",
+    "timingsInfo": "Aby zobaczyć szczegóły czasów, dołącz <a target=\"_blank\" href=\"{{url}}\">Query Timings</a>"
+  },
+  "deleteDocuments": {
+    "buttonTitle": "Usuń wszystkie dokumenty pasujące do zapytania",
+    "button": "Usuń dokumenty",
+    "unselectItems": "Przed usunięciem dokumentów odznacz wszystkie elementy",
+    "mapIndexesOnly": "Dostępne tylko dla indeksów Map (niezdefiniowanych na licznikach ani szeregach czasowych)",
+    "dialogTitle": "Usunąć dokumenty pasujące do zapytania?",
+    "noDocumentsTitle": "Brak dokumentów do usunięcia",
+    "deleting": "Usuwasz",
+    "documentsFrom_one": "dokument z",
+    "documentsFrom_few": "dokumenty z",
+    "documentsFrom_many": "dokumentów z",
+    "documentsFrom_other": "dokumentu z",
+    "matchingQuery": "Te dokumenty pasują do następującego zapytania:",
+    "noMatchingDocuments": "Żaden dokument nie pasuje do zapytania:",
+    "success": "Usunięto dokumenty",
+    "failed": "Nie udało się usunąć dokumentów: {{message}}"
+  },
+  "stats": {
+    "buttonTitle": "Pokaż statystyki zapytania",
+    "button": "Statystyki",
+    "title": "Statystyki zapytania",
+    "totalResults": "Łączna liczba wyników:",
+    "status": "Stan",
+    "stale": "Nieaktualny",
+    "upToDate": "Aktualny",
+    "duration": "Czas trwania:",
+    "index": "Indeks:",
+    "etag": "ETag:",
+    "close": "Zamknij"
+  },
+  "export": {
+    "buttonTitle": "Eksportuj wyniki zapytania jako CSV/JSON",
+    "button": "Eksportuj do pliku",
+    "format": "Format",
+    "columns": "Kolumny",
+    "allColumns": "Wszystkie",
+    "visibleColumns": "Widoczne",
+    "export": "Eksportuj"
+  },
+  "display": {
+    "buttonTitle": "Wybierz pola dokumentu wyświetlane w wynikach",
+    "button": "Wyświetlanie",
+    "collapseResults": "Zwiń wyniki",
+    "expandResults": "Rozwiń wyniki"
+  },
+  "plot": {
+    "selectionLabel": "Zaznaczenie",
+    "buttonTitle": "Narysuj wykres szeregu czasowego",
+    "button": "Wykres szeregu czasowego"
+  },
+  "tabs": {
+    "results": "Wyniki",
+    "spatialMap": "Mapa przestrzenna",
+    "includesRevisions": "Includes (rewizje)",
+    "includes": "Includes ({{name}})",
+    "explanations": "Wyjaśnienia",
+    "queryPlan": "Plan zapytania",
+    "highlight": "Highlight ({{fieldName}})",
+    "timings": "Czasy"
+  },
+  "explanations": {
+    "columns": {
+      "show": "Pokaż",
+      "showTitle": "Pokaż szczegółowe wyjaśnienie",
+      "id": "Id",
+      "explanation": "Wyjaśnienie"
+    },
+    "detailsTitle": "Wyjaśnienie dla: {{id}}"
+  },
+  "revisions": {
+    "columns": {
+      "show": "Pokaż",
+      "showTitle": "Pokaż podgląd rewizji",
+      "revision": "Rewizja",
+      "sourceDocument": "Dokument źródłowy",
+      "lastModified": "Ostatnia modyfikacja",
+      "changeVector": "Change Vector"
+    },
+    "detailsTitle": "Element rewizji"
+  },
+  "plan": {
+    "range": "Zakres: {{low}} ; {{high}}",
+    "boosting": "Boosting:",
+    "boostFactor": "(współczynnik: {{factor}})",
+    "boostingTitle_true": "Boosting: tak",
+    "boostingTitle_false": "Boosting: nie",
+    "boostingTitleWithFactor_true": "Boosting: tak (współczynnik: {{factor}})",
+    "boostingTitleWithFactor_false": "Boosting: nie (współczynnik: {{factor}})",
+    "count": "Liczba: {{value}}",
+    "countApproximate": "Liczba: ~{{value}}",
+    "countUnknown": "Liczba: <unknown>",
+    "field": "Pole:",
+    "comparer": "Komparator #{{index}}:",
+    "comparerOrder_ascending": "Kolejność: rosnąca",
+    "comparerOrder_descending": "Kolejność: malejąca",
+    "fieldType": "Typ pola: {{fieldType}}",
+    "iteratorDirection_backward": "Kierunek iteratora: wstecz",
+    "iteratorDirection_forward": "Kierunek iteratora: do przodu",
+    "order_ascending": "Kolejność: rosnąca",
+    "order_descending": "Kolejność: malejąca",
+    "operationType": "Typ operacji: {{operationName}}"
+  },
+  "timings": {
+    "useLogScale": "Użyj skali logarytmicznej",
+    "cached": "Użyto czasów z cache"
+  },
+  "timeSeries": {
+    "tab": "TS - {{documentId}}",
+    "tabDocuments_one": "TS - {{count}} dokument",
+    "tabDocuments_few": "TS - {{count}} dokumenty",
+    "tabDocuments_many": "TS - {{count}} dokumentów",
+    "tabDocuments_other": "TS - {{count}} dokumentu",
+    "graphFor": "Wykres szeregu czasowego dla:",
+    "tableFor": "Tabela szeregu czasowego dla:",
+    "connectPoints": "Połącz punkty",
+    "legend": "LEGENDA",
+    "valueName": "Wartość #{{number}}",
+    "localTimeZone": "Wszystkie daty są podane w lokalnej strefie czasowej"
+  },
+  "explain": {
+    "title": "Wyjaśnienie zapytania dynamicznego",
+    "indexUsed": "Użyty indeks:",
+    "otherCandidates": "Pozostali kandydaci:",
+    "indexName": "Nazwa indeksu",
+    "rejectionReason": "Powód odrzucenia",
+    "noOtherCandidates": "Nie było innych kandydatów do obsłużenia tego zapytania.",
+    "ok": "OK"
+  },
+  "syntaxDialog": {
+    "close": "Zamknij",
+    "title": "Przykładowe zapytania",
+    "documentationTitle": "Przejdź do dokumentacji RQL",
+    "tutorial": "Samouczek RQL",
+    "copyTitle": "Kopiuj przykład kodu",
+    "copied": "Przykład został skopiowany do schowka",
+    "samples": {
+      "simpleCollectionQuery": "Proste zapytanie do kolekcji",
+      "javaScriptSelect": "Użycie select w JavaScript",
+      "groupBy": "Group by",
+      "queryingIndex": "Odpytywanie indeksu",
+      "vectorSearch": "Wyszukiwanie wektorowe"
+    }
+  }
+}

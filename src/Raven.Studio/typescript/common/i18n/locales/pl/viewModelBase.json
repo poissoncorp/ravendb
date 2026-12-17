@@ -1,0 +1,10 @@
+{
+    "accessForbidden": "Dostęp jest zabroniony. Przekierowanie do widoku baz danych.",
+    "unsavedChanges": {
+        "title": "Niezapisane zmiany",
+        "message": "Masz niezapisane zmiany. Co chcesz zrobić?",
+        "discard": "Odrzuć zmiany",
+        "stay": "Zostań na tej stronie"
+    },
+    "unsavedData": "Masz niezapisane dane."
+}

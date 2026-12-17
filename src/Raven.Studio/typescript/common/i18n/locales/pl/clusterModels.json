@@ -1,0 +1,29 @@
+{
+    "addNode": {
+        "nodeTagPattern": "Tag węzła może zawierać tylko wielkie litery."
+    },
+    "graph": {
+        "state": {
+            "waiting": "OCZEKUJE",
+            "passive": "PASYWNY",
+            "voting": "GŁOSUJE"
+        }
+    },
+    "node": {
+        "osName32Bit": "{{name}} 32-bitowy",
+        "osTooltip": {
+            "name": "Nazwa systemu: <strong>{{name}}</strong>",
+            "version": "Wersja: <strong>{{version}}</strong>",
+            "buildVersion_kernel": "Wersja jądra: <strong>{{version}}</strong>",
+            "buildVersion_build": "Wersja builda: <strong>{{version}}</strong>"
+        },
+        "memoryTooltip": "Limit licencji dla pojedynczego węzła.<br> Nie dotyczy plików mapowanych w pamięci, którymi zarządza system operacyjny.",
+        "state": {
+            "waiting": "Oczekuje",
+            "passive": "Pasywny",
+            "voting": "Głosuje",
+            "active": "Aktywny",
+            "error": "Błąd"
+        }
+    }
+}

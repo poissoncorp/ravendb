@@ -1,0 +1,9 @@
+{
+    "title": "Wybierz ścieżkę",
+    "computer": "Komputer",
+    "goBack": "Wróć",
+    "loadError": "Nie udało się wczytać ścieżek",
+    "noResults": "Nie znaleziono wyników",
+    "pathLabel": "Ścieżka",
+    "select": "Wybierz"
+}

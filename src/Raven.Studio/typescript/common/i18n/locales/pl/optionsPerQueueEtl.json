@@ -1,0 +1,16 @@
+{
+    "topic": {
+        "title": "Opcje dla topików",
+        "addOptions": "Dodaj opcje topicu",
+        "namePlaceholder": "Nazwa topicu",
+        "removeTitle": "Usuń opcje tego topicu"
+    },
+    "queue": {
+        "title": "Opcje dla kolejek",
+        "addOptions": "Dodaj opcje kolejki",
+        "namePlaceholder": "Nazwa kolejki",
+        "removeTitle": "Usuń opcje tej kolejki"
+    },
+    "noOptions": "Nie zdefiniowano opcji kolejek",
+    "deleteProcessedDocuments": "Usuwaj przetworzone dokumenty"
+}

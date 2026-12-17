@@ -1,0 +1,25 @@
+{
+    "filterPlaceholder": "Filtruj",
+    "term": "Kadencja: {{term}}",
+    "export": "Eksportuj",
+    "suspendTitle": "Obserwator klastra nie będzie podejmował żadnych decyzji",
+    "suspend": "Wstrzymaj obserwatora klastra",
+    "resume": "Wznów obserwatora klastra",
+    "columns": {
+        "date": "Data",
+        "database": "Baza danych",
+        "message": "Komunikat"
+    },
+    "termChanged": "Kadencja się zmieniła. Wyniki są nieaktualne.",
+    "termChangedRefresh": "Odśwież.",
+    "leaderOnly": "Wpisy logu obserwatora klastra są dostępne tylko w węźle <strong>Leader</strong>.",
+    "noEntries": "Nie znaleziono wpisów.",
+    "confirm": {
+        "title": "Na pewno?",
+        "no": "Nie",
+        "suspend": "Wstrzymać obserwatora klastra?",
+        "suspendButton": "Tak, wstrzymaj",
+        "resume": "Wznowić obserwatora klastra?",
+        "resumeButton": "Tak, wznów"
+    }
+}

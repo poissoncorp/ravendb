@@ -1,0 +1,15 @@
+{
+  "title": "Wybierz akcję wymuszenia",
+  "allNodes": {
+    "heading": "Indeksowanie równoległe - wszystkie węzły",
+    "description": "Wdrażanie indeksów będzie kontynuowane w trybie równoległym na wszystkich węzłach.",
+    "forceButton": "Wymuś równoległe - wszystkie"
+  },
+  "currentNode": {
+    "heading": "Indeksowanie równoległe - tylko bieżący węzeł",
+    "description": "Wdrażanie indeksów tylko na tym węźle będzie kontynuowane równolegle do wszystkich pozostałych węzłów.",
+    "otherNodesDescription": "Wdrażanie indeksów na wszystkich pozostałych węzłach będzie kontynuowane w trybie Rolling.",
+    "forceButton": "Wymuś równoległe - bieżący"
+  },
+  "close": "Zamknij"
+}

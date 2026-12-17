@@ -1,0 +1,96 @@
+{
+    "table": {
+        "defaultItemsName": "elementów",
+        "loadError": "Nie udało się wczytać danych ({{itemsName}}).",
+        "retry": "Spróbuj ponownie",
+        "fetchRowsError": "Nie udało się pobrać wierszy",
+        "noResults": "Brak wyników",
+        "scrollToTop": "Przewiń na górę",
+        "domLimit": "Wygląda na to, że osiągnięto koniec DOM. Użyj zapytania, aby znaleźć więcej {{itemsName}}",
+        "domLimit_canPaginate": "Wygląda na to, że osiągnięto koniec DOM. <button>Włącz paginację</button>, aby pobrać więcej {{itemsName}}"
+    },
+    "head": {
+        "pinnedColumn": "Przypięta kolumna"
+    },
+    "columnSettings": {
+        "sortAscending": "Sortuj od A do Z",
+        "sortDescending": "Sortuj od Z do A",
+        "title": "Ustawienia kolumny",
+        "filterLabel": "Filtruj kolumnę",
+        "filterPlaceholder": "Szukaj...",
+        "filterPlaceholder_number": "np. > 100 lub 10..20",
+        "clearFilter": "Wyczyść filtr"
+    },
+    "pagination": {
+        "noRows": "Brak wierszy",
+        "noRows_withTotal": "Brak wierszy z {{total}}",
+        "rowsRange": "{{first}}-{{last}}",
+        "rowsRange_withTotal": "{{first}}-{{last}} z {{total}}",
+        "rowsPerPage": "Wierszy na stronie",
+        "firstPage": "Pierwsza strona",
+        "previousPage": "Poprzednia strona",
+        "pageOfTotal": "<prefix>Strona</prefix><input/><suffix>z {{total}}</suffix>",
+        "pageInput": "Strona",
+        "nextPage": "Następna strona",
+        "lastPage": "Ostatnia strona"
+    },
+    "columns": {
+        "preview": "Podgląd",
+        "flags": "Flagi"
+    },
+    "flags": {
+        "attachments": "Załączniki",
+        "revisions": "Rewizje",
+        "counters": "Liczniki",
+        "timeSeries": "Szeregi czasowe",
+        "archived": "Zarchiwizowane",
+        "shard": "Shard {{shardNumber}}"
+    },
+    "cells": {
+        "utcLabel": "UTC:",
+        "relativeLabel": "Względnie:",
+        "actions": "Akcje",
+        "copyToClipboard": "Kopiuj do schowka",
+        "dateCopied": "Data została skopiowana do schowka",
+        "itemCopied": "Element został skopiowany do schowka",
+        "valueLoadError": "Nie udało się wczytać wartości: {{message}}",
+        "valueMissing": "Wartość już nie istnieje",
+        "showPreview": "Pokaż podgląd",
+        "documentTitle": "Dokument: <strong>{{id}}</strong>",
+        "documentTitle_sharded": "Dokument: <strong>{{id}} (shard #{{shardNumber}})</strong>",
+        "documentPreview": "Podgląd dokumentu",
+        "jsonPreview": "Podgląd",
+        "close": "Zamknij"
+    },
+    "customColumns": {
+        "parseError": "Nie udało się przeanalizować wyrażenia: {{message}}",
+        "evaluateError": "Nie udało się obliczyć wyrażenia: {{message}}"
+    },
+    "displaySettings": {
+        "title": "Ustawienia układu kolumn",
+        "addCustomColumn": "Dodaj kolumnę niestandardową",
+        "selectAll": "Zaznacz wszystko",
+        "pinned": "Przypięte",
+        "resetToDefault": "Przywróć domyślne",
+        "applyTitle": "Zastosuj zmiany",
+        "apply": "Zastosuj",
+        "customColumnForm": {
+            "expressionLabel": "Wyrażenie powiązania",
+            "expressionPlaceholder": "np. this.ShipTo.City",
+            "aliasLabel": "Alias",
+            "aliasPlaceholder": "Nazwa kolumny",
+            "save": "Zapisz kolumnę",
+            "expressionRequired": "Wyrażenie powiązania jest wymagane",
+            "aliasRequired": "Alias jest wymagany"
+        },
+        "column": {
+            "dragToReorder": "Przeciągnij, aby zmienić kolejność",
+            "alwaysVisible": "Ta kolumna jest zawsze widoczna i nie można jej ukryć",
+            "edit": "Edytuj kolumnę niestandardową",
+            "remove": "Usuń kolumnę niestandardową",
+            "cannotPin": "Tej kolumny nie można przypiąć",
+            "unpin": "Odepnij kolumnę",
+            "pinToLeft": "Przypnij kolumnę z lewej"
+        }
+    }
+}

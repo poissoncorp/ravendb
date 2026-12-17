@@ -1,0 +1,42 @@
+{
+    "items": {
+        "datafile": "Plik danych",
+        "tables": "Tabele",
+        "trees": "Drzewa",
+        "free": "Wolne",
+        "preAllocatedBuffers": "Wstępnie zaalokowane bufory",
+        "preAllocatedBuffersSpace": "Miejsce wstępnie zaalokowanych buforów",
+        "structure": "Struktura",
+        "tableData": "Dane tabeli",
+        "indexes": "Indeksy",
+        "journals": "Journale",
+        "journal": "Journal #{{number}}",
+        "temporaryFiles": "Pliki tymczasowe"
+    },
+    "size": {
+        "preAllocatedTitle": "{{allocatedSize}} dostępne z {{originalSize}} zarezerwowanych",
+        "preAllocated": "{{allocatedSize}} (z {{originalSize}})",
+        "streamTitle": "długość strumienia: {{length}} / łączna alokacja: {{allocatedSize}}"
+    },
+    "tooltip": {
+        "name": "Nazwa: {{name}}",
+        "type": "Typ: <strong>{{type}}</strong>",
+        "entries": "Wpisy: <strong>{{entries}}</strong>",
+        "size": "Rozmiar: <strong>{{size}}</strong>"
+    },
+    "table": {
+        "type": "Typ",
+        "name": "Nazwa",
+        "pages": "Liczba stron",
+        "entries": "Wpisy",
+        "dataAndJournals": "Dane + journale",
+        "temporaryBuffers": "Bufory tymczasowe",
+        "size": "Rozmiar (∑ {{size}})",
+        "size_total": "Rozmiar całkowity (∑ {{size}})",
+        "percentOfTotal": "% całości",
+        "disabled": "Wyłączone",
+        "loadError": "Błąd wczytywania",
+        "storedInJournalsDirectory": "Przechowywane w katalogu journali"
+    },
+    "loadDatabasesError": "Nie udało się wczytać baz danych"
+}

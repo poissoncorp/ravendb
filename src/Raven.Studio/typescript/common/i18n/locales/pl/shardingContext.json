@@ -1,0 +1,11 @@
+{
+    "changeScopeTitle": "Wybierz shard do wyświetlenia",
+    "selector": {
+        "close": "Zamknij",
+        "imageAlt": "Shard",
+        "title": "Wybierz shard",
+        "singleShardOnly": "Ten widok może wyświetlać dane tylko dla jednego sharda.",
+        "selectShard": "Wybierz shard do wyświetlenia:",
+        "view": "Wyświetl"
+    }
+}

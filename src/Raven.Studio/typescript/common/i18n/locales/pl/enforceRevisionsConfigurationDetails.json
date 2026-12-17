@@ -1,0 +1,13 @@
+{
+    "timeElapsed": "Czas trwania:",
+    "scannedRevisions": "Przeskanowane rewizje:",
+    "scannedDocuments": "Przeskanowane dokumenty:",
+    "removedRevisions": "Usunięte rewizje:",
+    "operationFailed": "Operacja nie powiodła się!",
+    "copyErrorMessage": "Kopiuj komunikat o błędzie",
+    "columns": {
+        "documentId": "ID dokumentu",
+        "warning": "Ostrzeżenie"
+    },
+    "noWarnings": "Nie znaleziono ostrzeżeń."
+}

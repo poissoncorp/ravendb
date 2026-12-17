@@ -1,0 +1,680 @@
+{
+    "title": "Analizator pakietu debugowania",
+    "description": "Zbadaj pakiet, aby znaleźć przyczynę problemu z serwerem",
+    "packageSummary": {
+        "created": "Utworzono {{created}}",
+        "reset": "Resetuj"
+    },
+    "analysisInProgress": "Trwa analiza",
+    "notAvailable": "b/d",
+    "yes": "Tak",
+    "no": "Nie",
+    "nodeName": "Węzeł {{nodeTag}}",
+    "taskTypes": {
+        "externalReplication": "Replikacja zewnętrzna",
+        "replicationHub": "Replication Hub",
+        "replicationSink": "Replication Sink",
+        "queueEtl": "Queue ETL",
+        "queueSink": "Queue Sink",
+        "azureQueueStorageEtl": "Azure Queue Storage ETL",
+        "amazonSqsEtl": "Amazon SQS ETL",
+        "kafkaSink": "Kafka Sink",
+        "rabbitMqSink": "RabbitMQ Sink",
+        "azureServiceBusSink": "Azure Service Bus Sink",
+        "cdcSink": "CDC Sink",
+        "backup": "Kopia zapasowa",
+        "subscription": "Subskrypcja",
+        "embeddingsGeneration": "Generowanie embeddingów",
+        "genAi": "GenAI"
+    },
+    "analysisError": {
+        "title": "Nie udało się przeanalizować pakietu debugowania",
+        "unknownError": "Podczas analizy pakietu debugowania wystąpił nieznany błąd.",
+        "notAnalyzable": "Nie można przeanalizować pakietu. Może być uszkodzony lub nieobsługiwany.",
+        "tryAnotherPackage": "Spróbuj z innym pakietem",
+        "exceptionDetails_show": "Pokaż szczegóły wyjątku",
+        "exceptionDetails_hide": "Ukryj szczegóły wyjątku"
+    },
+    "analysisView": {
+        "navigation": "Nawigacja po analizie",
+        "expandAllNodeRows": "Rozwiń wszystkie wiersze węzłów",
+        "scopes": {
+            "cluster": "Klaster",
+            "node": "Węzeł",
+            "database": "Baza danych"
+        },
+        "selectNode": "Wybierz węzeł",
+        "nodeIssuesTitle": "Problemy dla wybranego węzła",
+        "selectDatabase": "Wybierz bazę danych",
+        "databaseIssuesTitle": "Problemy dla wybranej bazy danych",
+        "singleNodeDatabase": "Dane tej bazy danych są tylko na jednym węźle",
+        "sections": {
+            "analysisErrors": "Błędy analizy",
+            "analysisResults": "Wyniki analizy",
+            "clusterOverview": "Przegląd klastra",
+            "resourceUsage": "Użycie zasobów",
+            "databasesOverview": "Przegląd baz danych",
+            "storagePerDatabase": "Magazyn danych na bazę danych",
+            "indexingPerNode": "Indeksowanie na węzeł",
+            "ongoingTasks": "Zadania ciągłe",
+            "clusterDebug": "Debugowanie klastra",
+            "clusterObserverDecisions": "Decyzje obserwatora klastra",
+            "nodeOverview": "Przegląd węzła",
+            "performanceMetrics": "Metryki wydajności"
+        },
+        "noDatabases": "W pakiecie nie znaleziono baz danych"
+    },
+    "analysisErrors": {
+        "title": "Analizator nie mógł przetworzyć części pakietu",
+        "failed_one": "Nie udało się przeanalizować {{count}} składnika - niektóre wyniki mogą być niepełne.",
+        "failed_few": "Nie udało się przeanalizować {{count}} składników - niektóre wyniki mogą być niepełne.",
+        "failed_many": "Nie udało się przeanalizować {{count}} składników - niektóre wyniki mogą być niepełne.",
+        "failed_other": "Nie udało się przeanalizować {{count}} składnika - niektóre wyniki mogą być niepełne.",
+        "details_show": "Pokaż szczegóły",
+        "details_hide": "Ukryj szczegóły",
+        "columns": {
+            "node": "Węzeł",
+            "component": "Składnik",
+            "severity": "Ważność",
+            "message": "Komunikat"
+        },
+        "severity_Error": "Błąd",
+        "severity_Warning": "Ostrzeżenie",
+        "severity_Info": "Informacja",
+        "severity_None": "Brak",
+        "viewException": "Pokaż wyjątek",
+        "exceptionTitle": "{{component}} na węźle {{nodeTag}}"
+    },
+    "analysisVerdict": {
+        "needsAttention": "Wymaga uwagi",
+        "reviewRecommended": "Zalecany przegląd",
+        "informational": "Informacyjny",
+        "healthy": "W dobrym stanie",
+        "noIssues": "W tym pakiecie nie znaleziono problemów",
+        "errors_one": "{{count}} błąd",
+        "errors_few": "{{count}} błędy",
+        "errors_many": "{{count}} błędów",
+        "errors_other": "{{count}} błędu",
+        "warnings_one": "{{count}} ostrzeżenie",
+        "warnings_few": "{{count}} ostrzeżenia",
+        "warnings_many": "{{count}} ostrzeżeń",
+        "warnings_other": "{{count}} ostrzeżenia",
+        "info_one": "{{count}} informacja",
+        "info_few": "{{count}} informacje",
+        "info_many": "{{count}} informacji",
+        "info_other": "{{count}} informacji",
+        "findings_one": "{{count}} ustalenie: {{details}}",
+        "findings_few": "{{count}} ustalenia: {{details}}",
+        "findings_many": "{{count}} ustaleń: {{details}}",
+        "findings_other": "{{count}} ustalenia: {{details}}"
+    },
+    "analysisResults": {
+        "title": "Wyniki analizy",
+        "filterByCategory": "Filtruj według kategorii problemu",
+        "filterByScope": "Filtruj według zakresu",
+        "all": "Wszystkie",
+        "category_General": "Ogólne",
+        "category_Cluster": "Klaster",
+        "category_Server": "Serwer",
+        "category_Database": "Baza danych",
+        "category_Indexes": "Indeksy",
+        "category_None": "Brak",
+        "scopes": {
+            "clusterWide": "Cały klaster",
+            "node": "Węzeł",
+            "database": "Baza danych"
+        },
+        "empty": "Żadne wyniki analizy nie pasują do wybranych filtrów",
+        "group_error": "Błędy",
+        "group_warning": "Ostrzeżenia",
+        "group_info": "Alerty informacyjne",
+        "group_misc": "Pozostałe",
+        "showAll_error_one": "Pokaż wszystkie błędy ({{count}})",
+        "showAll_error_few": "Pokaż wszystkie błędy ({{count}})",
+        "showAll_error_many": "Pokaż wszystkie błędy ({{count}})",
+        "showAll_error_other": "Pokaż wszystkie błędy ({{count}})",
+        "showAll_warning_one": "Pokaż wszystkie ostrzeżenia ({{count}})",
+        "showAll_warning_few": "Pokaż wszystkie ostrzeżenia ({{count}})",
+        "showAll_warning_many": "Pokaż wszystkie ostrzeżenia ({{count}})",
+        "showAll_warning_other": "Pokaż wszystkie ostrzeżenia ({{count}})",
+        "showAll_info_one": "Pokaż wszystkie alerty informacyjne ({{count}})",
+        "showAll_info_few": "Pokaż wszystkie alerty informacyjne ({{count}})",
+        "showAll_info_many": "Pokaż wszystkie alerty informacyjne ({{count}})",
+        "showAll_info_other": "Pokaż wszystkie alerty informacyjne ({{count}})",
+        "showAll_misc_one": "Pokaż wszystkie pozostałe ({{count}})",
+        "showAll_misc_few": "Pokaż wszystkie pozostałe ({{count}})",
+        "showAll_misc_many": "Pokaż wszystkie pozostałe ({{count}})",
+        "showAll_misc_other": "Pokaż wszystkie pozostałe ({{count}})",
+        "showLess": "Pokaż mniej",
+        "recommendedAction": "Zalecane działanie:",
+        "showMore": "Pokaż więcej",
+        "clusterWide": "Cały klaster"
+    },
+    "clusterOverview": {
+        "title": "Przegląd klastra",
+        "empty": "Brak danych przeglądu klastra w pakiecie",
+        "stats": {
+            "nodesStatus": "Stan węzłów",
+            "nodesStatusValue": "{{online}}/{{total}} online",
+            "leaderNode": "Węzeł Leader",
+            "clusterUptime": "Czas działania klastra",
+            "totalDatabases": "Łączna liczba baz danych",
+            "licenseTier": "Plan licencji"
+        },
+        "columns": {
+            "nodeTag": "Tag węzła",
+            "role": "Rola",
+            "type": "Typ",
+            "os": "System",
+            "serverVersion": "Wersja serwera",
+            "uptime": "Czas działania"
+        },
+        "roles": {
+            "offline": "Offline",
+            "leader": "Leader",
+            "follower": "Follower",
+            "candidate": "Candidate",
+            "passive": "Passive"
+        }
+    },
+    "resourceUsage": {
+        "title": "Użycie zasobów",
+        "empty": "Brak danych o zasobach w pakiecie",
+        "columns": {
+            "node": "Węzeł",
+            "processCpu": "CPU procesu",
+            "machineCpu": "CPU maszyny",
+            "cores": "Rdzenie",
+            "workingSet": "Working set",
+            "availableMemory": "Dostępna pamięć",
+            "dirtyMemory": "Pamięć dirty",
+            "lastGc": "Ostatnie GC",
+            "gcPause": "Pauza GC"
+        },
+        "gcGeneration": "Gen {{generation}}"
+    },
+    "nodeTable": {
+        "collapse": "Zwiń",
+        "expand": "Rozwiń",
+        "valuesDiffer": "Dane różnią się między węzłami - rozwiń, aby zobaczyć szczegóły"
+    },
+    "databasesOverview": {
+        "title": "Przegląd baz danych",
+        "summary": {
+            "total_one": "łącznie",
+            "total_few": "łącznie",
+            "total_many": "łącznie",
+            "total_other": "łącznie",
+            "online_one": "online",
+            "online_few": "online",
+            "online_many": "online",
+            "online_other": "online",
+            "disabled_one": "wyłączona",
+            "disabled_few": "wyłączone",
+            "disabled_many": "wyłączonych",
+            "disabled_other": "wyłączonej"
+        },
+        "empty": "W pakiecie nie znaleziono baz danych",
+        "columns": {
+            "database": "Baza danych",
+            "node": "Węzeł",
+            "documents": "Dokumenty",
+            "indexes": "Indeksy",
+            "indexingErrors": "Błędy indeksowania",
+            "ongoingTasks": "Zadania ciągłe",
+            "replicationFactor": "Współczynnik replikacji",
+            "state": "Stan"
+        },
+        "partiallyOnline": "{{online}}/{{total}} online",
+        "disabled": "Wyłączona",
+        "online": "Online"
+    },
+    "storagePerDatabase": {
+        "title": "Magazyn danych na bazę danych",
+        "empty": "Brak danych o magazynie w pakiecie",
+        "columns": {
+            "database": "Baza danych",
+            "node": "Węzeł",
+            "data": "Dane",
+            "temp": "Tymczasowe",
+            "total": "Łącznie"
+        }
+    },
+    "indexingPerNode": {
+        "title": "Indeksowanie na węzeł",
+        "empty": "Brak danych o indeksowaniu w pakiecie",
+        "columns": {
+            "node": "Węzeł",
+            "indexed": "Zaindeksowano/s",
+            "mapped": "Zmapowano/s",
+            "reduced": "Zredukowano/s"
+        }
+    },
+    "ongoingTasks": {
+        "title": "Zadania ciągłe",
+        "empty": "Brak zadań ciągłych w pakiecie",
+        "columns": {
+            "task": "Zadanie",
+            "node": "Węzeł",
+            "count": "Liczba"
+        }
+    },
+    "clusterRaftDebug": {
+        "loading": "Wczytywanie logu Raft klastra...",
+        "empty": "Brak logu Raft klastra w pakiecie",
+        "title": "Debugowanie klastra",
+        "nodeName": "Węzeł {{nodeTag}}",
+        "summary": {
+            "title": "Podsumowanie",
+            "rolePhase": "Rola / faza",
+            "rolePhaseInfoRole": "Rola węzła:<br/>(<i>Leader, Follower, Candidate lub Passive</i>).",
+            "rolePhaseInfoPhase": "Węzły Follower pokazują też bieżącą fazę:<br/>(<i>Initial, Negotiation, Snapshot lub Steady</i>).",
+            "progress": "Postęp",
+            "progressInfo": "Odsetek poleceń Raft, dla których wykonano commit na węźle, w stosunku do wszystkich poleceń w logu.",
+            "progressDetails": "Indeks pierwszego wpisu: <strong>{{firstEntryIndex}}</strong><br/>Indeks ostatniego commita: <strong>{{commitIndex}}</strong><br/>Indeks ostatniego wpisu logu: <strong>{{lastLogEntryIndex}}</strong>",
+            "queueSize": "Rozmiar kolejki",
+            "queueSizeInfo": "Liczba poleceń Raft, które czekają na commit na węźle.",
+            "lastCommitIndex": "Indeks ostatniego commita",
+            "lastCommitIndexInfo": "Indeks ostatniego polecenia Raft, dla którego wykonano commit na węźle.",
+            "noCommitsWarning": "<prefix><icon/>Ostrzeżenie:</prefix><span> Brak commitów od ponad 2 minut</span>",
+            "lastCommittedDate": "Data ostatniego commita",
+            "lastCommittedDateInfo": "Czas commita ostatniego polecenia Raft na węźle.",
+            "lastAppendDate": "Data ostatniego dołączenia",
+            "lastAppendDateInfo": "Czas dołączenia ostatniego polecenia do logu Raft.",
+            "localVersion": "Wersja lokalna",
+            "localVersionInfoCommands": "Każde polecenie Raft ma przypisany numer identyfikacyjny (to nie jest indeks w logu). Nowsze wersje RavenDB mogą wprowadzać polecenia o wyższych numerach wersji, które są nieznane węzłom działającym na starszych wersjach.",
+            "localVersionInfoValue": "Ta wartość to najwyższy numer wersji polecenia Raft znany węzłowi.",
+            "connection": "Połączenie",
+            "connectionInfo": "Stan połączenia węzła z pozostałymi węzłami klastra.",
+            "criticalError": "Błąd krytyczny klastra",
+            "criticalErrorPill": "Błąd krytyczny"
+        },
+        "logEntries": {
+            "title": "Wpisy logu",
+            "empty": "Nie przechwycono wpisów logu dla tego węzła",
+            "captured_all": "{{captured}} przechwyconych / {{total}} łącznie",
+            "captured_truncated": "{{captured}} przechwyconych / {{total}} łącznie (pokazano ostatnie {{limit}})",
+            "columns": {
+                "index": "Indeks",
+                "commandType": "Typ polecenia",
+                "created": "Utworzono",
+                "size": "Rozmiar",
+                "term": "Kadencja",
+                "status": "Status"
+            },
+            "statusCommitted": "Commit wykonany",
+            "statusAppended": "Dołączony"
+        }
+    },
+    "clusterObserverDecisions": {
+        "title": "Decyzje obserwatora klastra",
+        "loading": "Wczytywanie decyzji obserwatora klastra...",
+        "empty": "Brak decyzji obserwatora klastra w pakiecie",
+        "stats": {
+            "leaderNode": "Węzeł Leader",
+            "term": "Kadencja",
+            "iteration": "Iteracja",
+            "observer": "Obserwator",
+            "suspended": "Wstrzymany",
+            "running": "Działa"
+        },
+        "log": {
+            "title": "Log decyzji",
+            "latestShown": "pokazano ostatnie {{limit}}",
+            "empty": "Nie przechwycono decyzji obserwatora dla tego węzła",
+            "columns": {
+                "date": "Data",
+                "database": "Baza danych",
+                "message": "Komunikat"
+            }
+        }
+    },
+    "databaseContext": {
+        "empty": "Brak danych bazy danych {{database}} w pakiecie",
+        "nodeHeading": "Węzeł <pill/>",
+        "groups": {
+            "global": "Globalne",
+            "nodeScoped": "Dla węzła"
+        },
+        "overview": {
+            "title": "Przegląd bazy danych",
+            "empty": "Brak danych przeglądu bazy danych w pakiecie",
+            "nodeStatus": "Stan węzła",
+            "nodeStatusDisabled": "Wyłączona",
+            "nodeStatusOnline": "Online",
+            "nodeStatusOffline": "Offline",
+            "documents": "Dokumenty",
+            "indexes": "Indeksy",
+            "indexingErrors": "Błędy indeksowania",
+            "ongoingTasks": "Zadania ciągłe",
+            "alerts": "Alerty",
+            "performanceHints": "Wskazówki wydajności",
+            "lastBackup": "Ostatnia kopia zapasowa",
+            "lastBackupNever": "Nigdy"
+        },
+        "storage": {
+            "title": "Przegląd magazynu danych",
+            "dataSize": "Rozmiar danych",
+            "tempSize": "Rozmiar tymczasowy",
+            "totalSize": "Rozmiar łączny",
+            "empty": "Brak danych o magazynie w pakiecie"
+        },
+        "sections": {
+            "statistics": "Statystyki",
+            "indexStats": "Statystyki indeksów",
+            "indexingPerformance": "Wydajność indeksowania",
+            "indexDefinitions": "Definicje indeksów",
+            "indexErrors": "Błędy indeksów",
+            "ongoingTasks": "Zadania ciągłe",
+            "settings": "Ustawienia"
+        }
+    },
+    "databaseStats": {
+        "title": "Statystyki",
+        "loading": "Wczytywanie statystyk dla węzła {{node}}...",
+        "loadError": "Nie udało się wczytać statystyk dla węzła {{node}}. Pakiet może nie zawierać statystyk tej bazy danych albo raport wygasł.",
+        "empty": "Brak statystyk bazy danych {{database}} na węźle {{node}}",
+        "documents": "Dokumenty",
+        "indexes": "Indeksy",
+        "attachments": "Załączniki",
+        "revisions": "Rewizje",
+        "conflicts": "Konflikty",
+        "tombstones": "Tombstones",
+        "counters": "Liczniki",
+        "timeSeriesSegments": "Segmenty szeregów czasowych",
+        "sizeOnDisk": "Rozmiar na dysku",
+        "tempBuffers": "Bufory tymczasowe",
+        "databaseId": "ID bazy danych",
+        "lastIndexingTime": "Czas ostatniego indeksowania",
+        "never": "Nigdy",
+        "architecture": "Architektura",
+        "architecture64Bit": "64-bitowa",
+        "architecture32Bit": "32-bitowa",
+        "changeVector": "Change Vector",
+        "staleIndexes_one": "Nieaktualne indeksy ({{count}})",
+        "staleIndexes_few": "Nieaktualne indeksy ({{count}})",
+        "staleIndexes_many": "Nieaktualne indeksy ({{count}})",
+        "staleIndexes_other": "Nieaktualne indeksy ({{count}})"
+    },
+    "indexStats": {
+        "title": "Statystyki indeksów",
+        "loading": "Wczytywanie indeksów dla węzła {{node}}...",
+        "loadError": "Nie udało się wczytać statystyk indeksów dla węzła {{node}}. Pakiet może nie zawierać danych indeksów tej bazy danych albo raport wygasł.",
+        "empty": "Brak indeksów bazy danych {{database}} na węźle {{node}}",
+        "columns": {
+            "index": "Indeks",
+            "state": "Stan",
+            "priority": "Priorytet",
+            "type": "Typ",
+            "entries": "Wpisy",
+            "errors": "Błędy",
+            "stale": "Nieaktualny",
+            "lockMode": "Tryb blokady"
+        },
+        "stale": "Nieaktualny",
+        "upToDate": "Aktualny",
+        "states": {
+            "error": "Błąd",
+            "disabled": "Wyłączony",
+            "idle": "Bezczynny",
+            "normal": "Normalny"
+        }
+    },
+    "indexingPerformance": {
+        "title": "Wydajność indeksowania",
+        "description": "Otwórz interaktywną oś czasu wydajności indeksowania z pakietu w przeglądarce Indexing Performance.",
+        "open": "Otwórz w przeglądarce Indexing Performance",
+        "databaseMissing": "Bazy danych „{{database}}” nie ma na tym serwerze. Utwórz pustą bazę danych o nazwie „{{database}}”, aby otworzyć jej oś czasu wydajności indeksowania."
+    },
+    "indexDefinitions": {
+        "title": "Definicje indeksów",
+        "collapseAll": "Zwiń wszystko",
+        "expandAll": "Rozwiń wszystko",
+        "loading": "Wczytywanie definicji indeksów dla węzła {{node}}...",
+        "loadError": "Nie udało się wczytać definicji indeksów dla węzła {{node}}. Pakiet może nie zawierać definicji indeksów tej bazy danych albo raport wygasł.",
+        "empty": "Brak definicji indeksów bazy danych {{database}} na węźle {{node}}",
+        "indexType": {
+            "map": "Typ indeksu: Map",
+            "mapReduce": "Typ indeksu: Map-Reduce",
+            "autoMap": "Typ indeksu: Auto Map (tworzony automatycznie przez RavenDB)",
+            "autoMapReduce": "Typ indeksu: Auto Map-Reduce (tworzony automatycznie przez RavenDB)",
+            "javaScriptMap": "Typ indeksu: Map (JavaScript)",
+            "javaScriptMapReduce": "Typ indeksu: Map-Reduce (JavaScript)",
+            "faulty": "Typ indeksu: Faulty, indeks jest w stanie błędu"
+        },
+        "sourceType": {
+            "documentsTitle": "Typ źródła: Dokumenty",
+            "documents": "Dokumenty",
+            "timeSeriesTitle": "Typ źródła: Szeregi czasowe",
+            "timeSeries": "Szeregi czasowe",
+            "countersTitle": "Typ źródła: Liczniki",
+            "counters": "Liczniki"
+        },
+        "outputTo": "Wynik zapisywany w kolekcji {{collection}}",
+        "priorityTitle": "Priorytet planowania indeksu",
+        "priority": {
+            "low": "Niski",
+            "normal": "Normalny",
+            "high": "Wysoki"
+        },
+        "lockModeTitle": "Tryb blokady indeksu",
+        "lockMode": {
+            "lockedIgnore": "Zablokowany (ignoruj)",
+            "lockedError": "Zablokowany (błąd)",
+            "unlocked": "Odblokowany"
+        },
+        "collapse": "Zwiń",
+        "expand": "Rozwiń",
+        "details": {
+            "referencesCollection": "Kolekcja referencji",
+            "outputReferencePattern": "Wzorzec referencji wyniku",
+            "reduceOutputIndex": "Indeks wyniku reduce",
+            "deploymentMode": "Tryb wdrożenia",
+            "archivedData": "Dane zarchiwizowane",
+            "compoundFields": "Pola złożone",
+            "additionalAssemblies": "Dodatkowe assembly"
+        },
+        "map_single": "Map",
+        "map_numbered": "Map {{number}}",
+        "reduce": "Reduce",
+        "fields": {
+            "title_one": "Pola ({{count}})",
+            "title_few": "Pola ({{count}})",
+            "title_many": "Pola ({{count}})",
+            "title_other": "Pola ({{count}})",
+            "field": "Pole",
+            "indexing": "Indeksowanie",
+            "storage": "Przechowywanie",
+            "analyzer": "Analizator",
+            "suggestions": "Sugestie",
+            "termVector": "Term vector"
+        },
+        "additionalSources": "Dodatkowe źródła",
+        "configuration": "Konfiguracja"
+    },
+    "indexErrors": {
+        "title": "Błędy indeksów",
+        "loadError": "Nie udało się wczytać błędów indeksów bazy danych {{database}} na węźle {{node}}. Raport analizy mógł wygasnąć na serwerze (wgraj pakiet ponownie, aby go sprawdzić) albo dane indeksów tej bazy danych nie zostały przechwycone.",
+        "empty": "Brak błędów indeksów bazy danych {{database}} na węźle {{node}}"
+    },
+    "databaseOngoingTasks": {
+        "title": "Zadania ciągłe",
+        "loading": "Wczytywanie zadań ciągłych...",
+        "empty": "Brak zadań ciągłych bazy danych {{database}} w pakiecie",
+        "emptyOnNode": "Brak zadań ciągłych bazy danych {{database}} uruchomionych na węźle {{nodeTag}}",
+        "summary": {
+            "onNode_one": "na węźle {{nodeTag}}",
+            "onNode_few": "na węźle {{nodeTag}}",
+            "onNode_many": "na węźle {{nodeTag}}",
+            "onNode_other": "na węźle {{nodeTag}}",
+            "total_one": "łącznie",
+            "total_few": "łącznie",
+            "total_many": "łącznie",
+            "total_other": "łącznie",
+            "active_one": "aktywne",
+            "active_few": "aktywne",
+            "active_many": "aktywnych",
+            "active_other": "aktywnego",
+            "disabled_one": "wyłączone",
+            "disabled_few": "wyłączone",
+            "disabled_many": "wyłączonych",
+            "disabled_other": "wyłączonego"
+        },
+        "columns": {
+            "task": "Zadanie",
+            "name": "Nazwa",
+            "responsibleNode": "Węzeł odpowiedzialny",
+            "state": "Stan"
+        },
+        "pinned": "(przypięte)",
+        "notAssigned": "Nieprzypisane",
+        "states": {
+            "error": "Błąd",
+            "active": "Aktywne",
+            "disabled": "Wyłączone",
+            "partiallyEnabled": "Częściowo włączone"
+        }
+    },
+    "databaseSettings": {
+        "title": "Ustawienia",
+        "showDefaults": "Pokaż wartości domyślne",
+        "shownOfTotal": "{{shown}} z {{total}}",
+        "loading": "Wczytywanie konfiguracji dla węzła {{node}}...",
+        "loadError": "Nie udało się wczytać konfiguracji dla węzła {{node}}. Pakiet może nie zawierać ustawień tej bazy danych albo raport wygasł.",
+        "empty": "Brak ustawień konfiguracji bazy danych {{database}} na węźle {{node}}",
+        "noCustomized": "Brak zmienionych ustawień - wszystkie mają wartości domyślne",
+        "columns": {
+            "key": "Klucz",
+            "category": "Kategoria",
+            "origin": "Źródło",
+            "effectiveValue": "Wartość efektywna"
+        },
+        "origins": {
+            "database": "Baza danych",
+            "server": "Serwer",
+            "default": "Domyślne"
+        },
+        "securedValue": "[zabezpieczone]"
+    },
+    "nodeOverview": {
+        "title": "Przegląd węzła",
+        "nodeHeading": "Węzeł <pill/>",
+        "nodeStatus": "Stan węzła",
+        "online": "Online",
+        "state": "Stan",
+        "type": "Typ",
+        "os": "System",
+        "serverVersion": "Wersja serwera",
+        "uptime": "Czas działania"
+    },
+    "performanceMetrics": {
+        "title": "Metryki wydajności",
+        "tabs": {
+            "cpu": "CPU",
+            "memory": "Pamięć",
+            "gc": "GC",
+            "network": "Sieć",
+            "threads": "Wątki"
+        },
+        "openStackTraces": "Otwórz w przeglądarce Stack Traces",
+        "durationMs": "{{duration}} ms",
+        "cpu": {
+            "empty": "Brak danych CPU w pakiecie",
+            "processCpu": "CPU procesu",
+            "machineCpu": "CPU maszyny",
+            "averageCpu": "Średnie CPU",
+            "kernelTime": "Czas jądra",
+            "cores": "Rdzenie",
+            "utilizedCores": "Używane rdzenie",
+            "topCurrentThreads": "Wątki o największym bieżącym użyciu CPU",
+            "topOverallThreads": "Wątki o największym łącznym użyciu CPU",
+            "threadColumn": "Wątek"
+        },
+        "memory": {
+            "empty": "Brak danych o pamięci w pakiecie",
+            "workingSet": "Working set",
+            "physicalMemory": "Pamięć fizyczna",
+            "availableMemory": "Dostępna pamięć",
+            "availableForProcessing": "Dostępna do przetwarzania",
+            "dirtyMemory": "Pamięć dirty",
+            "memoryMapped": "Pamięć mapowana",
+            "columns": {
+                "metric": "Metryka",
+                "value": "Wartość"
+            },
+            "metrics": {
+                "managedAllocations": "Alokacje zarządzane",
+                "luceneManagedTermCache": "Alokacje zarządzane Lucene (cache termów)",
+                "unmanagedAllocations": "Alokacje niezarządzane",
+                "encryptionBuffersInUse": "Bufory szyfrowania w użyciu",
+                "encryptionBuffersPool": "Pula buforów szyfrowania",
+                "encryptionLockedMemory": "Zablokowana pamięć szyfrowania",
+                "luceneUnmanagedSorting": "Alokacje niezarządzane Lucene (sortowanie)",
+                "luceneUnmanagedTermCache": "Alokacje niezarządzane Lucene (cache termów)"
+            }
+        },
+        "gc": {
+            "empty": "Brak danych GC w pakiecie",
+            "lastGeneration": "Generacja ostatniego GC",
+            "generation": "Gen {{generation}}",
+            "gcIndex": "Indeks GC",
+            "pauseTime": "Czas pauzy",
+            "totalHeapAfter": "Łączny rozmiar sterty po",
+            "concurrent": "Współbieżne",
+            "compacted": "Skompaktowane",
+            "heapByGeneration": "Sterta według generacji",
+            "columns": {
+                "generation": "Generacja",
+                "sizeBefore": "Rozmiar przed",
+                "sizeAfter": "Rozmiar po",
+                "fragmentationBefore": "Fragmentacja przed",
+                "fragmentationAfter": "Fragmentacja po"
+            },
+            "largeObjectHeap": "Large Object Heap",
+            "pinnedObjectHeap": "Pinned Object Heap",
+            "pauseDurations": "Czasy pauz: {{durations}}"
+        },
+        "network": {
+            "loading": "Wczytywanie informacji o sieci dla węzła {{nodeTag}}...",
+            "loadError": "Nie udało się wczytać informacji o sieci dla węzła {{nodeTag}}. Raport analizy mógł wygasnąć na serwerze (wgraj pakiet ponownie, aby go sprawdzić) albo te dane nie zostały przechwycone.",
+            "empty": "Brak danych sieciowych w pakiecie",
+            "activeTcpConnections": "Aktywne połączenia TCP",
+            "connectionStates": "Stany połączeń",
+            "tcpEmpty": "Brak danych połączeń TCP w pakiecie",
+            "tcpColumns": {
+                "tcpState": "Stan TCP",
+                "connections": "Połączenia",
+                "topRemoteEndpoints": "Najczęstsze zdalne endpointy"
+            },
+            "pingTitle": "Ping między węzłami (z węzła {{nodeTag}})",
+            "pingEmpty": "Brak danych testu ping w pakiecie",
+            "pingColumns": {
+                "targetNode": "Węzeł docelowy",
+                "setupAlive": "Setup-alive",
+                "tcpPing": "Ping TCP",
+                "status": "Status"
+            },
+            "pingError": "Błąd",
+            "pingOk": "OK"
+        },
+        "threads": {
+            "loading": "Wczytywanie wątków dla węzła {{nodeTag}}...",
+            "loadError": "Nie udało się wczytać wątków dla węzła {{nodeTag}}. Raport analizy mógł wygasnąć na serwerze (wgraj pakiet ponownie, aby go sprawdzić) albo te dane nie zostały przechwycone.",
+            "empty": "Brak danych o wątkach w pakiecie",
+            "processCpu": "CPU procesu",
+            "threadsCount": "Wątki",
+            "dedicatedThreads": "Wątki wydzielone",
+            "activeCores": "Aktywne rdzenie",
+            "noThreads": "Brak wątków w pakiecie",
+            "columns": {
+                "thread": "Wątek",
+                "cpu": "CPU",
+                "state": "Stan",
+                "processorTime": "Czas procesora",
+                "unmanagedAlloc": "Alokacje niezarządzane",
+                "ioRead": "Odczyt IO",
+                "ioWrite": "Zapis IO"
+            }
+        }
+    }
+}

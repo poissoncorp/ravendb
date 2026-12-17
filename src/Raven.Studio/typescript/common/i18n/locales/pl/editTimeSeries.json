@@ -1,0 +1,218 @@
+{
+  "zone_local": "Czas lokalny",
+  "zone_utc": "UTC",
+  "dateWithZone_local": "{{date}} (czas lokalny)",
+  "dateWithZone_utc": "{{date}}Z (UTC)",
+  "valueNumber": "Wartość #{{index}}",
+  "aggregation": {
+    "first": "Pierwsza",
+    "last": "Ostatnia",
+    "min": "Minimum",
+    "max": "Maksimum",
+    "sum": "Suma",
+    "count": "Liczba"
+  },
+  "header": {
+    "goToDocument": "Przejdź do dokumentu: {{documentId}}",
+    "timeSeriesLabel": "Szereg czasowy",
+    "rawData": "To są dane surowe",
+    "rawDataInfo": {
+      "rawData": "Poniższe dane to <strong>surowe dane szeregu czasowego</strong>. Wpisy można edytować według potrzeb.",
+      "aggregation": "Dane surowe można agregować w okresach skonfigurowanych w widoku <a>Ustawienia szeregów czasowych</a>."
+    },
+    "rollupData": "Dane wygenerowane przez <a>zasady szeregów czasowych</a>",
+    "rollupInfo": {
+      "notRawData": "Poniższe dane nie są danymi surowymi.",
+      "rolledUp": "Każdy wpis to <strong>dane zagregowane (rollup)</strong> dla <strong>określonego przedziału czasu</strong> zdefiniowanego przez <a>zasadę szeregu czasowego</a>.",
+      "availability": "Dane zagregowane są dostępne dopiero po zakończeniu przedziału czasu agregacji zdefiniowanego w zasadzie."
+    },
+    "moreThanFiveValues": "Wpisy w tym szeregu czasowym mają więcej niż 5 wartości. <a>Zasady rollup</a> nie wygenerują żadnych danych."
+  },
+  "toolbar": {
+    "creatingNew": "<tworzenie nowego>",
+    "newEntryTitle": "Dodaj nowy wpis do szeregu czasowego {{name}}",
+    "newEntry": "Nowy wpis",
+    "toggleDropdown": "Przełącz listę rozwijaną",
+    "addTimeSeries": "Dodaj nowy szereg czasowy",
+    "deleteButton_all": "Usuń wszystko",
+    "deleteButton_range": "Usuń zakres",
+    "deleteButton_selection": "Usuń zaznaczenie",
+    "timezoneTitle": "Strefa czasowa używana do wyświetlania poniższych timestampów",
+    "timezone": "Strefa czasowa:",
+    "utcTitle": "Wyświetlaj timestampy w UTC (tak jak są przechowywane dane)",
+    "localTitle": "Wyświetlaj timestampy w lokalnej strefie czasowej przeglądarki",
+    "filter": "Filtruj",
+    "plot": "Wykres",
+    "plotRawTitle": "Pokaż wykres szeregu czasowego z danych surowych (bez grupowania)",
+    "plotRaw": "Dane surowe",
+    "plotGrouped": {
+      "secondsTitle": "Pokaż wykres szeregu czasowego zgrupowanego według sekund",
+      "seconds": "Grupowanie według sekund",
+      "minutesTitle": "Pokaż wykres szeregu czasowego zgrupowanego według minut",
+      "minutes": "Grupowanie według minut",
+      "hoursTitle": "Pokaż wykres szeregu czasowego zgrupowanego według godzin",
+      "hours": "Grupowanie według godzin",
+      "daysTitle": "Pokaż wykres szeregu czasowego zgrupowanego według dni",
+      "days": "Grupowanie według dni",
+      "monthsTitle": "Pokaż wykres szeregu czasowego zgrupowanego według miesięcy",
+      "months": "Grupowanie według miesięcy",
+      "quartersTitle": "Pokaż wykres szeregu czasowego zgrupowanego według kwartałów",
+      "quarters": "Grupowanie według kwartałów",
+      "yearsTitle": "Pokaż wykres szeregu czasowego zgrupowanego według lat",
+      "years": "Grupowanie według lat"
+    },
+    "plotQueryName": "Szereg czasowy: {{name}} (ID dokumentu: {{documentId}})"
+  },
+  "grid": {
+    "edit": "Edytuj",
+    "editTitle": "Edytuj wpis",
+    "date_local": "Data (czas lokalny)",
+    "date_utc": "Data (UTC)",
+    "aggregatedValueNumber": "{{aggregation}} (wartość #{{index}})",
+    "notAvailable": "brak",
+    "tag": "Tag",
+    "empty": "Brak wpisów."
+  },
+  "notFound": "Nie znaleziono szeregu czasowego: {{name}}",
+  "unableToFind": "Nie znaleziono szeregu czasowego o nazwie: {{name}}",
+  "deletedValues": "Usunięte wartości szeregu czasowego",
+  "filterBadge": {
+    "between_local": "Między {{start}} - {{end}} (czas lokalny)",
+    "between_utc": "Między {{start}} - {{end}} (UTC)",
+    "before_local": "Przed {{end}} (czas lokalny)",
+    "before_utc": "Przed {{end}} (UTC)",
+    "after_local": "Po {{start}} (czas lokalny)",
+    "after_utc": "Po {{start}} (UTC)",
+    "editTitle": "Edytuj filtr",
+    "clearTitle": "Wyczyść filtr"
+  },
+  "filterModal": {
+    "title": "Filtrowanie szeregu czasowego",
+    "description": "Filtruj punkty danych z podanego przedziału między timestampem początkowym a końcowym.",
+    "completeRange": "Uzupełnij zakres, aby zastosować.",
+    "apply": "Zastosuj filtr"
+  },
+  "rangePicker": {
+    "presets": {
+      "today": "Dzisiaj",
+      "last3Days": "Ostatnie 3 dni",
+      "last7Days": "Ostatnie 7 dni",
+      "thisWeek": "Ten tydzień",
+      "thisMonth": "Ten miesiąc",
+      "lastYear": "Ostatni rok",
+      "untilToday": "Do dzisiaj",
+      "until3DaysAgo": "Do 3 dni temu",
+      "until7DaysAgo": "Do 7 dni temu",
+      "until30DaysAgo": "Do 30 dni temu",
+      "untilStartOfWeek": "Do początku tygodnia",
+      "untilStartOfMonth": "Do początku miesiąca",
+      "untilStartOfYear": "Do początku roku",
+      "sinceToday": "Od dzisiaj",
+      "since3DaysAgo": "Od 3 dni temu",
+      "since7DaysAgo": "Od 7 dni temu",
+      "since30DaysAgo": "Od 30 dni temu",
+      "sinceStartOfWeek": "Od początku tygodnia",
+      "sinceStartOfMonth": "Od początku miesiąca",
+      "sinceStartOfYear": "Od początku roku"
+    },
+    "timezone": "Strefa czasowa",
+    "mode": {
+      "between": "Między",
+      "before": "Przed",
+      "after": "Po"
+    },
+    "startDate": "Data początkowa",
+    "endDate": "Data końcowa",
+    "date": "Data",
+    "time": "Godzina",
+    "endBeforeStart": "Data końcowa musi być późniejsza od daty początkowej lub jej równa.",
+    "summary": {
+      "between_local": "Obejmuje wszystkie wpisy między <strong>{{start}}</strong> a <strong>{{end}}</strong> (czas lokalny).",
+      "between_utc": "Obejmuje wszystkie wpisy między <strong>{{start}}</strong> a <strong>{{end}}</strong> (UTC).",
+      "before_local": "Obejmuje wszystkie wpisy przed <strong>{{end}}</strong> (czas lokalny).",
+      "before_utc": "Obejmuje wszystkie wpisy przed <strong>{{end}}</strong> (UTC).",
+      "after_local": "Obejmuje wszystkie wpisy po <strong>{{start}}</strong> (czas lokalny).",
+      "after_utc": "Obejmuje wszystkie wpisy po <strong>{{start}}</strong> (UTC)."
+    }
+  },
+  "datePicker": {
+    "previousMonth": "Poprzedni miesiąc",
+    "month": "Miesiąc",
+    "year": "Rok",
+    "nextMonth": "Następny miesiąc"
+  },
+  "timePicker": {
+    "hour": "Godz.",
+    "minute": "Min",
+    "second": "Sek",
+    "now": "Teraz",
+    "apply": "Zastosuj"
+  },
+  "deleteRangeModal": {
+    "title": "Usuwanie zakresu",
+    "description": "Wszystkie punkty danych z podanego zakresu zostaną trwale usunięte z <strong>{{name}}</strong>. Tej operacji nie można cofnąć.",
+    "checkingCount": "Sprawdzanie, ile wpisów pasuje do tego zakresu…",
+    "countFailed": "Nie udało się ustalić, ile wpisów pasuje do tego zakresu. Nadal możesz je usunąć, ale ich liczba jest nieznana.",
+    "emptyRange": "Żaden wpis nie pasuje do tego zakresu, więc nie ma nic do usunięcia.",
+    "willBeDeleted_one": "<strong>{{formattedCount}} wpis</strong> zostanie usunięty.",
+    "willBeDeleted_few": "<strong>{{formattedCount}} wpisy</strong> zostaną usunięte.",
+    "willBeDeleted_many": "<strong>{{formattedCount}} wpisów</strong> zostanie usuniętych.",
+    "willBeDeleted_other": "<strong>{{formattedCount}} wpisu</strong> zostanie usuniętego.",
+    "tooManyToCount": "Ten zakres zawiera więcej wpisów, niż można tu policzyć.",
+    "deleting": {
+      "between_local": "Usuwasz wpisy od {{start}} do {{end}} (czas lokalny), włącznie z oboma krańcami.",
+      "between_utc": "Usuwasz wpisy od {{start}} do {{end}} (UTC), włącznie z oboma krańcami.",
+      "upTo_local": "Usuwasz wszystkie wpisy do {{end}} włącznie (czas lokalny).",
+      "upTo_utc": "Usuwasz wszystkie wpisy do {{end}} włącznie (UTC).",
+      "from_local": "Usuwasz wszystkie wpisy od {{start}} włącznie (czas lokalny).",
+      "from_utc": "Usuwasz wszystkie wpisy od {{start}} włącznie (UTC).",
+      "all": "Usuwasz wszystkie wpisy."
+    },
+    "narrowRange": "Zawęź zakres, aby zobaczyć dokładną liczbę.",
+    "cannotBeUndone": "Tej operacji nie można cofnąć.",
+    "completeRange": "Uzupełnij zakres, aby usunąć.",
+    "noEntries": "Żaden wpis nie pasuje do tego zakresu.",
+    "deletingProgress": "Usuwanie…",
+    "deleteButton": "Usuń zakres",
+    "deleteCount_one": "Usuń {{formattedCount}} wpis",
+    "deleteCount_few": "Usuń {{formattedCount}} wpisy",
+    "deleteCount_many": "Usuń {{formattedCount}} wpisów",
+    "deleteCount_other": "Usuń {{formattedCount}} wpisu"
+  },
+  "deleteDialog": {
+    "title": "Usunąć wpisy szeregu czasowego?",
+    "deletingAll": "Usuwasz <strong>wszystkie</strong> wpisy z szeregu czasowego <strong>{{name}}</strong>.",
+    "deletingSelection_one": "Usuwasz <strong>{{formattedCount}}</strong> wpis z szeregu czasowego <strong>{{name}}</strong>.",
+    "deletingSelection_few": "Usuwasz <strong>{{formattedCount}}</strong> wpisy z szeregu czasowego <strong>{{name}}</strong>.",
+    "deletingSelection_many": "Usuwasz <strong>{{formattedCount}}</strong> wpisów z szeregu czasowego <strong>{{name}}</strong>.",
+    "deletingSelection_other": "Usuwasz <strong>{{formattedCount}}</strong> wpisu z szeregu czasowego <strong>{{name}}</strong>."
+  },
+  "entry": {
+    "documentId": "ID dokumentu",
+    "createIncremental": "Utwórz przyrostowy szereg czasowy",
+    "incrementalInfo": {
+      "incremental": "<strong>Przyrostowy szereg czasowy</strong> pozwala zwiększać lub zmniejszać wartości o podaną deltę.<br/>Łączna zawartość wartości to połączona zawartość ze wszystkich węzłów.",
+      "regular": "W <strong>zwykłym szeregu czasowym</strong> zmodyfikowane wartości zastępują bieżącą wartość."
+    },
+    "seriesName": "Nazwa szeregu",
+    "seriesNamePlaceholder_incremental": "INC:Nazwa szeregu czasowego",
+    "seriesNamePlaceholder_regular": "Nazwa szeregu czasowego",
+    "timestamp": "Timestamp",
+    "timestampPlaceholder": "Wpisz timestamp",
+    "localAddon": "(czas lokalny)",
+    "invalidDate": "Nieprawidłowa data",
+    "tag": "Tag",
+    "tagPlaceholder": "Wpisz tag (opcjonalnie)",
+    "showValuesPerNode": "Pokaż wartości dla poszczególnych węzłów",
+    "values": "Wartości",
+    "removeValue": "Usuń wartość",
+    "totalValue": "Wartość łączna",
+    "incrementBy": "Zwiększ o",
+    "node": "Węzeł {{nodeTag}}",
+    "databaseId": "ID bazy danych: {{databaseId}}",
+    "addValue": "Dodaj wartość",
+    "rollupNote": "Uwaga: wartości tego szeregu czasowego są wynikiem wstępnie zdefiniowanej zasady rollup.",
+    "rollupImpact": "Edycja lub usunięcie dowolnej wartości może wpłynąć na inne agregacje i zapytania.",
+    "tooManyValues": "Uwaga: dane zagregowane rollup nie są tworzone dla szeregu czasowego, jeśli wpis ma więcej niż 5 wartości."
+  }
+}

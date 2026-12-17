@@ -1,0 +1,311 @@
+{
+  "title": "Connection stringi",
+  "loadError": "Nie udało się wczytać connection stringów",
+  "addNewTitle": "Dodaj nowy connection string",
+  "addNew": "Dodaj",
+  "serverWideLinkTitle": "Przejdź do widoku connection stringów dla całego serwera",
+  "serverWideLink": "Przejdź do widoku connection stringów dla całego serwera",
+  "empty": "Brak connection stringów",
+  "panel": {
+    "editTitle": "Edytuj connection string",
+    "deleteTitle": "Usuń connection string",
+    "managedServerWide": "Ten connection string jest zarządzany na poziomie serwera. Aby go edytować lub usunąć, przejdź do widoku <a>connection stringów dla całego serwera</a>.",
+    "usedByTask": "Ten connection string jest używany przez zadanie ciągłe",
+    "deleteConfirm": "Usunąć connection string <strong>{{name}}</strong>?",
+    "identifierLabel": "Identyfikator",
+    "identifierCopied": "Identyfikator został skopiowany do schowka"
+  },
+  "about": {
+    "dataStorage": "RavenDB może współpracować z różnymi magazynami danych za pomocą replikacji, ETL lub przetwarzania danych przychodzących.",
+    "manage": "W tym widoku możesz zarządzać wszystkimi connection stringami, których można użyć przy definiowaniu zadania ciągłego dla danego magazynu danych.",
+    "createdInTask": "Nowe connection stringi utworzone w widoku zadania ciągłego też pojawią się na tej liście.",
+    "inUse": "Connection stringów używanych przez zadania ciągłe nie można usunąć, ponieważ są niezbędne do działania zadania i dostępu do danych.",
+    "serverWide": "Connection stringi można też zdefiniować na poziomie klastra w <a>widoku connection stringów dla całego serwera</a>. Są one propagowane do wszystkich baz danych w klastrze, chyba że wykluczono wybrane bazy danych.",
+    "docsOverview": "Dokumentacja - Przegląd connection stringów",
+    "docsPerDatabase": "Dokumentacja - Connection stringi dla bazy danych"
+  },
+  "featureAvailability": {
+    "ai": "AI",
+    "azureQueueStorageEtl": "Azure Queue Storage ETL",
+    "amazonSqsEtl": "Amazon SQS ETL",
+    "azureServiceBusEtl": "Azure Service Bus ETL",
+    "availableConnectors": "Dostępne konektory"
+  },
+  "edit": {
+    "title_new": "Utwórz nowy connection string",
+    "title_edit": "Edycja connection stringu",
+    "typeLabel": "Typ",
+    "typePlaceholder": "Wybierz typ connection stringu",
+    "typeAi": "AI",
+    "typeAzureQueueStorage": "Azure Queue Storage",
+    "typeAmazonSqs": "Amazon SQS",
+    "typeAzureServiceBus": "Azure Service Bus",
+    "saveTitle": "Zapisz poświadczenia",
+    "saveButton": "Zapisz connection string"
+  },
+  "form": {
+    "nameLabel": "Nazwa",
+    "namePlaceholder": "Wpisz nazwę connection stringu",
+    "nameNoServerWidePrefix": "Nazwa nie może zaczynać się od prefiksu „{{prefix}}”",
+    "nameNotUnique": "Nazwa musi być unikalna",
+    "authenticationLabel": "Uwierzytelnianie",
+    "authenticationPlaceholder": "Wybierz sposób uwierzytelniania",
+    "successfullyConnected": "Połączono",
+    "failedConnection": "Nie udało się połączyć",
+    "testConnection": "Testuj połączenie",
+    "connectionStringLabel": "Connection string",
+    "connectionStringPlaceholder": "Wpisz connection string",
+    "syntax": "Składnia",
+    "example": "Przykład: <code>{{example}}</code>",
+    "urlNumber": "URL #{{number}}",
+    "deleteUrl": "Usuń URL",
+    "usedInTasks": "Używane w zadaniach",
+    "excludedDatabasesLabel": "Wykluczone bazy danych",
+    "excludedDatabasesPlaceholder": "Wybierz bazy danych do wykluczenia (opcjonalnie)"
+  },
+  "ai": {
+    "identifierLabel": "Identyfikator",
+    "identifierInfo": "Unikalny identyfikator używany w ścieżkach dokumentów. Jeśli go nie podasz, zostanie wygenerowany automatycznie z nazwy connection stringu.",
+    "identifierPlaceholder": "Wpisz identyfikator connection stringu",
+    "regenerateTitle": "Kliknij, aby wygenerować identyfikator z nazwy connection stringu",
+    "regenerate": "Wygeneruj ponownie",
+    "identifierFormat": "Dozwolone są tylko małe litery (a-z), cyfry (0-9) i myślniki (-).",
+    "modelType": {
+      "label": "Typ modelu",
+      "info": "Wybierz typ modelu, z którym połączy się to połączenie",
+      "chat": "Czat",
+      "chatDescription": "Model konwersacyjnej AI i generowania treści",
+      "textEmbeddings": "Embeddingi tekstu",
+      "textEmbeddingsDescription": "Model generowania embeddingów na potrzeby wyszukiwania wektorowego i porównywania podobieństwa"
+    },
+    "connectorLabel": "Konektor",
+    "connectorPlaceholder": "Wybierz konektor",
+    "connectorPlaceholder_noModelType": "Wybierz konektor (najpierw wybierz typ modelu)",
+    "embeddedConnector": "Wbudowany (bge-micro-v2)",
+    "usedByTaskInfo": "Niektórych opcji nie można edytować, ponieważ ten connection string jest używany przez zadanie.<br/>Aby je zmienić, utwórz nowy connection string.",
+    "apiKeyLabel": "Klucz API",
+    "endpointLabel": "Endpoint",
+    "endpointPlaceholder": "Wybierz endpoint (lub wpisz nowy)",
+    "modelLabel": "Model",
+    "modelPlaceholder": "Wybierz model lub wpisz nowy (podaj klucz API, aby zobaczyć dostępne modele)",
+    "reasoningEffortLabel": "Reasoning effort",
+    "reasoningEffortPlaceholder": "Wybierz reasoning effort lub wpisz nowy (pozostaw puste, aby użyć domyślnego dla modelu)",
+    "dimensionsLabel": "Wymiary",
+    "dimensionsInfo": "Liczba wymiarów wyjściowych embeddingów.",
+    "defaultPlaceholder": "Domyślnie: {{value}}",
+    "modelSelectPlaceholder": "Wybierz model (lub wpisz nowy)",
+    "aiVersionLabel": "Wersja AI",
+    "embeddingsMaxConcurrentBatchesLabel": "Maks. liczba równoległych batchy zapytań",
+    "embeddingsMaxConcurrentBatchesInfo": "Maksymalna liczba batchy embeddingów zapytań, które mogą być przetwarzane równolegle.",
+    "promptCacheKey": {
+      "label": "Klucz cache promptów",
+      "info": "Określa, czy RavenDB dołącza pole <code>prompt_cache_key</code> do żądań chat completion wysyłanych do dostawcy AI.",
+      "reuse": "Pozwala to dostawcy ponownie użyć zapisanych w cache początków promptów zamiast przetwarzać od nowa całą historię rozmowy w kolejnych turach tej samej rozmowy, co skraca opóźnienia i obniża koszty.",
+      "defaultItem_sent": "<strong>Domyślnie:</strong> klucz jest wysyłany dla agentów AI oraz dla zadań GenAI tylko wtedy, gdy mają narzędzia zapytań. Zadanie GenAI bez narzędzi zapytań wysyła każdy dokument jeden raz, więc klucz nic by tu nie dał.",
+      "defaultItem_notSent": "<strong>Domyślnie:</strong> <code>False</code><br/>Serwer domyślnie nie wysyła klucza cache.",
+      "alwaysSend": "<strong>True:</strong> zawsze wysyłaj klucz cache.",
+      "neverSend": "<strong>False:</strong> nigdy nie wysyłaj klucza cache.",
+      "optionDefault": "Domyślnie",
+      "optionTrue": "True",
+      "optionFalse": "False"
+    },
+    "temperature": {
+      "label": "Temperatura",
+      "info": "Określa losowość i kreatywność odpowiedzi modelu. Prawidłowe wartości mieszczą się zwykle w zakresie od <code>0.0</code> do <code>2.0</code>:",
+      "higher": "Wyższe wartości (np. <code>1.0</code> lub więcej) dają bardziej zróżnicowane i kreatywne odpowiedzi.",
+      "lower": "Niższe wartości (np. <code>0.2</code>) dają bardziej skupione, spójne i deterministyczne odpowiedzi.",
+      "ollamaDefault": "Jeśli nie ustawiono jawnie,<br/>Ollama przyjmuje temperaturę <code>0.8</code>.",
+      "placeholder": "np. 0.4"
+    },
+    "anthropic": {
+      "apiKeyInfo": "Klucz API używany do uwierzytelniania żądań do API Claude firmy Anthropic.",
+      "endpointInfo": "Endpoint API Claude. Jeśli go nie ustawisz, używany jest adres {{url}}.",
+      "modelInfo": "Model Claude, który ma być użyty.",
+      "maxOutputTokensLabel": "Maks. liczba tokenów wyjściowych",
+      "maxOutputTokensInfo": "Maksymalna liczba tokenów, które Claude może wygenerować w jednej odpowiedzi, wysyłana jako <code>max_tokens</code>. Tokeny thinking wliczają się do tego limitu. Jeśli jej nie ustawisz, używana jest wartość <code>{{value}}</code>.",
+      "reasoningEffortInfo": "Włącza adaptacyjne rozumowanie i określa, ile rozumowania Claude wykonuje przed udzieleniem odpowiedzi. Niższe wartości skracają opóźnienia i obniżają koszty.",
+      "reasoningEffortValues": "Typowe wartości to <code>low</code>, <code>medium</code>, <code>high</code>, <code>xhigh</code> i <code>max</code>. Reasoning effort wymaga Claude 4.6 lub nowszego, a nie każdy model akceptuje każdy poziom.",
+      "reasoningEffortNotValidated": "Wartość jest wysyłana małymi literami i RavenDB jej nie weryfikuje. Jeśli jej nie ustawisz, konfiguracja rozumowania nie jest wysyłana, a model stosuje własną wartość domyślną.",
+      "promptCacheLabel": "Cache promptów",
+      "promptCacheInfo": "Zapisuje w cache prompt wysyłany do Anthropic, dla agentów AI i zadań GenAI. Anthropic nalicza za zapis do cache więcej niż za zwykłe dane wejściowe, a za odczyt z cache znacznie mniej, więc cache się opłaca tylko wtedy, gdy ten sam prompt jest wysyłany ponownie w czasie życia cache: w kolejnych turach rozmowy z agentem AI albo w zadaniu GenAI, którego narzędzi zapytań używa model. Zadanie GenAI bez narzędzi zapytań wysyła każdy dokument jeden raz, więc cache tylko dodałby koszt zapisu.",
+      "promptCacheDefault": "<strong>Domyślnie:</strong> używaj cache dla agentów AI i zadań GenAI z narzędziami zapytań.",
+      "promptCacheTrue": "<strong>True:</strong> zapisuj prompty w cache.",
+      "promptCacheFalse": "<strong>False:</strong> nigdy nie zapisuj w cache.",
+      "apiVersionLabel": "Wersja API",
+      "apiVersionInfo": "Wersja API Anthropic, wysyłana w nagłówku <code>anthropic-version</code>. Jeśli jej nie ustawisz, używana jest wartość <code>{{value}}</code>."
+    },
+    "openAi": {
+      "apiKeyInfo": "Klucz API używany do uwierzytelniania żądań do OpenAI lub dowolnego dostawcy zgodnego z OpenAI.",
+      "endpointInfo": "Endpoint do generowania odpowiedzi przez OpenAI lub dowolnego dostawcę zgodnego z OpenAI.",
+      "modelInfo": "Model używany z OpenAI lub dowolnym dostawcą zgodnym z OpenAI.",
+      "organizationIdLabel": "ID organizacji",
+      "organizationIdHeader": "ID organizacji używane w nagłówku żądania <code>OpenAI-Organization</code>.",
+      "organizationIdUsage": "Użytkownicy należący do wielu organizacji mogą ustawić tę wartość, aby określić, której organizacji użyć w żądaniu API. Zużycie z tych żądań API będzie wliczane do limitu wskazanej organizacji.",
+      "organizationIdNotSet": "Jeśli jej nie ustawisz, nagłówek zostanie pominięty, a rozliczana będzie organizacja domyślna. Organizację domyślną możesz zmienić w ustawieniach użytkownika.<br/><a>Dowiedz się więcej</a>",
+      "projectIdLabel": "ID projektu",
+      "projectIdHeader": "ID projektu używane w nagłówku żądania <code>OpenAI-Project</code>.",
+      "projectIdUsage": "Użytkownicy, którzy uzyskują dostęp do swoich projektów przez starszy klucz API użytkownika, mogą ustawić tę wartość, aby określić, którego projektu użyć w żądaniu API. Zużycie z tych żądań API będzie liczone jako zużycie wskazanego projektu.",
+      "projectIdNotSet": "Jeśli jej nie ustawisz, nagłówek zostanie pominięty, a dostęp nastąpi do projektu domyślnego.",
+      "reasoningEffortInfo": "Wartość <code>reasoning_effort</code> wysyłana do dostawcy, która określa głębokość rozumowania obsługiwanych modeli (np. rodziny GPT-5). Niższe wartości ograniczają wewnętrzne rozumowanie, co może skrócić opóźnienia i zmniejszyć zmienność odpowiedzi.",
+      "reasoningEffortValues": "Typowe wartości to <code>none</code>, <code>minimal</code>, <code>low</code>, <code>medium</code>, <code>high</code>, <code>xhigh</code> i <code>max</code>. Rodziny modeli akceptują różne podzbiory, np. <code>minimal</code> jest odrzucane przez <code>gpt-5.1</code> i nowsze, które przyjmują zamiast niego <code>none</code>.",
+      "reasoningEffortNotValidated": "Wartość jest wysyłana w podanej postaci i RavenDB jej nie weryfikuje. Dostawcy dopasowują ją dokładnie, np. OpenAI akceptuje tylko wartości pisane małymi literami. Jeśli jej nie ustawisz, pole jest pomijane, a model stosuje własną wartość domyślną."
+    },
+    "azureOpenAi": {
+      "apiKeyInfo": "Klucz API używany do uwierzytelniania żądań do usługi Azure OpenAI.",
+      "endpointInfo": "Endpoint Azure OpenAI do generowania odpowiedzi.",
+      "modelInfo": "Model Azure OpenAI, który ma być użyty.",
+      "modelPlaceholder": "Wybierz model lub wpisz nowy (podaj klucz API i endpoint, aby zobaczyć dostępne modele)",
+      "deploymentNameLabel": "Nazwa wdrożenia",
+      "deploymentNameInfo": "Nazwa wdrożonego modelu Azure OpenAI, który ma być użyty.<br/><a>Dowiedz się więcej</a>",
+      "dimensionsInfo": "Liczba wymiarów wyjściowych embeddingów.<br/>Obsługiwane tylko w modelach „text-embedding-3” i nowszych."
+    },
+    "google": {
+      "compatibility": "Ta konfiguracja obsługuje tylko Google AI. Nie jest zgodna z Vertex AI.",
+      "aiVersionInfo": "Wersja Google AI, która ma być użyta.",
+      "apiKeyInfo": "Klucz API używany do uwierzytelniania żądań do usług AI Google.",
+      "endpointInfo": "Endpoint do generowania odpowiedzi przez usługi AI Google.",
+      "modelInfo": "Model embeddingów tekstu Google AI, który ma być użyty."
+    },
+    "huggingFace": {
+      "apiKeyInfo": "Klucz API używany do uwierzytelniania żądań do usług embeddingów tekstu Hugging Face.",
+      "endpointInfo": "Endpoint Hugging Face do generowania embeddingów z tekstu. Jeśli go nie podasz, używany jest endpoint domyślny.",
+      "modelInfo": "Model embeddingów tekstu Hugging Face, który ma być użyty."
+    },
+    "mistralAi": {
+      "apiKeyInfo": "Klucz API używany do uwierzytelniania żądań do API Mistral AI.",
+      "endpointInfo": "Endpoint Mistral AI do generowania embeddingów z tekstu.",
+      "modelInfo": "ID modelu embeddingów tekstu Mistral AI, który ma być użyty."
+    },
+    "ollama": {
+      "uriLabel": "URI",
+      "uriInfo": "URI API Ollama, który ma być użyty.",
+      "modelInfo": "Model Ollama, który ma być użyty.",
+      "modelPlaceholder": "Wybierz model lub wpisz nowy (podaj URI, aby zobaczyć dostępne modele)",
+      "thinkingModeLabel": "Tryb myślenia",
+      "thinkingModeInfo": "Określa, czy model przed zwróceniem ostatecznej odpowiedzi wypisuje własne kroki rozumowania.",
+      "thinkingModeEnabled": "<strong>Gdy „Włączony”:</strong><br/>Model wypisuje serię pośrednich kroków rozumowania przed ostateczną odpowiedzią. Może to poprawić jakość wyniku w złożonych zadaniach, ale wydłuża czas odpowiedzi i zwiększa zużycie tokenów.",
+      "thinkingModeDisabled": "<strong>Gdy „Wyłączony”:</strong><br/>Model zwraca tylko ostateczną odpowiedź, bez pokazywania kroków pośrednich. Jest to zwykle szybsze i tańsze (zużywa mniej tokenów), ale może obniżyć jakość przy złożonym rozumowaniu.",
+      "thinkingModeDefault": "<strong>Gdy „Domyślnie”:</strong><br/>Używana jest wbudowana wartość domyślna modelu. Może się ona różnić w zależności od wybranego modelu.",
+      "thinkingModeTradeOff": "Ustaw ten parametr, biorąc pod uwagę kompromis między złożonością zadania a wymaganiami co do szybkości i kosztów.",
+      "thinkDefault": "Domyślnie",
+      "thinkEnabled": "Włączony",
+      "thinkDisabled": "Wyłączony"
+    },
+    "vertex": {
+      "compatibility": "Ta konfiguracja obsługuje tylko embeddingi Vertex AI. Nie jest zgodna z Google AI.",
+      "aiVersionInfo": "Wersja Vertex AI, która ma być użyta.",
+      "credentialsLabel": "Poświadczenia Google (JSON)",
+      "credentialsInfo": "Poświadczenia Google używane do uwierzytelniania żądań do usług Vertex AI.",
+      "credentialsPlaceholder": "np.\n{{example}}",
+      "credentialsToggle_hide": "Ukryj poświadczenia",
+      "credentialsToggle_show": "Pokaż poświadczenia",
+      "modelInfo": "Model embeddingów tekstu Vertex AI, który ma być użyty.",
+      "locationLabel": "Lokalizacja",
+      "locationInfo": "Lokalizacja lub region Google Cloud, w którym wdrożono zasób Vertex AI (np. us-central1)."
+    }
+  },
+  "azure": {
+    "authConnectionString": "Connection string",
+    "authPasswordless": "Bez hasła",
+    "clientIdLabel": "ID klienta",
+    "clientIdPlaceholder": "Wpisz ID klienta",
+    "clientSecretLabel": "Client Secret",
+    "clientSecretPlaceholder": "Wpisz Client Secret",
+    "tenantIdLabel": "ID dzierżawy",
+    "tenantIdPlaceholder": "Wpisz ID dzierżawy"
+  },
+  "azureQueueStorage": {
+    "storageAccountNameLabel": "Nazwa konta magazynu",
+    "storageAccountNamePlaceholder": "Wpisz nazwę konta magazynu",
+    "connectionStringRequiredFields": "Zdefiniuj wszystkie wymagane pola: DefaultEndpointsProtocol, AccountName i AccountKey"
+  },
+  "azureServiceBus": {
+    "namespaceLabel": "Przestrzeń nazw Service Bus",
+    "namespaceFormat": "Format",
+    "namespacePlaceholder": "Wpisz przestrzeń nazw Service Bus (np. mynamespace.servicebus.windows.net)"
+  },
+  "elasticSearch": {
+    "uploadCertificateError": "Nie udało się wczytać certyfikatu",
+    "nodesUrlsLabel": "Adresy URL węzłów",
+    "addUrl": "Dodaj URL",
+    "auth": {
+      "none": "Bez uwierzytelniania",
+      "basic": "Podstawowe",
+      "apiKey": "Klucz API",
+      "encodedApiKey": "Zakodowany klucz API",
+      "certificate": "Certyfikat"
+    },
+    "usernameLabel": "Nazwa użytkownika",
+    "usernamePlaceholder": "Wpisz nazwę użytkownika",
+    "passwordLabel": "Hasło",
+    "passwordPlaceholder": "Wpisz hasło",
+    "apiKeyIdLabel": "ID klucza API",
+    "apiKeyIdPlaceholder": "Wpisz ID klucza API",
+    "apiKeyLabel": "Klucz API",
+    "apiKeyPlaceholder": "Wpisz klucz API",
+    "encodedApiKeyLabel": "Zakodowany klucz API",
+    "encodedApiKeyPlaceholder": "Wpisz zakodowany klucz API",
+    "certificateFileLabel": "Plik certyfikatu",
+    "uploadCertificate": "Wczytaj istniejący certyfikat",
+    "certificateValidFrom": "Ważny od",
+    "certificateExpiration": "Wygasa",
+    "certificateExpired": "Wygasł: {{date}}"
+  },
+  "kafka": {
+    "bootstrapServersLabel": "Bootstrap Servers",
+    "bootstrapServersPlaceholder": "Wpisz wartości Bootstrap Servers, oddzielone przecinkami",
+    "useRavenCertificate": "Użyj certyfikatu RavenDB",
+    "connectionOptionsLabel": "Opcje połączenia <small>(opcjonalnie)</small>",
+    "connectionOptionNumber": "Opcja połączenia #{{number}}",
+    "optionKeyPlaceholder": "Wpisz klucz opcji",
+    "optionValuePlaceholder": "Wpisz wartość opcji",
+    "addConnectionOption": "Dodaj opcję połączenia",
+    "bootstrapServersFormat": "Format powinien wyglądać tak: 'hostA:portNumber,hostB:portNumber,...'",
+    "bootstrapServersNoProtocol": "Serwer Bootstrap nie może zaczynać się od http/https",
+    "certificateInfo": "Przy użyciu certyfikatu serwera RavenDB zostaną dla Ciebie ustawione następujące <strong>opcje konfiguracji</strong>:"
+  },
+  "raven": {
+    "databaseLabel": "Baza danych",
+    "databasePlaceholder": "Wpisz nazwę docelowej bazy danych",
+    "discoveryUrlsLabel": "Adresy URL wykrywania",
+    "addDiscoveryUrl": "Dodaj kolejny adres URL wykrywania",
+    "aboutError": {
+      "title": "Informacje o tym błędzie",
+      "endpoints": "Każdy serwer RavenDB ma endpointy HTTP i TCP. Pierwszy służy do zarządzania systemem i żądań REST klient-serwer, a drugi do komunikacji między serwerami oraz zaawansowanej komunikacji klient-serwer.",
+      "tcpAfterHttp": "Test połączenia sprawdza endpoint TCP dopiero po udanym połączeniu HTTP.",
+      "tcpFailed": "Wygląda na to, że bieżący serwer połączył się z docelowym serwerem przez HTTP, ale nie udało mu się połączyć z nim przez TCP.",
+      "httpFailed": "Wygląda na to, że bieżący serwer nie mógł połączyć się z docelowym węzłem przez HTTP.",
+      "verify": "Sprawdź, czy:",
+      "verifyUrl": "adres URL jest poprawny",
+      "verifyMachines": "RavenDB i maszyna docelowa są uruchomione",
+      "verifyFirewall": "ustawienia firewalla na żadnej z maszyn nie blokują tego adresu URL",
+      "verifyNetwork": "konfiguracja sieci nie uniemożliwia komunikacji"
+    }
+  },
+  "sql": {
+    "factoryLabel": "Fabryka",
+    "factoryPlaceholder": "Wybierz nazwę fabryki",
+    "deprecatedFactory": "PRZESTARZAŁE: {{factory}}",
+    "mySqlDeprecated": "Ten konektor jest przestarzały. Zamiast niego zostanie użyty MySqlConnector. Zmień fabrykę na: MySqlConnector.MySqlConnectorFactory.",
+    "sqlClientDeprecated": "Ten konektor jest przestarzały. Zamiast niego zostanie użyty Microsoft SqlClient. Zmień fabrykę na: Microsoft.Data.SqlClient.",
+    "connectionStringPlaceholder": "Wpisz connection string",
+    "connectionStringForFactoryPlaceholder": "Wpisz pełny connection string dla fabryki {{factory}}",
+    "moreExamples": "Więcej przykładów znajdziesz w <a>pełnym opisie składni<icon/></a>"
+  },
+  "snowflake": {
+    "connectionStringPlaceholder": "Wpisz connection string"
+  },
+  "rabbitMq": {
+    "connectionStringPlaceholder": "Wpisz connection string dla RabbitMQ"
+  },
+  "amazonSqs": {
+    "authBasic": "Podstawowe",
+    "authPasswordless": "Bez hasła",
+    "accessKeyLabel": "Klucz dostępu",
+    "accessKeyPlaceholder": "Wpisz klucz dostępu",
+    "secretKeyLabel": "Klucz tajny",
+    "secretKeyPlaceholder": "Wpisz klucz tajny",
+    "regionNameLabel": "Nazwa regionu",
+    "regionNamePlaceholder": "Wpisz nazwę regionu"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "heading_stale": "Indeks {{indexName}} jest nieaktualny.",
+  "heading_upToDate": "Indeks {{indexName}} jest aktualny.",
+  "location": "Lokalizacja:",
+  "reasonsIntro": "Indeks nie jest aktualny z następujących powodów:",
+  "close": "Zamknij"
+}

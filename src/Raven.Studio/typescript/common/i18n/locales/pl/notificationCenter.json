@@ -1,0 +1,256 @@
+{
+    "footer": {
+        "postpone": "Odłóż",
+        "dontShowAgain": "Nie pokazuj ponownie",
+        "close": "Zamknij",
+        "dismiss": "Odrzuć",
+        "dismissTitle": "Odrzuć to powiadomienie"
+    },
+    "table": {
+        "count": {
+            "toolCall_one": "{{formattedCount}} wywołanie narzędzia",
+            "toolCall_few": "{{formattedCount}} wywołania narzędzi",
+            "toolCall_many": "{{formattedCount}} wywołań narzędzi",
+            "toolCall_other": "{{formattedCount}} wywołania narzędzi",
+            "toolCall_filtered_one": "{{visibleCount}} z {{formattedCount}} wywołania narzędzia",
+            "toolCall_filtered_few": "{{visibleCount}} z {{formattedCount}} wywołań narzędzi",
+            "toolCall_filtered_many": "{{visibleCount}} z {{formattedCount}} wywołań narzędzi",
+            "toolCall_filtered_other": "{{visibleCount}} z {{formattedCount}} wywołań narzędzi",
+            "source_one": "{{formattedCount}} źródło",
+            "source_few": "{{formattedCount}} źródła",
+            "source_many": "{{formattedCount}} źródeł",
+            "source_other": "{{formattedCount}} źródła",
+            "source_filtered_one": "{{visibleCount}} z {{formattedCount}} źródła",
+            "source_filtered_few": "{{visibleCount}} z {{formattedCount}} źródeł",
+            "source_filtered_many": "{{visibleCount}} z {{formattedCount}} źródeł",
+            "source_filtered_other": "{{visibleCount}} z {{formattedCount}} źródeł",
+            "index_one": "{{formattedCount}} indeks",
+            "index_few": "{{formattedCount}} indeksy",
+            "index_many": "{{formattedCount}} indeksów",
+            "index_other": "{{formattedCount}} indeksu",
+            "index_filtered_one": "{{visibleCount}} z {{formattedCount}} indeksu",
+            "index_filtered_few": "{{visibleCount}} z {{formattedCount}} indeksów",
+            "index_filtered_many": "{{visibleCount}} z {{formattedCount}} indeksów",
+            "index_filtered_other": "{{visibleCount}} z {{formattedCount}} indeksów",
+            "document_one": "{{formattedCount}} dokument",
+            "document_few": "{{formattedCount}} dokumenty",
+            "document_many": "{{formattedCount}} dokumentów",
+            "document_other": "{{formattedCount}} dokumentu",
+            "document_filtered_one": "{{visibleCount}} z {{formattedCount}} dokumentu",
+            "document_filtered_few": "{{visibleCount}} z {{formattedCount}} dokumentów",
+            "document_filtered_many": "{{visibleCount}} z {{formattedCount}} dokumentów",
+            "document_filtered_other": "{{visibleCount}} z {{formattedCount}} dokumentów",
+            "reference_one": "{{formattedCount}} odwołanie",
+            "reference_few": "{{formattedCount}} odwołania",
+            "reference_many": "{{formattedCount}} odwołań",
+            "reference_other": "{{formattedCount}} odwołania",
+            "reference_filtered_one": "{{visibleCount}} z {{formattedCount}} odwołania",
+            "reference_filtered_few": "{{visibleCount}} z {{formattedCount}} odwołań",
+            "reference_filtered_many": "{{visibleCount}} z {{formattedCount}} odwołań",
+            "reference_filtered_other": "{{visibleCount}} z {{formattedCount}} odwołań",
+            "error_one": "{{formattedCount}} błąd",
+            "error_few": "{{formattedCount}} błędy",
+            "error_many": "{{formattedCount}} błędów",
+            "error_other": "{{formattedCount}} błędu",
+            "error_filtered_one": "{{visibleCount}} z {{formattedCount}} błędu",
+            "error_filtered_few": "{{visibleCount}} z {{formattedCount}} błędów",
+            "error_filtered_many": "{{visibleCount}} z {{formattedCount}} błędów",
+            "error_filtered_other": "{{visibleCount}} z {{formattedCount}} błędów",
+            "limit_one": "{{formattedCount}} limit",
+            "limit_few": "{{formattedCount}} limity",
+            "limit_many": "{{formattedCount}} limitów",
+            "limit_other": "{{formattedCount}} limitu",
+            "limit_filtered_one": "{{visibleCount}} z {{formattedCount}} limitu",
+            "limit_filtered_few": "{{visibleCount}} z {{formattedCount}} limitów",
+            "limit_filtered_many": "{{visibleCount}} z {{formattedCount}} limitów",
+            "limit_filtered_other": "{{visibleCount}} z {{formattedCount}} limitów",
+            "warning_one": "{{formattedCount}} ostrzeżenie",
+            "warning_few": "{{formattedCount}} ostrzeżenia",
+            "warning_many": "{{formattedCount}} ostrzeżeń",
+            "warning_other": "{{formattedCount}} ostrzeżenia",
+            "warning_filtered_one": "{{visibleCount}} z {{formattedCount}} ostrzeżenia",
+            "warning_filtered_few": "{{visibleCount}} z {{formattedCount}} ostrzeżeń",
+            "warning_filtered_many": "{{visibleCount}} z {{formattedCount}} ostrzeżeń",
+            "warning_filtered_other": "{{visibleCount}} z {{formattedCount}} ostrzeżeń",
+            "request_one": "{{formattedCount}} żądanie",
+            "request_few": "{{formattedCount}} żądania",
+            "request_many": "{{formattedCount}} żądań",
+            "request_other": "{{formattedCount}} żądania",
+            "request_filtered_one": "{{visibleCount}} z {{formattedCount}} żądania",
+            "request_filtered_few": "{{visibleCount}} z {{formattedCount}} żądań",
+            "request_filtered_many": "{{visibleCount}} z {{formattedCount}} żądań",
+            "request_filtered_other": "{{visibleCount}} z {{formattedCount}} żądań",
+            "write_one": "{{formattedCount}} zapis",
+            "write_few": "{{formattedCount}} zapisy",
+            "write_many": "{{formattedCount}} zapisów",
+            "write_other": "{{formattedCount}} zapisu",
+            "write_filtered_one": "{{visibleCount}} z {{formattedCount}} zapisu",
+            "write_filtered_few": "{{visibleCount}} z {{formattedCount}} zapisów",
+            "write_filtered_many": "{{visibleCount}} z {{formattedCount}} zapisów",
+            "write_filtered_other": "{{visibleCount}} z {{formattedCount}} zapisów",
+            "statement_one": "{{formattedCount}} instrukcja",
+            "statement_few": "{{formattedCount}} instrukcje",
+            "statement_many": "{{formattedCount}} instrukcji",
+            "statement_other": "{{formattedCount}} instrukcji",
+            "statement_filtered_one": "{{visibleCount}} z {{formattedCount}} instrukcji",
+            "statement_filtered_few": "{{visibleCount}} z {{formattedCount}} instrukcji",
+            "statement_filtered_many": "{{visibleCount}} z {{formattedCount}} instrukcji",
+            "statement_filtered_other": "{{visibleCount}} z {{formattedCount}} instrukcji",
+            "operation_one": "{{formattedCount}} operacja",
+            "operation_few": "{{formattedCount}} operacje",
+            "operation_many": "{{formattedCount}} operacji",
+            "operation_other": "{{formattedCount}} operacji",
+            "operation_filtered_one": "{{visibleCount}} z {{formattedCount}} operacji",
+            "operation_filtered_few": "{{visibleCount}} z {{formattedCount}} operacji",
+            "operation_filtered_many": "{{visibleCount}} z {{formattedCount}} operacji",
+            "operation_filtered_other": "{{visibleCount}} z {{formattedCount}} operacji"
+        },
+        "copyAsCsv": "Kopiuj jako CSV",
+        "copiedAsCsv": "Tabela została skopiowana do schowka jako CSV",
+        "exportToCsv": "Eksportuj do CSV",
+        "showDetails": "Pokaż szczegóły pod tabelą",
+        "previewTitle": "Szczegóły",
+        "notAvailable": "n/d",
+        "dateFilterPlaceholder": "np. 20 października",
+        "sizeFilterPlaceholder": "np. > 5 MB"
+    },
+    "fields": {
+        "date": "Data",
+        "indexName": "Nazwa indeksu",
+        "type": "Typ",
+        "action": "Akcja",
+        "query": "Zapytanie",
+        "error": "Błąd",
+        "errorMessage": "Komunikat o błędzie",
+        "duration": "Czas trwania",
+        "durationMs": "Czas trwania (ms)",
+        "referenceId": "ID odwołania"
+    },
+    "recentError": {
+        "bugTracker": "Bug Tracker"
+    },
+    "operation": {
+        "timeElapsed": "Czas trwania:",
+        "failed": "Operacja nie powiodła się!"
+    },
+    "virtualOperations": {
+        "bulkInsertTitle": "Operacje bulk insert - wstawione elementy",
+        "bulkInsertFailuresTitle": "Operacje bulk insert - błędy",
+        "updateByQueryTitle": "Aktualizacja według zapytania",
+        "updateByQueryFailuresTitle": "Aktualizacja według zapytania - błędy",
+        "deleteByQueryTitle": "Usuwanie według zapytania",
+        "deleteByQueryFailuresTitle": "Usuwanie według zapytania - błędy",
+        "documents": "Dokumenty",
+        "attachments": "Załączniki",
+        "counters": "Liczniki",
+        "timeSeries": "Szeregi czasowe",
+        "processedDocuments": "Przetworzone dokumenty",
+        "collectionOrIndex": "Kolekcja/indeks"
+    },
+    "newVersionAvailable": {
+        "buildType": "Typ builda",
+        "releaseDate": "Data wydania",
+        "download": "Pobierz",
+        "whatsNew": "Co nowego"
+    },
+    "mismatchedReferenceLoad": {
+        "sourceId": "ID źródła",
+        "actualCollection": "Rzeczywista kolekcja",
+        "mismatchedCollections": "Niezgodne kolekcje"
+    },
+    "blockingTombstones": {
+        "source": "Źródło blokady",
+        "sourceName": "{{type}} „{{source}}”",
+        "collection": "Kolekcja",
+        "tombstonesCount": "Liczba znaczników tombstone",
+        "size": "Rozmiar",
+        "sizeExport": "Rozmiar (bajty)",
+        "blockerType": {
+            "externalReplication": "Replikacja zewnętrzna",
+            "replicationHub": "Replication Hub",
+            "replicationSink": "Replication Sink",
+            "queueEtl": "Queue ETL",
+            "index": "Indeks",
+            "backup": "Kopia zapasowa"
+        }
+    },
+    "cpuCreditsBalance": {
+        "pausedIndexes": "Wstrzymane indeksy"
+    },
+    "serverLimits": {
+        "name": "Nazwa",
+        "limit": "Limit",
+        "value": "Wartość",
+        "max": "Maks."
+    },
+    "conflictExceeded": {
+        "id": "ID",
+        "exceededValue": "Przekroczona wartość",
+        "deletedRevisions": "Usunięte rewizje"
+    },
+    "complexFields": {
+        "fields": "Pola"
+    },
+    "aiAgentTokenThreshold": {
+        "agentName": "Nazwa agenta",
+        "conversationId": "ID rozmowy",
+        "tokenCount": "Liczba tokenów",
+        "tokenThreshold": "Próg tokenów",
+        "recommendation": "Zalecenie:",
+        "toolName": "Nazwa narzędzia",
+        "arguments": "Argumenty",
+        "id": "ID"
+    },
+    "remoteAttachmentError": {
+        "ids": "ID",
+        "identifier": "Identyfikator",
+        "hash": "Hash",
+        "documentIds": "ID dokumentów"
+    },
+    "etlTaskHealthChange": {
+        "previousHealthStatus": "Poprzedni stan kondycji",
+        "previousHealthStatusChangeAt": "Czas poprzedniej zmiany stanu kondycji"
+    },
+    "indexing": {
+        "exceedingDocuments": "Liczba dokumentów przekraczających limit",
+        "sampleDocumentId": "ID przykładowego dokumentu",
+        "outputsPerDocument": "Liczba wyników na dokument",
+        "suggestions_one": "Sugestia:",
+        "suggestions_few": "Sugestie:",
+        "suggestions_many": "Sugestie:",
+        "suggestions_other": "Sugestie:"
+    },
+    "slowSql": {
+        "statement": "Instrukcja",
+        "durationValue": "{{duration}} ms"
+    },
+    "indexingReferences": {
+        "lastWarningDate": "Data ostatniego ostrzeżenia",
+        "previewTitle": "Najczęściej wczytywane odwołania",
+        "lastWarningTime": "Czas ostatniego ostrzeżenia",
+        "numberOfLoads": "Liczba wczytań"
+    },
+    "slowIo": {
+        "path": "Ścieżka",
+        "speed": "Szybkość",
+        "speedExport": "Szybkość (MB/s)",
+        "speedValue": "{{dataWritten}} MB w {{duration}} s ({{speed}} MB/s)"
+    },
+    "paging": {
+        "numberOfResults": "Liczba wyników",
+        "pageSize": "Rozmiar strony",
+        "pageSizeNotSet": "Nie ustawiono",
+        "docsSize": "Rozmiar dokumentów",
+        "docsSizeExport": "Rozmiar dokumentów (bajty)",
+        "details": "Szczegóły"
+    },
+    "requestLatency": {
+        "durationFilterPlaceholder": "W ms, np. > 1200"
+    },
+    "hugeDocuments": {
+        "documentId": "ID dokumentu",
+        "documentSize": "Rozmiar dokumentu",
+        "documentSizeExport": "Rozmiar dokumentu (bajty)",
+        "lastAccess": "Ostatni dostęp"
+    }
+}

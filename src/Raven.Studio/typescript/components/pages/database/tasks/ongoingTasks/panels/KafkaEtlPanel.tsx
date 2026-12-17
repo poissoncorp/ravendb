@@ -31,11 +31,13 @@ import {
     EtlPanelProgressItem,
     TaskPanelToggleButton,
 } from "./EtlPanelComponents";
+import { useStudioTranslation } from "hooks/useStudioTranslation";
 
 type KafkaEtlPanelProps = EtlPanelBaseProps<OngoingTaskKafkaEtlInfo>;
 
 export function KafkaEtlPanel(props: KafkaEtlPanelProps) {
     const { data, toggleSelection, isSelected, onTaskOperation, isDeleting, isTogglingState, etlStats } = props;
+    const t = useStudioTranslation("ongoingTasks");
 
     const { forCurrentDatabase } = useAppUrls();
     const editUrl = forCurrentDatabase.editKafkaEtl(data.shared.taskId)();
@@ -99,7 +101,7 @@ export function KafkaEtlPanel(props: KafkaEtlPanelProps) {
                     connectionStringType="Kafka"
                     databaseName={databaseName}
                 />
-                <RichPanelDetailItem label="Bootstrap Servers">{data.shared.url}</RichPanelDetailItem>
+                <RichPanelDetailItem label={t("taskDetails.bootstrapServers")}>{data.shared.url}</RichPanelDetailItem>
                 <EtlPanelHealthBadge taskHealth={taskHealth} />
                 <TaskPanelErrors
                     errorCount={errorCount}

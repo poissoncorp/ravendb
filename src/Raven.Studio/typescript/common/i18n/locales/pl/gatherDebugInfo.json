@@ -1,0 +1,43 @@
+{
+    "title": "Zbieranie informacji debugowania",
+    "description": "Wygeneruj kompletny pakiet diagnostyczny, który pomoże w diagnozowaniu i rozwiązywaniu problemów.",
+    "downloadCluster": "Pobierz pakiet dla całego klastra",
+    "downloadServer": "Pobierz tylko dla bieżącego serwera",
+    "abort": "Przerwij",
+    "packageAnalyzer": "Analizator pakietu debugowania",
+    "selectAll": "Zaznacz wszystko",
+    "dataSource": {
+        "heading": "Wybierz źródło danych",
+        "includeServer": "Uwzględnij serwer",
+        "includeDatabases": "Uwzględnij bazy danych",
+        "includeLogs": "Uwzględnij logi"
+    },
+    "databases": {
+        "heading": "Wybierz bazy danych",
+        "exportAll": "Eksportuj wszystkie bazy danych",
+        "customize": "Dostosuj eksport",
+        "searchPlaceholder": "Szukaj bazy danych",
+        "nameColumn": "Nazwa bazy danych",
+        "empty": "Nie znaleziono baz danych",
+        "required": "Wymagane"
+    },
+    "icons": {
+        "replication": "Replikacja",
+        "performance": "Wydajność",
+        "io": "I/O",
+        "storage": "Magazyn danych",
+        "memory": "Pamięć",
+        "other": "Inne"
+    },
+    "abortConfirm": {
+        "title": "Na pewno?",
+        "message": "Przerwać tworzenie pakietu?"
+    },
+    "leaveConfirm": {
+        "title": "Przerwanie tworzenia pakietu debugowania",
+        "message": "Opuszczenie tej strony przerwie tworzenie pakietu.<br>Co chcesz zrobić?",
+        "stay": "Zostań na tej stronie",
+        "leave": "Opuść i przerwij"
+    },
+    "nextOperationIdError": "Nie udało się pobrać identyfikatora następnego zadania."
+}

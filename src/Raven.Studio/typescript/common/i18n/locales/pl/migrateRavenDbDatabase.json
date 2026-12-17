@@ -1,0 +1,60 @@
+{
+    "sharded": {
+        "featureNotAvailable": "Funkcja niedostępna",
+        "notAvailable": "Migracja danych z innego serwera RavenDB nie jest dostępna dla <icon/> baz danych z shardingiem"
+    },
+    "title": "Migruj dane z innego serwera RavenDB",
+    "overwriteWarning": "Uwaga: migracja nadpisze istniejące dokumenty i indeksy.",
+    "serverUrl": {
+        "label": "Adres URL serwera",
+        "placeholder": "Adres URL serwera źródłowego"
+    },
+    "skipServerCertificateValidation": "Pomiń weryfikację certyfikatu serwera",
+    "serverVersion": "Wersja serwera",
+    "resourceType": {
+        "label": "Typ zasobu",
+        "database": "Baza danych"
+    },
+    "resourceName": {
+        "label_database": "Nazwa bazy danych",
+        "label_fileSystem": "Nazwa systemu plików",
+        "placeholder_database": "Nazwa źródłowej bazy danych",
+        "placeholder_fileSystem": "Nazwa źródłowego systemu plików"
+    },
+    "authentication": {
+        "label": "Metoda uwierzytelniania",
+        "none": "Brak",
+        "apiKey": "Klucz API",
+        "windowsCredentials": "Poświadczenia Windows",
+        "userName": "Nazwa użytkownika",
+        "password": "Hasło",
+        "domain": "Domena",
+        "basicOverUnsecuredHttp": "Włącz uwierzytelnianie podstawowe przez niezabezpieczony HTTP"
+    },
+    "include": {
+        "documents": "Dołącz dokumenty",
+        "legacyAttachments": "Dołącz załączniki w starym formacie",
+        "attachments": "Dołącz załączniki",
+        "counters": "Dołącz liczniki",
+        "timeSeries": "Dołącz szeregi czasowe",
+        "revisions": "Dołącz rewizje",
+        "conflicts": "Dołącz konflikty",
+        "indexes": "Dołącz indeksy",
+        "indexHistory": "Dołącz historię indeksów",
+        "removeAnalyzers": "Usuń analizatory",
+        "identities": "Dołącz wartości identity",
+        "compareExchange": "Dołącz Compare Exchange",
+        "subscriptions": "Dołącz subskrypcje",
+        "configuration": "Dołącz konfigurację i zadania ciągłe",
+        "customize": "Dostosuj",
+        "ongoingTasksDisabled": "Zaimportowane zadania ciągłe będą domyślnie wyłączone."
+    },
+    "advanced": {
+        "title": "Zaawansowane",
+        "useTransformScript": "Użyj skryptu transformacji",
+        "transformScriptInfo": "Skrypty transformacji są pisane w JavaScript",
+        "disabledReason": "Sekcja zaawansowana będzie dostępna po wpisaniu poprawnego adresu URL serwera RavenDB",
+        "button": "Zaawansowane"
+    },
+    "migrate": "Migruj bazę danych"
+}

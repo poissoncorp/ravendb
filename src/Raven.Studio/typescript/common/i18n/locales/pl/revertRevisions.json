@@ -1,0 +1,33 @@
+{
+    "title": "Przywracanie dokumentów do rewizji",
+    "revertButton": "Przywróć",
+    "revertTooltip_all": "Przywróć dokumenty ze wszystkich kolekcji do określonego momentu w czasie",
+    "revertTooltip_selected": "Przywróć dokumenty z wybranych kolekcji do określonego momentu w czasie",
+    "confirmTitle": "Przywrócić stan dokumentów z: {{pointInTime}}?",
+    "backLink": "Wróć do widoku rewizji",
+    "backLinkTitle": "Przejdź do widoku rewizji dokumentów",
+    "pointInTime": {
+        "label": "Moment w czasie",
+        "placeholder": "Wybierz moment w czasie",
+        "localAddon": "czas lokalny"
+    },
+    "timeWindow": {
+        "label": "Okno czasowe",
+        "placeholder": "domyślnie ({{value}})",
+        "units": {
+            "minutes": "minut",
+            "hours": "godzin",
+            "days": "dni"
+        }
+    },
+    "about": {
+        "intro": "Ten widok pozwala przywrócić dokumenty do rewizji z określonego <strong>momentu w czasie</strong>.<br/>Możesz przywrócić dokumenty ze wszystkich kolekcji lub tylko z wybranych.",
+        "timeWindow": "Parametr <strong>okno czasowe</strong> służy optymalizacji wydajności: ponieważ rewizje nie są posortowane według daty, proces przywracania zatrzymuje się po napotkaniu dokumentu z rewizjami spoza okna.",
+        "effects": "Na podstawie określonego <strong>momentu w czasie</strong><br/>podczas przywracania obowiązują następujące zasady:",
+        "modifiedItem": "Dokumenty <strong><em>zmodyfikowane</em></strong> po momencie <code>{{pointInTime}}</code> zostaną przywrócone (przez utworzenie nowej rewizji) do ostatniej wersji sprzed <code>{{pointInTime}}</code>.",
+        "limitItem": "Jeśli kolekcja ma limit liczby rewizji, a wszystkie rewizje zostały <strong><em>utworzone</em></strong> po momencie <code>{{pointInTime}}</code>, zostanie użyta najstarsza rewizja.",
+        "createdItem": "Dokumenty <strong><em>utworzone</em></strong> po momencie <code>{{pointInTime}}</code> zostaną przeniesione do <strong><em>kosza rewizji</em></strong>.",
+        "remainingItem": "Pozostałe dokumenty nie zostaną zmodyfikowane.",
+        "docsLink": "Dokumentacja - Przywracanie dokumentów do rewizji"
+    }
+}

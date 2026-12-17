@@ -1,0 +1,16 @@
+{
+  "nameLabel": "Nazwa",
+  "nameTitle": "Wpisz dowolną nazwę tego connection stringu",
+  "namePlaceholder": "Wpisz nazwę connection stringu",
+  "bootstrapServersLabel": "Bootstrap Servers",
+  "bootstrapServersPlaceholder": "Wpisz wartości Bootstrap Servers, oddzielone przecinkami",
+  "useRavenCertificate": "Użyj certyfikatu RavenDB",
+  "connectionOptions": {
+    "label": "Opcje połączenia",
+    "keyPlaceholder": "Klucz opcji",
+    "valuePlaceholder": "Wartość opcji",
+    "removeTitle": "Usuń tę opcję połączenia",
+    "addButton": "Dodaj opcję połączenia",
+    "empty": "Nie dodano opcji połączenia"
+  }
+}

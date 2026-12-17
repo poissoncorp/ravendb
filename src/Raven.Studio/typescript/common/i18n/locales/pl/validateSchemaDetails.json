@@ -1,0 +1,16 @@
+{
+    "timeElapsed": "Czas trwania:",
+    "scannedDocuments": "Przeskanowane dokumenty:",
+    "errorsCount": "Liczba błędów:",
+    "operationFailed": "Operacja nie powiodła się!",
+    "copyErrorMessage": "Kopiuj komunikat o błędzie",
+    "columns": {
+        "documentId": "ID dokumentu",
+        "error": "Błąd"
+    },
+    "noErrors": {
+        "found": "Nie znaleziono błędów.",
+        "matches": "Twoje dane są zgodne z podanym schematem.",
+        "rerun": "Jeśli błędy były spodziewane, uruchom walidację ponownie z innym schematem lub zbiorem danych."
+    }
+}

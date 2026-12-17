@@ -1,0 +1,58 @@
+{
+  "preview": {
+    "title": "Dokument: {{id}}"
+  },
+  "timeSeriesConfiguration": {
+    "nothingDefined": "Nie zdefiniowano żadnej zasady rollup, czasu retencji ani nazwanej wartości.",
+    "namesNotUnique": "Nazwy szeregów czasowych muszą być unikalne"
+  },
+  "namedValues": {
+    "valueRequired": "Wymagana jest co najmniej jedna wartość",
+    "namesNotUnique": "Nazwy wartości muszą być unikalne"
+  },
+  "policy": {
+    "timeUnits": {
+      "seconds": "sekundy",
+      "minutes": "minuty",
+      "hours": "godziny",
+      "days": "dni",
+      "months": "miesiące",
+      "years": "lata",
+      "custom": "własne"
+    },
+    "nameNotUnique": "Nazwa zasady musi być unikalna.",
+    "minimumValue": "Minimalna wartość dla jednostek czasu „sekundy” i „miesiące” to 1",
+    "aggregationNotPositive": "Czas agregacji musi być większy od zera",
+    "wholeNumber": "Dla jednostek czasu „sekundy” i „miesiące” wpisz liczbę całkowitą",
+    "aggregationNotGreaterThanPrevious": "Przedział czasu musi być większy od czasu agregacji poprzedniej zasady ({{time}})",
+    "aggregationNotLessThanPreviousRetention": "Przedział czasu musi być mniejszy od czasu retencji poprzedniej zasady ({{time}})",
+    "aggregationNotMultiple": "Wartość czasu musi dzielić się przez czas agregacji poprzedniej zasady bez reszty",
+    "retentionNotPositive": "Czas retencji musi być większy od zera"
+  },
+  "timeValue": {
+    "seconds_one": "{{formattedCount}} sekunda",
+    "seconds_few": "{{formattedCount}} sekundy",
+    "seconds_many": "{{formattedCount}} sekund",
+    "seconds_other": "{{formattedCount}} sekundy",
+    "minutes_one": "{{formattedCount}} minuta",
+    "minutes_few": "{{formattedCount}} minuty",
+    "minutes_many": "{{formattedCount}} minut",
+    "minutes_other": "{{formattedCount}} minuty",
+    "hours_one": "{{formattedCount}} godzina",
+    "hours_few": "{{formattedCount}} godziny",
+    "hours_many": "{{formattedCount}} godzin",
+    "hours_other": "{{formattedCount}} godziny",
+    "days_one": "{{formattedCount}} dzień",
+    "days_few": "{{formattedCount}} dni",
+    "days_many": "{{formattedCount}} dni",
+    "days_other": "{{formattedCount}} dnia",
+    "months_one": "{{formattedCount}} miesiąc",
+    "months_few": "{{formattedCount}} miesiące",
+    "months_many": "{{formattedCount}} miesięcy",
+    "months_other": "{{formattedCount}} miesiąca",
+    "years_one": "{{formattedCount}} rok",
+    "years_few": "{{formattedCount}} lata",
+    "years_many": "{{formattedCount}} lat",
+    "years_other": "{{formattedCount}} roku"
+  }
+}

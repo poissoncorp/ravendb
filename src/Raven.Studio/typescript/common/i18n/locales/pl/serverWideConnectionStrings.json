@@ -1,0 +1,20 @@
+{
+    "title": "Connection stringi całego serwera",
+    "loadError": "Nie udało się wczytać connection stringów całego serwera",
+    "addButton": "Dodaj connection string całego serwera",
+    "empty": "Nie zdefiniowano connection stringów całego serwera",
+    "about": {
+        "heading": "O tym widoku",
+        "description": "Dowiedz się więcej o tej funkcji",
+        "manageItem": "Ten widok służy do zarządzania connection stringami całego serwera na poziomie klastra.",
+        "propagationItem": "<strong>Connection stringi całego serwera</strong> są automatycznie propagowane do WSZYSTKICH baz danych w klastrze, chyba że wykluczono konkretne bazy danych.",
+        "ongoingTasksItem": "Zadania ciągłe zdefiniowane w bazie danych mogą używać connection stringów całego serwera dostępnych dla tej bazy danych.",
+        "deleteItem": "Connection stringów używanych przez zadania ciągłe nie można usunąć.",
+        "exportItem": "Connection stringi całego serwera nie są uwzględniane przy eksporcie bazy danych ani przy jej przywracaniu z kopii zapasowej.",
+        "overviewDocsLink": "Dokumentacja - Connection stringi, przegląd",
+        "serverWideDocsLink": "Dokumentacja - Connection stringi całego serwera"
+    },
+    "featureAvailability": {
+        "serverWide": "Connection stringi całego serwera"
+    }
+}

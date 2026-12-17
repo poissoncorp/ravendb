@@ -1,0 +1,56 @@
+{
+    "attachmentUpload": {
+        "title": "Przesyłanie załączników",
+        "uploading": "Przesyłanie pliku '{{fileName}}' do dokumentu '{{documentId}}'",
+        "uploaded": "Plik '{{fileName}}' (rozmiar: {{size}}) został przesłany do dokumentu '{{documentId}}'"
+    },
+    "bulkInsert": {
+        "title": "Operacje bulk insert",
+        "completed_one": "Zakończono {{formattedCount}} operację bulk insert do bazy danych {{databaseName}}.",
+        "completed_few": "Zakończono {{formattedCount}} operacje bulk insert do bazy danych {{databaseName}}.",
+        "completed_many": "Zakończono {{formattedCount}} operacji bulk insert do bazy danych {{databaseName}}.",
+        "completed_other": "Zakończono {{formattedCount}} operacji bulk insert do bazy danych {{databaseName}}.",
+        "itemsInserted_one": "Wstawiono {{formattedCount}} dokument.",
+        "itemsInserted_few": "Wstawiono {{formattedCount}} dokumenty.",
+        "itemsInserted_many": "Wstawiono {{formattedCount}} dokumentów.",
+        "itemsInserted_other": "Wstawiono {{formattedCount}} dokumentu.",
+        "failed_one": "{{formattedCount}} operacja bulk insert do bazy danych {{databaseName}} zakończyła się błędem.",
+        "failed_few": "{{formattedCount}} operacje bulk insert do bazy danych {{databaseName}} zakończyły się błędem.",
+        "failed_many": "{{formattedCount}} operacji bulk insert do bazy danych {{databaseName}} zakończyło się błędem.",
+        "failed_other": "{{formattedCount}} operacji bulk insert do bazy danych {{databaseName}} zakończyło się błędem."
+    },
+    "deleteByQuery": {
+        "title": "Usuwanie według zapytania",
+        "completed_one": "{{formattedCount}} operacja zakończyła się powodzeniem.",
+        "completed_few": "{{formattedCount}} operacje zakończyły się powodzeniem.",
+        "completed_many": "{{formattedCount}} operacji zakończyło się powodzeniem.",
+        "completed_other": "{{formattedCount}} operacji zakończyło się powodzeniem.",
+        "failed_one": "{{formattedCount}} operacja zakończyła się błędem.",
+        "failed_few": "{{formattedCount}} operacje zakończyły się błędem.",
+        "failed_many": "{{formattedCount}} operacji zakończyło się błędem.",
+        "failed_other": "{{formattedCount}} operacji zakończyło się błędem."
+    },
+    "updateByQuery": {
+        "title": "Aktualizacja według zapytania",
+        "completed_one": "{{formattedCount}} operacja zakończyła się powodzeniem.",
+        "completed_few": "{{formattedCount}} operacje zakończyły się powodzeniem.",
+        "completed_many": "{{formattedCount}} operacji zakończyło się powodzeniem.",
+        "completed_other": "{{formattedCount}} operacji zakończyło się powodzeniem.",
+        "failed_one": "{{formattedCount}} operacja zakończyła się błędem.",
+        "failed_few": "{{formattedCount}} operacje zakończyły się błędem.",
+        "failed_many": "{{formattedCount}} operacji zakończyło się błędem.",
+        "failed_other": "{{formattedCount}} operacji zakończyło się błędem."
+    },
+    "abortConfirm": {
+        "title": "Przerwać operację?",
+        "attachmentUpload": "Przesyłanie załącznika zostanie przerwane.",
+        "operation": "Bieżąca operacja zostanie przerwana."
+    },
+    "operationCanceled": "Operacja została anulowana",
+    "postpone": {
+        "oneHour": "1 godzina",
+        "sixHours": "6 godzin",
+        "oneDay": "1 dzień",
+        "oneWeek": "1 tydzień"
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "tabs": {
+        "sampleScripts": "Przykładowe skrypty",
+        "methods": "Metody",
+        "close": "Zamknij",
+        "searchPlaceholder": "Szukaj",
+        "searchBySignature": "Szukaj według sygnatury"
+    },
+    "methods": {
+        "noMatches": "Żadna z dostępnych metod nie pasuje do wyszukiwania.",
+        "empty": "Brak dostępnych metod.",
+        "signature": "Sygnatura metody",
+        "description": "Opis",
+        "returnType": "Zwracany typ",
+        "exampleUsage": "Przykład użycia"
+    },
+    "loadButton": {
+        "title": "Wczytaj do edytora",
+        "label": "Wczytaj"
+    }
+}

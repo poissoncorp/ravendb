@@ -36,8 +36,12 @@ import FeatureAvailabilitySummaryWrapper, {
 import { useLimitedFeatureAvailability } from "components/utils/licenseLimitsUtils";
 import FeatureNotAvailableInYourLicensePopoverBody from "components/common/FeatureNotAvailableInYourLicensePopoverBody";
 import { ConditionalPopover } from "components/common/ConditionalPopover";
+import { useStudioTranslation } from "hooks/useStudioTranslation";
+import { StudioTrans } from "components/common/i18n/StudioTrans";
 
 export default function ClientGlobalConfiguration() {
+    const t = useStudioTranslation("serverClientConfiguration");
+    const commonT = useStudioTranslation("common");
     const { manageServerService } = useServices();
     const asyncGetGlobalClientConfiguration = useAsyncCallback(manageServerService.getGlobalClientConfiguration);
 
@@ -62,6 +66,16 @@ export default function ClientGlobalConfiguration() {
     useDirtyFlag(formState.isDirty);
 
     const hasClientConfiguration = useAppSelector(licenseSelectors.statusValue("HasClientConfiguration"));
+    const defaultFeatureAvailability: FeatureAvailabilityData[] = [
+        {
+            featureName: t("featureAvailability.clientConfiguration"),
+            featureIcon: "client-configuration",
+            community: { value: false },
+            professional: { value: true },
+            enterprise: { value: true },
+            quill: { value: true },
+        },
+    ];
     const featureAvailability = useLimitedFeatureAvailability({
         defaultFeatureAvailability,
         overwrites: [
@@ -87,7 +101,7 @@ export default function ClientGlobalConfiguration() {
     }
 
     if (asyncGetGlobalClientConfiguration.error) {
-        return <LoadError error="Unable to load client global configuration" refresh={onRefresh} />;
+        return <LoadError error={t("loadError")} refresh={onRefresh} />;
     }
 
     return (
@@ -97,7 +111,7 @@ export default function ClientGlobalConfiguration() {
                     <Col>
                         <AboutViewHeading
                             icon="database-client-configuration"
-                            title="Server-Wide Client Configuration"
+                            title={t("title")}
                             licenseBadgeText={hasClientConfiguration ? null : "Professional +"}
                         />
                         <ConditionalPopover
@@ -113,7 +127,7 @@ export default function ClientGlobalConfiguration() {
                                 className="mb-3"
                             >
                                 {formState.isSubmitting ? <Spinner size="sm" className="me-1" /> : <Icon icon="save" />}
-                                Save
+                                {commonT("save")}
                             </Button>
                         </ConditionalPopover>
                         <div className={hasClientConfiguration ? "" : "item-disabled pe-none"}>
@@ -138,10 +152,10 @@ export default function ClientGlobalConfiguration() {
                                 />
                             </Card>
                             <div className="d-flex justify-content-between mt-4 position-relative">
-                                <h5>Load Balancing Client Requests</h5>
-                                <small title="Navigate to the documentation" className="position-absolute end-0">
+                                <h5>{t("loadBalancing.heading")}</h5>
+                                <small title={t("loadBalancing.tutorialTitle")} className="position-absolute end-0">
                                     <a href={loadBalancingDocsLink} target="_blank">
-                                        <Icon icon="link" /> Load balancing tutorial
+                                        <Icon icon="link" /> {t("loadBalancing.tutorialLink")}
                                     </a>
                                 </small>
                             </div>
@@ -176,38 +190,42 @@ export default function ClientGlobalConfiguration() {
                             <AccordionItemWrapper icon="about" color="info" targetId="1">
                                 <ul>
                                     <li className="margin-bottom-xs">
-                                        This is the <strong>Server-wide Client-Configuration</strong> view.
-                                        <br />
-                                        The available Client-Configuration options will apply to any client that
-                                        communicates with any database in the cluster.
+                                        <StudioTrans
+                                            ns="serverClientConfiguration"
+                                            i18nKey="about.thisView"
+                                            components={{ strong: <strong />, br: <br /> }}
+                                        />
                                     </li>
                                     <li>
-                                        These values can be customized per database in the{" "}
-                                        <strong>Database Client-Configuration</strong> view.
+                                        <StudioTrans
+                                            ns="serverClientConfiguration"
+                                            i18nKey="about.perDatabase"
+                                            components={{ strong: <strong /> }}
+                                        />
                                     </li>
                                 </ul>
                                 <hr />
                                 <ul>
                                     <li className="margin-bottom-xs">
-                                        Setting the Client-Configuration on the server from this view will{" "}
-                                        <strong>override</strong> the client&apos;s existing settings, which were
-                                        initially set by your client code.
+                                        <StudioTrans
+                                            ns="serverClientConfiguration"
+                                            i18nKey="about.override"
+                                            components={{ strong: <strong /> }}
+                                        />
                                     </li>
-                                    <li className="margin-bottom-xs">
-                                        When the server&apos;s Client-Configuration is modified, the running client will
-                                        receive the updated settings the next time it makes a request to the server.
-                                    </li>
+                                    <li className="margin-bottom-xs">{t("about.nextRequest")}</li>
                                     <li>
-                                        This enables administrators to{" "}
-                                        <strong>dynamically control the client behavior</strong> even after it has
-                                        started running. E.g. manage load balancing of client requests on the fly in
-                                        response to changing system demands.
+                                        <StudioTrans
+                                            ns="serverClientConfiguration"
+                                            i18nKey="about.dynamicControl"
+                                            components={{ strong: <strong /> }}
+                                        />
                                     </li>
                                 </ul>
                                 <hr />
-                                <div className="small-label mb-2">useful links</div>
+                                <div className="small-label mb-2">{commonT("usefulLinks")}</div>
                                 <a href={clientConfigurationDocsLink} target="_blank">
-                                    <Icon icon="newtab" /> Docs - Client Configuration
+                                    <Icon icon="newtab" /> {t("about.docsLink")}
                                 </a>
                             </AccordionItemWrapper>
                             <FeatureAvailabilitySummaryWrapper
@@ -221,14 +239,3 @@ export default function ClientGlobalConfiguration() {
         </Form>
     );
 }
-
-const defaultFeatureAvailability: FeatureAvailabilityData[] = [
-    {
-        featureName: "Client Configuration",
-        featureIcon: "client-configuration",
-        community: { value: false },
-        professional: { value: true },
-        enterprise: { value: true },
-        quill: { value: true },
-    },
-];

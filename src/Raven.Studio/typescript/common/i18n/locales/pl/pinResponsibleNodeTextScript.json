@@ -1,0 +1,12 @@
+{
+    "preferred": {
+        "selected": "Wybrany węzeł będzie preferowanym węzłem do obsługi zadania.",
+        "nodeDown": "Gdy ten węzeł nie działa, klaster wybiera inny węzeł z grupy bazy danych do obsługi zadania."
+    },
+    "pinned": {
+        "selected": "Wybrany węzeł jest teraz przypięty do obsługi tego zadania.",
+        "nodeDown": "Gdy ten węzeł nie działa, zadanie nie zostanie wykonane, ponieważ żaden inny węzeł nie zostanie wybrany do jego obsługi.",
+        "nodeRemoved": "Jeśli węzeł zostanie usunięty z grupy bazy danych, nastąpi przełączenie awaryjne, ponieważ klaster wybierze inny węzeł do obsługi zadania."
+    },
+    "shardedNotRespected": "Ta opcja nie będzie uwzględniana w przypadku baz danych z shardingiem."
+}

@@ -1,0 +1,7 @@
+{
+    "deleteConfirm": "Zamierzasz <span>usunąć</span> następujący analizator:",
+    "deleteConfirm_serverWide": "Zamierzasz <span>usunąć</span> następujący analizator dla całego serwera:",
+    "validation": {
+        "classNameMismatch": "Nazwa klasy musi być taka sama jak nazwa analizatora powyżej"
+    }
+}

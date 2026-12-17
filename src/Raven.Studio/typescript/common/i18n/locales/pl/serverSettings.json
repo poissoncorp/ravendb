@@ -1,0 +1,26 @@
+{
+    "title": "Ustawienia serwera",
+    "noAccess": {
+        "badge": "Brak uprawnień",
+        "message": "Nie masz uprawnień do wyświetlenia tej strony"
+    },
+    "loadError": "Błąd podczas wczytywania ustawień serwera",
+    "columns": {
+        "configurationKey": "Klucz konfiguracji",
+        "effectiveValue": "Wartość efektywna",
+        "origin": "Źródło"
+    },
+    "origin": {
+        "serverDescription": "Wartość została zmieniona i zastępuje ustawienia domyślne",
+        "defaultDescription": "Nie ustawiono zmienionej wartości"
+    },
+    "about": {
+        "intro": "Widok <strong>Ustawienia serwera</strong> pokazuje wszystkie klucze konfiguracji serwera.",
+        "configurationKeyItem": "<strong>Klucz konfiguracji</strong>:<br/> Klucz jest „pomarańczowy”, jeśli jego wartość została zmieniona.<br/> Klucz jest „zielony”, jeśli używana jest wartość domyślna.",
+        "effectiveValueItem": "<strong>Wartość efektywna</strong>:<br/> Wartość, która jest aktualnie stosowana dla klucza konfiguracji.",
+        "originItem": "<strong>Źródło</strong>:<br/> „Server” oznacza, że klucz konfiguracji został zmieniony.<br/> „Default” oznacza, że nie ustawiono zmienionej wartości.",
+        "readOnly": "Ten widok jest tylko do odczytu.<br/> Wartości na poziomie całego serwera można zmieniać za pomocą zmiennych środowiskowych, pliku <i>settings.json</i> lub argumentów wiersza poleceń, jak opisano w <a>przeglądzie konfiguracji</a>.",
+        "databaseOverride": "Niektóre klucze konfiguracji można zastąpić wartością przypisaną do konkretnej bazy danych,<br/> która ma pierwszeństwo przed kluczem konfiguracji całego serwera dla tej bazy danych.<br/> Aby zmienić klucze konfiguracji dla wybranej bazy danych, przejdź do widoku <strong>Ustawienia bazy danych</strong>.",
+        "docsLink": "Dokumentacja - Przegląd konfiguracji"
+    }
+}

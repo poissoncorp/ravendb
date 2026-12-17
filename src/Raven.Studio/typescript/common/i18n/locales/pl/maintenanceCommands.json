@@ -1,0 +1,19 @@
+{
+    "adminJsScriptSucceeded": "Skrypt został wykonany",
+    "adminJsScriptFailed": "Wykonanie skryptu nie powiodło się",
+    "fetchStackTracesFailed": "Nie udało się pobrać stack trace'ów",
+    "nodeStackTracesNotFound": "Nie znaleziono stack trace'ów dla podanego węzła.",
+    "getAdminLogsConfigurationFailed": "Nie udało się pobrać konfiguracji logów administratora",
+    "getEventListenerConfigurationFailed": "Nie udało się pobrać konfiguracji Event Listener",
+    "getServerSettingsFailed": "Nie udało się wczytać ustawień serwera",
+    "fetchThreadStackTraceFailed": "Nie udało się pobrać stack trace wątku: {{threadId}}",
+    "getTrafficWatchConfigurationFailed": "Nie udało się pobrać konfiguracji logów Traffic Watch",
+    "removeDebugPackageAnalysisFailed": "Nie udało się usunąć analizy pakietu debugowania",
+    "saveAdminLogsConfigurationSucceeded": "Konfiguracja logów administratora została ustawiona",
+    "saveAdminLogsConfigurationFailed": "Nie udało się ustawić konfiguracji logów administratora",
+    "saveEventListenerConfigurationSucceeded": "Konfiguracja Event Listener została ustawiona",
+    "saveEventListenerConfigurationFailed": "Nie udało się ustawić konfiguracji Event Listener",
+    "saveTrafficWatchConfigurationSucceeded": "Konfiguracja logów Traffic Watch została ustawiona",
+    "saveTrafficWatchConfigurationFailed": "Nie udało się ustawić konfiguracji logów Traffic Watch",
+    "analyzeDebugPackageFailed": "Nie udało się przeanalizować pakietu debugowania"
+}

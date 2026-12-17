@@ -1,0 +1,9 @@
+{
+    "cancelTitle": "Wróć do widoku analizatorów całego serwera",
+    "loadFromFileTitle": "Wczytaj analizator z pliku",
+    "heading_new": "Nowy analizator całego serwera",
+    "heading_edit": "Edycja analizatora całego serwera",
+    "nameLabel": "Nazwa analizatora",
+    "namePlaceholder": "Wpisz nazwę analizatora całego serwera",
+    "codeLabel": "Kod:"
+}

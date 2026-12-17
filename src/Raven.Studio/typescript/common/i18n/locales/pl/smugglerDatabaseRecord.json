@@ -1,0 +1,46 @@
+{
+    "customize": "Dostosuj konfigurację i zadania ciągłe",
+    "ongoingTasks": {
+        "title": "Zadania ciągłe",
+        "periodicBackups": "Okresowe kopie zapasowe",
+        "externalReplications": "Replikacje zewnętrzne",
+        "ravenEtls": "Zadania ETL RavenDB",
+        "sqlEtls": "Zadania SQL ETL",
+        "snowflakeEtls": "Zadania Snowflake ETL",
+        "olapEtls": "Zadania OLAP ETL",
+        "elasticsearchEtls": "Zadania Elasticsearch ETL",
+        "queueEtls": "Zadania Queue ETL (Kafka, RabbitMQ, Azure Queue Storage)",
+        "replicationHubs": "Zadania Replication Hub",
+        "replicationSinks": "Zadania Replication Sink",
+        "embeddingsGeneration": "Generowanie embeddingów",
+        "genAi": "GenAI",
+        "cdcSinks": "Zadania CDC Sink",
+        "disabledByDefault": "Zaimportowane zadania ciągłe będą domyślnie wyłączone."
+    },
+    "other": {
+        "title": "Inne",
+        "settings": "Ustawienia",
+        "conflictSolver": "Konfiguracja rozwiązywania konfliktów",
+        "clientConfiguration": "Konfiguracja klienta",
+        "revisions": "Konfiguracja rewizji",
+        "documentRefresh": "Odświeżanie dokumentów",
+        "documentExpiration": "Wygasanie dokumentów",
+        "documentsCompression": "Kompresja dokumentów",
+        "timeSeries": "Konfiguracja szeregów czasowych",
+        "customSorters": "Sortery",
+        "customAnalyzers": "Własne analizatory",
+        "postgreSqlIntegration": "Integracja z PostgreSQL",
+        "aiAgents": "Agenci AI",
+        "remoteAttachments": "Załączniki zdalne"
+    },
+    "connectionStrings": {
+        "title": "Connection stringi",
+        "ravenDb": "Connection stringi z RavenDB",
+        "sql": "Connection stringi z SQL",
+        "snowflake": "Connection stringi ze Snowflake",
+        "olap": "Connection stringi z OLAP",
+        "elasticsearch": "Connection stringi z Elasticsearch",
+        "queue": "Connection stringi z kolejką (Kafka, RabbitMQ, Azure Queue Storage)",
+        "ai": "Connection stringi z AI"
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "notAvailable": "n/d",
+    "bucket": {
+        "pendingRemovalTooltip": "Ten bucket jest przenoszony do shardu #{{ownerShard}}. Kopia na tym shardzie zostanie usunięta po zakończeniu reshardingu."
+    },
+    "ioStats": {
+        "indexesTrack": "Indeksy",
+        "invalidFileFormat": "Nieprawidłowy format pliku statystyk IO",
+        "parseFailed": "Nie udało się przetworzyć danych JSON",
+        "clearConfirm": {
+            "title": "Wyczyścić dane wykresu?",
+            "message": "Odrzucić wszystkie zebrane statystyki IO?"
+        },
+        "meterType": {
+            "journalWrite": "Zapis do journala",
+            "dataFlush": "Flush danych Voron",
+            "dataSync": "Synchronizacja danych Voron",
+            "compression": "Współczynnik kompresji"
+        },
+        "tooltip": {
+            "gapStartTime": "Początek przerwy:",
+            "gapDuration": "Czas trwania przerwy:",
+            "duration": "Czas trwania:",
+            "size": "Rozmiar:",
+            "sizeInBytes": "Rozmiar (bajty):",
+            "allocatedSize": "Rozmiar przydzielony:",
+            "allocatedSizeInBytes": "Rozmiar przydzielony (bajty):",
+            "speed": "Szybkość:",
+            "originalSize": "Rozmiar oryginalny:",
+            "originalSizeInBytes": "Rozmiar oryginalny (bajty):",
+            "compressedSize": "Rozmiar po kompresji:",
+            "compressedSizeInBytes": "Rozmiar po kompresji (bajty):",
+            "compressionRatio": "Współczynnik kompresji:",
+            "compressionSpeed": "Szybkość kompresji:",
+            "unknownSpeed": "nieznana"
+        }
+    }
+}

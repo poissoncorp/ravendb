@@ -191,13 +191,23 @@ function getValidationError(expression: string): string | null {
     }
 }
 
+// The languages cronstrue names differently than the Studio does.
+const cronstrueLocales: Record<string, string> = {
+    "pt-BR": "pt_BR",
+    "zh-Hans": "zh_CN",
+    "zh-Hant": "zh_TW",
+};
+
 function getDescription(expression: string): string | null {
     const normalized = normalize(expression);
     if (!normalized || getValidationError(normalized)) {
         return null;
     }
 
-    return cronstrue.toString(normalized.toUpperCase(), { verbose: true, locale: i18n.language });
+    return cronstrue.toString(normalized.toUpperCase(), {
+        verbose: true,
+        locale: cronstrueLocales[i18n.language] ?? i18n.language,
+    });
 }
 
 function hasNoFutureRuns(occurrence: NextCronExpressionOccurrence): boolean {

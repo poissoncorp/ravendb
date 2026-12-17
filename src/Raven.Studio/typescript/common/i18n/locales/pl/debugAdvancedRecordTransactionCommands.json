@@ -1,0 +1,17 @@
+{
+    "title": "Nagrywanie poleceń transakcji",
+    "warning": "UWAGA! Jeśli nie wiesz dokładnie, co robisz, nagrywanie poleceń transakcji <strong>może wpłynąć na wydajność serwera!</strong>",
+    "databaseName": "Nazwa bazy danych",
+    "selectDatabase": "Wybierz bazę danych",
+    "outputFilePath": "Ścieżka pliku wyjściowego",
+    "outputFilePathPlaceholder": "Wpisz pełną ścieżkę pliku, w którym zostanie zapisane nagranie",
+    "startRecording": "Rozpocznij nagrywanie",
+    "recordings": {
+        "title": "Nagrania poleceń transakcji:",
+        "status": "Status",
+        "database": "Baza danych",
+        "completed": "Zakończone",
+        "running": "Trwa",
+        "stop": "Zatrzymaj"
+    }
+}

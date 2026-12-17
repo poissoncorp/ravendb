@@ -1,0 +1,9 @@
+{
+  "title": "Ostrzeżenia: {{name}}",
+  "intro": "Wykryte ostrzeżenia mogą wpłynąć na zapisywane dane ({{name}}):",
+  "locationIn": "Lokalizacja w: {{source}}",
+  "description": "Opis",
+  "goToWarningTitle": "Przejdź do ostrzeżenia w edytorze: {{source}}",
+  "location": "Wiersz: {{line}}, kolumna: {{column}}",
+  "saveAnyway": "Zapisz mimo to"
+}

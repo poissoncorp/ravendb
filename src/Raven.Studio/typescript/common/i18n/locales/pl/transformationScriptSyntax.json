@@ -1,0 +1,48 @@
+{
+  "close": "Zamknij",
+  "copySampleTitle": "Kopiuj przykład kodu",
+  "sampleCopied": "Przykład został skopiowany do schowka",
+  "raven": {
+    "title": "Przykładowe skrypty transformacji RavenDB ETL",
+    "simple": "Prosty skrypt transformacji",
+    "counters": "Skrypt transformacji z własną logiką dla liczników",
+    "deletions": "Skrypt transformacji z własną logiką usuwania dokumentów"
+  },
+  "sql": {
+    "title": "Przykładowy skrypt transformacji SQL ETL"
+  },
+  "snowflake": {
+    "title": "Przykładowy skrypt transformacji Snowflake ETL"
+  },
+  "elasticsearch": {
+    "title": "Przykładowy skrypt transformacji Elasticsearch ETL"
+  },
+  "olap": {
+    "title": "Przykładowe skrypty transformacji OLAP ETL",
+    "withPartitions": "Transformacja z partycjami",
+    "withoutPartitions": "Transformacja bez partycji",
+    "partitionWithKey": "Partycja z kluczem",
+    "customPartition": "Partycja z własną partycją"
+  },
+  "kafka": {
+    "title": "Przykładowy skrypt transformacji Kafka ETL"
+  },
+  "rabbitMq": {
+    "title": "Przykładowy skrypt transformacji RabbitMQ ETL",
+    "example": "Przykład",
+    "loadToOption": "Opcja <em>loadTo</em>",
+    "targetExchange": "Docelowy exchange",
+    "routingKey": "Klucz routingu",
+    "emptyDefault": "puste (domyślnie)"
+  },
+  "azureQueueStorage": {
+    "title": "Przykładowy skrypt transformacji Azure Queue Storage ETL"
+  },
+  "amazonSqs": {
+    "title": "Przykładowy skrypt transformacji Amazon SQS ETL"
+  },
+  "embeddings": {
+    "title": "Przykładowy skrypt generowania embeddingów",
+    "text": "Tekst"
+  }
+}

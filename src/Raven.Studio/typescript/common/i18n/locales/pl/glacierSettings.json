@@ -1,0 +1,19 @@
+{
+    "vaultName": "Nazwa vault",
+    "vaultInfo": {
+        "storageName": "Vault",
+        "targetOperationBackup": "Kopia zapasowa"
+    },
+    "remoteFolderName": "Nazwa folderu zdalnego",
+    "region": "Region",
+    "regionPlaceholder": "Wybierz region AWS",
+    "accessKey": "Klucz dostępu",
+    "secretKey": "Klucz tajny",
+    "sessionToken": "Token sesji",
+    "viewHiddenCharactersTitle": "Pokaż ukryte znaki",
+    "hideCharactersTitle": "Ukryj znaki",
+    "validation": {
+        "vaultNameLength": "Nazwa vault musi mieć od 1 do 255 znaków",
+        "allowedCharacters": "Dozwolone znaki to a-z, A-Z, 0-9, '_' (podkreślenie), '-' (łącznik) i '.' (kropka)"
+    }
+}

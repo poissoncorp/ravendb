@@ -31,12 +31,14 @@ import {
     EtlPanelProgressItem,
     TaskPanelToggleButton,
 } from "./EtlPanelComponents";
+import { useStudioTranslation } from "hooks/useStudioTranslation";
 import copyToClipboard from "common/copyToClipboard";
 
 type EmbeddingsGenerationPanelProps = EtlPanelBaseProps<OngoingTaskEmbeddingsGenerationInfo>;
 
 export function EmbeddingsGenerationPanel(props: EmbeddingsGenerationPanelProps) {
     const { data, toggleSelection, isSelected, onTaskOperation, isDeleting, isTogglingState, etlStats } = props;
+    const t = useStudioTranslation("ongoingTasks");
 
     const { forCurrentDatabase } = useAppUrls();
     const editUrl = forCurrentDatabase.editEmbeddingsGeneration(data.shared.taskId)();
@@ -96,11 +98,11 @@ export function EmbeddingsGenerationPanel(props: EmbeddingsGenerationPanelProps)
             <RichPanelDetails>
                 <TaskPanelToggleButton detailsVisible={detailsVisible} toggleDetails={toggleDetails} />
                 {identifier && (
-                    <RichPanelDetailItem label="Identifier">
+                    <RichPanelDetailItem label={t("taskDetails.identifier")}>
                         {identifier}
                         <Button
                             variant="link"
-                            onClick={() => copyToClipboard.copy(identifier, "Identifier copied to clipboard")}
+                            onClick={() => copyToClipboard.copy(identifier, t("taskDetails.identifierCopied"))}
                             size="xs"
                         >
                             <Icon icon="copy" />

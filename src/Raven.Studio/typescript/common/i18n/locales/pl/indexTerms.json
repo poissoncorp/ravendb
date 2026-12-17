@@ -1,0 +1,28 @@
+{
+  "loadError": "Nie udało się pobrać pól",
+  "title": "Termy indeksu <a>{{indexName}}</a>",
+  "loaded_one": "Wczytano {{count}}",
+  "loaded_few": "Wczytano {{count}}",
+  "loaded_many": "Wczytano {{count}}",
+  "loaded_other": "Wczytano {{count}}",
+  "noFields": "Nie znaleziono pól",
+  "field": {
+    "dynamic": "Pole dynamiczne",
+    "vector": "Pole wektorowe",
+    "noEntries": "Nie znaleziono wpisów.",
+    "loadMore": "Wczytaj więcej"
+  },
+  "term": {
+    "queryName": "Termy indeksu {{indexName}} ({{fieldName}}: {{term}})",
+    "queryTitle": "Odpytaj indeks o dany term",
+    "previewTitle": "Podgląd elementu",
+    "copied": "Term indeksu został skopiowany do schowka",
+    "copyTitle": "Kopiuj do schowka"
+  },
+  "preview": {
+    "title": "Wartość termu indeksowania",
+    "previous": "Poprzedni",
+    "next": "Następny",
+    "close": "Zamknij"
+  }
+}

@@ -20,12 +20,14 @@ import Form from "react-bootstrap/Form";
 import { useAppSelector } from "components/store";
 import { accessManagerSelectors } from "components/common/shell/accessManagerSliceSelectors";
 import { Icon } from "components/common/Icon";
+import { useStudioTranslation } from "hooks/useStudioTranslation";
 import { QueueSinkPanelDetails } from "./QueueSinkPanelDetails";
 
 type KafkaSinkPanelProps = BaseOngoingTaskPanelProps<OngoingTaskKafkaSinkInfo>;
 
 export function KafkaSinkPanel(props: KafkaSinkPanelProps) {
     const { data, toggleSelection, isSelected, onTaskOperation, isDeleting, isTogglingState } = props;
+    const t = useStudioTranslation("ongoingTasks");
 
     const hasDatabaseAdminAccess = useAppSelector(accessManagerSelectors.getHasDatabaseAdminAccess)();
     const { forCurrentDatabase } = useAppUrls();
@@ -53,7 +55,7 @@ export function KafkaSinkPanel(props: KafkaSinkPanelProps) {
                 <RichPanelActions>
                     <span>
                         <Icon icon="kafka-sink" />
-                        Kafka Sink
+                        {t("taskType.kafkaSink")}
                     </span>
                     <OngoingTaskResponsibleNode task={data} />
                     <OngoingTaskStatus

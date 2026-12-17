@@ -15,8 +15,11 @@ import { useEffect } from "react";
 import { useEventsCollector } from "components/hooks/useEventsCollector";
 import { setupWizardGA4Prefixes } from "components/setupWizard/utils/setupWizardConstants";
 import { setupWizardFormDefaultValues } from "components/setupWizard/utils/setupWizardFormDefaultValues";
+import { useStudioTranslation } from "hooks/useStudioTranslation";
+import { StudioTrans } from "components/common/i18n/StudioTrans";
 
 export function SetupWizardSecurityStep() {
+    const t = useStudioTranslation("setupWizard");
     const { control, setValue } = useFormContext<SetupWizardFormData>();
     const { reportEvent } = useEventsCollector();
 
@@ -43,13 +46,13 @@ export function SetupWizardSecurityStep() {
 
     return (
         <div>
-            <h2 className="mb-1">Security</h2>
-            <p className="mb-4 text-muted">Choose how to secure your RavenDB server.</p>
+            <h2 className="mb-1">{t("securityStep.title")}</h2>
+            <p className="mb-4 text-muted">{t("securityStep.description")}</p>
             <div role="radiogroup" aria-label="Security option">
                 <div className="mt-4">
                     <h5 className="mb-1 d-flex align-items-center">
                         <Icon icon="lock" color="success" />
-                        Secure
+                        {t("securityStep.secureHeading")}
                         {isSecureRecommended && (
                             <PopoverWithHoverWrapper
                                 message={
@@ -191,6 +194,7 @@ export function SetupWizardSecurityStep() {
 }
 
 export function SetupWizardSecurityStepFooter() {
+    const t = useStudioTranslation("setupWizard");
     const { control, setValue } = useFormContext<SetupWizardFormData>();
     const { setupWizardService } = useServices();
     const { reportEvent } = useEventsCollector();
@@ -236,7 +240,7 @@ export function SetupWizardSecurityStepFooter() {
     return (
         <div className="hstack justify-content-between">
             <Button variant="secondary" className="rounded-pill" onClick={handleBack}>
-                <Icon icon="arrow-left" /> Back
+                <Icon icon="arrow-left" /> {t("actions.back")}
             </Button>
             <div className="hstack gap-2 align-items-center">
                 {securityOption === "letsEncrypt" && (
@@ -246,10 +250,14 @@ export function SetupWizardSecurityStepFooter() {
                         control={control}
                         name="securityStep.isLetsEncryptAgreementAccepted"
                     >
-                        I accept {asyncGetLetsEncryptAgreement.loading && <Spinner />}
-                        <a target="_blank" href={asyncGetLetsEncryptAgreement.result as string}>
-                            Let&apos;s Encrypt Subscriber Agreement
-                        </a>
+                        <StudioTrans
+                            ns="setupWizard"
+                            i18nKey="securityStep.acceptAgreement"
+                            components={{
+                                spinner: asyncGetLetsEncryptAgreement.loading ? <Spinner /> : <></>,
+                                a: <a target="_blank" href={asyncGetLetsEncryptAgreement.result as string} />,
+                            }}
+                        />
                     </FormCheckbox>
                 )}
                 <Button
@@ -258,7 +266,7 @@ export function SetupWizardSecurityStepFooter() {
                     className="rounded-pill"
                     onClick={handleContinue}
                 >
-                    Continue <Icon icon="arrow-right" margin="m-0" />
+                    {t("actions.continue")} <Icon icon="arrow-right" margin="m-0" />
                 </Button>
             </div>
         </div>

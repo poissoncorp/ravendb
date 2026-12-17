@@ -1,0 +1,15 @@
+{
+    "instructions": "Wykonaj poniższe kroki, aby serwer docelowy ufał danym odbieranym z tego serwera źródłowego, na którym zdefiniowano zadanie:",
+    "download": {
+        "start": "Pobierz certyfikat serwera z tego serwera",
+        "source": "źródłowego",
+        "beforeLink": "(w widoku",
+        "certificatesView": "Certyfikaty",
+        "end": ")."
+    },
+    "upload": {
+        "start": "Przejdź do widoku Certyfikaty na serwerze",
+        "destination": "docelowym",
+        "end": "i wczytaj ten certyfikat."
+    }
+}

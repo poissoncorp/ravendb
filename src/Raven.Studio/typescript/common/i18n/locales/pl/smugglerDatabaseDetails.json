@@ -1,0 +1,61 @@
+{
+    "timeElapsed": "Czas trwania:",
+    "shardProgressOnly": "Raport zawiera postęp tylko dla sharda #{{shard}}. Pełny raport będzie dostępny po zakończeniu operacji dla wszystkich shardów.",
+    "operationFailed": "Operacja nie powiodła się!",
+    "legend": {
+        "status": "stan",
+        "read": "odczytano",
+        "skipped": "pominięto",
+        "errors": "błędy"
+    },
+    "items": {
+        "backedUpFiles": "Pliki kopii zapasowej",
+        "preparingRestore": "Przygotowanie przywracania",
+        "databaseRecord": "Rekord bazy danych",
+        "documents": "Dokumenty",
+        "attachments": "Załączniki",
+        "counters": "Liczniki",
+        "timeSeries": "Szeregi czasowe",
+        "revisions": "Rewizje",
+        "conflicts": "Konflikty",
+        "indexes": "Indeksy",
+        "identities": "Identities",
+        "compareExchange": "Compare Exchange",
+        "subscriptions": "Subskrypcje",
+        "timeSeriesDeletedRanges": "Usunięte zakresy szeregów czasowych"
+    },
+    "stage": {
+        "processed": "Przetworzono",
+        "processedWithErrors": "Przetworzono z błędami",
+        "error": "Błąd",
+        "skipped": "Pominięto",
+        "processing": "Przetwarzanie",
+        "pending": "Oczekuje"
+    },
+    "itemsPerSecond": "{{speed}} elem./s",
+    "currentFile": "Bieżący plik",
+    "uploadTo": "Wysyłanie do: {{destination}}",
+    "hideDetails": "Ukryj szczegóły",
+    "showDetails": "Pokaż szczegóły",
+    "monitoring": "Monitorowanie (tail -f)",
+    "copyDetails": "Kopiuj szczegóły do schowka",
+    "detailsCopied": "Skopiowano szczegóły do schowka.",
+    "delayBackup": {
+        "button": "Opóźnij kopię zapasową",
+        "hours_one": "{{count}} godzina",
+        "hours_few": "{{count}} godziny",
+        "hours_many": "{{count}} godzin",
+        "hours_other": "{{count}} godziny",
+        "days_one": "{{count}} dzień",
+        "days_few": "{{count}} dni",
+        "days_many": "{{count}} dni",
+        "days_other": "{{count}} dnia",
+        "confirmTitle": "Opóźnić kopię zapasową?",
+        "confirmMessage": "Kopia zapasowa zostanie opóźniona o: {{duration}}.",
+        "confirm": "Opóźnij"
+    },
+    "closeTitle": "Zamknij to okno",
+    "close": "Zamknij",
+    "abortTitle": "Przerwij tę operację",
+    "abort": "Przerwij"
+}

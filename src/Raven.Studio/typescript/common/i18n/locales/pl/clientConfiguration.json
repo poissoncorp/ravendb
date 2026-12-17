@@ -1,0 +1,48 @@
+{
+  "title": "Konfiguracja klienta",
+  "loadError": "Nie udało się wczytać konfiguracji klienta",
+  "serverWideLinkTitle": "Przejdź do widoku konfiguracji klienta dla całego serwera",
+  "serverWideLink": "Przejdź do widoku konfiguracji klienta dla całego serwera",
+  "useServerConfig": "Użyj konfiguracji serwera",
+  "useDatabaseConfig": "Użyj konfiguracji bazy danych",
+  "serverConfigHeading": "Konfiguracja serwera",
+  "serverSettingsTitle": "Ustawienia serwera",
+  "databaseConfigHeading": "Konfiguracja bazy danych",
+  "identityPartsSeparator": {
+    "label": "Separator części identyfikatora",
+    "info": "Ustaw domyślny separator dla automatycznie generowanych identyfikatorów dokumentów (<i>Identity</i>, <i>HiLo</i> i <i>Server-side</i>).<br/>Możesz użyć dowolnego znaku oprócz <code>'|'</code> (pionowa kreska).",
+    "placeholder": "'/' (domyślnie)"
+  },
+  "maxRequests": {
+    "label": "Maksymalna liczba żądań na sesję",
+    "serverInfo": "Ustaw tę liczbę, aby ograniczyć liczbę żądań (<code>Reads</code> i <code>Writes</code>) na sesję w API klienta.",
+    "databaseInfo": "Ustaw tę liczbę, aby ograniczyć liczbę żądań<br/>(<code>Reads</code> i <code>Writes</code>) na sesję w API klienta.",
+    "placeholder": "30 (domyślnie)"
+  },
+  "loadBalancing": {
+    "heading": "Równoważenie obciążenia żądań klienta",
+    "tutorialLinkTitle": "Przejdź do dokumentacji",
+    "tutorialLink": "Samouczek o równoważeniu obciążenia",
+    "behaviorLabel": "Sposób równoważenia obciążenia",
+    "behaviorInfo": "Ustaw metodę równoważenia obciążenia dla żądań <strong>odczytu</strong> i <strong>zapisu</strong>.",
+    "behaviorInfoNone": "<code>None</code><br/>Dla żądań <strong>odczytu</strong> węzeł docelowy klienta zależy od konfiguracji sposobu równoważenia odczytu.<br/>Żądania <strong>zapisu</strong> są wysyłane do węzła preferowanego.",
+    "behaviorInfoSessionContext": "<code>Use session context</code><br/>Wszystkie żądania <strong>odczytu i zapisu</strong> sesji o tym samym kontekście są kierowane do tego samego węzła.<br/>Kontekst sesji jest haszowany z ciągu kontekstu (podawanego przez klienta) i opcjonalnej wartości seed.",
+    "nonePlaceholder": "Brak",
+    "seedLabel": "Seed",
+    "seedInfo": "Opcjonalna wartość seed.<br/>Używana przy haszowaniu kontekstu sesji.",
+    "seedPlaceholder": "0 (domyślnie)",
+    "readBehaviorLabel": "Sposób równoważenia odczytu",
+    "readBehaviorInfo": "Ustaw metodę równoważenia odczytu, której klient użyje przy dostępie do węzła w żądaniach <code>Read</code>.<br/>Żądania <code>Write</code> są wysyłane do węzła preferowanego."
+  },
+  "about": {
+    "viewItem": "To jest widok <strong>konfiguracji klienta dla bazy danych</strong>.<br/>Wartości ustawione w tym widoku obowiązują każdego klienta komunikującego się z tą bazą danych.",
+    "overrideServerWideItem": "Jeśli w widoku <strong>konfiguracji klienta dla całego serwera</strong> ustawiono jakieś wartości,<br/> ten widok pozwala je zastąpić<br/> i dostosować wybrane wartości dla tej bazy danych.",
+    "overrideClientItem": "Ustawienie konfiguracji klienta na serwerze z tego widoku <strong>zastąpi</strong> istniejące ustawienia klienta, które pierwotnie ustawił kod klienta.",
+    "updateItem": "Gdy konfiguracja klienta na serwerze zostanie zmieniona, działający klient otrzyma zaktualizowane ustawienia przy następnym żądaniu do serwera.",
+    "dynamicControlItem": "Dzięki temu administratorzy mogą <strong>dynamicznie kontrolować zachowanie klienta</strong> nawet po jego uruchomieniu, np. na bieżąco zmieniać równoważenie obciążenia żądań klienta w odpowiedzi na zmieniające się zapotrzebowanie systemu.",
+    "docsLink": "Dokumentacja - Konfiguracja klienta"
+  },
+  "featureAvailability": {
+    "clientConfiguration": "Konfiguracja klienta"
+  }
+}

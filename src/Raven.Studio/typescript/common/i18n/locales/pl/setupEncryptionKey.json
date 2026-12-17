@@ -1,0 +1,30 @@
+{
+  "keyLabel": "Klucz <small class=\"text-muted\">(kodowanie Base64)</small>",
+  "keyPlaceholder": "Klucz",
+  "generateKeyTitle": "Wygeneruj inny klucz",
+  "qrCode": "Kod QR:",
+  "validateFirst": "Najpierw sprawdź nazwę bazy danych i klucz!",
+  "download": "Pobierz klucz szyfrowania",
+  "copyToClipboard": "Kopiuj do schowka",
+  "copied": "Klucz szyfrowania został skopiowany do schowka",
+  "print": "Drukuj klucz szyfrowania",
+  "savedConfirmation": "Klucz szyfrowania jest zapisany.",
+  "savedConfirmationRequired": "Potwierdź, że klucz szyfrowania został zapisany",
+  "warning": {
+    "saveSafely_availableAgain": "Zapisz ten klucz w bezpiecznym miejscu.",
+    "saveSafely_notAvailableAgain": "Zapisz ten klucz w bezpiecznym miejscu. Nie będzie można go później ponownie wyświetlić.",
+    "loseAccess": "Utrata tego klucza może oznaczać utratę dostępu do danych!"
+  },
+  "keyFile": {
+    "databaseKey": "Klucz szyfrowania bazy danych „{{databaseName}}”: {{encryptionKey}}",
+    "databaseUsage": "Ten klucz służy do szyfrowania bazy danych RavenDB i jest wymagany do jej przywrócenia.",
+    "databaseKeepSafe": "Przechowuj go w prywatnym, bezpiecznym miejscu, bo nie będzie już dostępny!",
+    "backupKey": "Klucz szyfrowania kopii zapasowej bazy danych „{{databaseName}}”: {{encryptionKey}}",
+    "backupUsage": "Ten klucz służy do szyfrowania kopii zapasowej i jest wymagany do przywrócenia bazy danych.",
+    "serverWideBackupKey": "Klucz szyfrowania kopii zapasowej całego serwera: {{encryptionKey}}",
+    "serverWideBackupUsage": "Ten klucz służy do szyfrowania kopii zapasowej całego serwera i jest wymagany do przywrócenia danych.",
+    "exportKey": "Klucz szyfrowania wyeksportowanej bazy danych „{{databaseName}}”: {{encryptionKey}}",
+    "exportUsage": "Ten klucz służy do szyfrowania eksportu i jest wymagany do zaimportowania bazy danych.",
+    "keepSafe": "Przechowuj go w prywatnym, bezpiecznym miejscu."
+  }
+}

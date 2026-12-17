@@ -1,0 +1,11 @@
+{
+  "overwrite": {
+    "title_one": "Zastąpić istniejący załącznik?",
+    "title_few": "Zastąpić istniejące załączniki?",
+    "title_many": "Zastąpić istniejące załączniki?",
+    "title_other": "Zastąpić istniejące załączniki?",
+    "message": "Zastąpienie podmienia bieżącą zawartość, a pominięcie przesyła tylko nowe pliki. Dokument ma już: {{names}}",
+    "skip": "Nie, pomiń istniejące",
+    "confirm": "Tak, zastąp"
+  }
+}

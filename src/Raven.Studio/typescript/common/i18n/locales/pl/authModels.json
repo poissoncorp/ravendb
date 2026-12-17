@@ -1,0 +1,43 @@
+{
+    "license": {
+        "type": {
+            "none": "Brak licencji - obowiązują ograniczenia AGPLv3",
+            "invalid": "Nieprawidłowa licencja",
+            "cloudFree": "Cloud Free",
+            "cloudDeveloper": "Cloud Developer",
+            "cloudProduction": "Cloud Production",
+            "cloud": "Cloud"
+        },
+        "expirationDate": "{{date}} UTC",
+        "expirationInfo_expired": "Twoja licencja wygasła {{date}} UTC, czyli {{localDate}} w Twoim czasie lokalnym.",
+        "expirationInfo_active": "Twoja licencja wygaśnie na koniec dnia {{date}} UTC, czyli {{localDate}} w Twoim czasie lokalnym.",
+        "shortDescription_limited_one": "{{count}} rdzeń, {{maxMemory}} GB RAM, maks. rozmiar klastra: {{maxClusterSize}}",
+        "shortDescription_limited_few": "{{count}} rdzenie, {{maxMemory}} GB RAM, maks. rozmiar klastra: {{maxClusterSize}}",
+        "shortDescription_limited_many": "{{count}} rdzeni, {{maxMemory}} GB RAM, maks. rozmiar klastra: {{maxClusterSize}}",
+        "shortDescription_limited_other": "{{count}} rdzenia, {{maxMemory}} GB RAM, maks. rozmiar klastra: {{maxClusterSize}}",
+        "shortDescription_unlimitedMemory_one": "{{count}} rdzeń, RAM bez limitu, maks. rozmiar klastra: {{maxClusterSize}}",
+        "shortDescription_unlimitedMemory_few": "{{count}} rdzenie, RAM bez limitu, maks. rozmiar klastra: {{maxClusterSize}}",
+        "shortDescription_unlimitedMemory_many": "{{count}} rdzeni, RAM bez limitu, maks. rozmiar klastra: {{maxClusterSize}}",
+        "shortDescription_unlimitedMemory_other": "{{count}} rdzenia, RAM bez limitu, maks. rozmiar klastra: {{maxClusterSize}}",
+        "shortDescription_unlimitedClusterSize_one": "{{count}} rdzeń, {{maxMemory}} GB RAM, maks. rozmiar klastra: bez limitu",
+        "shortDescription_unlimitedClusterSize_few": "{{count}} rdzenie, {{maxMemory}} GB RAM, maks. rozmiar klastra: bez limitu",
+        "shortDescription_unlimitedClusterSize_many": "{{count}} rdzeni, {{maxMemory}} GB RAM, maks. rozmiar klastra: bez limitu",
+        "shortDescription_unlimitedClusterSize_other": "{{count}} rdzenia, {{maxMemory}} GB RAM, maks. rozmiar klastra: bez limitu",
+        "shortDescription_unlimited_one": "{{count}} rdzeń, RAM bez limitu, maks. rozmiar klastra: bez limitu",
+        "shortDescription_unlimited_few": "{{count}} rdzenie, RAM bez limitu, maks. rozmiar klastra: bez limitu",
+        "shortDescription_unlimited_many": "{{count}} rdzeni, RAM bez limitu, maks. rozmiar klastra: bez limitu",
+        "shortDescription_unlimited_other": "{{count}} rdzenia, RAM bez limitu, maks. rozmiar klastra: bez limitu",
+        "support": {
+            "community": "Community",
+            "production": "Production",
+            "professional": "Professional",
+            "partial": "Partial"
+        },
+        "statusTooltip": {
+            "none": "Brak licencji - obowiązują ograniczenia AGPLv3",
+            "invalid": "Nieprawidłowa licencja",
+            "expired": "Licencja wygasła",
+            "valid": "Licencja jest ważna"
+        }
+    }
+}

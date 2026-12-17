@@ -1,0 +1,11 @@
+{
+    "cancelTitle": "Wróć do widoku sorterów całego serwera",
+    "loadFromFileTitle": "Wczytaj sorter z pliku",
+    "heading_new": "Nowy sorter całego serwera",
+    "heading_edit": "Edycja sortera całego serwera",
+    "testInfo": "Aby przetestować ten sorter całego serwera, przejdź do widoku sorterów w wybranej bazie danych",
+    "nameLabel": "Nazwa sortera",
+    "namePlaceholder": "Wpisz nazwę sortera całego serwera",
+    "codeLabel": "Kod:",
+    "notFound": "Nie znaleziono sortera całego serwera o nazwie: {{name}}"
+}

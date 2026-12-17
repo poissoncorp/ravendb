@@ -86,7 +86,7 @@ describe("i18n", () => {
 
     it("switches to English when asked for a language it does not support", async () => {
         await changeLanguage("pl");
-        await changeLanguage("de" as StudioLanguage);
+        await changeLanguage("it" as StudioLanguage);
         expect(i18n.language).toBe("en");
     });
 

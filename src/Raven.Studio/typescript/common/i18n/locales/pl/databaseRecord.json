@@ -1,0 +1,31 @@
+{
+  "title": "Rekord bazy danych",
+  "loadError": "Nie udało się wczytać rekordu bazy danych",
+  "fetchError": "Błąd pobierania rekordu bazy danych!",
+  "editButton": "Edytuj rekord",
+  "hideEmptyValuesSwitch": "Ukryj puste wartości",
+  "expandButton": "Rozwiń rekord",
+  "collapseButton": "Zwiń rekord",
+  "editConfirm": {
+    "title": "Za chwilę przejdziesz do trybu edycji",
+    "confirmButton": "Rozumiem ryzyko i chcę kontynuować",
+    "riskWarning": "Ingerencja w rekord bazy danych może spowodować niepożądane zachowanie, w tym utratę bazy danych wraz ze wszystkimi jej danymi."
+  },
+  "saveConfirm": {
+    "title": "Zapisać zmiany?",
+    "confirmButton": "Tak, zapisz zmiany"
+  },
+  "discardConfirm": {
+    "title": "Odrzucić zmiany?",
+    "confirmButton": "Tak, odrzuć zmiany"
+  },
+  "noAccess": {
+    "badge": "Brak uprawnień",
+    "message": "Nie masz uprawnień do wyświetlenia tej strony"
+  },
+  "about": {
+    "storesItem": "Rekord bazy danych przechowuje wszystkie ustawienia i konfiguracje bazy danych i jest stale aktualizowany. Każdy węzeł klastra utrzymuje aktualną kopię tego dokumentu.",
+    "editingItem": "Edytowanie rekordu bazy danych jest zdecydowanie odradzane.<br/>Zmiany mogą prowadzić do niezamierzonych skutków, w tym do utraty całej bazy danych i jej danych.",
+    "docsLink": "Dokumentacja - Rekord bazy danych"
+  }
+}

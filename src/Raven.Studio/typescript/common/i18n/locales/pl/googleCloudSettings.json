@@ -1,0 +1,21 @@
+{
+    "bucket": "Bucket",
+    "bucketInfo": {
+        "storageName": "Bucket"
+    },
+    "remoteFolderName": "Nazwa folderu zdalnego",
+    "credentialsJson": "Poświadczenia Google (JSON)",
+    "credentialsPlaceholder": "np.\n{{example}}",
+    "viewCredentialsTitle": "Pokaż poświadczenia",
+    "showCredentials": "Pokaż poświadczenia",
+    "hideCredentials": "Ukryj poświadczenia",
+    "validation": {
+        "bucketNameLength": "Nazwa bucketu musi mieć od 3 do 63 znaków. Nazwy zawierające kropki mogą mieć do 222 znaków, ale każdy człon oddzielony kropką nie może być dłuższy niż 63 znaki",
+        "allowedCharacters": "Nazwa bucketu może zawierać tylko małe litery, cyfry, myślniki (-), podkreślenia (_) i kropki (.)",
+        "bucketNameStartEnd": "Nazwa bucketu musi zaczynać się i kończyć cyfrą lub literą",
+        "adjacentSpecialCharacters": "Myślniki, kropki i podkreślenia nie mogą sąsiadować ze sobą",
+        "missingType": "W poświadczeniach Google (JSON) brakuje pola 'type'",
+        "missingPrivateKey": "W poświadczeniach Google (JSON) brakuje pola 'private_key'",
+        "missingClientEmail": "W poświadczeniach Google (JSON) brakuje pola 'client_email'"
+    }
+}

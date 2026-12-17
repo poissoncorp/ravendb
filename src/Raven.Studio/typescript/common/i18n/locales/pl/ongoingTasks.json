@@ -1,0 +1,326 @@
+{
+    "notAvailable": "n/d",
+    "yes": "Tak",
+    "no": "Nie",
+    "collapse": "Zwiń",
+    "expand": "Rozwiń",
+    "error": "Błąd",
+    "reset": "Resetuj",
+    "loading": "Wczytywanie...",
+    "copyToClipboard": "Kopiuj do schowka",
+    "serverWideTasks": "Zadania ogólnoserwerowe",
+    "taskType": {
+        "internalReplication": "Replikacja wewnętrzna",
+        "externalReplication": "Replikacja zewnętrzna",
+        "replicationHub": "Replication Hub",
+        "replicationSink": "Replication Sink",
+        "periodicBackup": "Okresowa kopia zapasowa",
+        "subscription": "Subskrypcja",
+        "cdcSink": "CDC Sink",
+        "amazonSqsEtl": "Amazon SQS ETL",
+        "azureQueueStorageEtl": "Azure Queue Storage ETL",
+        "azureServiceBusSink": "Azure Service Bus Sink",
+        "embeddingsGeneration": "Generowanie embeddingów",
+        "genAi": "GenAI",
+        "kafkaSink": "Kafka Sink",
+        "rabbitMqSink": "RabbitMQ Sink"
+    },
+    "header": {
+        "addTask_ai": "Dodaj zadanie AI",
+        "addTask_database": "Dodaj zadanie bazy danych",
+        "serverWideTasksTitle": "Przejdź do widoku zadań ogólnoserwerowych"
+    },
+    "about": {
+        "intro": "<strong>Zadania ciągłe to zadania wykonywane w tle dla bazy danych</strong>.<br/> Przykłady: okresowa kopia zapasowa bazy danych, replikacja do innej instancji RavenDB czy przesyłanie danych do zewnętrznych systemów, takich jak Kafka, RabbitMQ, Azure Queue Storage itd.",
+        "thisView": "<strong>Ten widok pokazuje wszystkie zadania ciągłe zdefiniowane dla bazy danych.</strong><br/> Kliknij przycisk „Dodaj zadanie bazy danych”, aby zobaczyć wszystkie dostępne zadania i wybrać jedno z listy.",
+        "background": "<strong>Zadania działają w tle</strong>,<br/> a każde zadanie ciągłe obsługuje wyznaczony węzeł spośród węzłów grupy bazy danych:",
+        "responsibleNode": "Dla każdego zadania możesz wskazać węzeł odpowiedzialny za jego obsługę oraz to, czy klaster może przypisać inny węzeł, gdy ten będzie niedostępny.",
+        "clusterDecides": "Jeśli go nie wskażesz, o wyborze węzła obsługującego zadanie zdecyduje klaster.",
+        "docsLink": "Dokumentacja - zadania ciągłe"
+    },
+    "filter": {
+        "nameLabel": "Filtruj według nazwy",
+        "namePlaceholder": "np. Generowanie embeddingów",
+        "nameTitle": "Filtruj zadania ciągłe",
+        "typeLabel": "Filtruj według typu",
+        "all": "Wszystkie"
+    },
+    "filterType": {
+        "ai": "AI",
+        "replication": "Replikacja",
+        "etl": "ETL",
+        "sink": "Sink",
+        "backup": "Kopia zapasowa",
+        "subscription": "Subskrypcja"
+    },
+    "selectActions": {
+        "selectAllTitle": "Zaznacz wszystko lub nic",
+        "selectAll": "Zaznacz wszystko",
+        "selected_one": "Zaznaczono: <strong>{{count}}</strong>",
+        "selected_few": "Zaznaczono: <strong>{{count}}</strong>",
+        "selected_many": "Zaznaczono: <strong>{{count}}</strong>",
+        "selected_other": "Zaznaczono: <strong>{{count}}</strong>",
+        "setStateTitle": "Ustaw stan (włączone/wyłączone) zaznaczonych zadań ciągłych",
+        "setState": "Ustaw stan",
+        "enable": "Włącz",
+        "disable": "Wyłącz"
+    },
+    "subscriptionsLimit": {
+        "cluster_limitReached": "Klaster osiągnął <strong>maksymalną liczbę subskrypcji</strong> dozwoloną na klaster przez Twoją licencję <strong>({{used}}/{{limit}})</strong><br/><strong><a>Zmień licencję</a> </strong>, aby dodać więcej",
+        "cluster_closeToLimit": "Klaster zbliża się do <strong>maksymalnej liczby subskrypcji</strong> dozwolonej na klaster przez Twoją licencję <strong>({{used}}/{{limit}})</strong><br/><strong><a>Zmień licencję</a> </strong>, aby dodać więcej",
+        "database_limitReached": "Baza danych osiągnęła <strong>maksymalną liczbę subskrypcji</strong> dozwoloną na bazę danych przez Twoją licencję <strong>({{used}}/{{limit}})</strong><br/><strong><a>Zmień licencję</a> </strong>, aby dodać więcej",
+        "database_closeToLimit": "Baza danych zbliża się do <strong>maksymalnej liczby subskrypcji</strong> dozwolonej na bazę danych przez Twoją licencję <strong>({{used}}/{{limit}})</strong><br/><strong><a>Zmień licencję</a> </strong>, aby dodać więcej"
+    },
+    "empty": "Nie utworzono żadnych zadań dla tej grupy baz danych.",
+    "connectionDetailsLoadError": "Nie udało się pobrać szczegółów połączenia klienta",
+    "sections": {
+        "ai": "AI",
+        "replication": "Replikacja",
+        "backups": "Kopie zapasowe",
+        "subscriptions": "Subskrypcje",
+        "etl": "ETL (RavenDB ⇛ CEL)",
+        "sink": "SINK (ŹRÓDŁO ⇛ RavenDB)"
+    },
+    "addTask": {
+        "title_ai": "Dodaj zadanie AI",
+        "title_database": "Dodaj zadanie bazy danych",
+        "clusterWideHint": "Potrzebujesz zadania dla całego klastra? Zobacz:",
+        "searchLabel": "Szukaj według nazwy",
+        "searchPlaceholder": "np. Replikacja zewnętrzna",
+        "searchTitle": "Filtruj zadania",
+        "categoryFilterLabel": "Filtruj według kategorii",
+        "about": {
+            "intro": "Wybierz zadanie ciągłe, które chcesz zdefiniować i dodać do bazy danych.<br/>Typy zadań można filtrować według kategorii lub wyszukiwać po nazwie.",
+            "categoriesIntro": "Dostępne kategorie:",
+            "categories": {
+                "ai": "AI",
+                "replication": "Replikacja",
+                "backups": "Kopie zapasowe",
+                "subscriptions": "Subskrypcje",
+                "etl": "ETL (z RavenDB do zewnętrznych celów)",
+                "sink": "Sink (z zewnętrznych źródeł do RavenDB)"
+            }
+        }
+    },
+    "taskDetails": {
+        "toggleTitle": "Kliknij, aby zobaczyć szczegóły",
+        "type": "Typ",
+        "identifier": "Identyfikator",
+        "identifierCopied": "Identyfikator został skopiowany do schowka",
+        "nextBatchStartingPoint": "Punkt początkowy następnego batcha",
+        "changeVectorCopied": "Change Vector został skopiowany do schowka",
+        "replicationDelayTime": "Opóźnienie replikacji",
+        "nodeUrl": "Adres URL węzła",
+        "bootstrapServers": "Bootstrap Servers",
+        "destination": "Miejsce docelowe",
+        "destinationTitle": "Miejsce docelowe <database>@<server>",
+        "destinationDescription": "Opis miejsca docelowego",
+        "destinationDatabase": "Docelowa baza danych",
+        "actualDestinationUrl": "Rzeczywisty docelowy adres URL",
+        "topologyDiscoveryUrls": "Adresy URL wykrywania topologii",
+        "healthStatus": "Stan zdrowia",
+        "healthPopover": {
+            "healthy": "To zadanie działa prawidłowo, bez błędów lub z niewielką liczbą błędów.",
+            "impaired": "To zadanie wymaga Twojej uwagi, ponieważ ma podwyższoną liczbę błędów.",
+            "failed": "To zadanie wymaga Twojej uwagi, ponieważ ma dużą liczbę błędów."
+        },
+        "errors": "Błędy",
+        "errorsPerNode": "Błędy na węzeł"
+    },
+    "replicationSink": {
+        "hubName": "Nazwa Hub",
+        "mode": "Tryb",
+        "hubDatabase": "Baza danych Hub",
+        "actualHubUrl": "Rzeczywisty adres URL Hub",
+        "topologyDiscoveryUrl": "Adres URL wykrywania topologii",
+        "hubCursor": "Kursor Hub",
+        "sinkCursor": "Kursor Sink"
+    },
+    "replicationHub": {
+        "delayTime": "Opóźnienie replikacji",
+        "mode": "Tryb replikacji",
+        "hasFiltering": "Z filtrowaniem",
+        "hasFilteringYes": "Tak",
+        "hasFilteringNo": "Nie",
+        "noMatchingSinks": "Żaden Sink nie pasuje do wybranych filtrów",
+        "noSinks": "Brak połączonych Sink"
+    },
+    "sinksHeader": {
+        "title": "Replication Sink",
+        "filterTitle": "Filtruj Sink",
+        "toggleAllTitle_collapse": "Zwiń wszystkie Sink",
+        "toggleAllTitle_expand": "Rozwiń wszystkie Sink",
+        "resultsCount_one": "Sink: <strong>{{visible}}</strong> z {{total}}",
+        "resultsCount_few": "Sink: <strong>{{visible}}</strong> z {{total}}",
+        "resultsCount_many": "Sink: <strong>{{visible}}</strong> z {{total}}",
+        "resultsCount_other": "Sink: <strong>{{visible}}</strong> z {{total}}",
+        "resultsStatus_one": "Pokazano Sink: {{visible}} z {{total}}",
+        "resultsStatus_few": "Pokazano Sink: {{visible}} z {{total}}",
+        "resultsStatus_many": "Pokazano Sink: {{visible}} z {{total}}",
+        "resultsStatus_other": "Pokazano Sink: {{visible}} z {{total}}",
+        "sortedByTitle": "Sortowanie: {{field}}, {{direction}}",
+        "sortByLabel": "Sortuj według:",
+        "sortMenuTitle": "Sortuj",
+        "sortFieldAriaLabel": "Sortuj według",
+        "sortDirectionAriaLabel": "Kierunek sortowania",
+        "ascending": "Rosnąco",
+        "descending": "Malejąco",
+        "problemsFirst": "Najpierw problemy",
+        "healthyFirst": "Najpierw sprawne"
+    },
+    "sinkFilters": {
+        "databaseName": "Nazwa bazy danych Sink",
+        "databaseNamePlaceholder": "np. Orders",
+        "url": "Rzeczywisty adres URL Sink",
+        "urlPlaceholder": "np. sink.example.com",
+        "state": "Stan replikacji",
+        "status": "Status replikacji",
+        "hasErrors": "Z błędami",
+        "node": "Węzeł obsługujący Sink",
+        "nodeOption": "Węzeł {{nodeTag}}"
+    },
+    "sinkReplicationState": {
+        "upToDate": "Aktualne",
+        "running": "Działa",
+        "disabled": "Wyłączone",
+        "unknown": "Nieznane"
+    },
+    "sinkConnectionStatus": {
+        "none": "Brak",
+        "active": "Aktywne",
+        "notActive": "Nieaktywne",
+        "reconnect": "Połącz ponownie",
+        "notOnThisNode": "Nie na tym węźle"
+    },
+    "connectedSink": {
+        "nameTitle": "Baza danych Sink: {{database}}",
+        "toggleDetailsTitle_collapse": "Zwiń szczegóły dystrybucji dla bazy danych {{database}}",
+        "toggleDetailsTitle_expand": "Rozwiń szczegóły dystrybucji dla bazy danych {{database}}",
+        "actualSinkUrl": "Rzeczywisty adres URL Sink",
+        "replicationStatus": "Status replikacji",
+        "errorDetailsTitle": "Pokaż szczegóły błędu"
+    },
+    "periodicBackup": {
+        "backupType": {
+            "incremental": "Przyrostowa",
+            "snapshot": "Snapshot",
+            "full": "Pełna kopia zapasowa"
+        },
+        "noBackupDestinations": "Brak miejsc docelowych kopii zapasowych",
+        "backupInProgressOnNode": "Trwa tworzenie kopii zapasowej na węźle {{nodeTag}}",
+        "noDestinationsDefined": "Nie zdefiniowano miejsc docelowych",
+        "neverBackedUp": "Nigdy nie wykonano kopii zapasowej",
+        "nextBackup": "za {{duration}} ({{backupType}}) ",
+        "nextBackup_delayed": "za {{duration}} ({{backupType}}), opóźniona kopia z: {{date}}",
+        "noBackupsRemoved": "Żadne kopie zapasowe nie zostaną usunięte",
+        "destinations": "Miejsca docelowe",
+        "lastExecutedOnNode": "Ostatnio wykonano na węźle",
+        "lastBackup_full": "Ostatnia pełna kopia zapasowa",
+        "lastBackup_snapshot": "Ostatni snapshot",
+        "lastIncrementalBackup": "Ostatnia kopia przyrostowa",
+        "nextEstimatedBackup": "Następna szacowana kopia zapasowa",
+        "backupNowTitle": "Kliknij, aby od razu uruchomić zadanie kopii zapasowej",
+        "showBackupProgress": "Pokaż postęp kopii zapasowej",
+        "backupNow": "Utwórz kopię teraz",
+        "backupStarted": "Kopię zapasową rozpoczęto",
+        "backupStartedValue": "{{duration}} ({{backupType}})",
+        "retentionPolicy": "Polityka retencji",
+        "encrypted": "Kopia zapasowa jest zaszyfrowana",
+        "notEncrypted": "Kopia zapasowa nie jest zaszyfrowana",
+        "serverWideStatusInfo": "Stanem można zarządzać na stronie zadań ogólnoserwerowych",
+        "backupNowDialog": {
+            "title": "Utwórz kopię teraz",
+            "selectType": "Wybierz typ kopii zapasowej",
+            "incremental": "Kopia przyrostowa"
+        }
+    },
+    "subscription": {
+        "shard": "Shard",
+        "changeVector": "Change Vector",
+        "changeVectorNotAvailable": "jeszcze niedostępny",
+        "lastBatchAckTime": "Czas ostatniego potwierdzenia batcha",
+        "lastClientConnectionTime": "Czas ostatniego połączenia klienta",
+        "changeVectorForNextBatch": "Change Vector następnego batcha",
+        "connectedClients": "Połączeni klienci",
+        "subscriptionMode": "Tryb subskrypcji",
+        "noClientsConnected": "Brak połączonych klientów",
+        "connectionStrategy": "Strategia połączenia",
+        "clientUri": "URI klienta",
+        "disconnectTitle": "Rozłącz klienta z tej subskrypcji (anuluj subskrypcję klienta)",
+        "disconnect": "Rozłącz"
+    },
+    "cdcSink": {
+        "factoryName": "Nazwa fabryki",
+        "skipInitialLoad": "Pomiń początkowe wczytanie",
+        "lastCheckpoint": "Ostatni punkt kontrolny",
+        "tables": "Tabele",
+        "tablesEnabled": "Włączone: {{enabled}} / {{total}}",
+        "lastBatchTime": "Czas ostatniego batcha",
+        "timeSinceLastBatch": "Czas od ostatniego batcha",
+        "lastActivityTime": "Czas ostatniej aktywności",
+        "timeSinceLastActivity": "Czas od ostatniej aktywności"
+    },
+    "distribution": {
+        "node": "Węzeł",
+        "status": "Status",
+        "lastDbEtag": "Ostatni Etag bazy danych",
+        "lastSentEtag": "Ostatni wysłany Etag",
+        "connectionStatus": "Status połączenia",
+        "errors": "Błędy",
+        "healthStatus": "Stan zdrowia",
+        "transactionalIds": "Identyfikatory transakcyjne",
+        "state": "Stan",
+        "nextBatchRetryTime": "Czas ponowienia następnego batcha: <b>{{time}}</b>",
+        "retryNow": "Ponów teraz",
+        "viewError": "Pokaż błąd",
+        "noStoredErrors": "Obecnie nie ma zapisanych błędów. Stan zdrowia odzwierciedla niedawne błędy i poprawi się automatycznie, gdy kolejne batche zakończą się powodzeniem."
+    },
+    "progressCircle": {
+        "upToDate": "aktualne",
+        "running": "Działa",
+        "disabled": "Wyłączone",
+        "ok": "OK"
+    },
+    "progressSheet": {
+        "heading": "Szczegóły: {{title}}",
+        "unableToLoadStatus": "Nie udało się wczytać stanu zadania",
+        "noProgressData": "Brak danych o postępie.",
+        "replicationOverview": "Przegląd procesu replikacji",
+        "debugInfo": "Informacje do debugowania",
+        "scriptPreview": "Podgląd skryptu",
+        "taskType": "Typ zadania",
+        "taskName": "Nazwa zadania",
+        "transformationName": "Nazwa transformacji",
+        "collections": "Kolekcje",
+        "allCollections": "Wszystkie kolekcje",
+        "transformScript": "Skrypt transformacji",
+        "noTransformScript": "Nie zdefiniowano skryptu transformacji. Dokumenty są wysyłane bez żadnych modyfikacji."
+    },
+    "changeVectorDetails": {
+        "itemCopied": "Skopiowano do schowka",
+        "sourceDatabaseCv": "Change Vector bazy źródłowej",
+        "lastAcceptedCv": "Ostatni zaakceptowany Change Vector (z miejsca docelowego)"
+    },
+    "replicationCursor": {
+        "copied": "Skopiowano do schowka: {{label}}",
+        "copyAriaLabel": "Kopiuj do schowka: {{label}}",
+        "moreEntries_one": "... (+{{count}} więcej)",
+        "moreEntries_few": "... (+{{count}} więcej)",
+        "moreEntries_many": "... (+{{count}} więcej)",
+        "moreEntries_other": "... (+{{count}} więcej)"
+    },
+    "errorModal": {
+        "copied": "Komunikat o błędzie został skopiowany do schowka"
+    },
+    "transactionalId": "Identyfikator transakcyjny",
+    "transactionalIdCopied": "Identyfikator transakcyjny został skopiowany do schowka.",
+    "progressItem": {
+        "documents": "dokumenty",
+        "tombstones": "tombstones",
+        "revisions": "rewizje",
+        "attachments": "załączniki",
+        "counters": "liczniki",
+        "timeSeries": "szeregi czasowe",
+        "timeSeriesDeletedRanges": "usunięte zakresy szeregów czasowych"
+    }
+}

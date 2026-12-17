@@ -1,0 +1,62 @@
+{
+    "title": "Eksportuj bazę danych do pliku .ravendbdump",
+    "fileNameLabel": "Nazwa pliku docelowego:",
+    "documents": {
+        "title": "Dokumenty i rozszerzenia:",
+        "includeDocuments": "Dołącz dokumenty",
+        "includeAttachments": "Dołącz załączniki",
+        "includeCounters": "Dołącz liczniki",
+        "includeTimeSeries": "Dołącz szeregi czasowe",
+        "includeRevisions": "Dołącz rewizje",
+        "includeArtificialDocuments": "Dołącz dokumenty sztuczne",
+        "includeArchivedDocuments": "Dołącz zarchiwizowane dokumenty",
+        "includeConflicts": "Dołącz konflikty",
+        "includeTimeSeriesDeletedRanges": "Dołącz usunięte zakresy szeregów czasowych"
+    },
+    "clusterEntities": {
+        "title": "Elementy klastra:",
+        "includeIndexes": "Dołącz indeksy",
+        "includeIndexHistory": "Dołącz historię indeksów",
+        "removeAnalyzers": "Usuń analizatory",
+        "includeIdentities": "Dołącz wartości identity",
+        "includeCompareExchange": "Dołącz Compare Exchange",
+        "includeSubscriptions": "Dołącz subskrypcje",
+        "includeConfiguration": "Dołącz konfigurację i zadania ciągłe",
+        "customize": "Dostosuj",
+        "ongoingTasksDisabledInfo": "Zaimportowane zadania ciągłe będą domyślnie wyłączone."
+    },
+    "encryptExportedFile": "Zaszyfruj wyeksportowany plik",
+    "advanced": {
+        "title": "Zaawansowane",
+        "exportAllCollections": "Eksportuj wszystkie kolekcje",
+        "noCollections": "Brak dostępnych kolekcji",
+        "selectCollections": "Wybierz kolekcje:",
+        "filterPlaceholder": "Filtruj",
+        "useTransformScript": "Użyj skryptu transformacji",
+        "transformScriptInfo": "Skrypty transformacji są pisane w JavaScript",
+        "skipCorruptedData": "Pomijaj uszkodzone dane",
+        "skipCorruptedDataInfo": {
+            "checked": "<strong>Zaznaczone</strong>: eksport trwa mimo uszkodzonych danych, a błędy trafiają do raportu.",
+            "unchecked": "<strong>Niezaznaczone</strong>: eksport zatrzymuje się po napotkaniu uszkodzonych danych."
+        },
+        "setMaxReadOpsPerSecond": "Ogranicz liczbę operacji odczytu na sekundę",
+        "maxReadOpsPerSecondPlaceholder": "Maksymalna liczba operacji odczytu na sekundę",
+        "compressionAlgorithm": "Algorytm kompresji:",
+        "compressionAlgorithmDefault": "Domyślnie",
+        "commandType": "Polecenie eksportu - {{commandType}}",
+        "copyCommandTitle": "Kopiuj polecenie eksportu do schowka",
+        "commandCopied": "Polecenie eksportu zostało skopiowane do schowka."
+    },
+    "warning": {
+        "exportingWithoutDocuments": "Uwaga: eksportujesz dane bez dokumentów ({{items}}).",
+        "documentsNeeded": "Dokumenty będą potrzebne przy importowaniu tego pliku do innej bazy danych."
+    },
+    "toggleAdvanced_open": "Zaawansowane",
+    "toggleAdvanced_close": "Zamknij ustawienia zaawansowane",
+    "exportDatabase": "Eksportuj bazę danych",
+    "errors": {
+        "invalidOptions": "Nieprawidłowe opcje eksportu",
+        "nextOperationIdFailed": "Nie udało się pobrać identyfikatora następnego zadania.",
+        "exportFailed": "Nie udało się wyeksportować bazy danych: {{message}}"
+    }
+}

@@ -1,0 +1,73 @@
+{
+  "notAuthorized": "Nie masz uprawnień do wyświetlenia tej strony!",
+  "filterPlaceholder": "Filtruj klucze",
+  "refreshTitle": "Wczytaj ustawienia ponownie",
+  "edit": "Edytuj",
+  "pendingValuesNote": "Uwaga: wartości oczekujące zaczną obowiązywać dopiero po ponownym wczytaniu bazy danych",
+  "reload": {
+    "title": "Bazę danych można wczytać ponownie na kilka sposobów:",
+    "restartDatabase": "Uruchom bazę danych ponownie w widoku baz danych w Studio.",
+    "disableAndEnable": "Wyłącz, a następnie włącz bazę danych w widoku baz danych w Studio.<br/>Spowoduje to natychmiastowe ponowne wczytanie bazy danych na WSZYSTKICH węzłach klastra.",
+    "restartNodes": "Uruchom RavenDB ponownie na wszystkich węzłach.<br/>Konfiguracja ustawień bazy danych zacznie obowiązywać na każdym uruchomionym ponownie węźle."
+  },
+  "columns": {
+    "category": "Kategoria",
+    "configurationKey": "Klucz konfiguracji",
+    "value": "Wartość",
+    "effectiveValueInUse": "Obowiązująca wartość w użyciu",
+    "pendingValue": "Wartość oczekująca",
+    "effectiveValue": "Wartość obowiązująca",
+    "origin": "Źródło"
+  },
+  "origin": {
+    "database": "Baza danych",
+    "server": "Serwer",
+    "default": "Domyślnie"
+  },
+  "originTitle": {
+    "database": "Wartość została dostosowana dla bazy danych i zastępuje ustawienia serwera oraz domyślne",
+    "server": "Wartość została dostosowana dla serwera i zastępuje ustawienia domyślne",
+    "default": "Nie ustawiono wartości niestandardowej"
+  },
+  "customizedEntriesCountTitle": "Liczba dostosowanych wpisów w kategorii",
+  "noMatchingCategory": "Brak pasującej kategorii",
+  "noMatchingEntries": "Brak pasujących wpisów.",
+  "entry": {
+    "unauthorized": "Brak uprawnień do wartości!",
+    "sourceTitle_server": "To konfiguracja dla całego serwera",
+    "sourceTitle_default": "To konfiguracja domyślna",
+    "serverWideOnlyTitle": "To wpis dla całego serwera.<br/>Można go edytować w pliku <strong>settings.json</strong> w folderze plików wykonywalnych RavenDB.",
+    "overrideTitle": "Dostosuj wartość dla bazy danych",
+    "override": "Zastąp",
+    "pendingTitle": "Ta konfiguracja zacznie obowiązywać dopiero po ponownym wczytaniu bazy danych",
+    "pending": "Ta konfiguracja oczekuje",
+    "valuePlaceholder": "Wpisz nową wartość (lub pozostaw puste dla null)",
+    "numberPlaceholder_nullable": "Wpisz nową liczbę (lub pozostaw puste dla null)",
+    "numberPlaceholder_notNullable": "Wpisz nową liczbę",
+    "pathPlaceholder": "Wpisz nową ścieżkę",
+    "timePlaceholder_nullable": "Wpisz nowy czas (lub pozostaw puste dla null)",
+    "timePlaceholder_notNullable": "Wpisz nowy czas",
+    "sizePlaceholder_nullable": "Wpisz nowy rozmiar (lub pozostaw puste dla null)",
+    "sizePlaceholder_notNullable": "Wpisz nowy rozmiar",
+    "setDefaultTitle": "Użyj wartości domyślnej",
+    "setDefault": "Ustaw domyślną"
+  },
+  "refreshed": "Ustawienia bazy danych zostały odświeżone",
+  "unsavedChanges": {
+    "title": "Niezapisane zmiany",
+    "message": "Masz niezapisane zmiany. Co chcesz zrobić?",
+    "stayButton": "Pozostań w trybie edycji",
+    "discardButton": "Odrzuć zmiany"
+  },
+  "editModeConfirm": {
+    "title": "Czy jesteś ekspertem?",
+    "message": "Zmieniaj ustawienia bazy danych tylko wtedy, gdy wiesz, co robisz.",
+    "okButton": "OK"
+  },
+  "saveConfirm": {
+    "note": "Uwaga:",
+    "reloadRequired": "Po zapisaniu bazę danych trzeba wczytać ponownie, aby zmiany konfiguracji zaczęły obowiązywać.",
+    "notAppliedWithoutReload": "Bez ponownego wczytania bazy danych zmiany NIE zostaną zastosowane (mimo że zostały zapisane w rekordzie bazy danych).",
+    "settingsToSave": "Zostaną zapisane następujące ustawienia bazy danych:"
+  }
+}

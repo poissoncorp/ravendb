@@ -1,0 +1,46 @@
+{
+    "title": "Tombstones",
+    "loadFailed": "Nie udało się wczytać znaczników tombstone",
+    "forceCleanup": "Wymuś czyszczenie",
+    "forceCleanupConfirmTitle": "Wymusić czyszczenie znaczników tombstone?",
+    "alert": {
+        "schedule": "Domyślnie serwer uruchamia czyszczenie znaczników tombstone co 5 minut, o ile nie skonfigurowano inaczej.",
+        "forceCleanup": "Po kliknięciu <strong>Wymuś czyszczenie</strong> akcja zostanie wykonana natychmiast - usunięty zostanie każdy znacznik tombstone, który można usunąć."
+    },
+    "minimumEtags": {
+        "documents": "Minimalne Etagi wszystkich dokumentów",
+        "timeSeries": "Minimalne Etagi wszystkich szeregów czasowych",
+        "counters": "Minimalne Etagi wszystkich liczników"
+    },
+    "loadingPlaceholder": "Wczytywanie...",
+    "perCollection": {
+        "title": "Dla kolekcji - maksymalne Etagi, które można usunąć",
+        "collection": "Kolekcja",
+        "documentTask": "Zadanie dokumentów",
+        "documentEtag": "Etag dokumentu",
+        "timeSeriesTask": "Zadanie szeregów czasowych",
+        "timeSeriesEtag": "Etag szeregu czasowego",
+        "counterTask": "Zadanie liczników",
+        "counterEtag": "Etag licznika"
+    },
+    "perTask": {
+        "title": "Dla zadania - maksymalny Etag, który można usunąć",
+        "process": "Proces",
+        "name": "Nazwa",
+        "numberOfTombstonesLeft": "Pozostała liczba znaczników tombstone",
+        "tombstoneTypes": "Typy znaczników tombstone",
+        "tombstoneTypesDocuments": "Dokumenty: {{documents}}",
+        "tombstoneTypesAll": "Dokumenty: {{documents}}, szeregi czasowe: {{timeSeries}}, liczniki: {{counters}}",
+        "collection": "Kolekcja",
+        "etag": "Etag",
+        "cleanupStatus": "Stan czyszczenia",
+        "blocking": "Blokuje",
+        "notBlocking": "Nie blokuje"
+    },
+    "etag": {
+        "maxValue": "(wartość maksymalna)",
+        "noneRemovableTitle": "Nie można usunąć żadnych znaczników tombstone",
+        "removableUpToTitle": "Można usunąć znaczniki tombstone dla Etagów <= {{etag}}",
+        "anyRemovableTitle": "Można usunąć dowolny znacznik tombstone"
+    }
+}

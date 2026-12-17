@@ -1,0 +1,6 @@
+{
+  "scheduled": "Zaplanowano patch na podstawie zapytania",
+  "failed_test": "Nie udało się przetestować patcha",
+  "failed_schedule": "Nie udało się zaplanować patcha",
+  "incorrectSyntax": "Niepoprawna składnia polecenia patch"
+}

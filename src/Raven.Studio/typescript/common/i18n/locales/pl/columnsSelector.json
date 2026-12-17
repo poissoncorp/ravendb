@@ -1,0 +1,16 @@
+{
+    "selectAll": "Zaznacz wszystko",
+    "atLeastOneColumn": "Wybierz co najmniej jedną kolumnę",
+    "customColumn": {
+        "parseError": "Błąd analizy powiązania:",
+        "bindingTitle": "Wpisz wyrażenie powiązania, np. this.ShipTo.City",
+        "bindingPlaceholder": "Powiązanie",
+        "aliasPlaceholder": "Alias",
+        "unableToParse": "Nie udało się przeanalizować wyrażenia powiązania."
+    },
+    "addCustomColumn": "Dodaj kolumnę niestandardową",
+    "resetTitle": "Przywróć domyślne widoczne kolumny i ich kolejność",
+    "reset": "Przywróć domyślne",
+    "close": "Zamknij",
+    "apply": "Zastosuj"
+}

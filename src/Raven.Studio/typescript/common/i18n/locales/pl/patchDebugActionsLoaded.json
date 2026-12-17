@@ -1,0 +1,25 @@
+{
+  "documents": {
+    "title": "Dokumenty",
+    "id": "ID",
+    "notFound": "<Nie znaleziono dokumentu>"
+  },
+  "counters": {
+    "title": "Liczniki",
+    "name": "Nazwa",
+    "notFound": "<Nie znaleziono licznika>",
+    "value": "Wartość"
+  },
+  "timeSeries": {
+    "title": "Szeregi czasowe",
+    "showValues": "Pokaż wartości",
+    "name": "Nazwa",
+    "noEntries": "<Nie znaleziono wpisów>",
+    "entryTag": "Tag wpisu",
+    "noTag": "<None>",
+    "timeStamp": "Timestamp",
+    "values": "Wartości",
+    "type": "Typ"
+  },
+  "empty": "Brak danych"
+}

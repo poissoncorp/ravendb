@@ -1,0 +1,18 @@
+{
+    "title": "Usunąć dokumenty?",
+    "deletingDocument": "Usuwasz dokument <strong>{{documentId}}</strong>",
+    "deletingDocuments_one": "Usuwasz <strong>{{count}}</strong> dokument:",
+    "deletingDocuments_few": "Usuwasz <strong>{{count}}</strong> dokumenty:",
+    "deletingDocuments_many": "Usuwasz <strong>{{count}}</strong> dokumentów:",
+    "deletingDocuments_other": "Usuwasz <strong>{{count}}</strong> dokumentu:",
+    "deletedDocument": "Usunięto dokument {{documentId}}",
+    "deletedDocuments_one": "Usunięto {{count}} dokument",
+    "deletedDocuments_few": "Usunięto {{count}} dokumenty",
+    "deletedDocuments_many": "Usunięto {{count}} dokumentów",
+    "deletedDocuments_other": "Usunięto {{count}} dokumentu",
+    "deleteDocumentFailed": "Nie udało się usunąć dokumentu {{documentId}}",
+    "deleteDocumentsFailed_one": "Nie udało się usunąć {{count}} dokumentu",
+    "deleteDocumentsFailed_few": "Nie udało się usunąć {{count}} dokumentów",
+    "deleteDocumentsFailed_many": "Nie udało się usunąć {{count}} dokumentów",
+    "deleteDocumentsFailed_other": "Nie udało się usunąć {{count}} dokumentu"
+}

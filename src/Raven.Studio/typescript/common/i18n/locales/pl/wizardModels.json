@@ -1,0 +1,30 @@
+{
+    "certificate": {
+        "cnRequired": "Certyfikat musi zawierać co najmniej jedną nazwę CN lub Subject Alternative Name."
+    },
+    "continueSetup": {
+        "invalidNodesConfiguration": "Nieprawidłowa konfiguracja węzłów w pliku zip"
+    },
+    "domain": {
+        "invalidCharacters": "Nazwa domeny może zawierać tylko znaki A-Z, a-z, 0-9 i '-'",
+        "invalidHyphen": "Nazwa domeny nie może zaczynać się ani kończyć znakiem '-'",
+        "taken": "Ta nazwa domeny jest zajęta."
+    },
+    "ip": {
+        "localhostOnDocker": "Adres IP localhost jest niedozwolony podczas pracy w Dockerze",
+        "urlNotAllowed": "Oczekiwano prawidłowego adresu IP lub nazwy hosta, a nie adresu URL"
+    },
+    "node": {
+        "reservedTag": "Ten tag jest zarezerwowany.",
+        "upperCaseTag": "Tag węzła może zawierać tylko wielkie litery.",
+        "externalIpRequired": "To pole jest wymagane, gdy adres zawiera nazwę hosta lub 0.0.0.0",
+        "hostnameRequired": "To pole jest wymagane",
+        "ipRequired": "Zdefiniuj co najmniej jeden adres IP tego węzła"
+    },
+    "setup": {
+        "packageText_zipOnly": "Kreator konfiguracji utworzy tylko pakiet konfiguracyjny dla konfiguracji zewnętrznej. Bieżący serwer NIE zostanie zmieniony.",
+        "packageText_unsecured": "Kreator konfiguracji skonfiguruje bieżący serwer. Pakiet konfiguracyjny zostanie utworzony tylko wtedy, gdy skonfigurowano wiele węzłów.",
+        "packageText_secure": "Kreator konfiguracji utworzy pakiet konfiguracyjny ORAZ skonfiguruje bieżący serwer.",
+        "nodeRequired": "Wymagany jest co najmniej jeden węzeł"
+    }
+}

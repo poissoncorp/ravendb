@@ -1,0 +1,8 @@
+{
+    "noNodesAvailable": "Nie można teraz wybrać węzła odpowiedzialnego, ponieważ nie ma dostępnych węzłów.",
+    "responsibleNode": "Węzeł odpowiedzialny",
+    "selectNode": "Wybierz węzeł odpowiedzialny",
+    "node": "Węzeł {{nodeTag}}",
+    "pinNodeTitle": "Włącz, aby przypiąć wybrany węzeł",
+    "pinNode": "Przypnij węzeł"
+}

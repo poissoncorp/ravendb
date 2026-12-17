@@ -1,0 +1,80 @@
+{
+    "title": "Zadania całego serwera",
+    "loadError": "Nie udało się wczytać zadań całego serwera",
+    "addButton": "Dodaj zadanie całego serwera",
+    "empty": "Nie utworzono zadań całego serwera",
+    "perDatabaseLink": {
+        "label": "Zadania ciągłe poszczególnych baz danych",
+        "title": "Przejdź do widoku zadań ciągłych wybranej bazy danych",
+        "noDatabase": "Wybierz bazę danych, aby przejść do widoku jej zadań ciągłych"
+    },
+    "filter": {
+        "nameLabel": "Filtruj według nazwy",
+        "namePlaceholder": "np. BackupTask",
+        "nameTitle": "Filtruj zadania całego serwera",
+        "typeLabel": "Filtruj według typu",
+        "noMatch": "Żadne zadanie nie spełnia kryteriów filtra"
+    },
+    "taskType": {
+        "replication": "Replikacja zewnętrzna",
+        "backup": "Kopia zapasowa"
+    },
+    "task": {
+        "nameTitle": "Nazwa zadania: {{name}}",
+        "responsibleNodeTitle": "Węzeł klastra odpowiedzialny za to zadanie",
+        "stateTitle": "Ustaw stan zadania",
+        "state_Enabled": "Włączone",
+        "state_Disabled": "Wyłączone",
+        "state_PartiallyEnabled": "Częściowo włączone",
+        "state_None": "Brak",
+        "enable": "Włącz",
+        "disable": "Wyłącz",
+        "detailsTitle": "Kliknij, aby zobaczyć szczegóły",
+        "editTitle": "Edytuj zadanie",
+        "deleteTitle": "Usuń zadanie",
+        "excludedDatabases": "Wykluczone bazy danych"
+    },
+    "replication": {
+        "discoveryUrls": "Adresy URL wykrywania topologii",
+        "noUrls": "Nie zdefiniowano adresów URL",
+        "delay": "Opóźnienie replikacji"
+    },
+    "backup": {
+        "backupType": "Typ kopii zapasowej",
+        "destinations": "Miejsca docelowe",
+        "noDestinations": "Nie zdefiniowano miejsc docelowych",
+        "encrypted": "Zaszyfrowana",
+        "yes": "Tak",
+        "no": "Nie",
+        "retention": "Retencja"
+    },
+    "operations": {
+        "toggleSuccess_enabled_one": "Włączono zadanie.",
+        "toggleSuccess_enabled_few": "Włączono zadania.",
+        "toggleSuccess_enabled_many": "Włączono zadania.",
+        "toggleSuccess_enabled_other": "Włączono zadania.",
+        "toggleSuccess_disabled_one": "Wyłączono zadanie.",
+        "toggleSuccess_disabled_few": "Wyłączono zadania.",
+        "toggleSuccess_disabled_many": "Wyłączono zadania.",
+        "toggleSuccess_disabled_other": "Wyłączono zadania.",
+        "deleteSuccess_one": "Usunięto zadanie.",
+        "deleteSuccess_few": "Usunięto zadania.",
+        "deleteSuccess_many": "Usunięto zadania.",
+        "deleteSuccess_other": "Usunięto zadania."
+    },
+    "add": {
+        "title": "Dodaj zadanie całego serwera",
+        "replicationTitle": "Replikacja zewnętrzna całego serwera",
+        "replicationDescription": "Twórz aktywne repliki wszystkich baz danych w klastrze, replikując każdą z nich do bazy danych RavenDB o tej samej nazwie w innym klastrze.",
+        "backupTitle": "Kopia zapasowa całego serwera",
+        "backupDescription": "Twórz okresowe kopie zapasowe lub snapshoty wszystkich baz danych w klastrze, zarządzając harmonogramem, retencją i miejscem docelowym z jednego zadania."
+    },
+    "about": {
+        "heading": "O tym widoku",
+        "description": "Dowiedz się więcej o tej funkcji",
+        "intro": "<strong>Zadania całego serwera</strong> to zadania ciągłe definiowane raz na poziomie klastra i stosowane do wszystkich baz danych w klastrze.",
+        "backupItem": "<strong>Kopia zapasowa całego serwera</strong> tworzy okresowe kopie zapasowe lub snapshoty wszystkich baz danych w klastrze.",
+        "replicationItem": "<strong>Replikacja zewnętrzna całego serwera</strong> tworzy aktywne repliki wszystkich baz danych w innym klastrze.",
+        "exclusion": "Z każdego zadania można wykluczyć wybrane bazy danych."
+    }
+}

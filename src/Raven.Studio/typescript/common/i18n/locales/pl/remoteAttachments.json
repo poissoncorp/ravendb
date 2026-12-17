@@ -1,0 +1,95 @@
+{
+    "title": "Zdalne załączniki",
+    "loadError": "Nie udało się wczytać zdalnych załączników",
+    "settings": {
+        "enable": "Włącz zdalne załączniki",
+        "checkFrequency": "Ustaw odstęp między uruchomieniami zadania zdalnych załączników",
+        "checkFrequencyUnit": "sekund",
+        "checkFrequencyPlaceholder": "Domyślnie (60)",
+        "maxItemsToProcess": "Ustaw maksymalną liczbę załączników przetwarzanych w jednym uruchomieniu",
+        "maxItemsToProcessPlaceholder": "Domyślnie (bez limitu)",
+        "attachmentsUnit": "załączników",
+        "concurrentUploads": "Ustaw maksymalną liczbę równoczesnych przesyłań",
+        "concurrentUploadsPlaceholder": "Domyślnie (8)"
+    },
+    "destinations": {
+        "heading": "Miejsca docelowe",
+        "addButton": "Dodaj",
+        "addButtonTitle": "Kliknij, aby zdefiniować nowe miejsce docelowe",
+        "empty": "Nie zdefiniowano miejsc docelowych.",
+        "deleteConfirmTitle": "Za chwilę usuniesz zdalne miejsce docelowe: „{{identifier}}”",
+        "deleteConfirmMessage": "Tej operacji nie można cofnąć."
+    },
+    "destination": {
+        "statusEnabled": "Włączone",
+        "statusDisabled": "Wyłączone",
+        "enable": "Włącz",
+        "disable": "Wyłącz",
+        "toggleNoAccess": "Nie masz uprawnień do zmiany miejsc docelowych (wymagany dostęp Database Admin)",
+        "editNoAccess": "Nie masz uprawnień do edycji miejsc docelowych (wymagany dostęp Database Admin)",
+        "deleteNoAccess": "Nie masz uprawnień do usuwania miejsc docelowych (wymagany dostęp Database Admin)",
+        "provider": "Miejsce docelowe"
+    },
+    "editor": {
+        "heading_edit": "Edycja miejsca docelowego",
+        "heading_new": "Nowe miejsce docelowe",
+        "provider": "Dostawca",
+        "testCredentials": "Przetestuj poświadczenia",
+        "applyConfiguration": "Zastosuj konfigurację"
+    },
+    "fields": {
+        "identifier": "Identyfikator miejsca docelowego",
+        "identifierPlaceholder": "Wpisz unikalny identyfikator tego zdalnego miejsca docelowego",
+        "remoteFolderName": "Nazwa folderu zdalnego <small>(opcjonalnie)</small>",
+        "remoteFolderNamePlaceholder": "Wpisz nazwę folderu zdalnego"
+    },
+    "s3": {
+        "useCustomHost": "Użyj niestandardowego hosta S3",
+        "forcePathStyle": "Wymuś styl ścieżek",
+        "forcePathStyleInfo": "Czy wymuszać adresy URL w stylu ścieżek dla obiektów S3<br/>Na przykład: <code>{{pathStyleUrl}}</code><br/>zamiast: <code>{{virtualHostedUrl}}</code>",
+        "customServerUrl": "Niestandardowy adres URL serwera",
+        "customServerUrlPlaceholder": "Wpisz niestandardowy adres URL serwera",
+        "bucketName": "Nazwa bucketu",
+        "bucketNamePlaceholder": "Wpisz nazwę bucketu",
+        "region": "Region",
+        "region_optional": "Region <small>(opcjonalnie)</small>",
+        "regionInputPlaceholder": "Wpisz region AWS",
+        "regionSelectPlaceholder": "Wybierz region AWS (lub wpisz nowy)",
+        "accessKey": "Klucz dostępu",
+        "accessKeyPlaceholder": "Wpisz klucz dostępu",
+        "secretKey": "Klucz tajny",
+        "secretKeyPlaceholder": "Wpisz klucz tajny",
+        "storageClass": "Klasa magazynu S3"
+    },
+    "azure": {
+        "storageContainer": "Kontener magazynu",
+        "storageContainerPlaceholder": "Wpisz kontener magazynu",
+        "accountName": "Nazwa konta",
+        "accountNamePlaceholder": "Wpisz nazwę konta",
+        "sasTokenPlaceholder": "Wpisz token SAS",
+        "accountKeyPlaceholder": "Wpisz klucz konta"
+    },
+    "connection": {
+        "success": "Połączono",
+        "failure": "Nie udało się połączyć"
+    },
+    "validation": {
+        "identifierUnique": "Identyfikator musi być unikalny"
+    },
+    "about": {
+        "intro": "Aby zmniejszyć zajętość lokalnego magazynu, załączniki można <strong>przechowywać zdalnie</strong>, zamiast trzymać je na serwerze RavenDB. Docelowy magazyn i żądany czas przesłania trzeba określić przy dodawaniu załącznika do dokumentu.",
+        "whenEnabled": "Gdy funkcja <strong>zdalnych załączników</strong> jest włączona:",
+        "backgroundTaskItem": "RavenDB uruchamia zadanie w tle, które cyklicznie skanuje bazę danych w poszukiwaniu załączników oznaczonych do przesłania zdalnego i wysyła je do skonfigurowanych miejsc docelowych.",
+        "nonBlockingItem": "Przesyłanie odbywa się w tle i nie blokuje operacji klientów.",
+        "inThisView": "W tym widoku:",
+        "enableItem": "Włącz lub wyłącz funkcję zdalnych załączników.",
+        "destinationsItem": "Skonfiguruj zdalne miejsca docelowe, w tym szczegóły połączenia i poświadczenia. Obsługiwane są <strong>Azure Blob Storage</strong>, <strong>Amazon S3</strong> oraz każda inna usługa magazynowania <strong>zgodna z S3</strong>.",
+        "fineTuneItem": "Dostosuj działanie przetwarzania w tle, ustawiając:",
+        "intervalItem": "odstęp między uruchomieniami zadania w tle",
+        "maxItemsItem": "maksymalną liczbę załączników przetwarzanych w jednym uruchomieniu",
+        "concurrentUploadsItem": "liczbę załączników przesyłanych równocześnie"
+    },
+    "featureAvailability": {
+        "remoteAttachments": "Zdalne załączniki"
+    }
+}

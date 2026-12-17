@@ -1,0 +1,43 @@
+{
+    "aiAssistant": {
+        "giveConsentFailed": "Nie udało się udzielić zgody asystentowi AI. {{reason}}"
+    },
+    "validation": {
+        "required": "Wymagane",
+        "invalidNumber": "Wpisz prawidłową liczbę",
+        "invalidText": "Wpisz prawidłowy tekst",
+        "invalidValue": "Wpisz prawidłową wartość",
+        "invalidUrl": "Wpisz prawidłowy adres URL",
+        "invalidEmail": "Wpisz prawidłowy adres e-mail",
+        "exactLength_one": "Wpisz dokładnie {{count}} znak",
+        "exactLength_few": "Wpisz dokładnie {{count}} znaki",
+        "exactLength_many": "Wpisz dokładnie {{count}} znaków",
+        "exactLength_other": "Wpisz dokładnie {{count}} znaku",
+        "minLength_one": "Wpisz co najmniej {{count}} znak",
+        "minLength_few": "Wpisz co najmniej {{count}} znaki",
+        "minLength_many": "Wpisz co najmniej {{count}} znaków",
+        "minLength_other": "Wpisz co najmniej {{count}} znaku",
+        "maxLength_one": "Tekst nie może przekraczać {{count}} znaku",
+        "maxLength_few": "Tekst nie może przekraczać {{count}} znaków",
+        "maxLength_many": "Tekst nie może przekraczać {{count}} znaków",
+        "maxLength_other": "Tekst nie może przekraczać {{count}} znaku",
+        "trim": "Usuń białe znaki",
+        "integer": "Wpisz liczbę całkowitą",
+        "positive": "Wpisz liczbę dodatnią",
+        "minNumber": "Wartość musi być większa lub równa {{min}}",
+        "maxNumber": "Wartość musi być mniejsza lub równa {{max}}",
+        "minDate": "Wartość nie może być wcześniejsza niż {{min}}",
+        "maxDate": "Wartość nie może być późniejsza niż {{max}}",
+        "minItems_one": "Lista musi zawierać co najmniej {{count}} element",
+        "minItems_few": "Lista musi zawierać co najmniej {{count}} elementy",
+        "minItems_many": "Lista musi zawierać co najmniej {{count}} elementów",
+        "minItems_other": "Lista musi zawierać co najmniej {{count}} elementu",
+        "maxItems_one": "Lista może zawierać maksymalnie {{count}} element",
+        "maxItems_few": "Lista może zawierać maksymalnie {{count}} elementy",
+        "maxItems_many": "Lista może zawierać maksymalnie {{count}} elementów",
+        "maxItems_other": "Lista może zawierać maksymalnie {{count}} elementu",
+        "invalidBase64": "Wpisz prawidłowy ciąg base64",
+        "invalidIpv4": "Wpisz prawidłowy adres IPv4",
+        "invalidPhone": "Wpisz prawidłowy numer telefonu"
+    }
+}

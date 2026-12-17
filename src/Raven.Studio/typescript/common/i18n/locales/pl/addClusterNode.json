@@ -1,0 +1,34 @@
+{
+  "addTitle": "Zapisuje nowy węzeł klastra",
+  "add": "Dodaj",
+  "form": {
+    "urlPlaceholder": "Wpisz adres URL serwera",
+    "tag": "Tag",
+    "tagPlaceholder": "Podaj tag węzła ręcznie (opcjonalnie)",
+    "addAsWatcher": "Dodaj węzeł jako Watcher",
+    "watcherInfo": "Watcher to węzeł klastra bez prawa głosu, który nadal jest w pełni zarządzany przez klaster. <br />Można mu przypisywać bazy danych i zadania do wykonania.",
+    "useAvailableCores": "Używaj dostępnych rdzeni",
+    "maxCores": "Maksymalna liczba rdzeni",
+    "maxCoresPlaceholder": "Wpisz maksymalną liczbę rdzeni, z których może korzystać nowy węzeł"
+  },
+  "test": {
+    "title": "Przetestuj połączenie z nowo utworzonym węzłem",
+    "button": "Testuj połączenie",
+    "success": "Połączono z węzłem",
+    "failed": "Test połączenia nie powiódł się!",
+    "hideDetails": "ukryj szczegóły",
+    "showDetails": "pokaż szczegóły"
+  },
+  "about": {
+    "title": "Informacje o tym błędzie",
+    "endpoints": "Każdy serwer RavenDB udostępnia endpointy HTTP i TCP. Pierwszy służy do zarządzania systemem i żądań REST klientów, drugi do komunikacji między serwerami oraz zaawansowanej komunikacji klient-serwer.",
+    "tcpAfterHttp": "Test połączenia sprawdza endpoint TCP dopiero po udanym połączeniu HTTP.",
+    "tcpFailed": "Wygląda na to, że bieżący serwer połączył się z docelowym serwerem przez HTTP, ale nie udało mu się połączyć z nim przez TCP.",
+    "httpFailed": "Wygląda na to, że bieżący serwer nie mógł połączyć się z docelowym węzłem przez HTTP.",
+    "verify": "Sprawdź, czy:",
+    "urlCorrect": "adres URL jest poprawny",
+    "upAndRunning": "RavenDB i maszyna docelowa są uruchomione",
+    "noFirewall": "żaden firewall na żadnej z maszyn nie blokuje tego adresu URL",
+    "noNetworkConfig": "żadna konfiguracja sieci nie uniemożliwia komunikacji"
+  }
+}

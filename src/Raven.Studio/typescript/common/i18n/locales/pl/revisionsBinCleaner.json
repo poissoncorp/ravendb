@@ -1,0 +1,16 @@
+{
+    "title": "Czyszczenie kosza rewizji",
+    "loadError": "Nie udało się wczytać konfiguracji czyszczenia kosza rewizji",
+    "enableSwitch": "Włącz czyszczenie kosza rewizji",
+    "minimumAgeSwitch": "Ustaw minimalny wiek wpisów do zachowania",
+    "minimumAgeOffWarning": "Wszystkie elementy w koszu rewizji zostaną usunięte po wyłączeniu opcji „Ustaw minimalny wiek wpisów do zachowania”.",
+    "customFrequencySwitch": "Ustaw własną częstotliwość czyszczenia",
+    "defaultPlaceholder": "Domyślnie ({{value}})",
+    "secondsAddon": "sekund",
+    "about": {
+        "automaticDeletion": "<strong>Automatyczne usuwanie</strong>:<br/>Ten widok pozwala skonfigurować automatyczne usuwanie wpisów <strong><code>„Delete Revisions”</code></strong> przechowywanych w <a>koszu rewizji</a>. Możesz ustawić:",
+        "minimumAge": "<strong>Minimalny wiek</strong><br/>Rewizje, które przebywają w koszu rewizji dłużej niż ten czas, zostaną usunięte podczas uruchomienia czyszczenia.",
+        "cleanerFrequency": "<strong>Częstotliwość czyszczenia</strong><br/>Określa, jak często uruchamiane jest czyszczenie usuwające rewizje.",
+        "manualDeletion": "<strong>Ręczne usuwanie</strong>:<br/>Pojedyncze wpisy „Delete Revisions” można usunąć ręcznie w <a>widoku kosza rewizji</a>."
+    }
+}

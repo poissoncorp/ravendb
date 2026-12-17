@@ -1,0 +1,76 @@
+{
+  "title": "Czyszczenie indeksów",
+  "loadError": "Nie udało się wczytać danych czyszczenia indeksów",
+  "about": {
+    "performance": "Utrzymywanie wielu indeksów może obniżać wydajność. Przy każdym dodaniu, zmianie lub usunięciu danych trzeba zaktualizować odpowiadające im indeksy, co może zwiększać opóźnienie zapisu.",
+    "recommendations": "Aby temu przeciwdziałać, RavenDB proponuje działania ograniczające liczbę indeksów. Pamiętaj, że po scaleniu lub usunięciu indeksów trzeba zaktualizować odwołania do indeksu w aplikacji.",
+    "docsLink": "Docs - Czyszczenie indeksów"
+  },
+  "featureAvailability": {
+    "indexCleanup": "Czyszczenie indeksów"
+  },
+  "nav": {
+    "mergeIndexesAlt": "Scalanie indeksów",
+    "mergeIndexes": "Scalanie<br/>indeksów",
+    "removeSubindexesAlt": "Usuwanie podindeksów",
+    "removeSubindexes": "Usuwanie<br/>podindeksów",
+    "removeUnusedAlt": "Usuwanie nieużywanych indeksów",
+    "removeUnused": "Usuwanie <br/>nieużywanych indeksów",
+    "unmergeableAlt": "Indeksy niemożliwe do scalenia",
+    "unmergeable": "Indeksy niemożliwe<br/>do scalenia",
+    "mergeSuggestionsErrorsAlt": "Błędy sugestii scalania",
+    "mergeSuggestionsErrors": "Błędy sugestii<br/>scalania"
+  },
+  "columns": {
+    "indexName": "Nazwa indeksu",
+    "lastQueryTime": "Czas ostatniego zapytania",
+    "lastIndexingTime": "Czas ostatniego indeksowania"
+  },
+  "mergeIndexes": {
+    "title": "Scalanie indeksów",
+    "description": "Połączenie kilku indeksów o podobnym przeznaczeniu w jeden może zmniejszyć liczbę przeszukiwań danych.<br/>Po utworzeniu <strong>NOWEJ</strong> definicji scalonego indeksu można usunąć indeksy źródłowe.",
+    "empty": "Brak indeksów do scalenia",
+    "reviewButton": "Przejrzyj sugerowane scalenie"
+  },
+  "removeSubindexes": {
+    "title": "Usuwanie podindeksów",
+    "description": "Jeśli indeks jest w całości objęty innym indeksem (czyli wszystkie jego pola występują w większym indeksie), jego utrzymywanie nie daje żadnych korzyści i tylko zwiększa narzut. Możesz usunąć taki podzbiór bez utraty optymalizacji zapytań.",
+    "empty": "Brak podindeksów",
+    "deleteButton": "Usuń zaznaczone podindeksy",
+    "subindex": "Podindeks",
+    "containingIndex": "Indeks nadrzędny",
+    "lastQueryTime": "Czas ostatniego zapytania (podindeks)",
+    "lastIndexingTime": "Czas ostatniego indeksowania (podindeks)"
+  },
+  "removeUnused": {
+    "title": "Usuwanie nieużywanych indeksów",
+    "description": "Nieużywane indeksy nadal zużywają zasoby. Poniżej wypisano indeksy, które nie były odpytywane od ponad tygodnia. Przejrzyj listę i rozważ usunięcie zbędnych indeksów.",
+    "empty": "Brak nieużywanych indeksów",
+    "deleteButton": "Usuń zaznaczone indeksy",
+    "unusedIndex": "Nieużywany indeks"
+  },
+  "unmergeable": {
+    "title": "Indeksy niemożliwe do scalenia",
+    "description": "Poniższych indeksów nie można scalić. Przy każdym indeksie podano konkretną przyczynę.",
+    "empty": "Brak indeksów niemożliwych do scalenia",
+    "reason": "Przyczyna"
+  },
+  "mergeSuggestionsErrors": {
+    "title": "Błędy sugestii scalania",
+    "description": "Podczas tworzenia sugestii scalenia indeksów wystąpiły poniższe błędy.",
+    "error": "Błąd",
+    "hideDetails": "Ukryj szczegóły",
+    "showDetails": "Pokaż szczegóły",
+    "copied": "Błąd został skopiowany do schowka"
+  },
+  "deleteConfirm": {
+    "title_one": "Usunąć indeks?",
+    "title_few": "Usunąć indeksy?",
+    "title_many": "Usunąć indeksy?",
+    "title_other": "Usunąć indeksy?",
+    "success_one": "Usunięto {{count}} indeks",
+    "success_few": "Usunięto {{count}} indeksy",
+    "success_many": "Usunięto {{count}} indeksów",
+    "success_other": "Usunięto {{count}} indeksów"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "heading_new": "Nowe zadanie Azure Service Bus Sink",
+  "heading_edit": "Edycja zadania Azure Service Bus Sink",
+  "licenseRestricted": "Twoja obecna licencja nie obsługuje tej funkcji.<br /><a href='{{upgradeUrl}}' target='_blank'>Ulepsz plan</a>, aby uzyskać dostęp.",
+  "cancelTitle": "Wróć do widoku zadań ciągłych",
+  "taskName": "Nazwa zadania",
+  "taskNamePlaceholder": "Wpisz opisową nazwę zadania Azure Service Bus Sink (opcjonalnie)",
+  "taskState": "Stan zadania",
+  "stateEnabled": "Włączone",
+  "stateDisabled": "Wyłączone",
+  "responsibleNodeTitle": "Włącz, aby ustawić węzeł odpowiedzialny za zadanie",
+  "responsibleNodeNotSupportedSharded": "Nieobsługiwane w bazach danych z shardingiem",
+  "setResponsibleNode": "Ustaw węzeł odpowiedzialny",
+  "connectionString": {
+    "label": "Connection string",
+    "noneDefinedTitle": "Nie zdefiniowano connection stringów",
+    "select": "Wybierz connection string",
+    "noneDefinedYet": "Nie zdefiniowano jeszcze connection stringów",
+    "createNew": "Utwórz nowy connection string"
+  },
+  "testConnection": {
+    "title": "Przetestuj połączenie z użyciem connection stringu",
+    "button": "Testuj połączenie",
+    "success": "Połączono z Azure Service Bus",
+    "failed": "Test połączenia nie powiódł się!",
+    "details_hide": "ukryj szczegóły",
+    "details_show": "pokaż szczegóły"
+  },
+  "scripts": {
+    "heading": "Skrypty",
+    "add": "Dodaj skrypt",
+    "empty": "Nie zdefiniowano skryptów.",
+    "nameTitle": "Nazwa skryptu",
+    "queues": "Kolejki:",
+    "queuesTitle": "Kolejki źródłowe",
+    "editTitle": "Edytuj skrypt",
+    "deleteTitle": "Usuń skrypt"
+  },
+  "editScript": {
+    "name": "Nazwa:",
+    "namePlaceholder": "Wpisz nazwę skryptu",
+    "script": "Skrypt:",
+    "syntax": "Składnia",
+    "queuePlaceholder": "Wpisz nazwę kolejki",
+    "addQueue": "Dodaj kolejkę",
+    "queuesSelected": "Nazwy kolejek źródłowych:",
+    "removeQueueTitle": "Usuń kolejkę",
+    "saveTitle_add": "Dodaj ten skrypt",
+    "saveTitle_update": "Zaktualizuj ten skrypt",
+    "add": "Dodaj",
+    "update": "Zaktualizuj",
+    "openTestAreaTitle": "Kliknij, aby otworzyć obszar testowy",
+    "testScript": "Testuj skrypt"
+  },
+  "test": {
+    "message": "Komunikat:",
+    "jsonFormat": "(format JSON)",
+    "test": "Testuj",
+    "closeTestArea": "Zamknij obszar testowy",
+    "hint": "Wpisz <strong>komunikat</strong> użyty do testu i kliknij przycisk <strong>Testuj</strong>",
+    "put": "Put",
+    "loaded": "Loaded",
+    "deleted": "Deleted",
+    "debugOutput": "Dane debugowania"
+  },
+  "about": {
+    "task": "Zdefiniuj zadanie ciągłe <strong>Azure Service Bus Sink</strong>, aby odbierać i przetwarzać komunikaty przychodzące z kolejek Azure Service Bus.",
+    "scripts": "Dodaj jeden lub więcej <strong>skryptów</strong>, które wczytują, zapisują (Put) lub usuwają dokumenty w RavenDB na podstawie przychodzących komunikatów:",
+    "taskDefinitionItem": "W definicji zadania:<br/>zdefiniuj connection string (connection string i nazwę kolejki).",
+    "scriptDefinitionItem": "W definicji skryptu:<br/>zdefiniuj kolejkę Azure Service Bus, którą skrypt będzie subskrybować.<br/>Skrypt można przetestować, aby zobaczyć podgląd powstających dokumentów.",
+    "jsonItem": "Przychodzące komunikaty muszą być w formacie JSON.",
+    "notIdle": "Baza danych ze zdefiniowanym zadaniem Azure Service Bus Sink nie przejdzie w stan bezczynności,<br/>co zapewnia ciągłe przetwarzanie przychodzących komunikatów."
+  },
+  "featureAvailability": {
+    "azureServiceBusSink": "Azure Service Bus Sink"
+  }
+}

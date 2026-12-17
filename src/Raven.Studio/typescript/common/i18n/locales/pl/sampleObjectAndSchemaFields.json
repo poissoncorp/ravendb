@@ -1,0 +1,17 @@
+{
+    "generateError": "Nie udało się wygenerować schematu, sprawdź przykładowy obiekt",
+    "sampleObject": {
+        "label": "Przykładowy obiekt odpowiedzi",
+        "tooltip": "Ten obiekt określa strukturę wyniku, którego oczekujesz od modelu. Nie jest wysyłany do modelu.<br/>RavenDB użyje go do wygenerowania <strong>schematu JSON</strong>, który zostanie dołączony do żądania wysyłanego do modelu.",
+        "autoGenerateHint": "Serwer automatycznie wygeneruje schemat z tego obiektu"
+    },
+    "jsonSchema": {
+        "label": "Schemat JSON",
+        "tooltip": "Schemat JSON określa strukturę i typy wyniku, którego oczekujesz od modelu.<br/>Ten schemat jest dołączany do żądania wysyłanego do modelu.<br/><br/>Jeśli nie podasz schematu, RavenDB wygeneruje go automatycznie na podstawie przykładowego obiektu odpowiedzi.<br/><br/>Jeśli podasz zarówno przykładowy obiekt, jak i schemat, pierwszeństwo ma schemat i to on zostanie wysłany do modelu.",
+        "viewTitle": "Kliknij, aby wyświetlić i edytować schemat wygenerowany przez serwer",
+        "view": "Pokaż schemat",
+        "regenerateTitle": "Wygeneruj schemat ponownie z przykładowego obiektu odpowiedzi",
+        "regenerate": "Wygeneruj schemat ponownie",
+        "sentToModelHint": "Ten schemat zostanie wysłany do modelu"
+    }
+}
